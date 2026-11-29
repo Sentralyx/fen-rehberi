@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#be123c;--da:#fdeaee">
+<body class="y-konu y-canli y-yetiskin" style="--d:#be123c;--da:#fdeaee">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · Türkçe</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,6 +47,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="strateji">Genel Çözüm Stratejisi</h2>
 
         <ol>
@@ -60,19 +62,23 @@
           <div><strong>İpucu:</strong> "Hemen sağında/solunda" ifadesi iki unsurun <strong>yan yana</strong> olduğunu gösterir;
           "sağında/solunda" ise yalnızca yönü belirtir, aralarında başka unsurlar olabilir.</div>
         </div>
+        </section>
 
+        <section class="bolum">
         <h2 id="siralama">Sıralama Soruları (Çözümlü Örnek)</h2>
 
-        <p><strong>Örnek 1:</strong> A, B, C, D ve E adlı beş öğrenci soldan sağa 1'den 5'e kadar numaralanmış sıralara oturmuştur. C 1. sıradadır. D en sağdadır. B, E'nin hemen solundadır. A, B'nin solundadır.</p>
+        <p class="kutu kutu-ornek"><strong>Örnek 1:</strong> A, B, C, D ve E adlı beş öğrenci soldan sağa 1'den 5'e kadar numaralanmış sıralara oturmuştur. C 1. sıradadır. D en sağdadır. B, E'nin hemen solundadır. A, B'nin solundadır.</p>
         <p><strong>Çözüm:</strong> C 1. sırada, D 5. sıradadır. B ve E yan yana olmalı (B solda). Geriye 2, 3 ve 4. sıralar kalır.
           A, B'nin solunda olduğu için B en erken 3. sırada olabilir. Bu durumda A 2., B 3., E 4. sıraya oturur.</p>
         <div class="formul">C (1) – A (2) – B (3) – E (4) – D (5)</div>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="eslestirme">Eşleştirme Soruları (Çözümlü Örnek)</h2>
 
-        <p><strong>Örnek 2:</strong> Ali, Banu ve Cem'in meslekleri öğretmen, doktor ve mühendis; yaşadıkları şehirler Ankara, İzmir ve Bursa'dır (her biri farklı). Ali doktor değildir ve Ankara'da yaşamaz. Doktor İzmir'de yaşar. Banu mühendistir. Cem Bursa'da yaşamaz.</p>
+        <p class="kutu kutu-ornek"><strong>Örnek 2:</strong> Ali, Banu ve Cem'in meslekleri öğretmen, doktor ve mühendis; yaşadıkları şehirler Ankara, İzmir ve Bursa'dır (her biri farklı). Ali doktor değildir ve Ankara'da yaşamaz. Doktor İzmir'de yaşar. Banu mühendistir. Cem Bursa'da yaşamaz.</p>
         <div class="tablo-kap"><table>
           <tr><th></th><th>Meslek</th><th>Şehir</th></tr>
           <tr><td>Ali</td><td>Öğretmen</td><td>Bursa</td></tr>
@@ -82,22 +88,27 @@
         <p><strong>Çözüm:</strong> Banu mühendis olduğu için Ali ve Cem'e öğretmenlik ve doktorluk kalır. Ali doktor olmadığından
           öğretmen, Cem doktordur. Doktor İzmir'de yaşadığı için Cem İzmir'dedir. Ali Ankara'da yaşamadığından Bursa'da, Banu ise
           Ankara'dadır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="gunler">Gün ve Zaman Soruları (Çözümlü Örnek)</h2>
 
-        <p><strong>Örnek 3:</strong> Bir öğrenci pazartesiden cumaya kadar her gün farklı bir ders çalışacaktır: Matematik, Türkçe, Tarih, Coğrafya ve Fen. Matematik pazartesi çalışılacaktır. Türkçe çarşamba çalışılacaktır. Tarih, Coğrafya'dan hemen bir gün önce çalışılacaktır. Fen cuma günü çalışılmayacaktır.</p>
+        <p class="kutu kutu-ornek"><strong>Örnek 3:</strong> Bir öğrenci pazartesiden cumaya kadar her gün farklı bir ders çalışacaktır: Matematik, Türkçe, Tarih, Coğrafya ve Fen. Matematik pazartesi çalışılacaktır. Türkçe çarşamba çalışılacaktır. Tarih, Coğrafya'dan hemen bir gün önce çalışılacaktır. Fen cuma günü çalışılmayacaktır.</p>
         <p><strong>Çözüm:</strong> Pazartesi Matematik, çarşamba Türkçe çalışılır. Tarih ve Coğrafya art arda iki güne yerleşmelidir;
           boş günler salı, perşembe ve cumadır. Art arda olan boş günler yalnızca perşembe ve cumadır. Bu nedenle perşembe Tarih,
           cuma Coğrafya çalışılır. Geriye kalan salı günü Fen çalışılır (Fen'in cuma olmaması koşulu da sağlanır).</p>
         <div class="formul">Pzt: Matematik – Salı: Fen – Çarş: Türkçe – Perş: Tarih – Cuma: Coğrafya</div>
+        </section>
 
+        <section class="bolum">
         <h2 id="gruplama">Gruplama Soruları (Çözümlü Örnek)</h2>
 
-        <p><strong>Örnek 4:</strong> K, L, M, N, P ve R adlı altı kişi üçer kişilik iki gruba ayrılacaktır. K ile L aynı gruptadır. M ile N farklı gruplardadır. P, K ile aynı grupta değildir. R, M ile aynı gruptadır.</p>
+        <p class="kutu kutu-ornek"><strong>Örnek 4:</strong> K, L, M, N, P ve R adlı altı kişi üçer kişilik iki gruba ayrılacaktır. K ile L aynı gruptadır. M ile N farklı gruplardadır. P, K ile aynı grupta değildir. R, M ile aynı gruptadır.</p>
         <p><strong>Çözüm:</strong> K ile L aynı gruptadır; P bu grupta olamaz. M bu gruba girerse R de girmek zorunda kalır ve grup dört
           kişi olur; bu nedenle M diğer gruptadır, R de onunla birliktedir. P de bu gruba girer. M ile N farklı gruplarda olduğundan N,
           K ve L ile aynı gruptadır.</p>
         <div class="formul">1. grup: K, L, N — 2. grup: M, P, R</div>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

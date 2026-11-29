@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#92400e;--da:#f7eee4">
+<body class="y-konu y-canli y-yetiskin" style="--d:#92400e;--da:#f7eee4">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · Tarih</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,6 +47,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="isgaller">İşgaller ve Kuva-yi Milliye</h2>
 
         <p>Mondros Ateşkesi'nin ardından İtilaf Devletleri Anadolu'nun birçok bölgesini işgal etti: Musul, İskenderun, Antakya,
@@ -57,7 +59,9 @@
           <div class="kavram"><b>Kuva-yi Milliye'nin yararları</b><span>Düşman ilerleyişini yavaşlattı, düzenli ordunun kurulmasına zaman kazandırdı, halkın direniş ruhunu canlı tuttu.</span></div>
           <div class="kavram"><b>Sakıncaları</b><span>Bölgesel ve dağınıktı; disiplin ve merkezî bir komuta eksikti. Bu nedenle zamanla yerini <strong>düzenli orduya</strong> bıraktı.</span></div>
         </div>
+        </section>
 
+        <section class="bolum">
         <h2 id="cemiyetler">Millî ve Zararlı Cemiyetler</h2>
 
         <div class="tablo-kap"><table>
@@ -72,7 +76,9 @@
         </div>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="samsun">Samsun'a Çıkış, Havza ve Amasya Genelgeleri</h2>
 
         <p>Mustafa Kemal, <strong>9. Ordu Müfettişi</strong> olarak <strong>19 Mayıs 1919</strong>'da Samsun'a çıktı. Bu tarih
@@ -83,7 +89,9 @@
         </div>
         <p>İstanbul Hükümeti'nin baskıları üzerine Mustafa Kemal, <strong>8-9 Temmuz 1919</strong>'da askerlik görevinden istifa etti ve
           mücadeleye sivil olarak devam etti.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="kongreler">Erzurum ve Sivas Kongreleri</h2>
 
         <div class="tablo-kap"><table>
@@ -91,7 +99,9 @@
           <tr><td>Erzurum Kongresi<br>(23 Temmuz-7 Ağustos 1919)</td><td>Toplanış bakımından <strong>bölgesel</strong>, aldığı kararlar bakımından <strong>ulusal</strong>dır. Millî sınırlar içinde vatan bir bütündür, parçalanamaz; <strong>manda ve himaye kabul edilemez</strong> (ilk kez); Kuva-yi Milliye'yi etken, millî iradeyi hâkim kılmak esastır. Mustafa Kemal başkanlığında <strong>Temsil Heyeti</strong> seçildi.</td></tr>
           <tr><td>Sivas Kongresi<br>(4-11 Eylül 1919)</td><td>Toplanış ve kararlar bakımından <strong>ulusal</strong>dır. Bütün millî cemiyetler <strong>Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti</strong> adı altında birleştirildi; manda ve himaye kesin olarak reddedildi; Temsil Heyeti bütün yurdu temsil eder hâle geldi; <strong>İrade-i Milliye</strong> gazetesi çıkarıldı; Ali Fuat Paşa Batı Anadolu Kuva-yi Milliye Komutanı oldu.</td></tr>
         </table></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="misak">Amasya Görüşmesi ve Misak-ı Millî</h2>
 
         <p><strong>Amasya Görüşmesi (Ekim 1919)</strong>'nde İstanbul Hükümeti adına Salih Paşa ile Temsil Heyeti görüştü. İstanbul
@@ -106,7 +116,9 @@
           <li>Azınlık hakları komşu ülkelerdeki Müslümanlara tanınan haklar ölçüsünde (karşılıklılık esasıyla) sağlanacak.</li>
           <li>Gelişmemize engel olan <strong>kapitülasyonlar kabul edilemez</strong>.</li>
         </ul>
+        </section>
 
+        <section class="bolum">
         <h2 id="tbmm">İstanbul'un İşgali ve TBMM'nin Açılması</h2>
 
         <p>Misak-ı Millî'ye tepki gösteren İtilaf Devletleri <strong>16 Mart 1920</strong>'de İstanbul'u resmen işgal etti ve Meclis-i
@@ -116,7 +128,9 @@
         <div class="kavramlar">
           <div class="kavram"><b>I. TBMM'nin özellikleri</b><span><strong>Güçler birliği</strong> ilkesini benimsedi (yasama, yürütme ve yargı mecliste toplandı). Olağanüstü yetkilere sahip, ihtilalci bir meclisti. Millî egemenliğe dayanıyordu.</span></div>
         </div>
+        </section>
 
+        <section class="bolum">
         <h2 id="isyanlar">TBMM'ye Karşı İsyanlar ve Alınan Önlemler</h2>
 
         <p>İstanbul Hükümeti ve İtilaf Devletlerinin kışkırtmaları, otorite boşluğu ve bazı Kuva-yi Milliye liderlerinin düzenli orduya
@@ -128,7 +142,9 @@
           <li><strong>Hıyanet-i Vataniye Kanunu (29 Nisan 1920)</strong> çıkarıldı; TBMM'nin ilk kanunlarındandır.</li>
           <li>Kanunu uygulamak için <strong>İstiklal Mahkemeleri</strong> kuruldu.</li>
         </ul>
+        </section>
 
+        <section class="bolum">
         <h2 id="sevr">Sevr Antlaşması (10 Ağustos 1920)</h2>
 
         <p><strong>Sevr Antlaşması</strong>, İtilaf Devletleri ile İstanbul Hükümeti arasında imzalandı. Osmanlı Devleti'ne yalnızca
@@ -139,6 +155,7 @@
           <div><strong>KPSS ipucu:</strong> Sevr, Osmanlı Meclis-i Mebusanı tarafından onaylanmadığı ve TBMM tarafından tanınmadığı
           için <strong>hukuken geçersiz</strong> ve "ölü doğmuş" bir antlaşmadır. TBMM, Sevr'i imzalayanları vatan haini ilan etti.</div>
         </div>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

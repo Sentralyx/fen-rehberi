@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli y-yetiskin" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · Matematik</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,6 +47,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="yas">Yaş Problemleri</h2>
 
         <ul>
@@ -55,7 +57,9 @@
         </ul>
         <p>Örnek: Annenin yaşı kızının 3 katı; 10 yıl sonra 2 katı olacaktır. 3k + 10 = 2(k + 10) → <strong>k = 10</strong>.</p>
         <p>Örnek: Baba 40, oğlu 12 yaşındadır. 40 + t = 2(12 + t) → <strong>t = 16</strong> yıl sonra babanın yaşı oğlununkinin 2 katı olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="yuzde">Yüzde Problemleri</h2>
 
         <div class="formul">x'in %a'sı = x · a / 100</div>
@@ -67,7 +71,9 @@
         </ul>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="kar">Kâr-Zarar ve İndirim</h2>
 
         <div class="formul">Kâr = Satış fiyatı − Maliyet &nbsp;&nbsp;&nbsp; Kâr yüzdesi = Kâr / Maliyet · 100</div>
@@ -78,7 +84,9 @@
           <li>120 TL'ye alınıp 90 TL'ye satılan malda zarar 30 TL, zarar yüzdesi 30 / 120 = <strong>%25</strong>'tir.</li>
           <li><strong>İndirim</strong> etiket fiyatı üzerinden yapılır: 400 TL'lik ürüne %15 indirim → 400 · 0,85 = <strong>340 TL</strong>.</li>
         </ul>
+        </section>
 
+        <section class="bolum">
         <h2 id="faiz">Basit Faiz</h2>
 
         <div class="formul">Faiz = Anapara · Yıllık faiz oranı · Süre (yıl) / 100</div>
@@ -88,6 +96,7 @@
           <li>3000 TL, yıllık %10 basit faizle 8 ayda: 3000 · 10 · 8 / 1200 = <strong>200 TL</strong> faiz getirir.</li>
           <li>Anapara + faiz toplamına <strong>vade sonu tutarı</strong> denir.</li>
         </ul>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

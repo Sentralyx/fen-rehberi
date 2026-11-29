@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#15803d;--da:#e8f6ec">
+<body class="y-konu y-canli y-yetiskin" style="--d:#15803d;--da:#e8f6ec">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · ÖABT Fen</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,31 +47,47 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="sicaklik-isi">Sıcaklık, ısı ve ısıl denge</h2>
 <p><strong>Ayrım:</strong> Sıcaklık bir durum büyüklüğüdür ve moleküllerin ortalama öteleme kinetik enerjisiyle ilişkilidir; ısı ise yalnızca sıcaklık farkı nedeniyle aktarılan enerjidir. Bir cismin "ısısı vardır" denmez, enerjisi vardır.</p><p><strong>İsı kapasitesi:</strong> Q = m·c·ΔT ile ısı hesaplanır; C = m·c toplam ısı kapasitesidir. Öz ısı c, birim kütlenin 1 K sıcaklık değişimi için aldığı ısıdır.</p><p><strong>Isıl denge:</strong> Yalıtılmış iki cisim temasa geçtiğinde sıcak olanın verdiği ısı, soğuk olanın aldığı ısıya eşittir: m1·c1·(T1 - T) = m2·c2·(T - T2). Denge sıcaklığı, ısı kapasitelerine göre ağırlıklandırılmış ortalamadır.</p><p><strong>Çözümlü örnek:</strong> 0,20 kg su 20°C'den 50°C'ye ısıtılırsa Q = 0,20·4200·30 = 25 200 J olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="hal-degisimi">Hâl değişimi ve gizli ısı</h2>
-<p><strong>Tanım:</strong> Saf bir maddenin hâl değiştirdiği sıcaklıkta verilen ısı sıcaklığı artırmaz; moleküller arası düzeni değiştirir. Bu enerji Q = m·L ile hesaplanır.</p><p><strong>Gizli ısı:</strong> Lf erime, Lv buharlaşma gizli ısısıdır. Buharlaşma gizli ısısı, aynı kütle için erime gizli ısısından çok daha büyüktür.</p><p><strong>Grafik okuma:</strong> Sıcaklık-zaman grafiğinde eğimli bölgeler Q = m·c·ΔT ile, yatay platolar Q = m·L ile açıklanır. Yatay parçada madde karışık hâldedir.</p><p><strong>Çözümlü örnek:</strong> 0°C'deki 0,20 kg buzun tamamını eritmek için Q = 0,20·3,3·10⁵ = 6,6·10⁴ J gerekir; bu sırada sıcaklık 0°C'de kalır.</p>
+<p><strong>Tanım:</strong> Saf bir maddenin hâl değiştirdiği sıcaklıkta verilen ısı sıcaklığı artırmaz; moleküller arası düzeni değiştirir. Bu enerji Q = m·L ile hesaplanır.</p><p><strong>Gizli ısı:</strong> Lf erime, Lv buharlaşma gizli ısısıdır. Buharlaşma gizli ısısı, aynı kütle için erime gizli ısısından çok daha büyüktür.</p><p class="kutu kutu-dene"><strong>Grafik okuma:</strong> Sıcaklık-zaman grafiğinde eğimli bölgeler Q = m·c·ΔT ile, yatay platolar Q = m·L ile açıklanır. Yatay parçada madde karışık hâldedir.</p><p><strong>Çözümlü örnek:</strong> 0°C'deki 0,20 kg buzun tamamını eritmek için Q = 0,20·3,3·10⁵ = 6,6·10⁴ J gerekir; bu sırada sıcaklık 0°C'de kalır.</p>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="isi-transferi">Isı transferi mekanizmaları</h2>
 <p><strong>İletim:</strong> Durağan maddede Q/t = k·A·ΔT/L ile verilir. Kalınlık iki katına çıkarsa aynı sıcaklık farkında ısı akış hızı yarıya iner.</p><p><strong>Taşınım:</strong> Akışkan kütle hareketiyle ısı taşır; sıcak hava yükselmesi buna örnektir.</p><p><strong>Işınım:</strong> Elektromanyetik dalgalarla ısı transferidir. Net güç P = ε·σ·A·(T⁴ - T0⁴) ile hesaplanır ve ortam gerektirmez.</p><p><strong>Çözümlü örnek:</strong> Aynı malzemeden yapılmış bir duvarın kalınlığı 0,10 mden 0,20 mye çıkarılırsa iletim hızı yarıya iner; yalıtımın etkisi buradan gelir.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="gaz-yasalari">Gaz yasaları ve kinetik teori</h2>
 <p><strong>İdeal gaz:</strong> P·V = n·R·T bağıntısında T mutlak sıcaklıktır; R = 8,31 J/(mol·K). Celsius derecesi doğrudan yerine konulamaz.</p><p><strong>Süreçler:</strong> Sabit sıcaklıkta P1·V1 = P2·V2, sabit basınçta V/T = sabit, sabit hacimde P/T = sabittir. Genel durum P1·V1/T1 = P2·V2/T2 ile özetlenir.</p><div class="tablo-kap"><table><tr><th>Süreç</th><th>Sabit olan</th><th>İlişki</th></tr><tr><th>İzotermal</th><td>T</td><td>P·V = sabit</td></tr><tr><th>İzobarik</th><td>P</td><td>V/T = sabit</td></tr><tr><th>İzokorik</th><td>V</td><td>P/T = sabit</td></tr></table></div><p><strong>Kinetik teori:</strong> Ortalama öteleme kinetik enerjisi 3/2·k·T, etkin hız vrms = √(3·R·T/M) ile verilir; M kg/mol alınmalıdır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="termodinamik">Termodinamiğin yasaları</h2>
 <p><strong>Birinci yasa:</strong> ΔU = Q - W. Burada Q sisteme giren ısı, W sistemin dışa yaptığı işidir. İdeal gazın iç enerjisi yalnızca sıcaklığa bağlıdır.</p><p><strong>İkinci yasa:</strong> Isı kendiliğinden soğuktan sıcağa akmaz; hiçbir ısı motoru aldığı ısının tamamını işe çeviremez.</p><p><strong>Carnot verimi:</strong> η = 1 - Tc/Th olup sıcaklıklar Kelvin cinsindendir. Soğuk kaynak soğutuldukça veya sıcak kaynak ısıtıldıkça verim artar.</p><p><strong>Çözümlü örnek:</strong> Th = 500 K, Tc = 300 K için η = 0,40 olur. Motor 1000 J ısı alırsa en fazla 400 J iş yapar, 600 J ısı dışarı atılır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="akiskanlar-basinc">Akışkanlar, basınç ve kaldırma</h2>
 <p><strong>Hidrostatik basınç:</strong> pölç = ρ·g·h, toplam basınç p = p0 + ρ·g·h ile bulunur. Aynı derinlikte basınç yöne bağlı değildir; taban kuvveti F = p·A ile hesaplanır.</p><p><strong>Arşimed:</strong> Fk = ρakışkan·g·Vyer değiştirilen ile verilir. Yüzen cisimde kaldırma kuvveti cismin ağırlığına eşittir; sıvı yoğunluğu artarsa batma hacmi azalır.</p><p><strong>Bernoulli:</strong> Yatay ve viskozitesiz akışta p + 1/2·ρ·v² = sabittir; hız arttıkça statik basınç azalır.</p><p><strong>Çözümlü örnek:</strong> 0,25 m derinlikte suda pölç = 1000·10·0,25 = 2500 Pa; 0,02 m² tabana etki eden kuvvet 50 N olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="esneklik">Esneklik ve Hooke yasası</h2>
 <p><strong>Hooke yasası:</strong> Elastik sınır içinde F = k·Δx; k yay sabitidir. Yayda depolanan enerji E = 1/2·k·Δx² ile hesaplanır.</p><p><strong>Gerilme ve birim şekil değişimi:</strong> Gerilme σ = F/A, birim uzama ε = ΔL/L ile tanımlanır.</p><p><strong>Young modülü:</strong> Y = σ/ε = (F·L)/(A·ΔL) olur; büyük Y daha az uzama demektir. Elastik sınır aşılınca Hooke yasası geçerli olmaz.</p><p><strong>Çözümlü örnek:</strong> k = 200 N/m yay 0,05 m uzatılırsa F = 10 N ve E = 0,25 J olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="yanilgilar">Yaygın kavram yanılgıları</h2>
 <p><strong>Yanılgı 1:</strong> Sıcaklık ile ısı aynı sanılır. Sıcaklık durum, ısı aktarılan enerjidir; bir cisimde "ısı" depolanmaz.</p><p><strong>Yanılgı 2:</strong> Gaz yasalarında Celsius kullanılır sanılır. P·V = n·R·T ve P/T ilişkilerinde T mutlak sıcaklık olmak zorundadır.</p><p><strong>Yanılgı 3:</strong> Hâl değişiminde verilen ısı sıcaklığı artırır sanılır. Saf maddede platoda sıcaklık sabittir, enerji gizli ısıya gider.</p><p><strong>Yanılgı 4:</strong> Kaldırma kuvveti cismin kendi ağırlığına bağlı sanılır. Arşimed kuvveti yer değiştirilen sıvının ağırlığıdır.</p><p><strong>Yanılgı 5:</strong> İdeal ısı motorunun verimi yüzde yüz olabilir sanılır. Carnot sınırı için Tc = 0 K gerekir ve bu fiziksel olarak ulaşılamaz.</p>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

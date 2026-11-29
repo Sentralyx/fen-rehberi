@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#15803d;--da:#e8f6ec">
+<body class="y-konu y-canli y-yetiskin" style="--d:#15803d;--da:#e8f6ec">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · ÖABT Fen</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,31 +47,47 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="atp-enzimler">ATP ve enzim kinetiği</h2>
 <p><strong>ATP yapısı:</strong> Adenin, riboz ve üç fosfat grubundan oluşan ATP molekülünün uç fosfat bağı hidroliz edildiğinde ADP ve inorganik fosfat oluşur. Bu tepkimenin serbest enerjisi negatiftir ve hücre, fosfat grubunu başka bir moleküle aktararak enerjiyi işe dönüştürür.</p><p><strong>Enerji eşleşmesi:</strong> Endergonik bir tepkime, ATP hidroliziyle birleştirildiğinde toplam serbest enerji negatif hâle gelir. Fosforlanmış ara ürün, enerjinin doğrudan ısıya kaybolmasını engeller.</p><p><strong>Enzimler:</strong> Enzimler aktivasyon enerjisini düşürür; tepkimenin serbest enerjisini, denge sabitini veya denge noktasını değiştirmez. Aktif bölge substrata özgüdür ve indüklenmiş uyum modelinde şeklini bir miktar değiştirir.</p><p><strong>Kinetik ve inhibisyon:</strong> Michaelis-Menten modelinde Vmax en yüksek hızı, Km ise hızın Vmax değerinin yarısına ulaştığı substrat derişimini gösterir. Rekabetçi inhibitör Km değerini artırır, Vmax aynı kalır. Rekabetçi olmayan inhibitör Vmax değerini düşürür. Allosterik enzimler genellikle S biçimli bir doygunluk eğrisi gösterir ve geri besleme inhibisyonuna açıktır.</p><p><strong>Etkileyenler:</strong> Sıcaklık, pH, substrat derişimi, kofaktörler ve kovalent değişimler enzim etkinliğini belirler. Aşırı sıcaklık ve pH, protein yapısını bozarak enzimi denatüre eder.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="fotosentez-isik">Işık tepkimeleri ve fotofosforilasyon</h2>
 <p><strong>Yer ve pigmentler:</strong> Işık tepkimeleri kloroplastın tilakoid zarında gerçekleşir. Klorofil a ve b, karotenoidler gibi yardımcı pigmentler ışığı toplayıp reaksiyon merkezine aktarır.</p><p><strong>Fotosistem II:</strong> P680 reaksiyon merkezi, suyun fotoliziyle elektronları alır. İki su molekülünden dört elektron, dört proton ve bir oksijen molekülü açığa çıkar. Elektronlar plastokinon, sitokrom b6f ve plastosiyanin üzerinden fotosistem I reaksiyon merkezine taşınırken protonlar lümen birikimi oluşturur.</p><p><strong>Fotosistem I:</strong> P700, gelen elektronları ferredoksine aktarır; FNR enzimi iki elektron kullanarak NADP+ molekülünü NADPH molekülüne indirger. Böylece hem indirgeyici güç hem de proton gradyanı oluşur.</p><p><strong>ATP sentezi:</strong> Protonlar lümenden stromaya CF0 ve CF1 birimlerinden geçerken ADP ve inorganik fosfat birleşir. Doğrusal elektron akışında ATP ve NADPH birlikte üretilir; yalnızca fotosistem I çevresinde dönen döngüsel akışta ise O2 ve NADPH oluşmadan sadece ATP sentezlenir.</p>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="fotosentez-karbon">Calvin döngüsü ve karbon yoğunlaştırma yolları</h2>
 <p><strong>Fiksasyon:</strong> Stromada Rubisco enzimi, CO2 molekülünü beş karbonlu RuBP molekülüne bağlar ve iki adet üç karbonlu 3-PGA oluşur. İndirgeme evresinde ATP ve NADPH kullanılarak G3P meydana gelir.</p><p><strong>Stokiyometri:</strong> Üç CO2 için altı G3P oluşur; biri net ürün olarak ayrılır, beşi ATP harcayarak RuBP molekülünü yeniler. Toplam tüketim dokuz ATP ve altı NADPH harcanır.</p><p><strong>C3 ve fotorespirasyon:</strong> Buğday ve pirinç gibi C3 bitkilerinde ilk kararlı ürün 3-PGA şeklindedir. Sıcak ve kuru koşullarda stomalar kapanınca Rubisco, CO2 yerine O2 bağlar; fotorespirasyon başlar ve fotosentez verimi azalır.</p><p><strong>C4 ve CAM:</strong> Mısır ve şeker kamışında PEP karboksilaz, mezofil hücrelerinde CO2 molekülünü okzaloasetata bağlar; malat demet kılıf hücrelerine taşınır ve CO2 serbest bırakılır. Bu, Rubisco çevresinde CO2 derişimini artırarak fotorespirasyonu bastırır. CAM bitkilerinde aynı yoğunlaştırma zamansal olarak ayrılır: stomalar gece açılır, malat vakuolde depolanır, gündüz CO2 salınır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="kemosentez">Kemosentez ve inorganik enerji kaynakları</h2>
-<p><strong>Temel mantık:</strong> Kemosentetik canlılar ışık yerine amonyak, nitrit, hidrojen sülfür, demir(II) iyonu veya hidrojen gibi inorganik maddeleri yükseltgeyerek enerji elde eder. Bu enerjiyle CO2 molekülünü organik maddeye bağlar; klorofil ve suyun fotolizi gerekmez.</p><p><strong>Örnekler:</strong> Nitrosomonas amonyakı nitrite, Nitrobacter nitriti nitrata çevirir. Kükürt bakterileri H2S molekülünü elementel kükürde veya sülfata yükseltger; demir bakterileri Fe2+ iyonunu Fe3+ iyonuna dönüştürür.</p><p><strong>Enerji mekanizması:</strong> İnorganik maddelerden gelen elektronlar bir elektron taşıma zincirine girer, proton gradyanı kurulur ve ATP sentazı ATP üretir. Bazı donorların redoks potansiyeli NADH oluşturmak için yeterli olmadığından ters elektron taşınması gerekebilir.</p><p><strong>Ekolojik rol:</strong> Nitrifikasyon toprakta azotun bitkiler için kullanılabilir biçime geçmesini sağlar. Derin deniz hidrotermal kaynaklarında kemosentetik bakteriler, tüp kurtları ve diğer canlılarla simbiyoz kurarak ışıksız ortamda birincil üretim yapar.</p>
+<p><strong>Temel mantık:</strong> Kemosentetik canlılar ışık yerine amonyak, nitrit, hidrojen sülfür, demir(II) iyonu veya hidrojen gibi inorganik maddeleri yükseltgeyerek enerji elde eder. Bu enerjiyle CO2 molekülünü organik maddeye bağlar; klorofil ve suyun fotolizi gerekmez.</p><p class="kutu kutu-ornek"><strong>Örnekler:</strong> Nitrosomonas amonyakı nitrite, Nitrobacter nitriti nitrata çevirir. Kükürt bakterileri H2S molekülünü elementel kükürde veya sülfata yükseltger; demir bakterileri Fe2+ iyonunu Fe3+ iyonuna dönüştürür.</p><p><strong>Enerji mekanizması:</strong> İnorganik maddelerden gelen elektronlar bir elektron taşıma zincirine girer, proton gradyanı kurulur ve ATP sentazı ATP üretir. Bazı donorların redoks potansiyeli NADH oluşturmak için yeterli olmadığından ters elektron taşınması gerekebilir.</p><p><strong>Ekolojik rol:</strong> Nitrifikasyon toprakta azotun bitkiler için kullanılabilir biçime geçmesini sağlar. Derin deniz hidrotermal kaynaklarında kemosentetik bakteriler, tüp kurtları ve diğer canlılarla simbiyoz kurarak ışıksız ortamda birincil üretim yapar.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="glikoliz">Glikoliz ve substrat düzeyinde fosforilasyon</h2>
 <p><strong>Yer ve genel denge:</strong> Glikoliz sitozolde gerçekleşir ve oksijen gerektirmez. Altı karbonlu glukoz, on enzimli bir yol sonunda iki adet üç karbonlu pirüvata dönüşür.</p><p><strong>Yatırım evresi:</strong> Heksokinaz glukozu fosforlar, fosfoglukoz izomeraz fruktoz-6-fosfat oluşturur. PFK-1, fruktoz-6-fosfattan fruktoz-1,6-bisfosfat oluşumunu katalizler ve yolun hız kısıtlayıcı adımıdır. ATP ve sitrat bu enzimi inhibe eder; AMP ve fruktoz-2,6-bisfosfat etkinleştirir. Aldolaz şekeri iki triyoz fosfata böler.</p><p><strong>Kazanç evresi:</strong> Gliseraldehit-3-fosfat dehidrogenaz her triyozdan bir NADH üretir. Fosfogliserat kinaz ve pirüvat kinaz, fosfat grubunu doğrudan ADP molekülüne aktararak ATP oluşturur; bu substrat düzeyinde fosforilasyondur.</p><p><strong>Net verim:</strong> İki ATP harcanır, dört ATP oluşur; net kazanç iki ATP, iki NADH ve iki pirüvattır. Oksijen yoksa pirüvat fermantasyona yönlendirilir ve NADH yeniden NAD+ hâline getirilir.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="aerobik-solunum">Pirüvat oksidasyonu, Krebs döngüsü ve elektron taşıma</h2>
 <p><strong>Pirüvat oksidasyonu:</strong> Mitokondri matriksinde pirüvat dehidrogenaz kompleksi, her pirüvattan bir CO2 ve bir NADH oluşturarak asetil-KoA üretir. Glukoz başına iki asetil-KoA, iki CO2 ve iki NADH elde edilir.</p><p><strong>Krebs döngüsü:</strong> Asetil-KoA okzaloasetatla birleşir. Her dönüşte iki CO2, üç NADH, bir FADH2 ve bir GTP veya ATP oluşur. Glukoz başına döngü iki kez döner; böylece toplam dört CO2, altı NADH, iki FADH2 ve iki ATP üretilir.</p><p><strong>Elektron taşıma zinciri:</strong> İç mitokondri zarındaki kompleks I NADH molekülünden, kompleks II ise FADH2 molekülünden elektron alır. Ubikinon ve sitokrom c hareketli taşıyıcılardır. Kompleks IV, elektronları oksijene aktarır ve oksijen suya indirgenir; oksijen son elektron alıcısıdır.</p><p><strong>Kemiosmoz:</strong> Kompleks I, III ve IV protonları matriksten zar arası boşluğa pompalar. Protonlar ATP sentazından geri dönerken ATP üretilir. Yaklaşık hesapla bir NADH için 2,5, bir FADH2 için 1,5 ATP üretilir ve glukoz başına toplam verim otuz-otuz iki ATP dolayındadır.</p><p><strong>Önemli ayrım:</strong> CO2, pirüvat oksidasyonu ve Krebs döngüsünde salınır; elektron taşıma zincirinde CO2 üretilmez, su oluşur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="fermantasyon">Fermantasyon ve anaerobik solunum</h2>
 <p><strong>Amaç:</strong> Fermantasyonda oksijen ve elektron taşıma zinciri kullanılmaz. Glikolizde oluşan NADH, pirüvatı veya pirüvat türevini indirgeyerek yeniden NAD+ hâline dönüşür; böylece glikoliz devam edebilir. Ek ATP üretilmez, toplam kazanç glikolizin iki ATP değeriyle sınırlıdır.</p><p><strong>Laktik asit fermantasyonu:</strong> Laktat dehidrogenaz, pirüvatı NADH ile laktata indirger. İskelet kasında yoğun efor sırasında ve Lactobacillus türlerinde görülür. Kas hücresinde laktat kan dolaşımıyla karaciğere taşınabilir.</p><p><strong>Alkollü fermantasyon:</strong> Maya hücresinde pirüvat dekarboksilaz, pirüvatı asetaldehit ve CO2 molekülüne dönüştürür; alkol dehidrogenaz ise asetaldehiti etanole indirger. Ekmek kabarması ve içki üretimi bu yola dayanır.</p><p><strong>Anaerobik solunum ayrımı:</strong> Anaerobik solunumda elektron taşıma zinciri çalışır, ancak son elektron alıcısı oksijen değil nitrat, sülfat veya fumarat gibi bir maddedir. ATP verimi fermantasyondan yüksek, oksijenli solunumdan düşüktür.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="metabolizma-duzenleme">Metabolik düzenleme ve solunum katsayısı</h2>
 <p><strong>Katabolizma ve anabolizma:</strong> Katabolik yollar besin moleküllerini parçalayıp ATP ve indirgeyici güç üretir; anabolik yollar bu ürünleri kullanarak makromolekül sentezler. Glikoliz ve Krebs döngüsü gibi yollar ara ürün sağladığı için amfiboliktir.</p><p><strong>Enerji yükü:</strong> Hücre, ATP, ADP ve AMP oranını izler. Enerji yükü yüksek olduğunda katabolik enzimler baskılanır, düşük olduğunda AMP molekülüne bağımlı protein kinaz ve benzeri düzenleyiciler enerji üreten yolları etkinleştirir.</p><p><strong>Hormon ve enzim düzenlemesi:</strong> İnsülin glikoliz ve glikojen sentezini destekler; glukagon ve adrenalin cAMP ve protein kinaz A yoluyla glikojen parçalanmasını artırır. Geri besleme inhibisyonu, allosterik değişim ve fosforlanma enzim etkinliğini hızlı biçimde ayarlar.</p><p><strong>Solunum katsayısı:</strong> RQ, üretilen CO2 miktarının tüketilen O2 miktarına oranıdır. Glukoz için 1,0; yağlar için yaklaşık 0,7; proteinler için yaklaşık 0,8 dolayındadır. Bu oran, hangi yakıtın oksitlendiğine dair bilgi verir.</p><p><strong>Isı üretimi:</strong> Ayrıştırıcı proteinler proton gradyanını ATP sentezinden bağımsız olarak dağıtır; enerji ATP yerine ısı olarak açığa çıkar. Kahverengi yağ dokusundaki UCP1 bunun örneğidir.</p>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

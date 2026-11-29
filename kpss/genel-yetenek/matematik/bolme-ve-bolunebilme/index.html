@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli y-yetiskin" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · Matematik</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,6 +47,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="bolme">Bölme İşlemi</h2>
 
         <div class="formul">A = B · C + K &nbsp;&nbsp;&nbsp; (A: bölünen, B: bölen, C: bölüm, K: kalan, 0 ≤ K &lt; B)</div>
@@ -54,7 +56,9 @@
           <li>Kalan 0 ise A, B ile <strong>tam bölünür</strong>.</li>
           <li>Örnek: Bir sayı 7'ye bölündüğünde bölüm 12, kalan 5 ise sayı = 7 · 12 + 5 = <strong>89</strong>.</li>
         </ul>
+        </section>
 
+        <section class="bolum">
         <h2 id="kurallar">Bölünebilme Kuralları</h2>
 
         <div class="tablo-kap"><table>
@@ -73,7 +77,9 @@
           36 için 4 ve 9.</p>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="kalan">Kalan Bulma</h2>
 
         <ul>
@@ -84,7 +90,9 @@
             bölümünden kalan olan <strong>2</strong>'dir.</li>
           <li>Bir sayının 4 ile ve 5 ile bölümünden kalanlar aynı (3) ise sayının 20 ile bölümünden kalan da 3'tür.</li>
         </ul>
+        </section>
 
+        <section class="bolum">
         <h2 id="carpanlar">Asal Çarpanlara Ayırma ve Bölen Sayısı</h2>
 
         <p>Her doğal sayı asal sayıların çarpımı biçiminde tek türlü yazılabilir: 72 = 2³ · 3², 60 = 2² · 3 · 5.</p>
@@ -94,6 +102,7 @@
           <li>Tam sayı bölen sayısı, pozitif bölen sayısının <strong>2 katı</strong>dır.</li>
           <li>Bir sayının asal bölenleri, asal çarpanlarıdır: 60'ın asal bölenleri 2, 3 ve 5'tir.</li>
         </ul>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

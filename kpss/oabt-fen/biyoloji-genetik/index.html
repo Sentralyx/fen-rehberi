@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#15803d;--da:#e8f6ec">
+<body class="y-konu y-canli y-yetiskin" style="--d:#15803d;--da:#e8f6ec">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · ÖABT Fen</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,31 +47,47 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="mendel-genetigi">Mendel genetiği ve alel etkileşimleri</h2>
 <p><strong>Temel kavramlar:</strong> Gen, kalıtsal birim; alel, aynı genin farklı biçimleridir. Homozigot birey iki aynı aleli, heterozigot birey iki farklı aleli taşır. Genotip kalıtsal yapı, fenotip gözlenebilir özelliktir.</p><p><strong>Mendel ilkeleri:</strong> Baskınlık ilkesinde heterozigotta baskın alel fenotipi belirler. Ayrılma ilkesinde aleller gamet oluşurken birbirinden ayrılır; her gamete bir alel gider. Bağımsız diziliş ilkesinde farklı kromozom çiftlerindeki aleller birbirinden bağımsız dağılır.</p><p><strong>Oranlar:</strong> Aa × Aa çaprazlamasında genotip oranı 1 AA : 2 Aa : 1 aa, fenotip oranı 3 baskın : 1 çekiniktir. Bağımsız genler için AaBb × AaBb dihibrit oranı 9 : 3 : 3 : 1 olur.</p><p><strong>Test çaprazlaması:</strong> Baskın fenotipli bireyin genotipini belirlemek için homozigot çekinik bireyle çaprazlama yapılır. Yavruların tamamı baskın çıkarsa birey büyük olasılıkla AA, yaklaşık yarısı çekinik çıkarsa Aa şeklindedir.</p><p><strong>Alel etkileşimleri:</strong> Tam baskınlığın yanı sıra eksik baskınlıkta kırmızı ve beyaz çiçekli bitkilerden pembe yavrular, eş baskınlıkta ise AB kan grubunda her iki alel birlikte ifade edilir.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="dna-rna-yapisi">DNA ve RNA yapısı</h2>
 <p><strong>Nükleotit:</strong> Şeker, fosfat ve azotlu bazdan oluşur. DNA molekülünde şeker deoksiriboz, bazlar adenin, guanin, sitozin ve timindir. A ve T arasında iki, G ve C arasında üç hidrojen bağı vardır.</p><p><strong>Çift sarmal:</strong> İki polinükleotit zinciri antiparaleldir; biri 5′ ucundan 3′ ucuna, diğeri 3′ ucundan 5′ ucuna uzanır. Chargaff kuralları gereği adenin miktarı timin miktarına, guanin miktarı sitozin miktarına eşittir.</p><p><strong>Yarı koruyucu çoğalma:</strong> Helikaz zincirleri açar, primaz RNA öncüsü sentezler. DNA polimeraz yalnızca 5′ → 3′ yönünde sentez yapar; öncü iplik kesintisiz, gecikmeli iplik Okazaki parçaları hâlinde uzatılır. Ligaz parçaları birleştirir. Her yeni DNA molekülü bir eski ve bir yeni zincir içerir.</p><p><strong>RNA:</strong> Riboz şeker, timin yerine urasil bulunur ve genellikle tek zincirlidir. mRNA kodonları taşır, tRNA antikodonu ile aminoasidi ribozoma getirir, rRNA ise ribozomun yapısal ve katalitik bileşenidir.</p>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="gen-ifadesi">Gen ifadesi ve düzenlenmesi</h2>
 <p><strong>Merkezi dogma:</strong> DNA transkripsiyonla RNA molekülüne, RNA translasyonla proteine dönüşür. Retrovirüslerde ters transkripsiyon bu akışın istisnasıdır.</p><p><strong>Transkripsiyon:</strong> RNA polimeraz promoter bölgesine bağlanır, şablon DNA zincirini okur ve 5′ → 3′ yönünde RNA sentezler. Ökariyotlarda oluşan pre-mRNA 5′ başlık, poly-A kuyruğu ve splicing ile işlenir; intronlar çıkar, ekzonlar birleşir. Alternatif splicing tek genden farklı proteinler üretilmesini sağlar.</p><p><strong>Translasyon:</strong> Üç nükleotitlik kodonlar okunur. AUG başlangıç kodonudur ve metionini kodlar; UAA, UAG ve UGA dur kodonlarıdır. Ribozomun A, P ve E bölgelerinde tRNA molekülleri sıralanır; peptit bağı oluşur ve zincir uzar.</p><p><strong>Düzenleme:</strong> Prokaryotlarda lac operonu, laktoz türevi allolaktozun baskılayıcıyı operatörden uzaklaştırmasıyla indüklenir. Ökariyotlarda transkripsiyon faktörleri, enhancer dizileri, DNA metilasyonu ve histon değişiklikleri ifade düzeyini ayarlar.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="mutasyonlar">Mutasyonlar ve onarım</h2>
 <p><strong>Gen mutasyonları:</strong> Tek nükleotit değişimi sessiz, yanlış anlamlı veya anlamsız olabilir. Sessiz mutasyonda aynı aminoasit, yanlış anlamlı mutasyonda farklı aminoasit, anlamsız mutasyonda ise erken dur kodonu oluşur.</p><p><strong>Çerçeve kayması:</strong> Üçün katı olmayan ekleme veya çıkarma, okuma çerçevesini kaydırır ve sonraki tüm kodonları değiştirir. Üçün katı değişimler ise yalnızca birkaç aminoasit ekler veya çıkarır.</p><p><strong>Kromozom anomalileri:</strong> Yapısal değişimler silinme, çoğalma, ters dönme ve yer değiştirmeyi içerir. Sayısal değişimlerde trisomi veya monozomi gibi anöploidiler görülür; poliploidi tüm kromozom takımlarının artmasıdır.</p><p><strong>Nedenler ve onarım:</strong> UV ışığı timin çiftleri, iyonlaştırıcı ışın kırılmalar, baz analogları ve alkilleyici maddeler yanlış eşleşme oluşturabilir. DNA polimerazın proofreading etkinliği, uyuşmazlık onarımı, baz eksizyon ve nükleotit eksizyon onarımı hataları azaltır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="insan-genetigi">İnsan genetiği</h2>
 <p><strong>Karyotip:</strong> İnsan somatik hücrelerinde 46 kromozom bulunur: 22 otozom çifti ve bir çift eşey kromozomu. Dişi XX, erkek XY karyotipindedir; gametlerde 23 kromozom vardır. Y kromozomundaki SRY geni erkek gelişimini başlatır, dişi hücrelerde bir X kromozomu Barr cisimciği olarak inaktive edilir.</p><p><strong>X bağlı çekinik kalıtım:</strong> Hemofili, kırmızı-yeşil renk körlüğü ve Duchenne kas distrofisi bu gruptandır. Erkeklerde tek X kromozomu bulunduğu için daha sık görülür. Etkilenmiş baba mutant X kromozomunu bütün kızlarına verir, oğullarına vermez; babadan oğula aktarım olmaz.</p><p><strong>Yaygın hastalıklar:</strong> Orak hücreli anemi, hemoglobin beta zincirinde glutamik asidin valinle yer değiştirmesiyle oluşur. Kistik fibrozis CFTR klorür kanalı genindeki mutasyonlardan kaynaklanır. Down sendromu 21. kromozom trisomisidir; Turner XO, Klinefelter XXY karyotipleridir.</p><p><strong>Kan grupları:</strong> ABO sistemi IA, IB ve i alelleriyle belirlenir; IA ve IB eş baskındır, i çekiniktir. Rh faktörü ayrı bir sistemdir ve D antijeni varlığı pozitifliği belirler.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="kalitim-oruntuleri">Kalıtım desenleri</h2>
 <p><strong>Otozomal kalıtım:</strong> Otozomal baskın özellikler kuşaklar boyunca görülür, her iki cinsiyet etkilenir ve babadan oğula geçiş mümkündür. Otozomal çekinik özelliklerde genellikle kardeşler etkilenir, akraba evliliği riski artırır.</p><p><strong>Eşey kromozomu bağlı kalıtım:</strong> X kromozomuna bağlı baskın hastalıkta etkilenmiş babanın tüm kızları etkilenir, oğulları etkilenmez. X kromozomuna bağlı çekinik hastalıkta erkekler daha sık etkilenir. Y kromozomuna bağlı özellikler yalnızca babadan oğula geçer.</p><p><strong>Mitokondriyal ve çok genli kalıtım:</strong> Mitokondriyal DNA yalnızca anneden gelir; anne tüm çocuklarına, baba hiçbirine aktarmaz. Boy ve cilt rengi gibi nicel özellikler birçok genin ve çevrenin ortak etkisiyle oluşur.</p><p><strong>İfade farklılıkları:</strong> Penetrans, genotipi taşıyan bireylerin ne kadarının fenotipi gösterdiğini; ekspresivite, fenotipin ne derece şiddetli olduğunu anlatır. Pleotropi tek genin birden çok özelliği etkilemesidir.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="genetik-hesaplamalar">Genetik olasılık ve populasyon hesapları</h2>
 <p><strong>Olasılık kuralları:</strong> Bağımsız olayların birlikte gerçekleşme olasılığı çarpım kuralıyla, karşılıklı dışlayan olaylardan birinin olma olasılığı toplam kuralıyla bulunur. Punnett karesi alel kombinasyonlarını görselleştirir.</p><p><strong>Binomial hesap:</strong> Belirli sayıda yavrudan tam olarak kaçının bir fenotipi göstereceği C(n,k)·p^k·(1-p)^(n-k) bağıntısıyla hesaplanır.</p><p><strong>Hardy-Weinberg:</strong> p + q = 1 ve p² + 2pq + q² = 1 bağıntıları geçerlidir. Burada p² homozigot baskın, 2pq heterozigot, q² homozigot çekinik sıklığıdır. Denge için seçilim, mutasyon, göç, genetik sürüklenme yoktur ve rastgele çiftleşme ile büyük populasyon gerekir.</p><p><strong>Ki-kare:</strong> Gözlenen ve beklenen sayılar arasındaki farkın rastgele olup olmadığı ki-kare testiyle değerlendirilir; serbestlik derecesi genellikle kategori sayısı eksi bir olarak alınır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="yanilgilar">Yaygın kavram yanılgıları</h2>
 <p><strong>Yanılgı 1:</strong> Baskın alelin populasyonda daha yaygın olduğu sanılır. Baskınlık yalnızca fenotip ifadesini anlatır; alel sıklığıyla doğrudan ilgili değildir.</p><p><strong>Yanılgı 2:</strong> Heterozigot bireyin baskın fenotipte olması için iki baskın alel gerekir sanılır. Tam baskınlıkta tek baskın alel yeterlidir.</p><p><strong>Yanılgı 3:</strong> Bağımsız diziliş bütün genler için geçerlidir sanılır. Aynı kromozomda yakın yerleşmiş genler bağlıdır ve birlikte kalıtım gösterebilir.</p><p><strong>Yanılgı 4:</strong> DNA çoğalması tam koruyucudur sanılır. Her yeni molekül bir eski ve bir yeni zincir içerir; bu yarı koruyucu modeldir.</p><p><strong>Yanılgı 5:</strong> İntronlar proteinden çıkarılır sanılır. İntronlar pre-mRNA molekülünden splicing sırasında çıkarılır; olgun mRNA yalnızca ekzonları taşır.</p><p><strong>Yanılgı 6:</strong> Mitokondriyal hastalıklar babadan da geçer sanılır. Mitokondri yumurta hücresinden geldiği için kalıtım annedir.</p>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

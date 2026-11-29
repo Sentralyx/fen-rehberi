@@ -107,3 +107,25 @@ body.y-canli .yazi .test { margin-top: 0; background: #fff; border: 1px solid #d
   body.y-canli .ybas h1 { font-size: 1.5rem; }
 }
 @media print { body.y-canli .yazi, body.y-canli .ybas > .kap { background: #fff; color: #000; } }
+
+/* ===== Yetişkin görünümü (KPSS, Lise, YKS): aynı düzen; desen, emoji ve hareket yok; ders rengi sayfadan (--d, --da) ===== */
+body.y-canli.y-yetiskin { --ders: var(--d); --kagit: #eef1f7; --desen: none; }
+body.y-canli.y-yetiskin .ybas > .kap { background: linear-gradient(120deg, #0b2150, #14356f); box-shadow: 0 12px 26px rgba(10, 28, 70, .3); border-left: 8px solid var(--d); }
+body.y-canli.y-yetiskin .ybas > .kap::after { content: none; }
+body.y-canli.y-yetiskin .ybas-alt a { background: #fff; color: #0b2150; }
+body.y-canli.y-yetiskin .ybas .ders-sim { background: var(--d); color: #fff; }
+.y-yetiskin .bolum, .y-yetiskin .bolum:nth-of-type(n) { --b: var(--d); --bz: var(--da); border: 1px solid #dde3ee; box-shadow: 0 4px 14px rgba(20, 30, 70, .08); }
+body.y-canli.y-yetiskin .yazi .bolum > h2 { background: #fff; color: #0b1f4d; border-left: 6px solid var(--d); border-bottom: 1px solid #e5e9f2; }
+body.y-canli.y-yetiskin .yazi .bolum > h2::before { background: var(--da); color: var(--d); }
+.y-yetiskin .bolum .kavram { border-top-width: 3px; }
+.y-yetiskin .yazi p.kutu { min-height: 0; padding: 12px 16px; border: 0; border-left: 4px solid var(--kc); border-radius: 10px; }
+.y-yetiskin .yazi p.kutu::before { content: none; }
+.y-yetiskin .yazi p.kutu-dene { --kc: var(--d); --kz: var(--da); --ky: #0b1f4d; }
+.y-yetiskin .yazi p.kutu-ornek { --kc: #3b6fc9; --kz: #f0f5fd; --ky: #1e3a8a; }
+.y-yetiskin .yazi p.kutu-dikkat { --kc: #c2410c; --kz: #fdf3ec; --ky: #9a3412; }
+.y-yetiskin .yazi details > summary { border-radius: 10px; }
+.y-yetiskin .yazi details > summary::before { content: none; }
+body.y-canli.y-yetiskin .yazi .ozet { border: 1px solid #c9d6ee; border-top: 4px solid var(--d); background: #fff; box-shadow: 0 4px 14px rgba(20, 30, 70, .08); }
+body.y-canli.y-yetiskin .yazi .ozet::before { content: "Kısa Özet"; color: #0b1f4d; }
+.y-yetiskin .ozet li::marker { content: "■  "; color: var(--d); font-size: .7em; }
+@media (max-width: 600px) { body.y-canli.y-yetiskin .yazi .bolum > h2 { border-left-width: 5px; } }

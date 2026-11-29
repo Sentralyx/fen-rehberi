@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#15803d;--da:#e8f6ec">
+<body class="y-konu y-canli y-yetiskin" style="--d:#15803d;--da:#e8f6ec">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · ÖABT Fen</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,31 +47,47 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="cozelti-turleri">Çözelti türleri ve çözünürlük</h2>
 <p><strong>Tanım:</strong> Çözelti, çözücü içinde homojen dağılmış çözünenlerden oluşur. Sulu çözeltilerde su çözücüdür; çözünen katı, sıvı veya gaz olabilir.</p><p><strong>Doygunluk:</strong> Doygun çözeltide çözünme ve çökelme hızları eşittir; görünürde değişim olmasa da süreç dinamiktir. Aşırı doygun çözelti kararsızdır.</p><p><strong>Çözünürlük etkenleri:</strong> Katıların çoğunda sıcaklık artışı çözünürlüğü artırır. Gazlarda basınç artışı çözünürlüğü artırır (Henry yasası), sıcaklık artışı ise genellikle azaltır.</p><p><strong>Elektrolitler:</strong> Güçlü elektrolitler suda tamamen, zayıf elektrolitler kısmen iyonlaşır. İyonlaşma derecesi arttıkça elektrik iletimi güçlenir.</p><p><strong>Çözümlü örnek:</strong> Gazlı içecek açıldığında gaz basıncı düşer; buna bağlı olarak CO2 çözünürlüğü azalır ve kabarcıklar çıkar.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="derisim">Derişim ve seyreltme</h2>
 <p><strong>Molarite:</strong> M = n/V ile tanımlanır; V litre alınır. Sıcaklıkla hacim değişebileceğinden molarite sıcaklığa duyarlıdır.</p><p><strong>Molalite:</strong> m = n/kg çözücü ile hesaplanır; kütleye dayandığı için sıcaklıktan etkilenmez. Kütle yüzdesi ve ppm de kullanılan derişim birimleridir.</p><p><strong>Seyreltme:</strong> Çözünen miktarı korunduğunda M1·V1 = M2·V2 yazılır. Seyreltmede M azalır, V artar, n değişmez.</p><p><strong>Mol kesri ve kısmi basınç:</strong> Xi = ni/Σn ve gaz karışımında Pi = Xi·Ptop ile hesaplanır.</p><p><strong>Çözümlü örnek:</strong> 0,50 mol çözünen 2,0 L çözeltide ise M = 0,25 mol/L olur; 1,0 L hacme seyreltilirse derişim yarıya iner.</p>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="asit-baz">Asit-baz kuramları ve pH</h2>
 <p><strong>Kuramlar:</strong> Arrhenius modelinde asit H+, baz OH- verir. Brønsted-Lowry modelinde asit proton verir, baz proton alır. Lewis modelinde asit elektron çifti alıcı, baz elektron çifti vericidir.</p><p><strong>Konjuge çiftler:</strong> Proton veren ve alan türler konjuge asit-baz çifti oluşturur. H2O ve HCO3- gibi türler, duruma göre proton alabilir veya verebilir; bunlara amfiprottür denir.</p><p><strong>pH:</strong> pH = -log[H+], pOH = -log[OH-] ve 25°C sıcaklıkta pH + pOH = 14 ile Kw = 1,0·10⁻¹⁴ ilişkisi geçerlidir.</p><p><strong>Güçlü ve zayıf:</strong> Güçlü asit ve bazlar suda tamamen iyonlaşır. Zayıf asit için Ka, zayıf baz için Kb yazılır ve konjuge çiftte Ka·Kb = Kw olur.</p><p><strong>Çözümlü örnek:</strong> [H+] = 1,0·10⁻³ M ise pH değeri 3 olur; aynı çözeltide pOH = 11 bulunur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="tampon">Tampon çözeltisi</h2>
 <p><strong>Tanım:</strong> Tampon, zayıf asit ve konjuge bazı veya zayıf baz ve konjuge asitini içerir. Az miktarda asit veya baz eklendiğinde pH değişimini sınırlar.</p><p><strong>Henderson-Hasselbalch:</strong> Zayıf asit tamponu için pH = pKa + log([A-]/[HA]) yazılır. Asit ve baz derişimleri eşit olduğunda log terimi sıfırdır ve pH = pKa olur.</p><p><strong>Kapasite:</strong> Tampon kapasitesi, bileşen derişimleri arttıkça artar; en etkili olduğu nokta [A-] = [HA] durumudur. Seyreltme oranı koruduğu için pH değerini fazla değiştirmez ama kapasiteyi azaltır.</p><p><strong>Çözümlü örnek:</strong> pKa = 4,75 olan bir tampon çözeltide [A-]/[HA] = 1 ise pH = 4,75 olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="kimyasal-denge">Kimyasal denge ve Le Châtelier</h2>
 <p><strong>Dinamik denge:</strong> İleri ve ters tepkime hızları eşitlendiğinde derişimler zamanla değişmez; tepkimeler durmaz. Denge kapalı bir sistemde kurulur.</p><p><strong>Denge ifadesi:</strong> aA + bB ⇌ cC + dD için Kc = [C]^c·[D]^d/([A]^a·[B]^b) yazılır; saf katı ve sıvılar ifadeye girmez. Gazlar için Kp = Kc·(R·T)^Δn ile ilişkilidir.</p><p><strong>Q ile K:</strong> Q < K ise ileri, Q > K ise ters yöne ilerlenir; Q = K ise sistem dengededir.</p><p><strong>Le Châtelier:</strong> Derişim, basınç veya sıcaklık değişimi dengeyi bozarsa sistem bu değişime karşı koyacak yöne kayar. Isı ürünse sıcaklık artışı ters yöne, ısı girenlerse ileri yöne kaydırır. Katalizör denge konumunu ve K değerini değiştirmez; sadece dengeye ulaşmayı hızlandırır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="denge-hesaplamalari">Denge hesaplamaları</h2>
 <p><strong>Denge tablosu:</strong> Başlangıç, değişim ve denge satırları yazılır. Stokiyometrik katsayılar değişim miktarlarını belirler.</p><p><strong>Kc hesabı:</strong> Denge derişimleri denge ifadesine yerleştirilir. Kc büyükse ürünler, küçükse girenlere üstünlük vardır; Kc sadece sıcaklığa bağlıdır.</p><p><strong>Ayrışma yüzdesi:</strong> Başlangıçta ayrışan miktarın başlangıç miktarına oranı yüzde ile ifade edilir.</p><p><strong>Çözümlü örnek:</strong> 2HI ⇌ H2 + I2 için başlangıçta [HI] = 0,40 M ve dengede [H2] = 0,05 M ise [HI] = 0,30 M ve [I2] = 0,05 M olur. Kc = 0,05·0,05/0,30² ≈ 0,028 bulunur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="tepkime-hizi">Tepkime hızı ve kinetik</h2>
 <p><strong>Hız:</strong> Derişim değişiminin zaman oranıdır. aA + bB → ürünler için v = -(1/a)·Δ[A]/Δt ile tanımlanır; birim genellikle M/s olarak yazılır.</p><p><strong>Hız yasası:</strong> v = k·[A]^m·[B]^n ile yazılır. m ve n derecelerdir ve deneyle bulunur; toplam derece m + n olarak bulunur. Derece, özellikle çok adımlı tepkimelerde denge katsayılarına eşit olmak zorunda değildir.</p><p><strong>Arrhenius:</strong> k = A·e^(-Ea/(R·T)) ile sıcaklık etkisi açıklanır. Sıcaklık artışı ve katalizör, hız sabitini artırır; katalizör aktivasyon enerjisini düşürür.</p><p><strong>Birinci derece:</strong> ln[A] = ln[A]0 - k·t ve t1/2 = ln2/k bağıntıları geçerlidir; yarı ömür başlangıç derişimine bağlı değildir.</p><p><strong>Çözümlü örnek:</strong> [A] iki katına çıkınca hız dört katına çıkıyorsa tepkime A derişimine göre ikinci derecedendir.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="yanilgilar">Yaygın kavram yanılgıları</h2>
 <p><strong>Yanılgı 1:</strong> Doygun çözeltide çözünme durur sanılır. Çözünme ve çökelme eşit hızla devam eder; denge dinamiktir.</p><p><strong>Yanılgı 2:</strong> Molarite ile molalite aynı sanılır. Molarite çözelti hacmine, molalite çözücü kütlesine göre tanımlanır.</p><p><strong>Yanılgı 3:</strong> pH, hidroksit derişimiyle hesaplanır sanılır. pH = -log[H+] ile, pOH ise -log[OH-] ile hesaplanır.</p><p><strong>Yanılgı 4:</strong> Tampon çözeltinin pH değeri hiç değişmez sanılır. Tamponun kapasitesi sınırlıdır; kapasite aşılınca pH değişir.</p><p><strong>Yanılgı 5:</strong> Katalizör dengeyi ürünler lehine kaydırır sanılır. Katalizör ileri ve ters hızları aynı oranda artırır; K ve denge bileşimi değişmez.</p><p><strong>Yanılgı 6:</strong> Hız yasası doğrudan toplam tepkime katsayılarından yazılır sanılır. Dereceler deneysel belirlenir; yalnızca tek adımlı tepkimelerde katsayılarla örtüşebilir.</p>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#15803d;--da:#e8f6ec">
+<body class="y-konu y-canli y-yetiskin" style="--d:#15803d;--da:#e8f6ec">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · ÖABT Fen</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,31 +47,47 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="yapi-ve-isomeri">Yapı, geometri ve izomeri</h2>
 <p><strong>Hibritleşme:</strong> sp³ karbon tetrahedral yaklaşık 109,5° açı, sp² karbon trigonal düzlemsel 120° açı, sp karbon ise doğrusal 180° açı verir. NH3 molekülünde azot sp³ hibritlidir ve yalnız çifti piramit geometri oluşturur; BF3 molekülünde bor sp² hibritlidir ve molekül düzlemseldir.</p><p><strong>İzomeri:</strong> Yapısal izomerler bağlanma sırasında farklılaşır. Stereoizomerlerden geometrik izomeri, çift bağ etrafında dönme kısıtlıysa ve her iki karbon farklı gruplar taşıyorsa görülür. Optik izomeri, dört farklı gruba bağlı kiral merkez varlığında enantiomer çifti oluşturur.</p><p><strong>Konformasyon:</strong> Etanda aralıklı ve örtüşen konformasyonlar enerji bakımından farklıdır; sikloheksanda koltuk yapıda eksenel ve ekvatoral konumlar yer değiştirir.</p><p><strong>Doymamışlık derecesi:</strong> DBE = (2C + 2 + N - H - X)/2 ile hesaplanır; oksijen hesaba katılmaz. Her halka ve her pi bağı bir doymamışlık derecesi ekler.</p><p><strong>Çözümlü örnek:</strong> C4H8 için DBE = (2·4 + 2 - 8)/2 = 1 olur; bu formül bir halka veya bir çift bağ içerebilir.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="fonksiyonel-gruplar">Fonksiyonel gruplar ve spektral ayırt etme</h2>
 <p><strong>Temel gruplar:</strong> Alkanlarda yalnız C-C ve C-H tek bağları, alkenlerde C=C, alkinlerde C≡C bulunur. Alkol -OH, eter R-O-R, aldehit R-CHO, keton R¹-CO-R², karboksilik asit R-COOH, ester R-COOR, amin R-NH2 ve amit R-CONH2 ile temsil edilir.</p><div class="tablo-kap"><table><tr><th>Grup</th><th>Yapı</th><th>Ayırt edici işaret</th></tr><tr><td>Alkol</td><td>R-OH</td><td>IR spektrumunda geniş O-H bandı</td></tr><tr><td>Aldehit</td><td>R-CHO</td><td>IR spektrumunda aldehit C-H ve güçlü C=O</td></tr><tr><td>Keton</td><td>R¹-CO-R²</td><td>Güçlü C=O, aldehit C-H yok</td></tr><tr><td>Karboksilik asit</td><td>R-COOH</td><td>Çok geniş O-H ve C=O, asidik proton</td></tr></table></div><p><strong>Adlandırma önceliği:</strong> Karboksilik asit, ester, amit, aldehit, keton, alkol sırasıyla daha yüksek önceliğe sahiptir; ana fonksiyon grubu son ekle gösterilir.</p><p><strong>Spektrum:</strong> O-H genellikle 3200-3600, karboksilik asit O-H 2500-3300, C=O yaklaşık 1700, aldehit C-H 2700-2800, C=C 1640 ve C≡C 2100-2200 cm⁻¹ civarında görülür.</p>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="alken-alkin-tepkimeleri">Alken ve alkin tepkimeleri</h2>
 <p><strong>Elektrofilik katılma:</strong> Alkenlerde pi elektronları elektrofili çeker. HX katılmasında proton, daha kararlı karbokatyonu oluşturacak karbona bağlanır; buna Markovnikov kuralı denir. Karbokatyon kararlılığı 3° > 2° > 1° > metil şeklindedir ve yeniden düzenleme görülebilir.</p><p><strong>Peroksit etkisi:</strong> Yalnız HBr için peroksit varlığında radikal zincir mekanizması işler ve ürün anti-Markovnikov olur. Bu durum karbokatyon ara ürünü içermez.</p><p><strong>Seçici dönüşümler:</strong> H2 ile katalitik hidrojenasyon genellikle sin katılma verir. Halojenler halonyum iyonu üzerinden anti katılma yapar. Hidroborasyon oksidasyonu anti-Markovnikov alkol, oksimercürasyon ise yeniden düzenlemesiz Markovnikov alkol verir.</p><p><strong>Alkinler:</strong> Bir alkin iki eşdeğer HX veya H2 alabilir. Lindlar katalizörü ile kısmi hidrojenasyon cis-alken, sodyum ve sıvı amonyak koşullarında ise trans-alken üretir. Ozonoliz çift bağda parçalanma ile karbonil bileşikleri oluşturur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="aromatik-tepkimeler">Aromatiklik ve aromatik ikame</h2>
 <p><strong>Aromatiklik:</strong> Benzende altı pi elektronu delokalizedir; halka düzlemseldir ve Hückel kuralında 4n + 2 pi elektronu koşulu n = 1 için sağlanır. Rezonans enerjisi, gerçek yapının tek bir Kekulé yapısından daha kararlı olduğunu gösterir.</p><p><strong>Elektrofilik aromatik ikame:</strong> Nitrolama, sülfonlama, halojenleme ve Friedel-Crafts tepkimelerinde önce elektrofil oluşur, ardından sigma kompleksi oluşur ve proton ayrılarak aromatiklik geri kazanılır.</p><p><strong>Yönlendirme:</strong> OH, OR, NH2 ve alkil grupları genellikle orto ve para yönlendirir. Halojenler de orto ve para yönlendirir ancak halkayı genel olarak pasifleştirir. NO2, CN, COOH, SO3H, CHO ve COR grupları meta yönlendirir ve halkayı pasifleştirir.</p><p><strong>Çözümlü örnek:</strong> Fenol, oksijenin yalnız çiftlerini rezonansla halkaya verdiği için aromatik ikameye oldukça açıktır ve ürün çoğunlukla orto veya para konumundadır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="karbonil-tepkimeleri">Karbonil bileşikleri ve mekanizmaları</h2>
 <p><strong>Nükleofilik katılma:</strong> Aldehit ve ketonlarda C=O grubu polarize olduğu için karbon elektrofiliktir. Hidrit veya organometalik nükleofil katılır, asitli hidrolizle alkol oluşur. Aldehitler, daha az sterik engel ve daha az alkil elektron vericiliği nedeniyle ketonlardan genellikle daha reaktiftir.</p><p><strong>Asil ikamesi:</strong> Karboksilik asit türevlerinde nükleofilik katılma yerine tetrahedral ara ürün üzerinden ayrılan grup çıkar. Genel reaktivite asit klorür > anhidrit > ester > amit şeklindedir; amidlerde rezonans ve zayıf ayrılan grup etkisi reaktiviteyi düşürür.</p><p><strong>Aldol:</strong> Baz, alfa hidrojeni koparıp enolat oluşturur; enolat başka bir karbonile saldırır ve beta-hidroksi karbonil elde edilir. Isıtma ile su ayrışır ve alfa,beta-doymamış karbonil oluşur. Bu tepkime yeni C-C bağı kurar.</p><p><strong>Grignard:</strong> Organomagnezyum bileşikleri karbondioksitle tepkimeye girip asitlendirildiğinde karboksilik asit verir; karbon zinciri bir karbon artar.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="mekanizma-kavramlari">İkame, eliminasyon ve mekanizma seçimi</h2>
 <p><strong>SN2:</strong> Tek adımlı, arkadan saldırma ve Walden inversiyonu ile ilerler. Hız = k·[substrat]·[nükleofil] bağıntısı geçerlidir. Birincil karbonlar, güçlü nükleofiller ve polar aprotik çözücüler SN2 lehinedir; üçüncü karbonlarda sterik engel tepkimeyi yavaşlatır.</p><p><strong>SN1:</strong> Önce ayrılan grup kopar ve karbokatyon oluşur; hız yalnızca substrata bağlıdır. Üçüncü, allilik ve benzilik karbokatyonlar daha kararlıdır. Düzlem karbokatyon nedeniyle kısmi rasemleşme ve hidrit veya metil kayması gibi yeniden düzenlemeler görülebilir.</p><p><strong>Eliminasyon:</strong> E2 tek adımda, genellikle anti-periplanar geometriyle ve güçlü bazla ilerler; Zaitsev ürünü çoğunlukla daha ikameli alkendir. E1, SN1 gibi karbokatyon ara ürünü kullanır ve ısı ile desteklenir.</p><p><strong>Ayrılan grup:</strong> İyi ayrılan grup hem SN1 hem SN2 tepkimelerini kolaylaştırır. Iodür, bromür ve tosilat iyi ayrılan gruplardır; florür kötü ayrılan gruptur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="polimerler">Polimerler ve tekrar birimi</h2>
 <p><strong>Katılma polimerleri:</strong> Etilen, propilen, stiren ve vinil klorür gibi vinil monomerlerde çift bağ açılır; küçük bir molekül ayrılmaz. Tekrar birimi monomerle aynı atomları içerir. Örnekler polietilen, polipropilen, polistiren ve PVC şeklindedir.</p><p><strong>Yoğunlaştırma polimerleri:</strong> İki fonksiyonlu monomerler tepkimeye girerken su veya HCl gibi küçük bir molekül ayrılır. Nylon-6,6 adipik asit ve heksametilendiaminden, PET ise tereftalik asit ve etilen glikolden elde edilir.</p><p><strong>Polimerleşme derecesi:</strong> n = Mpolimer / Mtekrar ile yaklaşık olarak hesaplanır. Ortalama molar kütle arttıkça zincir uzunluğu ve genellikle mekanik dayanım artar.</p><p><strong>Yapı özelliği ilişkisi:</strong> Dallanmış LDPE düşük yoğunluklu ve yumuşaktır; doğrusal HDPE daha kristal, daha yoğun ve daha serttir. Termoplastikler ısıda yumuşar, termosetler ise çapraz bağlı yapıları nedeniyle yeniden şekillenmez.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="yanilgilar">Yaygın kavram yanılgıları</h2>
 <p><strong>Yanılgı 1:</strong> Çift bağ etrafında serbest dönme sanılır. Pi bağı dönmeyi kısıtlar; bu nedenle geometrik izomeri ortaya çıkabilir.</p><p><strong>Yanılgı 2:</strong> Her alkenin cis ve trans izomeri vardır sanılır. Çift bağın her iki karbonu iki farklı grup taşımıyorsa geometrik izomeri görülmez; 2-metilpropen buna örnektir.</p><p><strong>Yanılgı 3:</strong> Benzen sabit tek ve çift bağlardan oluşur sanılır. Gerçek yapıda pi elektronları delokalizedir; bağ uzunlukları eşittir.</p><p><strong>Yanılgı 4:</strong> Aldehit ve keton aynı şeydir sanılır. İkisi de C=O içerir; aldehitte karbonil karbonu en az bir hidrojen taşır, ketonda ise iki alkil veya aril grubu bulunur.</p><p><strong>Yanılgı 5:</strong> Orto para yönlendiren her grup halkayı etkinleştirir sanılır. Halojenler orto para yönlendirir ama elektronegatiflikleri nedeniyle halkayı pasifleştirir.</p><p><strong>Yanılgı 6:</strong> Katılma polimerinde tekrar birimi monomerden farklıdır sanılır. Katılmada küçük molekül ayrılmaz; atomlar korunur. Yoğunlaştırmada ise küçük bir yan ürün çıkar.</p>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#15803d;--da:#e8f6ec">
+<body class="y-konu y-canli y-yetiskin" style="--d:#15803d;--da:#e8f6ec">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · ÖABT Fen</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,31 +47,47 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="vektorler">Vektörler ve bileşenler</h2>
 <p><strong>Tanım:</strong> Vektör, hem büyüklüğü hem yönü olan fiziksel niceliktir. Kuvvet, hız, ivme ve yer değiştirme vektördür; kütle, sıcaklık ve enerji skalerdir.</p><p><strong>Bileşenler:</strong> x ekseniyle θ açı yapan F vektörü için Fx = F·cosθ ve Fy = F·sinθ yazılır. Bileşenlerin işareti vektörün bulunduğu bölgeye göre belirlenir; III. bölgede ikisi de negatiftir.</p><p><strong>Çözümlü örnek:</strong> 10 N kuvvet x ekseniyle 30° yapıyorsa Fx = 10·cos30 ≈ 8,66 N, Fy = 10·sin30 = 5 N olur. Büyüklük √(Fx² + Fy²) ile geri bulunur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="kinematik">Kinematik: konum, hız, ivme</h2>
 <p><strong>Tanım:</strong> Konumun zamana göre değişimi yer değiştirme, birim zamandaki değişimi hız, hızın zamana göre değişimi ivmedir. Hız vektör, sürat skalerdir.</p><p><strong>Bağıntılar:</strong> Sabit ivmeli harekette v = v0 + a·t, Δx = v0·t + 1/2·a·t² ve v² = v0² + 2·a·Δx kullanılır. Bu bağıntılardan yalnızca ivme sabit olduğunda yararlanılır.</p><div class="tablo-kap"><table><tr><th>Nicelik</th><th>SI birimi</th><th>Türü</th></tr><tr><td>Yer değiştirme</td><td>m</td><td>Vektör</td></tr><tr><td>Hız</td><td>m/s</td><td>Vektör</td></tr><tr><td>İvme</td><td>m/s²</td><td>Vektör</td></tr></table></div>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="newton-yasalari">Newton yasaları ve sürtünme</h2>
 <p><strong>I. yasa:</strong> Net kuvvet sıfırsa cisim duruyorsa durmaya, hareket ediyorsa sabit hızla gitmeye devam eder. Buna eylemsizlik ilkesi denir.</p><p><strong>II. yasa:</strong> Fnet = m·a. İvme net kuvvetle aynı yöndedir, kütle arttıkça aynı kuvvetin oluşturduğu ivme azalır.</p><p><strong>III. yasa:</strong> Etki ve tepki eşit büyüklükte, zıt yöndedir ve farklı cisimlere etki eder; bu yüzden birbirini dengelemez.</p><p><strong>Sürtünme ve örnek:</strong> Kinetik sürtünme fk = μk·N ile bulunur. 2 kg blok yatayda 10 N ile çekilirse N = m·g = 20 N, fk = 0,2·20 = 4 N, net kuvvet 6 N ve a = 6/2 = 3 m/s² olur (g = 10 m/s²).</p><p><strong>Eğik düzlem:</strong> Sürtünmesiz eğik düzlemde ağırlığın düzleme paralel bileşeni m·g·sinθ olduğundan a = g·sinθ bulunur; açı büyüdükçe ivme artar.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="is-enerji-guc">İş, enerji ve güç</h2>
 <p><strong>İş:</strong> Sabit kuvvetin yaptığı iş W = F·s·cosθ ile hesaplanır. Kuvvet yer değiştirmeye dikse iş sıfırdır.</p><p><strong>Enerji:</strong> Kinetik enerji K = 1/2·m·v², yer çekimi potansiyel enerjisi U = m·g·h ile verilir. Sürtünme yoksa mekanik enerji korunur; sürtünme varsa Wsürtünme = ΔEmekanik olur.</p><p><strong>Güç:</strong> P = W/t ve anlık güç P = F·v·cosθ ile bulunur; SI birimi watttır.</p><p><strong>Çözümlü örnek:</strong> 50 N kuvvet, yolla 60° açı yaparak 4 m yol alırsa W = 50·4·cos60 = 100 J; bu iş 2 s'de yapılırsa P = 50 W olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="momentum-carpisma">Momentum ve çarpışma</h2>
 <p><strong>Tanım:</strong> Momentum p = m·v ile tanımlanır ve vektördür. Dış net kuvvet sıfırsa sistemin toplam momentumu korunur.</p><p><strong>Çarpışma türleri:</strong> Esnek çarpışmada hem momentum hem kinetik enerji korunur. Esnek olmayan çarpışmada yalnız momentum korunur; cisimler yapışırsa ortak hız kullanılır.</p><p><strong>İtme:</strong> J = F·Δt = Δp'dir. Aynı momentum değişimi daha uzun sürede gerçekleşirse ortalama kuvvet azalır; güvenlik kemeri ve hava yastığı bu ilkeye dayanır.</p><p><strong>Çözümlü örnek:</strong> 1 kg cisim 6 m/s ile 2 kg durağan cisme çarpıp yapışırsa v = (1·6)/(1+2) = 2 m/s olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="dairesel-kutle-cekimi">Dairesel hareket ve kütle çekimi</h2>
 <p><strong>Merkezcil ivme:</strong> Sabit hızlı dairesel harekette hızın büyüklüğü sabit kalsa da yönü değişir. Merkezcil ivme a = v²/r = ω²·r ile verilir ve daima merkeze doğrudur.</p><p><strong>Merkezcil kuvvet:</strong> Fc = m·v²·r⁻¹ ifadesi ayrı bir kuvvet değil, mevcut kuvvetlerin merkeze doğru bileşenidir. Kuvvet hıza dik olduğu için iş yapmaz.</p><p><strong>Kütle çekimi:</strong> F = G·m1·m2/r²; yüzeyde g = G·M/R² olur. g, cismin kütlesine bağlı değildir.</p><p><strong>Çözümlü örnek:</strong> r = 2 m, v = 4 m/s ve m = 0,5 kg ise Fc = 0,5·4²/2 = 4 N bulunur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="denge-tork">Denge ve tork</h2>
 <p><strong>Denge koşulları:</strong> Bir cismin öteleme ve dönme hareketi yapmaması için ∑F = 0 ve seçilen bir noktaya göre ∑τ = 0 olmalıdır.</p><p><strong>Tork:</strong> τ = F·r·sinθ ile hesaplanır; burada r, döner noktadan kuvvetin uygulandığı noktaya olan uzaklıktır. Kuvvet döner noktaya dik uygulanırsa τ = F·r olur.</p><p><strong>Ağırlık merkezi:</strong> Ağırlığın etki ettiği kabul edilen noktadır. Desteğin dışına düşerse cisim döner.</p><p><strong>Çözümlü örnek:</strong> 20 N kuvvet 0,4 m kolda dik uygulanırsa τ = 20·0,4 = 8 N·m olur; aynı kuvvet 0,2 m kolda uygulanırsa tork yarıya iner.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="yanilgilar">Yaygın kavram yanılgıları</h2>
 <p><strong>Yanılgı 1:</strong> Merkezcil kuvvet ayrı bir kuvvetmiş gibi düşünülür. Oysa ip gerilmesi, sürtünme veya yer çekimi merkezcil görevi görebilir.</p><p><strong>Yanılgı 2:</strong> Etki-tepki kuvvetleri aynı cisimde toplanır sanılır. Bunlar farklı cisimlere etki eder, bu yüzden net kuvvet sıfır olmaz.</p><p><strong>Yanılgı 3:</strong> Ağırlık ile kütle karıştırılır. Kütle sabit, ağırlık m·g olduğundan yer çekimi ivmesine bağlıdır.</p><p><strong>Yanılgı 4:</strong> Sabit süratle hareket eden cismin ivmesiz olduğu sanılır. Dairesel harekette hızın yönü değiştiği için merkezcil ivme vardır.</p>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

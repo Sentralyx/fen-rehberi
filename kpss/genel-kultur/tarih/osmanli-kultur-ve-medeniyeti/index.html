@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#92400e;--da:#f7eee4">
+<body class="y-konu y-canli y-yetiskin" style="--d:#92400e;--da:#f7eee4">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · Tarih</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,6 +47,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="merkez">Merkez Teşkilatı ve Padişah</h2>
 
         <p>Osmanlı Devleti'nde yönetimin başında <strong>padişah</strong> bulunurdu. Padişah, devletin her konudaki en yüksek
@@ -59,7 +61,9 @@
           ve oğullarının malı kabul edildi. Fatih <strong>Kanunname</strong> ile kardeş katlini yasal hâle getirdi. I. Ahmet döneminde
           <strong>ekberiyet</strong> (hanedanın en yaşlı erkeği tahta geçer) sistemine geçildi ve <strong>sancağa çıkma</strong>
           usulü kaldırılarak şehzadeler sarayda <strong>kafes</strong> usulüyle yetiştirilmeye başlandı.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="divan">Divan-ı Hümayun</h2>
 
         <p><strong>Divan-ı Hümayun</strong>, devletin siyasi, askerî, idari, mali ve hukuki işlerinin görüşüldüğü en yüksek
@@ -79,7 +83,9 @@
         </table></div>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="tasra">Taşra Teşkilatı</h2>
 
         <p>Osmanlı toprakları idari olarak <strong>eyalet</strong> (beylerbeyi), <strong>sancak</strong> (sancakbeyi),
@@ -91,7 +97,9 @@
           <tr><td>Özel yönetimli (salyaneli) eyaletler</td><td>Tımar sistemi uygulanmaz; vergiler iltizamla toplanır, giderler çıktıktan sonra kalan gelir <strong>salyane</strong> olarak merkeze gönderilir (Mısır, Bağdat, Habeş, Cezayir vb.).</td></tr>
           <tr><td>Bağlı beylikler ve devletler</td><td>İç işlerinde serbesttirler; yıllık vergi öderler ve savaşta asker gönderirler (Eflak, Boğdan, Erdel, Kırım Hanlığı).</td></tr>
         </table></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="ordu">Osmanlı Ordusu</h2>
 
         <div class="kavramlar">
@@ -104,7 +112,9 @@
           <div><strong>Devşirme sistemi:</strong> Hristiyan ailelerin çocuklarının belirli kurallarla alınarak Türk-İslam kültürüyle
           yetiştirilmesidir. Bu çocuklar Acemi Ocağı ve Enderun'da eğitilerek asker ve devlet adamı oldular.</div>
         </div>
+        </section>
 
+        <section class="bolum">
         <h2 id="toprak">Toprak Yönetimi ve Tımar Sistemi</h2>
 
         <p>Osmanlıda toprakların büyük bölümü devletin mülkiyetindeki <strong>miri arazi</strong>dir. Miri arazinin vergi gelirleri,
@@ -122,7 +132,9 @@
         </div>
         <p>Topraklar düzenli olarak sayılarak <strong>tahrir defterlerine</strong> kaydedilirdi. Toprağını sebepsiz yere üç yıl boş
           bırakan köylüden <strong>çiftbozan</strong> vergisi alınırdı.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="ekonomi">Ekonomi ve Vergiler</h2>
 
         <div class="tablo-kap"><table>
@@ -138,7 +150,9 @@
           Ticarette Ahilik teşkilatının devamı olan <strong>lonca</strong> teşkilatı üretim ve fiyatları denetlerdi;
           <strong>muhtesip</strong> çarşı ve pazarları kontrol ederdi. Osmanlı ekonomisi <strong>fiyat denetimi (narh)</strong>,
           gelenekçilik ve iaşecilik (iç piyasada malın bol ve ucuz olması) ilkelerine dayanırdı.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="toplum">Toplum Yapısı</h2>
 
         <p>Osmanlı toplumu yönetim açısından iki gruba ayrılırdı:</p>
@@ -148,7 +162,9 @@
         </div>
         <p>Osmanlıda halk dinlerine göre <strong>millet sistemi</strong> içinde örgütlenmişti (Müslüman, Rum, Ermeni, Yahudi). Her
           millet kendi dinî ve kültürel işlerinde serbestti; bu sistem farklı toplulukların uzun süre bir arada yaşamasını sağladı.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="egitim">Eğitim, Hukuk, Bilim ve Sanat</h2>
 
         <div class="kavramlar">
@@ -157,6 +173,7 @@
           <div class="kavram"><b>Bilim</b><span><strong>Ali Kuşçu</strong> (astronomi ve matematik), <strong>Takiyüddin</strong> (III. Murat döneminde İstanbul'da rasathane), <strong>Piri Reis</strong> (Kitab-ı Bahriye ve dünya haritası), <strong>Kâtip Çelebi</strong> (Cihannüma), <strong>Evliya Çelebi</strong> (Seyahatname), <strong>Matrakçı Nasuh</strong> (minyatür ve matematik).</span></div>
           <div class="kavram"><b>Mimari</b><span><strong>Mimar Sinan</strong>: Şehzade Camii "çıraklık", Süleymaniye Camii "kalfalık", Edirne <strong>Selimiye Camii</strong> "ustalık" eseridir.</span></div>
         </div>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#15803d;--da:#e8f6ec">
+<body class="y-konu y-canli y-yetiskin" style="--d:#15803d;--da:#e8f6ec">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · ÖABT Fen</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,31 +47,47 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="dalga-ozellikleri">Dalga temel büyüklükleri</h2>
 <p><strong>Tanım:</strong> Dalga, ortamda veya uzayda ilerleyen bir bozulmadır. Mekanik dalga ortam ister; enerji taşınır, ortam parçacıkları denge konumları etrafında salınır ve toplu olarak ileri gitmez.</p><p><strong>Temel bağıntı:</strong> v = λ·f = λ/T ile hız, dalga boyu, frekans ve periyot ilişkilendirilir. Frekansı kaynak belirler; ortam değişince hız ve dalga boyu değişir.</p><p><strong>Türler:</strong> Enine dalgada salınım yayılma doğrultusuna diktir (ip dalgası, ışık); boyuna dalgada salınım yayılma doğrultusundadır (ses). İpte dalga hızı v = √(T/μ) ile verilir; gerilme arttıkça veya doğrusal kütle yoğunluğu azaldıkça hız artar.</p><p><strong>Süperpozisyon:</strong> Aynı noktadaki dalgaların yer değiştirmeleri cebirsel toplanır; bu, girişimin temelidir.</p><p><strong>Çözümlü örnek:</strong> f = 50 Hz ve λ = 0,20 m ise v = 50·0,20 = 10 m/s olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="ses">Ses dalgası ve Doppler etkisi</h2>
 <p><strong>Yapı:</strong> Ses, gazlarda ve sıvılarda boyuna ilerleyen mekanik bir dalgadır; vakumda yayılmaz. Havadaki hız yaklaşık 340 m/s olup ortamın özelliklerine bağlıdır.</p><p><strong>Algı:</strong> Yükseklik frekansa, şiddet genliğin karesine bağlıdır. Şiddet düzeyi β = 10·log(I/I0) desibel ile ifade edilir; I/I0 = 10⁶ ise β = 60 dB olur.</p><p><strong>Doppler:</strong> Kaynak veya gözlemci hareket ettiğinde gözlenen frekans değişir: fgoz = f·(v + vo)/(v - vs). Gözlemci kaynağa yaklaşırsa pay, kaynak yaklaşırsa payda uygun işaretle yazılır.</p><p><strong>Ayrıntı:</strong> Doppler etkisi kaynağın kendi frekansını ya da sesin ortamdaki hızını değiştirmez; yalnızca gözlemciye ulaşan dalga sıklığını değiştirir.</p>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="isik">Işık ve elektromanyetik dalga</h2>
 <p><strong>Tanım:</strong> Işık, elektrik ve manyetik alanların birlikte salındığı enine elektromanyetik dalgadır. Vakumda hızı c ≈ 3,0·10⁸ m/s, ortamda v = c/n ile verilir.</p><p><strong>Ortam değişimi:</strong> Işık bir ortamdan diğerine geçtiğinde frekansı kaynağa bağlı olduğu için değişmez. Hız değiştiğinden λ = v/f bağıntısından dalga boyu değişir: n büyükse hız ve dalga boyu azalır.</p><p><strong>Spektrum ve polarizasyon:</strong> Görünür ışık yaklaşık 400–700 nm aralığındadır. Enine olduğu için polarize edilebilir; bu özellik boyuna ses dalgasında yoktur.</p><p><strong>Çözümlü örnek:</strong> λ0 = 600 nm olan ışık n = 1,5 ortama girerse λ = 600/1,5 = 400 nm olur; frekans aynı kalır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="yansima-kirilma">Yansıma ve kırılma</h2>
 <p><strong>Yansıma:</strong> Gelen ışın, yansıyan ışın ve normal aynı düzlemdedir; gelme açısı yansıma açısına eşittir. Açılar normalden ölçülür, yüzeyden değil.</p><p><strong>Snell yasası:</strong> n1·sinθ1 = n2·sinθ2 ve n = c/v ile kırılma indisi tanımlanır. Daha yoğun ortama giren ışık normale yaklaşır; daha seyreltik ortama giren normale uzaklaşır.</p><p><strong>Kritik açı:</strong> n1 > n2 için sinθc = n2/n1 ile kritik açı bulunur. θ1 > θc olduğunda kırılan ışın oluşmaz, yalnızca toplam iç yansıma görülür.</p><div class="tablo-kap"><table><tr><th>Durum</th><th>Koşul</th><th>Sonuç</th></tr><tr><td>Yansıma</td><td>Aynı ortam</td><td>θgelen = θyansıyan</td></tr><tr><td>Kırılma</td><td>Farklı ortam</td><td>n1·sinθ1 = n2·sinθ2</td></tr><tr><td>Toplam iç yansıma</td><td>n1 > n2 ve θ1 > θc</td><td>Kırılma yok</td></tr></table></div><p><strong>Çözümlü örnek:</strong> n1 = √2 ortamdan havaya θ1 = 45° ile gelen ışıkta sinθc = 1/√2 olduğundan θc = 45°; bu sınırda kırılan ışın yüzeye paraleldir.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="aynalar">Aynalarda görüntü</h2>
 <p><strong>Türler:</strong> Düzlem ayna cismin arkasında eşit uzaklıkta sanal ve dik görüntü verir. Çukur ayna yakınsar, çıkık ayna ıraksar.</p><p><strong>Ayna denklemi:</strong> 1/f = 1/do + 1/di ve büyütme m = -di/do ile hesaplanır. Paraksiyel yaklaşımda çukur ayna için f = R/2.</p><p><strong>Görüntü özellikleri:</strong> Çukur aynada do > f ise gerçek ve ters görüntü; do < f ise sanal, dik ve büyütülmüş görüntü oluşur. Çıkık ayna her zaman sanal, dik ve küçültülmüş görüntü verir.</p><p><strong>Çözümlü örnek:</strong> f = 20 cm çukur aynada do = 60 cm ise 1/di = 1/20 - 1/60 = 1/30, dolayısıyla di = 30 cm ve m = -0,5 olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="mercekler">İnce mercekler</h2>
 <p><strong>Tanım:</strong> Yakınsak mercekte f > 0, ıraksak mercekte f < 0 kabul edilir. İnce mercek denklemi 1/f = 1/do + 1/di, büyütme m = -di/do ile aynı yapıdadır.</p><p><strong>Kırılma gücü:</strong> P = 1/f bağıntısında f metre alınırsa birim diyoptridir. Kısa odak uzaklığı güçlü mercek demektir.</p><p><strong>Görüntü durumları:</strong> Yakınsak mercekte do > 2f ise görüntü gerçek, ters ve küçüktür; f < do < 2f ise gerçek, ters ve büyüktür; do < f ise sanal, dik ve büyüktür. Iraksak mercek her zaman sanal, dik ve küçük görüntü verir.</p><p><strong>Çözümlü örnek:</strong> f = 10 cm, do = 15 cm ise di = 30 cm ve m = -2 bulunur; görüntü gerçek, ters ve iki kat büyüktür.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="girisim-kirilim">Girişim ve kırınım</h2>
 <p><strong>Girişim:</strong> Yollar farkı Δr = m·λ ise yapıcı, Δr = (m + 1/2)·λ ise yıkıcı girişim olur. Eş fazlı iki kaynağın üst üste binmesi parlak ve koyun saçaklar oluşturur.</p><p><strong>Çift yarık:</strong> Komşu parlak saçak aralığı Δy = λ·L/d ile hesaplanır; L perde uzaklığı, d yarık aralığıdır.</p><p><strong>Tek yarık kırınım:</strong> Koyun saçaklar a·sinθ = m·λ ile bulunur; ilk koyun için a·sinθ = λ. Yarık daraldıkça kırınım açısı büyür.</p><p><strong>Çözümlü örnek:</strong> λ = 500 nm, L = 1,5 m, d = 0,25 mm için Δy = 500·10⁻⁹·1,5/(0,25·10⁻³) = 3,0·10⁻³ m = 3,0 mm olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="yanilgilar">Yaygın kavram yanılgıları</h2>
 <p><strong>Yanılgı 1:</strong> Dalga ile ortam parçacıkları ileri taşınır sanılır. Parçacıklar denge konumu etrafında salınır; enerji ilerler.</p><p><strong>Yanılgı 2:</strong> Işık ortam değiştirince frekansı değişir sanılır. Frekans kaynağa bağlıdır; hız ve dalga boyu değişir.</p><p><strong>Yanılgı 3:</strong> Doppler etkisi sesin havadaki hızını değiştirir sanılır. Hız ortama bağlıdır; gözlenen frekans değişir.</p><p><strong>Yanılgı 4:</strong> Şiddetli ses yüksek ses sanılır. Yükseklik frekansa, şiddet genliğe ve yoğunluğa bağlıdır.</p><p><strong>Yanılgı 5:</strong> Kırınım yalnızca ses dalgalarında görülür sanılır. Tüm dalgalar, engel veya yarık boyutu dalga boyuna yaklaşınca kırınır.</p><p><strong>Yanılgı 6:</strong> Büyütmenin işareti göz ardı edilir. Negatif büyütme ters görüntüyü, pozitif büyütme dik görüntüyü gösterir.</p>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

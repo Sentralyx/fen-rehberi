@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#1d4ed8;--da:#e8effd">
+<body class="y-konu y-canli y-yetiskin" style="--d:#1d4ed8;--da:#e8effd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · Eğitim Bilimleri</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,6 +47,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="temel-kavramlar">Temel Kavramlar: Strateji, Yöntem, Teknik</h2>
 
         <p><strong>Eğitim</strong> bireyde istendik davranış değişikliği oluşturmayı amaçlayan geniş bir süreçtir. <strong>Öğretim</strong> bu değişimi gerçekleştirmek için düzenlenen planlı etkinliklerdir. <strong>Öğrenme</strong> ise öğretim sonunda öğrencide meydana gelen görece kalıcı değişikliktir.</p>
@@ -56,7 +58,9 @@
           <tr><td>Teknik</td><td>Yöntemi somutlaştıran uygulama biçimi</td><td>Beyin fırtınası, münazara, jigsaw, eşleştirme</td></tr>
         </table></div>
         <p>Ardışıklık şöyledir: <strong>strateji</strong> hangi yolu izleyeceğimizi, <strong>yöntem</strong> o yolu nasıl yürüteceğimizi, <strong>teknik</strong> ise somut olarak ne yapacağımızı gösterir.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="ilkeler">Öğretimin Temel İlkeleri</h2>
 
         <ul>
@@ -74,7 +78,9 @@
         <p>Bu ilkelerin ortak amacı, öğrenmeyi anlamlı, etkin ve kalıcı kılmaktır. Hiçbir yöntem tek başına bütün ilkeleri karşılamaz; öğretmen duruma göre birleştirir.</p>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="yontemler">Öğretim Yöntemleri</h2>
 
         <div class="tablo-kap"><table>
@@ -91,7 +97,9 @@
           <tr><td>Keşfederek öğrenme</td><td>Öğrenci verilerden kural ve kavramı kendisi çıkarır.</td><td>Rehberlik ve yeterli zaman gerekir.</td></tr>
         </table></div>
         <p>Bazı yöntemler öğretmen merkezli (anlatım, gösterim), bazıları öğrenci merkezlidir (deney, proje, tartışma, problem çözme). Etkili öğretimde ikisi birlikte kullanılır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="modeller">Öğretim Modelleri</h2>
 
         <div class="tablo-kap"><table>
@@ -106,7 +114,9 @@
         </table></div>
         <p>5E modelinde <strong>keşfetme</strong> öğrencinin kavramı kendi deneyimleriyle karşılamasıdır; <strong>genişletme</strong> ise yeni duruma uygulayıp beceriyi güçlendirmesidir. Değerlendirme hem süreçte hem sonda yapılır.</p>
         <p>Doğrudan öğretim ile keşfederek öğretim karşıt gibi görünse de iyi bir ders ikisini bir arada kullanabilir: öğretmen önce net bir model sunar, ardından öğrenciyi keşfe yönlendirir.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="materyal">Öğretim Materyalleri ve Teknoloji</h2>
 
         <p>Materyal, öğretimi destekleyen araç ve gereçlerdir. Amaç değil, <strong>yardımcıdır</strong>. Doğru seçilmiş bir görsel soyut kavramı somutlaştırır; yanlış seçilmiş bir görsel dikkati dağıtır.</p>
@@ -118,7 +128,9 @@
         </ul>
         <p><strong>Seçim ilkeleri:</strong> Hedefe uygunluk, öğrenci düzeyine uygunluk, bilgi doğruluğu, güncellik, görünürlük ve erişilebilirlik, kullanım kolaylığı ve maliyet.</p>
         <p>Öğretmen materyali dersten önce denemeli, yedek planı bulundurmalı ve teknolojiyi pedagojik bir amaçla kullanmalıdır. <strong>TPACK</strong> modeli, etkili öğretimin teknoloji, içerik ve pedagoji bilgilerinin kesişiminde oluştuğunu gösterir.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="planlama">Hedef Yazma ve Ders Planı</h2>
 
         <p>Öğretim, genelden özele doğru planlanır: <strong>program</strong> bütünü, <strong>ünite planı</strong> belirli bir konu kümesini, <strong>günlük ders planı</strong> ise tek dersi düzenler.</p>
@@ -130,7 +142,9 @@
         </ol>
         <p>"Konuyu anlayacak" gibi ifadeler gözlenemediği için hedef değildir. "Verilen şekildeki açıları üç dakikada doğru adlandıracak" ifadesi ölçülebilir bir hedeftir.</p>
         <p>Ders planında sıralama genellikle şöyledir: dikkat çekme ve ön bilgileri hatırlama, yeni öğrenme etkinlikleri, alıştırma, geri bildirim ve kapanış değerlendirmesi.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="ayirt-edici">Ayırt Edici Noktalar</h2>
 
         <div class="tablo-kap"><table>
@@ -143,6 +157,7 @@
           <tr><td>5E'de keşfetme - genişletme</td><td>İlk deneyim ve fikir oluşturma - yeni bağlamda uygulama</td></tr>
           <tr><td>Mager'de koşul - ölçüt</td><td>Davranışın oluştuğu durum - başarı düzeyi</td></tr>
         </table></div>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

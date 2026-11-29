@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#0f766e;--da:#e3f5f2">
+<body class="y-konu y-canli y-yetiskin" style="--d:#0f766e;--da:#e3f5f2">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · Vatandaşlık</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,6 +47,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="secim">Cumhurbaşkanının Seçimi</h2>
 
         <p>Yürütme yetkisi ve görevi <strong>Cumhurbaşkanı</strong> tarafından Anayasa'ya ve kanunlara uygun olarak kullanılır ve yerine
@@ -56,7 +58,9 @@
           <div class="kavram"><b>Aday gösterme</b><span>Siyasi parti grupları; son milletvekili genel seçimlerinde tek başına veya birlikte geçerli oyların toplam en az <strong>%5</strong>'ini almış partiler; en az <strong>100.000 seçmen</strong>.</span></div>
           <div class="kavram"><b>Seçim usulü</b><span>Geçerli oyların <strong>salt çoğunluğunu</strong> alan aday seçilir. İlk oylamada bu çoğunluk sağlanamazsa en çok oy alan iki aday arasında ikinci oylama yapılır.</span></div>
         </div>
+        </section>
 
+        <section class="bolum">
         <h2 id="yetkiler">Cumhurbaşkanının Görev ve Yetkileri</h2>
 
         <ul>
@@ -73,7 +77,9 @@
         </ul>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="sorumluluk">Cezai Sorumluluk ve Vekâlet</h2>
 
         <div class="kavramlar">
@@ -81,7 +87,9 @@
           <div class="kavram"><b>Vekâlet</b><span>Cumhurbaşkanının hastalık, yurt dışına çıkma gibi geçici sebeplerle görevinden ayrılması hâllerinde <strong>Cumhurbaşkanı yardımcısı</strong> vekâlet eder.</span></div>
           <div class="kavram"><b>Partisiyle ilişki</b><span>2017 değişikliğinden sonra Cumhurbaşkanı seçilen kişinin partisiyle ilişiğinin kesilmesi şartı kaldırılmıştır.</span></div>
         </div>
+        </section>
 
+        <section class="bolum">
         <h2 id="cbk">Cumhurbaşkanlığı Kararnameleri</h2>
 
         <p>Cumhurbaşkanı, <strong>yürütme yetkisine ilişkin konularda</strong> Cumhurbaşkanlığı kararnamesi (CBK) çıkarabilir.</p>
@@ -93,7 +101,9 @@
           <li>CBK ile kanunlarda farklı hükümler bulunması hâlinde <strong>kanun hükümleri uygulanır</strong>.</li>
           <li>TBMM'nin aynı konuda kanun çıkarması hâlinde CBK hükümsüz hâle gelir.</li>
         </ul>
+        </section>
 
+        <section class="bolum">
         <h2 id="bakanlar">Cumhurbaşkanı Yardımcıları ve Bakanlar</h2>
 
         <ul>
@@ -103,7 +113,9 @@
           <li>Cumhurbaşkanı yardımcıları ve bakanlar <strong>Cumhurbaşkanına karşı sorumludur</strong> ve TBMM önünde yemin eder.</li>
           <li>Bakanlıkların kurulması, kaldırılması, görev ve yetkileri ile teşkilat yapısı Cumhurbaşkanlığı kararnamesiyle düzenlenir.</li>
         </ul>
+        </section>
 
+        <section class="bolum">
         <h2 id="ohal">Olağanüstü Hal</h2>
 
         <p>Cumhurbaşkanı; savaş, savaşı gerektirecek bir durumun ortaya çıkması, seferberlik, ayaklanma, şiddet hareketlerinin
@@ -116,13 +128,16 @@
           <li>Olağanüstü hal süresince Cumhurbaşkanı, olağanüstü halin gerekli kıldığı konularda <strong>Cumhurbaşkanlığı kararnamesi</strong>
             çıkarabilir. Bu kararnameler aynı gün TBMM onayına sunulur; TBMM üç ay içinde görüşüp karara bağlamazsa kendiliğinden yürürlükten kalkar.</li>
         </ul>
+        </section>
 
+        <section class="bolum">
         <h2 id="kurullar">Millî Güvenlik Kurulu ve Devlet Denetleme Kurulu</h2>
 
         <div class="kavramlar">
           <div class="kavram"><b>Millî Güvenlik Kurulu (MGK)</b><span>Cumhurbaşkanının başkanlığında; Cumhurbaşkanı yardımcıları, Adalet, Millî Savunma, İçişleri ve Dışişleri bakanları, Genelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri komutanlarından oluşur. Millî güvenlik siyasetine ilişkin <strong>tavsiye</strong> kararları alır.</span></div>
           <div class="kavram"><b>Devlet Denetleme Kurulu (DDK)</b><span>İdarenin hukuka uygunluğunu, düzenli ve verimli çalışmasını sağlamak amacıyla Cumhurbaşkanlığına bağlı olarak kurulmuştur. Üyeleri ve başkanı Cumhurbaşkanınca atanır. <strong>Yargı organları</strong> DDK'nın görev alanı dışındadır.</span></div>
         </div>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

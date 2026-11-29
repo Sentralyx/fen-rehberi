@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli y-yetiskin" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · Matematik</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,6 +47,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="tanim">EBOB ve EKOK Nedir?</h2>
 
         <div class="kavramlar">
@@ -54,7 +56,9 @@
         </div>
         <div class="formul">EBOB(a, b) · EKOK(a, b) = a · b</div>
         <p>Aralarında asal iki sayının EBOB'u <strong>1</strong>, EKOK'u ise <strong>çarpımlarıdır</strong>: EKOK(8, 15) = 120.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="yontem">Asal Çarpan Yöntemi</h2>
 
         <ul>
@@ -65,7 +69,9 @@
         <p>Örnek: a = 2³ · 3 · 5 ve b = 2² · 3² ise EBOB = 2² · 3 = <strong>12</strong>, EKOK = 2³ · 3² · 5 = <strong>360</strong>.</p>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="ebob-problem">EBOB Problemleri</h2>
 
         <p>Bir bütünü <strong>en büyük eş parçalara</strong> ayırma, <strong>en az sayıda</strong> parça elde etme gibi durumlarda EBOB
@@ -78,7 +84,9 @@
             çevre / aralık = 200 / 20 = <strong>10</strong>'dur.</li>
           <li>Açık bir yol boyunca (iki uca da) dikimde ağaç sayısı uzunluk / aralık + 1'dir.</li>
         </ul>
+        </section>
 
+        <section class="bolum">
         <h2 id="ekok-problem">EKOK Problemleri</h2>
 
         <p>Tekrar eden olayların <strong>yeniden aynı anda</strong> gerçekleşmesi, küçük parçalardan <strong>en küçük bütün</strong>
@@ -90,6 +98,7 @@
           <li><strong>Kalanlı problemler:</strong> Yumurtalar 4'erli ve 6'şarlı sayıldığında her seferinde 3 artıyorsa sayı,
             EKOK(4, 6) = 12'nin katlarının 3 fazlasıdır: 15, 27, ...</li>
         </ul>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

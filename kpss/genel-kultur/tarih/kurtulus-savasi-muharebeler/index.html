@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#92400e;--da:#f7eee4">
+<body class="y-konu y-canli y-yetiskin" style="--d:#92400e;--da:#f7eee4">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · Tarih</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,6 +47,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="dogu">Doğu Cephesi ve Gümrü Antlaşması</h2>
 
         <p>Doğu Cephesi'nde Ermenilere karşı <strong>Kazım Karabekir Paşa</strong> komutasında mücadele edildi. Ermeniler yenilince
@@ -55,7 +57,9 @@
           <li>Ermenistan, Sevr Antlaşması'ndan vazgeçti; Doğu Anadolu'daki Ermeni tehlikesi ortadan kalktı.</li>
           <li>Doğu Cephesi'nden çekilen birlikler Batı Cephesi'ne kaydırılabildi.</li>
         </ul>
+        </section>
 
+        <section class="bolum">
         <h2 id="guney">Güney Cephesi</h2>
 
         <p>Güney Cephesi'nde Fransızlara ve onlarla iş birliği yapan Ermenilere karşı mücadele, düzenli ordu yerine
@@ -64,7 +68,9 @@
         <p>Güney Cephesi, Sakarya Zaferi'nden sonra Fransa ile imzalanan <strong>Ankara Antlaşması (20 Ekim 1921)</strong> ile kapandı.</p>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="inonu">Batı Cephesi: I. ve II. İnönü Muharebeleri</h2>
 
         <p>TBMM, Yunan ilerleyişine karşı <strong>düzenli ordu</strong> kurdu. Düzenli orduya katılmak istemeyen Çerkez Ethem'in isyanı
@@ -77,7 +83,9 @@
           <tr><td>Moskova Antlaşması (16 Mart 1921)</td><td>Sovyet Rusya ile imzalandı. Misak-ı Millî'yi tanıyan <strong>ilk büyük devlet</strong> Sovyet Rusya oldu. Batum Gürcistan'a bırakıldı; Kars ve Ardahan Türkiye'de kaldı.</td></tr>
           <tr><td>II. İnönü (23-31 Mart 1921)</td><td>Yunanlılar ikinci kez yenildi. İtalyanlar Anadolu'dan çekilmeye başladı.</td></tr>
         </table></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="sakarya">Kütahya-Eskişehir ve Sakarya Meydan Muharebesi</h2>
 
         <p><strong>Kütahya-Eskişehir Muharebeleri (Temmuz 1921)</strong>'nde Türk ordusu yenildi ve <strong>Sakarya Nehri'nin
@@ -91,7 +99,9 @@
         <div class="kavramlar">
           <div class="kavram"><b>Sakarya'nın sonuçları</b><span>Türk ordusunun <strong>son savunma savaşı</strong>dır; bundan sonra Türk ordusu geri çekilmedi. Mustafa Kemal'e TBMM tarafından <strong>Mareşal</strong> rütbesi ve <strong>Gazi</strong> unvanı verildi. Kars ve Ankara antlaşmaları imzalandı.</span></div>
         </div>
+        </section>
 
+        <section class="bolum">
         <h2 id="antlasmalar">Sakarya Sonrası Antlaşmalar</h2>
 
         <div class="tablo-kap"><table>
@@ -99,7 +109,9 @@
           <tr><td>Kars Antlaşması (13 Ekim 1921)</td><td>Gürcistan, Ermenistan, Azerbaycan (Sovyet Rusya aracılığıyla)</td><td>Moskova Antlaşması'nı onayladı; <strong>doğu sınırımız kesinleşti</strong>.</td></tr>
           <tr><td>Ankara Antlaşması (20 Ekim 1921)</td><td>Fransa</td><td><strong>Güney Cephesi kapandı</strong>; bir İtilaf devleti TBMM'yi resmen tanıdı ve İtilaf bloğunda çatlak oluştu. Hatay dışında bugünkü Suriye sınırı büyük ölçüde belirlendi; <strong>Hatay'a özel bir yönetim</strong> tanındı. Hatay'ın sınır dışında kalması Misak-ı Millî'den verilen bir tavizdir.</td></tr>
         </table></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="taarruz">Büyük Taarruz ve Mudanya Ateşkesi</h2>
 
         <p><strong>Büyük Taarruz</strong>, <strong>26 Ağustos 1922</strong>'de Mustafa Kemal'in <strong>Kocatepe</strong>'den yönettiği
@@ -112,7 +124,9 @@
           <li>İstanbul ve Boğazların yönetimi TBMM'ye bırakıldı; ancak İtilaf kuvvetleri barış imzalanana kadar burada kalacaktı.</li>
           <li><strong>Osmanlı Devleti hukuken de sona ermiş</strong> oldu; Kurtuluş Savaşı'nın askerî safhası tamamlandı.</li>
         </ul>
+        </section>
 
+        <section class="bolum">
         <h2 id="lozan">Lozan Barış Antlaşması (24 Temmuz 1923)</h2>
 
         <p>Lozan Konferansı'na TBMM adına <strong>İsmet Paşa</strong> başkanlığındaki heyet katıldı. İtilaf Devletlerinin TBMM ile
@@ -131,6 +145,7 @@
           <div><strong>Lozan'da çözülemeyen sorunlar:</strong> Musul (Irak sınırı), Boğazlar'ın Türk egemenliğine geçmesi ve nüfus
           mübadelesinin uygulanması ile ilgili bazı konular sonradan çözüldü.</div>
         </div>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

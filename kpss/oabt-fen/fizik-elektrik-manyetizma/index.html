@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#15803d;--da:#e8f6ec">
+<body class="y-konu y-canli y-yetiskin" style="--d:#15803d;--da:#e8f6ec">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · ÖABT Fen</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,31 +47,47 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="elektrik-alani">Elektrik alan ve Coulomb yasası</h2>
 <p><strong>Tanım:</strong> Elektrik alan, bir noktaya konulan pozitif birim test yüküne etki eden kuvvettir: E = F/q0. E vektördür ve SI birimi N/C veya V/m'dir.</p><p><strong>Coulomb yasası:</strong> İki noktasal yük arasındaki kuvvet F = k·|q1·q2|/r² ile bulunur. Kuvvet yükleri birleştiren doğrultudadır; aynı işaretliler iter, zıt işaretliler çeker.</p><p><strong>Süperpozisyon:</strong> Birden çok yükün oluşturduğu alan, tek tek alanların vektörel toplamıdır; skaler toplam yapılmaz.</p><p><strong>Alan çizgileri:</strong> Pozitif yükten çıkar, negatif yükte biter, kesişmez ve yoğunluğu alan büyüklüğünü gösterir.</p><p><strong>Çözümlü örnek:</strong> q = +2 μC'nin 0,30 m uzaklığındaki alanı E = 9·10⁹·2·10⁻⁶/(0,30)² = 2·10⁵ N/C olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="potansiyel">Elektrik potansiyeli ve enerji</h2>
 <p><strong>Tanım:</strong> Bir noktadaki elektrik potansiyeli V = k·q/r ile verilir. Potansiyel skalerdir; toplam potansiyel, katkıların cebirsel toplamıdır.</p><p><strong>Potansiyel enerji:</strong> q0 yükünün V potansiyelindeki enerjisi U = q0·V ile hesaplanır. Pozitif yük yüksek potansiyelde daha yüksek enerjiye, negatif yük ise yüksek potansiyelde daha düşük enerjiye sahiptir.</p><p><strong>Alan-ilişki:</strong> Düzgün bir alanda potansiyel fark ΔV = -E·Δx'dir; elektrik alan azalan potansiyel yönündedir. Eşpotansiyel yüzeyler alana diktir.</p><p><strong>Çözümlü örnek:</strong> +2 μC'nin 0,30 m uzaklığındaki potansiyeli V = 6·10⁴ V'dir. Buraya konulan +1 μC yükün enerjisi U = 10⁻⁶·6·10⁴ = 0,06 J olur.</p>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="siga">Sığa ve kapasitörler</h2>
 <p><strong>Tanım:</strong> Sığa C = Q/V ile tanımlanır ve birimi faraddır. Paralel plakalı kapasitörde C = ε·A/d olduğundan alan artınca, uzaklık azalınca sığa artar.</p><p><strong>Bağlantılar:</strong> Paralel bağlantıda Ctop = C1 + C2; seri bağlantıda 1/Ctop = 1/C1 + 1/C2. Seri bağlantıda yükler eşit, paralel bağlantıda potansiyel farklar eşittir.</p><p><strong>Enerji:</strong> Depolanan enerji U = 1/2·C·V² = Q²/(2C) ile bulunur.</p><p><strong>Dielektrik:</strong> C' = κ·C olur. Pil bağlıyken V sabit, Q artar; pil ayrılmışken Q sabit, V azalır.</p><p><strong>Çözümlü örnek:</strong> 20 μF kapasitör 12 V'a doldurulursa Q = 240 μC ve U = 1,44 mJ olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="direnc-devreler">Direnç ve devreler</h2>
 <p><strong>Tanım:</strong> Direnç R = ρ·L/A ile hesaplanır. Ohm yasası V = I·R, ideal bir direnç için geçerlidir ve V-I grafiğinde eğim (ΔV/ΔI) direnci verir.</p><p><strong>Bağlantılar:</strong> Seride Rtop = R1 + R2 ve akımlar eşittir. Paralelde 1/Rtop = 1/R1 + 1/R2 ve potansiyel farklar eşittir.</p><p><strong>Kirchhoff:</strong> Bir düğümde giren akımların toplamı çıkan akımların toplamına eşittir; kapalı bir döngüde potansiyel farklarının toplamı sıfırdır.</p><p><strong>Güç:</strong> P = I·V = I²·R = V²/R ile hesaplanır.</p><p><strong>Çözümlü örnek:</strong> 6 Ω ile 3 Ω paralel olursa Req = 2 Ω; 4 Ω ile seri olursa toplam 6 Ω olur. 18 V bataryadan geçen akım 3 A'dır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="manyetik-alan">Manyetik alan ve kuvvet</h2>
 <p><strong>Tanım:</strong> Manyetik alan B vektördür; birim tesladır. Akım taşıyan düz telin çevresinde alan sağ el kuralıyla, solenoid içinde alan sargı yönüyle bulunur.</p><p><strong>Yüke etki:</strong> F = q·v·B·sinθ. Kuvvet hem v'ye hem B'ye diktir; pozitif yük için sağ el kuralı, negatif yük için ters yön kullanılır.</p><p><strong>Tel kuvveti:</strong> F = I·L·B·sinθ ile hesaplanır.</p><p><strong>Dairesel hareket:</strong> v ⟂ B ise r = m·v/(q·B) ve T = 2π·m/(q·B) olur. Manyetik kuvvet iş yapmadığı için kinetik enerji değişmez.</p><p><strong>Çözümlü örnek:</strong> m = 9,1·10⁻³¹ kg, q = 1,6·10⁻¹⁹ C elektron 10⁶ m/s ile 0,10 T alana girerse r ≈ 5,7·10⁻⁵ m olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="induksiyon">Elektromanyetik indüksiyon</h2>
 <p><strong>Faraday yasası:</strong> Bir devrede indüklenen emk ε = -N·ΔΦB/Δt ile verilir. Manyetik akı ΦB = B·A·cosθ olduğundan alan, alan büyüklüğü veya açı değişimi emk üretir.</p><p><strong>Lenz yasası:</strong> İndüklenen akımın manyetik alanı, akı değişimine karşı koyar. Eksi işareti bu yönü temsil eder.</p><p><strong>Transformatör:</strong> Vs/Vp = Ns/Np ve ideal durumda Vp·Ip = Vs·Is olur. Bu yüzden gerilim artınca akım azalır; güç korunur.</p><p><strong>Çözümlü örnek:</strong> N = 100 sarımlı bobinde akı 0,02 Wb'den 0,08 Wb'ye 0,1 s'de değişirse |ε| = 100·0,06/0,1 = 60 V olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="alternatif-akim">Alternatif akım</h2>
 <p><strong>Sinüsoidal büyüklükler:</strong> v(t) = Vmax·sinωt ve i(t) = Imax·sin(ωt + φ) ile gösterilir. φ faz farkıdır.</p><p><strong>Etkin değerler:</strong> Vrms = Vmax/√2 ve Irms = Imax/√2'dir. Isı etkisi bakımından eşdeğer doğru akım değerini verirler; voltmetre ve ampermetre bunları okur.</p><p><strong>Faz ve güç:</strong> Saf dirençte akım gerilimle aynı fazdadır. Endüktif devrede akım gerilimden geri kalır, kapasitif devrede gerilimi öncüler. Ortalama güç P = Vrms·Irms·cosφ ile bulunur.</p><p><strong>Çözümlü örnek:</strong> Vmax = 200 V ise Vrms ≈ 141 V'dir. 100 Ω dirençte Irms ≈ 1,41 A ve P ≈ 200 W olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="yanilgilar">Yaygın kavram yanılgıları</h2>
 <p><strong>Yanılgı 1:</strong> Elektrik alan ile potansiyel aynı sanılır. Alan vektör, potansiyel skalerdir; alan azalan potansiyel yönündedir.</p><p><strong>Yanılgı 2:</strong> Manyetik kuvvet parçacığı hızlandırır sanılır. Kuvvet hıza dik olduğundan yönü değiştirir, hızın büyüklüğünü ve kinetik enerjiyi değiştirmez.</p><p><strong>Yanılgı 3:</strong> Kapasitör ve bobin DC devrede daima açık sanılır. Kararlı durumda kapasitör açık, ideal bobin kısa devre gibi davranır.</p><p><strong>Yanılgı 4:</strong> Transformatör DC ile çalışır sanılır. Akı değişimi gerekli olduğundan transformatör yalnızca değişken akımda çalışır.</p><p><strong>Yanılgı 5:</strong> Yükseltici transformatörde güç arttığı sanılır. İdeal durumda güç korunur, gerilim artarken akım azalır.</p>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

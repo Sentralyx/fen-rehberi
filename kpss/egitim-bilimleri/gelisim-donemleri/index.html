@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#1d4ed8;--da:#e8effd">
+<body class="y-konu y-canli y-yetiskin" style="--d:#1d4ed8;--da:#e8effd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · Eğitim Bilimleri</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,6 +47,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="donemler">Gelişim Dönemleri ve Yaş Aralıkları</h2>
 
         <p>Gelişim dönemleri, benzer özelliklerin bir arada görüldüğü yaş aralıklarıdır. Yaş sınırları kaynaklara göre az farklılık gösterebilir; önemli olan sıralılık ve dönemlerin birbirini izlemesidir.</p>
@@ -58,7 +60,9 @@
           <tr><td>Ergenlik</td><td>12-18</td><td>Soyut düşünme, kimlik arayışı, hızlı bedensel değişim</td></tr>
         </table></div>
         <p>Her dönem, önceki dönemin kazanımları üzerine kurulur. Bu nedenle bir dönemdeki gecikme sonraki dönemleri de etkileyebilir.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="bedensel">Bedensel ve Motor Gelişim</h2>
 
         <p>Bedensel gelişimde büyüme hızı iki kez zirve yapar: <strong>bebeklikte</strong> ve <strong>ergenlikte</strong>. Okul çağında büyüme daha yavaş ve düzenlidir.</p>
@@ -71,7 +75,9 @@
         <p>Hareket gelişiminde sıra kabaca şöyledir: başını tutma, oturma, emekleme, ayakta durma ve yürüme. Yaşlar yaklaşıktır; sıralılık kesin, hız kişiye göre değişkendir.</p>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="bilisel">Bilişsel Gelişim</h2>
 
         <p>Bilişsel gelişim, düşünme, dikkat, bellek ve problem çözme becerilerinin değişmesidir. Piaget'nin dönemleri bu alanın en sık kullanılan çerçevesidir.</p>
@@ -83,7 +89,9 @@
           <tr><td>Ergenlik</td><td>Soyut kavramlar, varsayım kurma, olasılık ve sistematik düşünme.</td></tr>
         </table></div>
         <p>Bilişsel yaklaşımda çocuk bilgiyi pasif almaz; dikkatini seçer, anlam kurar ve strateji geliştirir. <strong>Üst biliş</strong>, kişinin kendi düşünme sürecini bilmesi ve yönetmesidir; ergenlikte belirginleşir.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="dil">Dil Gelişimi</h2>
 
         <p>Dil gelişimi, anlama ve anlatma becerilerinin sırayla kazanılmasıdır. Evrelerin yaşları yaklaşıktır.</p>
@@ -99,7 +107,9 @@
         </table></div>
         <p><strong>Ayırt edici nokta:</strong> Guruldama daha erken ve tek hecelidir; babıldama tekrarlanan hecelerle gerçek konuşmaya yaklaşır.</p>
         <p>Kuramlar farklı vurgular yapar: <strong>Chomsky</strong> doğuştan dil edinme aygıtını, <strong>Skinner</strong> pekiştirme ve taklidi, <strong>Vygotsky</strong> sosyal etkileşimi, <strong>Bruner</strong> çevrenin dil desteğini öne çıkarır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="sosyal-duygusal">Sosyal ve Duygusal Gelişim</h2>
 
         <p><strong>Bağlanma:</strong> Bebeğin bakım veren kişiyle kurduğu duygusal bağdır. Bowlby bağlanmanın hayatta kalma işlevini vurgulamış, Ainsworth'un garip durum yöntemiyle farklı örüntüler tanımlanmıştır.</p>
@@ -112,7 +122,9 @@
         <p><strong>Benlik gelişimi:</strong> 18-24 ay civarında aynada kendini tanıma, 2-3 yaş civarında cinsiyet kimliğinin ortaya çıkması önemli dönüm noktalarıdır.</p>
         <p><strong>Oyun:</strong> 3-4 yaşta çocuklar yan yana oynar ancak birbirleriyle fazla etkileşmez; buna <strong>paralel oyun</strong> denir. 4-5 yaş civarında ortak amaçlı <strong>kooperatif oyun</strong> görülür.</p>
         <p>Ergenlikte akran onayı önem kazanır; Erikson'a göre bu dönemin temel çatışması kimlik ile kimlik karmaşasıdır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="ahlak">Ahlak Gelişimi</h2>
 
         <p><strong>Piaget'ye göre</strong> çocuk önce kuralları dışsal ve değişmez görür. Bu <strong>heteronomi</strong> döneminde kurala uymamanın cezayı getirdiği düşünülür, niyetten çok sonuç dikkate alınır. Daha sonra <strong>otonomi</strong> döneminde kuralların uzlaşmayla konulabildiği, niyetin önemli olduğu anlaşılır.</p>
@@ -124,7 +136,9 @@
           <tr><th>Yöntem</th><td>Kuralların ve sonuçların değerlendirilmesi</td><td>Ahlaki ikilem görüşmesi</td></tr>
         </table></div>
         <p>Ahlaki yargı ile ahlaki davranış her zaman birbirine uymaz. Bir çocuk doğru olanı bilebilir ancak baskı, korku veya ödül beklentisiyle farklı davranabilir.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="ayirt-edici">Dönemler Arası Ayırt Edici Noktalar</h2>
 
         <div class="tablo-kap"><table>
@@ -138,6 +152,7 @@
           <tr><td>Güvenli - ambivalent bağlanma</td><td>Dönüşte kolay sakinleşme - yakınlaşma ve direncin birlikte görülmesi</td></tr>
         </table></div>
         <p>Sınavda yaşları ezberlemekten çok, hangi özelliğin hangi döneme ve hangi gelişim alanına ait olduğunu ayırt etmek önemlidir.</p>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

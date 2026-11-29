@@ -74,7 +74,7 @@
 
 // Merkezi arka plan: sayfanın adresinden en özel tanımı seçer. Kaynak: fen-araclar/arkaplan/
 (function () {
-  var TANIM = {"platform": {"g": {"masaustu": "/ortak/img/arkaplan/platform/masaustu.webp?v=15780db7", "mobil": "/ortak/img/arkaplan/platform/mobil.webp?v=ea42328c"}, "karartma": 0, "konum": "12% top"}};
+  var TANIM = {"kpss": {"g": {"masaustu": "/ortak/img/arkaplan/kampus/masaustu.webp?v=8b92cb29", "mobil": "/ortak/img/arkaplan/kampus/mobil.webp?v=ab2c1cbb"}, "karartma": 0.1, "konum": "center top"}, "lise": {"g": {"masaustu": "/ortak/img/arkaplan/kampus/masaustu.webp?v=8b92cb29", "mobil": "/ortak/img/arkaplan/kampus/mobil.webp?v=ab2c1cbb"}, "karartma": 0.1, "konum": "center top"}, "platform": {"g": {"masaustu": "/ortak/img/arkaplan/platform/masaustu.webp?v=15780db7", "mobil": "/ortak/img/arkaplan/platform/mobil.webp?v=ea42328c"}, "karartma": 0, "konum": "12% top"}, "yks": {"g": {"masaustu": "/ortak/img/arkaplan/kampus/masaustu.webp?v=8b92cb29", "mobil": "/ortak/img/arkaplan/kampus/mobil.webp?v=ab2c1cbb"}, "karartma": 0.1, "konum": "center top"}};
   var kok = document.documentElement, govde = document.body;
   // Kendi manzarası olan sayfalar ve elle kapatılanlar dışarıda kalır
   if (govde.classList.contains("y-ortaokul") || govde.getAttribute("data-arkaplan") === "kapali") return;

@@ -256,6 +256,62 @@ body { --d: #0f766e; --da: #e3f5f2; background: #f7f8fa; }
 @media (min-width: 901px) { .y-liste .kliste { grid-template-columns: repeat(4, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .y-liste .kliste a, .ksimge { transition: none; } }
 
+/* Yedi bağlantılı ortak menü: 1280 pikselin altında yalnız «Menü» düğmesi kalır */
+body .yust .o-menu.o-menu-tam { gap: 2px; margin-left: 16px; justify-content: center; flex: 1; margin-right: 12px; }
+body .yust .o-menu.o-menu-tam a { padding: 7px 13px; font-size: .92rem; }
+@media (max-width: 1279px) { body .yust .o-menu.o-menu-tam { display: none; } body .yust .o-menu-tam + .secici { margin-left: auto; } }
+@media (min-width: 1280px) { body .yust .o-menu.o-menu-tam { display: flex; } }
+
+/* ===== Ortak sayfa kalıpları (ortak_sayfa.py): KPSS, Lise, YKS ve yeni alanlar. Yaşa uygun sade görünüm ===== */
+.y-bolum ul { list-style: none; margin: 0; padding: 0; }
+.y-bolum main { padding-top: 14px; padding-bottom: 8px; }
+.os-kapak { padding: 14px 0 0; }
+.os-kapak > .kap { position: relative; width: calc(100% - 20px); padding: 16px 18px 18px; border-radius: 22px; background: linear-gradient(120deg, #0b2150, #14356f); color: #fff; box-shadow: 0 12px 26px rgba(10, 28, 70, .3); }
+.os-geri { display: inline-flex; align-items: center; min-height: 34px; padding: 0 14px; border-radius: 99px; background: rgba(255, 255, 255, .16); color: #fff; font-weight: 800; font-size: .85rem; text-decoration: none; }
+.os-kapak h1 { margin: 10px 0 2px; color: #fff; font-size: 2.1rem; font-weight: 900; line-height: 1.15; }
+.os-kapak p { margin: 0; color: #dbe7ff; font-weight: 700; }
+.y-bolum .os-grup { display: flex; align-items: center; gap: 10px; margin: 18px 4px 10px; font-size: 1.15rem; font-weight: 900; color: #0c1c4b; }
+.os-grup::before { content: ""; width: 7px; height: 20px; border-radius: 6px; background: #14356f; }
+.y-bolum .os-kartlar { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.os-kartlar li { display: flex; min-width: 0; }
+.os-kart { position: relative; flex: 1; min-width: 0; min-height: 142px; overflow: hidden; padding: 14px 14px 48px; border-radius: 18px; color: #fff; text-decoration: none; background: linear-gradient(120deg, color-mix(in srgb, var(--d) 72%, #000), var(--d)); box-shadow: 0 8px 18px rgba(12, 28, 75, .22), inset 0 0 0 2px rgba(255, 255, 255, .18); transition: transform .16s, box-shadow .16s; }
+.os-cizim { position: absolute; right: -14px; bottom: -16px; width: 112px; height: 112px; color: #fff; opacity: .2; pointer-events: none; }
+.os-yazi { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; line-height: 1.25; }
+.os-sim { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; margin-bottom: 4px; border-radius: 12px; background: rgba(255, 255, 255, .18); }
+.os-sim .si { width: 24px; height: 24px; color: #fff; }
+.os-yazi b { font-size: 1.15rem; font-weight: 900; text-shadow: 0 2px 6px rgba(0, 0, 0, .3); }
+.os-yazi small { font-size: .8rem; font-weight: 800; color: #fff; opacity: .92; }
+.os-yazi em { margin-top: 4px; padding: 2px 10px; border-radius: 99px; background: rgba(255, 255, 255, .92); color: #1e293b; font-style: normal; font-weight: 900; font-size: .72rem; }
+.os-kart i { position: absolute; left: 14px; bottom: 10px; display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: #fff; color: var(--d); font-style: normal; font-weight: 900; font-size: 1.15rem; }
+.os-bekliyor { filter: saturate(.55); opacity: .88; padding-bottom: 14px; }
+a.os-kart:focus-visible { outline: 3px solid #f59e0b; outline-offset: 3px; }
+@media (hover: hover) { a.os-kart:hover { transform: translateY(-4px); box-shadow: 0 16px 28px rgba(12, 28, 75, .3), 0 0 0 3px #fff; } }
+a.os-kart:active { transform: scale(.98); }
+.y-bolum .sinav { margin-bottom: 0; }
+.y-bolum .aekler { margin-top: 16px; }
+@media (max-width: 359px) { .y-bolum .os-kartlar { grid-template-columns: 1fr; } }
+@media (min-width: 700px) {
+  .y-bolum .os-kartlar { grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .os-kapak > .kap { padding: 20px 28px 22px; }
+  .os-kart { min-height: 156px; padding: 18px 18px 56px; }
+  .os-cizim { width: 132px; height: 132px; }
+  .os-kart i { left: auto; right: 14px; bottom: 12px; }
+}
+@media (min-width: 1100px) { .y-bolum .os-kartlar { grid-template-columns: repeat(4, 1fr); gap: 16px; } .y-bolum main, .os-kapak > .kap { max-width: 1120px; } }
+
+/* Ders sayfası: lacivert kapak ve sade konu kartları (emoji ve büyüme hareketi yok) */
+.g-yetiskin .ybas > .kap { background: linear-gradient(120deg, #0b2150, #14356f); border-left: 8px solid var(--d); border-radius: 20px; }
+body.y-liste.g-yetiskin .ybas > .kap, .ap-var body.y-liste.g-yetiskin .ybas > .kap { background: linear-gradient(120deg, #0b2150, #14356f); }
+body.y-liste.g-yetiskin .ybas { background: transparent; border-bottom: 0; }
+body.y-liste.g-yetiskin .ybas > .kap { width: calc(100% - 20px); padding-top: 14px; padding-bottom: 16px; }
+body.y-liste.g-yetiskin .ybas h1, body.y-liste.g-yetiskin .ybas p { color: #fff; }
+body.y-liste.g-yetiskin .ybas .geri { color: #fff; display: inline-block; padding: 5px 14px; border-radius: 99px; background: rgba(255, 255, 255, .16); }
+.g-yetiskin.y-liste .kliste li > a, .g-yetiskin.y-liste .kliste li > .yakinda { min-height: 104px; padding: 44px 12px 14px; justify-content: center; background: #fff; border: 1px solid #dde3ee; border-top: 5px solid var(--d); box-shadow: 0 4px 12px rgba(20, 30, 70, .09); }
+.g-yetiskin.y-liste .kliste li > a::before, .g-yetiskin.y-liste .kliste li > .yakinda::before { left: 12px; top: 10px; background: var(--da); color: var(--d); }
+.g-yetiskin.y-liste .kliste li > a:active, .g-yetiskin.y-liste .kliste li > a:focus-visible { background: var(--d); color: #fff; }
+@media (hover: hover) { .g-yetiskin.y-liste .kliste li > a:hover { transform: translateY(-3px); background: var(--d); color: #fff; } .g-yetiskin.y-liste .kliste li > a:hover::before { background: #fff; } }
+@media (prefers-reduced-motion: reduce) { .os-kart { transition: none; } }
+
 /* ===== Merkezi arka plan. Kurallar yalnız görsel başarıyla yüklenince (html.ap-var) işler. ===== */
 .ap-katman { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; height: 100lvh; z-index: -1; overflow: hidden; pointer-events: none; transition: opacity .35s; }
 .ap-resim, .ap-ortu { position: absolute; top: 0; right: 0; bottom: 0; left: 0; }

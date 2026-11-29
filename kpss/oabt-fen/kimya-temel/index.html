@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#15803d;--da:#e8f6ec">
+<body class="y-konu y-canli y-yetiskin" style="--d:#15803d;--da:#e8f6ec">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · ÖABT Fen</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,31 +47,47 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="atom-yapisi">Atom yapısı ve izotoplar</h2>
 <p><strong>Temel parçacıklar:</strong> Proton pozitif, elektron negatif, nötron yüksüzdür. Atom numarası Z proton sayısına eşittir; kütle numarası A = proton + nötron sayısıdır. Nötr atomda elektron sayısı proton sayısına eşittir.</p><p><strong>İzotop:</strong> Aynı atom numarasına ve farklı nötron sayısına sahip atomlardır. Elektron dizilimleri aynı olduğu için kimyasal özellikleri büyük ölçüde benzer; kütle ve çekirdek kararlılığı farklıdır.</p><p><strong>Ortalama atom kütlesi:</strong> Doğal izotop bolluklarıyla ağırlıklandırılmıştır: Aort = Σ(yüzde·kütle)/100.</p><p><strong>İyon:</strong> Elektron kaybeden katyon pozitif, elektron alan anyon negatif yüklenir; çekirdek değişmez.</p><p><strong>Çözümlü örnek:</strong> Kütleleri 20 ve 22 olan izotopların bollukları yüzde 90 ve 10 ise ortalama kütle 20·0,90 + 22·0,10 = 20,2 u olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="elektron-dizilimi">Elektron dizilimi ve kuantum sayıları</h2>
 <p><strong>Kuantum sayıları:</strong> n baş kuantum sayısı enerji düzeyini, l alt kabuğu (s, p, d, f), ml yönelimi, ms spini belirtir. Kapasiteler s = 2, p = 6, d = 10, f = 14 şeklindedir.</p><p><strong>Üç kural:</strong> Aufbau ilkesine göre düşük enerjili orbitaller önce dolar. Pauli dışlama ilkesine göre aynı atomda iki elektronun dört kuantum sayısı aynı olamaz. Hund kuralına göre eş enerjili orbitaller önce tek tek ve paralel spinle dolar.</p><p><strong>Dizilim:</strong> Oksijen 1s² 2s² 2p⁴, sodyum 1s² 2s² 2p⁶ 3s¹ veya kısa gösterimle [Ne] 3s¹ ile yazılır.</p><p><strong>Ayrıntı:</strong> Geçiş metallerinde 4s alt kabuğu 3d alt kabuğundan önce dolar; iyon oluşurken ise 4s elektronları genellikle ilk çıkar.</p><p><strong>Çözümlü örnek:</strong> Demir için [Ar] 4s² 3d⁶ yazılır; Fe²⁺ oluşurken 4s elektronları çıkar ve düzen [Ar] 3d⁶ olur.</p>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="periyodik-sistem">Periyodik sistemin düzeni</h2>
 <p><strong>Yapı:</strong> Elementler atom numarasına göre artan sıralanır. Yatay sıralar periyot, dikey sütunlar grup veya aile adlanır. Periyot numarası, dış kabuğun baş kuantum sayısına karşılık gelir.</p><p><strong>Bloklar:</strong> Son elektron s, p, d veya f alt kabuğuna girdiyse element s, p, d veya f bloğundadır. Gruplar 1-18 arasında numaralanır.</p><div class="tablo-kap"><table><tr><th>Bölge</th><th>Özellik</th><th>Örnek</th></tr><tr><td>s bloğu</td><td>Grup 1 ve 2</td><td>Na, Mg</td></tr><tr><td>p bloğu</td><td>Grup 13-18</td><td>Al, Cl</td></tr><tr><td>d bloğu</td><td>Geçiş metalleri</td><td>Fe, Cu</td></tr></table></div><p><strong>Sınıflar:</strong> Sol ve orta bölgede metaller, sağ üstte ametal ve soygazlar, aradaki basamakta yarı metaller bulunur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="periyodik-egilimler">Periyodik özelliklerin eğilimi</h2>
 <p><strong>Atom yarıçapı:</strong> Aynı periyotta soldan sağa etkin çekirdek yükü arttığı için yarıçap küçülür. Aynı grupta yukarıdan aşağıya yeni kabuk eklendiği için yarıçap büyür.</p><p><strong>İyonlaşma enerjisi ve elektronegatiflik:</strong> Genellikle periyot boyunca artar, grup boyunca azalır. Yarıçap küçüldükçe çekirdek dış elektrona daha güçlü etki eder.</p><p><strong>İyon yarıçapı:</strong> Katyonlar elektron kaybettiği için atomlarından küçük, anyonlar elektron aldığı için atomlarından büyüktür. Aynı elektron diziliminde Z büyükse iyon yarıçapı küçüktür.</p><p><strong>Küçük istisnalar:</strong> Mg'den Al'ye ve P'den S'ye iyonlaşma enerjisinde düşüş görülür; bu, alt kabuk ve eşleşme etkilerindendir. Eğilimler genel kuraldır.</p><p><strong>Çözümlü örnek:</strong> Na ve Cl aynı periyottadır; Cl daha sağda olduğundan yarıçapı daha küçük, elektronegatifliği daha büyüktür.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="kimyasal-baglar">Kimyasal bağlar</h2>
 <p><strong>İyonik bağ:</strong> Elektronegatiflik farkı büyük olduğunda elektron transferiyle katyon ve anyon oluşur. İyonik katılar yüksek erime noktasına sahiptir; ergimiş veya sulu hâlde elektrik iletirler, katı hâlde iletmezler.</p><p><strong>Kovalent bağ:</strong> Elektron çiftinin paylaşılmasıyla oluşur. Elektronegatiflik farkı sıfırsa apolar, farklıysa polar kovalent bağ söz konusudur.</p><p><strong>Koordinat bağ:</strong> Paylaşılan elektron çiftinin iki elektronunu da aynı atom sağlar; NH4⁺ iyonunda azottan hidrojene verilen çift buna örnektir.</p><p><strong>Metalik bağ:</strong> Metal katyonları, serbestçe hareket eden elektron deniziyle çevrilidir. Bu model iletkenliği ve şekillendirilebilirliği açıklar.</p><p><strong>Lewis yaklaşımı:</strong> H dışında birçok atom sekiz elektronla kararlıdır; bağ sayısı ve yalnız çiftler bu ilkeyle kestirilir.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="mol-stokiyometri">Mol ve stokiyometri</h2>
 <p><strong>Mol:</strong> 1 mol, 6,022·10²³ parçacık içerir. Mol kütlesi M (g/mol) ile n = m/M bağıntısı kullanılır.</p><p><strong>Dengeli tepkime:</strong> Katsayılar mol oranlarını verir. 2H2 + O2 → 2H2O tepkimelerinde 2 mol hidrojen, 1 mol oksijenle 2 mol su oluşturur.</p><p><strong>Sınırlayıcı bileşen:</strong> Her girenin mol sayısı katsayısına bölünür; en küçük değer tepkimeyi sınırlar. Artan bileşen ise sınırlayıcı değildir.</p><p><strong>Verim:</strong> Yüzde verim = gerçek verim/teorik verim·100 ile hesaplanır.</p><p><strong>Çözümlü örnek:</strong> 4 mol H2 ve 1 mol O2 varsa O2 sınırlayıcıdır; 1 mol O2, 2 mol H2 tüketir ve 2 mol H2 artar.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="gazlar">Gazlar ve ideal gaz yasası</h2>
 <p><strong>İdeal gaz:</strong> P·V = n·R·T bağıntısında R = 0,082 L·atm/(mol·K) veya 8,314 J/(mol·K) kullanılır. Sıcaklık mutlak olmalıdır.</p><p><strong>Özel durumlar:</strong> Sabit sıcaklıkta P·V sabittir; sabit basınçta V/T sabittir; sabit hacimde P/T sabittir. Standart koşullarda 1 mol ideal gaz yaklaşık 22,4 L yer kaplar.</p><p><strong>Karışımlar:</strong> Dalton yasasına göre Ptop = ΣPi ve Pi = xi·Ptop ile kısmi basınç bulunur; xi mol kesridir.</p><p><strong>Yoğunluk:</strong> d = m/V ve ideal gazla birlikte d = P·M/(R·T) yazılır. Bu bağıntıdan molar kütle çıkarılabilir.</p><p><strong>Çözümlü örnek:</strong> 1 mol gaz 273 K ve 1 atm basınçta 22,4 L yer kaplar; yoğunluğu 1,96 g/L ise M ≈ 1,96·22,4 = 44 g/mol olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="yanilgilar">Yaygın kavram yanılgıları</h2>
 <p><strong>Yanılgı 1:</strong> İzotoplar farklı element sanılır. İzotoplar aynı elementin farklı nötron sayılı atomlarıdır; atom numarası aynıdır.</p><p><strong>Yanılgı 2:</strong> Aufbau dizilimi hiç istisna tanımaz sanılır. Krom ve bakır gibi yarı dolu veya tam dolu d alt kabuğu tercih eden durumlar vardır.</p><p><strong>Yanılgı 3:</strong> Periyodik eğilimler her element için kesin sanılır. Eğilimler geneldir; alt kabuk ve eşleşme etkileri küçük sapmalar yaratır.</p><p><strong>Yanılgı 4:</strong> İyonik bileşikler katı hâlde de iletir sanılır. İyonlar katıda sabittir; ergimiş veya sulu hâlde hareket ederler.</p><p><strong>Yanılgı 5:</strong> Sınırlayıcı bileşen tepkime sonunda artan maddedir sanılır. Sınırlayıcı bileşen tüketilir; artan bileşen aşırı bileşendir.</p><p><strong>Yanılgı 6:</strong> Gaz yasalarında Santigrat kullanılır sanılır. P·V = n·R·T bağıntısında T mutlak sıcaklık olmak zorundadır.</p>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

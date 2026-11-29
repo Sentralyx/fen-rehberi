@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#15803d;--da:#e8f6ec">
+<body class="y-konu y-canli y-yetiskin" style="--d:#15803d;--da:#e8f6ec">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · ÖABT Fen</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,31 +47,47 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="ozel-gorelilik">Özel görelilik</h2>
 <p><strong>İkili varsayım:</strong> Fizik yasaları tüm eylemsiz çerçevelerde aynıdır ve vakumdaki ışık hızı c ≈ 3,0·10⁸ m/s her gözlemci için aynıdır.</p><p><strong>Lorentz çarpanı:</strong> γ = 1/√(1 - v²/c²) ile tanımlanır. v arttıkça γ büyür; günlük hızlarda γ yaklaşık 1 değerindedir.</p><p><strong>Zaman ve uzunluk:</strong> Hareket eden saat, dışarıdan bakıldığında yavaşlar: Δt = γ·Δt0. Hareket doğrultusundaki uzunluk büzülür: L = L0/γ. Dik boyut değişmez.</p><p><strong>Enerji:</strong> Duran enerji E0 = m·c², toplam enerji E = γ·m·c² ve kinetik enerji K = (γ - 1)·m·c² ile verilir.</p><p><strong>Çözümlü örnek:</strong> v = 0,6c için γ = 1/0,8 = 1,25 olur. L0 = 20 m olan çubuğun hareket doğrultusundaki boyu 16 m ölçülür.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="fotoelektrik">Fotoelektrik olay</h2>
 <p><strong>Foton:</strong> Işık, E = h·f enerjili kuantlardan oluşur; h ≈ 6,63·10⁻³⁴ J·s değerindedir. Fotonun momentumu p = h/λ ile verilir.</p><p><strong>Eşik:</strong> Metalden elektron koparmak için gereken minimum enerjiye iş fonksiyonu φ denir. f0 = φ/h eşik frekansıdır; f < f0 ise şiddet artırılsa da elektron çıkmaz.</p><p><strong>Enerji dengesi:</strong> Einstein bağıntısı Kmaks = h·f - φ ile yazılır. Durdurma potansiyeli için e·Vs = Kmaks, e ≈ 1,6·10⁻¹⁹ C değerindedir.</p><p><strong>Şiddet ile frekans:</strong> Eşik üstünde şiddet, kopan elektron sayısını yani akımı artırır; maksimum kinetik enerjiyi frekans belirler.</p>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="atom-modelleri">Atom modelleri</h2>
 <p><strong>Modellerin sırası:</strong> Thomson modeli atomu pozitif bir küre içine gömülmüş elektronlar olarak tarif eder. Rutherford, pozitif yükün küçük bir çekirdekte toplandığını ve atomun büyük kısmının boşluk olduğunu gösterdi.</p><p><strong>Bohr modeli:</strong> Elektronlar belirli yörüngelerde ışıma yapmadan bulunur; açısal momentum kuantalanır. Üst düzeyden alt düzeye geçişte foton salınır: h·f = Eüst - Ealt.</p><p><strong>Hidrojen:</strong> Enerji düzeyleri En = -13,6/n² eV ile verilir. n arttıkça enerji sıfıra yaklaşır, aralıklar küçülür.</p><p><strong>Çözümlü örnek:</strong> n = 2 düzeyden n = 1 düzeyine geçişte salınan fotonun enerjisi 13,6·(1 - 1/4) = 10,2 eV olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="kuantum">Kuantum ilkeleri</h2>
 <p><strong>Kuantalanma:</strong> Mikroskopik sistemlerde enerji, açısal momentum gibi büyüklükler sürekli değil belirli değerler alır. Planck ve Einstein bunu foton enerjisiyle ortaya koydu.</p><p><strong>Belirsizlik:</strong> Konum ve momentum aynı anda sınırsız hassasiyetle bilinemez: Δx·Δp ≥ ħ/2, burada ħ = h/2π ile verilir. Bu bir ölçüm hatası değil, doğal bir sınırdır.</p><p><strong>Dalga fonksiyonu:</strong> ψ dalga fonksiyonunun karesi |ψ|², parçacığın bulunma olasılık yoğunluğunu verir. Ölçümden önce kesin yol yoktur.</p><p><strong>Tünelleme:</strong> Parçacık, klasik olarak geçemeyeceği bir bariyerden olasılıksal olarak geçebilir; bu etki elektron mikroskobu ve yarı iletkenlerde görülür.</p><p><strong>Çözümlü örnek:</strong> Δx = 1,0·10⁻¹⁰ m ise Δp ≥ 1,055·10⁻³⁴/(2·10⁻¹⁰) ≈ 5,3·10⁻²⁵ kg·m/s olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="dalga-parcacik">Dalga-parçacık ikiliği</h2>
-<p><strong>de Broglie:</strong> Hareket eden her parçacığa bir dalga boyu atfedilir: λ = h/p. Parçacık momentumu arttıkça dalga boyu kısalır.</p><p><strong>Deneysel kanıt:</strong> Elektronların kristal yüzeylerde kırınması (Davisson-Germer deneyi) maddenin dalga özelliğini gösterdi. Kırınım koşulları X ışınlarındaki gibi kullanılır.</p><p><strong>Tamamlayıcılık:</strong> Dalga ve parçacık özellikleri aynı deneyde birlikte gözlenemez; düzenek hangi yönün görüleceğini belirler.</p><p><strong>Makroskopik sınır:</strong> Büyük kütleli cisimlerde p çok büyük olduğundan λ son derece küçüktür; bu yüzden günlük nesnelerde dalga etkileri fark edilmez.</p><p><strong>Çözümlü örnek:</strong> m = 9,1·10⁻³¹ kg elektron 10⁶ m/s ile giderse p ≈ 9,1·10⁻²⁵ kg·m/s ve λ ≈ 7,3·10⁻¹⁰ m olur.</p>
+<p><strong>de Broglie:</strong> Hareket eden her parçacığa bir dalga boyu atfedilir: λ = h/p. Parçacık momentumu arttıkça dalga boyu kısalır.</p><p><strong>Deneysel kanıt:</strong> Elektronların kristal yüzeylerde kırınması (Davisson-Germer deneyi) maddenin dalga özelliğini gösterdi. Kırınım koşulları X ışınlarındaki gibi kullanılır.</p><p class="kutu kutu-dene"><strong>Tamamlayıcılık:</strong> Dalga ve parçacık özellikleri aynı deneyde birlikte gözlenemez; düzenek hangi yönün görüleceğini belirler.</p><p><strong>Makroskopik sınır:</strong> Büyük kütleli cisimlerde p çok büyük olduğundan λ son derece küçüktür; bu yüzden günlük nesnelerde dalga etkileri fark edilmez.</p><p><strong>Çözümlü örnek:</strong> m = 9,1·10⁻³¹ kg elektron 10⁶ m/s ile giderse p ≈ 9,1·10⁻²⁵ kg·m/s ve λ ≈ 7,3·10⁻¹⁰ m olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="radyoaktivite">Radyoaktif bozunma</h2>
 <p><strong>Bozunma türleri:</strong> Alfa bozunmasında kütle numarası 4, atom numarası 2 azalır. Beta eksi bozunmasında A sabit kalır, Z bir artar. Gamma bozunmasında A ve Z değişmez, yalnızca enerji salınır.</p><p><strong>Yarı ömür:</strong> N = N0·(1/2)^(t/T1/2) ile kalan çekirdek sayısı bulunur. Bozunma sabiti λ = ln2/T1/2 ve aktivite Aakt = λ·N ile hesaplanır.</p><p><strong>İstatistiksellik:</strong> Tek bir çekirdeğin ne zaman bozunacağı bilinemez; çok sayıda çekirdek için üstel yasa geçerlidir.</p><p><strong>Çözümlü örnek:</strong> T1/2 = 6 saat ve N0 = 800 ise 18 saat sonra 3 yarı ömür geçer, N = 800/8 = 100 çekirdek kalır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="cekirdek-tepkimeleri">Çekirdek tepkimeleri ve enerji</h2>
 <p><strong>Kütle kusuru:</strong> Çekirdeğin kütlesi, ayrı proton ve nötronların kütlelerinin toplamından küçüktür. Fark Δm bağlanma enerjisine dönüşür: E = Δm·c².</p><p><strong>Bağlanma enerjisi:</strong> Nükleon başına bağlanma enerjisi demir ve nikel civarında en büyüktür. Tepkimeler, ürünlerin bu tepeye yaklaşmasıyla enerji verir.</p><p><strong>Füzyon ve fisyon:</strong> Hafif çekirdeklerin birleşmesi füzyon, ağır çekirdeklerin parçalanması fisyondur. İkisi de A ve Z korunumu ile yazılır.</p><p><strong>Birim:</strong> 1 u c² ≈ 931,5 MeV. Δm = 0,005 u ise E ≈ 4,66 MeV olur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="yanilgilar">Yaygın kavram yanılgıları</h2>
 <p><strong>Yanılgı 1:</strong> Görelilikte her şey göreli sanılır. Işık hızı ve fizik yasaları eylemsiz çerçevelerde değişmez; kendi çerçevenizde saatiniz normal çalışır.</p><p><strong>Yanılgı 2:</strong> Fotoelektrikte şiddet elektronların enerjisini artırır sanılır. Şiddet sayıyı, frekans enerjiyi belirler.</p><p><strong>Yanılgı 3:</strong> Bohr yörüngeleri modern anlamda kesin klasik yollar sanılır. Bunlar eski kuantum modelinin izin verdiği durumlardır; modern modelde olasılık bulutları vardır.</p><p><strong>Yanılgı 4:</strong> Belirsizlik ilkesi ölçüm cihazının yetersizliği sanılır. O, sistemin doğasına ait bir sınırdır.</p><p><strong>Yanılgı 5:</strong> Yarı ömür boyunca hiç bozunma olmadığı, sonra aniden hepsinin bozunduğu sanılır. Bozunma sürekli ve istatistikseldir.</p><p><strong>Yanılgı 6:</strong> Kütle kusuru enerjinin yok olması sanılır. Kütle, bağlanma enerjisine dönüşmüştür; toplam enerji korunur.</p>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

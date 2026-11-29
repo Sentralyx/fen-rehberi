@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli y-yetiskin" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · Matematik</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,6 +47,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="koordinat">Koordinat Düzlemi</h2>
 
         <p>Koordinat düzlemi, birbirini dik kesen x ve y eksenleriyle dört bölgeye ayrılır:</p>
@@ -57,7 +59,9 @@
           <tr><td>IV. bölge</td><td>+</td><td>−</td></tr>
         </table></div>
         <p>(−3, 5) noktası II. bölgededir. Eksenler üzerindeki noktalar hiçbir bölgeye ait değildir.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="uzaklik">İki Nokta Arası Uzaklık ve Orta Nokta</h2>
 
         <div class="formul">|AB| = √((x₂ − x₁)² + (y₂ − y₁)²) &nbsp;&nbsp;&nbsp; Orta nokta = ((x₁ + x₂)/2, (y₁ + y₂)/2)</div>
@@ -67,7 +71,9 @@
         </ul>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="dogru">Eğim ve Doğru Denklemi</h2>
 
         <div class="formul">Eğim m = (y₂ − y₁) / (x₂ − x₁) &nbsp;&nbsp;&nbsp; Doğru denklemi: y = mx + n</div>
@@ -77,7 +83,9 @@
           <li>Doğrunun x eksenini kestiği nokta için y = 0 yazılır: y = 2x − 4 → x = 2 → <strong>(2, 0)</strong>.</li>
           <li><strong>Paralel doğruların</strong> eğimleri eşittir; <strong>dik doğruların</strong> eğimleri çarpımı −1'dir. Eğimi 2 olan doğruya dik doğrunun eğimi <strong>−1/2</strong>'dir.</li>
         </ul>
+        </section>
 
+        <section class="bolum">
         <h2 id="prizma">Küp ve Prizmalar</h2>
 
         <div class="tablo-kap"><table>
@@ -91,7 +99,9 @@
           <li>Kenarı 3 cm olan küpün hacmi <strong>27 cm³</strong>; kenarı 4 cm olan küpün yüzey alanı 6 · 16 = <strong>96 cm²</strong>.</li>
           <li>Boyutları 2, 3 ve 5 cm olan dikdörtgenler prizmasının hacmi <strong>30 cm³</strong>.</li>
         </ul>
+        </section>
 
+        <section class="bolum">
         <h2 id="silindir">Silindir, Koni ve Küre</h2>
 
         <div class="tablo-kap"><table>
@@ -105,6 +115,7 @@
           <li>Yarıçapı 3, yüksekliği 4 olan koninin hacmi π · 9 · 4 / 3 = <strong>12π</strong>.</li>
           <li>Yarıçapı 3 olan kürenin hacmi 4π · 27 / 3 = <strong>36π</strong>; yarıçapı 2 olan kürenin yüzey alanı 4π · 4 = <strong>16π</strong>.</li>
         </ul>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

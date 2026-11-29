@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#be123c;--da:#fdeaee">
+<body class="y-konu y-canli y-yetiskin" style="--d:#be123c;--da:#fdeaee">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · Türkçe</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,6 +47,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="isim">İsim (Ad)</h2>
 
         <p>Varlıkları, kavramları karşılayan sözcüklerdir.</p>
@@ -54,7 +56,9 @@
           <div class="kavram"><b>Sayılarına göre</b><span><strong>Tekil</strong> (kitap), <strong>çoğul</strong> (kitaplar), <strong>topluluk</strong> ismi (ordu, sürü, millet, orman).</span></div>
           <div class="kavram"><b>Varlıklarına göre</b><span><strong>Somut</strong> (masa, ses) ve <strong>soyut</strong> (sevgi, düşünce) isimler.</span></div>
         </div>
+        </section>
 
+        <section class="bolum">
         <h2 id="sifat">Sıfat (Ön Ad)</h2>
 
         <p>İsimlerin önüne gelerek onları niteleyen veya belirten sözcüklerdir. Sıfat, tek başına kullanıldığında ismin yerini
@@ -69,7 +73,9 @@
         </table></div>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="zamir">Zamir (Adıl)</h2>
 
         <p>İsimlerin yerini tutan sözcüklerdir. Sıfatlar ismin önünde onu niteler; zamirler ise ismin yerine geçer.</p>
@@ -86,7 +92,9 @@
           <strong>sıfatıdır</strong>; "<strong>Bunu</strong> oku." cümlesinde ise ismin yerini tuttuğu için işaret
           <strong>zamiridir</strong>.</div>
         </div>
+        </section>
 
+        <section class="bolum">
         <h2 id="zarf">Zarf (Belirteç)</h2>
 
         <p>Fiilleri, fiilimsileri, sıfatları ve başka zarfları durum, zaman, yer-yön, miktar ve soru bakımından niteleyen sözcüklerdir.</p>
@@ -99,7 +107,9 @@
           <tr><td>Soru</td><td>—</td><td><strong>Nasıl</strong> geldin? <strong>Niçin</strong> ağlıyorsun?</td></tr>
         </table></div>
         <p>"Güzel" sözcüğü "güzel ev" ifadesinde sıfat, "güzel konuştu" ifadesinde ise fiili nitelediği için zarftır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="edat-baglac">Edat, Bağlaç ve Ünlem</h2>
 
         <div class="kavramlar">
@@ -108,7 +118,9 @@
           <div class="kavram"><b>"ile" sözcüğü</b><span>"ve" anlamında kullanılırsa <strong>bağlaç</strong> ("Ali ile Ayşe geldi."), "birlikte, aracılığıyla" anlamında kullanılırsa <strong>edat</strong>tır ("Kalem ile yazdı.").</span></div>
           <div class="kavram"><b>Ünlem</b><span>Sevinç, korku, şaşkınlık gibi duyguları veya seslenmeyi bildiren sözcüklerdir: <strong>ah, of, eyvah, hey, aferin</strong>.</span></div>
         </div>
+        </section>
 
+        <section class="bolum">
         <h2 id="fiil">Fiil (Eylem) ve Ek Fiil</h2>
 
         <p>İş, oluş, hareket bildiren sözcüklerdir. Fiiller kip ve kişi ekleri alarak çekimlenir: gel-<strong>di</strong>-<strong>m</strong>.</p>
@@ -116,7 +128,9 @@
           <div class="kavram"><b>Anlamına göre fiiller</b><span><strong>İş fiili</strong> nesne alabilir (okumak, kırmak); <strong>durum fiili</strong> nesne almaz (uyumak, gülmek); <strong>oluş fiili</strong> zamanla kendiliğinden gerçekleşir (büyümek, sararmak, yaşlanmak).</span></div>
           <div class="kavram"><b>Ek fiil</b><span>İsim soylu sözcükleri yüklem yapan ve basit zamanlı fiilleri birleşik zamanlı yapan ektir: "Öğretmen<strong>di</strong>." "Gelecek<strong>miş</strong>." Ek fiilin hikâye (-di), rivayet (-miş), şart (-sa) ve geniş zaman (-dır) çekimleri vardır.</span></div>
         </div>
+        </section>
 
+        <section class="bolum">
         <h2 id="fiilimsi">Fiilimsiler (Eylemsiler)</h2>
 
         <p>Fiil kök veya gövdelerine getirilen eklerle oluşan; fiil anlamını korumakla birlikte cümlede isim, sıfat veya zarf görevinde
@@ -127,6 +141,7 @@
           <tr><td>Sıfat-fiil</td><td>-an, -ası, -mez, -ar, -dik, -ecek, -miş</td><td><strong>Koşan</strong> çocuk düştü. <strong>Okunacak</strong> kitaplar.</td></tr>
           <tr><td>Zarf-fiil</td><td>-ıp, -arak, -madan, -ınca, -dıkça, -ken, -alı, -ip</td><td>Eve <strong>gelince</strong> aradı. <strong>Koşarak</strong> geldi.</td></tr>
         </table></div>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

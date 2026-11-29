@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli y-yetiskin" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>KPSS · Matematik</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -46,6 +47,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="kume">Küme ve Alt Küme</h2>
 
         <p>İyi tanımlanmış nesneler topluluğuna <strong>küme</strong> denir. A kümesinin eleman sayısı s(A) ile gösterilir.</p>
@@ -55,7 +57,9 @@
           <li><strong>Boş küme</strong> her kümenin alt kümesidir; boş kümenin alt küme sayısı 2⁰ = <strong>1</strong>'dir.</li>
           <li>Her küme kendisinin alt kümesidir, ancak öz alt kümesi değildir.</li>
         </ul>
+        </section>
 
+        <section class="bolum">
         <h2 id="islemler">Kümelerde İşlemler</h2>
 
         <p>A = {1, 2, 3, 4, 5} ve B = {4, 5, 6, 7} olsun:</p>
@@ -70,7 +74,9 @@
         <p>Örnek: s(A) = 7, s(B) = 5, s(A ∩ B) = 3 ise s(A ∪ B) = 7 + 5 − 3 = <strong>9</strong>.</p>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="venn">Venn Şeması Problemleri</h2>
 
         <p>Örnek: 30 kişilik bir sınıfta 18 öğrenci İngilizce, 15 öğrenci Almanca biliyor; 5 öğrenci bu dillerin hiçbirini bilmiyor.</p>
@@ -79,7 +85,9 @@
           <li>25 = 18 + 15 − x → ikisini de bilen x = <strong>8</strong></li>
           <li>Yalnız İngilizce bilen: 18 − 8 = <strong>10</strong>; yalnız Almanca bilen: 15 − 8 = 7</li>
         </ul>
+        </section>
 
+        <section class="bolum">
         <h2 id="fonksiyon">Fonksiyon ve Değer Hesaplama</h2>
 
         <p>A kümesinin her elemanını B kümesinin <strong>yalnız bir</strong> elemanıyla eşleyen bağıntıya <strong>fonksiyon</strong>
@@ -90,7 +98,9 @@
           <li>f(x + 1) = 3x + 5 ise f(4) için x + 1 = 4 → x = 3 → f(4) = 9 + 5 = <strong>14</strong>.</li>
           <li>f(x) = ax + b, f(0) = 3, f(1) = 5 ise b = 3, a = 2 → f(2) = <strong>7</strong>.</li>
         </ul>
+        </section>
 
+        <section class="bolum">
         <h2 id="bileske">Bileşke ve Ters Fonksiyon</h2>
 
         <div class="kavramlar">
@@ -98,6 +108,7 @@
           <div class="kavram"><b>Ters fonksiyon</b><span>y = f(x) ifadesinde x yalnız bırakılır ve x ile y yer değiştirir. f(x) = 2x − 6 ise f⁻¹(x) = (x + 6)/2; f⁻¹(4) = <strong>5</strong>.</span></div>
           <div class="kavram"><b>Pratik bilgi</b><span>f(a) = b ise f⁻¹(b) = a'dır.</span></div>
         </div>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>
