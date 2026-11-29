@@ -12,105 +12,46 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
-  <link rel="stylesheet" href="/ortak/css/sinif.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
 </head>
-<body>
-  <header class="ust ust-iki">
-    <div class="kap ust-ic">
+<body class="y-ders y-liste" style="--d:#b45309;--da:#fcf1e3">
+  <header class="yust">
+    <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="ana-menu" aria-label="Bölümler">
-        <a href="/ortaokul/">Ortaokul</a>
-        <a href="/lise/">Lise</a>
-        <a class="aktif" aria-current="true" href="/kpss/">KPSS</a>
-      </nav>
-    </div>
-    <div class="alt-menu">
-      <nav class="kap alt-menu-ic" aria-label="Ders ve sınıf seçimi">
-        <a href="/kpss/genel-yetenek/turkce/">Türkçe</a>
-        <a href="/kpss/genel-yetenek/matematik/">Matematik</a>
-        <a href="/kpss/genel-kultur/tarih/">Tarih</a>
-        <a class="aktif" aria-current="true" href="/kpss/genel-kultur/cografya/">Coğrafya</a>
-        <a href="/kpss/genel-kultur/vatandaslik/">Vatandaşlık</a>
-        <a href="/kpss/egitim-bilimleri/">Eğitim Bilimleri</a>
-        <a href="/kpss/oabt-fen/">ÖABT Fen</a>
-      </nav>
+      <details class="secici">
+        <summary><span>KPSS · Coğrafya</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a class="aktif" aria-current="true" href="/kpss/">KPSS</a></div>
+          <p>KPSS dersi</p>
+          <div class="p-ders"><a href="/kpss/genel-yetenek/turkce/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/kpss/genel-yetenek/matematik/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/kpss/genel-kultur/tarih/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>Tarih</span></a><a class="aktif" aria-current="true" href="/kpss/genel-kultur/cografya/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Coğrafya</span></a><a href="/kpss/genel-kultur/vatandaslik/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M4 7h16M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 0 6 0z"/></svg><span>Vatandaşlık</span></a><a href="/kpss/egitim-bilimleri/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg><span>Eğitim Bilimleri</span></a><a href="/kpss/oabt-fen/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>ÖABT Fen</span></a></div>
+        </nav>
+      </details>
     </div>
   </header>
 
-  <section class="sayfa-bas sb-yesil">
-    <div class="kap sb-ic">
-      <div>
-        <div class="ekmek"><a href="/kpss/">KPSS</a> › Genel Kültür › Coğrafya</div>
-        <h1>KPSS Coğrafya</h1>
-        <p>Türkiye'nin konumu, yer şekilleri, iklimi, nüfusu ve ekonomik coğrafyası.</p>
-      </div>
-      <div class="sb-rakam" aria-hidden="true">18<small>SORU</small></div>
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/kpss/">‹ KPSS dersleri</a>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><h1 data-yer="KPSS dersleri">KPSS Coğrafya</h1></div>
+      <p>8 konu · Türkiye'nin konumu, yer şekilleri, iklimi, nüfusu ve ekonomik coğrafyası.</p>
     </div>
   </section>
 
   <main class="kap">
-    <nav class="sinif-sekme" aria-label="Dersler">
-      <a href="/kpss/genel-yetenek/turkce/">Türkçe</a>
-      <a href="/kpss/genel-yetenek/matematik/">Matematik</a>
-      <a href="/kpss/genel-kultur/tarih/">Tarih</a>
-      <a class="aktif" href="/kpss/genel-kultur/cografya/">Coğrafya</a>
-      <a href="/kpss/genel-kultur/vatandaslik/">Vatandaşlık</a>
-      <a href="/kpss/egitim-bilimleri/">Eğitim Bilimleri</a>
-      <a href="/kpss/oabt-fen/">ÖABT Fen</a>
-    </nav>
-
-    <section>
-      <div class="bolum-bas" style="text-align:left">
-        <span class="ust-yazi">Konular</span>
-        <h2>KPSS Coğrafya Konuları</h2>
-      </div>
-      <div class="uniteler">
-        <a class="unite u-1" href="/kpss/genel-kultur/cografya/cografi-konum/">
-          <div class="unite-ikon">📍</div>
-          <div><span class="unite-no">1. Konu</span><h3>Türkiye'nin Coğrafi Konumu</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-2" href="/kpss/genel-kultur/cografya/yer-sekilleri/">
-          <div class="unite-ikon">⛰️</div>
-          <div><span class="unite-no">2. Konu</span><h3>Türkiye'nin Yer Şekilleri</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-3" href="/kpss/genel-kultur/cografya/iklim-ve-bitki-ortusu/">
-          <div class="unite-ikon">🌦️</div>
-          <div><span class="unite-no">3. Konu</span><h3>Türkiye'nin İklimi ve Bitki Örtüsü</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-4" href="/kpss/genel-kultur/cografya/nufus-ve-yerlesme/">
-          <div class="unite-ikon">👥</div>
-          <div><span class="unite-no">4. Konu</span><h3>Türkiye'de Nüfus ve Yerleşme</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-5" href="/kpss/genel-kultur/cografya/tarim-ve-hayvancilik/">
-          <div class="unite-ikon">🌾</div>
-          <div><span class="unite-no">5. Konu</span><h3>Türkiye'de Tarım ve Hayvancılık</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-6" href="/kpss/genel-kultur/cografya/madenler-ve-enerji/">
-          <div class="unite-ikon">⛏️</div>
-          <div><span class="unite-no">6. Konu</span><h3>Türkiye'de Madenler ve Enerji Kaynakları</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-7" href="/kpss/genel-kultur/cografya/sanayi-ulasim-ticaret-turizm/">
-          <div class="unite-ikon">🏭</div>
-          <div><span class="unite-no">7. Konu</span><h3>Türkiye'de Sanayi, Ulaşım, Ticaret ve Turizm</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-1" href="/kpss/genel-kultur/cografya/dogal-afetler-ve-cevre/">
-          <div class="unite-ikon">🌋</div>
-          <div><span class="unite-no">8. Konu</span><h3>Doğal Afetler ve Çevre Sorunları</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-      </div>
-    </section>
-
+    <ol class="kliste">
+      <li><a href="/kpss/genel-kultur/cografya/cografi-konum/"><span><b>Türkiye'nin Coğrafi Konumu</b></span></a></li>
+      <li><a href="/kpss/genel-kultur/cografya/yer-sekilleri/"><span><b>Türkiye'nin Yer Şekilleri</b></span></a></li>
+      <li><a href="/kpss/genel-kultur/cografya/iklim-ve-bitki-ortusu/"><span><b>Türkiye'nin İklimi ve Bitki Örtüsü</b></span></a></li>
+      <li><a href="/kpss/genel-kultur/cografya/nufus-ve-yerlesme/"><span><b>Türkiye'de Nüfus ve Yerleşme</b></span></a></li>
+      <li><a href="/kpss/genel-kultur/cografya/tarim-ve-hayvancilik/"><span><b>Türkiye'de Tarım ve Hayvancılık</b></span></a></li>
+      <li><a href="/kpss/genel-kultur/cografya/madenler-ve-enerji/"><span><b>Türkiye'de Madenler ve Enerji Kaynakları</b></span></a></li>
+      <li><a href="/kpss/genel-kultur/cografya/sanayi-ulasim-ticaret-turizm/"><span><b>Türkiye'de Sanayi, Ulaşım, Ticaret ve Turizm</b></span></a></li>
+      <li><a href="/kpss/genel-kultur/cografya/dogal-afetler-ve-cevre/"><span><b>Doğal Afetler ve Çevre Sorunları</b></span></a></li>
+    </ol>
     <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
   </main>
 
@@ -135,6 +76,7 @@
           <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
           <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
           <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
           <li><a href="/kpss/">KPSS</a></li>
         </ul>
       </div>

@@ -13,47 +13,35 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
 </head>
-<body>
-  <header class="ust ust-iki">
-    <div class="kap ust-ic">
+<body class="y-konu" style="--d:#1d4ed8;--da:#e8effd">
+  <header class="yust">
+    <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="ana-menu" aria-label="Bölümler">
-        <a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a>
-        <a href="/lise/">Lise</a>
-        <a href="/kpss/">KPSS</a>
-      </nav>
-    </div>
-    <div class="alt-menu">
-      <nav class="kap alt-menu-ic" aria-label="Ders ve sınıf seçimi">
-        <div class="grup grup-ders">
-        <a href="/ortaokul/fen/6-sinif/"><i class="sim" aria-hidden="true">🔬 </i>Fen</a>
-        <a href="/ortaokul/matematik/6-sinif/"><i class="sim" aria-hidden="true">➗ </i>Matematik</a>
-        <a href="/ortaokul/sosyal-bilgiler/6-sinif/"><i class="sim" aria-hidden="true">🌍 </i>Sosyal</a>
-        <a href="/ortaokul/turkce/6-sinif/"><i class="sim" aria-hidden="true">📖 </i>Türkçe</a>
-        <a class="aktif" aria-current="true" href="/ortaokul/ingilizce/6-sinif/"><i class="sim" aria-hidden="true">🗣️ </i>İngilizce</a>
-        <a href="/ortaokul/din-kulturu/6-sinif/"><i class="sim" aria-hidden="true">🕌 </i>Din</a>
-        <a href="/ortaokul/inkilap-tarihi/"><i class="sim" aria-hidden="true">🏛️ </i>İnkılap</a>
-        </div>
-        <div class="grup grup-sinif">
-        <a href="/ortaokul/ingilizce/5-sinif/">5. Sınıf</a>
-        <a class="aktif" aria-current="true" href="/ortaokul/ingilizce/6-sinif/">6. Sınıf</a>
-        <a href="/ortaokul/ingilizce/7-sinif/">7. Sınıf</a>
-        <a href="/ortaokul/ingilizce/8-sinif/">8. Sınıf · LGS</a>
-        </div>
-      </nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · İngilizce</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/ingilizce/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/ingilizce/6-sinif/">6</a><a href="/ortaokul/ingilizce/7-sinif/">7</a><a href="/ortaokul/ingilizce/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a class="aktif" aria-current="true" href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/6-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a></div>
+        </nav>
+      </details>
     </div>
   </header>
 
-  <section class="sayfa-bas">
+  <section class="ybas">
     <div class="kap">
-      <div class="ekmek"><a href="/ortaokul/ingilizce/">İngilizce</a> › <a href="/ortaokul/ingilizce/6-sinif/">6. Sınıf</a> › Life in Nature &amp; Global Problems</div>
-      <h1>🦁 Life in Nature &amp; Global Problems</h1>
+      <a class="geri" href="/ortaokul/ingilizce/6-sinif/">‹ 6. Sınıf İngilizce</a>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg></span><h1 data-yer="6. Sınıf İngilizce">Life in Nature &amp; Global Problems</h1></div>
       <p>Doğada neler yapmayı seversin ve onu korumak için ne yapabilirsin? İngilizce anlatmayı dene.</p>
-      <div class="konu-meta"><span>📚 6. Sınıf İngilizce</span><span>⏱️ 30 dk okuma</span><span>✅ 20 soruluk test</span></div>
+      <div class="ybas-alt"><span>30 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
     </div>
   </section>
 
@@ -167,8 +155,8 @@
       </article>
 
       <aside class="yan">
-        <div class="yan-kutu">
-          <h3>📑 Bu Konuda</h3>
+        <details class="icin">
+          <summary>Bu konuda <small>10 başlık</small></summary>
           <ol class="icindekiler">
             <li><a href="#hikaye">Hikâye: The Clean-up Hike</a></li>
             <li><a href="#etkinlik">Activities in nature</a></li>
@@ -181,7 +169,7 @@
             <li><a href="#ozet">Kısa özet</a></li>
             <li><a href="#test-bolumu">Test</a></li>
           </ol>
-        </div>
+        </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
           <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
@@ -212,6 +200,7 @@
           <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
           <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
           <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
           <li><a href="/kpss/">KPSS</a></li>
         </ul>
       </div>

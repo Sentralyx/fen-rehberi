@@ -12,182 +12,134 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
-  <link rel="stylesheet" href="/ortak/css/sinif.css">
-  <link rel="stylesheet" href="/ortak/css/anasayfa.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
 </head>
-<body>
-  <header class="ust ust-iki">
-    <div class="kap ust-ic">
+<body class="y-sinif">
+  <header class="yust">
+    <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="ana-menu" aria-label="Bölümler">
-        <a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a>
-        <a href="/lise/">Lise</a>
-        <a href="/kpss/">KPSS</a>
-      </nav>
-    </div>
-    <div class="alt-menu">
-      <nav class="kap alt-menu-ic" aria-label="Ders ve sınıf seçimi">
-        <div class="grup grup-ders">
-        <a href="/ortaokul/fen/8-sinif/"><i class="sim" aria-hidden="true">🔬 </i>Fen</a>
-        <a href="/ortaokul/matematik/8-sinif/"><i class="sim" aria-hidden="true">➗ </i>Matematik</a>
-        <a href="/ortaokul/sosyal-bilgiler/"><i class="sim" aria-hidden="true">🌍 </i>Sosyal</a>
-        <a href="/ortaokul/turkce/8-sinif/"><i class="sim" aria-hidden="true">📖 </i>Türkçe</a>
-        <a href="/ortaokul/ingilizce/8-sinif/"><i class="sim" aria-hidden="true">🗣️ </i>İngilizce</a>
-        <a href="/ortaokul/din-kulturu/8-sinif/"><i class="sim" aria-hidden="true">🕌 </i>Din</a>
-        <a href="/ortaokul/inkilap-tarihi/8-sinif/"><i class="sim" aria-hidden="true">🏛️ </i>İnkılap</a>
-        </div>
-        <div class="grup grup-sinif">
-        <a href="/ortaokul/5-sinif/">5. Sınıf</a>
-        <a href="/ortaokul/6-sinif/">6. Sınıf</a>
-        <a href="/ortaokul/7-sinif/">7. Sınıf</a>
-        <a class="aktif" aria-current="true" href="/ortaokul/8-sinif/">8. Sınıf · LGS</a>
-        </div>
-      </nav>
+      <details class="secici">
+        <summary><span>8. Sınıf</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a class="aktif" aria-current="true" href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/8-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/8-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/turkce/8-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/8-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/8-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a href="/ortaokul/inkilap-tarihi/8-sinif/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>İnkılap</span></a></div>
+        </nav>
+      </details>
     </div>
   </header>
 
-  <section class="sayfa-bas">
+  <section class="ybas ybas-sinif">
     <div class="kap">
-      <div class="ekmek"><a href="/">Ana Sayfa</a> › <a href="/ortaokul/">Ortaokul</a> › 8. Sınıf</div>
-      <h1>8. Sınıf</h1>
-      <p>Bu sınıfın bütün dersleri tek sayfada.</p>
+      <a class="geri" href="/ortaokul/">‹ Ortaokul</a>
+      <h1>8. Sınıf · LGS</h1>
+      <p>Dersine dokun, konunu seç.</p>
     </div>
   </section>
 
   <main class="kap">
-    <section class="bolum">
-      <div class="bolum-bas">
-        <span class="ust-yazi">Ders</span>
-        <h2>🔬 Fen Bilimleri</h2>
-      </div>
-      <div class="gk-konular">
-        <a class="gk-konu" href="/ortaokul/fen/8-sinif/mevsimler-ve-iklim/"><span>🌦️</span>Mevsimler ve İklim</a>
-        <a class="gk-konu" href="/ortaokul/fen/8-sinif/dna-ve-genetik-kod/"><span>🧬</span>DNA ve Genetik Kod</a>
-        <a class="gk-konu" href="/ortaokul/fen/8-sinif/basinc/"><span>🎈</span>Basınç</a>
-        <a class="gk-konu" href="/ortaokul/fen/8-sinif/madde-ve-endustri/"><span>⚗️</span>Madde ve Endüstri</a>
-        <a class="gk-konu" href="/ortaokul/fen/8-sinif/basit-makineler/"><span>⚙️</span>Basit Makineler</a>
-        <a class="gk-konu" href="/ortaokul/fen/8-sinif/enerji-donusumleri-ve-cevre-bilimi/"><span>🌿</span>Enerji Dönüşümleri ve Çevre Bilimi</a>
-        <a class="gk-konu" href="/ortaokul/fen/8-sinif/elektrik-yukleri-ve-elektrik-enerjisi/"><span>⚡</span>Elektrik Yükleri ve Elektrik Enerjisi</a>
-      </div>
-      <p class="gk-tum"><a class="btn btn-yesil" href="/ortaokul/fen/8-sinif/">8. Sınıf Fen sayfası →</a></p>
-    </section>
-
-    <section class="bolum">
-      <div class="bolum-bas">
-        <span class="ust-yazi">Ders</span>
-        <h2>➗ Matematik</h2>
-      </div>
-      <div class="gk-konular">
-        <a class="gk-konu" href="/ortaokul/matematik/8-sinif/carpanlar-ve-katlar/"><span>🧩</span>Çarpanlar ve Katlar</a>
-        <a class="gk-konu" href="/ortaokul/matematik/8-sinif/uslu-ifadeler/"><span>🔼</span>Üslü İfadeler</a>
-        <a class="gk-konu" href="/ortaokul/matematik/8-sinif/karekoklu-ifadeler/"><span>√</span>Kareköklü İfadeler</a>
-        <a class="gk-konu" href="/ortaokul/matematik/8-sinif/veri-analizi/"><span>📊</span>Veri Analizi</a>
-        <a class="gk-konu" href="/ortaokul/matematik/8-sinif/olasilik/"><span>🎲</span>Basit Olayların Olma Olasılığı</a>
-        <a class="gk-konu" href="/ortaokul/matematik/8-sinif/cebirsel-ifadeler-ve-ozdeslikler/"><span>✖️</span>Cebirsel İfadeler ve Özdeşlikler</a>
-        <a class="gk-konu" href="/ortaokul/matematik/8-sinif/dogrusal-denklemler/"><span>📈</span>Doğrusal Denklemler</a>
-        <a class="gk-konu" href="/ortaokul/matematik/8-sinif/esitsizlikler/"><span>⚖️</span>Eşitsizlikler</a>
-        <a class="gk-konu" href="/ortaokul/matematik/8-sinif/ucgenler/"><span>📐</span>Üçgenler</a>
-        <a class="gk-konu" href="/ortaokul/matematik/8-sinif/eslik-ve-benzerlik/"><span>🔷</span>Eşlik ve Benzerlik</a>
-        <a class="gk-konu" href="/ortaokul/matematik/8-sinif/donusum-geometrisi/"><span>🪞</span>Dönüşüm Geometrisi</a>
-        <a class="gk-konu" href="/ortaokul/matematik/8-sinif/geometrik-cisimler/"><span>🧊</span>Geometrik Cisimler</a>
-      </div>
-      <p class="gk-tum"><a class="btn btn-yesil" href="/ortaokul/matematik/8-sinif/">8. Sınıf Matematik sayfası →</a></p>
-    </section>
-
-    <section class="bolum">
-      <div class="bolum-bas">
-        <span class="ust-yazi">Ders</span>
-        <h2>🌍 Sosyal Bilgiler</h2>
-      </div>
-      <p class="gk-tum">8. sınıf Sosyal Bilgiler konuları hazırlanıyor.</p>
-    </section>
-
-    <section class="bolum">
-      <div class="bolum-bas">
-        <span class="ust-yazi">Ders</span>
-        <h2>📖 Türkçe</h2>
-      </div>
-      <div class="gk-konular">
-        <a class="gk-konu" href="/ortaokul/turkce/8-sinif/sozcukte-anlam/"><span>🔤</span>Sözcükte Anlam</a>
-        <a class="gk-konu" href="/ortaokul/turkce/8-sinif/cumlede-anlam/"><span>💭</span>Cümlede Anlam</a>
-        <a class="gk-konu" href="/ortaokul/turkce/8-sinif/paragraf-ve-gorsel-okuma/"><span>📄</span>Paragraf ve Görsel Okuma</a>
-        <a class="gk-konu" href="/ortaokul/turkce/8-sinif/metin-turleri-ve-soz-sanatlari/"><span>🎭</span>Metin Türleri ve Söz Sanatları</a>
-        <a class="gk-konu" href="/ortaokul/turkce/8-sinif/fiilimsiler/"><span>🧩</span>Fiilimsiler</a>
-        <a class="gk-konu" href="/ortaokul/turkce/8-sinif/cumlenin-ogeleri/"><span>🧱</span>Cümlenin Ögeleri</a>
-        <a class="gk-konu" href="/ortaokul/turkce/8-sinif/fiilde-cati/"><span>🔁</span>Fiilde Çatı</a>
-        <a class="gk-konu" href="/ortaokul/turkce/8-sinif/cumle-turleri/"><span>🗂️</span>Cümle Türleri</a>
-        <a class="gk-konu" href="/ortaokul/turkce/8-sinif/yazim-ve-noktalama/"><span>✍️</span>Yazım ve Noktalama</a>
-        <a class="gk-konu" href="/ortaokul/turkce/8-sinif/anlatim-bozukluklari/"><span>🛠️</span>Anlatım Bozuklukları</a>
-      </div>
-      <p class="gk-tum"><a class="btn btn-yesil" href="/ortaokul/turkce/8-sinif/">8. Sınıf Türkçe sayfası →</a></p>
-    </section>
-
-    <section class="bolum">
-      <div class="bolum-bas">
-        <span class="ust-yazi">Ders</span>
-        <h2>🗣️ İngilizce</h2>
-      </div>
-      <div class="gk-konular">
-        <a class="gk-konu" href="/ortaokul/ingilizce/8-sinif/friendship/"><span>🤝</span>Friendship</a>
-        <a class="gk-konu" href="/ortaokul/ingilizce/8-sinif/teen-life/"><span>🎧</span>Teen Life</a>
-        <a class="gk-konu" href="/ortaokul/ingilizce/8-sinif/in-the-kitchen/"><span>🍳</span>In the Kitchen</a>
-        <a class="gk-konu" href="/ortaokul/ingilizce/8-sinif/on-the-phone/"><span>📞</span>On the Phone</a>
-        <a class="gk-konu" href="/ortaokul/ingilizce/8-sinif/the-internet/"><span>🌐</span>The Internet</a>
-        <a class="gk-konu" href="/ortaokul/ingilizce/8-sinif/adventures/"><span>🧗</span>Adventures</a>
-        <a class="gk-konu" href="/ortaokul/ingilizce/8-sinif/tourism/"><span>🧳</span>Tourism</a>
-        <a class="gk-konu" href="/ortaokul/ingilizce/8-sinif/chores/"><span>🧹</span>Chores</a>
-        <a class="gk-konu" href="/ortaokul/ingilizce/8-sinif/science/"><span>🔬</span>Science</a>
-        <a class="gk-konu" href="/ortaokul/ingilizce/8-sinif/natural-forces/"><span>🌋</span>Natural Forces</a>
-      </div>
-      <p class="gk-tum"><a class="btn btn-yesil" href="/ortaokul/ingilizce/8-sinif/">8. Sınıf İngilizce sayfası →</a></p>
-    </section>
-
-    <section class="bolum">
-      <div class="bolum-bas">
-        <span class="ust-yazi">Ders</span>
-        <h2>🕌 Din Kültürü ve Ahlak Bilgisi</h2>
-      </div>
-      <div class="gk-konular">
-        <a class="gk-konu" href="/ortaokul/din-kulturu/8-sinif/kader-inanci/"><span>🧭</span>Kader İnancı</a>
-        <a class="gk-konu" href="/ortaokul/din-kulturu/8-sinif/zekat-ve-sadaka/"><span>🤲</span>Zekât ve Sadaka</a>
-        <a class="gk-konu" href="/ortaokul/din-kulturu/8-sinif/din-ve-hayat/"><span>🌱</span>Din ve Hayat</a>
-        <a class="gk-konu" href="/ortaokul/din-kulturu/8-sinif/hz-muhammedin-ornekligi/"><span>📜</span>Hz. Muhammed’in Örnekliği</a>
-        <a class="gk-konu" href="/ortaokul/din-kulturu/8-sinif/kuran-i-kerim-ve-ozellikleri/"><span>📖</span>Kur’an-ı Kerim ve Özellikleri</a>
-      </div>
-      <p class="gk-tum"><a class="btn btn-yesil" href="/ortaokul/din-kulturu/8-sinif/">8. Sınıf Din Kültürü ve Ahlak Bilgisi sayfası →</a></p>
-    </section>
-
-    <section class="bolum">
-      <div class="bolum-bas">
-        <span class="ust-yazi">Ders</span>
-        <h2>🏛️ T.C. İnkılap Tarihi ve Atatürkçülük</h2>
-      </div>
-      <div class="gk-konular">
-        <a class="gk-konu" href="/ortaokul/inkilap-tarihi/8-sinif/bir-kahraman-doguyor/"><span>🌅</span>Bir Kahraman Doğuyor</a>
-        <a class="gk-konu" href="/ortaokul/inkilap-tarihi/8-sinif/milli-uyanis/"><span>✊</span>Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar</a>
-        <a class="gk-konu" href="/ortaokul/inkilap-tarihi/8-sinif/milli-bir-destan/"><span>🛡️</span>Millî Bir Destan: Ya İstiklal Ya Ölüm!</a>
-        <a class="gk-konu" href="/ortaokul/inkilap-tarihi/8-sinif/ataturkculuk-ve-cagdaslasan-turkiye/"><span>💡</span>Atatürkçülük ve Çağdaşlaşan Türkiye</a>
-        <a class="gk-konu" href="/ortaokul/inkilap-tarihi/8-sinif/demokratiklesme-cabalari/"><span>🗳️</span>Demokratikleşme Çabaları</a>
-        <a class="gk-konu" href="/ortaokul/inkilap-tarihi/8-sinif/ataturk-donemi-turk-dis-politikasi/"><span>🕊️</span>Atatürk Dönemi Türk Dış Politikası</a>
-        <a class="gk-konu" href="/ortaokul/inkilap-tarihi/8-sinif/ataturkun-olumu-ve-sonrasi/"><span>📜</span>Atatürk’ün Ölümü ve Sonrası</a>
-      </div>
-      <p class="gk-tum"><a class="btn btn-yesil" href="/ortaokul/inkilap-tarihi/8-sinif/">8. Sınıf T.C. İnkılap Tarihi ve Atatürkçülük sayfası →</a></p>
-    </section>
-
-    <section class="bolum">
-      <div class="as-lgs ">
-        <div>
-          <span class="as-lgs-etiket">🎯 LGS</span>
-          <h2>LGS'ye Hazır mısın?</h2>
-          <p>8. sınıf Fen Bilimleri konularını tekrar et, sorularla kendini dene.</p>
-        </div>
-        <a class="btn btn-sari" href="/ortaokul/fen/8-sinif/">Fen LGS Konuları →</a>
-      </div>
-    </section>
-
+    <div class="dizgara">
+      <details class="dkart" style="--d:#15803d;--da:#e8f6ec">
+        <summary><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg></span><span class="dad"><b>Fen Bilimleri</b><small>7 konu</small></span></summary>
+        <ol>
+          <li><a href="/ortaokul/fen/8-sinif/mevsimler-ve-iklim/">Mevsimler ve İklim</a></li>
+          <li><a href="/ortaokul/fen/8-sinif/dna-ve-genetik-kod/">DNA ve Genetik Kod</a></li>
+          <li><a href="/ortaokul/fen/8-sinif/basinc/">Basınç</a></li>
+          <li><a href="/ortaokul/fen/8-sinif/madde-ve-endustri/">Madde ve Endüstri</a></li>
+          <li><a href="/ortaokul/fen/8-sinif/basit-makineler/">Basit Makineler</a></li>
+          <li><a href="/ortaokul/fen/8-sinif/enerji-donusumleri-ve-cevre-bilimi/">Enerji Dönüşümleri ve Çevre Bilimi</a></li>
+          <li><a href="/ortaokul/fen/8-sinif/elektrik-yukleri-ve-elektrik-enerjisi/">Elektrik Yükleri ve Elektrik Enerjisi</a></li>
+          <li class="tumu"><a href="/ortaokul/fen/8-sinif/">Fen Bilimleri sayfası</a></li>
+        </ol>
+      </details>
+      <details class="dkart" style="--d:#6d28d9;--da:#f1ebfd">
+        <summary><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><span class="dad"><b>Matematik</b><small>12 konu</small></span></summary>
+        <ol>
+          <li><a href="/ortaokul/matematik/8-sinif/carpanlar-ve-katlar/">Çarpanlar ve Katlar</a></li>
+          <li><a href="/ortaokul/matematik/8-sinif/uslu-ifadeler/">Üslü İfadeler</a></li>
+          <li><a href="/ortaokul/matematik/8-sinif/karekoklu-ifadeler/">Kareköklü İfadeler</a></li>
+          <li><a href="/ortaokul/matematik/8-sinif/veri-analizi/">Veri Analizi</a></li>
+          <li><a href="/ortaokul/matematik/8-sinif/olasilik/">Basit Olayların Olma Olasılığı</a></li>
+          <li><a href="/ortaokul/matematik/8-sinif/cebirsel-ifadeler-ve-ozdeslikler/">Cebirsel İfadeler ve Özdeşlikler</a></li>
+          <li><a href="/ortaokul/matematik/8-sinif/dogrusal-denklemler/">Doğrusal Denklemler</a></li>
+          <li><a href="/ortaokul/matematik/8-sinif/esitsizlikler/">Eşitsizlikler</a></li>
+          <li><a href="/ortaokul/matematik/8-sinif/ucgenler/">Üçgenler</a></li>
+          <li><a href="/ortaokul/matematik/8-sinif/eslik-ve-benzerlik/">Eşlik ve Benzerlik</a></li>
+          <li><a href="/ortaokul/matematik/8-sinif/donusum-geometrisi/">Dönüşüm Geometrisi</a></li>
+          <li><a href="/ortaokul/matematik/8-sinif/geometrik-cisimler/">Geometrik Cisimler</a></li>
+          <li class="tumu"><a href="/ortaokul/matematik/8-sinif/">Matematik sayfası</a></li>
+        </ol>
+      </details>
+      <details class="dkart" style="--d:#b45309;--da:#fcf1e3">
+        <summary><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><span class="dad"><b>Sosyal Bilgiler</b><small>Hazırlanıyor</small></span></summary>
+        <p class="bos-not">Konular hazırlanıyor.</p>
+      </details>
+      <details class="dkart" style="--d:#be123c;--da:#fdeaee">
+        <summary><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg></span><span class="dad"><b>Türkçe</b><small>10 konu</small></span></summary>
+        <ol>
+          <li><a href="/ortaokul/turkce/8-sinif/sozcukte-anlam/">Sözcükte Anlam</a></li>
+          <li><a href="/ortaokul/turkce/8-sinif/cumlede-anlam/">Cümlede Anlam</a></li>
+          <li><a href="/ortaokul/turkce/8-sinif/paragraf-ve-gorsel-okuma/">Paragraf ve Görsel Okuma</a></li>
+          <li><a href="/ortaokul/turkce/8-sinif/metin-turleri-ve-soz-sanatlari/">Metin Türleri ve Söz Sanatları</a></li>
+          <li><a href="/ortaokul/turkce/8-sinif/fiilimsiler/">Fiilimsiler</a></li>
+          <li><a href="/ortaokul/turkce/8-sinif/cumlenin-ogeleri/">Cümlenin Ögeleri</a></li>
+          <li><a href="/ortaokul/turkce/8-sinif/fiilde-cati/">Fiilde Çatı</a></li>
+          <li><a href="/ortaokul/turkce/8-sinif/cumle-turleri/">Cümle Türleri</a></li>
+          <li><a href="/ortaokul/turkce/8-sinif/yazim-ve-noktalama/">Yazım ve Noktalama</a></li>
+          <li><a href="/ortaokul/turkce/8-sinif/anlatim-bozukluklari/">Anlatım Bozuklukları</a></li>
+          <li class="tumu"><a href="/ortaokul/turkce/8-sinif/">Türkçe sayfası</a></li>
+        </ol>
+      </details>
+      <details class="dkart" style="--d:#1d4ed8;--da:#e8effd">
+        <summary><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg></span><span class="dad"><b>İngilizce</b><small>10 konu</small></span></summary>
+        <ol>
+          <li><a href="/ortaokul/ingilizce/8-sinif/friendship/">Friendship</a></li>
+          <li><a href="/ortaokul/ingilizce/8-sinif/teen-life/">Teen Life</a></li>
+          <li><a href="/ortaokul/ingilizce/8-sinif/in-the-kitchen/">In the Kitchen</a></li>
+          <li><a href="/ortaokul/ingilizce/8-sinif/on-the-phone/">On the Phone</a></li>
+          <li><a href="/ortaokul/ingilizce/8-sinif/the-internet/">The Internet</a></li>
+          <li><a href="/ortaokul/ingilizce/8-sinif/adventures/">Adventures</a></li>
+          <li><a href="/ortaokul/ingilizce/8-sinif/tourism/">Tourism</a></li>
+          <li><a href="/ortaokul/ingilizce/8-sinif/chores/">Chores</a></li>
+          <li><a href="/ortaokul/ingilizce/8-sinif/science/">Science</a></li>
+          <li><a href="/ortaokul/ingilizce/8-sinif/natural-forces/">Natural Forces</a></li>
+          <li class="tumu"><a href="/ortaokul/ingilizce/8-sinif/">İngilizce sayfası</a></li>
+        </ol>
+      </details>
+      <details class="dkart" style="--d:#0f766e;--da:#e3f5f2">
+        <summary><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg></span><span class="dad"><b>Din Kültürü ve Ahlak Bilgisi</b><small>5 konu</small></span></summary>
+        <ol>
+          <li><a href="/ortaokul/din-kulturu/8-sinif/kader-inanci/">Kader İnancı</a></li>
+          <li><a href="/ortaokul/din-kulturu/8-sinif/zekat-ve-sadaka/">Zekât ve Sadaka</a></li>
+          <li><a href="/ortaokul/din-kulturu/8-sinif/din-ve-hayat/">Din ve Hayat</a></li>
+          <li><a href="/ortaokul/din-kulturu/8-sinif/hz-muhammedin-ornekligi/">Hz. Muhammed’in Örnekliği</a></li>
+          <li><a href="/ortaokul/din-kulturu/8-sinif/kuran-i-kerim-ve-ozellikleri/">Kur’an-ı Kerim ve Özellikleri</a></li>
+          <li class="tumu"><a href="/ortaokul/din-kulturu/8-sinif/">Din Kültürü ve Ahlak Bilgisi sayfası</a></li>
+        </ol>
+      </details>
+      <details class="dkart" style="--d:#92400e;--da:#f7eee4">
+        <summary><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg></span><span class="dad"><b>T.C. İnkılap Tarihi ve Atatürkçülük</b><small>7 konu</small></span></summary>
+        <ol>
+          <li><a href="/ortaokul/inkilap-tarihi/8-sinif/bir-kahraman-doguyor/">Bir Kahraman Doğuyor</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/8-sinif/milli-uyanis/">Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/8-sinif/milli-bir-destan/">Millî Bir Destan: Ya İstiklal Ya Ölüm!</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/8-sinif/ataturkculuk-ve-cagdaslasan-turkiye/">Atatürkçülük ve Çağdaşlaşan Türkiye</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/8-sinif/demokratiklesme-cabalari/">Demokratikleşme Çabaları</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/8-sinif/ataturk-donemi-turk-dis-politikasi/">Atatürk Dönemi Türk Dış Politikası</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/8-sinif/ataturkun-olumu-ve-sonrasi/">Atatürk’ün Ölümü ve Sonrası</a></li>
+          <li class="tumu"><a href="/ortaokul/inkilap-tarihi/8-sinif/">T.C. İnkılap Tarihi ve Atatürkçülük sayfası</a></li>
+        </ol>
+      </details>
+    </div>
+    <div class="aekler">
+      <a href="/ortaokul/fen/8-sinif/"><b>LGS hazırlık</b><small>8. sınıf Fen Bilimleri konuları</small></a>
+    </div>
   </main>
 
   <footer class="alt">
@@ -211,6 +163,7 @@
           <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
           <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
           <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
           <li><a href="/kpss/">KPSS</a></li>
         </ul>
       </div>

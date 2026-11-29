@@ -12,145 +12,54 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
-  <link rel="stylesheet" href="/ortak/css/sinif.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
 </head>
-<body>
-  <header class="ust ust-iki">
-    <div class="kap ust-ic">
+<body class="y-ders y-liste" style="--d:#15803d;--da:#e8f6ec">
+  <header class="yust">
+    <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="ana-menu" aria-label="Bölümler">
-        <a href="/ortaokul/">Ortaokul</a>
-        <a href="/lise/">Lise</a>
-        <a class="aktif" aria-current="true" href="/kpss/">KPSS</a>
-      </nav>
-    </div>
-    <div class="alt-menu">
-      <nav class="kap alt-menu-ic" aria-label="Ders ve sınıf seçimi">
-        <a href="/kpss/genel-yetenek/turkce/">Türkçe</a>
-        <a href="/kpss/genel-yetenek/matematik/">Matematik</a>
-        <a href="/kpss/genel-kultur/tarih/">Tarih</a>
-        <a href="/kpss/genel-kultur/cografya/">Coğrafya</a>
-        <a href="/kpss/genel-kultur/vatandaslik/">Vatandaşlık</a>
-        <a href="/kpss/egitim-bilimleri/">Eğitim Bilimleri</a>
-        <a class="aktif" aria-current="true" href="/kpss/oabt-fen/">ÖABT Fen</a>
-      </nav>
+      <details class="secici">
+        <summary><span>KPSS · ÖABT Fen</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a class="aktif" aria-current="true" href="/kpss/">KPSS</a></div>
+          <p>KPSS dersi</p>
+          <div class="p-ders"><a href="/kpss/genel-yetenek/turkce/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/kpss/genel-yetenek/matematik/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/kpss/genel-kultur/tarih/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>Tarih</span></a><a href="/kpss/genel-kultur/cografya/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Coğrafya</span></a><a href="/kpss/genel-kultur/vatandaslik/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M4 7h16M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 0 6 0z"/></svg><span>Vatandaşlık</span></a><a href="/kpss/egitim-bilimleri/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg><span>Eğitim Bilimleri</span></a><a class="aktif" aria-current="true" href="/kpss/oabt-fen/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>ÖABT Fen</span></a></div>
+        </nav>
+      </details>
     </div>
   </header>
 
-  <section class="sayfa-bas sb-yesil">
-    <div class="kap sb-ic">
-      <div>
-        <div class="ekmek"><a href="/kpss/">KPSS</a> › ÖABT Fen Bilimleri › ÖABT Fen</div>
-        <h1>ÖABT Fen Bilimleri</h1>
-        <p>Fen Bilimleri Öğretmenliği alan bilgisi: Fizik, Kimya, Biyoloji, Yer Bilimleri, Astronomi ve Çevre Bilimi konuları.</p>
-      </div>
-      <div class="sb-rakam" aria-hidden="true">50<small>SORU</small></div>
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/kpss/">‹ KPSS dersleri</a>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg></span><h1 data-yer="KPSS dersleri">ÖABT Fen Bilimleri</h1></div>
+      <p>16 konu · Fen Bilimleri Öğretmenliği alan bilgisi: Fizik, Kimya, Biyoloji, Yer Bilimleri, Astronomi ve Çevre Bilimi konuları.</p>
     </div>
   </section>
 
   <main class="kap">
-    <nav class="sinif-sekme" aria-label="Dersler">
-      <a href="/kpss/genel-yetenek/turkce/">Türkçe</a>
-      <a href="/kpss/genel-yetenek/matematik/">Matematik</a>
-      <a href="/kpss/genel-kultur/tarih/">Tarih</a>
-      <a href="/kpss/genel-kultur/cografya/">Coğrafya</a>
-      <a href="/kpss/genel-kultur/vatandaslik/">Vatandaşlık</a>
-      <a href="/kpss/egitim-bilimleri/">Eğitim Bilimleri</a>
-      <a class="aktif" href="/kpss/oabt-fen/">ÖABT Fen</a>
-    </nav>
-
-    <section>
-      <div class="bolum-bas" style="text-align:left">
-        <span class="ust-yazi">Konular</span>
-        <h2>ÖABT Fen Bilimleri Konuları</h2>
-      </div>
-      <div class="uniteler">
-        <a class="unite u-1" href="/kpss/oabt-fen/fizik-mekanik/">
-          <div class="unite-ikon">⚙️</div>
-          <div><span class="unite-no">1. Konu</span><h3>Fizik: Mekanik</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-2" href="/kpss/oabt-fen/fizik-elektrik-manyetizma/">
-          <div class="unite-ikon">⚡</div>
-          <div><span class="unite-no">2. Konu</span><h3>Fizik: Elektrik ve Manyetizma</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-3" href="/kpss/oabt-fen/fizik-madde-isi/">
-          <div class="unite-ikon">🌡️</div>
-          <div><span class="unite-no">3. Konu</span><h3>Fizik: Madde ve Isı</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-4" href="/kpss/oabt-fen/fizik-dalgalar-optik/">
-          <div class="unite-ikon">🌊</div>
-          <div><span class="unite-no">4. Konu</span><h3>Fizik: Dalgalar ve Optik</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-5" href="/kpss/oabt-fen/fizik-modern/">
-          <div class="unite-ikon">⚛️</div>
-          <div><span class="unite-no">5. Konu</span><h3>Fizik: Modern Fizik</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-6" href="/kpss/oabt-fen/kimya-temel/">
-          <div class="unite-ikon">🧪</div>
-          <div><span class="unite-no">6. Konu</span><h3>Kimya: Temel Kimya</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-7" href="/kpss/oabt-fen/kimya-cozelti-denge-kinetik/">
-          <div class="unite-ikon">⚗️</div>
-          <div><span class="unite-no">7. Konu</span><h3>Kimya: Çözeltiler, Denge ve Kinetik</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-1" href="/kpss/oabt-fen/kimya-enerji-elektrokimya/">
-          <div class="unite-ikon">🔋</div>
-          <div><span class="unite-no">8. Konu</span><h3>Kimya: Enerji ve Elektrokimya</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-2" href="/kpss/oabt-fen/kimya-organik/">
-          <div class="unite-ikon">🧬</div>
-          <div><span class="unite-no">9. Konu</span><h3>Kimya: Organik Kimya</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-3" href="/kpss/oabt-fen/biyoloji-hucre/">
-          <div class="unite-ikon">🦠</div>
-          <div><span class="unite-no">10. Konu</span><h3>Biyoloji: Hücre Yapısı ve İşlevi</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-4" href="/kpss/oabt-fen/biyoloji-genetik/">
-          <div class="unite-ikon">🧫</div>
-          <div><span class="unite-no">11. Konu</span><h3>Biyoloji: Kalıtım ve Genetik</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-5" href="/kpss/oabt-fen/biyoloji-evrim/">
-          <div class="unite-ikon">🦖</div>
-          <div><span class="unite-no">12. Konu</span><h3>Biyoloji: Sınıflandırma ve Evrim</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-6" href="/kpss/oabt-fen/biyoloji-enerji/">
-          <div class="unite-ikon">🔥</div>
-          <div><span class="unite-no">13. Konu</span><h3>Biyoloji: Enerji Dönüşümleri</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-7" href="/kpss/oabt-fen/biyoloji-insan-hayvan/">
-          <div class="unite-ikon">🫀</div>
-          <div><span class="unite-no">14. Konu</span><h3>Biyoloji: İnsan ve Hayvan Fizyolojisi</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-1" href="/kpss/oabt-fen/biyoloji-bitki-ekoloji/">
-          <div class="unite-ikon">🌿</div>
-          <div><span class="unite-no">15. Konu</span><h3>Biyoloji: Bitki Biyolojisi ve Ekoloji</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-        <a class="unite u-2" href="/kpss/oabt-fen/yer-bilimleri-astronomi-cevre/">
-          <div class="unite-ikon">🌍</div>
-          <div><span class="unite-no">16. Konu</span><h3>Yer Bilimleri, Astronomi ve Çevre</h3>
-            <div class="unite-alt"><span>📖 Konu</span><span>📝 Özet</span><span>✅ Test</span></div></div>
-        </a>
-      </div>
-    </section>
-
+    <ol class="kliste">
+      <li><a href="/kpss/oabt-fen/fizik-mekanik/"><span><b>Fizik: Mekanik</b></span></a></li>
+      <li><a href="/kpss/oabt-fen/fizik-elektrik-manyetizma/"><span><b>Fizik: Elektrik ve Manyetizma</b></span></a></li>
+      <li><a href="/kpss/oabt-fen/fizik-madde-isi/"><span><b>Fizik: Madde ve Isı</b></span></a></li>
+      <li><a href="/kpss/oabt-fen/fizik-dalgalar-optik/"><span><b>Fizik: Dalgalar ve Optik</b></span></a></li>
+      <li><a href="/kpss/oabt-fen/fizik-modern/"><span><b>Fizik: Modern Fizik</b></span></a></li>
+      <li><a href="/kpss/oabt-fen/kimya-temel/"><span><b>Kimya: Temel Kimya</b></span></a></li>
+      <li><a href="/kpss/oabt-fen/kimya-cozelti-denge-kinetik/"><span><b>Kimya: Çözeltiler, Denge ve Kinetik</b></span></a></li>
+      <li><a href="/kpss/oabt-fen/kimya-enerji-elektrokimya/"><span><b>Kimya: Enerji ve Elektrokimya</b></span></a></li>
+      <li><a href="/kpss/oabt-fen/kimya-organik/"><span><b>Kimya: Organik Kimya</b></span></a></li>
+      <li><a href="/kpss/oabt-fen/biyoloji-hucre/"><span><b>Biyoloji: Hücre Yapısı ve İşlevi</b></span></a></li>
+      <li><a href="/kpss/oabt-fen/biyoloji-genetik/"><span><b>Biyoloji: Kalıtım ve Genetik</b></span></a></li>
+      <li><a href="/kpss/oabt-fen/biyoloji-evrim/"><span><b>Biyoloji: Sınıflandırma ve Evrim</b></span></a></li>
+      <li><a href="/kpss/oabt-fen/biyoloji-enerji/"><span><b>Biyoloji: Enerji Dönüşümleri</b></span></a></li>
+      <li><a href="/kpss/oabt-fen/biyoloji-insan-hayvan/"><span><b>Biyoloji: İnsan ve Hayvan Fizyolojisi</b></span></a></li>
+      <li><a href="/kpss/oabt-fen/biyoloji-bitki-ekoloji/"><span><b>Biyoloji: Bitki Biyolojisi ve Ekoloji</b></span></a></li>
+      <li><a href="/kpss/oabt-fen/yer-bilimleri-astronomi-cevre/"><span><b>Yer Bilimleri, Astronomi ve Çevre</b></span></a></li>
+    </ol>
     <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
   </main>
 
@@ -175,6 +84,7 @@
           <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
           <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
           <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
           <li><a href="/kpss/">KPSS</a></li>
         </ul>
       </div>

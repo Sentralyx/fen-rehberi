@@ -13,139 +13,52 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
-  <link rel="stylesheet" href="/ortak/css/anasayfa.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
 </head>
-<body>
-  <header class="ust ust-iki">
-    <div class="kap ust-ic">
+<body class="y-ders y-liste" style="--d:#6d28d9;--da:#f1ebfd">
+  <header class="yust">
+    <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="ana-menu" aria-label="Bölümler">
-        <a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a>
-        <a href="/lise/">Lise</a>
-        <a href="/kpss/">KPSS</a>
-      </nav>
-    </div>
-    <div class="alt-menu">
-      <nav class="kap alt-menu-ic" aria-label="Ders ve sınıf seçimi">
-        <div class="grup grup-ders">
-        <a href="/ortaokul/fen/8-sinif/"><i class="sim" aria-hidden="true">🔬 </i>Fen</a>
-        <a class="aktif" aria-current="true" href="/ortaokul/matematik/8-sinif/"><i class="sim" aria-hidden="true">➗ </i>Matematik</a>
-        <a href="/ortaokul/sosyal-bilgiler/"><i class="sim" aria-hidden="true">🌍 </i>Sosyal</a>
-        <a href="/ortaokul/turkce/8-sinif/"><i class="sim" aria-hidden="true">📖 </i>Türkçe</a>
-        <a href="/ortaokul/ingilizce/8-sinif/"><i class="sim" aria-hidden="true">🗣️ </i>İngilizce</a>
-        <a href="/ortaokul/din-kulturu/8-sinif/"><i class="sim" aria-hidden="true">🕌 </i>Din</a>
-        <a href="/ortaokul/inkilap-tarihi/8-sinif/"><i class="sim" aria-hidden="true">🏛️ </i>İnkılap</a>
-        </div>
-        <div class="grup grup-sinif">
-        <a href="/ortaokul/matematik/5-sinif/">5. Sınıf</a>
-        <a href="/ortaokul/matematik/6-sinif/">6. Sınıf</a>
-        <a href="/ortaokul/matematik/7-sinif/">7. Sınıf</a>
-        <a class="aktif" aria-current="true" href="/ortaokul/matematik/8-sinif/">8. Sınıf · LGS</a>
-        </div>
-      </nav>
+      <details class="secici">
+        <summary><span>8. Sınıf · Matematik</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/matematik/5-sinif/">5</a><a href="/ortaokul/matematik/6-sinif/">6</a><a href="/ortaokul/matematik/7-sinif/">7</a><a class="aktif" aria-current="true" href="/ortaokul/matematik/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/8-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a class="aktif" aria-current="true" href="/ortaokul/matematik/8-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/turkce/8-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/8-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/8-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a href="/ortaokul/inkilap-tarihi/8-sinif/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>İnkılap</span></a></div>
+        </nav>
+      </details>
     </div>
   </header>
 
-  <section class="sayfa-bas">
+  <section class="ybas">
     <div class="kap">
-      <div class="ekmek"><a href="/ortaokul/matematik/">Matematik</a> › 8. Sınıf</div>
-      <h1>8. Sınıf Matematik</h1>
-      <p>Konu anlatımı, özet ve test.</p>
+      <a class="geri" href="/ortaokul/8-sinif/">‹ 8. Sınıf dersleri</a>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf dersleri">8. Sınıf Matematik</h1></div>
+      <p>12 konu · her konuda anlatım, özet ve test.</p>
     </div>
   </section>
 
   <main class="kap">
-    <section class="bolum">
-      <div class="as-siniflar">
-        <a class="as-sinif renk-mor" href="/ortaokul/matematik/8-sinif/carpanlar-ve-katlar/">
-          <span class="as-sinif-no">8</span>
-          <span class="as-sinif-ikon">🧩</span>
-          <h3>Çarpanlar ve Katlar</h3>
-          <p>Asal çarpanlar, EBOB, EKOK ve aralarında asal sayılar.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-        <a class="as-sinif renk-mavi" href="/ortaokul/matematik/8-sinif/uslu-ifadeler/">
-          <span class="as-sinif-no">8</span>
-          <span class="as-sinif-ikon">🔼</span>
-          <h3>Üslü İfadeler</h3>
-          <p>Tam sayı kuvvetleri, üs kuralları ve bilimsel gösterim.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-        <a class="as-sinif renk-turuncu" href="/ortaokul/matematik/8-sinif/karekoklu-ifadeler/">
-          <span class="as-sinif-no">8</span>
-          <span class="as-sinif-ikon">√</span>
-          <h3>Kareköklü İfadeler</h3>
-          <p>Tam kareler, karekök tahmini, köklü işlemler ve gerçek sayılar.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-        <a class="as-sinif renk-yesil" href="/ortaokul/matematik/8-sinif/veri-analizi/">
-          <span class="as-sinif-no">8</span>
-          <span class="as-sinif-ikon">📊</span>
-          <h3>Veri Analizi</h3>
-          <p>Grafik yorumlama, uygun grafiği seçme ve dönüştürme.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-        <a class="as-sinif renk-mor" href="/ortaokul/matematik/8-sinif/olasilik/">
-          <span class="as-sinif-no">8</span>
-          <span class="as-sinif-ikon">🎲</span>
-          <h3>Basit Olayların Olma Olasılığı</h3>
-          <p>Olası durumlar, eş olasılık ve basit olay olasılığı.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-        <a class="as-sinif renk-mavi" href="/ortaokul/matematik/8-sinif/cebirsel-ifadeler-ve-ozdeslikler/">
-          <span class="as-sinif-no">8</span>
-          <span class="as-sinif-ikon">✖️</span>
-          <h3>Cebirsel İfadeler ve Özdeşlikler</h3>
-          <p>Cebirsel çarpma, özdeşlikler ve çarpanlara ayırma.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-        <a class="as-sinif renk-turuncu" href="/ortaokul/matematik/8-sinif/dogrusal-denklemler/">
-          <span class="as-sinif-no">8</span>
-          <span class="as-sinif-ikon">📈</span>
-          <h3>Doğrusal Denklemler</h3>
-          <p>Denklem çözme, koordinat sistemi, grafik ve eğim.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-        <a class="as-sinif renk-yesil" href="/ortaokul/matematik/8-sinif/esitsizlikler/">
-          <span class="as-sinif-no">8</span>
-          <span class="as-sinif-ikon">⚖️</span>
-          <h3>Eşitsizlikler</h3>
-          <p>Eşitsizlik yazma, sayı doğrusunda gösterme ve çözme.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-        <a class="as-sinif renk-mor" href="/ortaokul/matematik/8-sinif/ucgenler/">
-          <span class="as-sinif-no">8</span>
-          <span class="as-sinif-ikon">📐</span>
-          <h3>Üçgenler</h3>
-          <p>Yardımcı elemanlar, üçgen eşitsizliği, çizim ve Pisagor.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-        <a class="as-sinif renk-mavi" href="/ortaokul/matematik/8-sinif/eslik-ve-benzerlik/">
-          <span class="as-sinif-no">8</span>
-          <span class="as-sinif-ikon">🔷</span>
-          <h3>Eşlik ve Benzerlik</h3>
-          <p>Eş ve benzer çokgenler, benzerlik oranı.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-        <a class="as-sinif renk-turuncu" href="/ortaokul/matematik/8-sinif/donusum-geometrisi/">
-          <span class="as-sinif-no">8</span>
-          <span class="as-sinif-ikon">🪞</span>
-          <h3>Dönüşüm Geometrisi</h3>
-          <p>Öteleme, yansıma, ardışık dönüşümler ve desenler.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-        <a class="as-sinif renk-yesil" href="/ortaokul/matematik/8-sinif/geometrik-cisimler/">
-          <span class="as-sinif-no">8</span>
-          <span class="as-sinif-ikon">🧊</span>
-          <h3>Geometrik Cisimler</h3>
-          <p>Prizma, silindir, piramit ve koni; silindirde alan ve hacim.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-      </div>
-    </section>
+    <ol class="kliste">
+      <li><a href="/ortaokul/matematik/8-sinif/carpanlar-ve-katlar/"><span><b>Çarpanlar ve Katlar</b><small>Asal çarpanlar, EBOB, EKOK ve aralarında asal sayılar.</small></span></a></li>
+      <li><a href="/ortaokul/matematik/8-sinif/uslu-ifadeler/"><span><b>Üslü İfadeler</b><small>Tam sayı kuvvetleri, üs kuralları ve bilimsel gösterim.</small></span></a></li>
+      <li><a href="/ortaokul/matematik/8-sinif/karekoklu-ifadeler/"><span><b>Kareköklü İfadeler</b><small>Tam kareler, karekök tahmini, köklü işlemler ve gerçek sayılar.</small></span></a></li>
+      <li><a href="/ortaokul/matematik/8-sinif/veri-analizi/"><span><b>Veri Analizi</b><small>Grafik yorumlama, uygun grafiği seçme ve dönüştürme.</small></span></a></li>
+      <li><a href="/ortaokul/matematik/8-sinif/olasilik/"><span><b>Basit Olayların Olma Olasılığı</b><small>Olası durumlar, eş olasılık ve basit olay olasılığı.</small></span></a></li>
+      <li><a href="/ortaokul/matematik/8-sinif/cebirsel-ifadeler-ve-ozdeslikler/"><span><b>Cebirsel İfadeler ve Özdeşlikler</b><small>Cebirsel çarpma, özdeşlikler ve çarpanlara ayırma.</small></span></a></li>
+      <li><a href="/ortaokul/matematik/8-sinif/dogrusal-denklemler/"><span><b>Doğrusal Denklemler</b><small>Denklem çözme, koordinat sistemi, grafik ve eğim.</small></span></a></li>
+      <li><a href="/ortaokul/matematik/8-sinif/esitsizlikler/"><span><b>Eşitsizlikler</b><small>Eşitsizlik yazma, sayı doğrusunda gösterme ve çözme.</small></span></a></li>
+      <li><a href="/ortaokul/matematik/8-sinif/ucgenler/"><span><b>Üçgenler</b><small>Yardımcı elemanlar, üçgen eşitsizliği, çizim ve Pisagor.</small></span></a></li>
+      <li><a href="/ortaokul/matematik/8-sinif/eslik-ve-benzerlik/"><span><b>Eşlik ve Benzerlik</b><small>Eş ve benzer çokgenler, benzerlik oranı.</small></span></a></li>
+      <li><a href="/ortaokul/matematik/8-sinif/donusum-geometrisi/"><span><b>Dönüşüm Geometrisi</b><small>Öteleme, yansıma, ardışık dönüşümler ve desenler.</small></span></a></li>
+      <li><a href="/ortaokul/matematik/8-sinif/geometrik-cisimler/"><span><b>Geometrik Cisimler</b><small>Prizma, silindir, piramit ve koni; silindirde alan ve hacim.</small></span></a></li>
+    </ol>
   </main>
 
   <footer class="alt">
@@ -169,6 +82,7 @@
           <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
           <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
           <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
           <li><a href="/kpss/">KPSS</a></li>
         </ul>
       </div>

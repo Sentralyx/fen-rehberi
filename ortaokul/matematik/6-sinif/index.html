@@ -13,104 +13,47 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
-  <link rel="stylesheet" href="/ortak/css/anasayfa.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
 </head>
-<body>
-  <header class="ust ust-iki">
-    <div class="kap ust-ic">
+<body class="y-ders y-liste" style="--d:#6d28d9;--da:#f1ebfd">
+  <header class="yust">
+    <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="ana-menu" aria-label="Bölümler">
-        <a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a>
-        <a href="/lise/">Lise</a>
-        <a href="/kpss/">KPSS</a>
-      </nav>
-    </div>
-    <div class="alt-menu">
-      <nav class="kap alt-menu-ic" aria-label="Ders ve sınıf seçimi">
-        <div class="grup grup-ders">
-        <a href="/ortaokul/fen/6-sinif/"><i class="sim" aria-hidden="true">🔬 </i>Fen</a>
-        <a class="aktif" aria-current="true" href="/ortaokul/matematik/6-sinif/"><i class="sim" aria-hidden="true">➗ </i>Matematik</a>
-        <a href="/ortaokul/sosyal-bilgiler/6-sinif/"><i class="sim" aria-hidden="true">🌍 </i>Sosyal</a>
-        <a href="/ortaokul/turkce/6-sinif/"><i class="sim" aria-hidden="true">📖 </i>Türkçe</a>
-        <a href="/ortaokul/ingilizce/6-sinif/"><i class="sim" aria-hidden="true">🗣️ </i>İngilizce</a>
-        <a href="/ortaokul/din-kulturu/6-sinif/"><i class="sim" aria-hidden="true">🕌 </i>Din</a>
-        <a href="/ortaokul/inkilap-tarihi/"><i class="sim" aria-hidden="true">🏛️ </i>İnkılap</a>
-        </div>
-        <div class="grup grup-sinif">
-        <a href="/ortaokul/matematik/5-sinif/">5. Sınıf</a>
-        <a class="aktif" aria-current="true" href="/ortaokul/matematik/6-sinif/">6. Sınıf</a>
-        <a href="/ortaokul/matematik/7-sinif/">7. Sınıf</a>
-        <a href="/ortaokul/matematik/8-sinif/">8. Sınıf · LGS</a>
-        </div>
-      </nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · Matematik</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/matematik/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/matematik/6-sinif/">6</a><a href="/ortaokul/matematik/7-sinif/">7</a><a href="/ortaokul/matematik/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a class="aktif" aria-current="true" href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/6-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a></div>
+        </nav>
+      </details>
     </div>
   </header>
 
-  <section class="sayfa-bas">
+  <section class="ybas">
     <div class="kap">
-      <div class="ekmek"><a href="/ortaokul/matematik/">Matematik</a> › 6. Sınıf</div>
-      <h1>6. Sınıf Matematik</h1>
-      <p>Konu anlatımı, özet ve test.</p>
+      <a class="geri" href="/ortaokul/6-sinif/">‹ 6. Sınıf dersleri</a>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="6. Sınıf dersleri">6. Sınıf Matematik</h1></div>
+      <p>7 konu · her konuda anlatım, özet ve test.</p>
     </div>
   </section>
 
   <main class="kap">
-    <section class="bolum">
-      <div class="as-siniflar">
-        <a class="as-sinif renk-mor" href="/ortaokul/matematik/6-sinif/carpanlar-ve-katlar/">
-          <span class="as-sinif-no">6</span>
-          <span class="as-sinif-ikon">🧩</span>
-          <h3>Doğal Sayıların Çarpanları ve Katları</h3>
-          <p>Çarpan ve kat, bölünebilme, asal sayılar, ortak bölen ve ortak kat.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-        <a class="as-sinif renk-mavi" href="/ortaokul/matematik/6-sinif/olasilik/">
-          <span class="as-sinif-no">6</span>
-          <span class="as-sinif-ikon">🎲</span>
-          <h3>Veriden Olasılığa</h3>
-          <p>Dene, say, oranla: olasılığı deney verisinden tahmin et.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-        <a class="as-sinif renk-turuncu" href="/ortaokul/matematik/6-sinif/kesirler-ondalik-yuzde/">
-          <span class="as-sinif-no">6</span>
-          <span class="as-sinif-ikon">🍕</span>
-          <h3>Kesirler, Ondalık Gösterim, Yüzde ve Uzunluk Ölçme</h3>
-          <p>Basamak değerinden yüzde problemlerine: kesir, ondalık, yüzde ve uzunluk.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-        <a class="as-sinif renk-yesil" href="/ortaokul/matematik/6-sinif/istatistik/">
-          <span class="as-sinif-no">6</span>
-          <span class="as-sinif-ikon">📊</span>
-          <h3>İstatistiksel Araştırma Süreci</h3>
-          <p>Sor, veri topla, özetle; sonra sonuçları sorgula.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-        <a class="as-sinif renk-mor" href="/ortaokul/matematik/6-sinif/geometrik-sekiller/">
-          <span class="as-sinif-no">6</span>
-          <span class="as-sinif-ikon">📐</span>
-          <h3>Geometrik Şekiller</h3>
-          <p>Paralel doğrulardan dörtgenlere: açıları ve köşegenleri keşfet.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-        <a class="as-sinif renk-mavi" href="/ortaokul/matematik/6-sinif/cebirsel-dusunme/">
-          <span class="as-sinif-no">6</span>
-          <span class="as-sinif-ikon">⚖️</span>
-          <h3>İşlemlerle Cebirsel Düşünme ve Değişimler</h3>
-          <p>Harflerle düşün: ifadeler, örüntü kuralları ve algoritmalar.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-        <a class="as-sinif renk-turuncu" href="/ortaokul/matematik/6-sinif/geometrik-nicelikler/">
-          <span class="as-sinif-no">6</span>
-          <span class="as-sinif-ikon">📏</span>
-          <h3>Geometrik Nicelikler</h3>
-          <p>Alanı keşfet, pi sayısını ölçerek bul, yay uzunluğunu hesapla.</p>
-          <span class="as-git">Konuya git →</span>
-        </a>
-      </div>
-    </section>
+    <ol class="kliste">
+      <li><a href="/ortaokul/matematik/6-sinif/carpanlar-ve-katlar/"><span><b>Doğal Sayıların Çarpanları ve Katları</b><small>Çarpan ve kat, bölünebilme, asal sayılar, ortak bölen ve ortak kat.</small></span></a></li>
+      <li><a href="/ortaokul/matematik/6-sinif/olasilik/"><span><b>Veriden Olasılığa</b><small>Dene, say, oranla: olasılığı deney verisinden tahmin et.</small></span></a></li>
+      <li><a href="/ortaokul/matematik/6-sinif/kesirler-ondalik-yuzde/"><span><b>Kesirler, Ondalık Gösterim, Yüzde ve Uzunluk Ölçme</b><small>Basamak değerinden yüzde problemlerine: kesir, ondalık, yüzde ve uzunluk.</small></span></a></li>
+      <li><a href="/ortaokul/matematik/6-sinif/istatistik/"><span><b>İstatistiksel Araştırma Süreci</b><small>Sor, veri topla, özetle; sonra sonuçları sorgula.</small></span></a></li>
+      <li><a href="/ortaokul/matematik/6-sinif/geometrik-sekiller/"><span><b>Geometrik Şekiller</b><small>Paralel doğrulardan dörtgenlere: açıları ve köşegenleri keşfet.</small></span></a></li>
+      <li><a href="/ortaokul/matematik/6-sinif/cebirsel-dusunme/"><span><b>İşlemlerle Cebirsel Düşünme ve Değişimler</b><small>Harflerle düşün: ifadeler, örüntü kuralları ve algoritmalar.</small></span></a></li>
+      <li><a href="/ortaokul/matematik/6-sinif/geometrik-nicelikler/"><span><b>Geometrik Nicelikler</b><small>Alanı keşfet, pi sayısını ölçerek bul, yay uzunluğunu hesapla.</small></span></a></li>
+    </ol>
   </main>
 
   <footer class="alt">
@@ -134,6 +77,7 @@
           <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
           <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
           <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
           <li><a href="/kpss/">KPSS</a></li>
         </ul>
       </div>
