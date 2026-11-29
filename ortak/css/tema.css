@@ -194,3 +194,24 @@ body { --d: #0f766e; --da: #e3f5f2; background: #f7f8fa; }
 .secici { min-width: 0; }
 .secici > summary > span { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 @media (max-width: 360px) { .secici > summary { font-size: .8rem; padding: 7px 10px; gap: 5px; } }
+
+/* ===== Geniş ekran: sayfa üst menüyle aynı genişliği kullanır (telefon ve tablet etkilenmez) ===== */
+@media (min-width: 901px) {
+  .y-ana main, .y-liste main { max-width: 1120px; }
+  .y-ana main { padding-top: 28px; }
+  .asoru { font-size: 2.1rem; }
+  .bizgara { grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .bkutu { min-height: 210px; padding: 20px; }
+  .aekler { gap: 16px; }
+  .aekler a { padding: 20px; }
+  .y-ana .ason { grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .abolum { padding: 24px; }
+  .asinif { gap: 14px; }
+  .asinif a { padding: 20px 4px; font-size: 2rem; }
+  .asinif small { font-size: .8rem; }
+  .aders { grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .aders a { padding: 18px 16px; font-size: 1.02rem; }
+  .kliste, .y-ders .aekler { max-width: none; }
+  .kliste { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .fen-siniflar { max-width: none; }
+}
