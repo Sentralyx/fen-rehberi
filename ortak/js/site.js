@@ -71,3 +71,111 @@
     bag.hidden = false;
   } catch (e) { /* tarayıcı saklamaya izin vermiyorsa bağlantı gösterilmez */ }
 })();
+
+// Merkezi arka plan: sayfanın adresinden en özel tanımı seçer. Kaynak: fen-araclar/arkaplan/
+(function () {
+  var TANIM = {"platform": {"g": {"masaustu": "/ortak/img/arkaplan/platform/masaustu.webp?v=15780db7", "mobil": "/ortak/img/arkaplan/platform/mobil.webp?v=ea42328c"}, "karartma": 0, "konum": "12% top"}};
+  var kok = document.documentElement, govde = document.body;
+  // Kendi manzarası olan sayfalar ve elle kapatılanlar dışarıda kalır
+  if (govde.classList.contains("y-ortaokul") || govde.getAttribute("data-arkaplan") === "kapali") return;
+
+  // Genelden özele anahtar zinciri. arkaplan_sistemi.py içindeki zincir() ile aynı kural.
+  function zincir(yol) {
+    var p = yol.replace(/index\.html$/, "").split("/").filter(Boolean);
+    if (/^(ortaokul|lise|yks|kpss)$/.test(p[0] || "")) {
+      for (var i = 2; i < p.length; i++) {
+        if (/^\d+-sinif$/.test(p[i])) { p.splice(1, 0, p.splice(i, 1)[0]); break; }
+      }
+    }
+    return ["platform"].concat(p.map(function (_, n) { return p.slice(0, n + 1).join("/"); }));
+  }
+
+  // Renk ve test_sade her seviyeden alta geçer. Görünüm ayarları ise ait oldukları görselle birlikte gelir:
+  // kendi görseli olan seviye üsttekilerin ayarını devralmaz; görselsiz alt seviye yalnız yazdığını değiştirir.
+  var GORUNUM = ["opaklik", "karartma", "bulaniklik", "konum", "animasyon"];
+  var ayar = {}, adaylar = [];
+  zincir(window.location.pathname).forEach(function (anahtar, sira, tumu) {
+    if (!Object.prototype.hasOwnProperty.call(TANIM, anahtar)) return;
+    var t = TANIM[anahtar];
+    if (t.yalniz_bu_sayfa && sira !== tumu.length - 1) return;   // alt sayfalara geçmez
+    if (t.kapali) { ayar = {}; adaylar = []; }
+    if (t.renk) ayar.renk = t.renk;
+    if (typeof t.test_sade === "boolean") ayar.test_sade = t.test_sade;
+    if (t.g) adaylar.unshift({ g: t.g, a: {} });     // en özel görsel en önde
+    if (adaylar.length) GORUNUM.forEach(function (k) { if (k in t) adaylar[0].a[k] = t[k]; });
+  });
+
+  if (ayar.renk) {
+    govde.style.setProperty("--d", ayar.renk[0]);
+    govde.style.setProperty("--da", ayar.renk[1]);
+  }
+  var testSade = ayar.test_sade !== false;
+  var testSayfasi = govde.getAttribute("data-sayfa") === "test" || /\/test(ler)?(\/|$)/.test(window.location.pathname);
+  if (!adaylar.length || (testSade && testSayfasi)) return;
+
+  var telefon = window.matchMedia("(max-width: 700px)");
+  var katman = null, resim = null, istek = 0;
+
+  function sayi(deger, yoksa) { return typeof deger === "number" ? deger : yoksa; }
+
+  function katmanKur(a) {
+    kaldir();
+    katman = document.createElement("div");
+    katman.className = "ap-katman";
+    katman.setAttribute("aria-hidden", "true");
+    resim = document.createElement("div");
+    resim.className = "ap-resim" + (a.animasyon && a.animasyon !== "yok" ? " ap-" + a.animasyon : "");
+    var ortu = document.createElement("div");
+    ortu.className = "ap-ortu";
+    ortu.style.opacity = sayi(a.karartma, 0.2);
+    var bulanik = sayi(a.bulaniklik, 0);
+    if (bulanik > 0) {
+      resim.style.filter = "blur(" + bulanik + "px)";
+      resim.style.top = resim.style.right = resim.style.bottom = resim.style.left = (-2 * bulanik) + "px";
+    }
+    resim.style.opacity = sayi(a.opaklik, 1);
+    resim.style.backgroundPosition = a.konum || "center center";
+    katman.appendChild(resim);
+    katman.appendChild(ortu);
+    govde.insertBefore(katman, govde.firstChild);
+  }
+
+  // Görsel önce ayrı yüklenir; yalnız sorunsuz açılırsa sayfaya uygulanır. Bozuksa bir üst seviye denenir.
+  function yukle() {
+    var sira = ++istek, i = 0;
+    (function dene() {
+      if (i >= adaylar.length) { kaldir(); return; }
+      var aday = adaylar[i++], g = aday.g;
+      var adres = (telefon.matches ? g.mobil || g.masaustu : g.masaustu || g.mobil);
+      var deneme = new Image();
+      deneme.onload = function () {
+        if (sira !== istek) return;
+        katmanKur(aday.a);
+        resim.style.backgroundImage = 'url("' + adres + '")';
+        kok.classList.add("ap-var");
+      };
+      deneme.onerror = function () { if (sira === istek) dene(); };
+      deneme.src = adres;
+    })();
+  }
+  function kaldir() {
+    if (katman) { govde.removeChild(katman); katman = resim = null; }
+    kok.classList.remove("ap-var");
+  }
+
+  // Konu sayfasındaki test ekranın ortasına gelince arka plan sadeleşir
+  var test = document.querySelector("section.test");
+  if (testSade && test && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (g) {
+      kok.classList.toggle("ap-sade", g[g.length - 1].isIntersecting);
+    }, { rootMargin: "-40% 0px -40% 0px" }).observe(test);
+  }
+
+  function basla() {
+    yukle();
+    if (telefon.addEventListener) telefon.addEventListener("change", yukle);
+  }
+  // Sayfanın kendi içeriği yüklendikten sonra
+  if (document.readyState === "complete") basla();
+  else window.addEventListener("load", basla);
+})();
