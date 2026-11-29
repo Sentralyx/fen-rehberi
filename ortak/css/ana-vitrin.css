@@ -1,0 +1,149 @@
+/* Ana sayfa, «eğitim kampüsü». Kaynak: fen-araclar/tema/ana/ana-vitrin.css · Yalnız .y-kampus etkilenir. */
+body.y-kampus { background: #e1e0f0; }
+.y-kampus ul, .y-kampus ol { list-style: none; margin: 0; padding: 0; }
+.y-kampus a:focus-visible { outline: 3px solid #f59e0b; outline-offset: 3px; }
+
+/* --- Üst menü: sayfayla birlikte kayar, görselin üstünü kapatmaz --- */
+.y-kampus .yust { position: relative; background: #07204d; }
+.y-kampus .yust .kap, .y-kampus .alt .kap { max-width: 1480px; }
+.y-kampus .yust-ic { height: 64px; }
+.y-kampus .yust .logo-ikon { width: 44px; height: 44px; border-radius: 12px; }
+.y-kampus .yust .logo-ikon svg { width: 30px; height: 30px; }
+.y-kampus .yust .logo-yazi { font-size: 1.35rem; }
+.y-kampus .yust .logo-yazi small { color: #2dd4bf; font-size: 1rem; }
+.a-menu { display: none; flex: 1; justify-content: center; gap: 4px; margin: 0 12px; }
+.a-menu a { padding: 8px 16px; border-radius: 99px; color: #fff; text-decoration: none; font-weight: 800; font-size: .95rem; white-space: nowrap; }
+.a-menu a:hover { background: rgba(255, 255, 255, .12); }
+.a-menu a[aria-current] { background: linear-gradient(180deg, #0e7ea8, #0a5c86); }
+
+.y-kampus main.a-sahne { position: relative; isolation: isolate; padding: 0 0 22px; }
+.a-ic { width: calc(100% - 20px); max-width: 1448px; margin: 0 auto; }
+
+/* --- Karşılama. Telefonda: yazı üstte, kampüs binası altta (yalnız küçük görsel yüklenir) --- */
+.a-kahraman { position: relative; display: flex; flex-direction: column; background: linear-gradient(180deg, #07204d, #0d3a78); }
+.a-karsilama { padding: 20px 16px 8px; color: #fff; }
+.y-kampus .a-karsilama h1 { margin: 0; font-size: clamp(1.9rem, 8.6vw, 3.1rem); font-weight: 900; line-height: 1.12; color: #fff; }
+.a-karsilama h1 em { position: relative; display: inline-block; font-style: normal; color: #ffd21f; }
+.a-karsilama h1 em::after { content: ""; position: absolute; left: 0; right: -6px; bottom: -4px; height: 5px; border-radius: 50%; background: #ffd21f; transform: rotate(-1.4deg); }
+.a-karsilama p { max-width: 420px; margin: 14px 0 0; font-size: 1rem; font-weight: 700; line-height: 1.45; }
+.a-karsilama .a-ucretsiz { margin-top: 8px; font-size: .84rem; color: #bfe3ff; }
+@media (max-width: 699px) {
+  .a-kahraman::after { content: ""; display: block; width: 100%; aspect-ratio: 1000 / 420; background: url(/ortak/img/ana/sahne-mobil.webp) center / cover;
+    -webkit-mask-image: linear-gradient(180deg, transparent, #000 16%); mask-image: linear-gradient(180deg, transparent, #000 16%); }
+}
+
+/* --- Panel --- */
+.a-panel { position: relative; z-index: 2; margin-top: -10px; padding: 12px 10px 4px; border: 3px solid #fff; border-radius: 22px; background: rgba(240, 245, 255, .97); box-shadow: 0 18px 44px rgba(8, 30, 80, .28); }
+.y-kampus .a-panel .ydevam { margin-bottom: 12px; }
+
+/* --- Dört bölüm kartı --- */
+.y-kampus .a-kartlar { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.a-kartlar li { display: flex; }
+.a-kart { position: relative; flex: 1; min-width: 0; min-height: 168px; overflow: hidden; border-radius: 18px; color: #fff; text-decoration: none; background: linear-gradient(112deg, var(--a), var(--b)); box-shadow: 0 8px 18px var(--g), inset 0 0 0 2px rgba(255, 255, 255, .25); transition: transform .18s, box-shadow .18s; }
+.a-ortaokul { --a: #0f7a30; --b: #2f9e22; --g: rgba(15, 122, 48, .35); --ok: #0f7a30; }
+.a-lise { --a: #08479e; --b: #0f6fd6; --g: rgba(8, 71, 158, .35); --ok: #0a57b8; }
+.a-yks { --a: #3f1585; --b: #7a22c9; --g: rgba(80, 25, 150, .35); --ok: #5b1db0; }
+.a-kpss { --a: #a64307; --b: #e5720a; --g: rgba(180, 75, 10, .35); --ok: #a84608; }
+.a-cizim { position: absolute; right: 0; bottom: 0; width: 80%; max-width: 190px; height: auto; pointer-events: none; }
+.a-kart-yazi { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 12px 12px 0; line-height: 1.25; text-shadow: 0 2px 8px rgba(0, 0, 0, .6); }
+.a-kart-yazi b { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; font-size: 1.35rem; font-weight: 900; }
+.a-kart-yazi .si { width: 26px; height: 26px; flex: none; }
+.a-kart-yazi span { font-size: .84rem; font-weight: 800; }
+.a-kart-yazi em { margin-top: 6px; padding: 2px 10px; border-radius: 99px; background: rgba(255, 255, 255, .92); color: #1e293b; font-style: normal; font-weight: 900; font-size: .7rem; text-shadow: none; }
+.a-kart i { position: absolute; right: 10px; bottom: 10px; display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 50%; background: #fff; color: var(--ok); font-style: normal; font-weight: 900; font-size: 1.35rem; line-height: 1; box-shadow: 0 3px 10px rgba(0, 0, 0, .28); }
+@media (hover: hover) { .a-kart:hover { transform: translateY(-6px); box-shadow: 0 18px 32px var(--g), 0 0 0 4px #fff; } .a-kart:hover i { transform: translateX(3px); } }
+.a-kart:active { transform: scale(.98); }
+
+/* --- Günün Bilgisi --- */
+.a-bilgi { position: relative; display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 2px 8px; margin-top: 12px; padding: 10px 14px 14px; overflow: hidden; border-radius: 18px; background: linear-gradient(100deg, #061c47, #0a2c63); color: #fff; box-shadow: 0 8px 20px rgba(6, 28, 71, .3); }
+.a-kitap { width: 54px; height: 54px; padding: 7px; border-radius: 16px; background: #fff; object-fit: contain; box-shadow: 0 3px 10px rgba(0, 0, 0, .25); }
+.y-kampus .a-bilgi h2 { margin: 0; font-size: 1.2rem; font-weight: 900; color: #fff; white-space: nowrap; }
+.a-bilgi h2 em { font-style: normal; color: #ffd21f; }
+.a-bilgi p { position: relative; z-index: 1; grid-column: 1 / -1; margin: 0; font-size: 1rem; font-weight: 700; line-height: 1.45; }
+.a-beyin { position: absolute; right: -40px; top: 0; width: 230px; height: auto; opacity: .45; pointer-events: none; }
+
+/* --- Hızlı erişim --- */
+.y-kampus .a-hizli { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; }
+.a-hizli li { display: flex; }
+.a-hizli a { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 86px; padding: 10px 6px; border-radius: 16px; background: linear-gradient(110deg, #061c47, #0b336f); color: #fff; text-align: center; text-decoration: none; box-shadow: 0 6px 14px rgba(6, 28, 71, .25); transition: transform .15s, background .15s; }
+.a-hizli img { width: 42px; height: 38px; object-fit: contain; flex: none; }
+.a-hizli span { display: flex; flex-direction: column; line-height: 1.25; }
+.a-hizli b { font-size: .9rem; font-weight: 900; }
+.a-hizli small { display: none; font-size: .82rem; font-weight: 700; color: #cfe0ff; }
+.a-hizli i { display: none; margin-left: auto; font-style: normal; font-size: 1.8rem; line-height: 1; }
+@media (hover: hover) { .a-hizli a:hover { transform: translateY(-3px); background: linear-gradient(110deg, #0a2c63, #12509f); } }
+
+/* --- Son eklenen konular --- */
+.y-kampus .a-baslik { display: flex; align-items: center; gap: 10px; margin: 18px 4px 10px; font-size: 1.2rem; font-weight: 900; color: #0c1c4b; }
+.a-baslik::before { content: ""; width: 7px; height: 22px; border-radius: 6px; background: #ffc21a; }
+.y-kampus .ason { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.y-kampus .ason a { box-shadow: 0 5px 14px rgba(24, 45, 100, .12); }
+.y-kampus .alt { margin-top: 0; position: relative; background: #07204d; }
+.y-kampus .alt a { color: #e2e8f8; }
+.y-kampus .alt p { color: #cbd5ee; }
+
+/* --- Tablet ve üstü: yazı solda, kampüs sağda --- */
+@media (min-width: 700px) {
+  /* Sahne tek parça: üstte kampüs, yanlarda bütün süsler. Zemin rengi görselin alt tonudur. */
+  .y-kampus main.a-sahne { background: #e1e0f0 url(/ortak/img/ana/sahne.webp) center top / max(100%, 940px) auto no-repeat; }
+  .a-kahraman { display: block; height: clamp(300px, 23vw, 460px); background: none; }
+  /* Yazının arkasında lacivert perde; solundaki laboratuvar ve sağındaki bina açık kalır */
+  .a-karsilama { position: absolute; left: 0; top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; width: 62%; padding: 0 12% 14px 3%; text-shadow: 0 2px 12px rgba(3, 15, 45, .85);
+    background: linear-gradient(90deg, rgba(5, 24, 62, .9) 0, rgba(5, 24, 62, .86) 55%, rgba(5, 24, 62, 0) 100%); }
+  .y-kampus .a-karsilama h1 { font-size: clamp(2.1rem, 3.3vw, 3.5rem); }
+  .a-karsilama p { max-width: 380px; }
+  .a-panel { margin-top: -18px; padding: 16px 18px 8px; }
+  .a-bilgi { display: flex; gap: 18px; padding: 8px 190px 8px 12px; min-height: 84px; }
+  .a-kitap { width: 60px; height: 60px; flex: none; border-radius: 50%; }
+  .y-kampus .a-bilgi h2 { flex: none; padding-right: 18px; border-right: 2px solid rgba(255, 255, 255, .4); font-size: 1.4rem; }
+  .a-bilgi p { font-size: 1.02rem; }
+  .a-beyin { right: 0; top: 50%; transform: translateY(-50%); width: 340px; opacity: 1; -webkit-mask-image: linear-gradient(90deg, transparent, #000 55%); mask-image: linear-gradient(90deg, transparent, #000 55%); }
+  .a-hizli a { flex-direction: row; justify-content: flex-start; gap: 12px; padding: 10px 14px; min-height: 76px; text-align: left; }
+  .a-hizli b { font-size: 1.05rem; }
+  .a-hizli small { display: block; }
+  .a-hizli i { display: block; }
+  .y-kampus .ason { grid-template-columns: repeat(3, 1fr); gap: 14px; }
+}
+@media (min-width: 700px) and (max-width: 1099px) { .a-hizli small, .a-hizli i { display: none; } }
+
+/* --- Geniş ekran --- */
+@media (min-width: 1100px) {
+  .y-kampus .a-kartlar { grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .a-kart { min-height: 176px; }
+  .a-kart-yazi { padding: 16px 16px 0; }
+  .a-kart-yazi b { font-size: 1.7rem; }
+  .a-kart-yazi span { font-size: .95rem; }
+  .a-karsilama { left: 17%; width: 36%; padding: 0 4% 14px 2.5%;
+    background: linear-gradient(90deg, rgba(5, 24, 62, 0) 0, rgba(5, 24, 62, .88) 14%, rgba(5, 24, 62, .82) 66%, rgba(5, 24, 62, 0) 100%); }
+  .a-hizli { gap: 16px; }
+  .a-hizli img { width: 54px; height: 48px; }
+  .a-hizli a { padding: 10px 22px; gap: 18px; }
+  .a-hizli b { font-size: 1.2rem; }
+  .y-kampus .alt-izgara { grid-template-columns: 1.1fr 1.5fr 1.2fr; }
+  .y-kampus .alt ul { columns: 2; column-gap: 24px; }
+  .y-kampus .alt li { break-inside: avoid; }
+}
+@media (min-width: 1280px) { .y-kampus .a-menu { display: flex; } }
+@media (max-width: 1279px) { .y-kampus .secici { margin-left: auto; } }
+/* Daha dar ekranda panelin yanında yer yoktur: süslerden ince dilimler sızmasın diye karşılamanın altı düz zemindir */
+@media (min-width: 700px) and (max-width: 1499px) {
+  .y-kampus main.a-sahne { background:
+    linear-gradient(180deg, rgba(225, 224, 240, 0) calc(clamp(300px, 23vw, 460px) - 70px), #e1e0f0 clamp(300px, 23vw, 460px)),
+    #e1e0f0 url(/ortak/img/ana/sahne.webp) center top / max(100%, 940px) auto no-repeat; }
+}
+
+/* Tablette küre daha yukarıda kaldığı için geçiş de daha yukarıdan başlar */
+@media (min-width: 700px) and (max-width: 1099px) {
+  .y-kampus main.a-sahne { background:
+    linear-gradient(180deg, rgba(225, 224, 240, 0) 170px, #e1e0f0 232px),
+    #e1e0f0 url(/ortak/img/ana/sahne.webp) center top / max(100%, 940px) auto no-repeat; }
+}
+
+/* Geniş ekran: panel daralır, görselin iki yanındaki süsler açıkta kalır; sahne alttan kesilmez */
+@media (min-width: 1500px) {
+  .y-kampus .a-panel { max-width: min(1420px, 72.4vw); }
+  .y-kampus main.a-sahne { min-height: 56.3vw; }
+}
+
+@media (prefers-reduced-motion: reduce) { .y-kampus * { transition: none !important; } }
+@media print { .a-kahraman, .a-hizli { display: none !important; } }

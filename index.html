@@ -13,15 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/ana-vitrin.css">
 </head>
-<body class="y-ana">
+<body class="y-kampus" data-arkaplan="kapali">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
         <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
         <span class="logo-yazi"><small>Ders</small>Rehberi</span>
       </a>
-      <nav class="o-menu" aria-label="Ana menü"><a href="/" aria-current="true">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <nav class="a-menu" aria-label="Ana menü"><a href="/" aria-current="page">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
       <details class="secici">
         <summary><span>Menü</span></summary>
         <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
@@ -36,27 +37,53 @@
     </div>
   </header>
 
-  <main class="kap">
-    <h1 class="asoru">Nereden başlayalım?</h1>
-    <p class="aalt">Ücretsiz · Üyelik gerekmez</p>
-    <a id="devam" class="ydevam" hidden><span><small>Kaldığın yerden devam et</small><b></b></span></a>
-    <div class="bizgara">
-      <a class="bkutu" href="/ortaokul/" style="--d:#0f766e;--da:#e3f5f2"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6V5a3 3 0 0 1 6 0v1M5 21V11a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v10zM8 21v-6h8v6M8 17.5h8M10 10h4"/></svg></span><b>Ortaokul</b><small>5-8. sınıf · LGS</small></a>
-      <a class="bkutu yakinda" href="/lise/" style="--d:#1d4ed8;--da:#e8effd"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg></span><b>Lise</b><small>9-12. sınıf dersleri</small><em>Hazırlanıyor</em></a>
-      <a class="bkutu yakinda" href="/yks/" style="--d:#6d28d9;--da:#f1ebfd"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18H6zM9 8l1 1 2-2M9 14l1 1 2-2M14 9h2M14 15h2"/></svg></span><b>YKS</b><small>TYT · AYT hazırlık</small><em>Hazırlanıyor</em></a>
-      <a class="bkutu" href="/kpss/" style="--d:#b45309;--da:#fcf1e3"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><b>KPSS</b><small>Genel Yetenek · Genel Kültür · ÖABT</small></a>
+  <main class="a-sahne">
+    <div class="a-kahraman">
+      <div class="a-karsilama">
+        <h1>Öğrenmenin <br>Her Aşamasında <br><em>Yanındayız</em></h1>
+        <p>Konu anlatımları, özetler, testler ve etkileşimli içeriklerle hedeflerine daha kolay ulaş.</p>
+        <p class="a-ucretsiz">Ücretsiz · Üyelik gerekmez</p>
+      </div>
     </div>
-    <div class="aekler">
-      <a href="/ortaokul/fen/oyunlar/"><b>Sınıfta açılacak oyunlar</b><small>Öğretmenler için · şimdilik Fen</small></a>
-      <a href="/ortaokul/fen/deneyler/"><b>Deney Köşesi</b><small>Evde basit fen deneyleri</small></a>
-    </div>
-    <h2 class="abaslik">Son eklenen konular</h2>
+
+    <div class="a-ic a-panel">
+      <a id="devam" class="ydevam" hidden><span><small>Kaldığın yerden devam et</small><b></b></span></a>
+      <ul class="a-kartlar">
+        <li><a class="a-kart a-ortaokul" href="/ortaokul/"><img class="a-cizim" src="/ortak/img/ana/k-ortaokul.webp" width="313" height="204" alt="" decoding="async"><span class="a-kart-yazi"><b><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6V5a3 3 0 0 1 6 0v1M5 21V11a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v10zM8 21v-6h8v6M8 17.5h8M10 10h4"/></svg>Ortaokul</b><span>5-8. Sınıf • LGS</span></span><i aria-hidden="true">→</i></a></li>
+        <li><a class="a-kart a-lise" href="/lise/"><img class="a-cizim" src="/ortak/img/ana/k-lise.webp" width="361" height="204" alt="" decoding="async"><span class="a-kart-yazi"><b><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg>Lise</b><span>9-12. Sınıf</span><em>Hazırlanıyor</em></span><i aria-hidden="true">→</i></a></li>
+        <li><a class="a-kart a-yks" href="/yks/"><img class="a-cizim" src="/ortak/img/ana/k-yks.webp" width="231" height="204" alt="" decoding="async"><span class="a-kart-yazi"><b><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18H6zM9 8l1 1 2-2M9 14l1 1 2-2M14 9h2M14 15h2"/></svg>YKS</b><span>TYT • AYT</span><span>Üniversite Hazırlık</span><em>Hazırlanıyor</em></span><i aria-hidden="true">→</i></a></li>
+        <li><a class="a-kart a-kpss" href="/kpss/"><img class="a-cizim" src="/ortak/img/ana/k-kpss.webp" width="216" height="204" alt="" decoding="async"><span class="a-kart-yazi"><b><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>KPSS</b><span>Genel Yetenek</span><span>Genel Kültür • ÖABT</span></span><i aria-hidden="true">→</i></a></li>
+      </ul>
+      <aside class="a-bilgi" aria-labelledby="a-bilgi-baslik">
+        <img class="a-kitap" src="/ortak/img/ortaokul/ders-turkce.webp" width="70" height="48" alt="" decoding="async">
+        <h2 id="a-bilgi-baslik">Günün <em>Bilgisi</em></h2>
+        <p id="gunun-bilgisi">Güneş’ten çıkan ışık Dünya’ya yaklaşık 8 dakika 20 saniyede ulaşır.</p>
+        <img class="a-beyin" src="/ortak/img/ana/beyin.webp" width="350" height="81" alt="" decoding="async">
+      </aside>
+      <script>
+        (function () {
+          var bilgiler = ["Güneş’ten çıkan ışık Dünya’ya yaklaşık 8 dakika 20 saniyede ulaşır.", "Yetişkin bir insanın iskeletinde genellikle 206 kemik bulunur.", "Ses boşlukta yayılamaz; bu yüzden uzay boşluğunda ses iletilmez.", "Ahtapotların üç kalbi vardır.", "Bir yıldırım kanalı, Güneş’in yüzeyinden daha yüksek sıcaklığa ulaşır.", "DNA’da dört çeşit nükleotit bulunur: adenin, timin, guanin ve sitozin.", "Saf su, en yoğun hâline yaklaşık 4 °C’de ulaşır.", "Buz, sıvı sudan daha az yoğun olduğu için suda yüzer.", "Saf su deniz seviyesinde yaklaşık 100 °C’de kaynar, 0 °C’de donar.", "Işık boşlukta saniyede yaklaşık 300 000 kilometre yol alır.", "Ay kendi ışığını üretmez; Güneş’ten aldığı ışığı yansıtır.", "Güneş bir yıldızdır ve Dünya’ya en yakın yıldızdır.", "Güneş sisteminin en büyük gezegeni Jüpiter’dir.", "Güneş’e en yakın gezegen Merkür’dür.", "Güneş sisteminin en sıcak gezegeni Venüs’tür; yoğun atmosferi ısıyı tutar.", "Mars’ın kızıl görünmesinin başlıca nedeni yüzeyindeki demir oksittir.", "Dünya yüzeyinin yaklaşık yüzde 71’i suyla kaplıdır.", "Kuru havanın yaklaşık yüzde 78’i azot, yüzde 21’i oksijendir.", "Bitkiler fotosentezde ışık, su ve karbondioksitle besin üretir, oksijen verir.", "Mantarlar bitki değildir; fotosentezle kendi besinlerini üretemezler.", "Yarasalar gerçek anlamda uçabilen tek memeli grubudur.", "Balinalar balık değildir; akciğerleriyle solunum yapan memelilerdir.", "Örümcekler böcek değildir: örümceklerin sekiz, böceklerin altı bacağı vardır.", "İnsanın olgun alyuvarlarında çekirdek bulunmaz.", "Alyuvarlar oksijeni, yapılarındaki hemoglobin sayesinde taşır.", "Uyluk kemiği, insan vücudundaki en uzun kemiktir.", "Elmas ve grafit, farklı biçimde dizilmiş karbon atomlarından oluşur.", "Cıva, oda sıcaklığında sıvı hâlde bulunan bir metaldir.", "Mıknatıs demiri çeker; ancak her metali çekmez.", "Beyaz ışık bir prizmadan geçince renklerine ayrılır.", "Ses, suda havadakinden daha hızlı yayılır.", "Işık sesten çok daha hızlıdır; bu yüzden şimşeği gök gürültüsünden önce algılarız.", "Bir cismin kütlesi Ay’da değişmez, ağırlığı ise azalır.", "Kuvvetin birimi newtondur ve N harfiyle gösterilir.", "Yer sarsıntılarını kaydeden aletlere sismograf denir.", "2, çift olan tek asal sayıdır.", "1 sayısı asal sayı değildir.", "Düzlemdeki bir üçgenin iç açılarının toplamı 180 derecedir.", "Düzlemdeki bir dörtgenin iç açılarının toplamı 360 derecedir.", "π sayısı, bir çemberin çevresinin çapına oranıdır.", "π sayısının ondalık gösterimi sonsuza kadar sürer ve devirli değildir.", "Sıfırdan farklı her sayının sıfırıncı kuvveti 1’dir.", "Ardışık iki doğal sayının toplamı her zaman tek sayıdır.", "Rakamlarının toplamı 3’e bölünen bir doğal sayı da 3’e bölünür.", "1 litrelik hacim, 1 desimetreküpe eşittir.", "Ekvator, Dünya’yı Kuzey ve Güney Yarım Küre olarak ikiye ayırır.", "Büyük Okyanus, Dünya’nın en geniş ve en derin okyanusudur.", "Türkiye’nin en yüksek noktası Ağrı Dağı’ndadır.", "Van Gölü, yüzölçümü bakımından Türkiye’nin en büyük gölüdür.", "Kaynağından denize kadar Türkiye içinde akan en uzun ırmak Kızılırmak’tır.", "Yüzölçümü bakımından Türkiye’nin en büyük ili Konya’dır.", "İstanbul Boğazı, Karadeniz ile Marmara Denizi’ni birbirine bağlar.", "Türkiye Büyük Millet Meclisi 23 Nisan 1920’de açıldı.", "Türkiye’de Cumhuriyet 29 Ekim 1923’te ilan edildi.", "Yeni Türk harfleri 1 Kasım 1928’de kanunla kabul edildi.", "Bilinen en eski yazı sistemlerinden biri, Sümerlerin kullandığı çivi yazısıdır.", "Türk alfabesinde 29 harf vardır: 8’i ünlü, 21’i ünsüzdür.", "Şanlıurfa’daki Göbeklitepe’nin geçmişi 11 bin yıldan daha eskiye uzanır."];
+          var yazi = document.getElementById("gunun-bilgisi");
+          function goster() {
+            var t = new Date();
+            var gun = Math.floor(Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()) / 86400000);
+            var metin = bilgiler[gun % bilgiler.length];
+            if (yazi.textContent !== metin) yazi.textContent = metin;
+          }
+          goster();
+          document.addEventListener("visibilitychange", goster);
+          setInterval(goster, 600000);
+        })();
+      </script>
+      <nav aria-label="Hızlı erişim"><ul class="a-hizli"><li><a href="/ortaokul/fen/oyunlar/"><img src="/ortak/img/ortaokul/oyun.webp" width="47" height="33" alt="" decoding="async"><span><b>Oyun Merkezi</b><small>Fen Bilimleri oyunları</small></span><i aria-hidden="true">›</i></a></li><li><a href="/ortaokul/fen/deneyler/"><img src="/ortak/img/ortaokul/deney.webp" width="38" height="40" alt="" decoding="async"><span><b>Deney Köşesi</b><small>Evde basit fen deneyleri</small></span><i aria-hidden="true">›</i></a></li><li><a href="/ortaokul/8-sinif/"><img src="/ortak/img/ortaokul/kupa.webp" width="44" height="37" alt="" decoding="async"><span><b>LGS Merkezi</b><small>8. sınıf dersleri</small></span><i aria-hidden="true">›</i></a></li></ul></nav>
+      <h2 class="a-baslik">Son Eklenen Konular</h2>
     <ol class="ason">
       <li><a href="/ortaokul/turkce/8-sinif/anlatim-bozukluklari/" style="--d:#be123c;--da:#fdeaee"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg></span><span class="dad"><b>Anlatım Bozuklukları</b><small>8. Sınıf · Türkçe</small></span></a></li>
       <li><a href="/ortaokul/turkce/8-sinif/yazim-ve-noktalama/" style="--d:#be123c;--da:#fdeaee"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg></span><span class="dad"><b>Yazım ve Noktalama</b><small>8. Sınıf · Türkçe</small></span></a></li>
       <li><a href="/ortaokul/turkce/8-sinif/cumle-turleri/" style="--d:#be123c;--da:#fdeaee"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg></span><span class="dad"><b>Cümle Türleri</b><small>8. Sınıf · Türkçe</small></span></a></li>
     </ol>
-    <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+      <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+    </div>
   </main>
 
   <footer class="alt">
