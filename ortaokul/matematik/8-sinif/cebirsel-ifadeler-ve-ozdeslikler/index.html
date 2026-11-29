@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/matematik/8-sinif/">‹ 8. Sınıf Matematik</a>
+      <span class="kapak-simge" aria-hidden="true">✖️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf Matematik">Cebirsel İfadeler ve Özdeşlikler</h1></div>
       <p>47 × 53 işlemini zihinden yapabilir misin? Özdeşlikler bu tür hesapları kısaltır ve cebirsel ifadeleri farklı biçimlerde yazmanı sağlar.</p>
       <div class="ybas-alt"><span>35 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,13 +51,16 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="terim">Terim, Katsayı, Değişken</h2>
 
 <p><strong>3x<sup>2</sup> − 5x + 7</strong> ifadesinde x <strong>değişkendir</strong>. Toplanan parçalar <strong>terimdir</strong>: 3x<sup>2</sup>, −5x ve 7. Terimlerin sayı çarpanları <strong>katsayıdır</strong>: 3, −5 ve 7. Değişken içermeyen 7 <strong>sabit terimdir</strong>; o da bir katsayıdır.</p>
 <ul><li>x + x + x = 3x (toplama), ama x × x × x = x<sup>3</sup> (çarpma).</li><li>Yalnız değişkenleri ve üsleri aynı olan <strong>benzer terimler</strong> toplanır: 4a + 3a = 7a. 4a + 3a<sup>2</sup> birleşmez.</li><li>Aynı ifade farklı biçimlerde yazılabilir: 2a + 2b = 2(a + b).</li></ul>
-<p><strong>Sen çöz:</strong> 2m − m<sup>2</sup> + 9 ifadesinin terimlerini ve katsayılarını yaz.</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> 2m − m<sup>2</sup> + 9 ifadesinin terimlerini ve katsayılarını yaz.</p>
 <details><summary>Çözümü göster</summary><p>Terimler: 2m, −m<sup>2</sup>, 9. Katsayılar: 2, −1, 9.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="carpma">Cebirsel İfadeleri Çarpma</h2>
 
 <p><strong>Dağılma özelliği:</strong> Parantez dışındaki çarpan içerideki <strong>her terimle</strong> çarpılır.</p>
@@ -65,10 +70,12 @@
 <p>(x + 3)(x + 2) = x<sup>2</sup> + 2x + 3x + 6 = <strong>x<sup>2</sup> + 5x + 6</strong></p>
 <p>Eksi işaretli terimlerde işaret terimle birlikte çarpılır:</p>
 <p>(2x + 1)(3x − 4) = 6x<sup>2</sup> − 8x + 3x − 4 = <strong>6x<sup>2</sup> − 5x − 4</strong></p>
-<p><strong>Kontrol:</strong> x yerine bir sayı koy. x = 2 için sol taraf 5 × 2 = 10, sağ taraf 24 − 10 − 4 = 10.</p>
-<p><strong>Sen çöz:</strong> (x − 5)(x + 3) çarpımını bul.</p>
+<p class="kutu kutu-dene"><strong>Kontrol:</strong> x yerine bir sayı koy. x = 2 için sol taraf 5 × 2 = 10, sağ taraf 24 − 10 − 4 = 10.</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> (x − 5)(x + 3) çarpımını bul.</p>
 <details><summary>Çözümü göster</summary><p>x<sup>2</sup> + 3x − 5x − 15 = x<sup>2</sup> − 2x − 15.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="tamkare">Tam Kare Özdeşlikleri</h2>
 
 <p><strong>Özdeşlik</strong>, değişkenlerin <strong>her değeri için</strong> doğru olan eşitliktir. Denklem ise yalnız bazı değerler için doğrudur: x + 3 = 5 yalnız x = 2 iken doğrudur.</p>
@@ -77,10 +84,12 @@
 <p><strong>(a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup></strong></p>
 <p>Eksi için çarpımı yap: (a − b)(a − b) = a<sup>2</sup> − ab − ab + b<sup>2</sup>, yani <strong>(a − b)<sup>2</sup> = a<sup>2</sup> − 2ab + b<sup>2</sup></strong>.</p>
 <ul><li>(x + 4)<sup>2</sup> = x<sup>2</sup> + 8x + 16</li><li>(2x − 3)<sup>2</sup> = 4x<sup>2</sup> − 12x + 9</li></ul>
-<p><strong>Dikkat:</strong> (a + b)<sup>2</sup> genellikle a<sup>2</sup> + b<sup>2</sup> değildir. a = 1, b = 2 için (1 + 2)<sup>2</sup> = 9, ama 1 + 4 = 5’tir. Eksik olan iki dikdörtgen parçasıdır (2ab).</p>
-<p><strong>Sen çöz:</strong> (y − 6)<sup>2</sup> ifadesini aç.</p>
+<p class="kutu kutu-dikkat"><strong>Dikkat:</strong> (a + b)<sup>2</sup> genellikle a<sup>2</sup> + b<sup>2</sup> değildir. a = 1, b = 2 için (1 + 2)<sup>2</sup> = 9, ama 1 + 4 = 5’tir. Eksik olan iki dikdörtgen parçasıdır (2ab).</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> (y − 6)<sup>2</sup> ifadesini aç.</p>
 <details><summary>Çözümü göster</summary><p>y<sup>2</sup> − 12y + 36.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="fark">İki Kare Farkı Özdeşliği</h2>
 
 <p>a kenarlı kareden b kenarlı küçük kareyi çıkar (a &gt; b). Kalan şekli keserek bir dikdörtgene dönüştürebiliriz:</p>
@@ -88,9 +97,11 @@
 <p><strong>a<sup>2</sup> − b<sup>2</sup> = (a − b)(a + b)</strong></p>
 <p>Cebirle de görülür: (a − b)(a + b) = a<sup>2</sup> + ab − ab − b<sup>2</sup>; ortadaki terimler birbirini götürür.</p>
 <p><strong>Zihinden hesap:</strong> 47 × 53 = (50 − 3)(50 + 3) = 2500 − 9 = <strong>2491</strong>.</p>
-<p><strong>Sen çöz:</strong> (x − 10)(x + 10) çarpımını yaz; 29 × 31’i aynı yolla hesapla.</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> (x − 10)(x + 10) çarpımını yaz; 29 × 31’i aynı yolla hesapla.</p>
 <details><summary>Çözümü göster</summary><p>x<sup>2</sup> − 100. 29 × 31 = 30<sup>2</sup> − 1 = 899.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="ortak">Çarpanlara Ayırma: Ortak Çarpan</h2>
 
 <p><strong>Çarpanlara ayırma</strong>, bir ifadeyi çarpım biçiminde yazmaktır; dağılmanın tersidir.</p>
@@ -98,18 +109,21 @@
 <p>6x<sup>2</sup> + 9x = <strong>3x(2x + 3)</strong></p>
 <p>10ab − 15a = <strong>5a(2b − 3)</strong></p>
 <p>Bir terim ortak çarpanın kendisiyse parantezde <strong>1</strong> kalır: 4y<sup>2</sup> + 4y = 4y(y + 1).</p>
-<p><strong>Kontrol:</strong> Parantezi dağıt; ilk ifadeye dönmelisin.</p>
-<p><strong>Sen çöz:</strong> 14m<sup>2</sup> − 21m ifadesini ortak çarpan parantezine al.</p>
+<p class="kutu kutu-dene"><strong>Kontrol:</strong> Parantezi dağıt; ilk ifadeye dönmelisin.</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> 14m<sup>2</sup> − 21m ifadesini ortak çarpan parantezine al.</p>
 <details><summary>Çözümü göster</summary><p>7m(2m − 3).</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="ayir">Özdeşliklerle Çarpanlara Ayırma</h2>
 
 <div class="tablo-kap"><table><tr><th>İfadenin biçimi</th><th>Çarpanları</th></tr><tr><td>a<sup>2</sup> − b<sup>2</sup></td><td>(a − b)(a + b)</td></tr><tr><td>a<sup>2</sup> + 2ab + b<sup>2</sup></td><td>(a + b)<sup>2</sup></td></tr><tr><td>a<sup>2</sup> − 2ab + b<sup>2</sup></td><td>(a − b)<sup>2</sup></td></tr></table></div>
 <ul><li>x<sup>2</sup> − 25 = (x − 5)(x + 5)</li><li>4x<sup>2</sup> − 9 = (2x − 3)(2x + 3)</li><li>x<sup>2</sup> + 10x + 25 = (x + 5)<sup>2</sup></li><li>9x<sup>2</sup> − 12x + 4 = (3x − 2)<sup>2</sup></li></ul>
 <p><strong>Tam kare denetimi:</strong> İlk ve son terim birer kare mi? Orta terim, karekökleri olan iki ifadenin <strong>çarpımının 2 katı</strong> mı? x<sup>2</sup> + 8x + 25’te 2 × x × 5 = 10x ≠ 8x olduğundan bu ifade (x + 5)<sup>2</sup> değildir.</p>
 <p>Bazen önce ortak çarpan alınır: 3x<sup>2</sup> − 12 = 3(x<sup>2</sup> − 4) = 3(x − 2)(x + 2).</p>
-<p><strong>Sen çöz:</strong> 49 − t<sup>2</sup> ve x<sup>2</sup> + 6x + 9 ifadelerini çarpanlarına ayır.</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> 49 − t<sup>2</sup> ve x<sup>2</sup> + 6x + 9 ifadelerini çarpanlarına ayır.</p>
 <details><summary>Çözümü göster</summary><p>(7 − t)(7 + t) ve (x + 3)<sup>2</sup>.</p></details>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

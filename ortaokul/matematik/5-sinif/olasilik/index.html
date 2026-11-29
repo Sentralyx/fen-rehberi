@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/matematik/5-sinif/">‹ 5. Sınıf Matematik</a>
+      <span class="kapak-simge" aria-hidden="true">🎲</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="5. Sınıf Matematik">Veriden Olasılığa</h1></div>
       <p>Yarın yağmur yağacağından ne kadar eminsin? «Az olasılıklı» bir şey hiç olmaz mı? Bir oyunun adil olup olmadığını nasıl anlarsın?</p>
       <div class="ybas-alt"><span>12 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,30 +51,35 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="olaylar">Olaylar ve Belirsizlik</h2>
 
 <p>Günlük hayatta bazı şeylerin olup olmayacağını önceden kesin olarak bilemezsin. Yarın hava yağmurlu olabilir, güneşli de olabilir. Gerçekleşip gerçekleşmemesi hakkında düşündüğümüz bir duruma <strong>olay</strong> denir.</p>
 <p>Bir olayı incelerken önce <strong>olası durumları</strong> düşün. Bir paranın havaya atılmasında üste yazı ya da tura gelebilir.</p>
 <p>Bir olaydan ne kadar emin olduğunu sözlerle anlatabilirsin:</p>
 <div class="kavramlar"><div class="kavram"><b>Emin olduğunda</b><span>kesin, kesinlikle olacak</span></div><div class="kavram"><b>Emin olmadığında</b><span>olabilir, büyük ihtimalle, pek beklemiyorum</span></div><div class="kavram"><b>Olamayacağında</b><span>imkânsız, mümkün değil</span></div></div>
-<p><strong>Örnek:</strong> «Bu hafta sınıfımıza yeni bir öğrenci gelecek.» olayını incele.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> «Bu hafta sınıfımıza yeni bir öğrenci gelecek.» olayını incele.</p>
 <ol><li>Olası durumlar: Yeni öğrenci gelir ya da gelmez.</li><li>Bildiklerin: Bu hafta kayıt olacağını duymadın.</li><li>Tahminin: «Pek beklemiyorum.» Ama okul bilmediğin bir kayıt yapmış olabilir.</li></ol>
-<p><strong>Sen dene:</strong> «Hafta sonu ailece pikniğe gideceğiz.» olayında olası durumlar nelerdir? Tahmin yaparken hangi bilgileri kullanırsın?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> «Hafta sonu ailece pikniğe gideceğiz.» olayında olası durumlar nelerdir? Tahmin yaparken hangi bilgileri kullanırsın?</p>
 <details><summary>Cevabı göster</summary><p>Pikniğe gidilir ya da gidilmez. Hava durumu, ailenin planı ve hazırlıklar gibi bilgileri kullanabilirsin.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="imkansiz-kesin">İmkânsız ve Kesin Olaylar</h2>
 
 <p><strong>İmkânsız olay</strong> hiçbir durumda gerçekleşmez. <strong>Kesin olay</strong> ise her durumda gerçekleşir.</p>
 <p>İmkânsız bir olayın olasılığı <strong>%0</strong>, kesin bir olayın olasılığı <strong>%100</strong>’dür.</p>
 <div class="formul">%0 = 0 ve %100 = 1<small>%100, bütünün tamamıdır.</small></div>
-<p><strong>Örnek:</strong> Bir torbada yalnızca kırmızı toplar var. Bakmadan bir top çekiyorsun.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Bir torbada yalnızca kırmızı toplar var. Bakmadan bir top çekiyorsun.</p>
 <figure class="msekil"><svg viewBox="38 0 324 234" style="max-width:384px" role="img" aria-label="Torbada özdeş toplar: 5 kırmızı"><path d="M130.0 14 Q200.0 34 270.0 14 L258.0 40 C390.0 60 380.0 184 310.0 184 L90.0 184 C20.0 184 10.0 60 142.0 40 Z" fill="#fef3c7" stroke="#92400e" stroke-width="3"/><circle class="top" cx="122.0" cy="78" r="21" fill="#dc2626" stroke="#1e1b4b" stroke-width="1.5"/><text x="122.0" y="84.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">K</text><circle class="top" cx="174.0" cy="78" r="21" fill="#dc2626" stroke="#1e1b4b" stroke-width="1.5"/><text x="174.0" y="84.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">K</text><circle class="top" cx="226.0" cy="78" r="21" fill="#dc2626" stroke="#1e1b4b" stroke-width="1.5"/><text x="226.0" y="84.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">K</text><circle class="top" cx="278.0" cy="78" r="21" fill="#dc2626" stroke="#1e1b4b" stroke-width="1.5"/><text x="278.0" y="84.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">K</text><circle class="top" cx="200.0" cy="130" r="21" fill="#dc2626" stroke="#1e1b4b" stroke-width="1.5"/><text x="200.0" y="136.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">K</text><circle cx="162.0" cy="214" r="11" fill="#dc2626"/><text x="162.0" y="219.0" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">K</text><text x="179.0" y="219.0" text-anchor="start" font-size="15" font-weight="700" fill="#1e1b4b">kırmızı</text></svg></figure>
 <p>Şekildeki topların hepsi kırmızıdır.</p>
 <ol><li>Kırmızı top çekmek <strong>kesindir</strong>; olasılığı 1’dir.</li><li>Mavi top çekmek <strong>imkânsızdır</strong>; olasılığı 0’dır.</li></ol>
 <p>Bir olayın çok sık gerçekleşmesi onu kendiliğinden kesin yapmaz. Gerçekleşmediği tek bir durum bile mümkünse olay kesin değildir.</p>
-<p><strong>Sen dene:</strong> «Pazartesiden sonraki günün salı olması» olayının olasılığı kaçtır?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> «Pazartesiden sonraki günün salı olması» olayının olasılığı kaçtır?</p>
 <details><summary>Cevabı göster</summary><p>Bu olay kesindir; olasılığı 1, yani %100’dür.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="spektrum">Olasılık Spektrumu</h2>
 
 <p>Her olayın olasılığı <strong>0 ile 1 arasındadır</strong>; 0 ve 1 de bu aralığa dahildir. Bu aralığı gösteren çizgiye <strong>olasılık spektrumu</strong> denir.</p>
@@ -81,47 +88,54 @@
 <p>Bir tahminini <strong>kesir, ondalık gösterim ya da yüzde</strong> ile yazabilirsin:</p>
 <div class="tablo-kap"><table><tr><th>Nokta</th><th>Kesir</th><th>Ondalık gösterim</th><th>Yüzde</th></tr><tr><td>B</td><td><span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 4"><span class="ks"><span>1</span><span>4</span></span></span></span></td><td>0,25</td><td>%25</td></tr><tr><td>C</td><td><span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 4"><span class="ks"><span>3</span><span>4</span></span></span></span></td><td>0,75</td><td>%75</td></tr></table></div>
 <p>Nokta <strong>1’e yaklaştıkça</strong> olayın gerçekleşmesini daha çok, <strong>0’a yaklaştıkça</strong> daha az beklersin.</p>
-<p><strong>Örnek:</strong> Gökyüzü kara bulutlarla kaplı ve sen yağmurun yağmasını çok bekliyorsun.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Gökyüzü kara bulutlarla kaplı ve sen yağmurun yağmasını çok bekliyorsun.</p>
 <ol><li>Yağmur yağmayabilir de; olay kesin değil.</li><li>Yağmasını çok beklediğin için 1’e yakın bir yer seçersin.</li><li>Tahminini örneğin %80 olarak yazabilirsin. %80 = 0,8’dir.</li></ol>
 <p>Arkadaşının tahmini seninkinden farklı olabilir. Tahmininin <strong>0 ile 1 arasında</strong> olması ve bir <strong>gerekçeye</strong> dayanması gerekir.</p>
-<p><strong>Sen dene:</strong> Bir olayın olasılığı 2 olabilir mi?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Bir olayın olasılığı 2 olabilir mi?</p>
 <details><summary>Cevabı göster</summary><p>Hayır. Olasılık en az 0, en çok 1 olabilir.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="az-cok">Az ve Çok Olasılıklı Olaylar</h2>
 
 <p>Gerçekleşmesini <strong>az beklediğin</strong>, ama mümkün olan olaylara <strong>az olasılıklı</strong>; <strong>çok beklediğin</strong>, ama kesin olmayan olaylara <strong>çok olasılıklı</strong> olaylar diyebilirsin. Kararını bir nedene dayandırmalısın.</p>
-<p><strong>Örnek:</strong> Şekildeki torbadan bakmadan bir top çekiliyor. Toplar renkleri dışında aynıdır.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Şekildeki torbadan bakmadan bir top çekiliyor. Toplar renkleri dışında aynıdır.</p>
 <figure class="msekil"><svg viewBox="38 0 324 182" style="max-width:384px" role="img" aria-label="Torbada özdeş toplar: 3 kırmızı, 1 mavi"><path d="M130.0 14 Q200.0 34 270.0 14 L258.0 40 C390.0 60 380.0 132 310.0 132 L90.0 132 C20.0 132 10.0 60 142.0 40 Z" fill="#fef3c7" stroke="#92400e" stroke-width="3"/><circle class="top" cx="122.0" cy="78" r="21" fill="#dc2626" stroke="#1e1b4b" stroke-width="1.5"/><text x="122.0" y="84.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">K</text><circle class="top" cx="174.0" cy="78" r="21" fill="#2563eb" stroke="#1e1b4b" stroke-width="1.5"/><text x="174.0" y="84.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">M</text><circle class="top" cx="226.0" cy="78" r="21" fill="#dc2626" stroke="#1e1b4b" stroke-width="1.5"/><text x="226.0" y="84.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">K</text><circle class="top" cx="278.0" cy="78" r="21" fill="#dc2626" stroke="#1e1b4b" stroke-width="1.5"/><text x="278.0" y="84.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">K</text><circle cx="112.0" cy="162" r="11" fill="#dc2626"/><text x="112.0" y="167.0" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">K</text><text x="129.0" y="167.0" text-anchor="start" font-size="15" font-weight="700" fill="#1e1b4b">kırmızı</text><circle cx="212.0" cy="162" r="11" fill="#2563eb"/><text x="212.0" y="167.0" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">M</text><text x="229.0" y="167.0" text-anchor="start" font-size="15" font-weight="700" fill="#1e1b4b">mavi</text></svg></figure>
 <p>Torbada 3 kırmızı ve 1 mavi top vardır.</p>
 <ol><li>İki rengin de gelmesi mümkündür.</li><li>Kırmızı toplar daha fazladır.</li><li>Bu yüzden kırmızı çekilmesi <strong>çok olasılıklı</strong>, mavi çekilmesi <strong>az olasılıklıdır</strong>.</li></ol>
 <p>«Kırmızı benim şanslı rengim» demek iyi bir gerekçe değildir; bir rengi sevmen torbadaki topların sayısını değiştirmez. İlk düşünceni sorgula ve gerekçeni gözlemleyebildiğin bilgilere dayandır.</p>
 <div class="bilgi"><div><strong>Dikkat:</strong> «Az olasılıklı» ile «imkânsız», «çok olasılıklı» ile «kesin» aynı şey değildir.</div></div>
-<p><strong>Sen dene:</strong> Bu torbadan mavi top çekebilir misin?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Bu torbadan mavi top çekebilir misin?</p>
 <details><summary>Cevabı göster</summary><p>Evet. Torbada bir mavi top vardır. Mavi çekilmesi az olasılıklıdır ama mümkündür.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="karsilastirma">Olayları Karşılaştırmak</h2>
 
 <p>İki ya da daha fazla olayı <strong>«daha az olası»</strong> ve <strong>«daha çok olası»</strong> sözleriyle karşılaştırabilirsin. <strong>Eş dilimli</strong> bir çarkta bir rengin kapladığı alan büyüdükçe ibrenin o renkte durması daha olası olur.</p>
 <figure class="msekil"><svg viewBox="38 0 324 322" style="max-width:384px" role="img" aria-label="4 eş dilimli çark: 3 yeşil, 1 sarı"><path class="dilim" d="M200 148 L200.00 26.00 A122 122 0 0 1 322.00 148.00 Z" fill="#059669" stroke="#ffffff" stroke-width="3"/><text x="260.4" y="93.6" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">Y</text><path class="dilim" d="M200 148 L322.00 148.00 A122 122 0 0 1 200.00 270.00 Z" fill="#059669" stroke="#ffffff" stroke-width="3"/><text x="260.4" y="214.4" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">Y</text><path class="dilim" d="M200 148 L200.00 270.00 A122 122 0 0 1 78.00 148.00 Z" fill="#059669" stroke="#ffffff" stroke-width="3"/><text x="139.6" y="214.4" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">Y</text><path class="dilim" d="M200 148 L78.00 148.00 A122 122 0 0 1 200.00 26.00 Z" fill="#facc15" stroke="#ffffff" stroke-width="3"/><text x="139.6" y="93.6" text-anchor="middle" font-size="18" font-weight="800" fill="#1e1b4b">S</text><circle cx="200" cy="148" r="122" fill="none" stroke="#1e1b4b" stroke-width="3"/><polygon points="186,6 214,6 200,44" fill="#1e1b4b" stroke="#ffffff" stroke-width="2"/><circle cx="200" cy="148" r="11" fill="#1e1b4b"/><circle cx="112.0" cy="300" r="11" fill="#059669"/><text x="112.0" y="305.0" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">Y</text><text x="129.0" y="305.0" text-anchor="start" font-size="15" font-weight="700" fill="#1e1b4b">yeşil</text><circle cx="212.0" cy="300" r="11" fill="#facc15"/><text x="212.0" y="305.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">S</text><text x="229.0" y="305.0" text-anchor="start" font-size="15" font-weight="700" fill="#1e1b4b">sarı</text></svg></figure>
 <p>Çarkın dört eş diliminden üçü yeşil, biri sarıdır.</p>
-<p><strong>Örnek:</strong> Bu çarkta yeşil mi, sarı mı daha olasıdır?</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Bu çarkta yeşil mi, sarı mı daha olasıdır?</p>
 <ol><li>Dilimlerin eş olduğunu kontrol et.</li><li>Yeşilin kapladığı alan sarıdan büyüktür.</li><li>İbrenin yeşilde durması daha olasıdır. Tahminini spektrumda 1’e daha yakın bir yere koyarsın.</li></ol>
 <p>Dilimler eş değilse yalnızca dilim saymak yanıltır; renklerin <strong>kapladığı alana</strong> bakmalısın.</p>
 <p>Günlük olayları da karşılaştırabilirsin: Yaz tatilinde olduğun bir gün okulda ders yapman, okulun açık olduğu bir gün ders yapmandan daha az olasıdır. Nedeni okul takvimidir.</p>
-<p><strong>Sen dene:</strong> Bir torbada 4 sarı ve 4 mavi özdeş top varsa bir rengin gelmesini diğerinden daha olası saymak için neden var mıdır?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Bir torbada 4 sarı ve 4 mavi özdeş top varsa bir rengin gelmesini diğerinden daha olası saymak için neden var mıdır?</p>
 <details><summary>Cevabı göster</summary><p>Hayır. İki renkten eşit sayıda özdeş top vardır.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="oyun">Tahminini Dene, Oyunun Adil Olup Olmadığını İncele</h2>
 
 <p>Oyuna başlamadan önce ne beklediğini söyle, sonra oyunu oyna ve sonucu beklentinle karşılaştır. <strong>Sonuç beklentinden farklı çıkabilir.</strong> Az olasılıklı bir olay gerçekleşebilir; özellikle az sayıda denemede beklemediğin sonuçlar görebilirsin.</p>
 <p>İki oyuncunun aynı puanı kazandığı bir oyunda birinin puan alması daha olasıysa oyun <strong>adil değildir</strong>. Görev, sorumluluk ve ödül paylaşırken de adil olmaya dikkat edilir.</p>
-<p><strong>Örnek:</strong> Çarkta kırmızı gelirse Selin, mavi gelirse Kerem 1 puan alıyor.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Çarkta kırmızı gelirse Selin, mavi gelirse Kerem 1 puan alıyor.</p>
 <figure class="msekil"><svg viewBox="38 0 324 322" style="max-width:384px" role="img" aria-label="8 eş dilimli çark: 3 kırmızı, 5 mavi"><path class="dilim" d="M200 148 L200.00 26.00 A122 122 0 0 1 286.27 61.73 Z" fill="#dc2626" stroke="#ffffff" stroke-width="3"/><text x="232.7" y="75.1" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">K</text><path class="dilim" d="M200 148 L286.27 61.73 A122 122 0 0 1 322.00 148.00 Z" fill="#dc2626" stroke="#ffffff" stroke-width="3"/><text x="278.9" y="121.3" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">K</text><path class="dilim" d="M200 148 L322.00 148.00 A122 122 0 0 1 286.27 234.27 Z" fill="#dc2626" stroke="#ffffff" stroke-width="3"/><text x="278.9" y="186.7" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">K</text><path class="dilim" d="M200 148 L286.27 234.27 A122 122 0 0 1 200.00 270.00 Z" fill="#2563eb" stroke="#ffffff" stroke-width="3"/><text x="232.7" y="232.9" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">M</text><path class="dilim" d="M200 148 L200.00 270.00 A122 122 0 0 1 113.73 234.27 Z" fill="#2563eb" stroke="#ffffff" stroke-width="3"/><text x="167.3" y="232.9" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">M</text><path class="dilim" d="M200 148 L113.73 234.27 A122 122 0 0 1 78.00 148.00 Z" fill="#2563eb" stroke="#ffffff" stroke-width="3"/><text x="121.1" y="186.7" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">M</text><path class="dilim" d="M200 148 L78.00 148.00 A122 122 0 0 1 113.73 61.73 Z" fill="#2563eb" stroke="#ffffff" stroke-width="3"/><text x="121.1" y="121.3" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">M</text><path class="dilim" d="M200 148 L113.73 61.73 A122 122 0 0 1 200.00 26.00 Z" fill="#2563eb" stroke="#ffffff" stroke-width="3"/><text x="167.3" y="75.1" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">M</text><circle cx="200" cy="148" r="122" fill="none" stroke="#1e1b4b" stroke-width="3"/><polygon points="186,6 214,6 200,44" fill="#1e1b4b" stroke="#ffffff" stroke-width="2"/><circle cx="200" cy="148" r="11" fill="#1e1b4b"/><circle cx="112.0" cy="300" r="11" fill="#dc2626"/><text x="112.0" y="305.0" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">K</text><text x="129.0" y="305.0" text-anchor="start" font-size="15" font-weight="700" fill="#1e1b4b">kırmızı</text><circle cx="212.0" cy="300" r="11" fill="#2563eb"/><text x="212.0" y="305.0" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">M</text><text x="229.0" y="305.0" text-anchor="start" font-size="15" font-weight="700" fill="#1e1b4b">mavi</text></svg></figure>
 <p>Sekiz eş dilimin üçü kırmızı, beşi mavidir.</p>
 <ol><li>Mavi alan daha büyüktür.</li><li>Kerem’in puan alması daha olasıdır.</li><li>Oyun adil değildir. İki renge dörder dilim verilirse iki oyuncunun beklentisi eşit olur.</li></ol>
 <p>Adil bir oyunda da bir oyuncu diğerinden çok puan toplayabilir. Adalet, oyunun sonucunun eşit çıkması değil, kuralların oyunculara <strong>eşit fırsat</strong> vermesidir.</p>
-<p><strong>Sen dene:</strong> Eşit fırsat veren bir oyunu Selin 4’e 2 kazanırsa oyun adil değil midir?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Eşit fırsat veren bir oyunu Selin 4’e 2 kazanırsa oyun adil değil midir?</p>
 <details><summary>Cevabı göster</summary><p>Bu sonuç tek başına oyunun adil olmadığını göstermez. Adil bir oyunda da biri daha çok puan alabilir.</p></details>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

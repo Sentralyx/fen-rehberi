@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/matematik/7-sinif/">‹ 7. Sınıf Matematik</a>
+      <span class="kapak-simge" aria-hidden="true">📊</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="7. Sınıf Matematik">İstatistiksel Araştırma Süreci</h1></div>
       <p>İki grubun uyku süresi ortalaması aynı: 8 saat. Üstelik ortancaları ve tepe değerleri de aynı. O hâlde iki grup aynı mı uyuyor?</p>
       <div class="ybas-alt"><span>35 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,32 +51,39 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="veri">Yeni Bir Veri Türü ve Araştırma Sorusu</h2>
 
 <p>Sağlıklı büyümek için uyku önemlidir. «Sınıfımızdakiler bir gecede ne kadar uyuyor?» sorusunun cevabı kişiden kişiye, geceden geceye <strong>değişir</strong>. Üstelik bu veri sayılarak değil, <strong>ölçülerek</strong> bulunur.</p>
 <div class="tablo-kap"><table><tr><th>Veri türü</th><th>Nasıl?</th></tr><tr><td><strong>Kategorik</strong></td><td>Cevaplar gruptur: en sevilen meyve, okula geliş yolu.</td></tr><tr><td><strong>Nicel, kesikli</strong></td><td>Sayılır: kardeş sayısı, okunan kitap sayısı.</td></tr><tr><td><strong>Nicel, sürekli</strong></td><td>Ölçülür; iki değer arasında başka değerler de alabilir: boy, kütle, süre, sıcaklık.</td></tr></table></div>
 <p>Sürekli veriyi kaydederken ölçme aracının hassasiyetine göre yuvarlarız: 7 saat 52 dakikayı «en yakın yarım saat» ile 8 saat diye yazabiliriz. Veri yuvarlanmış olsa da ölçülen nicelik süreklidir.</p>
-<p><strong>İyi bir araştırma sorusunda:</strong></p>
+<p class="kutu kutu-dene"><strong>İyi bir araştırma sorusunda:</strong></p>
 <ul><li><strong>Amaç</strong> nettir.</li><li><strong>Değişken</strong> (ne ölçülecek) ve kimlerle ilgili olduğu bellidir.</li><li><strong>Veri toplayarak</strong> cevaplanabilir.</li><li>Verinin <strong>değişmesi</strong> beklenir (kişiden, ortamdan, yapılan bir müdahaleden ya da ölçümden).</li></ul>
 <p>Soru <strong>betimleyebilir</strong> («Şubemizdekilerin dinlenirken dakikadaki nabzı nasıl dağılıyor?», «Okul çantalarımızın kütlesi nasıl dağılıyor?») ya da <strong>karşılaştırabilir</strong> («7/A mı 7/B mi okula daha uzun sürede geliyor?»). Örneğin nabız; yaşa, o anki harekete ve ölçüm yöntemine göre değişebilir.</p>
-<p><strong>Sen dene:</strong> Su tasarrufu, dengeli beslenme, kuraklık ya da iklimle ilgili, <em>ölçerek</em> veri toplayabileceğin bir betimleme ve bir karşılaştırma sorusu yaz. Arkadaşın dört ölçüte göre değerlendirsin; gerekiyorsa düzelt.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Su tasarrufu, dengeli beslenme, kuraklık ya da iklimle ilgili, <em>ölçerek</em> veri toplayabileceğin bir betimleme ve bir karşılaştırma sorusu yaz. Arkadaşın dört ölçüte göre değerlendirsin; gerekiyorsa düzelt.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="evren">Evren ve Örneklem</h2>
 
 <p>Hakkında bilgi edinmek istediğin grubun ya da nesnelerin tamamına <strong>evren</strong> denir. Hepsine ulaşamıyorsan içinden bir bölümünü seçersin: bu <strong>örneklemdir</strong>.</p>
-<p><strong>Örnek:</strong> «Mahallemizdeki marketlerde kaç çeşit makarna satılıyor?» araştırmasında evren, mahalledeki marketlerin <em>tamamıdır</em>. Örneklem seçerken küçük bakkal, orta boy market ve büyük marketlerin hepsinden almalısın. Yalnız büyük marketlere bakarsan çeşit sayısını olduğundan yüksek bulabilirsin.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> «Mahallemizdeki marketlerde kaç çeşit makarna satılıyor?» araştırmasında evren, mahalledeki marketlerin <em>tamamıdır</em>. Örneklem seçerken küçük bakkal, orta boy market ve büyük marketlerin hepsinden almalısın. Yalnız büyük marketlere bakarsan çeşit sayısını olduğundan yüksek bulabilirsin.</p>
 <ul><li>İyi bir örneklem evreni <strong>temsil eder:</strong> evrendeki farklı gruplar örnekleme de girer.</li><li>Her grubun içinden <strong>kura ile (rastgele)</strong> seçmek, «istediğini seçme» etkisini azaltır.</li><li>Çok kişiye ulaşmak yetmez: yalnız bir gruptan 500 kişi seçmek yine yanlı olabilir. Çok küçük örneklemden de genel sonuç çıkarmak risklidir.</li></ul>
-<p><strong>Sen dene:</strong> «Okulumuzdaki öğrenciler günde kaç bardak su içiyor?» ve «Türkiye’deki bütün öğrenciler günde ne kadar uyuyor?» sorularından hangisinde evrene ulaşman gerçekçi? İlki için evreni ve bir örneklem planını yaz.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> «Okulumuzdaki öğrenciler günde kaç bardak su içiyor?» ve «Türkiye’deki bütün öğrenciler günde ne kadar uyuyor?» sorularından hangisinde evrene ulaşman gerçekçi? İlki için evreni ve bir örneklem planını yaz.</p>
 <details><summary>Cevabı göster</summary><p>İlk soru okul ölçeğinde yürütülebilir: evren okuldaki bütün öğrenciler; örneklem, her sınıf düzeyinden ve şubeden kura ile seçilen öğrenciler. İkincisinin evreni senin ulaşamayacağın kadar geniştir; soruyu daraltman ya da güvenilir hazır veri araman gerekir. (Bardak sayısı kesikli veridir; sürekli veri için içilen su miktarını mililitre olarak ölçebilirsin.)</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="plan">Veri Toplama Planı</h2>
 
 <p>İki yol var: veriyi <strong>kendin toplarsın</strong> (anket, ölçme) ya da güvenilir bir kaynaktan <strong>hazır veri</strong> alırsın (resmî kurumlar gibi). Bazen ikisini birlikte kullanırsın.</p>
 <p>Planında şunlar bulunsun: soru, evren ve örneklem, anket sorusu ya da ölçme aracı, <strong>nerede, ne zaman, nasıl</strong> toplanacağı, nasıl kaydedileceği ve grup içi görevler.</p>
 <ul><li>Ölçüyorsan herkesi <strong>aynı araçla, aynı birimle, benzer koşulda</strong> ölç.</li><li>Anket sorusu açık olsun, tek şey sorsun, cevabı yönlendirmesin ve katılanların anlayacağı dilde olsun.</li><li>Verini not defterine, elektronik tabloya ya da çevrim içi bir forma kaydet. Çevrim içi form için bir yetişkinden yardım al.</li><li>Hazır veride sor: Kim topladı, ne zaman, kimlerden, nasıl?</li></ul>
 <div class="bilgi"><div><strong>Veri istemeden önce:</strong> Gerekli izinleri al (katılan kişiden, öğretmeninden, gerekiyorsa kurumdan). Kendine sor: «Sana ait bu bilgiyi istememde sakınca var mı? Bu soru seni rahatsız ediyor mu?» Gerekmiyorsa ad ve başka kimlik bilgisi isteme. Kütle gibi bilgiler hassas olabilir; kimse ölçülmek ya da cevap vermek zorunda değildir.</div></div>
-<p><strong>Sen yap:</strong> Grubunla bir soru seçin, planı yazın, anket sorunuzu iki kişide deneyin, anlaşılmayan yeri düzeltin ve veriyi toplayın.</p>
+<p class="kutu kutu-dene"><strong>Sen yap:</strong> Grubunla bir soru seçin, planı yazın, anket sorunuzu iki kişide deneyin, anlaşılmayan yeri düzeltin ve veriyi toplayın.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="grafik">Nokta Grafiğinden Çizgi Grafiğine</h2>
 
 <p><strong>Hayalî veri:</strong> A grubundaki 10 öğrencinin bir gecelik uyku süreleri (en yakın yarım saate yuvarlanmış):</p>
@@ -87,17 +96,21 @@
 <p>Çizgi grafiği, bir niceliğin <strong>zaman içinde değişimini</strong> göstermek için de çok kullanılır: bir bitkinin her gün ölçülen boyu, gün içinde saat saat sıcaklık gibi. O zaman yatay eksende zaman bulunur. Grafiği okurken önce eksenlerin neyi gösterdiğine bak.</p>
 <p><strong>Aracı seçerken gerekçeni söyle:</strong></p>
 <div class="tablo-kap"><table><tr><th>Araç</th><th>Güçlü ve zayıf yanı</th></tr><tr><td>Nokta grafiği</td><td>Her veri görünür; veri ya da farklı değer çok olunca kalabalıklaşır.</td></tr><tr><td>Çizgi grafiği</td><td>Biçimi ve değişimi iyi gösterir; ara noktalar ölçülmüş veri değildir.</td></tr><tr><td>Sütun grafiği</td><td>Kategorilerin sıklığını karşılaştırır.</td></tr></table></div>
-<p><strong>Sen yap:</strong> Kendi sürekli verini önce nokta grafiğiyle, sonra çizgi grafiğiyle göster. İstersen bir istatistik yazılımı ya da elektronik tablo kullan. Hangisini seçtiğini nedenleriyle yaz.</p>
+<p class="kutu kutu-dene"><strong>Sen yap:</strong> Kendi sürekli verini önce nokta grafiğiyle, sonra çizgi grafiğiyle göster. İstersen bir istatistik yazılımı ya da elektronik tablo kullan. Hangisini seçtiğini nedenleriyle yaz.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="merkez">Dağılımın Merkezi</h2>
 
 <p>6. sınıftan bildiğin üç ölçü:</p>
 <div class="kavramlar"><div class="kavram"><b>Aritmetik ortalama</b><span>Verilerin toplamı ÷ veri sayısı.</span></div><div class="kavram"><b>Ortanca</b><span>Sıralı verinin ortası; veri sayısı çiftse ortadaki ikisinin ortalaması.</span></div><div class="kavram"><b>Tepe değer</b><span>En çok tekrar eden değer; birden çok olabilir ya da hiç olmayabilir.</span></div></div>
 <p>A grubunda toplam 80 saat, 10 veri: ortalama <strong>8</strong>. Ortadaki iki veri 8 ve 8: ortanca <strong>8</strong>. Tepe değer <strong>8</strong>.</p>
 <ul><li>Merkez, veri setinde <strong>bulunmak zorunda değildir</strong> (ortalama 7,84 çıkabilir).</li><li>Merkez bazen tek sayı yerine bir <strong>bölge</strong> ile anlatılır: «Öğrencilerin çoğu 7,5 ile 8,5 saat arasında uyumuş.»</li><li><strong>Kategorik veride</strong> toplama yapılamaz; ortalama, ortanca (doğal sırası yoksa) ve açıklık anlamlı değildir. En sık görülen kategori (tepe değer) söylenir.</li><li><strong>Uç değer</strong> ortalamayı kendine doğru çeker; ortanca ondan daha az etkilenir.</li></ul>
-<p><strong>Sen dene:</strong> Bir koşucunun hayalî süreleri: 12,1; 12,3; 12,3; 12,5; 15,8 saniye. Üç ölçüyü bul. Hangisini seçersin, neden?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Bir koşucunun hayalî süreleri: 12,1; 12,3; 12,3; 12,5; 15,8 saniye. Üç ölçüyü bul. Hangisini seçersin, neden?</p>
 <details><summary>Cevabı göster</summary><p>Ortalama 65 ÷ 5 = 13; ortanca 12,3; tepe değer 12,3. 15,8 ortalamayı yukarı çektiği için 12,3 koşucunun çoğu süresini daha iyi anlatır. 15,8’in neden farklı olduğunu (düşme, ölçüm hatası…) araştırmak gerekir; sırf farklı diye silinmez.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="yayilim">Yayılım: Açıklık ve Ortalama Mutlak Sapma</h2>
 
 <p>Şimdi B grubuna bakalım (hayalî):</p>
@@ -111,9 +124,11 @@
 <div class="tablo-kap"><table><tr><th>Özet</th><th>A</th><th>B</th></tr><tr><td>Ortalama, ortanca, tepe</td><td>8</td><td>8</td></tr><tr><td>Açıklık</td><td>2</td><td>4</td></tr><tr><td>Ort. mutlak sapma</td><td>0,4</td><td>1,0</td></tr></table></div>
 <p><strong>Yorum:</strong> A’da süreler ortalamaya ortalama 0,4 saat uzakta; öğrenciler birbirine yakın uyumuş ve «8 saat» bu grubu iyi temsil ediyor. B’de uzaklık ortalaması 1 saat; süreler daha yayılmış, tek bir «8 saat» her öğrenciyi o kadar iyi anlatmıyor.</p>
 <ul><li>Küçük sapma: veriler ortalama çevresinde toplanmış. Büyük sapma: ortalamadan daha uzağa yayılmış.</li><li>0,4 değeri her öğrencinin tam 0,4 saat uzakta olduğu anlamına <strong>gelmez</strong>.</li><li>Büyük ya da küçük sapma kendi başına «iyi» ya da «kötü» değildir; araştırma sorusuna göre anlam kazanır.</li></ul>
-<p><strong>Sen yap:</strong> B’nin de uzaklık tablosunu doldur. Sonra iki sınıfın hayalî sınav puanlarını karşılaştır: ortalamalar 70 ve 70; sapmalar 4 ve 15. Her sınıf için ne söylersin? Ne söyleyemezsin?</p>
+<p class="kutu kutu-dene"><strong>Sen yap:</strong> B’nin de uzaklık tablosunu doldur. Sonra iki sınıfın hayalî sınav puanlarını karşılaştır: ortalamalar 70 ve 70; sapmalar 4 ve 15. Her sınıf için ne söylersin? Ne söyleyemezsin?</p>
 <details><summary>Cevabı göster</summary><p>B için uzaklıklar: 2; 1,5; 1; 0,5; 0; 0; 0,5; 1; 1,5; 2. Sınav: ilk sınıfta puanlar 70 çevresinde daha çok toplanmış, ikincide daha yayılmış. Hangi sınıfın en yüksek puanı aldığını ya da kaç kişinin 70’i geçtiğini bu özetlerden söyleyemezsin.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="degisim">Bir Veri Giderse Ne Değişir?</h2>
 
 <p>Hesap yapmadan düşün: B grubundan <strong>10 saatlik</strong> veri çıkarılırsa ortalama ve açıklık ne olur? Önce tahmin et.</p>
@@ -121,29 +136,36 @@
 <p>A grubundan bir tane <strong>8</strong> çıkarılırsa?</p>
 <details><summary>Cevabı göster</summary><p>Çıkan veri ortalamaya eşit olduğu için ortalama değişmez; uçlar aynı kaldığı için açıklık da değişmez.</p></details>
 <ul><li>Bir veri <strong>eksik</strong> kalırsa karar da değişebilir: uzakta oturan öğrenciler ankete katılmadıysa «okula yürüme süresi» olduğundan kısa görünür.</li><li>Veri, ancak açıklanabilir bir hata varsa (örneğin yanlış birimle yazılmışsa) düzeltilir ya da çıkarılır ve bu <strong>raporda yazılır</strong>.</li></ul>
-<p><strong>Sen yap:</strong> Bir istatistik yazılımında ya da elektronik tabloda bir veriyi sürükle, sil, yenisini ekle. Ortalama, ortanca, açıklık ve ortalama mutlak sapmanın nasıl değiştiğini izle. Hangisi uç veriden daha çok etkileniyor?</p>
+<p class="kutu kutu-dene"><strong>Sen yap:</strong> Bir istatistik yazılımında ya da elektronik tabloda bir veriyi sürükle, sil, yenisini ekle. Ortalama, ortanca, açıklık ve ortalama mutlak sapmanın nasıl değiştiğini izle. Hangisi uç veriden daha çok etkileniyor?</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="karar">Karar Ver, Gerekçelendir, Gözden Geçir</h2>
 
 <ol><li><strong>Sorunu cevapla:</strong> Kimler için, hangi zamanda?</li><li><strong>Kanıt göster:</strong> Hangi grafik, hangi merkez ve yayılım ölçüsü? Neden onları seçtin?</li><li><strong>Sınırını yaz:</strong> Veri soruyu ne kadar cevaplıyor? Örneklem temsil ediyor mu? Ölçümde hata olmuş mu?</li><li><strong>Yeniden planla:</strong> Uygun olmayan adımı düzelt; gerekirse yeniden veri topla.</li><li><strong>Tahmin ve öneri:</strong> Sonuca dayanarak ne öneriyorsun? Tahminin kesin bilgi olmadığını belirt.</li></ol>
 <p>Araştırma süreci bir <strong>döngüdür</strong>: soru → veri toplama → analiz → yorum → yeni soru.</p>
 <p><strong>Proje (grupça):</strong> Su sorunu, afet bilinci, kuraklık, göç, yapay zekâ ya da yeterli ve dengeli beslenme konularından biriyle, Fen Bilimleri ya da Sosyal Bilgiler ile ilişkili bir araştırma yürütün. Poster, afiş ya da broşür hazırlayıp sunun.</p>
-<p><strong>Kendini ve grubunu değerlendir:</strong> Sorumuz dört ölçüte uyuyor mu? Örneklemimiz temsil ediyor mu? Grafik ve özet seçimlerimizi gerekçelendirdik mi? Beklemediğimiz sonucu da dürüstçe yazdık mı? Birbirimizin fikrini saygıyla dinledik mi?</p>
+<p class="kutu kutu-dene"><strong>Kendini ve grubunu değerlendir:</strong> Sorumuz dört ölçüte uyuyor mu? Örneklemimiz temsil ediyor mu? Grafik ve özet seçimlerimizi gerekçelendirdik mi? Beklemediğimiz sonucu da dürüstçe yazdık mı? Birbirimizin fikrini saygıyla dinledik mi?</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="sorgula">Başkalarının Sonuçlarını Sorgula</h2>
 
 <p>Haberde, reklamda, sosyal medyada ya da arkadaşının raporunda gördüğün sonucu hemen kabul etme. Önce sor:</p>
 <div class="tablo-kap"><table><tr><th>Sor</th><th>Olası sorun</th></tr><tr><td>Kimlerden, kaç kişiden veri alınmış?</td><td>Temsil etmeyen ya da çok küçük örneklem</td></tr><tr><td>Soru nasıl sorulmuş, ölçüm nasıl yapılmış?</td><td>Yönlendiren soru, tutarsız ölçüm</td></tr><tr><td>Eksenler nereden başlıyor, aralıklar eşit mi?</td><td>Farkı olduğundan büyük ya da küçük gösterme</td></tr><tr><td>Hangi zaman aralığı ya da hangi veriler gösterilmiş?</td><td>İşine gelen bölümü seçme, veri gizleme</td></tr><tr><td>Yalnız merkez mi verilmiş?</td><td>Yayılımı ve uç değeri saklama</td></tr><tr><td>«Şu yüzden oldu» deniyor mu?</td><td>İki şeyin birlikte görülmesi, birinin ötekine neden olduğunu tek başına kanıtlamaz</td></tr></table></div>
-<p><strong>Örnek (hayalî):</strong> Bir paylaşımda «Dondurma satışının arttığı haftalarda güneş gözlüğü satışı da arttı; demek ki dondurma gözlük aldırıyor!» yazıyor. İki satış birlikte artmış olabilir; ama ikisini de sıcak ve güneşli hava etkilemiş olabilir. «Dondurma neden oldu» iddiasını bu veriyle <strong>kabul edemeyiz</strong>.</p>
+<p class="kutu kutu-ornek"><strong>Örnek (hayalî):</strong> Bir paylaşımda «Dondurma satışının arttığı haftalarda güneş gözlüğü satışı da arttı; demek ki dondurma gözlük aldırıyor!» yazıyor. İki satış birlikte artmış olabilir; ama ikisini de sıcak ve güneşli hava etkilemiş olabilir. «Dondurma neden oldu» iddiasını bu veriyle <strong>kabul edemeyiz</strong>.</p>
 <p>Kararını üç adımda yaz: <strong>iddia</strong> → <strong>veriye dayalı gerekçe</strong> → <strong>kabul, ret ya da «bilgi yetersiz»</strong>. Her sonuçta hata olmak zorunda değil: sağlam bir sonucu neden kabul ettiğini de açıklayabilmelisin. Tartışırken fikre itiraz et, kişiye değil; farklı görüşe açık ol.</p>
 <p>Yanıltıcı bir haber yalnız yanlış bilgi vermekle kalmaz: insanların yanlış karar vermesine, para kaybetmesine ya da bir kişiye veya gruba haksızlık edilmesine yol açabilir. Emin olmadığın bilgiyi paylaşma; asıl kaynağını bul.</p>
-<p><strong>Araştırma görevi:</strong> Yaşına uygun güncel bir raporu ya da hazır veri setini (örneğin TÜİK gibi resmî bir kurumdan) bir yetişkinin yardımıyla seç. Bu sorularla incele, kaynağını yazarak sun; arkadaşların da senin yorumunu değerlendirsin.</p>
+<p class="kutu kutu-dene"><strong>Araştırma görevi:</strong> Yaşına uygun güncel bir raporu ya da hazır veri setini (örneğin TÜİK gibi resmî bir kurumdan) bir yetişkinin yardımıyla seç. Bu sorularla incele, kaynağını yazarak sun; arkadaşların da senin yorumunu değerlendirsin.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="mahrem">Veri Bir Kişiye Aitse</h2>
 
 <p>Ad, adres, telefon, fotoğraf, konum, sağlık bilgisi ve bir kişiyi tanıtabilecek diğer bilgiler <strong>kişisel veridir</strong>.</p>
 <ul><li>Oyunlar, uygulamalar ve üyelik formları gerekenden fazla bilgi ya da izin isteyebilir. «Hepsine izin ver» düğmesine basmadan önce neden istendiğini düşün ve bir yetişkine danış.</li><li>Topladığın veriyi yalnız izin aldığın amaç için kullan; üçüncü kişilerle paylaşma.</li><li>Özel konuşmaları ve mesajları başkalarıyla paylaşma.</li><li>Özel hayatın gizliliği ve kişisel veriler yasayla korunur (Anayasa ve <strong>6698 sayılı Kişisel Verilerin Korunması Kanunu</strong>). Bir kişinin verisini hukuka aykırı biçimde ele geçirmek ya da yaymak <strong>suçtur</strong>.</li><li>Birini utandıracak ya da onurunu zedeleyecek bir bilgiyi yayma. Kendi bilgin izinsiz paylaşılırsa ya da biri senden rahatsız edici bilgi isterse güvendiğin bir yetişkine söyle.</li></ul>
 <p><strong>Konuş:</strong> Bir oyun, yarışmaya katılman için ev adresini ve rehberini istiyor. Bu bilgiler hangi amaçlarla kullanılabilir? Ne gibi sorunlar çıkabilir? Ne yaparsın?</p>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/matematik/5-sinif/">‹ 5. Sınıf Matematik</a>
+      <span class="kapak-simge" aria-hidden="true">📐</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="5. Sınıf Matematik">Geometrik Şekiller</h1></div>
       <p>İki noktadan kaç farklı doğru geçer? Bir açının kolları uzarsa ölçüsü değişir mi? Kesişen iki çemberle hangi üçgenler oluşur?</p>
       <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,6 +51,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="temel-cizimler">Nokta, Doğru, Doğru Parçası, Işın ve Açı</h2>
 
 <p><strong>Nokta</strong> bir yeri belirtir ve büyük harfle adlandırılır. Düz çizgileri çizmek için <strong>ölçüsüz cetvel (çizgeç)</strong> kullanırsın. Matematik yazılımlarında da nokta, doğru, doğru parçası ve ışın araçları bulunur.</p>
@@ -60,9 +63,11 @@
 <figure class="msekil"><svg viewBox="-48.2 -89.0 300.0 104.0" style="max-width:375px" role="img" aria-label="Geometrik çizim"><line x1="0.00" y1="-0.00" x2="214.40" y2="-62.06" stroke="#1e1b4b" stroke-width="3" stroke-linecap="round"/><polygon points="214.40,-62.06 201.55,-64.06 204.61,-53.51" fill="#1e1b4b"/><circle cx="0.00" cy="-0.00" r="5" fill="#be123c"/><text x="-2.88" y="-11.76" text-anchor="middle" font-size="24" font-weight="800" fill="#1e1b4b" stroke="#ffffff" stroke-width="4" paint-order="stroke">M</text><circle cx="136.80" cy="-39.60" r="5" fill="#be123c"/><text x="133.92" y="-51.36" text-anchor="middle" font-size="24" font-weight="800" fill="#1e1b4b" stroke="#ffffff" stroke-width="4" paint-order="stroke">K</text></svg></figure>
 <p>Şekilde M noktası işaretli; M'den başlayıp K'dan geçen ışın görülüyor.</p>
 <p><strong>Adım adım çizim:</strong> M noktasını koy, çizgeci M ve K'dan geçecek biçimde yerleştir, M'den başlayıp K'yı geçen çizgiyi çiz. K'nın ötesine uzanan tek yönlü çizgi ışındır; iki yöne uzatırsan doğru olur.</p>
-<p><strong>Sen dene:</strong> C ve D noktalarından geçen doğru parçasını nasıl çizersin?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> C ve D noktalarından geçen doğru parçasını nasıl çizersin?</p>
 <details><summary>Cevabı göster</summary><p>Çizgeci C ve D'den geçecek biçimde yerleştir ve yalnızca bu iki nokta arasını çiz; noktaların dışına taşma.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="cember-dikme">Çember, Daire, Dikme ve Paralel Doğrular</h2>
 
 <p>Çember, bir noktaya eşit uzaklıktaki bütün noktaların oluşturduğu şekildir. O noktaya <strong>merkez</strong> denir. Merkezi çember üzerindeki bir noktaya birleştiren doğru parçası <strong>yarıçaptır</strong>. Merkezden geçip çember üzerindeki iki noktayı birleştiren doğru parçası <strong>çaptır</strong>; çapın uzunluğu yarıçapın uzunluğunun 2 katıdır. <strong>Daire</strong> ise çember ile içinde kalan bölgenin birlikte oluşturduğu şekildir; çember yalnızca sınır çizgisidir.</p>
@@ -73,9 +78,11 @@
 <p>Şekilde d ve e doğruları aynı yöne uzanıyor ve hiçbir noktada buluşmuyor.</p>
 <p><strong>Adım adım çizim:</strong> d doğrusunu çiz, d'nin dışına P noktasını koy, gönyeyle P'den d'ye dikme indir. Oluşan kısa parça en kısa yoldur.</p>
 <p>Günlük hayattan: defterin karşılıklı kenarları paralel, kapı pervazı ise döşemeye diktir.</p>
-<p><strong>Sen dene:</strong> Bir çemberin merkezine M, çember üzerindeki bir noktaya K dersen |MK| ne olur?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Bir çemberin merkezine M, çember üzerindeki bir noktaya K dersen |MK| ne olur?</p>
 <details><summary>Cevabı göster</summary><p>|MK| yarıçaptır; merkezden çember üzerindeki her noktaya uzaklık eşittir.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="aci-olcme">Açıları Ölçme: Derece ve Açıölçer</h2>
 
 <p>Açı, ortak başlangıç noktalı iki ışındır ve ışının dönme miktarını gösterir. Bu noktaya köşe, ışınlara kollar denir. ∠ABC yazarken köşe ortadaki B harfidir; ölçüsünü s(∠ABC) ile gösterirsin.</p>
@@ -85,9 +92,11 @@
 <p>Şekilde açının bir kolu sağdaki 0 çizgisinde; diğer kol 40°'yi gösteriyor.</p>
 <p><strong>Adım adım:</strong> Önce 0 çizgisini seç, sonra doğru ölçeği izleyerek 40'ı bul, son olarak derece işaretini ekle. Yanlış ölçeği okursan 140° elde edersin; bu yanlıştır.</p>
 <p>Günlük hayattan: bir kitabın kapağını açtığında oluşan açıyı ölçebilirsin.</p>
-<p><strong>Sen dene:</strong> Bir açı tam açının dörtte biri kadarsa ölçüsü kaç derecedir? Bu nasıl bir açıdır?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Bir açı tam açının dörtte biri kadarsa ölçüsü kaç derecedir? Bu nasıl bir açıdır?</p>
 <details><summary>Cevabı göster</summary><p>360 ÷ 4 = 90 olduğu için ölçüsü 90°'dir; dik açıdır.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="dogru-durumlari">İki ve Üç Doğrunun Durumları</h2>
 
 <p>Aynı düzlemdeki iki doğrunun yalnız bir ortak noktası varsa bunlar <strong>kesişen doğrulardır</strong>. Bu noktaya kesişim noktası denir.</p>
@@ -95,11 +104,13 @@
 <p>İki doğruyu farklı birer noktada kesen üçüncü doğruya kesen doğru denir. Kesen doğru, bu iki doğruyla iki ayrı kesişim noktası oluşturur. Üç doğru aynı noktada kesişirse o noktanın çevresinde, yan yana duran altı açı oluşur.</p>
 <figure class="msekil"><svg viewBox="-144.9 -93.9 300.0 182.3" style="max-width:375px" role="img" aria-label="İki ya da üç doğrunun birbirine göre durumu"><line x1="121.21" y1="-17.03" x2="-121.21" y2="17.03" stroke="#1e1b4b" stroke-width="3" stroke-linecap="round"/><polygon points="121.21,-17.03 108.78,-20.84 110.31,-9.95" fill="#1e1b4b"/><polygon points="-121.21,17.03 -108.78,20.84 -110.31,9.95" fill="#1e1b4b"/><text x="123.41" y="5.65" text-anchor="middle" font-size="20" font-weight="800" fill="#1e1b4b" stroke="#ffffff" stroke-width="4" paint-order="stroke">d</text><line x1="47.69" y1="-76.32" x2="-47.69" y2="76.32" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/><polygon points="47.69,-76.32 36.79,-69.24 46.11,-63.42" fill="#1d4ed8"/><polygon points="-47.69,76.32 -36.79,69.24 -46.11,63.42" fill="#1d4ed8"/><text x="61.13" y="-60.93" text-anchor="middle" font-size="20" font-weight="800" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke">e</text><circle cx="0.00" cy="-0.00" r="5" fill="#be123c"/></svg></figure>
 <p>Şekilde d ve e tek bir noktada kesişiyor; dört açı oluşuyor.</p>
-<p><strong>Adım adım inceleme:</strong> Önce ortak noktayı ara, sonra kaç doğrunun geçtiğine bak. İki doğru varsa kesişen; üçüncü bir doğru ikisini ayrı yerlerden kesiyorsa o üçüncü doğru kesendir.</p>
+<p class="kutu kutu-dene"><strong>Adım adım inceleme:</strong> Önce ortak noktayı ara, sonra kaç doğrunun geçtiğine bak. İki doğru varsa kesişen; üçüncü bir doğru ikisini ayrı yerlerden kesiyorsa o üçüncü doğru kesendir.</p>
 <p>Günlük hayattan: kavşakta kesilen iki yol ve yol boyunca uzanan üçüncü bir yol kesen doğruya benzer.</p>
-<p><strong>Sen dene:</strong> Aynı düzlemde olup hiç ortak noktası bulunmayan iki doğruya ne denir? Bu doğrular açı oluşturur mu?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Aynı düzlemde olup hiç ortak noktası bulunmayan iki doğruya ne denir? Bu doğrular açı oluşturur mu?</p>
 <details><summary>Cevabı göster</summary><p>Paralel doğrular denir. Kesişmedikleri için aralarında açı oluşmaz.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="aci-iliskileri">Ters, Komşu, Tümler ve Bütünler Açılar</h2>
 
 <p>İki açının ortak köşesi ve ortak kolu varsa bunlar komşudur. Komşu açıların iç bölgeleri üst üste binmez.</p>
@@ -113,9 +124,11 @@
 <p>Şekilde sağdaki açı 120°, soldaki açı bilinmiyor; iki açı bir düz doğru üzerinde duruyor.</p>
 <p><strong>Adım adım:</strong> Toplam 180°'den 120°'yi çıkar: 180° − 120° = 60°. Soldaki açı 60° olur. 120° ile 60° komşu bütünlerdir.</p>
 <p>Günlük hayattan: makasın kolları kesişen iki doğruya benzer; makası açtıkça karşılıklı iki açı birlikte büyür.</p>
-<p><strong>Sen dene:</strong> Ölçüleri 30° ve 60° olan iki açı komşu değilse ne ad alır?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Ölçüleri 30° ve 60° olan iki açı komşu değilse ne ad alır?</p>
 <details><summary>Cevabı göster</summary><p>Tümler açılardır; çünkü toplamları 90°'dir. Komşu olmaları gerekmez.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="cokgenler">Çokgenler ve Düzgün Çokgenler</h2>
 
 <p>En az üç doğrunun ardışık kesişmesiyle oluşan kapalı şekle çokgen denir. Son doğru ilk doğruyla kesişmelidir; yoksa şekil açık kalır.</p>
@@ -123,11 +136,13 @@
 <p>Düzgün çokgende hem bütün kenar uzunlukları hem bütün iç açı ölçüleri eştir. Dikdörtgenin iç açıları eş olsa da kenarları eş olmayabilir; bu yüzden her dikdörtgen düzgün değildir.</p>
 <figure class="msekil"><svg viewBox="-150.0 -78.1 300.0 156.3" style="max-width:375px" role="img" aria-label="Düzgün bir dışbükey çokgen"><polygon points="-63.64,63.64 63.64,63.64 63.64,-63.64 -63.64,-63.64" fill="#ede9fe" stroke="#1e1b4b" stroke-width="3" stroke-linejoin="round"/><circle cx="-63.64" cy="63.64" r="4.5" fill="#1e1b4b"/><circle cx="63.64" cy="63.64" r="4.5" fill="#1e1b4b"/><circle cx="63.64" cy="-63.64" r="4.5" fill="#1e1b4b"/><circle cx="-63.64" cy="-63.64" r="4.5" fill="#1e1b4b"/></svg></figure>
 <p>Şekilde dört eş kenarlı ve dört eş iç açılı düzgün dörtgen görüyorsun.</p>
-<p><strong>Adım adım inceleme:</strong> Önce kapalı olup olmadığına bak, sonra kenar sayısını say, ardından kenarların ve iç açıların eşliğini kontrol et. İkisi de eşitse düzgündür.</p>
+<p class="kutu kutu-dene"><strong>Adım adım inceleme:</strong> Önce kapalı olup olmadığına bak, sonra kenar sayısını say, ardından kenarların ve iç açıların eşliğini kontrol et. İkisi de eşitse düzgündür.</p>
 <p>Günlük hayattan: kare biçimli bir karo düzgün çokgendir; uzun dikdörtgen bir karo değildir.</p>
-<p><strong>Sen dene:</strong> Üç kenarlı bir çokgenin adı nedir?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Üç kenarlı bir çokgenin adı nedir?</p>
 <details><summary>Cevabı göster</summary><p>Üçgendir. Kapalı ve ardışık kesişen üç doğruyla oluşur.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="ucgenler">Üçgenler ve İç Açılar Toplamı</h2>
 
 <p>Üçgen, üç doğrunun ardışık kesişmesiyle oluşan üç kenarlı çokgendir. İç açılarının ölçüleri toplamı 180°'dir.</p>
@@ -137,9 +152,11 @@
 <p>Şekilde A açısı 95°, B açısı 45°, C açısı bilinmiyor; üçgen geniş açılıdır.</p>
 <p><strong>Adım adım:</strong> 95° + 45° = 140°. 180° − 140° = 40°. C açısı 40° olur. 95° büyük olduğu için üçgen geniş açılıdır.</p>
 <p>Günlük hayattan: bir üçgen bayrağın açılarını bu toplamla kontrol edebilirsin.</p>
-<p><strong>Sen dene:</strong> İç açıları 80° ve 55° olan üçgenin üçüncü açısı kaçtır?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> İç açıları 80° ve 55° olan üçgenin üçüncü açısı kaçtır?</p>
 <details><summary>Cevabı göster</summary><p>80° + 55° = 135°, 180° − 135° = 45°. Üçüncü açı 45°'dir.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="cemberler">Kesişen Çemberlerle Üçgen Oluşturma</h2>
 
 <p>İki çember iki noktada kesişsin. Merkezler M ve N, kesişim noktalarından biri P olsun. [MP] ilk çemberin, [NP] ikinci çemberin yarıçapıdır; |MN| merkezler arası uzunluktur.</p>
@@ -149,8 +166,9 @@
 <p>Şekilde M ve N merkezleri, üstteki P kesişim noktası ve MNP üçgeni görülüyor; çizimde uzunluk yazılı değil.</p>
 <p><strong>Adım adım:</strong> Yarıçapları 4'er, merkez uzaklığını 4 al. Kenarlar 4, 4, 4 olur. Üçü eşit olduğundan MNP eşkenar üçgendir.</p>
 <p>Günlük hayattan: üst üste binen iki tekerlek izinin kesişim noktalarıyla merkezleri bir üçgen oluşturur.</p>
-<p><strong>Sen dene:</strong> Yarıçaplar 3 ve 3, merkez uzaklığı 4 olsaydı üçgen hangi tür olurdu?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Yarıçaplar 3 ve 3, merkez uzaklığı 4 olsaydı üçgen hangi tür olurdu?</p>
 <details><summary>Cevabı göster</summary><p>Kenarlar 3, 3, 4 olur; iki kenar eşit olduğundan ikizkenar üçgen olur.</p></details>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

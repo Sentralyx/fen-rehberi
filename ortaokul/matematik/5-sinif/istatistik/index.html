@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/matematik/5-sinif/">‹ 5. Sınıf Matematik</a>
+      <span class="kapak-simge" aria-hidden="true">📊</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="5. Sınıf Matematik">İstatistiksel Araştırma Süreci</h1></div>
       <p>Sınıfın okula en çok nasıl geldiğini nasıl öğrenirsin? Hangi grafik neyi daha iyi gösterir? Bir grafik doğru sayılarla da yanıltabilir mi?</p>
       <div class="ybas-alt"><span>15 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,6 +51,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="arastirma-sorusu">Araştırma Sorusu Sormak</h2>
 
 <p>İstatistiksel araştırma bir soruyla başlar. Cevabı bulmak için <strong>veri</strong> toplaman gerekir. İyi bir araştırma sorusunda şu özellikler bulunur:</p>
@@ -60,20 +63,24 @@
 </ul>
 <p>Yanıtları gruplara ayrılan verilere <strong>kategorik veri</strong> denir: okula geliş yolu, en sevilen meyve gibi. Bir araştırma sorusu bir grubu <strong>betimleyebilir</strong> ya da iki grubu <strong>karşılaştırabilir</strong>.</p>
 <div class="tablo-kap"><table><tr><th>Soru</th><th>Araştırma sorusu mu?</th></tr><tr><td>Sınıfımızdaki öğrenciler okula en çok hangi yolla geliyor?</td><td>Evet</td></tr><tr><td>Ayşe okula nasıl geliyor?</td><td>Hayır; tek kişinin cevabı vardır.</td></tr><tr><td>En iyi ulaşım yolu hangisidir?</td><td>Hayır; «en iyi» ile neyin kastedildiği belli değildir.</td></tr></table></div>
-<p><strong>Örnek:</strong> «Ulaşım» konusunu merak ediyorsun. Önce kimi inceleyeceğini seç (sınıfın), sonra neyi öğreneceğini yaz (okula geliş yolu), en son yanıtların değişip değişmeyeceğini kontrol et.</p>
-<p><strong>Sen dene:</strong> «Bir günde kaç saat vardır?» bir istatistiksel araştırma sorusu mudur?</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> «Ulaşım» konusunu merak ediyorsun. Önce kimi inceleyeceğini seç (sınıfın), sonra neyi öğreneceğini yaz (okula geliş yolu), en son yanıtların değişip değişmeyeceğini kontrol et.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> «Bir günde kaç saat vardır?» bir istatistiksel araştırma sorusu mudur?</p>
 <details><summary>Cevabı göster</summary><p>Hayır. Cevap değişmez; veri toplamaya gerek yoktur.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="veri-toplama">Veri Toplama Planı</h2>
 
 <p>Veri toplamadan önce plan yap. Kendin veri toplayabilir ya da güvenilir bir kaynaktaki hazır veriyi kullanabilirsin.</p>
 <div class="tablo-kap"><table><tr><th>Plan sorusu</th><th>Ulaşım araştırması için</th></tr><tr><td>Kime soracağım?</td><td>Sınıfımızdaki bütün öğrencilere</td></tr><tr><td>Ne soracağım?</td><td>Okula en çok hangi yolla gelirsin?</td></tr><tr><td>Seçenekler neler?</td><td>Yürüyerek, servis, toplu taşıma, bisiklet, diğer</td></tr><tr><td>Nasıl kaydedeceğim?</td><td>Çetele tablosuyla</td></tr></table></div>
 <p>İyi bir anket sorusu <strong>açık ve anlaşılırdır</strong>, amaca uygundur ve cevabı yönlendirmez. «Yürümek en sağlıklı yol, sen de yürüyorsun değil mi?» sorusu yönlendiricidir.</p>
 <div class="bilgi"><div><strong>Gizlilik:</strong> Araştırman için gerekmeyen ad, adres ve telefon gibi kişisel bilgileri sorma. Katılımcıların yanıtlarını izinsiz paylaşma.</div></div>
-<p><strong>Örnek:</strong> Sonucu bütün okul için söylemek istiyorsan yalnızca kendi sınıfına sormak yetmez. Planına farklı sınıf düzeylerinden öğrencileri de eklemelisin.</p>
-<p><strong>Sen dene:</strong> «Spor yapmak çok eğlenceli, sen de seviyorsun, değil mi?» sorusunu yönlendirmeyecek biçimde yeniden yaz.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Sonucu bütün okul için söylemek istiyorsan yalnızca kendi sınıfına sormak yetmez. Planına farklı sınıf düzeylerinden öğrencileri de eklemelisin.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> «Spor yapmak çok eğlenceli, sen de seviyorsun, değil mi?» sorusunu yönlendirmeyecek biçimde yeniden yaz.</p>
 <details><summary>Cevabı göster</summary><p>Örnek: «Spor yapmayı sever misin? Evet, hayır, kararsızım.»</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="duzenleme">Çetele ve Sıklık Tablosu</h2>
 
 <p>Yanıtlar geldikçe <strong>çetele</strong> tutabilirsin. Her yanıt için bir çizgi çiz. Beşinci çizgiyi diğer dördünün üzerinden çapraz geçir; böylece beşer beşer sayarsın.</p>
@@ -81,11 +88,13 @@
 <figure class="msekil"><svg viewBox="0 0 330 264" style="max-width:390px" role="img" aria-label="Çetele tablosu: Okula geliş yolu. Yürüyerek 9, Servis 8, Toplu taşıma 4, Bisiklet 3"><text x="165.0" y="22.0" text-anchor="middle" font-size="18" font-weight="800" fill="#1e1b4b">Okula geliş yolu</text><g transform="translate(0 0)"><line x1="8.0" y1="38.0" x2="322.0" y2="38.0" stroke="#1e1b4b" stroke-width="2" stroke-linecap="round"/><text x="71.0" y="60.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">Seçenek</text><text x="228.0" y="60.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">Çetele</text><line x1="8.0" y1="72.0" x2="322.0" y2="72.0" stroke="#1e1b4b" stroke-width="2" stroke-linecap="round"/><text x="71.0" y="101.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1e1b4b">Yürüyerek</text><line x1="146.0" y1="82.0" x2="146.0" y2="109.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="154.0" y1="82.0" x2="154.0" y2="109.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="162.0" y1="82.0" x2="162.0" y2="109.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="170.0" y1="82.0" x2="170.0" y2="109.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="141.0" y1="105.0" x2="175.0" y2="86.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="187.0" y1="82.0" x2="187.0" y2="109.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="195.0" y1="82.0" x2="195.0" y2="109.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="203.0" y1="82.0" x2="203.0" y2="109.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="211.0" y1="82.0" x2="211.0" y2="109.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="8.0" y1="118.0" x2="322.0" y2="118.0" stroke="#94a3b8" stroke-width="1" stroke-linecap="round"/><text x="71.0" y="147.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1e1b4b">Servis</text><line x1="146.0" y1="128.0" x2="146.0" y2="155.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="154.0" y1="128.0" x2="154.0" y2="155.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="162.0" y1="128.0" x2="162.0" y2="155.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="170.0" y1="128.0" x2="170.0" y2="155.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="141.0" y1="151.0" x2="175.0" y2="132.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="187.0" y1="128.0" x2="187.0" y2="155.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="195.0" y1="128.0" x2="195.0" y2="155.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="203.0" y1="128.0" x2="203.0" y2="155.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="8.0" y1="164.0" x2="322.0" y2="164.0" stroke="#94a3b8" stroke-width="1" stroke-linecap="round"/><text x="71.0" y="193.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1e1b4b">Toplu taşıma</text><line x1="146.0" y1="174.0" x2="146.0" y2="201.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="154.0" y1="174.0" x2="154.0" y2="201.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="162.0" y1="174.0" x2="162.0" y2="201.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="170.0" y1="174.0" x2="170.0" y2="201.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="8.0" y1="210.0" x2="322.0" y2="210.0" stroke="#94a3b8" stroke-width="1" stroke-linecap="round"/><text x="71.0" y="239.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1e1b4b">Bisiklet</text><line x1="146.0" y1="220.0" x2="146.0" y2="247.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="154.0" y1="220.0" x2="154.0" y2="247.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="162.0" y1="220.0" x2="162.0" y2="247.0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round"/><line x1="8.0" y1="256.0" x2="322.0" y2="256.0" stroke="#94a3b8" stroke-width="1" stroke-linecap="round"/><line x1="134.0" y1="38.0" x2="134.0" y2="256.0" stroke="#94a3b8" stroke-width="1" stroke-linecap="round"/><line x1="8.0" y1="38.0" x2="8.0" y2="256.0" stroke="#1e1b4b" stroke-width="2" stroke-linecap="round"/><line x1="322.0" y1="38.0" x2="322.0" y2="256.0" stroke="#1e1b4b" stroke-width="2" stroke-linecap="round"/></g></svg></figure>
 <p>Her satırdaki çizgileri sayarak o seçeneğin sıklığını bulursun.</p>
 <div class="tablo-kap"><table><tr><th>Okula geliş yolu</th><th>Sıklık</th></tr><tr><td>Yürüyerek</td><td>9</td></tr><tr><td>Servis</td><td>8</td></tr><tr><td>Toplu taşıma</td><td>4</td></tr><tr><td>Bisiklet</td><td>3</td></tr></table></div>
-<p><strong>Kontrol:</strong> Sıklıkların toplamı yanıt veren kişi sayısına eşit olmalıdır: 9 + 8 + 4 + 3 = 24. Eşit çıkmazsa saymada ya da kaydetmede hata vardır.</p>
+<p class="kutu kutu-dene"><strong>Kontrol:</strong> Sıklıkların toplamı yanıt veren kişi sayısına eşit olmalıdır: 9 + 8 + 4 + 3 = 24. Eşit çıkmazsa saymada ya da kaydetmede hata vardır.</p>
 <p>Verileri <strong>şekil grafiğiyle</strong> de gösterebilirsin. Şekil grafiğinde her sembolün kaç yanıtı gösterdiği mutlaka yazılır.</p>
-<p><strong>Sen dene:</strong> Bir çetelede üzeri çizili iki beşli grup ve 3 tek çizgi varsa sıklık kaçtır?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Bir çetelede üzeri çizili iki beşli grup ve 3 tek çizgi varsa sıklık kaçtır?</p>
 <details><summary>Cevabı göster</summary><p>5 + 5 + 3 = 13.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="nokta-sutun">Nokta Grafiğinden Sütun Grafiğine</h2>
 
 <p><strong>Nokta grafiğinde</strong> her yanıt bir noktayla gösterilir. Noktalar ilgili kategorinin üzerine alt alta dizilir. Ulaşım verisi şöyle görünür:</p>
@@ -96,43 +105,50 @@
 <p>Sütunların üst ucundan sola bakarak sıklıkları okuyabilirsin.</p>
 <p><strong>Sütun grafiği çizerken:</strong></p>
 <ol><li>Grafiğe başlık yaz.</li><li>Kategorileri yatay eksene yerleştir.</li><li>Dikey ekseni <strong>0’dan başlat</strong> ve eşit aralıklarla sayıları yaz.</li><li>Eş genişlikte sütunlar çiz.</li></ol>
-<p><strong>Sen dene:</strong> Grafiğe göre servisle gelenler, bisikletle gelenlerden kaç kişi fazladır?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Grafiğe göre servisle gelenler, bisikletle gelenlerden kaç kişi fazladır?</p>
 <details><summary>Cevabı göster</summary><p>8 − 3 = 5 kişi fazladır.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="daire">Daire Grafiği: Parça ve Bütün</h2>
 
 <p>Bazen yalnızca sayıları değil, her kategorinin <strong>bütün içindeki payını</strong> görmek istersin. Bunun için <strong>daire grafiği</strong> kullanabilirsin. Dairenin tamamı bütün yanıtları, her dilim bir kategoriyi gösterir.</p>
 <p>Bunu renkli boncuklarla deneyebilirsin: her yanıt için bir boncuk al, aynı kategorinin boncuklarını yan yana getir ve hepsini eşit aralıklarla bir çember üzerine diz. Merkezden renklerin değiştiği yerlere çizgi çekince dilimler oluşur.</p>
-<p><strong>Örnek:</strong> Başkanlık oylamasında 24 oyun 12’si Ada’ya, 6’sı Baran’a, 6’sı Cem’e verilmiş olsun.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Başkanlık oylamasında 24 oyun 12’si Ada’ya, 6’sı Baran’a, 6’sı Cem’e verilmiş olsun.</p>
 <figure class="msekil"><svg viewBox="0 0 310 370" style="max-width:370px" role="img" aria-label="Daire grafiği: Başkanlık oylaması. Ada 12, Baran 6, Cem 6"><text x="155.0" y="22.0" text-anchor="middle" font-size="18" font-weight="800" fill="#1e1b4b">Başkanlık oylaması</text><g transform="translate(0 0)"><path d="M155 150 L155.00 44.00 A106 106 0 0 1 155.00 256.00 Z" fill="#2563eb" stroke="#fff" stroke-width="2.5"/><rect x="115.5" y="275" width="22" height="22" rx="4" fill="#2563eb"/><text x="147.5" y="292.0" text-anchor="start" font-size="17" font-weight="700" fill="#1e1b4b">Ada</text><path d="M155 150 L155.00 256.00 A106 106 0 0 1 49.00 150.00 Z" fill="#f59e0b" stroke="#fff" stroke-width="2.5"/><rect x="115.5" y="303" width="22" height="22" rx="4" fill="#f59e0b"/><text x="147.5" y="320.0" text-anchor="start" font-size="17" font-weight="700" fill="#1e1b4b">Baran</text><path d="M155 150 L49.00 150.00 A106 106 0 0 1 155.00 44.00 Z" fill="#059669" stroke="#fff" stroke-width="2.5"/><rect x="115.5" y="331" width="22" height="22" rx="4" fill="#059669"/><text x="147.5" y="348.0" text-anchor="start" font-size="17" font-weight="700" fill="#1e1b4b">Cem</text></g></svg></figure>
 <p>Ada’nın dilimi dairenin yarısı kadardır. Baran ve Cem’in dilimleri birbirine eşittir; her biri dairenin dörtte biridir.</p>
 <ul><li>Dilim büyüdükçe o kategorinin bütün içindeki payı büyür.</li><li>İki dilim eşitse iki kategorinin sıklığı da eşittir.</li><li>Yalnızca daireye bakarak kişi sayısını bilemeyebilirsin; toplam ya da sıklıklar ayrıca verilmelidir.</li></ul>
-<p><strong>Sen dene:</strong> İki ayrı daire grafiğinde «Kedi» dilimi dairenin yarısıysa iki grupta kediyi seçen kişi sayısı kesinlikle eşit midir?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> İki ayrı daire grafiğinde «Kedi» dilimi dairenin yarısıysa iki grupta kediyi seçen kişi sayısı kesinlikle eşit midir?</p>
 <details><summary>Cevabı göster</summary><p>Hayır. Grupların toplam kişi sayıları farklıysa yarıları da farklı sayıda kişi olur.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="yorumlama">Sonucu Yorumlamak ve Süreci Gözden Geçirmek</h2>
 
 <p>Verinin kategorilere nasıl yayıldığına <strong>dağılım</strong> denir. Dağılımı incelerken şunlara bak:</p>
 <ul><li>En büyük ve en küçük sıklık hangi kategorilerde?</li><li>Yanıtlar hangi kategorilerde yoğunlaşmış?</li><li>Sıklıklar birbirine yakın mı, çok mu farklı?</li></ul>
 <p>Herkes aynı cevabı vermez; yanıtların kişiden kişiye farklı olması verinin <strong>doğal değişebilirliğidir</strong>. Aynı soruyu başka bir sınıfa sorarsan farklı bir dağılım görebilirsin.</p>
-<p><strong>Örnek:</strong> Ulaşım verisinde en büyük sıklık yürüyerek (9), en küçük sıklık bisiklettir (3). Yürüyerek ve servisle gelenler birlikte 9 + 8 = 17 kişidir. 24 kişinin yarısından fazlası bu iki yolu seçmiştir; yanıtlar bu iki kategoride yoğunlaşır.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Ulaşım verisinde en büyük sıklık yürüyerek (9), en küçük sıklık bisiklettir (3). Yürüyerek ve servisle gelenler birlikte 9 + 8 = 17 kişidir. 24 kişinin yarısından fazlası bu iki yolu seçmiştir; yanıtlar bu iki kategoride yoğunlaşır.</p>
 <p><strong>Sonuç cümlesi</strong> araştırma sorusuna cevap vermeli ve veriye dayanmalıdır: «Sınıfımızda okula en çok yürüyerek geliniyor; 24 öğrencinin 9’u bu yolu seçti.»</p>
 <p>Son olarak sürecini gözden geçir: Verin sorunu cevaplıyor mu? Anket sorusu anlaşıldı mı? Doğru kişilere sordun mu? Grafiğin amacına uygun mu? Bir adım uygun değilse onu <strong>yeniden planla</strong>.</p>
-<p><strong>Sen dene:</strong> Yukarıdaki veriyle «Okulumuzun tamamında en çok yürüyerek geliniyor.» diyebilir misin?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Yukarıdaki veriyle «Okulumuzun tamamında en çok yürüyerek geliniyor.» diyebilir misin?</p>
 <details><summary>Cevabı göster</summary><p>Hayır. Veri yalnızca bir sınıftan toplandı. Bütün okul için farklı sınıflardan da veri gerekir.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="sorgulama">Başkalarının Grafik ve Yorumlarını Sorgulamak</h2>
 
 <p>Gördüğün her grafiği ve yorumu hemen kabul etme. Şu soruları sor:</p>
 <ul><li>Veri kimlerden, nasıl toplanmış?</li><li>Anket sorusu cevabı yönlendiriyor mu?</li><li>Dikey eksen kaçtan başlıyor?</li><li>Bazı kategoriler çıkarılmış mı?</li><li>Yorum, verinin gösterdiğinden fazlasını mı söylüyor?</li></ul>
-<p><strong>Örnek:</strong> Bir yarışmada A takımı 22, B takımı 24 puan almış. Aşağıdaki grafikte dikey eksen 20’den başlıyor.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Bir yarışmada A takımı 22, B takımı 24 puan almış. Aşağıdaki grafikte dikey eksen 20’den başlıyor.</p>
 <figure class="msekil"><svg viewBox="0 0 320 334" style="max-width:380px" role="img" aria-label="Sütun grafiği (dikey eksen 20 sayısından başlıyor): Takım puanları. A takımı 22, B takımı 24"><text x="160.0" y="22.0" text-anchor="middle" font-size="18" font-weight="800" fill="#1e1b4b">Takım puanları</text><g transform="translate(0 0)"><line x1="38.0" y1="300.0" x2="312.0" y2="300.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="30.0" y="305.0" text-anchor="end" font-size="15" font-weight="700" fill="#334155">20</text><line x1="38.0" y1="250.0" x2="312.0" y2="250.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="30.0" y="255.0" text-anchor="end" font-size="15" font-weight="700" fill="#334155">21</text><line x1="38.0" y1="200.0" x2="312.0" y2="200.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="30.0" y="205.0" text-anchor="end" font-size="15" font-weight="700" fill="#334155">22</text><line x1="38.0" y1="150.0" x2="312.0" y2="150.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="30.0" y="155.0" text-anchor="end" font-size="15" font-weight="700" fill="#334155">23</text><line x1="38.0" y1="100.0" x2="312.0" y2="100.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="30.0" y="105.0" text-anchor="end" font-size="15" font-weight="700" fill="#334155">24</text><line x1="38.0" y1="50.0" x2="312.0" y2="50.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="30.0" y="55.0" text-anchor="end" font-size="15" font-weight="700" fill="#334155">25</text><rect x="101.0" y="200.0" width="54" height="100.0" fill="#2563eb"/><rect x="195.0" y="100.0" width="54" height="200.0" fill="#2563eb"/><text x="128.0" y="322.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">A takımı</text><text x="222.0" y="322.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">B takımı</text><line x1="38.0" y1="300.0" x2="312.0" y2="300.0" stroke="#1e1b4b" stroke-width="3" stroke-linecap="round"/><line x1="38.0" y1="40.0" x2="38.0" y2="300.0" stroke="#1e1b4b" stroke-width="3" stroke-linecap="round"/><text x="4.0" y="30.0" text-anchor="start" font-size="15" font-weight="700" fill="#475569">Sıklık</text></g></svg></figure>
 <p>B’nin sütunu A’nınkinin iki katı uzunlukta görünüyor; oysa fark yalnızca 2 puandır. Aynı veri 0’dan başlayan eksenle şöyle görünür:</p>
 <figure class="msekil"><svg viewBox="0 0 320 334" style="max-width:380px" role="img" aria-label="Sütun grafiği: Takım puanları. A takımı 22, B takımı 24"><text x="160.0" y="22.0" text-anchor="middle" font-size="18" font-weight="800" fill="#1e1b4b">Takım puanları</text><g transform="translate(0 0)"><line x1="38.0" y1="300.0" x2="312.0" y2="300.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="30.0" y="305.0" text-anchor="end" font-size="15" font-weight="700" fill="#334155">0</text><line x1="38.0" y1="250.0" x2="312.0" y2="250.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="30.0" y="255.0" text-anchor="end" font-size="15" font-weight="700" fill="#334155">5</text><line x1="38.0" y1="200.0" x2="312.0" y2="200.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="30.0" y="205.0" text-anchor="end" font-size="15" font-weight="700" fill="#334155">10</text><line x1="38.0" y1="150.0" x2="312.0" y2="150.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="30.0" y="155.0" text-anchor="end" font-size="15" font-weight="700" fill="#334155">15</text><line x1="38.0" y1="100.0" x2="312.0" y2="100.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="30.0" y="105.0" text-anchor="end" font-size="15" font-weight="700" fill="#334155">20</text><line x1="38.0" y1="50.0" x2="312.0" y2="50.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="30.0" y="55.0" text-anchor="end" font-size="15" font-weight="700" fill="#334155">25</text><rect x="101.0" y="80.0" width="54" height="220.0" fill="#2563eb"/><rect x="195.0" y="60.0" width="54" height="240.0" fill="#2563eb"/><text x="128.0" y="322.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">A takımı</text><text x="222.0" y="322.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">B takımı</text><line x1="38.0" y1="300.0" x2="312.0" y2="300.0" stroke="#1e1b4b" stroke-width="3" stroke-linecap="round"/><line x1="38.0" y1="40.0" x2="38.0" y2="300.0" stroke="#1e1b4b" stroke-width="3" stroke-linecap="round"/><text x="4.0" y="30.0" text-anchor="start" font-size="15" font-weight="700" fill="#475569">Sıklık</text></g></svg></figure>
 <p>Şimdi iki sütunun birbirine yakın olduğu görülüyor.</p>
 <p>Yalnızca belli bir gruba sorularak toplanan veri de <strong>yanlı</strong> olabilir. Bir yorumu kabul ya da reddederken gerekçeni veriden göster. Doğru ve dürüst bilgi paylaşmak herkesin sorumluluğudur.</p>
-<p><strong>Sen dene:</strong> Yalnızca yüzme takımındaki öğrencilere en sevdikleri spor soruluyor. Sonuç bütün okul için söylenebilir mi?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Yalnızca yüzme takımındaki öğrencilere en sevdikleri spor soruluyor. Sonuç bütün okul için söylenebilir mi?</p>
 <details><summary>Cevabı göster</summary><p>Hayır. Yüzme takımındaki öğrencilerin yüzmeyi seçmesi daha olasıdır; veri bütün okulu iyi yansıtmaz.</p></details>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

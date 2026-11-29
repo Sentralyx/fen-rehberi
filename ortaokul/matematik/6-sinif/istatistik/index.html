@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/matematik/6-sinif/">‹ 6. Sınıf Matematik</a>
+      <span class="kapak-simge" aria-hidden="true">📊</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="6. Sınıf Matematik">İstatistiksel Araştırma Süreci</h1></div>
       <p>Beş arkadaşın dördü ayda 3-4 kez sinemaya gidiyor, biri 38 kez. «Ortalama 10 kez gidiyoruz» demek onları iyi anlatır mı?</p>
       <div class="ybas-alt"><span>28 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,25 +51,30 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="soru">Hangi Soru Araştırma İster?</h2>
 
 <p>«Benim kaç kardeşim var?» sorusunun tek bir cevabı vardır. «Sınıfımızdaki öğrencilerin kaçar kardeşi var?» sorusunun cevabı ise kişiden kişiye <strong>değişir</strong>. Bu <strong>değişebilirlik</strong> yüzünden veri toplayıp incelemen gerekir. Değişebilirlik; kişilerin ve ortamın doğal farklarından, yapılan bir müdahaleden ya da ölçümden kaynaklanabilir. Örneğin bir iş yerinde izinli kişi sayısı, verinin toplandığı güne göre değişebilir.</p>
 <p>İki tür veriyle çalışacaksın:</p>
 <div class="kavramlar"><div class="kavram"><b>Kategorik veri</b><span>Cevaplar gruptur: en sevilen spor, okula geliş yolu.</span></div><div class="kavram"><b>Nicel (kesikli) veri</b><span>Sayarak elde edilir: kardeş sayısı, okunan kitap sayısı.</span></div></div>
 <p>Sayıyla yazılan her şey nicel veri değildir. Forma numarası bir oyuncuyu tanıtır; numaraları toplamanın anlamı yoktur.</p>
-<p><strong>İyi bir araştırma sorusu:</strong></p>
+<p class="kutu kutu-dene"><strong>İyi bir araştırma sorusu:</strong></p>
 <ul><li>Amacı nettir.</li><li>Neyin inceleneceği (değişken) ve kimlerle ilgili olduğu bellidir.</li><li>Veri toplayarak cevaplanabilir.</li><li>Cevaplarda değişebilirlik beklenir.</li></ul>
 <p>Soru bir grubu <strong>betimleyebilir</strong> («6. sınıf şubemizdekiler ayda kaçar kitap okuyor?») ya da grupları <strong>karşılaştırabilir</strong> («Şubemizdeki öğrenciler mi, 6/B’dekiler mi ayda daha çok kitap okuyor?»).</p>
-<p><strong>Sen dene:</strong> Engelsiz yaşam, su tasarrufu ya da yaşlıların günlük yaşamıyla ilgili, sayarak veri toplayabileceğin bir betimleme ve bir karşılaştırma sorusu yaz. Sıra arkadaşın dört ölçüte göre incelesin; gerekiyorsa sorunu düzelt.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Engelsiz yaşam, su tasarrufu ya da yaşlıların günlük yaşamıyla ilgili, sayarak veri toplayabileceğin bir betimleme ve bir karşılaştırma sorusu yaz. Sıra arkadaşın dört ölçüte göre incelesin; gerekiyorsa sorunu düzelt.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="plan">Veri Toplama Planı</h2>
 
 <p>Veriye iki yoldan ulaşabilirsin: <strong>kendin toplarsın</strong> ya da güvenilir bir kaynaktan <strong>hazır veri</strong> kullanırsın. Bazı sorularda iki yol da olabilir. Örneğin bir dönemde okunan kitap sayısı için arkadaşlarına sorabilir ya da kütüphanenin <em>kişi adları çıkarılmış</em> kayıtlarını, izin verilirse, kullanabilirsin.</p>
 <p>Planında şunlar bulunsun: soru, kimlerden veri alınacağı, anket sorusu ya da veri kaynağı, zaman, kayıt biçimi ve grup içi görevler.</p>
 <ul><li>Anket sorusu <strong>açık</strong> olsun, <strong>tek şey</strong> sorsun ve cevabı <strong>yönlendirmesin</strong>.</li><li>Kimden veri aldığın sonucunu etkiler. Yalnız kütüphanedekilere sorarsan okumayı sevenler fazla temsil edilebilir.</li><li>Hazır veride kim hazırlamış, ne zaman toplamış, kaç kişiye sormuş, nasıl sormuş: bunlara bak.</li></ul>
 <div class="bilgi"><div><strong>Gizlilik:</strong> Katılmak isteğe bağlı olsun. Gerekmiyorsa ad, adres, telefon, fotoğraf ya da sağlık bilgisi isteme. İnternet üzerinden anket yapacaksan bir yetişkinden izin ve yardım al. Başkalarının cevaplarını izinsiz paylaşma.</div></div>
-<p><strong>Sen dene:</strong> Bir araştırma sorusu seç; planını yaz, anket sorunu iki arkadaşında dene. Anlaşılmayan yeri düzelt, sonra verini topla.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Bir araştırma sorusu seç; planını yaz, anket sorunu iki arkadaşında dene. Anlaşılmayan yeri düzelt, sonra verini topla.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="kok-yaprak">Yeni Gösterim: Kök-Yaprak</h2>
 
 <p><strong>Hayalî veri:</strong> 15 öğrencinin bir haftada okuduğu sayfa sayıları:</p>
@@ -78,18 +85,22 @@
 <p><strong>Anahtar:</strong> 3 | 6 = 36 sayfa</p>
 <ul><li>10’dan küçük sayının kökü 0’dır: 8 → 0 | 8.</li><li>Tekrar eden veri her seferinde yazılır: üç tane 33 için üç tane 3.</li><li>Arada verisi olmayan kök de yazılır, karşısı boş kalır (5). Böylece boşluk görünür.</li><li>Her yaprak <strong>tek rakamdır</strong>. 125 gibi bir sayıda kök 12, yaprak 5 olur. Farklı biçimde ayrılırsa karışmaması için anahtar şarttır.</li></ul>
 <p>Kök-yaprak gösteriminde her veri korunur ve yığılma görülür: burada en kalabalık satır 30’lu sayılardır.</p>
-<p><strong>Sen dene:</strong> 9, 17, 34, 11, 34, 102, 98 sayılarını kök-yaprak gösterimine yerleştirirsen hangi kökler gerekir? Gösterimi çiz.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> 9, 17, 34, 11, 34, 102, 98 sayılarını kök-yaprak gösterimine yerleştirirsen hangi kökler gerekir? Gösterimi çiz.</p>
 <details><summary>Cevabı göster</summary><p>Kökler 0’dan 10’a kadar sırayla yazılır: 0 | 9; 1 | 1 7; 3 | 4 4; 9 | 8; 10 | 2. Aradaki 2, 4, 5, 6, 7 ve 8 kökleri boş kalır. Anahtar: 10 | 2 = 102.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="ortalama">Aritmetik Ortalama</h2>
 
 <p><strong>Eşit paylaşım:</strong> Dört arkadaşta 2, 5, 3 ve 6 kart var. Toplam 16 kart dört kişiye eşit dağıtılırsa herkese 4 kart düşer. Bu sayı <strong>aritmetik ortalamadır</strong>.</p>
 <div class="formul">Aritmetik ortalama = verilerin toplamı ÷ veri sayısı</div>
 <p><strong>Denge:</strong> Ortalama 4’ün altında kalan farklar 2 + 1 = 3; üstünde kalan farklar 1 + 2 = 3’tür. İki yan dengededir.</p>
 <p>Ortalama veri setinde bulunmayabilir ve tam sayı olmayabilir: 2, 5, 3, 5 için 15 ÷ 4 = 3,75. Bu, birinin 3,75 kartı olduğu anlamına gelmez.</p>
-<p><strong>Örnek:</strong> Sayfa verisinde toplam 445, veri sayısı 15: 445 ÷ 15 yaklaşık 29,7’dir.</p>
-<p><strong>Sen dene:</strong> Hesap makinesi ya da elektronik tablo ile kendi verinin ortalamasını bul. Önce sonucu tahmin et. Sonuç en küçük ve en büyük değerin arasında mı?</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Sayfa verisinde toplam 445, veri sayısı 15: 445 ÷ 15 yaklaşık 29,7’dir.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Hesap makinesi ya da elektronik tablo ile kendi verinin ortalamasını bul. Önce sonucu tahmin et. Sonuç en küçük ve en büyük değerin arasında mı?</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="ortanca">Açıklık, Ortanca ve Tepe Değer</h2>
 
 <div class="kavramlar"><div class="kavram"><b>Açıklık</b><span>En büyük değer − en küçük değer. Yayılımı gösterir; merkez ölçüsü değildir.</span></div><div class="kavram"><b>Ortanca</b><span>Sıralanmış verinin ortasındaki değer.</span></div><div class="kavram"><b>Tepe değer</b><span>En çok tekrar eden değer.</span></div></div>
@@ -100,9 +111,11 @@
 <p><strong>Veri türü:</strong> Kategorik veride (futbol, yüzme, voleybol) toplama yapılamaz; ortalama ve açıklık hesaplanmaz. Merkezi anlatmak için en sık görülen kategoriye, yani tepe değere bakılır.</p>
 <h3>Uç değer ne yapar?</h3>
 <p>3, 4, 4, 5, 24 verisinde 24 öteki değerlerden çok uzaktır. Ortalama 40 ÷ 5 = 8; ortanca 4; tepe değer 4’tür. Tek bir uç değer ortalamayı epey yukarı çekti. Uç değeri yalnız sonucu beğenmediğin için silme; önce doğru kaydedilip kaydedilmediğini kontrol et.</p>
-<p><strong>Sen dene:</strong> Bir spor ayakkabıyı kaç ayda bir yenilediklerine ilişkin hayalî cevaplar: 6, 12, 12, 12, 8, 48. Üç merkez ölçüsünü bul. Hangisi bu grubu daha iyi anlatıyor? Neden? Bu veriden tasarrufla ilgili neyi söyleyemezsin?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Bir spor ayakkabıyı kaç ayda bir yenilediklerine ilişkin hayalî cevaplar: 6, 12, 12, 12, 8, 48. Üç merkez ölçüsünü bul. Hangisi bu grubu daha iyi anlatıyor? Neden? Bu veriden tasarrufla ilgili neyi söyleyemezsin?</p>
 <details><summary>Cevabı göster</summary><p>Sıralı veri 6, 8, 12, 12, 12, 48. Ortalama 98 ÷ 6 ≈ 16,3; ortanca 12; tepe değer 12. 48 ortalamayı yukarı çektiği için 12 çoğunluğu daha iyi anlatır. Ayakkabıların neden yenilendiğini ya da kimin gereksiz harcama yaptığını bu veriden söyleyemezsin.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="dagilim">Dağılımı Oku: Merkez ve Yayılım</h2>
 
 <p>Hayalî iki grubun, bir ayda bitirdikleri bulmaca sayıları:</p>
@@ -112,26 +125,31 @@
 <p>Dağılıma bakarken sor: Veriler <strong>nerede yığılıyor</strong>? <strong>Ne kadar yayılıyor</strong>? Boşluk ya da <strong>uç değer</strong> var mı? Merkez veri setindeki bir değer olmayabilir ve bazen tek sayı yerine bir <strong>bölge</strong> ile anlatılır («çoğu 4-6 arasında»).</p>
 <h3>Hangi aracı seçmeli?</h3>
 <div class="tablo-kap"><table><tr><th>Araç</th><th>Seçme nedeni</th></tr><tr><td>Nokta grafiği</td><td>Az sayıda ve birbirine yakın değerleri, tekrarları göstermek</td></tr><tr><td>Kök-yaprak</td><td>Daha geniş aralıktaki sayılarda her veriyi koruyarak yığılmayı görmek</td></tr><tr><td>Sütun grafiği</td><td>Kategorilerin sıklıklarını karşılaştırmak</td></tr><tr><td>Ortalama</td><td>Bütün değerleri hesaba katmak; uç değere duyarlıdır</td></tr><tr><td>Ortanca</td><td>Uç değer varken ortayı anlatmak</td></tr><tr><td>Tepe değer</td><td>En sık cevabı ya da kategoriyi anlatmak</td></tr></table></div>
-<p><strong>Sen dene:</strong> Ortalaması 6 olan, biri sıkışık biri yayılmış iki veri seti oluştur. İkisini aynı sayı ekseninde nokta grafiğiyle çiz ve farkı anlat. İstersen bir istatistik yazılımı kullan.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Ortalaması 6 olan, biri sıkışık biri yayılmış iki veri seti oluştur. İkisini aynı sayı ekseninde nokta grafiğiyle çiz ve farkı anlat. İstersen bir istatistik yazılımı kullan.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="sonuc">Karar Ver, Gerekçelendir, Gözden Geçir</h2>
 
 <p>Analiz bitince araştırma sorusuna dön:</p>
 <ol><li><strong>Cevabını söyle:</strong> Kimler için, hangi zamanda?</li><li><strong>Kanıt göster:</strong> Hangi grafik, hangi özet değer?</li><li><strong>Sınırını yaz:</strong> Veri sorunu tam cevaplıyor mu? Eksik grup, anlaşılmayan soru, hatalı kayıt var mı?</li><li><strong>Yeniden planla:</strong> Uygun olmayan adımı düzelt ve gerekirse veriyi yeniden topla.</li></ol>
-<p><strong>Örnek:</strong> Soru «Okulumuzdaki 6. sınıflar haftada kaç kitap okuyor?» ama veri yalnız bir şubeden alınmışsa sonuç o şube için geçerlidir. Soruyu daraltabilir ya da öteki şubelerden de veri toplayabilirsin. Süreç tek yönlü bir yol değil, bir <strong>döngüdür</strong>.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Soru «Okulumuzdaki 6. sınıflar haftada kaç kitap okuyor?» ama veri yalnız bir şubeden alınmışsa sonuç o şube için geçerlidir. Soruyu daraltabilir ya da öteki şubelerden de veri toplayabilirsin. Süreç tek yönlü bir yol değil, bir <strong>döngüdür</strong>.</p>
 <p><strong>Proje:</strong> Grubunla Fen Bilimleri ya da Sosyal Bilgiler ile ilgili, sayılabilir veri toplayacağın güvenli bir konu seçin (örneğin bir haftada evde suyu boşa harcamamak için yapılan davranış sayısı). Soru, plan, veri, grafik, seçtiğiniz özet değerler ve gerekçeleriyle, sonucunuzu ve eksiklerinizi bir posterde sunun. Arkadaşlarınız sorunuzu dört ölçüte göre değerlendirsin.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="sorgula">Başkalarının Sonuçlarını Sorgula</h2>
 
 <p>Bir haber, reklam ya da arkadaş raporundaki sonucu hemen kabul etme. Şunları sor:</p>
 <div class="tablo-kap"><table><tr><th>Soru</th><th>Olası sorun</th></tr><tr><td>Kimlere, kaç kişiye sorulmuş?</td><td>Temsil etmeyen ya da çok küçük grup; aşırı genelleme</td></tr><tr><td>Soru nasıl sorulmuş?</td><td>Yönlendiren soru</td></tr><tr><td>Grafiğin ekseni nereden başlıyor? Ölçek eşit mi?</td><td>Farkı büyük ya da küçük gösterme</td></tr><tr><td>Hangi özet verilmiş, hangisi gizlenmiş?</td><td>Uç değerli veride yalnız ortalama</td></tr><tr><td>Sayılar mı, oranlar mı karşılaştırılmış?</td><td>Farklı büyüklükte grupları yalnız sayıyla karşılaştırma</td></tr></table></div>
-<p><strong>Örnek:</strong> Hayalî bir kantinde iki günde satılan ayran sayısı için aşağıdaki grafikle «Salı satışı kat kat fazla!» yazılıyor. Dikey eksen 40’tan başlıyor:</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Hayalî bir kantinde iki günde satılan ayran sayısı için aşağıdaki grafikle «Salı satışı kat kat fazla!» yazılıyor. Dikey eksen 40’tan başlıyor:</p>
 <figure class="msekil"><svg viewBox="0 0 300 296" style="max-width:340px" role="img" aria-label="Sütun grafiği: Ayran: eksen 40’tan. Dikey eksen 40 sayısından başlıyor. Pazartesi 42, Salı 46"><text x="150.0" y="22.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">Ayran: eksen 40’tan</text><line x1="44.0" y1="260.0" x2="292.0" y2="260.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="36.0" y="266.0" text-anchor="end" font-size="16" font-weight="700" fill="#334155">40</text><line x1="44.0" y1="212.5" x2="292.0" y2="212.5" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="36.0" y="218.5" text-anchor="end" font-size="16" font-weight="700" fill="#334155">42</text><line x1="44.0" y1="165.0" x2="292.0" y2="165.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="36.0" y="171.0" text-anchor="end" font-size="16" font-weight="700" fill="#334155">44</text><line x1="44.0" y1="117.5" x2="292.0" y2="117.5" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="36.0" y="123.5" text-anchor="end" font-size="16" font-weight="700" fill="#334155">46</text><line x1="44.0" y1="70.0" x2="292.0" y2="70.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="36.0" y="76.0" text-anchor="end" font-size="16" font-weight="700" fill="#334155">48</text><rect x="80" y="212.5" width="64" height="47.5" fill="#2563eb"/><text x="112.0" y="204.5" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">42</text><text x="112.0" y="284.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1e1b4b">Pazartesi</text><rect x="200" y="117.5" width="64" height="142.5" fill="#2563eb"/><text x="232.0" y="109.5" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">46</text><text x="232.0" y="284.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1e1b4b">Salı</text><line x1="44.0" y1="260.0" x2="292.0" y2="260.0" stroke="#1e1b4b" stroke-width="3" stroke-linecap="round"/><line x1="44.0" y1="48.0" x2="44.0" y2="260.0" stroke="#1e1b4b" stroke-width="3" stroke-linecap="round"/></svg></figure>
 <p>Aynı veri 0’dan başlayan eksenle:</p>
 <figure class="msekil"><svg viewBox="0 0 300 296" style="max-width:340px" role="img" aria-label="Sütun grafiği: Ayran: eksen 0’dan. Dikey eksen 0 sayısından başlıyor. Pazartesi 42, Salı 46"><text x="150.0" y="22.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">Ayran: eksen 0’dan</text><line x1="44.0" y1="260.0" x2="292.0" y2="260.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="36.0" y="266.0" text-anchor="end" font-size="16" font-weight="700" fill="#334155">0</text><line x1="44.0" y1="222.0" x2="292.0" y2="222.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="36.0" y="228.0" text-anchor="end" font-size="16" font-weight="700" fill="#334155">10</text><line x1="44.0" y1="184.0" x2="292.0" y2="184.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="36.0" y="190.0" text-anchor="end" font-size="16" font-weight="700" fill="#334155">20</text><line x1="44.0" y1="146.0" x2="292.0" y2="146.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="36.0" y="152.0" text-anchor="end" font-size="16" font-weight="700" fill="#334155">30</text><line x1="44.0" y1="108.0" x2="292.0" y2="108.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="36.0" y="114.0" text-anchor="end" font-size="16" font-weight="700" fill="#334155">40</text><line x1="44.0" y1="70.0" x2="292.0" y2="70.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/><text x="36.0" y="76.0" text-anchor="end" font-size="16" font-weight="700" fill="#334155">50</text><rect x="80" y="100.4" width="64" height="159.6" fill="#2563eb"/><text x="112.0" y="92.4" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">42</text><text x="112.0" y="284.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1e1b4b">Pazartesi</text><rect x="200" y="85.2" width="64" height="174.8" fill="#2563eb"/><text x="232.0" y="77.2" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">46</text><text x="232.0" y="284.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1e1b4b">Salı</text><line x1="44.0" y1="260.0" x2="292.0" y2="260.0" stroke="#1e1b4b" stroke-width="3" stroke-linecap="round"/><line x1="44.0" y1="48.0" x2="44.0" y2="260.0" stroke="#1e1b4b" stroke-width="3" stroke-linecap="round"/></svg></figure>
 <p>Gerçek fark 46 − 42 = 4 ayrandır. İlk grafik farkı olduğundan büyük gösterdiği için «kat kat» iddiasını reddederiz. «Salı günü 4 ayran daha fazla satıldı» iddiasını ise kabul ederiz. Tek iki güne bakarak «salıları her zaman daha çok satılır» da diyemeyiz.</p>
 <p>Kararını üç adımda yaz: <strong>iddia</strong> → <strong>veriye dayalı gerekçe</strong> → <strong>kabul, ret ya da «bilgi yetersiz»</strong>. Arkadaşının görüşünü dinle; fikre itiraz et, kişiye değil. Sosyal medyada gördüğün grafiği paylaşmadan önce de aynı soruları sor.</p>
-<p><strong>Araştırma görevi:</strong> Yaşına uygun güncel bir raporu ya da hazır veri setini (örneğin TÜİK gibi resmî bir kurumdan) bir yetişkinin yardımıyla seç. İçindeki sayısal bir sonucu bu sorularla incele ve sunumunda kaynağını yaz. Her raporda hata olmak zorunda değildir; doğruysa neden kabul ettiğini de açıkla.</p>
+<p class="kutu kutu-dene"><strong>Araştırma görevi:</strong> Yaşına uygun güncel bir raporu ya da hazır veri setini (örneğin TÜİK gibi resmî bir kurumdan) bir yetişkinin yardımıyla seç. İçindeki sayısal bir sonucu bu sorularla incele ve sunumunda kaynağını yaz. Her raporda hata olmak zorunda değildir; doğruysa neden kabul ettiğini de açıkla.</p>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

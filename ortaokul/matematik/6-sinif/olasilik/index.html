@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/matematik/6-sinif/">‹ 6. Sınıf Matematik</a>
+      <span class="kapak-simge" aria-hidden="true">🎲</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="6. Sınıf Matematik">Veriden Olasılığa</h1></div>
       <p>Bir şişe kapağını yere atsan ağzı yukarıda mı durur? Bunun olasılığını yalnız düşünerek bulmak zor. Peki deneyip sayarsan?</p>
       <div class="ybas-alt"><span>15 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,15 +51,18 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="deney">Deney, Çıktı ve Olay</h2>
 
 <p>Para atmak, sayı küpü atmak, çark çevirmek ya da torbadan bakmadan top çekmek birer <strong>deneydir</strong>. Bu deneylerde hangi sonucun geleceğini önceden kesin olarak bilemezsin.</p>
 <p>Bir deney sonunda elde edilebilecek <strong>her bir sonuca çıktı</strong> denir.</p>
 <div class="tablo-kap"><table><tr><th>Deney</th><th>Çıktılar</th></tr><tr><td>Para atmak</td><td>yazı, tura</td></tr><tr><td>Sayı küpü atmak</td><td>1, 2, 3, 4, 5, 6</td></tr></table></div>
 <p><strong>Olay</strong>, ilgilendiğin durumdur ve bir ya da birkaç çıktıdan oluşabilir. Sayı küpünde «6 gelmesi» olayı bir çıktıyla, «çift sayı gelmesi» olayı ise 2, 4 ve 6 çıktılarıyla gerçekleşir.</p>
-<p><strong>Sen dene:</strong> Sayı küpünde «4’ten büyük sayı gelmesi» olayı hangi çıktılarla gerçekleşir?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Sayı küpünde «4’ten büyük sayı gelmesi» olayı hangi çıktılarla gerçekleşir?</p>
 <details><summary>Cevabı göster</summary><p>5 ve 6 çıktılarıyla. 4, «4’ten büyük» değildir.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="hazirlik">Önce Tahmin Et, Sonra Dene ve Kaydet</h2>
 
 <p>5. sınıfta bir olayın olasılığını 0 ile 1 arasında, gerekçeni söyleyerek tahmin etmiştin. Şimdi tahminini <strong>deney verisiyle</strong> karşılaştıracaksın.</p>
@@ -67,19 +72,23 @@
 <p><strong>4. Veriyi göster ve özetle.</strong> Bir sonucun kaç kez geldiği onun <strong>sıklığıdır</strong>. Aşağıdaki nokta grafiği, bilgisayarda yapılan 20 para atışlık bir <strong>benzetimin</strong> sonucudur. Benzetim, bir deneyin bilgisayarda rastgele sonuçlarla taklit edilmesidir.</p>
 <figure class="msekil"><svg viewBox="0 0 320 382" style="max-width:380px" role="img" aria-label="Nokta grafiği: 20 para atışı (bilgisayar benzetimi). Yazı 14, Tura 6"><text x="160.0" y="22.0" text-anchor="middle" font-size="18" font-weight="800" fill="#1e1b4b">20 para atışı (bilgisayar</text><text x="160.0" y="44.0" text-anchor="middle" font-size="18" font-weight="800" fill="#1e1b4b">benzetimi)</text><g transform="translate(0 22)"><line x1="64.0" y1="326.0" x2="256.0" y2="326.0" stroke="#1e1b4b" stroke-width="3" stroke-linecap="round"/><circle cx="112.0" cy="313.0" r="7.5" fill="#6d28d9"/><circle cx="112.0" cy="293.0" r="7.5" fill="#6d28d9"/><circle cx="112.0" cy="273.0" r="7.5" fill="#6d28d9"/><circle cx="112.0" cy="253.0" r="7.5" fill="#6d28d9"/><circle cx="112.0" cy="233.0" r="7.5" fill="#6d28d9"/><circle cx="112.0" cy="213.0" r="7.5" fill="#6d28d9"/><circle cx="112.0" cy="193.0" r="7.5" fill="#6d28d9"/><circle cx="112.0" cy="173.0" r="7.5" fill="#6d28d9"/><circle cx="112.0" cy="153.0" r="7.5" fill="#6d28d9"/><circle cx="112.0" cy="133.0" r="7.5" fill="#6d28d9"/><circle cx="112.0" cy="113.0" r="7.5" fill="#6d28d9"/><circle cx="112.0" cy="93.0" r="7.5" fill="#6d28d9"/><circle cx="112.0" cy="73.0" r="7.5" fill="#6d28d9"/><circle cx="112.0" cy="53.0" r="7.5" fill="#6d28d9"/><circle cx="208.0" cy="313.0" r="7.5" fill="#6d28d9"/><circle cx="208.0" cy="293.0" r="7.5" fill="#6d28d9"/><circle cx="208.0" cy="273.0" r="7.5" fill="#6d28d9"/><circle cx="208.0" cy="253.0" r="7.5" fill="#6d28d9"/><circle cx="208.0" cy="233.0" r="7.5" fill="#6d28d9"/><circle cx="208.0" cy="213.0" r="7.5" fill="#6d28d9"/><text x="112.0" y="348.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">Yazı</text><text x="208.0" y="348.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">Tura</text></g></svg></figure>
 <p>Yazının sıklığı 14, turanın sıklığı 6’dır. «Yarısı tura gelir» diye 10 tura bekleyen biri bu sonuca şaşırabilir. Neden böyle olabileceğini birazdan inceleyeceksin.</p>
-<p><strong>Sen dene:</strong> Bir parayı 20 kez atmadan önce kaç kez tura beklediğini yaz. Sonra at, çetele tut ve nokta grafiği çiz. Beklentinle sonucunu karşılaştır.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Bir parayı 20 kez atmadan önce kaç kez tura beklediğini yaz. Sonra at, çetele tut ve nokta grafiği çiz. Beklentinle sonucunu karşılaştır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="goreli-siklik">Göreli Sıklık: Parçayı Bütünle Karşılaştır</h2>
 
 <p>«6 gelme sayısı 5» demek tek başına yeterli bilgi vermez: 5 kez, 10 atışta mı, 100 atışta mı geldi? Bu yüzden sıklığı tekrar sayısıyla karşılaştırırız.</p>
 <div class="formul">Göreli sıklık = olayın gerçekleşme sayısı ÷ deneyin tekrar sayısı</div>
-<p><strong>Örnek:</strong> Bilgisayar benzetiminde A grubu için bir sayı küpü 20 kez «atıldı»:</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Bilgisayar benzetiminde A grubu için bir sayı küpü 20 kez «atıldı»:</p>
 <div class="tablo-kap"><table><tr><th>Çıktı</th><th>Sıklık</th><th>Göreli sıklık</th></tr><tr><td>1</td><td>5</td><td><span class="bitisik"><span class="kesir" role="img" aria-label="5 bölü 20"><span class="ks"><span>5</span><span>20</span></span></span></span> = 0,25</td></tr><tr><td>2</td><td>4</td><td><span class="bitisik"><span class="kesir" role="img" aria-label="4 bölü 20"><span class="ks"><span>4</span><span>20</span></span></span></span> = 0,20</td></tr><tr><td>3</td><td>2</td><td><span class="bitisik"><span class="kesir" role="img" aria-label="2 bölü 20"><span class="ks"><span>2</span><span>20</span></span></span></span> = 0,10</td></tr><tr><td>4</td><td>4</td><td><span class="bitisik"><span class="kesir" role="img" aria-label="4 bölü 20"><span class="ks"><span>4</span><span>20</span></span></span></span> = 0,20</td></tr><tr><td>5</td><td>4</td><td><span class="bitisik"><span class="kesir" role="img" aria-label="4 bölü 20"><span class="ks"><span>4</span><span>20</span></span></span></span> = 0,20</td></tr><tr><td>6</td><td>1</td><td><span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 20"><span class="ks"><span>1</span><span>20</span></span></span></span> = 0,05</td></tr><tr><td><strong>Toplam</strong></td><td><strong>20</strong></td><td><strong>1,00</strong></td></tr></table></div>
 <p>Göreli sıklığı kesir, ondalık gösterim ya da yüzdeyle yazabilirsin: <span class="bitisik"><span class="kesir" role="img" aria-label="5 bölü 20"><span class="ks"><span>5</span><span>20</span></span></span></span> = 0,25 = %25. Bunu «20’de 5» diye de okuyabilirsin.</p>
 <ul><li>Gerçekleşme sayısı 0’dan az, tekrar sayısından çok olamaz. Bu yüzden göreli sıklık <strong>0 ile 1 arasındadır</strong> (0 ve 1 dâhil).</li><li>Her tekrarda çıktılardan <strong>tam biri</strong> geliyorsa bütün çıktıların göreli sıklıkları toplamı <strong>1</strong> olur.</li></ul>
-<p><strong>Sen dene:</strong> Bu tabloda «çift sayı gelmesi» olayının göreli sıklığı kaçtır?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Bu tabloda «çift sayı gelmesi» olayının göreli sıklığı kaçtır?</p>
 <details><summary>Cevabı göster</summary><p>2, 4 ve 6’nın sıklıkları toplanır: 4 + 4 + 1 = 9. Göreli sıklık <span class="bitisik"><span class="kesir" role="img" aria-label="9 bölü 20"><span class="ks"><span>9</span><span>20</span></span></span></span> = 0,45’tir.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="rastgele">Aynı Deney, Farklı Sonuçlar</h2>
 
 <p>Aynı benzetim beş grup için yapıldı. Her grupta sayı küpü 20 kez «atıldı» ve «6 gelmesi» olayı sayıldı:</p>
@@ -87,9 +96,11 @@
 <p>Kurallar aynıydı, sonuçlar farklı çıktı. Rastgele sonuçlanan bir deneyde her tekrar grubu farklı bir veri verebilir. Buna <strong>rastgelelik</strong> yol açar. Grupların sonuçlarının farklı olması, birinin mutlaka hata yaptığını göstermez.</p>
 <p>E grubunun 20 atışında <strong>3 hiç gelmedi</strong>. Küpün üzerinde 3 bulunduğu hâlde, o veride «3 gelmesi» olayının göreli sıklığı 0’dı.</p>
 <div class="bilgi"><div><strong>Dikkat:</strong> Bir sonuç bir süre gelmedi diye sırada «onun zamanı gelmiş» olmaz. Hilesiz bir parada art arda birkaç tura geldikten sonra da sıradaki atışta yazı ya da tura gelebilir.</div></div>
-<p><strong>Sen dene:</strong> E grubundaki biri «Bu küple 3 gelmesi imkânsız.» derse ona ne söylersin?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> E grubundaki biri «Bu küple 3 gelmesi imkânsız.» derse ona ne söylersin?</p>
 <details><summary>Cevabı göster</summary><p>Küpün bir yüzünde 3 varsa 3 gelebilir. Öteki grupların atışlarında 3 gelmiştir. 20 atışta hiç gelmemesi, olayın imkânsız olduğunu göstermez.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="cok-tekrar">Tekrar Sayısı Artınca Ne Olur?</h2>
 
 <p>Para benzetimi sürdürüldü ve toplam 10 000 atışa çıkıldı. Aşağıda «tura gelmesi» olayının, ilk atıştan başlayarak sayılan göreli sıklıkları var:</p>
@@ -99,26 +110,31 @@
 <p>Veriden şu çıkarımları yapabilirsin:</p>
 <ol><li>Az tekrarda göreli sıklık büyük değişiklikler gösterebilir: burada 0,300’den 0,430’a kadar çıktı.</li><li>Çok tekrarda göreli sıklık <strong>genellikle</strong> belli bir değerin yakınında daha az değişir. Bu benzetimde 0,5’e yakın değerler görülüyor.</li><li>Yaklaşma düzgün bir yürüyüş değildir. 1000 atışta 0,495 olan değer, 5000 atışta 0,514’tür; yani 0,5’ten biraz daha uzaktır.</li></ol>
 <p>10 000 atışta bile tura sayısı tam 5000 çıkmadı. Başka bir deneyde sayılar yine değişir.</p>
-<p><strong>Sen dene:</strong> Sıra arkadaşlarınla herkes bir parayı aynı biçimde 20’şer kez atsın. Önce kendi göreli sıklığını bul. Sonra herkesin <strong>tura sayılarını</strong> ve <strong>atış sayılarını</strong> ayrı ayrı topla, toplam göreli sıklığı bul. Kişisel sonuçlar mı, toplam sonuç mu 0,5’e daha yakın? Sonucun her sınıfta aynı olması gerekmez; gözlemini yaz.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Sıra arkadaşlarınla herkes bir parayı aynı biçimde 20’şer kez atsın. Önce kendi göreli sıklığını bul. Sonra herkesin <strong>tura sayılarını</strong> ve <strong>atış sayılarını</strong> ayrı ayrı topla, toplam göreli sıklığı bul. Kişisel sonuçlar mı, toplam sonuç mu 0,5’e daha yakın? Sonucun her sınıfta aynı olması gerekmez; gözlemini yaz.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="deneysel">Deneysel Olasılık</h2>
 
 <p>Bir olayın <strong>deneysel olasılığı</strong>, deneyde elde edilen göreli sıklığına eşittir:</p>
 <div class="formul">Deneysel olasılık = olayın gerçekleşme sayısı ÷ deneyin tekrar sayısı</div>
-<p><strong>Örnek:</strong> A-E gruplarının verilerini birleştirelim. Hepsi aynı kurallarla çalıştı.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> A-E gruplarının verilerini birleştirelim. Hepsi aynı kurallarla çalıştı.</p>
 <ol><li>6 gelme sayıları: 1 + 4 + 5 + 2 + 5 = 17</li><li>Tekrar sayısı: 5 × 20 = 100</li><li>Bu 100 atışa göre «6 gelmesi» olayının deneysel olasılığı <span class="bitisik"><span class="kesir" role="img" aria-label="17 bölü 100"><span class="ks"><span>17</span><span>100</span></span></span></span> = 0,17’dir.</li></ol>
 <p>Aynı olay için yalnız A grubunun verisi 0,05, yalnız C grubununki 0,25 sonucunu verir. Demek ki deneysel olasılık <strong>hangi veriden hesaplandığına</strong> bağlıdır. Sonucu söylerken tekrar sayısını da belirt: «100 atışa göre 0,17.»</p>
 <p>Göreli sıklığı, olayın olasılığını <strong>tahmin etmek</strong> için kullanabilirsin. Aynı koşullarda yapılmış çok sayıda tekrar, genellikle az tekrardan daha güvenilir bir tahmin verir. Yine de garanti vermez:</p>
 <ul><li>Deneysel olasılığın 0 çıkması, olayın imkânsız olduğunu tek başına kanıtlamaz.</li><li>Deneysel olasılığın 1 çıkması, olayın kesin olduğunu tek başına kanıtlamaz.</li><li>Deneysel olasılığı 0,3 olan bir olayın sonraki 10 denemede tam 3 kez gerçekleşmesi gerekmez.</li></ul>
-<p><strong>Sen dene:</strong> Aynı çark için Elif 20 çevirişte 8, Deniz 200 çevirişte 58 kez kırmızı gördü. İki deneysel olasılığı bul. Çarkı tanımak için hangisine daha çok güvenirsin? Neden?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Aynı çark için Elif 20 çevirişte 8, Deniz 200 çevirişte 58 kez kırmızı gördü. İki deneysel olasılığı bul. Çarkı tanımak için hangisine daha çok güvenirsin? Neden?</p>
 <details><summary>Cevabı göster</summary><p>Elif: <span class="bitisik"><span class="kesir" role="img" aria-label="8 bölü 20"><span class="ks"><span>8</span><span>20</span></span></span></span> = 0,40. Deniz: <span class="bitisik"><span class="kesir" role="img" aria-label="58 bölü 200"><span class="ks"><span>58</span><span>200</span></span></span></span> = 0,29. İkisi de aynı biçimde çevirdiyse Deniz’in çok tekrarlı verisine daha çok güvenmek uygundur. Yine de 0,29 kesin ve değişmez bir değer sayılmaz.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="arastirma">Sıra Sende: Kapak Deneyi ve Benzetim</h2>
 
 <p>Bir pet şişe kapağını yere attığında üç biçimde durabilir: <strong>ağzı yukarıda, ağzı aşağıda ya da yan</strong>. Kapağın yüzleri birbirine benzemediği için bu çıktıların aynı ölçüde olası olduğunu düşünemezsin. Veriye ihtiyacın var.</p>
 <ol><li>Üç kişilik grup kurun. «Ağzı yukarıda» olayı için beklentinizi yüzdeyle yazın.</li><li>Atış kuralını belirleyin: aynı kapak, aynı yükseklik, aynı zemin, aynı bırakma biçimi.</li><li>30 atış yapın ve her sonucu çetele tablosuna yazın.</li><li>Sıklıkları nokta ya da sütun grafiğiyle gösterin.</li><li>Her çıktının göreli sıklığını bulun. Her biri 0 ile 1 arasında mı, toplamları 1 mi? Kontrol edin.</li><li>30 atışı bir kez daha yapın. İki sonucu karşılaştırın, sonra 60 atışı birleştirin.</li><li>Beklentinizi, yöntemi, verinizi ve vardığınız sonucu bir <strong>poster</strong> üzerinde sunun.</li></ol>
 <p>Farklı kapak ya da zemin kullanan grupların verilerini birleştirmeyin: onlar farklı bir deney yapmıştır.</p>
 <p><strong>Bilgisayarda benzetim:</strong> Çok sayıda tekrarı elektronik tabloyla da yapabilirsin. Örneğin Türkçe Excel’de <code>=RASTGELEARADA(1;6)</code> yazılan her hücre 1’den 6’ya kadar rastgele bir sayı üretir; sayı küpü atışını taklit eder. Başka programlarda işlevin adı farklı olabilir. Hücreleri çoğaltıp istediğin sayının kaç kez geldiğini saydır ve 20, 200, 2000 tekrar için göreli sıklıkları karşılaştır. Tablo yeniden hesaplandığında sayılar değişebilir. Karşılaştıracağın sonucu hemen not et.</p>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

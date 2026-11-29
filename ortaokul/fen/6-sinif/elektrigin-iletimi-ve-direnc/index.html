@@ -13,8 +13,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#15803d;--da:#e8f6ec">
+<body class="y-konu y-canli canli-fen" style="--d:#15803d;--da:#e8f6ec">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/fen/6-sinif/">‹ 6. Sınıf Fen Bilimleri</a>
+      <span class="kapak-simge" aria-hidden="true">🔋</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg></span><h1 data-yer="6. Sınıf Fen Bilimleri">Elektriğin İletimi ve Direnç</h1></div>
       <p>Elektrik kablolarının dışı neden plastikle kaplıdır? Bir ampulün parlaklığını nasıl azaltıp artırabiliriz?</p>
       <div class="ybas-alt"><span>8 dk okuma</span><a href="#test-bolumu">10 soruluk teste git ›</a></div>
@@ -49,6 +51,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="iletim">Elektriği İleten ve İletmeyen Maddeler</h2>
 
         <div class="kavramlar">
@@ -62,8 +65,10 @@
           <div><strong>Dikkat:</strong> Saf su elektriği çok az iletir; ancak musluk suyu ve vücudumuzdaki sıvılar içinde çözünmüş
           maddeler bulunduğu için elektriği iletir. Bu yüzden ıslak elle elektrikli araçlara dokunmak tehlikelidir.</div>
         </div>
+        </section>
 
-        <h2 id="test">İletkenlik Deneyi</h2>
+        <section class="bolum">
+        <h2 id="iletkenlik-deneyi">İletkenlik Deneyi</h2>
 
         <p>Bir maddenin elektriği iletip iletmediğini anlamak için basit bir devre kurabiliriz. Devrede bir boşluk bırakıp
           test etmek istediğimiz maddeyi bu boşluğa koyarız.</p>
@@ -119,7 +124,9 @@
           sonuçlarını "iletken" ve "yalıtkan" başlıklı bir tabloya kaydet.</p>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="direnc">Elektriksel Direnç</h2>
 
         <p>Maddelerin elektrik akımına karşı gösterdiği zorluğa <strong>elektriksel direnç</strong> denir. Direnç arttıkça
@@ -131,7 +138,9 @@
           Yol uzadıkça, daraldıkça veya bozuk (çakıllı) oldukça araçların geçmesi zorlaşır. Elektrik için de
           tel uzadıkça, inceldikçe ve cinsine göre geçiş zorlaşır.</div>
         </div>
+        </section>
 
+        <section class="bolum">
         <h2 id="faktorler">Direnç Neye Bağlıdır?</h2>
 
         <p>Bir iletken telin direnci üç faktöre bağlıdır. Deney yaparken bunları <strong>tek tek</strong> değiştirip diğerlerini
@@ -149,7 +158,9 @@
           <div class="kavram"><b>Kesit alanı</b><span>Geniş yol = daha kolay geçiş (tek şerit – çift şerit benzetmesi).</span></div>
           <div class="kavram"><b>Cins</b><span>Bakır telin direnci azdır; nikel-krom telin direnci çok fazladır (asfalt yol – çakıllı yol benzetmesi).</span></div>
         </div>
+        </section>
 
+        <section class="bolum">
         <h2 id="reosta">Ayarlanabilir Direnç: Reosta</h2>
 
         <p>Direnci istediğimiz gibi değiştirebildiğimiz devre elemanına <strong>reosta</strong> (ayarlanabilir direnç) denir.
@@ -160,7 +171,9 @@
         </ul>
         <p>Okulunda reosta yoksa bir kurşun kalem ucunu (grafiti) devreye bağlayıp kablonun bir ucunu kalem ucu boyunca kaydırarak
           basit bir reosta yapabilirsin.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="gunluk">Günlük Hayatta Direnç</h2>
 
         <div class="kavramlar">
@@ -168,6 +181,7 @@
           <div class="kavram"><b>Ses ayar düğmeleri</b><span>Eski radyolarda ses düzeyi döner bir ayarlı dirençle değiştirilirdi.</span></div>
           <div class="kavram"><b>Isıtıcılar</b><span>Ütü, fırın ve elektrikli ısıtıcılarda direnci yüksek teller (rezistanslar) elektrik geçince ısınır. Isıtıcıların kademe düğmeleri de dirençle ilgilidir.</span></div>
         </div>
+        </section>
 
         <div class="deney-kutu">
           <div class="ikon">💡</div>
@@ -198,7 +212,7 @@
           <summary>Bu konuda <small>8 başlık</small></summary>
           <ol class="icindekiler">
             <li><a href="#iletim">Elektriği iletme</a></li>
-            <li><a href="#test">İletkenlik deneyi</a></li>
+            <li><a href="#iletkenlik-deneyi">İletkenlik deneyi</a></li>
             <li><a href="#direnc">Elektriksel direnç</a></li>
             <li><a href="#faktorler">Direnç neye bağlıdır?</a></li>
             <li><a href="#reosta">Reosta</a></li>

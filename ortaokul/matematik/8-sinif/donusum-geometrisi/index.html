@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/matematik/8-sinif/">‹ 8. Sınıf Matematik</a>
+      <span class="kapak-simge" aria-hidden="true">🔁</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf Matematik">Dönüşüm Geometrisi</h1></div>
       <p>Bir halının kenarındaki motif defalarca tekrarlanır; bir kelebeğin iki kanadı ayna görüntüsü gibidir. Bu hareketlerin adı öteleme ve yansımadır.</p>
       <div class="ybas-alt"><span>25 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,6 +51,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="oteleme">Öteleme</h2>
 
 <p><strong>Öteleme</strong>, şeklin bütün noktalarını <strong>aynı yönde, aynı uzaklıkta</strong> kaydırmaktır. Şekil dönmez, ters çevrilmez; görüntüsü kendisine <strong>eştir</strong>.</p>
@@ -57,9 +60,11 @@
 <div class="tablo-kap"><table><tr><th>Öteleme (k birim)</th><th>(x, y) noktasının görüntüsü</th></tr><tr><td>Sağa</td><td>(x + k, y)</td></tr><tr><td>Sola</td><td>(x − k, y)</td></tr><tr><td>Yukarı</td><td>(x, y + k)</td></tr><tr><td>Aşağı</td><td>(x, y − k)</td></tr></table></div>
 <p><strong>Doğru parçası ve çokgen</strong> ötelerken köşeleri ötele, sonra aynı sırayla birleştir. Görüntü köşeleri A′, B′, C′ diye adlandırılır.</p>
 <p><strong>Kareli kâğıtta:</strong> Her köşeden aynı sayıda kare say.</p>
-<p><strong>Sen çöz:</strong> M(−5, 3) noktası 7 birim sağa ve 5 birim aşağı ötelenirse görüntüsü nedir?</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> M(−5, 3) noktası 7 birim sağa ve 5 birim aşağı ötelenirse görüntüsü nedir?</p>
 <details><summary>Çözümü göster</summary><p>(2, −2).</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="yansima">Eksenlere Göre Yansıma</h2>
 
 <p><strong>Yansıma</strong>, şeklin bir <strong>simetri doğrusuna</strong> göre ayna görüntüsünü oluşturur. Her nokta ile görüntüsü:</p>
@@ -68,26 +73,32 @@
 <p>2 numaralı üçgen, 1 numaralı üçgenin <strong>y eksenine</strong> göre yansımasıdır.</p>
 <div class="tablo-kap"><table><tr><th>Simetri doğrusu</th><th>(x, y) noktasının görüntüsü</th></tr><tr><td>x ekseni</td><td>(x, −y)</td></tr><tr><td>y ekseni</td><td>(−x, y)</td></tr></table></div>
 <p>Görüntü şekille <strong>eştir</strong>; ancak köşelerin dolanma yönü tersine döner. Doğru üzerindeki noktalar <strong>yerinde kalır</strong>.</p>
-<p><strong>Sen çöz:</strong> N(6, −2) noktasının x eksenine ve y eksenine göre yansımalarını bul.</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> N(6, −2) noktasının x eksenine ve y eksenine göre yansımalarını bul.</p>
 <details><summary>Çözümü göster</summary><p>x eksenine göre (6, 2); y eksenine göre (−6, −2).</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="dogrular">Başka Doğrulara Göre ve Şeklin Üzerinden Geçen Doğru</h2>
 
 <p>Simetri doğrusu eksen olmak zorunda değildir. <strong>Kare say:</strong> noktanın doğruya dik uzaklığını bul, doğrunun öteki yanında aynı kadar git.</p>
-<p><strong>Örnek:</strong> E(6, 3) noktasını x = 2 doğrusuna göre yansıtalım. Nokta doğrunun 4 birim sağındadır; görüntü 4 birim solunda: <strong>E′(−2, 3)</strong>.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> E(6, 3) noktasını x = 2 doğrusuna göre yansıtalım. Nokta doğrunun 4 birim sağındadır; görüntü 4 birim solunda: <strong>E′(−2, 3)</strong>.</p>
 <p><strong>Doğru şeklin içinden geçiyorsa</strong> iki yandaki köşeler karşı yana geçer. Doğrunun üzerindeki köşeler yerinde kalır. Şekil kendi görüntüsüyle <strong>tam çakışıyorsa</strong> o doğru şeklin simetri eksenidir.</p>
-<p><strong>Sen çöz:</strong> F(3, −1) noktasının y = 2 doğrusuna göre yansıması nedir?</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> F(3, −1) noktasının y = 2 doğrusuna göre yansıması nedir?</p>
 <details><summary>Çözümü göster</summary><p>Doğrunun 3 birim altında; görüntü 3 birim üstünde: (3, 5).</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="ardisik">Ardışık İki Dönüşüm</h2>
 
 <p>Bir dönüşümün <strong>görüntüsüne</strong> ikinci dönüşümü uygularız. (Bu sınıfta en çok iki ardışık dönüşüm ele alınır.)</p>
-<p><strong>Örnek:</strong> M(2, 1) → 3 birim yukarı ötele: (2, 4) → x eksenine göre yansıt: <strong>(2, −4)</strong>.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> M(2, 1) → 3 birim yukarı ötele: (2, 4) → x eksenine göre yansıt: <strong>(2, −4)</strong>.</p>
 <p>Sırayı değiştirelim: önce yansıt: (2, −1) → sonra 3 yukarı: <strong>(2, 2)</strong>.</p>
-<p><strong>Dikkat:</strong> İşlemlerin <strong>sırası</strong> sonucu değiştirebilir; her zaman soruda verilen sırayı izle. Bazı dönüşüm çiftlerinde (örneğin x ve y eksenlerine göre yansımalar) sıra sonucu değiştirmez.</p>
-<p><strong>Sen çöz:</strong> G(−4, 5) noktasını önce y eksenine göre yansıt, sonra 6 birim aşağı ötele.</p>
+<p class="kutu kutu-dikkat"><strong>Dikkat:</strong> İşlemlerin <strong>sırası</strong> sonucu değiştirebilir; her zaman soruda verilen sırayı izle. Bazı dönüşüm çiftlerinde (örneğin x ve y eksenlerine göre yansımalar) sıra sonucu değiştirmez.</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> G(−4, 5) noktasını önce y eksenine göre yansıt, sonra 6 birim aşağı ötele.</p>
 <details><summary>Çözümü göster</summary><p>(4, 5) → (4, −1).</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="desen">Desen ve Motiflerde Dönüşümler</h2>
 
 <p>Çini, seramik ve dokuma gibi geleneksel sanatlarda süslemeler çoğu zaman küçük bir <strong>motifin</strong> tekrarıyla kurulur. Aşağıdaki hayalî şeritte motifleri incele:</p>
@@ -95,9 +106,10 @@
 <p>Üç motif de aynı yöne bakar: her biri bir öncekinin <strong>4 birim sağa ötelenmişidir</strong>.</p>
 <figure class="msekil"><svg viewBox="0 0 320 131" style="max-width:400px" role="img" aria-label="Kareli zemin. Motif, köşeleri (3, 1), (5, 1), (5, 3). Motif, köşeleri (9, 1), (7, 1), (7, 3)"><line x1="18.0" y1="18.0" x2="18.0" y2="112.7" stroke="#cbd5e1" stroke-width="1"/><line x1="41.7" y1="18.0" x2="41.7" y2="112.7" stroke="#cbd5e1" stroke-width="1"/><line x1="65.3" y1="18.0" x2="65.3" y2="112.7" stroke="#cbd5e1" stroke-width="1"/><line x1="89.0" y1="18.0" x2="89.0" y2="112.7" stroke="#cbd5e1" stroke-width="1"/><line x1="112.7" y1="18.0" x2="112.7" y2="112.7" stroke="#cbd5e1" stroke-width="1"/><line x1="136.3" y1="18.0" x2="136.3" y2="112.7" stroke="#cbd5e1" stroke-width="1"/><line x1="160.0" y1="18.0" x2="160.0" y2="112.7" stroke="#cbd5e1" stroke-width="1"/><line x1="183.7" y1="18.0" x2="183.7" y2="112.7" stroke="#cbd5e1" stroke-width="1"/><line x1="207.3" y1="18.0" x2="207.3" y2="112.7" stroke="#cbd5e1" stroke-width="1"/><line x1="231.0" y1="18.0" x2="231.0" y2="112.7" stroke="#cbd5e1" stroke-width="1"/><line x1="254.7" y1="18.0" x2="254.7" y2="112.7" stroke="#cbd5e1" stroke-width="1"/><line x1="278.3" y1="18.0" x2="278.3" y2="112.7" stroke="#cbd5e1" stroke-width="1"/><line x1="302.0" y1="18.0" x2="302.0" y2="112.7" stroke="#cbd5e1" stroke-width="1"/><line x1="18.0" y1="112.7" x2="302.0" y2="112.7" stroke="#cbd5e1" stroke-width="1"/><line x1="18.0" y1="89.0" x2="302.0" y2="89.0" stroke="#cbd5e1" stroke-width="1"/><line x1="18.0" y1="65.3" x2="302.0" y2="65.3" stroke="#cbd5e1" stroke-width="1"/><line x1="18.0" y1="41.7" x2="302.0" y2="41.7" stroke="#cbd5e1" stroke-width="1"/><line x1="18.0" y1="18.0" x2="302.0" y2="18.0" stroke="#cbd5e1" stroke-width="1"/><polygon points="89.0,89.0 136.3,89.0 136.3,41.7" fill="#ddd6fe" fill-opacity="0.85" stroke="#1e1b4b" stroke-width="2.5" stroke-linejoin="round"/><polygon points="231.0,89.0 183.7,89.0 183.7,41.7" fill="#fef08a" fill-opacity="0.85" stroke="#1e1b4b" stroke-width="2.5" stroke-linejoin="round"/></svg></figure>
 <p>Bu iki motif ise birbirinin <strong>ayna görüntüsüdür</strong>: ortalarından geçen düşey doğruya göre yansıma.</p>
-<p><strong>Bir deseni incelerken sor:</strong> Motif yalnız kaymış mı (öteleme), ters mi dönmüş (yansıma)? Bazı motifler kendi içinde simetrik olduğundan aynı tekrar iki dönüşümle de açıklanabilir.</p>
-<p><strong>Sen çöz:</strong> Kare biçimli bir motif (içi düz boyalı) yan yana tekrar ediyorsa bu tekrar hangi dönüşümlerle açıklanabilir?</p>
+<p class="kutu kutu-dene"><strong>Bir deseni incelerken sor:</strong> Motif yalnız kaymış mı (öteleme), ters mi dönmüş (yansıma)? Bazı motifler kendi içinde simetrik olduğundan aynı tekrar iki dönüşümle de açıklanabilir.</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> Kare biçimli bir motif (içi düz boyalı) yan yana tekrar ediyorsa bu tekrar hangi dönüşümlerle açıklanabilir?</p>
 <details><summary>Çözümü göster</summary><p>Ötelemeyle; ayrıca aradaki doğruya göre yansımayla da, çünkü düz boyalı kare simetriktir.</p></details>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

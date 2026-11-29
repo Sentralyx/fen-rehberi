@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/matematik/7-sinif/">‹ 7. Sınıf Matematik</a>
+      <span class="kapak-simge" aria-hidden="true">⚖️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="7. Sınıf Matematik">Denklem ve Eşitsizlikler</h1></div>
       <p>Bir terazi dengedeyse iki kefe eşittir. Peki bir kefe daha hafifse? Bilinmeyeni bulmak için iki durumu da matematiğin diliyle yazacaksın.</p>
       <div class="ybas-alt"><span>30 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,36 +51,43 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="kur">Nicelikleri Bul, İlişkiyi Yaz</h2>
 
 <p>Bir problemi çözmeden önce sırayla sor:</p>
 <ol><li><strong>Hangi nicelikler var?</strong> Hangisi bilinmiyor? Ona bir harf ver ve neyi gösterdiğini yaz.</li><li><strong>Aralarındaki ilişki eşitlik mi, eşitsizlik mi?</strong></li><li>Nicelikleri cebirsel ifadeyle, ilişkiyi <strong>denklem</strong> ya da <strong>eşitsizlik</strong> olarak yaz.</li></ol>
 <table><tr><th>Cümledeki ifade</th><th>Simge</th></tr><tr><td>eşittir, tamamı … eder</td><td>=</td></tr><tr><td>…den az</td><td>&lt;</td></tr><tr><td>…den çok</td><td>&gt;</td></tr><tr><td>en çok, en fazla</td><td>≤</td></tr><tr><td>en az</td><td>≥</td></tr></table>
 <p>Sözcüğe ezberden bağlanma; cümlede <em>sınır değerinin dâhil olup olmadığını</em> düşün.</p>
-<p><strong>Sen dene:</strong> «Tanesi k TL olan 4 kalem ve 15 TL’lik defter en az 75 TL tutuyor.» cümlesini yaz.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> «Tanesi k TL olan 4 kalem ve 15 TL’lik defter en az 75 TL tutuyor.» cümlesini yaz.</p>
 <details><summary>Cevabı göster</summary><p>4k + 15 ≥ 75</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="denge">Dengeyi Bozma: Denklem Çözme</h2>
 
 <p><strong>Denklemin çözümü, onu doğru yapan değerdir.</strong> Aşağıdaki terazi 2x + 3 = 11 denklemini gösteriyor:</p>
 <figure class="msekil"><svg viewBox="0 0 320 182" style="max-width:400px" role="img" aria-label="Dengedeki terazi. Sol kefede 2 tane x kutusu ve 3 tane 1 birimlik ağırlık; sağ kefede 0 tane x kutusu ve 11 tane 1 birimlik ağırlık"><polygon points="160,128 136,176 184,176" fill="#cbd5e1" stroke="#1e1b4b" stroke-width="2"/><line x1="20" y1="126" x2="300" y2="126" stroke="#1e1b4b" stroke-width="5" stroke-linecap="round"/><rect x="14" y="92" width="40" height="27" rx="3" fill="#bbf7d0" stroke="#1e1b4b" stroke-width="1.8"/><text x="34.0" y="112.0" text-anchor="middle" font-size="18" font-weight="800" fill="#1e1b4b">x</text><rect x="57" y="92" width="40" height="27" rx="3" fill="#bbf7d0" stroke="#1e1b4b" stroke-width="1.8"/><text x="77.0" y="112.0" text-anchor="middle" font-size="18" font-weight="800" fill="#1e1b4b">x</text><rect x="14" y="67" width="22" height="22" rx="3" fill="#fef08a" stroke="#1e1b4b" stroke-width="1.8"/><text x="25.0" y="84.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">1</text><rect x="39" y="67" width="22" height="22" rx="3" fill="#fef08a" stroke="#1e1b4b" stroke-width="1.8"/><text x="50.0" y="84.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">1</text><rect x="64" y="67" width="22" height="22" rx="3" fill="#fef08a" stroke="#1e1b4b" stroke-width="1.8"/><text x="75.0" y="84.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">1</text><rect x="180" y="97" width="22" height="22" rx="3" fill="#fef08a" stroke="#1e1b4b" stroke-width="1.8"/><text x="191.0" y="114.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">1</text><rect x="205" y="97" width="22" height="22" rx="3" fill="#fef08a" stroke="#1e1b4b" stroke-width="1.8"/><text x="216.0" y="114.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">1</text><rect x="230" y="97" width="22" height="22" rx="3" fill="#fef08a" stroke="#1e1b4b" stroke-width="1.8"/><text x="241.0" y="114.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">1</text><rect x="255" y="97" width="22" height="22" rx="3" fill="#fef08a" stroke="#1e1b4b" stroke-width="1.8"/><text x="266.0" y="114.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">1</text><rect x="280" y="97" width="22" height="22" rx="3" fill="#fef08a" stroke="#1e1b4b" stroke-width="1.8"/><text x="291.0" y="114.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">1</text><rect x="180" y="72" width="22" height="22" rx="3" fill="#fef08a" stroke="#1e1b4b" stroke-width="1.8"/><text x="191.0" y="89.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">1</text><rect x="205" y="72" width="22" height="22" rx="3" fill="#fef08a" stroke="#1e1b4b" stroke-width="1.8"/><text x="216.0" y="89.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">1</text><rect x="230" y="72" width="22" height="22" rx="3" fill="#fef08a" stroke="#1e1b4b" stroke-width="1.8"/><text x="241.0" y="89.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">1</text><rect x="255" y="72" width="22" height="22" rx="3" fill="#fef08a" stroke="#1e1b4b" stroke-width="1.8"/><text x="266.0" y="89.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">1</text><rect x="280" y="72" width="22" height="22" rx="3" fill="#fef08a" stroke="#1e1b4b" stroke-width="1.8"/><text x="291.0" y="89.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">1</text><rect x="180" y="47" width="22" height="22" rx="3" fill="#fef08a" stroke="#1e1b4b" stroke-width="1.8"/><text x="191.0" y="64.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">1</text></svg></figure>
 <p><strong>1.</strong> İki kefeden de 3’er birim al: 2x = 8. Denge bozulmaz.</p>
 <p><strong>2.</strong> İki kefeyi de iki eş parçaya ayırıp birer parçayı tut: x = 4.</p>
-<p><strong>Kontrol:</strong> 2 · 4 + 3 = 11 ✓</p>
+<p class="kutu kutu-dene"><strong>Kontrol:</strong> 2 · 4 + 3 = 11 ✓</p>
 <p>Genel olarak eşitliğin <strong>iki tarafına da aynı sayıyı ekler, iki taraftan aynı sayıyı çıkarır</strong> ya da iki tarafı <strong>sıfırdan farklı aynı sayıyla</strong> çarpar veya bölersen çözüm değişmez. İki tarafı 2 ile çarpınca her terim 2 katına çıkar; çözüm aynı kalır. 0 ile çarpmak ise bilgiyi yok eder (0 = 0), 0’a da bölünemez.</p>
 <p><strong>İki tarafta bilinmeyen varsa:</strong> 5x + 4 = 2x + 19</p>
 <ol><li>İki taraftan 2x çıkar: 3x + 4 = 19</li><li>İki taraftan 4 çıkar: 3x = 15</li><li>İki tarafı 3’e böl: x = 5</li></ol>
-<p><strong>Kontrol:</strong> sol 29, sağ 29 ✓. (Terazi modeli pozitif miktarlar için somut bir resimdir; kural negatif sayılarda da geçerlidir.)</p>
+<p class="kutu kutu-dene"><strong>Kontrol:</strong> sol 29, sağ 29 ✓. (Terazi modeli pozitif miktarlar için somut bir resimdir; kural negatif sayılarda da geçerlidir.)</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="strateji">Tek Yol Yok: Strateji Seç, Sına</h2>
 
 <p><strong>Aynı denklem, üç yol:</strong> 4x + 7 = 31</p>
 <ul><li><strong>Deneme-yanılma:</strong> x = 5 → 27 (küçük), x = 7 → 35 (büyük), x = 6 → 31 ✓</li><li><strong>Geriye doğru çalışma:</strong> Son işlem «7 ekle» idi; 31 − 7 = 24. Ondan önce «4 ile çarp»; 24 ÷ 4 = 6.</li><li><strong>İki tarafa aynı işlem:</strong> 4x = 24, x = 6.</li></ul>
 <p>Deneme-yanılma, cevap büyük ya da kesirliyse uzayabilir. Geriye doğru çalışma, bilinmeyen tek yerde geçiyorsa kullanışlıdır. 5x + 4 = 2x + 19 gibi iki tarafta bilinmeyen varken iki tarafa aynı işlemi uygulamak daha uygundur.</p>
-<p><strong>Her zaman kontrol et:</strong> Bulduğun değeri <em>ilk</em> denklemde yerine yaz. Sağlamıyorsa adımlarını gözden geçir ya da stratejini değiştir. Tablo, terazi ya da sayı doğrusu da kontrol aracıdır.</p>
+<p class="kutu kutu-dene"><strong>Her zaman kontrol et:</strong> Bulduğun değeri <em>ilk</em> denklemde yerine yaz. Sağlamıyorsa adımlarını gözden geçir ya da stratejini değiştir. Tablo, terazi ya da sayı doğrusu da kontrol aracıdır.</p>
 <p><strong>Paylaş:</strong> 3(x − 1) = 18 denklemini iki farklı yoldan çöz; arkadaşının yoluyla karşılaştır.</p>
 <details><summary>Cevabı göster</summary><p>1. yol: iki tarafı 3’e böl, x − 1 = 6, x = 7. 2. yol: dağıt, 3x − 3 = 18, x = 7.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="esitsizlik">Eşitsizlik: Tek Cevap Değil</h2>
 
 <p>Bir eşitsizliği <strong>doğru yapan bütün değerler</strong> çözümleridir. x &gt; 3 eşitsizliğini 4 de, 3,1 de, 100 de sağlar.</p>
@@ -87,26 +96,32 @@
 <figure class="msekil"><svg viewBox="0 0 320 92" style="max-width:400px" role="img" aria-label="Sayı doğrusu: 1 noktasında içi dolu nokta; boyalı kısım sola doğru uzanıyor"><line x1="6" y1="52" x2="314" y2="52" stroke="#1e1b4b" stroke-width="2.5"/><polygon points="2,52 13,46 13,58" fill="#1e1b4b"/><polygon points="318,52 307,46 307,58" fill="#1e1b4b"/><line x1="22.0" y1="45" x2="22.0" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="22.0" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">−2</text><line x1="61.4" y1="45" x2="61.4" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="61.4" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">−1</text><line x1="100.9" y1="45" x2="100.9" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="100.9" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">0</text><line x1="140.3" y1="45" x2="140.3" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="140.3" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">1</text><line x1="179.7" y1="45" x2="179.7" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="179.7" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">2</text><line x1="219.1" y1="45" x2="219.1" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="219.1" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">3</text><line x1="258.6" y1="45" x2="258.6" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="258.6" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">4</text><line x1="298.0" y1="45" x2="298.0" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="298.0" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">5</text><line x1="140.3" y1="52" x2="14" y2="52" stroke="#6d28d9" stroke-width="7"/><polygon points="1,52 17,41 17,63" fill="#6d28d9"/><circle cx="140.3" cy="52" r="9" fill="#6d28d9" stroke="#6d28d9" stroke-width="3.5"/></svg></figure>
 <p><strong>İçi dolu nokta:</strong> 1 dâhil (≤ ya da ≥). Boyalı kısım, çözümlerin bulunduğu yönü gösterir.</p>
 <p>Sayı doğrusundaki boyalı kısım bütün <strong>rasyonel</strong> çözümleri anlatır (doğrudaki her noktayı). Problem kişi ya da bilet sayısı soruyorsa yalnız <strong>anlamlı doğal sayıları</strong> seçersin.</p>
-<p><strong>Örnek:</strong> 3x + 20 ≤ 110 → iki taraftan 20: 3x ≤ 90 → 3’e böl: <strong>x ≤ 30</strong>.</p>
-<p><strong>Sağlayan ve sağlamayan değerleri dene:</strong> x = 30 → 110 ≤ 110 ✓; x = 29,5 ✓; x = 31 → 113 ≤ 110 ✗.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> 3x + 20 ≤ 110 → iki taraftan 20: 3x ≤ 90 → 3’e böl: <strong>x ≤ 30</strong>.</p>
+<p class="kutu kutu-dene"><strong>Sağlayan ve sağlamayan değerleri dene:</strong> x = 30 → 110 ≤ 110 ✓; x = 29,5 ✓; x = 31 → 113 ≤ 110 ✗.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="yon">Yön Ne Zaman Değişir?</h2>
 
-<p><strong>Önce deney yap:</strong> 2 &lt; 5 doğru. İki tarafa sırayla şu işlemleri uygula ve doğru olan simgeyi seç:</p>
+<p class="kutu kutu-dene"><strong>Önce deney yap:</strong> 2 &lt; 5 doğru. İki tarafa sırayla şu işlemleri uygula ve doğru olan simgeyi seç:</p>
 <table><tr><th>İşlem</th><th>Sonuç</th></tr><tr><td>3 ekle</td><td>5 &lt; 8 (yön aynı)</td></tr><tr><td>4 çıkar</td><td>−2 &lt; 1 (yön aynı)</td></tr><tr><td>2 ile çarp</td><td>4 &lt; 10 (yön aynı)</td></tr><tr><td>−2 ile çarp</td><td>−4 &gt; −10 (yön değişti)</td></tr><tr><td>−1’e böl</td><td>−2 &gt; −5 (yön değişti)</td></tr></table>
 <div class="kavramlar"><div class="kavram"><b>Yön aynı kalır</b><span>İki tarafa aynı sayıyı eklemek ya da çıkarmak; aynı POZİTİF sayıyla çarpmak ya da bölmek.</span></div><div class="kavram"><b>Yön değişir</b><span>İki tarafı aynı NEGATİF sayıyla çarpmak ya da bölmek.</span></div></div>
 <p>Neden? Negatif sayıyla çarpmak sayıların sayı doğrusundaki yerini sıfırın öbür yanına aynalar; sağda olan solda kalır. Sıfırla çarpmak eşitsizlik çözerken kullanılmaz, sıfıra bölünemez.</p>
-<p><strong>Örnek:</strong> −2x &gt; 6 → iki tarafı −2’ye böl, <strong>yönü çevir</strong>: x &lt; −3. Kontrol: x = −4 → 8 &gt; 6 ✓; x = 0 → 0 &gt; 6 ✗.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> −2x &gt; 6 → iki tarafı −2’ye böl, <strong>yönü çevir</strong>: x &lt; −3. Kontrol: x = −4 → 8 &gt; 6 ✓; x = 0 → 0 &gt; 6 ✗.</p>
 <figure class="msekil"><svg viewBox="0 0 320 92" style="max-width:400px" role="img" aria-label="Sayı doğrusu: −3 noktasında içi boş nokta; boyalı kısım sola doğru uzanıyor"><line x1="6" y1="52" x2="314" y2="52" stroke="#1e1b4b" stroke-width="2.5"/><polygon points="2,52 13,46 13,58" fill="#1e1b4b"/><polygon points="318,52 307,46 307,58" fill="#1e1b4b"/><line x1="22.0" y1="45" x2="22.0" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="22.0" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">−6</text><line x1="61.4" y1="45" x2="61.4" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="61.4" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">−5</text><line x1="100.9" y1="45" x2="100.9" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="100.9" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">−4</text><line x1="140.3" y1="45" x2="140.3" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="140.3" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">−3</text><line x1="179.7" y1="45" x2="179.7" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="179.7" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">−2</text><line x1="219.1" y1="45" x2="219.1" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="219.1" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">−1</text><line x1="258.6" y1="45" x2="258.6" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="258.6" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">0</text><line x1="298.0" y1="45" x2="298.0" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="298.0" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">1</text><line x1="140.3" y1="52" x2="14" y2="52" stroke="#6d28d9" stroke-width="7"/><polygon points="1,52 17,41 17,63" fill="#6d28d9"/><circle cx="140.3" cy="52" r="9" fill="#ffffff" stroke="#6d28d9" stroke-width="3.5"/></svg></figure>
+        </section>
 
+        <section class="bolum">
         <h2 id="turler">Her Değer mi, Bazıları mı, Hiçbiri mi?</h2>
 
 <p>Çözerken bilinmeyenin yok olduğunu görürsen kalan cümleye bak.</p>
 <table><tr><th>Denklem</th><th>Sonuç</th></tr><tr><td>3x − x = 4x − 2x</td><td>2x = 2x: <strong>her</strong> değer</td></tr><tr><td>2x + 6 = x</td><td>x = −6: <strong>yalnız bir</strong> değer</td></tr><tr><td>3x − 2x = x + 4</td><td>0 = 4: <strong>hiçbir</strong> değer</td></tr></table>
 <table><tr><th>Eşitsizlik</th><th>Sonuç</th></tr><tr><td>3x + 9 ≥ 3(x + 3)</td><td>9 ≥ 9: <strong>her</strong> değer</td></tr><tr><td>3x − 1 &lt; 0</td><td>x &lt; <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 3"><span class="ks"><span>1</span><span>3</span></span></span>:</span> <strong>bazı</strong> değerler</td></tr><tr><td>5x − 3x &gt; 4 + 2x</td><td>0 &gt; 4: <strong>hiçbir</strong> değer</td></tr></table>
 <figure class="msekil"><svg viewBox="0 0 320 92" style="max-width:400px" role="img" aria-label="Sayı doğrusu: 1/3 noktasında içi boş nokta; boyalı kısım sola doğru uzanıyor"><line x1="6" y1="52" x2="314" y2="52" stroke="#1e1b4b" stroke-width="2.5"/><polygon points="2,52 13,46 13,58" fill="#1e1b4b"/><polygon points="318,52 307,46 307,58" fill="#1e1b4b"/><line x1="22.0" y1="45" x2="22.0" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="22.0" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">−3</text><line x1="61.4" y1="45" x2="61.4" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="61.4" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">−2</text><line x1="100.9" y1="45" x2="100.9" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="100.9" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">−1</text><line x1="140.3" y1="45" x2="140.3" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="140.3" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">0</text><line x1="179.7" y1="45" x2="179.7" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="179.7" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">1</text><line x1="219.1" y1="45" x2="219.1" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="219.1" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">2</text><line x1="258.6" y1="45" x2="258.6" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="258.6" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">3</text><line x1="298.0" y1="45" x2="298.0" y2="59" stroke="#1e1b4b" stroke-width="2"/><text x="298.0" y="82.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">4</text><line x1="153.4" y1="52" x2="14" y2="52" stroke="#6d28d9" stroke-width="7"/><polygon points="1,52 17,41 17,63" fill="#6d28d9"/><circle cx="153.4" cy="52" r="9" fill="#ffffff" stroke="#6d28d9" stroke-width="3.5"/><text x="153.4" y="26.0" text-anchor="middle" font-size="18" font-weight="800" fill="#6d28d9">1/3</text></svg></figure>
-<p><strong>Genelle ve sına:</strong> Kendi birer örneğini kur. Bilinmeyen yok olduğunda «kalan doğruysa her değer, yanlışsa hiçbir değer» genellemeni en az iki sayıyı yerine yazarak sına. Sınama örnekleri genellemeyi anlamana yardım eder; nedeni, iki tarafın aynı x’li terimi taşımasıdır.</p>
+<p class="kutu kutu-dene"><strong>Genelle ve sına:</strong> Kendi birer örneğini kur. Bilinmeyen yok olduğunda «kalan doğruysa her değer, yanlışsa hiçbir değer» genellemeni en az iki sayıyı yerine yazarak sına. Sınama örnekleri genellemeyi anlamana yardım eder; nedeni, iki tarafın aynı x’li terimi taşımasıdır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="problem">Sürdürülebilir Enerji Problemi</h2>
 
 <p>Hayalî bir şehir günde 500 birim enerji tüketiyor. (Gerçek hayatta enerji için megawatt-saat gibi birimler kullanılır.) Bu problemde şehir için bir hedef konmuş: tüketimin <strong>en az yüzde 60’ı</strong> yenilenebilir kaynaklardan karşılansın. Yenilenebilir üretim y birimse en az ne kadar olmalı?</p>
@@ -116,12 +131,15 @@
 <p><strong>Devam et:</strong> Tüketim tasarrufla 400 birime inerse sınır ne olur? Evinde ya da okulunda tüketimi azaltmak için iki uygulanabilir öneri yaz ve birini planla.</p>
 <details><summary>Cevabı göster</summary><p>y ≥ 240 birim.</p></details>
 <p><strong>Kendin kur:</strong> Bir denklem ve bir eşitsizlik problemi yaz. Arkadaşınla değiştirip çözün; stratejinizi ve kontrolünüzü açıklayın.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="arastir">Tarihten Çözüm Yolları</h2>
 
-<p><strong>Grup performans görevi:</strong> İnsanlar tarih boyunca bilinmeyen içeren problemleri nasıl yazdı ve çözdü? Örneğin <strong>Harezmî</strong>’nin cebir üzerine çalışmasından başlayabilirsiniz; farklı uygarlıklardan bir örnek daha bulun.</p>
+<p class="kutu kutu-dene"><strong>Grup performans görevi:</strong> İnsanlar tarih boyunca bilinmeyen içeren problemleri nasıl yazdı ve çözdü? Örneğin <strong>Harezmî</strong>’nin cebir üzerine çalışmasından başlayabilirsiniz; farklı uygarlıklardan bir örnek daha bulun.</p>
 <ul><li>Güvenilir kaynaklar (kütüphane, üniversite, ansiklopedi) kullanın ve her bilginin kaynağını yazın.</li><li>O dönemin yoluyla bugünkü gösterimi karşılaştırın.</li><li>Kısa bir sunum hazırlayın.</li></ul>
-<p><strong>Değerlendirin:</strong> Bilgi topladım mı, bilgiyi inceledim mi, açık anlattım mı? Arkadaşlarımın fikirlerini dinledim mi?</p>
+<p class="kutu kutu-dene"><strong>Değerlendirin:</strong> Bilgi topladım mı, bilgiyi inceledim mi, açık anlattım mı? Arkadaşlarımın fikirlerini dinledim mi?</p>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

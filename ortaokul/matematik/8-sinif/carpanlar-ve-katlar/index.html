@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/matematik/8-sinif/">‹ 8. Sınıf Matematik</a>
+      <span class="kapak-simge" aria-hidden="true">🧩</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf Matematik">Çarpanlar ve Katlar</h1></div>
       <p>İki farklı otobüs aynı anda kalktı; bir daha ne zaman birlikte kalkarlar? İki ipi hiç artırmadan en uzun eş parçalara nasıl bölersin?</p>
       <div class="ybas-alt"><span>25 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,34 +51,41 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="carpan">Bir Sayının Pozitif Çarpanları</h2>
 
 <p>Bir pozitif tam sayıyı <strong>kalansız bölen</strong> pozitif tam sayılar onun <strong>çarpanlarıdır</strong> (bölenleridir). Çarpanları <strong>çiftler hâlinde</strong> ararsan hiçbirini unutmazsın:</p>
 <p>36 = 1 × 36 = 2 × 18 = 3 × 12 = 4 × 9 = 6 × 6</p>
 <p>36’nın pozitif çarpanları: <strong>1, 2, 3, 4, 6, 9, 12, 18, 36</strong> (9 tane). 6 × 6 çiftinde 6’yı yalnız bir kez yazarız.</p>
 <p><strong>İpucu:</strong> Küçük çarpandan başla; çiftteki sayılar birbirine ulaşınca ya da yer değiştirince aramayı bitir.</p>
-<p><strong>Sen çöz:</strong> 48’in pozitif çarpanlarını yaz. Kaç tanedir?</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> 48’in pozitif çarpanlarını yaz. Kaç tanedir?</p>
 <details><summary>Çözümü göster</summary><p>1, 2, 3, 4, 6, 8, 12, 16, 24, 48 — 10 tane.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="asal">Asal Çarpanlara Ayırma</h2>
 
 <p>Yalnız 1’e ve kendisine bölünen, 1’den büyük sayılara <strong>asal sayı</strong> denir: 2, 3, 5, 7, 11, 13… <strong>1 asal değildir.</strong> Bir sayıyı asal sayıların çarpımı olarak yazmaya <strong>asal çarpanlarına ayırma</strong> denir. Çarpan ağacı bunun bir yoludur:</p>
 <figure class="msekil"><svg viewBox="0 0 270 212" style="max-width:270px" role="img" aria-label="60 sayısının çarpan ağacı: 60=(4=(2 2) 15=(3 5))"><line x1="69.0" y1="126" x2="36.0" y2="160" stroke="#1e1b4b" stroke-width="2.5"/><line x1="69.0" y1="126" x2="102.0" y2="160" stroke="#1e1b4b" stroke-width="2.5"/><line x1="201.0" y1="126" x2="168.0" y2="160" stroke="#1e1b4b" stroke-width="2.5"/><line x1="201.0" y1="126" x2="234.0" y2="160" stroke="#1e1b4b" stroke-width="2.5"/><line x1="135.0" y1="50" x2="69.0" y2="84" stroke="#1e1b4b" stroke-width="2.5"/><line x1="135.0" y1="50" x2="201.0" y2="84" stroke="#1e1b4b" stroke-width="2.5"/><circle cx="36.0" cy="182" r="22" fill="#fef3c7" stroke="#c2410c" stroke-width="3"/><text x="36.0" y="189.0" text-anchor="middle" font-size="21" font-weight="800" fill="#1e1b4b">2</text><circle cx="102.0" cy="182" r="22" fill="#fef3c7" stroke="#c2410c" stroke-width="3"/><text x="102.0" y="189.0" text-anchor="middle" font-size="21" font-weight="800" fill="#1e1b4b">2</text><rect x="43.0" y="86" width="52" height="40" rx="9" fill="#ede9fe" stroke="#1e1b4b" stroke-width="2.5"/><text x="69.0" y="113.0" text-anchor="middle" font-size="21" font-weight="800" fill="#1e1b4b">4</text><circle cx="168.0" cy="182" r="22" fill="#fef3c7" stroke="#c2410c" stroke-width="3"/><text x="168.0" y="189.0" text-anchor="middle" font-size="21" font-weight="800" fill="#1e1b4b">3</text><circle cx="234.0" cy="182" r="22" fill="#fef3c7" stroke="#c2410c" stroke-width="3"/><text x="234.0" y="189.0" text-anchor="middle" font-size="21" font-weight="800" fill="#1e1b4b">5</text><rect x="175.0" y="86" width="52" height="40" rx="9" fill="#ede9fe" stroke="#1e1b4b" stroke-width="2.5"/><text x="201.0" y="113.0" text-anchor="middle" font-size="21" font-weight="800" fill="#1e1b4b">15</text><rect x="109.0" y="10" width="52" height="40" rx="9" fill="#ede9fe" stroke="#1e1b4b" stroke-width="2.5"/><text x="135.0" y="37.0" text-anchor="middle" font-size="21" font-weight="800" fill="#1e1b4b">60</text></svg></figure>
 <p>60 = 2 × 2 × 3 × 5 = <strong>2<sup>2</sup> × 3 × 5</strong>. Tekrar eden asallar <strong>üslü ifade</strong> ile yazılır. Ağaca hangi çarpanlarla başlarsan başla, sonda aynı asal sayılar çıkar.</p>
 <p><strong>Bölme yöntemi:</strong> Sayıyı, bölünebildiği en küçük asaldan başlayarak sonuç 1 olana kadar böl: 84 → ÷2 = 42 → ÷2 = 21 → ÷3 = 7 → ÷7 = 1. Yani 84 = 2<sup>2</sup> × 3 × 7.</p>
-<p><strong>Sen çöz:</strong> 126’yı asal çarpanlarının çarpımı olarak yaz.</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> 126’yı asal çarpanlarının çarpımı olarak yaz.</p>
 <details><summary>Çözümü göster</summary><p>126 = 2 × 63 = 2 × 3<sup>2</sup> × 7.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="ebob">En Büyük Ortak Bölen (EBOB)</h2>
 
 <p>İki sayının ortak bölenlerinin en büyüğüne <strong>EBOB</strong> denir. 18 ile 24’ün bölenlerini bir şemada görelim:</p>
 <figure class="msekil"><svg viewBox="0 0 400 290" style="max-width:400px" role="img" aria-label="Venn şeması. Yalnız 18: 9, 18. Ortak: 1, 2, 3, 6. Yalnız 24: 4, 8, 12, 24."><circle cx="140" cy="160" r="122" fill="#8b5cf6" fill-opacity="0.16" stroke="#6d28d9" stroke-width="3"/><circle cx="260" cy="160" r="122" fill="#fb923c" fill-opacity="0.18" stroke="#c2410c" stroke-width="3"/><text x="92.0" y="24.0" text-anchor="middle" font-size="21" font-weight="800" fill="#6d28d9">18’in bölenleri</text><text x="308.0" y="24.0" text-anchor="middle" font-size="21" font-weight="800" fill="#c2410c">24’ün bölenleri</text><text x="76.0" y="150.0" text-anchor="middle" font-size="25" font-weight="800" fill="#1e1b4b">9</text><text x="76.0" y="184.0" text-anchor="middle" font-size="25" font-weight="800" fill="#1e1b4b">18</text><text x="200.0" y="116.0" text-anchor="middle" font-size="25" font-weight="800" fill="#1e1b4b">1</text><text x="200.0" y="150.0" text-anchor="middle" font-size="25" font-weight="800" fill="#1e1b4b">2</text><text x="200.0" y="184.0" text-anchor="middle" font-size="25" font-weight="800" fill="#1e1b4b">3</text><text x="200.0" y="218.0" text-anchor="middle" font-size="25" font-weight="800" fill="#1e1b4b">6</text><text x="324.0" y="116.0" text-anchor="middle" font-size="25" font-weight="800" fill="#1e1b4b">4</text><text x="324.0" y="150.0" text-anchor="middle" font-size="25" font-weight="800" fill="#1e1b4b">8</text><text x="324.0" y="184.0" text-anchor="middle" font-size="25" font-weight="800" fill="#1e1b4b">12</text><text x="324.0" y="218.0" text-anchor="middle" font-size="25" font-weight="800" fill="#1e1b4b">24</text></svg></figure>
 <p>Ortak bölenler 1, 2, 3 ve 6; en büyüğü <strong>6</strong>’dır: EBOB(18, 24) = 6.</p>
 <p><strong>Asal çarpanlarla:</strong> 18 = 2 × 3<sup>2</sup>, 24 = 2<sup>3</sup> × 3. <strong>Ortak</strong> asalları, <strong>küçük</strong> üsleriyle çarp: 2<sup>1</sup> × 3<sup>1</sup> = 6.</p>
-<p><strong>Problem (hayalî):</strong> 36 elma ve 54 portakal, her tabakta yalnız bir meyve ve eşit sayıda olacak biçimde, artan olmadan tabaklara konacak. Tabak sayısı en az olsun. Tabakta en çok EBOB(36, 54) = <strong>18</strong> meyve olur; 2 + 3 = <strong>5 tabak</strong> gerekir.</p>
-<p><strong>Sen çöz:</strong> 40 kalem ve 56 silgi, her birinde yalnız bir tür ve eşit sayıda olacak şekilde artansız paketlenecek. En az kaç paket olur?</p>
+<p class="kutu kutu-dene"><strong>Problem (hayalî):</strong> 36 elma ve 54 portakal, her tabakta yalnız bir meyve ve eşit sayıda olacak biçimde, artan olmadan tabaklara konacak. Tabak sayısı en az olsun. Tabakta en çok EBOB(36, 54) = <strong>18</strong> meyve olur; 2 + 3 = <strong>5 tabak</strong> gerekir.</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> 40 kalem ve 56 silgi, her birinde yalnız bir tür ve eşit sayıda olacak şekilde artansız paketlenecek. En az kaç paket olur?</p>
 <details><summary>Çözümü göster</summary><p>EBOB(40, 56) = 8. Paket sayısı 40 ÷ 8 + 56 ÷ 8 = 5 + 7 = 12.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="ekok">En Küçük Ortak Kat (EKOK)</h2>
 
 <p>İki sayının <strong>pozitif</strong> ortak katlarının en küçüğüne <strong>EKOK</strong> denir. Sayı doğrusunda 4’er ve 6’şar atlayalım:</p>
@@ -84,25 +93,30 @@
 <p>İlk buluşma <strong>12</strong>’dedir: EKOK(4, 6) = 12. Sonraki buluşmalar 12’nin katlarıdır.</p>
 <p><strong>Asal çarpanlarla:</strong> 18 = 2 × 3<sup>2</sup>, 24 = 2<sup>3</sup> × 3. Bulunan <strong>bütün</strong> asalları <strong>büyük</strong> üsleriyle çarp: 2<sup>3</sup> × 3<sup>2</sup> = 72.</p>
 <p><strong>Güzel bir ilişki:</strong> İki pozitif tam sayı için <strong>EBOB × EKOK = sayıların çarpımı</strong>. 18 × 24 = 432 ve 6 × 72 = 432. (Bu ilişki üç sayı için genellikle geçerli değildir.)</p>
-<p><strong>Sen çöz:</strong> Bir parkta A lambası 6 saniyede bir, B lambası 8 saniyede bir yanıp sönüyor. Birlikte yandıktan kaç saniye sonra yeniden birlikte yanarlar?</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> Bir parkta A lambası 6 saniyede bir, B lambası 8 saniyede bir yanıp sönüyor. Birlikte yandıktan kaç saniye sonra yeniden birlikte yanarlar?</p>
 <details><summary>Çözümü göster</summary><p>EKOK(6, 8) = 24 saniye.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="secim">Problemde EBOB mu, EKOK mu?</h2>
 
 <div class="tablo-kap"><table><tr><th>Durum</th><th>Gereken</th></tr><tr><td>Büyük şeyleri <strong>eşit ve en büyük</strong> parçalara/gruplara ayırmak</td><td>EBOB</td></tr><tr><td>Tekrar eden olayların <strong>ilk kez yeniden birlikte</strong> olması</td><td>EKOK</td></tr><tr><td>Sayılan nesneler farklı gruplarla artansız sayılıyorsa sayı</td><td>ortak kat (EKOK’un katı)</td></tr></table></div>
 <p><strong>Artanlı sayma:</strong> «6’şarlı da 9’arlı da sayınca 2 artıyor» diyorsa, sayıdan 2 çıkarınca kalan 6’nın ve 9’un ortak katıdır: sayı = 18 × k + 2 (20, 38, 56…).</p>
-<p><strong>Kontrol et:</strong> Bulduğun cevabı problemdeki koşullara geri koy. Bölme kalansız mı? «En büyük», «en küçük», «ilk kez» sözü sağlanıyor mu?</p>
-<p><strong>Sen çöz:</strong> Bir sepetteki cevizler 5’erli ve 7’şerli sayıldığında her seferinde 4 ceviz artıyor. Sepette en az kaç ceviz olabilir (4’ten fazla olsun)?</p>
+<p class="kutu kutu-dene"><strong>Kontrol et:</strong> Bulduğun cevabı problemdeki koşullara geri koy. Bölme kalansız mı? «En büyük», «en küçük», «ilk kez» sözü sağlanıyor mu?</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> Bir sepetteki cevizler 5’erli ve 7’şerli sayıldığında her seferinde 4 ceviz artıyor. Sepette en az kaç ceviz olabilir (4’ten fazla olsun)?</p>
 <details><summary>Çözümü göster</summary><p>EKOK(5, 7) = 35; en az 35 + 4 = 39.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="aralarinda">Aralarında Asal Sayılar</h2>
 
 <p>1’den başka <strong>pozitif ortak böleni olmayan</strong> iki doğal sayıya <strong>aralarında asal</strong> denir. Başka bir deyişle EBOB’ları 1’dir.</p>
 <div class="tablo-kap"><table><tr><th>Çift</th><th>Sonuç</th></tr><tr><td>8 ve 15</td><td>Aralarında asal (ikisi de asal değil!)</td></tr><tr><td>9 ve 12</td><td>Değil: 3 ortak bölen</td></tr><tr><td>5 ve 11</td><td>Aralarında asal (farklı iki asal)</td></tr><tr><td>14 ve 15</td><td>Aralarında asal (ardışık sayılar)</td></tr></table></div>
 <ul><li>Farklı iki asal sayı her zaman aralarında asaldır.</li><li>Ardışık iki doğal sayı aralarında asaldır.</li><li>1, her doğal sayıyla aralarında asaldır.</li><li>Aralarında asal iki sayının EKOK’u, sayıların <strong>çarpımıdır</strong>.</li></ul>
-<p><strong>Dikkat:</strong> «Aralarında asal» sayıların kendilerinin asal olduğu anlamına gelmez.</p>
-<p><strong>Sen çöz:</strong> 21 ile 40 aralarında asal mıdır? EKOK’ları kaçtır?</p>
+<p class="kutu kutu-dikkat"><strong>Dikkat:</strong> «Aralarında asal» sayıların kendilerinin asal olduğu anlamına gelmez.</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> 21 ile 40 aralarında asal mıdır? EKOK’ları kaçtır?</p>
 <details><summary>Çözümü göster</summary><p>21 = 3 × 7, 40 = 2<sup>3</sup> × 5: ortak asal yok, aralarında asaldır. EKOK = 840.</p></details>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

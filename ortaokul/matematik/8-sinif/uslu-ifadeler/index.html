@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/matematik/8-sinif/">‹ 8. Sınıf Matematik</a>
+      <span class="kapak-simge" aria-hidden="true">🔼</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf Matematik">Üslü İfadeler</h1></div>
       <p>Bir kum tanesinin kütlesi de bir yıldıza olan uzaklık da sayfaya sığmayacak kadar uzun sayılarla yazılabilir. Üslü ifadeler bu sayıları kısacık yazmanı sağlar.</p>
       <div class="ybas-alt"><span>30 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,52 +51,63 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="kuvvet">Bir Tam Sayının Kuvveti</h2>
 
 <p>Aynı sayının tekrarlı çarpımı <strong>üslü ifade</strong> ile yazılır: 2<sup>4</sup> = 2 × 2 × 2 × 2 = 16. Burada 2 <strong>taban</strong>, 4 <strong>üs</strong> (kuvvet) olur. 2<sup>4</sup>, 2 × 4 demek <strong>değildir</strong>.</p>
 <p><strong>Negatif tabanda işaret:</strong></p>
 <div class="tablo-kap"><table><tr><th>İfade</th><th>Açılımı</th><th>Sonuç</th></tr><tr><td>(−3)<sup>2</sup></td><td>(−3) × (−3)</td><td>9</td></tr><tr><td>(−3)<sup>3</sup></td><td>(−3) × (−3) × (−3)</td><td>−27</td></tr><tr><td>−3<sup>2</sup></td><td>−(3 × 3)</td><td>−9</td></tr></table></div>
 <ul><li>Negatif bir sayının <strong>çift</strong> kuvveti pozitif, <strong>tek</strong> kuvveti negatiftir.</li><li>Parantez yoksa üs yalnız hemen altındaki sayıya aittir; baştaki eksi işareti sonradan uygulanır.</li></ul>
-<p><strong>Sen çöz:</strong> (−2)<sup>5</sup> ile −5<sup>2</sup> kaça eşittir?</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> (−2)<sup>5</sup> ile −5<sup>2</sup> kaça eşittir?</p>
 <details><summary>Çözümü göster</summary><p>(−2)<sup>5</sup> = −32; −5<sup>2</sup> = −25.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="negatif">Sıfır ve Negatif Üs</h2>
 
 <p>Üssü birer birer azaltınca her adımda tabana <strong>böleriz</strong>. Örüntü sıfırın altına da devam eder:</p>
 <div class="tablo-kap"><table><tr><th>Üslü ifade</th><th>Değer</th></tr><tr><td>2<sup>3</sup></td><td>8</td></tr><tr><td>2<sup>2</sup></td><td>4</td></tr><tr><td>2<sup>1</sup></td><td>2</td></tr><tr><td>2<sup>0</sup></td><td>1</td></tr><tr><td>2<sup>−1</sup></td><td><span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 2"><span class="ks"><span>1</span><span>2</span></span></span></span></td></tr><tr><td>2<sup>−2</sup></td><td><span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 4"><span class="ks"><span>1</span><span>4</span></span></span></span></td></tr><tr><td>2<sup>−3</sup></td><td><span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 8"><span class="ks"><span>1</span><span>8</span></span></span></span></td></tr></table></div>
 <p>a ≠ 0 ve n bir tam sayı olmak üzere:</p>
 <ul><li><strong>a<sup>0</sup> = 1</strong> (örneğin 5<sup>0</sup> = 1, (−8)<sup>0</sup> = 1). Bu kural tabanı 0 olan durumu kapsamaz.</li><li><strong>a<sup>−n</sup> = 1 ÷ a<sup>n</sup></strong> ve <strong>a<sup>n</sup> = 1 ÷ a<sup>−n</sup></strong>. 0 sayısının negatif kuvveti tanımsızdır.</li><li>Kesrin negatif kuvvetinde kesir ters çevrilir: <span style="white-space:nowrap">(<span class="bitisik"><span class="kesir" role="img" aria-label="2 bölü 3"><span class="ks"><span>2</span><span>3</span></span></span></span>)<sup>−2</sup></span> = <span style="white-space:nowrap">(<span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 2"><span class="ks"><span>3</span><span>2</span></span></span></span>)<sup>2</sup></span> = <span class="bitisik"><span class="kesir" role="img" aria-label="9 bölü 4"><span class="ks"><span>9</span><span>4</span></span></span>.</span></li></ul>
-<p><strong>Dikkat:</strong> Negatif üs, sonucu negatif yapmaz: 10<sup>−2</sup> = <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 100"><span class="ks"><span>1</span><span>100</span></span></span></span> = 0,01 pozitiftir.</p>
-<p><strong>Sen çöz:</strong> (−5)<sup>−2</sup> ve (<span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 4"><span class="ks"><span>3</span><span>4</span></span></span></span>)<sup>−1</sup> kaça eşittir?</p>
+<p class="kutu kutu-dikkat"><strong>Dikkat:</strong> Negatif üs, sonucu negatif yapmaz: 10<sup>−2</sup> = <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 100"><span class="ks"><span>1</span><span>100</span></span></span></span> = 0,01 pozitiftir.</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> (−5)<sup>−2</sup> ve (<span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 4"><span class="ks"><span>3</span><span>4</span></span></span></span>)<sup>−1</sup> kaça eşittir?</p>
 <details><summary>Çözümü göster</summary><p>(−5)<sup>−2</sup> = 1 ÷ (−5)<sup>2</sup> = <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 25"><span class="ks"><span>1</span><span>25</span></span></span>.</span> (<span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 4"><span class="ks"><span>3</span><span>4</span></span></span></span>)<sup>−1</sup> = <span class="bitisik"><span class="kesir" role="img" aria-label="4 bölü 3"><span class="ks"><span>4</span><span>3</span></span></span>.</span></p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="kural">Üslü İfadelerin Temel Kuralları</h2>
 
 <p>Kuralları ezberlemeden önce açılımla gör: 3<sup>4</sup> × 3<sup>2</sup> = (3 × 3 × 3 × 3) × (3 × 3) = 3<sup>6</sup>. Aşağıda tabanlar sıfırdan farklı, m, n ve k tam sayıdır.</p>
 <div class="tablo-kap"><table><tr><th>Kural</th><th>Örnek</th></tr><tr><td>Aynı taban, çarpma: a<sup>n</sup> × a<sup>m</sup> = a<sup>n+m</sup></td><td>3<sup>4</sup> × 3<sup>2</sup> = 3<sup>6</sup></td></tr><tr><td>Aynı taban, bölme: a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup></td><td>5<sup>7</sup> ÷ 5<sup>3</sup> = 5<sup>4</sup></td></tr><tr><td>Kuvvetin kuvveti: (a<sup>n</sup>)<sup>m</sup> = a<sup>n×m</sup></td><td>(2<sup>3</sup>)<sup>2</sup> = 2<sup>6</sup></td></tr><tr><td>Aynı üs, çarpma: a<sup>k</sup> × b<sup>k</sup> = (a × b)<sup>k</sup></td><td>2<sup>5</sup> × 5<sup>5</sup> = 10<sup>5</sup></td></tr><tr><td>Aynı üs, bölme: a<sup>k</sup> ÷ b<sup>k</sup> = (<span class="bitisik"><span class="kesir" role="img" aria-label="a bölü b"><span class="ks"><span>a</span><span>b</span></span></span></span>)<sup>k</sup></td><td>6<sup>3</sup> ÷ 2<sup>3</sup> = 3<sup>3</sup></td></tr></table></div>
-<p><strong>Dikkat:</strong> Bu kurallar <strong>toplama ve çıkarma</strong> için geçerli değildir. 2<sup>2</sup> + 2<sup>3</sup> = 4 + 8 = 12’dir; 2<sup>5</sup> = 32 değildir.</p>
-<p><strong>Denk ifade yazma:</strong> Tabanı değiştirmek işini kolaylaştırır: 9<sup>4</sup> = (3<sup>2</sup>)<sup>4</sup> = 3<sup>8</sup>.</p>
-<p><strong>Sen çöz:</strong> 2<sup>6</sup> × 2<sup>−2</sup> ÷ 2<sup>3</sup> işlemini tek üslü ifade olarak yaz.</p>
+<p class="kutu kutu-dikkat"><strong>Dikkat:</strong> Bu kurallar <strong>toplama ve çıkarma</strong> için geçerli değildir. 2<sup>2</sup> + 2<sup>3</sup> = 4 + 8 = 12’dir; 2<sup>5</sup> = 32 değildir.</p>
+<p class="kutu kutu-dene"><strong>Denk ifade yazma:</strong> Tabanı değiştirmek işini kolaylaştırır: 9<sup>4</sup> = (3<sup>2</sup>)<sup>4</sup> = 3<sup>8</sup>.</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> 2<sup>6</sup> × 2<sup>−2</sup> ÷ 2<sup>3</sup> işlemini tek üslü ifade olarak yaz.</p>
 <details><summary>Çözümü göster</summary><p>Üsler: 6 + (−2) − 3 = 1. Sonuç 2<sup>1</sup> = 2.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="cozumle">Ondalık Sayıları 10’un Kuvvetleriyle Çözümleme</h2>
 
 <p>Her basamağın değeri 10’un bir tam sayı kuvvetidir:</p>
 <div class="tablo-kap"><table><tr><th>Basamak</th><th>10’un kuvveti</th></tr><tr><td>Yüzler</td><td>10<sup>2</sup></td></tr><tr><td>Onlar</td><td>10<sup>1</sup></td></tr><tr><td>Birler</td><td>10<sup>0</sup></td></tr><tr><td>Onda birler</td><td>10<sup>−1</sup></td></tr><tr><td>Yüzde birler</td><td>10<sup>−2</sup></td></tr><tr><td>Binde birler</td><td>10<sup>−3</sup></td></tr></table></div>
 <p><strong>47,06</strong> = 4 × 10<sup>1</sup> + 7 × 10<sup>0</sup> + 0 × 10<sup>−1</sup> + 6 × 10<sup>−2</sup></p>
 <p>Rakamı 0 olan basamağın terimi 0 olduğu için istenirse yazılmayabilir; ama öteki basamakların kuvveti <strong>değişmez</strong>.</p>
-<p><strong>Sen çöz:</strong> 305,409 sayısını 10’un kuvvetleriyle çözümle.</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> 305,409 sayısını 10’un kuvvetleriyle çözümle.</p>
 <details><summary>Çözümü göster</summary><p>3 × 10<sup>2</sup> + 5 × 10<sup>0</sup> + 4 × 10<sup>−1</sup> + 9 × 10<sup>−3</sup> (0 olan basamaklar yazılmadı).</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="denk">Aynı Sayıyı Farklı Kuvvetlerle Yazma</h2>
 
 <p>Bir çarpanı 10 ile <strong>çarparsan</strong> 10’un üssünü <strong>1 azalt</strong>; 10’a <strong>bölersen</strong> üssü <strong>1 artır</strong>. Böylece değer değişmez.</p>
 <p>36,4 × 10<sup>5</sup> = <strong>364 × 10<sup>4</sup></strong> = <strong>3,64 × 10<sup>6</sup></strong></p>
-<p><strong>Kontrol:</strong> Üçü de 3 640 000’e eşittir.</p>
+<p class="kutu kutu-dene"><strong>Kontrol:</strong> Üçü de 3 640 000’e eşittir.</p>
 <p>Negatif üste de kural aynıdır: 25 × 10<sup>−4</sup> = 2,5 × 10<sup>−3</sup>. Dikkat: −4’ün 1 fazlası −3’tür.</p>
-<p><strong>Sen çöz:</strong> 0,72 × 10<sup>−3</sup> = 7,2 × 10<sup>▢</sup> eşitliğinde ▢ yerine hangi sayı gelir?</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> 0,72 × 10<sup>−3</sup> = 7,2 × 10<sup>▢</sup> eşitliğinde ▢ yerine hangi sayı gelir?</p>
 <details><summary>Çözümü göster</summary><p>0,72 10 ile çarpıldı; üs 1 azalır: −4.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="bilimsel">Bilimsel Gösterim ve Karşılaştırma</h2>
 
 <p><strong>a × 10<sup>n</sup></strong> yazımında <strong>1 ≤ a &lt; 10</strong> ve n bir tam sayıysa bu <strong>bilimsel gösterimdir</strong>. (Burada a’nın pozitif olduğu sayılarla çalışıyoruz.)</p>
@@ -102,9 +115,10 @@
 <p><strong>Karşılaştırma</strong> (iki sayı da bilimsel gösterimdeyse):</p>
 <ol><li>Üssü büyük olan sayı büyüktür.</li><li>Üsler eşitse a sayıları karşılaştırılır.</li></ol>
 <p>7,5 × 10<sup>4</sup> &lt; 2,1 × 10<sup>5</sup> (çünkü 4 &lt; 5). 8 × 10<sup>−7</sup> &lt; 3,2 × 10<sup>−6</sup> (çünkü −7 &lt; −6).</p>
-<p><strong>Dikkat:</strong> Sayılar bilimsel gösterimde değilse yalnız üslere bakma; önce bilimsel gösterime çevir.</p>
-<p><strong>Sen çöz:</strong> 93 000 000 ve 0,0000608 sayılarını bilimsel gösterimle yaz.</p>
+<p class="kutu kutu-dikkat"><strong>Dikkat:</strong> Sayılar bilimsel gösterimde değilse yalnız üslere bakma; önce bilimsel gösterime çevir.</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> 93 000 000 ve 0,0000608 sayılarını bilimsel gösterimle yaz.</p>
 <details><summary>Çözümü göster</summary><p>9,3 × 10<sup>7</sup> ve 6,08 × 10<sup>−5</sup>.</p></details>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

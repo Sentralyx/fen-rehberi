@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/matematik/5-sinif/">‹ 5. Sınıf Matematik</a>
+      <span class="kapak-simge" aria-hidden="true">🔢</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="5. Sınıf Matematik">Doğal Sayılar ve İşlemler</h1></div>
       <p>3 000 085'i okurken «bin» sözcüğünü söyler misin? 6 kişilik servislerle 28 öğrenciyi taşımak için neden 5 servis gerekir? İki paketten hangisinin daha uygun olduğunu nasıl anlarsın?</p>
       <div class="ybas-alt"><span>15 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,6 +51,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="bolukler">Bölükler ve Basamak Değeri</h2>
 
         <p>Büyük bir sayıyı okuyabilmek için rakamlarını sağdan sola üçerli gruplara ayır. Bu gruplara <strong>bölük</strong> denir.
@@ -63,15 +66,17 @@
         </table></div>
         <p>Bir rakamın <strong>basamak değeri</strong>, bulunduğu basamağa bağlıdır. 45 485 sayısındaki soldaki 4 on binler
           basamağındadır ve basamak değeri 40 000'dir. Diğer 4 yüzler basamağındadır ve basamak değeri 400'dür.</p>
-        <p><strong>Örnek:</strong> 27 305 000 000 sayısını çözümleyelim.</p>
+        <p class="kutu kutu-ornek"><strong>Örnek:</strong> 27 305 000 000 sayısını çözümleyelim.</p>
         <ol>
           <li>Sağdan üçerli ayır: 27 | 305 | 000 | 000.</li>
           <li>Milyarlar bölüğü 27, milyonlar bölüğü 305, binler ve birler bölükleri 000'dır.</li>
           <li>Sıfır olmayan rakamların basamak değerleri: 20 000 000 000, 7 000 000 000, 300 000 000 ve 5 000 000.</li>
         </ol>
-        <p><strong>Sen dene:</strong> 600 000 000 000 sayısında 6 rakamının basamak değeri kaçtır?</p>
+        <p class="kutu kutu-dene"><strong>Sen dene:</strong> 600 000 000 000 sayısında 6 rakamının basamak değeri kaçtır?</p>
         <details><summary>Cevabı göster</summary><p>6 yüz milyarlar basamağındadır; basamak değeri 600 000 000 000'dır.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="okuma-yazma">Çok Basamaklı Sayıları Okuma ve Yazma</h2>
 
         <p>Sayıyı <strong>soldan başlayarak</strong> bölük bölük oku. Her bölükteki sayıyı söyle, ardından o bölüğün adını ekle.</p>
@@ -88,7 +93,7 @@
           <tr><td>7 020 000 300</td><td>yedi milyar yirmi milyon üç yüz</td></tr>
         </table></div>
         <p>Okunuştan sayıyı yazarken okunmayan basamakları sıfırla doldur. Soldaki ilk bölük dışında her bölükte üç basamak olmalıdır.</p>
-        <p><strong>Örnek:</strong> «Beş milyon dört bin yirmi üç» sayısını yazalım.</p>
+        <p class="kutu kutu-ornek"><strong>Örnek:</strong> «Beş milyon dört bin yirmi üç» sayısını yazalım.</p>
         <ol>
           <li>Milyonlar bölüğü 5'tir.</li>
           <li>Binler bölüğüne dört için 004, birler bölüğüne yirmi üç için 023 yaz.</li>
@@ -96,9 +101,11 @@
         </ol>
         <p><strong>Karşılaştırma:</strong> Basamak sayısı çok olan doğal sayı daha büyüktür. Basamak sayıları eşitse soldan başlayıp
           ilk farklı rakama bak: 4 305 000 &gt; 4 298 999, çünkü yüz binlerde 3 &gt; 2.</p>
-        <p><strong>Sen dene:</strong> «İki milyon on bin beş» sayısını rakamlarla yaz.</p>
+        <p class="kutu kutu-dene"><strong>Sen dene:</strong> «İki milyon on bin beş» sayısını rakamlarla yaz.</p>
         <details><summary>Cevabı göster</summary><p>Bölükler 2 | 010 | 005 olduğundan sayı 2 010 005'tir.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="problem-adimlari">Problem Çözme Adımları</h2>
 
         <p>Bir problemi çözmeye hemen işlemle başlama. Şu adımları izle:</p>
@@ -109,7 +116,7 @@
           <li><strong>Çöz:</strong> Seçtiğin stratejiyi uygula.</li>
           <li><strong>Kontrol et:</strong> Sonucu tahmininle ve verilenlerle karşılaştır. Olmuyorsa stratejini değiştir.</li>
         </ol>
-        <p><strong>Örnek:</strong> Bir bağış kampanyasında ilk hafta 23 456 TL, ikinci hafta 12 318 TL toplandı. Toplam kaç TL toplandı?</p>
+        <p class="kutu kutu-ornek"><strong>Örnek:</strong> Bir bağış kampanyasında ilk hafta 23 456 TL, ikinci hafta 12 318 TL toplandı. Toplam kaç TL toplandı?</p>
         <ul>
           <li>Verilenler iki haftanın tutarı, istenen toplam tutardır.</li>
           <li>Şema: [23 456] + [12 318] = [toplam]</li>
@@ -117,15 +124,17 @@
           <li>İşlem: 23 456 + 12 318 = 35 774 TL. Sonuç tahmine yakındır.</li>
         </ul>
         <div class="bilgi"><div><strong>Tahmin neden işe yarar?</strong> Sonuç tahmininden çok uzaksa bir işlem ya da basamak hatası yapmış olabilirsin.</div></div>
-        <p><strong>Sen dene:</strong> 48 215 kitabın 13 704'ü ödünç verildi. Kalan kitap sayısını önce tahmin et, sonra bul.</p>
+        <p class="kutu kutu-dene"><strong>Sen dene:</strong> 48 215 kitabın 13 704'ü ödünç verildi. Kalan kitap sayısını önce tahmin et, sonra bul.</p>
         <details><summary>Cevabı göster</summary><p>Tahmin: 48 000 − 14 000 = 34 000. İşlem: 48 215 − 13 704 = 34 511.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="topla-cikar">Toplama ve Çıkarma Problemleri</h2>
 
         <p>Toplarken ve çıkarırken aynı basamakları alt alta yaz ve sağdan başla. Toplamada bir basamağın toplamı 10 ya da daha
           fazlaysa bir sonraki basamağa <strong>elde</strong> aktarılır. Çıkarmada rakam yetmiyorsa soldaki basamaktan
           <strong>onluk bozulur</strong>.</p>
-        <p><strong>Örnek:</strong> Bir kasabanın kütüphanesinde 36 485 kitap vardı. 18 267 kitap daha geldi. Toplam kaç kitap oldu?</p>
+        <p class="kutu kutu-ornek"><strong>Örnek:</strong> Bir kasabanın kütüphanesinde 36 485 kitap vardı. 18 267 kitap daha geldi. Toplam kaç kitap oldu?</p>
         <ol>
           <li>Birler: 5 + 7 = 12; 2 yaz, 1 elde.</li>
           <li>Onlar: 8 + 6 + 1 = 15; 5 yaz, 1 elde.</li>
@@ -135,27 +144,31 @@
         </ol>
         <p><strong>Çıkarma:</strong> 48 215 − 13 704 işleminde yüzler basamağında 2'den 7 çıkmaz. Binlerden 1 binlik bozulur:
           yüzlerde 12 − 7 = 5 olur, binlerde 8 yerine 7 kalır. Sonuç 34 511'dir. 34 511 + 13 704 = 48 215 olduğu için doğrudur.</p>
-        <p><strong>Sen dene:</strong> 45 678 − 12 345 işleminin sonucu kaçtır? Toplama ile kontrol et.</p>
+        <p class="kutu kutu-dene"><strong>Sen dene:</strong> 45 678 − 12 345 işleminin sonucu kaçtır? Toplama ile kontrol et.</p>
         <details><summary>Cevabı göster</summary><p>Sonuç 33 333'tür. Kontrol: 33 333 + 12 345 = 45 678.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="carp-bol">Çarpma ve Bölme Problemleri</h2>
 
         <p>Eşit büyüklükteki grupların toplamını bulurken <strong>çarpma</strong>, bir çokluğu eşit gruplara ayırırken
           <strong>bölme</strong> kullanırsın.</p>
-        <p><strong>Örnek 1:</strong> Her birinde 245 fidan olan 132 sıra dikildi. Kaç fidan vardır?</p>
+        <p class="kutu kutu-ornek"><strong>Örnek 1:</strong> Her birinde 245 fidan olan 132 sıra dikildi. Kaç fidan vardır?</p>
         <ol>
           <li>245 × 2 = 490</li>
           <li>245 × 30 = 7 350 (onlar basamağıyla çarparken sonuç bir basamak kayar)</li>
           <li>245 × 100 = 24 500</li>
           <li>490 + 7 350 + 24 500 = 32 340 fidan.</li>
         </ol>
-        <p><strong>Örnek 2:</strong> 4 536 bilye 21 kutuya eşit paylaştırılırsa her kutuya 4 536 ÷ 21 = 216 bilye düşer.
+        <p class="kutu kutu-ornek"><strong>Örnek 2:</strong> 4 536 bilye 21 kutuya eşit paylaştırılırsa her kutuya 4 536 ÷ 21 = 216 bilye düşer.
           Kontrol: 21 × 216 = 4 536.</p>
         <p>Bölmede <strong>bölünen, bölen, bölüm</strong> ve <strong>kalan</strong> arasında şu ilişki vardır:</p>
         <div class="formul">Bölen × Bölüm + Kalan = Bölünen<small>Kalan her zaman bölenden küçüktür.</small></div>
-        <p><strong>Sen dene:</strong> 648 ÷ 8 işleminin bölümü ve kalanı kaçtır?</p>
+        <p class="kutu kutu-dene"><strong>Sen dene:</strong> 648 ÷ 8 işleminin bölümü ve kalanı kaçtır?</p>
         <details><summary>Cevabı göster</summary><p>8 × 81 = 648 olduğundan bölüm 81, kalan 0'dır.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="kalan-zaman">Kalanı Yorumlama ve Zaman Problemleri</h2>
 
         <p>Kalanlı bir bölmede sonucu, <strong>sorunun ne istediğine göre</strong> yorumla. Aynı kalan bazen yeni bir grup
@@ -165,16 +178,18 @@
           <li>125 defter 8'erli paketlenecek: 125 ÷ 8 = 15, kalan 5. <strong>15 tam paket</strong> olur, 5 defter artar.</li>
         </ul>
         <p>Zaman problemlerinde 1 saatin 60 dakika, 1 yılın 12 ay olduğunu kullan.</p>
-        <p><strong>Örnek:</strong> Bir uçak 09:20'de kalkıp aynı gün 11:05'te iniyor. Yolculuk kaç dakika sürdü?</p>
+        <p class="kutu kutu-ornek"><strong>Örnek:</strong> Bir uçak 09:20'de kalkıp aynı gün 11:05'te iniyor. Yolculuk kaç dakika sürdü?</p>
         <ol>
           <li>09:20'den 10:20'ye 60 dakika geçer.</li>
           <li>10:20'den 11:05'e 45 dakika daha geçer.</li>
           <li>60 + 45 = 105 dakika.</li>
         </ol>
         <p>2 yıl 5 aylık bir süre ise 2 × 12 + 5 = 29 ay eder.</p>
-        <p><strong>Sen dene:</strong> 14:40'ta başlayan bir yolculuk 1 saat 25 dakika sürerse saat kaçta biter?</p>
+        <p class="kutu kutu-dene"><strong>Sen dene:</strong> 14:40'ta başlayan bir yolculuk 1 saat 25 dakika sürerse saat kaçta biter?</p>
         <details><summary>Cevabı göster</summary><p>14:40'tan bir saat sonrası 15:40, 25 dakika sonrası 16:05'tir.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="kontrol-kisa-yol">Çözümü Kontrol Etme, Kısa Yollar ve Birim Fiyat</h2>
 
         <p>Çözümü <strong>ters işlemle</strong> ya da <strong>tahminle</strong> kontrol et. Toplamayı çıkarmayla, bölmeyi çarpmayla
@@ -182,15 +197,16 @@
         <p><strong>Kısa yol:</strong> 25 × 16 işleminde 16 = 4 × 4'tür. 25 × 4 = 100, 100 × 4 = 400.
           Aynı yol 25 × 24 için de işe yarar: 100 × 6 = 600.</p>
         <p><strong>Birim fiyat</strong>, 1 tanenin ya da 1 kilogramın fiyatıdır. Aynı ürünün farklı paketlerini birim fiyatla karşılaştır.</p>
-        <p><strong>Örnek:</strong> Aynı marka mercimeğin 12 kg'lık paketi 960 TL, 15 kg'lık paketi 1 050 TL'dir. Hangisi daha uygundur?</p>
+        <p class="kutu kutu-ornek"><strong>Örnek:</strong> Aynı marka mercimeğin 12 kg'lık paketi 960 TL, 15 kg'lık paketi 1 050 TL'dir. Hangisi daha uygundur?</p>
         <ol>
           <li>960 ÷ 12 = 80 TL (1 kg)</li>
           <li>1 050 ÷ 15 = 70 TL (1 kg)</li>
           <li>70 &lt; 80 olduğu için 15 kg'lık paketin birim fiyatı daha uygundur.</li>
         </ol>
         <p>Alışverişte ihtiyacından fazlasını alıp ziyan etmemeyi de düşün.</p>
-        <p><strong>Sen dene:</strong> Aynı defterin 8'li paketi 80 TL, 10'lu paketi 90 TL ise hangisinde bir defter daha ucuza gelir?</p>
+        <p class="kutu kutu-dene"><strong>Sen dene:</strong> Aynı defterin 8'li paketi 80 TL, 10'lu paketi 90 TL ise hangisinde bir defter daha ucuza gelir?</p>
         <details><summary>Cevabı göster</summary><p>80 ÷ 8 = 10 TL, 90 ÷ 10 = 9 TL. 10'lu pakette bir defter daha ucuza gelir.</p></details>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/matematik/8-sinif/">‹ 8. Sınıf Matematik</a>
+      <span class="kapak-simge" aria-hidden="true">📈</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf Matematik">Doğrusal Denklemler</h1></div>
       <p>Her hafta aynı miktar para biriktirirsen paran nasıl artar? Bu düzenli değişimi tablo, denklem ve düz bir çizgiyle anlatabilirsin.</p>
       <div class="ybas-alt"><span>45 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,16 +51,19 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="coz">Birinci Dereceden Bir Bilinmeyenli Denklemler</h2>
 
 <p>Denklemi bir <strong>dengedeki terazi</strong> gibi düşün: iki tarafa <strong>aynı işlemi</strong> uygularsan eşitlik bozulmaz (sıfırla çarpma ve bölme dışında). Amaç bilinmeyeni yalnız bırakmaktır.</p>
-<p><strong>Örnek 1:</strong> 3x − 7 = 2x + 5 → x − 7 = 5 → x = <strong>12</strong></p>
-<p><strong>Örnek 2 (kesirli):</strong> <span class="bitisik"><span class="kesir" role="img" aria-label="x bölü 3"><span class="ks"><span>x</span><span>3</span></span></span></span> + <span class="bitisik"><span class="kesir" role="img" aria-label="x bölü 4"><span class="ks"><span>x</span><span>4</span></span></span></span> = 14. İki tarafı paydaların EKOK’u olan 12 ile çarp: 4x + 3x = 168 → 7x = 168 → x = <strong>24</strong></p>
-<p><strong>Örnek 3 (ondalıklı):</strong> 0,5(x + 4) = x − 1 → 0,5x + 2 = x − 1 → 3 = 0,5x → x = <strong>6</strong></p>
-<p><strong>Dikkat:</strong> EKOK ile çarparken eşitliğin <strong>her terimini</strong> çarp. <strong>Kontrol:</strong> Bulduğun değeri ilk denklemde yerine yaz; iki taraf eşit çıkmalı.</p>
-<p><strong>Sen çöz:</strong> 2(x + 3) = 5x − 9 ve <span class="bitisik"><span class="kesir" role="img" aria-label="x bölü 6"><span class="ks"><span>x</span><span>6</span></span></span></span> − 1 = <span class="bitisik"><span class="kesir" role="img" aria-label="x bölü 9"><span class="ks"><span>x</span><span>9</span></span></span></span> denklemlerini çöz.</p>
+<p class="kutu kutu-ornek"><strong>Örnek 1:</strong> 3x − 7 = 2x + 5 → x − 7 = 5 → x = <strong>12</strong></p>
+<p class="kutu kutu-ornek"><strong>Örnek 2 (kesirli):</strong> <span class="bitisik"><span class="kesir" role="img" aria-label="x bölü 3"><span class="ks"><span>x</span><span>3</span></span></span></span> + <span class="bitisik"><span class="kesir" role="img" aria-label="x bölü 4"><span class="ks"><span>x</span><span>4</span></span></span></span> = 14. İki tarafı paydaların EKOK’u olan 12 ile çarp: 4x + 3x = 168 → 7x = 168 → x = <strong>24</strong></p>
+<p class="kutu kutu-ornek"><strong>Örnek 3 (ondalıklı):</strong> 0,5(x + 4) = x − 1 → 0,5x + 2 = x − 1 → 3 = 0,5x → x = <strong>6</strong></p>
+<p class="kutu kutu-dikkat"><strong>Dikkat:</strong> EKOK ile çarparken eşitliğin <strong>her terimini</strong> çarp. <strong>Kontrol:</strong> Bulduğun değeri ilk denklemde yerine yaz; iki taraf eşit çıkmalı.</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> 2(x + 3) = 5x − 9 ve <span class="bitisik"><span class="kesir" role="img" aria-label="x bölü 6"><span class="ks"><span>x</span><span>6</span></span></span></span> − 1 = <span class="bitisik"><span class="kesir" role="img" aria-label="x bölü 9"><span class="ks"><span>x</span><span>9</span></span></span></span> denklemlerini çöz.</p>
 <details><summary>Çözümü göster</summary><p>2x + 6 = 5x − 9 → x = 5. İkincisinde 18 ile çarp: 3x − 18 = 2x → x = 18.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="koordinat">Koordinat Sistemi ve Sıralı İkililer</h2>
 
 <p>Yatay <strong>x ekseni</strong> ile dikey <strong>y ekseni</strong> <strong>orijinde</strong> (0, 0) dik kesişir. Bir noktanın yeri <strong>sıralı ikili</strong> (x, y) ile belirtilir: önce yatayda x kadar, sonra dikeyde y kadar gidilir. Sıra önemlidir: (2, 5) ile (5, 2) farklı noktalardır.</p>
@@ -66,9 +71,11 @@
 <div class="tablo-kap"><table><tr><th>Bölge</th><th>İşaretler</th><th>Örnek</th></tr><tr><td>1.</td><td>x &gt; 0, y &gt; 0</td><td>A(3, 2)</td></tr><tr><td>2.</td><td>x &lt; 0, y &gt; 0</td><td>B(−2, 4)</td></tr><tr><td>3.</td><td>x &lt; 0, y &lt; 0</td><td>C(−4, −3)</td></tr><tr><td>4.</td><td>x &gt; 0, y &lt; 0</td><td>D(2, −2)</td></tr></table></div>
 <p>Eksenlerin üzerindeki noktalar hiçbir bölgede değildir: x ekseninde y = 0, y ekseninde x = 0’dır.</p>
 <p><strong>Günlük hayat:</strong> Salondaki koltukları «sütun, sıra» ikilisiyle tarif etmek de aynı düşünceye dayanır.</p>
-<p><strong>Sen çöz:</strong> (−6, 0) noktası nerededir? (0, 0)’dan 4 birim sağa ve 3 birim aşağı gidince hangi noktaya varılır?</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> (−6, 0) noktası nerededir? (0, 0)’dan 4 birim sağa ve 3 birim aşağı gidince hangi noktaya varılır?</p>
 <details><summary>Çözümü göster</summary><p>(−6, 0) x ekseni üzerindedir. Varılan nokta (4, −3); 4. bölge.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="iliski">Doğrusal İlişki: Tablo ve Denklem</h2>
 
 <p>İki değişkenden biri <strong>eşit adımlarla</strong> değişirken öteki de <strong>sabit miktarda</strong> değişiyorsa aralarında <strong>doğrusal ilişki</strong> vardır.</p>
@@ -76,10 +83,12 @@
 <div class="tablo-kap"><table><tr><th>Yol x (km)</th><th>Ücret y (TL)</th><th>Sıralı ikili</th></tr><tr><td>0</td><td>40</td><td>(0, 40)</td></tr><tr><td>1</td><td>65</td><td>(1, 65)</td></tr><tr><td>2</td><td>90</td><td>(2, 90)</td></tr><tr><td>3</td><td>115</td><td>(3, 115)</td></tr></table></div>
 <p>Denklem: <strong>y = 25x + 40</strong>.</p>
 <ul><li><strong>Bağımsız değişken:</strong> gidilen yol (x).</li><li><strong>Bağımlı değişken:</strong> ücret (y); yola bağlı olarak değişir.</li></ul>
-<p><strong>Dikkat:</strong> y = 25x + 40 ilişkisinde ücret yolla <strong>doğru orantılı değildir</strong> (açılış ücreti vardır), ama ilişki doğrusaldır.</p>
-<p><strong>Sen çöz:</strong> Bir depoda 50 L su var ve musluktan her dakika 8 L su ekleniyor. Denklemi yaz; 6. dakikada kaç litre olur? (Depo taşmıyor.)</p>
+<p class="kutu kutu-dikkat"><strong>Dikkat:</strong> y = 25x + 40 ilişkisinde ücret yolla <strong>doğru orantılı değildir</strong> (açılış ücreti vardır), ama ilişki doğrusaldır.</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> Bir depoda 50 L su var ve musluktan her dakika 8 L su ekleniyor. Denklemi yaz; 6. dakikada kaç litre olur? (Depo taşmıyor.)</p>
 <details><summary>Çözümü göster</summary><p>y = 8x + 50; x = 6 için 98 L.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="grafik">Doğrusal Denklemin Grafiği</h2>
 
 <p>Grafik çizmek için denklemi sağlayan <strong>en az iki nokta</strong> bul (üçüncüsü kontrol içindir), işaretle ve doğruyla birleştir. En kullanışlı noktalar eksenleri kestiği noktalardır:</p>
@@ -89,19 +98,23 @@
 <ul><li><strong>y = mx</strong> biçimindeki doğrular <strong>orijinden geçer</strong>.</li><li><strong>y = k</strong> doğrusu x eksenine paraleldir (k ≠ 0). y = 0, x ekseninin kendisidir.</li><li><strong>x = k</strong> doğrusu y eksenine paraleldir (k ≠ 0). x = 0, y ekseninin kendisidir.</li></ul>
 <figure class="msekil"><svg viewBox="0 0 320 320" style="max-width:400px" role="img" aria-label="Koordinat sistemi. a doğrusu: x = 3. b doğrusu (-5, -2) ve (5, -2) noktalarından geçiyor. c doğrusu (-5, -5) ve (5, 5) noktalarından geçiyor"><line x1="34.0" y1="24" x2="34.0" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="60.2" y1="24" x2="60.2" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="86.4" y1="24" x2="86.4" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="112.6" y1="24" x2="112.6" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="138.8" y1="24" x2="138.8" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="165.0" y1="24" x2="165.0" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="191.2" y1="24" x2="191.2" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="217.4" y1="24" x2="217.4" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="243.6" y1="24" x2="243.6" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="269.8" y1="24" x2="269.8" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="296.0" y1="24" x2="296.0" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="292.0" x2="296" y2="292.0" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="265.2" x2="296" y2="265.2" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="238.4" x2="296" y2="238.4" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="211.6" x2="296" y2="211.6" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="184.8" x2="296" y2="184.8" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="158.0" x2="296" y2="158.0" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="131.2" x2="296" y2="131.2" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="104.4" x2="296" y2="104.4" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="77.6" x2="296" y2="77.6" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="50.8" x2="296" y2="50.8" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="24.0" x2="296" y2="24.0" stroke="#d8dee9" stroke-width="1"/><line x1="28" y1="158.0" x2="304" y2="158.0" stroke="#1e1b4b" stroke-width="2.5"/><line x1="165.0" y1="16" x2="165.0" y2="298" stroke="#1e1b4b" stroke-width="2.5"/><polygon points="312,158.0 302,152.0 302,164.0" fill="#1e1b4b"/><polygon points="165.0,7 159.0,17 171.0,17" fill="#1e1b4b"/><text x="310.0" y="147.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">x</text><text x="180.0" y="16.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">y</text><text x="34.0" y="176.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">−5</text><text x="60.2" y="176.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">−4</text><text x="86.4" y="176.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">−3</text><text x="112.6" y="176.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">−2</text><text x="138.8" y="176.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">−1</text><text x="191.2" y="176.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">1</text><text x="217.4" y="176.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">2</text><text x="243.6" y="176.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">3</text><text x="269.8" y="176.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">4</text><text x="296.0" y="176.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">5</text><text x="158.0" y="297.0" text-anchor="end" font-size="15" font-weight="800" fill="#334155">−5</text><text x="158.0" y="270.2" text-anchor="end" font-size="15" font-weight="800" fill="#334155">−4</text><text x="158.0" y="243.4" text-anchor="end" font-size="15" font-weight="800" fill="#334155">−3</text><text x="158.0" y="216.6" text-anchor="end" font-size="15" font-weight="800" fill="#334155">−2</text><text x="158.0" y="189.8" text-anchor="end" font-size="15" font-weight="800" fill="#334155">−1</text><text x="158.0" y="136.2" text-anchor="end" font-size="15" font-weight="800" fill="#334155">1</text><text x="158.0" y="109.4" text-anchor="end" font-size="15" font-weight="800" fill="#334155">2</text><text x="158.0" y="82.6" text-anchor="end" font-size="15" font-weight="800" fill="#334155">3</text><text x="158.0" y="55.8" text-anchor="end" font-size="15" font-weight="800" fill="#334155">4</text><text x="158.0" y="29.0" text-anchor="end" font-size="15" font-weight="800" fill="#334155">5</text><line x1="243.6" y1="292.0" x2="243.6" y2="24.0" stroke="#6d28d9" stroke-width="3.5"/><text x="256.6" y="54.8" text-anchor="middle" font-size="18" font-weight="800" fill="#6d28d9">a</text><line x1="34.0" y1="211.6" x2="296.0" y2="211.6" stroke="#c2410c" stroke-width="3.5"/><text x="282.8" y="209.6" text-anchor="middle" font-size="18" font-weight="800" fill="#c2410c">b</text><line x1="34.0" y1="292.0" x2="296.0" y2="24.0" stroke="#047857" stroke-width="3.5"/><text x="282.8" y="54.8" text-anchor="middle" font-size="18" font-weight="800" fill="#047857">c</text></svg></figure>
 <p>Şekilde a doğrusu x = 3, b doğrusu y = −2, c doğrusu y = x’tir.</p>
-<p><strong>Sen çöz:</strong> y = −2x + 6 doğrusu eksenleri hangi noktalarda keser?</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> y = −2x + 6 doğrusu eksenleri hangi noktalarda keser?</p>
 <details><summary>Çözümü göster</summary><p>y eksenini (0, 6), x eksenini (3, 0) noktasında keser.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="gercek">Grafikle Gerçek Hayat Durumları</h2>
 
 <p>20 cm boyundaki hayalî bir mum her saat 2 cm kısalıyor: <strong>y = 20 − 2x</strong> (x saat, y cm).</p>
 <figure class="msekil"><svg viewBox="0 0 320 320" style="max-width:400px" role="img" aria-label="Koordinat sistemi. m doğrusu (0, 20) ve (10, 0) noktalarından geçiyor"><line x1="34.0" y1="24" x2="34.0" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="55.8" y1="24" x2="55.8" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="77.7" y1="24" x2="77.7" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="99.5" y1="24" x2="99.5" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="121.3" y1="24" x2="121.3" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="143.2" y1="24" x2="143.2" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="165.0" y1="24" x2="165.0" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="186.8" y1="24" x2="186.8" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="208.7" y1="24" x2="208.7" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="230.5" y1="24" x2="230.5" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="252.3" y1="24" x2="252.3" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="274.2" y1="24" x2="274.2" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="296.0" y1="24" x2="296.0" y2="292" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="292.0" x2="296" y2="292.0" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="265.2" x2="296" y2="265.2" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="238.4" x2="296" y2="238.4" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="211.6" x2="296" y2="211.6" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="184.8" x2="296" y2="184.8" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="158.0" x2="296" y2="158.0" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="131.2" x2="296" y2="131.2" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="104.4" x2="296" y2="104.4" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="77.6" x2="296" y2="77.6" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="50.8" x2="296" y2="50.8" stroke="#d8dee9" stroke-width="1"/><line x1="34" y1="24.0" x2="296" y2="24.0" stroke="#d8dee9" stroke-width="1"/><line x1="28" y1="292.0" x2="304" y2="292.0" stroke="#1e1b4b" stroke-width="2.5"/><line x1="34.0" y1="16" x2="34.0" y2="298" stroke="#1e1b4b" stroke-width="2.5"/><polygon points="312,292.0 302,286.0 302,298.0" fill="#1e1b4b"/><polygon points="34.0,7 28.0,17 40.0,17" fill="#1e1b4b"/><text x="310.0" y="281.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">x</text><text x="49.0" y="16.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">y</text><text x="55.8" y="310.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">1</text><text x="77.7" y="310.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">2</text><text x="99.5" y="310.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">3</text><text x="121.3" y="310.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">4</text><text x="143.2" y="310.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">5</text><text x="165.0" y="310.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">6</text><text x="186.8" y="310.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">7</text><text x="208.7" y="310.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">8</text><text x="230.5" y="310.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">9</text><text x="252.3" y="310.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">10</text><text x="274.2" y="310.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">11</text><text x="296.0" y="310.0" text-anchor="middle" font-size="15" font-weight="800" fill="#334155">12</text><text x="27.0" y="270.2" text-anchor="end" font-size="15" font-weight="800" fill="#334155">2</text><text x="27.0" y="243.4" text-anchor="end" font-size="15" font-weight="800" fill="#334155">4</text><text x="27.0" y="216.6" text-anchor="end" font-size="15" font-weight="800" fill="#334155">6</text><text x="27.0" y="189.8" text-anchor="end" font-size="15" font-weight="800" fill="#334155">8</text><text x="27.0" y="163.0" text-anchor="end" font-size="15" font-weight="800" fill="#334155">10</text><text x="27.0" y="136.2" text-anchor="end" font-size="15" font-weight="800" fill="#334155">12</text><text x="27.0" y="109.4" text-anchor="end" font-size="15" font-weight="800" fill="#334155">14</text><text x="27.0" y="82.6" text-anchor="end" font-size="15" font-weight="800" fill="#334155">16</text><text x="27.0" y="55.8" text-anchor="end" font-size="15" font-weight="800" fill="#334155">18</text><text x="27.0" y="29.0" text-anchor="end" font-size="15" font-weight="800" fill="#334155">20</text><text x="27.0" y="310.0" text-anchor="end" font-size="15" font-weight="800" fill="#334155">0</text><line x1="34.0" y1="24.0" x2="252.3" y2="292.0" stroke="#6d28d9" stroke-width="3.5"/><text x="243.5" y="269.2" text-anchor="middle" font-size="18" font-weight="800" fill="#6d28d9">m</text></svg></figure>
 <ul><li>(0, 20): başlangıçta boy 20 cm.</li><li>(10, 0): 10 saat sonra mum biter.</li><li>(4, 12): 4. saatin sonunda 12 cm kalır.</li></ul>
-<p><strong>Dikkat:</strong> Matematiksel doğru iki yana uzar; ama bu durum yalnız 0 ≤ x ≤ 10 aralığında anlamlıdır. Eksi saat ya da eksi boy olmaz.</p>
+<p class="kutu kutu-dikkat"><strong>Dikkat:</strong> Matematiksel doğru iki yana uzar; ama bu durum yalnız 0 ≤ x ≤ 10 aralığında anlamlıdır. Eksi saat ya da eksi boy olmaz.</p>
 <p><strong>Grafik okurken:</strong> Eksenlerin adını, birimini ve aralık büyüklüğünü kontrol et.</p>
-<p><strong>Sen çöz:</strong> Bu mumun boyu 6 cm’ye kaç saat sonra iner?</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> Bu mumun boyu 6 cm’ye kaç saat sonra iner?</p>
 <details><summary>Çözümü göster</summary><p>6 = 20 − 2x → x = 7 saat.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="egim">Doğrunun Eğimi</h2>
 
 <p><strong>Eğim</strong>, dikey uzunluğun yatay uzunluğa oranıdır. Rampa, merdiven, çatı gibi günlük durumlarda eğimin yalnız <strong>büyüklüğüne</strong> bakılır.</p>
@@ -113,8 +126,9 @@
 <p><strong>y = mx + n</strong> denkleminde eğim <strong>m</strong>’dir; n ise doğrunun y eksenini kestiği yerin y değeridir. |m| büyüdükçe doğru dikleşir.</p>
 <p>Denklem bu biçimde değilse önce y’yi yalnız bırak: 2y = 6x + 8 → y = 3x + 4; eğim 3.</p>
 <p><strong>Anlam:</strong> y = 25x + 40 ücret denkleminde eğim 25’tir: yol 1 km artınca ücret 25 TL artar.</p>
-<p><strong>Sen çöz:</strong> (2, 7) ve (5, 1) noktalarından geçen doğrunun eğimini bul. Doğru yükselir mi, alçalır mı?</p>
+<p class="kutu kutu-dene"><strong>Sen çöz:</strong> (2, 7) ve (5, 1) noktalarından geçen doğrunun eğimini bul. Doğru yükselir mi, alçalır mı?</p>
 <details><summary>Çözümü göster</summary><p>Eğim = (1 − 7) ÷ (5 − 2) = −2; alçalır.</p></details>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

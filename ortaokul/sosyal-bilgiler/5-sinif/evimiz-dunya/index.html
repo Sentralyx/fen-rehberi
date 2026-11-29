@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#b45309;--da:#fcf1e3">
+<body class="y-konu y-canli canli-sosyal" style="--d:#b45309;--da:#fcf1e3">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/sosyal-bilgiler/5-sinif/">‹ 5. Sınıf Sosyal Bilgiler</a>
+      <span class="kapak-simge" aria-hidden="true">🗺️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><h1 data-yer="5. Sınıf Sosyal Bilgiler">Evimiz Dünya</h1></div>
       <p>Yaşadığın il nerede? Çevren zamanla nasıl değişiyor? Bir doğa olayı ne zaman afete dönüşür? Komşularımız hangi devletler?</p>
       <div class="ybas-alt"><span>18 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,29 +51,34 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="konum">İlim Nerede? Göreceli Konum</h2>
 
 <p>Bir yerin, <strong>çevresindeki yerlere göre</strong> bulunduğu yeri anlatmaya <strong>göreceli konum</strong> denir. Bunu yaparken yönlerden ve bilinen yerlerden yararlanırız.</p>
 <div class="kavramlar"><div class="kavram"><b>Yönler</b><span>Kuzey, güney, doğu, batı ve ara yönler</span></div><div class="kavram"><b>Komşu iller</b><span>İlinle sınırı olan iller ve bulundukları yönler</span></div><div class="kavram"><b>Yer şekilleri ve sular</b><span>Dağ, ova, vadi, deniz, göl, akarsu</span></div><div class="kavram"><b>Bilinen yerler</b><span>Tarihî yapılar ve doğal güzellikler</span></div></div>
 <p>Aşağıdaki şemadaki Çınarlı ili <strong>hayalîdir</strong>. Şema ölçekli bir harita değildir; yalnızca yönleri gösterir.</p>
 <figure class="msekil"><svg viewBox="0 0 330 312" style="max-width:429px" role="img" aria-label="Yön şeması. Ortada Çınarlı ili. Kuzeyinde: deniz. Doğusunda: Akpınar ili. Güneyinde: sıradağlar. Batısında: Gökdere ili."><line x1="165" y1="76" x2="165" y2="236" stroke="#94a3b8" stroke-width="3"/><line x1="110" y1="156" x2="220" y2="156" stroke="#94a3b8" stroke-width="3"/><rect x="95" y="8" width="140" height="68" rx="10" fill="#ede9fe" stroke="#1e1b4b" stroke-width="2"/><text x="165.0" y="37.8" text-anchor="middle" font-size="15" font-weight="600" fill="#1e1b4b">Kuzeyinde</text><text x="165.0" y="56.8" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">deniz</text><rect x="2" y="122" width="108" height="68" rx="10" fill="#ede9fe" stroke="#1e1b4b" stroke-width="2"/><text x="56.0" y="151.8" text-anchor="middle" font-size="15" font-weight="600" fill="#1e1b4b">Batısında</text><text x="56.0" y="170.8" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">Gökdere ili</text><rect x="220" y="122" width="108" height="68" rx="10" fill="#ede9fe" stroke="#1e1b4b" stroke-width="2"/><text x="274.0" y="151.8" text-anchor="middle" font-size="15" font-weight="600" fill="#1e1b4b">Doğusunda</text><text x="274.0" y="170.8" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">Akpınar ili</text><rect x="95" y="236" width="140" height="68" rx="10" fill="#ede9fe" stroke="#1e1b4b" stroke-width="2"/><text x="165.0" y="265.8" text-anchor="middle" font-size="15" font-weight="600" fill="#1e1b4b">Güneyinde</text><text x="165.0" y="284.8" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">sıradağlar</text><rect x="116" y="126" width="98" height="60" rx="10" fill="#fde68a" stroke="#1e1b4b" stroke-width="2"/><text x="165.0" y="151.8" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">Çınarlı</text><text x="165.0" y="170.8" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">ili</text><polygon points="290,18 280,46 290,39 300,46" fill="#1e1b4b"/><text x="290.0" y="66.0" text-anchor="middle" font-size="16" font-weight="800" fill="#1e1b4b">K</text></svg></figure>
-<p><strong>Örnek:</strong> Şemaya bakarak Çınarlı ilinin göreceli konumunu özetleyelim: «Çınarlı’nın kuzeyinde deniz, güneyinde sıradağlar vardır. Doğusunda Akpınar, batısında Gökdere illeri bulunur.»</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Şemaya bakarak Çınarlı ilinin göreceli konumunu özetleyelim: «Çınarlı’nın kuzeyinde deniz, güneyinde sıradağlar vardır. Doğusunda Akpınar, batısında Gökdere illeri bulunur.»</p>
 <p>Göreceli konum <strong>neye göre baktığına</strong> bağlıdır. Akpınar ili Çınarlı’nın doğusundadır; Akpınar’dan bakınca ise Çınarlı batıdadır.</p>
 <p>Kendi ilini anlatırken bilgilerini bir <strong>tabloda</strong>, Türkiye’nin boş <strong>mülki idare (il sınırları) haritasında</strong> ya da <strong>resimli bilgi kartlarında</strong> gösterebilirsin. İlindeki doğal ve tarihî yerleri tanırken onları korumayı da unutma.</p>
-<p><strong>Sen dene:</strong> Yaşadığın ilin komşu illerini haritadan bul. Üç cümleyle ilinin göreceli konumunu yaz.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Yaşadığın ilin komşu illerini haritadan bul. Üç cümleyle ilinin göreceli konumunu yaz.</p>
 <details><summary>Nasıl kontrol edersin?</summary><p>Cevap ilden ile değişir. Cümlelerinde en az bir yön, bir komşu il ve bir yer şekli ya da su kaynağı olmalı. Yönleri haritadan yeniden kontrol et.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="cevre">Doğal Çevre, Beşerî Çevre ve Değişim</h2>
 
 <p>Kendiliğinden oluşan dağ, ova, akarsu, göl ve doğal bitki örtüsü gibi ögeler <strong>doğal çevreyi</strong> oluşturur. İnsanların yaptığı ya da düzenlediği ev, yol, köprü, baraj, tarla ve fabrika gibi ögeler ise <strong>beşerî çevrenin</strong> parçalarıdır.</p>
 <p>İlinin doğal ve beşerî çevresi zamanla değişebilir. Bu değişimi anlamak için farklı kaynaklardan yararlanırsın.</p>
 <div class="tablo-kap"><table><tr><th>Kaynak</th><th>Ne gösterebilir?</th></tr><tr><td>Eski ve yeni fotoğraflar, çizimler</td><td>Bir yerin görünüşündeki farklar</td></tr><tr><td>Hava fotoğrafları</td><td>Yerleşimlerin, tarlaların ve yeşil alanların dağılışı</td></tr><tr><td>Şehir haritaları ve planları</td><td>Yollar, mahalleler, parklar</td></tr><tr><td>Gazete haberleri</td><td>Bir olayın ya da yeni bir yatırımın tarihi</td></tr><tr><td>Sözlü tarih</td><td>O yeri eskiden bilen kişilerin gördükleri ve yaşadıkları</td></tr></table></div>
 <p>Kaynakları incelerken iki soru sor: <strong>Ne değişmiş? Ne aynı kalmış?</strong></p>
-<p><strong>Örnek:</strong> Bir mahallenin eski ve yeni fotoğraflarını karşılaştıralım.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Bir mahallenin eski ve yeni fotoğraflarını karşılaştıralım.</p>
 <ol><li>Eski fotoğrafta bağlar ve tek katlı evler; yeni fotoğrafta apartmanlar ve geniş bir cadde var: yerleşim, arazi kullanımı ve ulaşım değişmiş.</li><li>Arkadaki tepe ve mahallenin tarihî çeşmesi iki fotoğrafta da var: bunlar yerinde kalmış.</li><li>Fotoğraflar değişimin <strong>nedenini</strong> tek başına göstermez. Bunun için büyüklere soru sorabilir, eski haberleri inceleyebilirsin.</li></ol>
-<p><strong>Sen dene:</strong> Bir aile büyüğüne, çocukluğunda yaşadığı çevreyi sor. Değişen bir ögeyi ve aynı kalan bir ögeyi yaz. Bunların doğal mı beşerî mi olduğunu belirt.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Bir aile büyüğüne, çocukluğunda yaşadığı çevreyi sor. Değişen bir ögeyi ve aynı kalan bir ögeyi yaz. Bunların doğal mı beşerî mi olduğunu belirt.</p>
 <details><summary>Örnek cevap</summary><p>Değişen: Boş arazinin yerine okul yapılmış (beşerî çevre). Aynı kalan: Yakındaki tepe (doğal çevre).</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="degisim">Değişimin Nedenleri ve Sonuçları</h2>
 
 <p>Nüfusun artması, yeni yolların ve yerleşimlerin yapılması, tarım, sanayi ya da doğa olayları çevreyi değiştirebilir. Bir değişimin <strong>birden çok nedeni</strong> ve birden çok sonucu olabilir.</p>
@@ -81,9 +88,11 @@
 <figure class="msekil"><svg viewBox="0 0 354 326" style="max-width:460px" role="img" aria-label="Balık kılçığı şeması. Sonuç: Dere suyu kirlendi. Nedenler: çöplerin dereye atılması, evsel atık sular, arıtılmamış fabrika atıkları, tarım ilaçlarının suya karışması."><line x1="4" y1="172" x2="242" y2="172" stroke="#1e1b4b" stroke-width="5"/><polygon points="242,172 226,162 226,182" fill="#1e1b4b"/><line x1="58.0" y1="110" x2="80.0" y2="172" stroke="#1e1b4b" stroke-width="3"/><rect x="4" y="26" width="108" height="84" rx="10" fill="#e0f2fe" stroke="#1e1b4b" stroke-width="2"/><text x="58.0" y="54.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">çöplerin</text><text x="58.0" y="73.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">dereye</text><text x="58.0" y="92.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">atılması</text><line x1="58.0" y1="234" x2="80.0" y2="172" stroke="#1e1b4b" stroke-width="3"/><rect x="4" y="234" width="108" height="84" rx="10" fill="#e0f2fe" stroke="#1e1b4b" stroke-width="2"/><text x="58.0" y="271.8" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">evsel atık</text><text x="58.0" y="290.8" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">sular</text><line x1="170.0" y1="110" x2="192.0" y2="172" stroke="#1e1b4b" stroke-width="3"/><rect x="116" y="26" width="108" height="84" rx="10" fill="#e0f2fe" stroke="#1e1b4b" stroke-width="2"/><text x="170.0" y="54.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">arıtılmamış</text><text x="170.0" y="73.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">fabrika</text><text x="170.0" y="92.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">atıkları</text><line x1="170.0" y1="234" x2="192.0" y2="172" stroke="#1e1b4b" stroke-width="3"/><rect x="116" y="234" width="108" height="84" rx="10" fill="#e0f2fe" stroke="#1e1b4b" stroke-width="2"/><text x="170.0" y="252.8" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">tarım</text><text x="170.0" y="271.8" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">ilaçlarının</text><text x="170.0" y="290.8" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">suya</text><text x="170.0" y="309.8" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">karışması</text><rect x="246" y="124" width="104" height="96" rx="10" fill="#fee2e2" stroke="#1e1b4b" stroke-width="2"/><text x="298.0" y="167.8" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">Dere suyu</text><text x="298.0" y="186.8" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">kirlendi</text><text x="116.0" y="17.0" text-anchor="middle" font-size="15" font-weight="700" fill="#475569">Nedenler</text><text x="298.0" y="114.0" text-anchor="middle" font-size="15" font-weight="700" fill="#475569">Sonuç</text></svg></figure>
 <p>Şemadaki her nedeni gerçek bir yer için söylemeden önce <strong>kanıtla kontrol etmen</strong> gerekir.</p>
 <p>Ormanlarımızı, ağaçlarımızı ve yeşil alanlarımızı vatanımızın değerli bir parçası olarak koruma anlayışı <strong>«yeşil vatan»</strong> sözüyle anlatılır. Fidanları korumak, ormanda ateş yakmamak ve çöp bırakmamak bu anlayışa uygun davranışlardır.</p>
-<p><strong>Sen dene:</strong> «Okulun yakınındaki park çok kirli.» sonucu için en az üç olası neden yaz. Birini nasıl kontrol edeceğini söyle.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> «Okulun yakınındaki park çok kirli.» sonucu için en az üç olası neden yaz. Birini nasıl kontrol edeceğini söyle.</p>
 <details><summary>Örnek cevap</summary><p>Olası nedenler: yeterli çöp kutusu olmaması, çöp kutularının seyrek boşaltılması, bazı kişilerin çöpünü yere atması. İlk nedeni, parktaki çöp kutularını bir yetişkinle sayıp yerlerini bir krokide göstererek kontrol edebilirim.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="afet">Doğa Olayı Ne Zaman Afete Dönüşür?</h2>
 
 <p>Deprem, şiddetli yağış ya da yamaçtaki toprağın kayması gibi olaylar doğada yaşanabilir. Bir olay <strong>can ve mal kaybına yol açıyor, günlük yaşamı büyük ölçüde aksatıyor ve baş edilmesi güçleşiyorsa</strong> <strong>afet</strong> hâline gelir. Afetlerin bir bölümü insan kaynaklıdır; doğa olaylarının zararı da insan davranışlarıyla artabilir ya da azalabilir.</p>
@@ -91,20 +100,24 @@
 <p><strong>«Deprem değil ihmal öldürür.»</strong> sözü, alınmayan önlemlerin kayıpları artırabileceğini anlatır. Depremi durduramayız; ama hazırlanarak zararını azaltabiliriz.</p>
 <p><strong>AFAD</strong> (Afet ve Acil Durum Yönetimi Başkanlığı) afetlere hazırlık ve afet yönetimiyle ilgili çalışır. İllerde hazırlanan <strong>İl Afet Risk Azaltma Planı</strong>, o ildeki afet risklerini ve bunları azaltacak çalışmaları gösterir. İlinin planını bir yetişkinle AFAD kaynaklarından inceleyebilirsin.</p>
 <div class="bilgi"><div><strong>Güvenliğin için:</strong> Deprem sırasında güvenli bir yerde <strong>Çök – Kapan – Tutun</strong> davranışını uygula; asansöre, merdivene ve balkona yönelme. Selde su basan yerden uzak dur, yüksek ve güvenli bir yere geç; akan suya girme. Acil yardım için <strong>112</strong> aranır. Ayrıntıları ailen ve öğretmeninle AFAD’ın yayınlarından öğren.</div></div>
-<p><strong>Örnek:</strong> Aynı güçte yağış iki ayrı yerde görülsün. Birinde dere yatağı boş, diğerinde yataktan geçen yer dükkânlarla dolu olsun. İkincisinde suyun yolu daraldığı ve suyun önünde insanlar ve eşyalar bulunduğu için zarar riski daha yüksektir.</p>
-<p><strong>Sen dene:</strong> Evinde deprem riskini azaltmak için ailenle birlikte yapabileceğin bir şey yaz.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Aynı güçte yağış iki ayrı yerde görülsün. Birinde dere yatağı boş, diğerinde yataktan geçen yer dükkânlarla dolu olsun. İkincisinde suyun yolu daraldığı ve suyun önünde insanlar ve eşyalar bulunduğu için zarar riski daha yüksektir.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Evinde deprem riskini azaltmak için ailenle birlikte yapabileceğin bir şey yaz.</p>
 <details><summary>Örnek cevap</summary><p>Devrilebilecek dolap ve rafların bir yetişkin tarafından duvara sabitlenmesini istemek; aile afet planı yapıp buluşma yeri belirlemek.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="farkindalik">Afet Farkındalığı Çalışması Yapalım</h2>
 
 <p>Çevrendekilerin afet risklerini tanımasına ve önlem almasına yardım edecek bir <strong>farkındalık çalışması</strong> planlayabilirsin.</p>
 <ol><li><strong>Araştır:</strong> İlinde hangi afet riskleri var? AFAD ve diğer resmî kaynaklara bak.</li><li><strong>Hedef belirle:</strong> Bir riski ve seslenmek istediğin grubu seç. İzleyicilerin ne öğrenmesini istiyorsun?</li><li><strong>Planla:</strong> Afiş, sunum ya da kısa bir canlandırma seç; görevleri paylaştır.</li><li><strong>Uygula:</strong> Öğretmeninin gözetiminde, kısa ve anlaşılır bir mesajla çalışmanı paylaş.</li><li><strong>Geri bildirim al:</strong> «Ne anladınız? Hangi bölüm açık değildi?» diye sor.</li><li><strong>Geliştir:</strong> Geri bildirime göre düzelt.</li></ol>
 <p>Afetlerle ilgili <strong>yanlış bilgi</strong> korkuya ve hatalı davranışlara yol açabilir. Bir bilgiyi kullanmadan ya da paylaşmadan önce şunları kontrol et:</p>
 <ul><li>Bilgiyi kim yayımlamış? Resmî ya da uzman bir kaynak mı?</li><li>Ne zaman yayımlanmış? Güncel mi?</li><li>Başka güvenilir bir kaynak da aynı bilgiyi veriyor mu?</li></ul>
-<p><strong>Örnek:</strong> Bir grup «Çantan hazır mı?» adlı afişinde afet ve acil durum çantasını konu alıyor. Çantaya ne konacağını AFAD yayınından kontrol ediyor ve kaynağı afişin altına yazıyor. Bir arkadaşları yazıların uzaktan okunmadığını söyleyince yazıları büyütüp bilgileri azaltıyor.</p>
-<p><strong>Sen dene:</strong> Seçtiğin bir afet riski için afişine yazacağın kısa bir mesaj üret. Mesaj bir davranış önersin.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Bir grup «Çantan hazır mı?» adlı afişinde afet ve acil durum çantasını konu alıyor. Çantaya ne konacağını AFAD yayınından kontrol ediyor ve kaynağı afişin altına yazıyor. Bir arkadaşları yazıların uzaktan okunmadığını söyleyince yazıları büyütüp bilgileri azaltıyor.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Seçtiğin bir afet riski için afişine yazacağın kısa bir mesaj üret. Mesaj bir davranış önersin.</p>
 <details><summary>Örnek mesaj</summary><p>«Dere yatağı suyun yoludur: oraya çöp ve eşya bırakma!»</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="komsular">Kara Sınırı Komşularımız</h2>
 
 <p>Türkiye’nin <strong>8 devletle kara sınırı</strong> vardır. Azerbaycan ile kara sınırımız, Azerbaycan’a bağlı <strong>Nahçıvan</strong> Özerk Cumhuriyeti üzerindendir. <strong>Yunanistan, Bulgaristan, Gürcistan ve Suriye</strong> aynı zamanda <strong>deniz komşumuzdur</strong>.</p>
@@ -114,8 +127,9 @@
 <p>Devletlerin bağımsızlığını temsil eden <strong>bağımsızlık sembolleri</strong> vardır. Ülkemizin bağımsızlık sembolleri <strong>Türk bayrağı</strong> ve <strong>İstiklâl Marşı</strong>’dır. Her komşu devletin de kendine ait bayrağı ve millî marşı vardır.</p>
 <p>Ülkelerle ilgili bazı bilgiler zamanla değişebilir. Bu yüzden bilgi toplarken şu yolu izle:</p>
 <ol><li><strong>Kaynak seç:</strong> Güncel atlas, ders kitabı, resmî kurum sayfaları.</li><li><strong>Bul:</strong> Başkenti, bağımsızlık sembollerini ve Türkiye’ye göre yönünü ara.</li><li><strong>Doğrula:</strong> İkinci bir güvenilir kaynakla karşılaştır.</li><li><strong>Kaydet:</strong> Bilgiyi, kaynağını ve baktığın tarihi yaz.</li></ol>
-<p><strong>Sen dene:</strong> Bir komşu devlet seç. Güncel ve güvenilir kaynaklardan bayrağını ve millî marşını araştır; başkenti ve yönüyle birlikte bir bilgi kartı hazırla. Kartların hepsini birleştirerek sınıfta bir «Komşularımız» posteri oluşturabilirsiniz.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Bir komşu devlet seç. Güncel ve güvenilir kaynaklardan bayrağını ve millî marşını araştır; başkenti ve yönüyle birlikte bir bilgi kartı hazırla. Kartların hepsini birleştirerek sınıfta bir «Komşularımız» posteri oluşturabilirsiniz.</p>
 <details><summary>Kartını nasıl kontrol edersin?</summary><p>Kartında devletin adı, başkenti, Türkiye’ye göre yönü, bayrağı, millî marşıyla ilgili bilgi, en az iki kaynak ve bakma tarihin olmalı.</p></details>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

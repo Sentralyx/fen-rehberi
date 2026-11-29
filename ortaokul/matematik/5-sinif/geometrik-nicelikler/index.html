@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/matematik/5-sinif/">‹ 5. Sınıf Matematik</a>
+      <span class="kapak-simge" aria-hidden="true">📏</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="5. Sınıf Matematik">Geometrik Nicelikler: Çevre ve Alan</h1></div>
       <p>Çevresi aynı olan iki dikdörtgenin alanı farklı olabilir mi? 12 karoyla kaç farklı dikdörtgen kurulur? Halı alırken mi, süpürgelik alırken mi çevreyi ölçersin?</p>
       <div class="ybas-alt"><span>15 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,6 +51,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="cevre-uzunlugu">Çevre Uzunluğu: Dikdörtgen ve Kare</h2>
 
 <p>Bir dikdörtgenin çevresi, dört kenarının uzunlukları toplamıdır. Uzun kenar iki tane, kısa kenar iki tane olduğundan <strong>Çevre = 2 × (kısa kenar + uzun kenar)</strong> diyebilirsin. Çevre bir uzunluktur; cm ya da m ile yazılır.</p>
@@ -59,9 +62,11 @@
 <p>Kare, dört kenarı eşit olan özel bir dikdörtgendir. 5 cm kenarlı karenin çevresi 4 × 5 = 20 cm'dir.</p>
 <figure class="msekil"><svg viewBox="-33.2 -183.0 300.0 231.8" style="max-width:375px" role="img" aria-label="Dikdörtgen çizimi"><polygon points="0.00,0.00 170.00,0.00 170.00,-170.00 0.00,-170.00" fill="#ede9fe" stroke="#1e1b4b" stroke-width="3" stroke-linejoin="round"/><line x1="14.00" y1="-0.00" x2="14.00" y2="-14.00" stroke="#6d28d9" stroke-width="2.5" stroke-linecap="round"/><line x1="14.00" y1="-14.00" x2="0.00" y2="-14.00" stroke="#6d28d9" stroke-width="2.5" stroke-linecap="round"/><line x1="170.00" y1="-14.00" x2="156.00" y2="-14.00" stroke="#6d28d9" stroke-width="2.5" stroke-linecap="round"/><line x1="156.00" y1="-14.00" x2="156.00" y2="-0.00" stroke="#6d28d9" stroke-width="2.5" stroke-linecap="round"/><line x1="156.00" y1="-170.00" x2="156.00" y2="-156.00" stroke="#6d28d9" stroke-width="2.5" stroke-linecap="round"/><line x1="156.00" y1="-156.00" x2="170.00" y2="-156.00" stroke="#6d28d9" stroke-width="2.5" stroke-linecap="round"/><line x1="-0.00" y1="-156.00" x2="14.00" y2="-156.00" stroke="#6d28d9" stroke-width="2.5" stroke-linecap="round"/><line x1="14.00" y1="-156.00" x2="14.00" y2="-170.00" stroke="#6d28d9" stroke-width="2.5" stroke-linecap="round"/><text x="85.00" y="29.35" text-anchor="middle" font-size="21" font-weight="800" fill="#1e1b4b" stroke="#ffffff" stroke-width="4" paint-order="stroke">5 cm</text><text x="208.00" y="-77.65" text-anchor="middle" font-size="21" font-weight="800" fill="#1e1b4b" stroke="#ffffff" stroke-width="4" paint-order="stroke">5 cm</text></svg></figure>
 <p>Şekilde dört kenarı 5 cm olan kare görüyorsun; kare de bir dikdörtgendir.</p>
-<p><strong>Sen dene:</strong> 7 cm kenarlı karenin çevresi kaçtır?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> 7 cm kenarlı karenin çevresi kaçtır?</p>
 <details><summary>Cevabı göster</summary><p>4 × 7 = 28 cm.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="olas-kenarlar">Çevresi Verilen Dikdörtgenin Olası Kenarları</h2>
 
 <p>Çevresi verilen bir dikdörtgende önce yarı çevreyi bul. <strong>Uzun kenar + kısa kenar = çevre ÷ 2</strong> olur. Sonra bu toplamı veren doğal sayı çiftlerini yaz. (8, 1) ile (1, 8) aynı dikdörtgenin döndürülmüş hâlidir; ikisini ayrı sayma.</p>
@@ -70,9 +75,11 @@
 <p>Şekilde kenarları 8 cm ve 1 cm olan, çok ince bir dikdörtgen görüyorsun.</p>
 <p><strong>Adım adım:</strong> Çevre 18 cm ise yarısı 18 ÷ 2 = 9 cm'dir. Toplamı 9 olan çiftler: 1 ve 8, 2 ve 7, 3 ve 6, 4 ve 5. Yani dört farklı dikdörtgen vardır.</p>
 <div class="tablo-kap"><table><tr><th>Kısa kenar</th><th>Uzun kenar</th><th>Kenarlar toplamı</th></tr><tr><td>1 cm</td><td>8 cm</td><td>9 cm</td></tr><tr><td>2 cm</td><td>7 cm</td><td>9 cm</td></tr><tr><td>3 cm</td><td>6 cm</td><td>9 cm</td></tr><tr><td>4 cm</td><td>5 cm</td><td>9 cm</td></tr></table></div>
-<p><strong>Sen dene:</strong> Çevresi 14 cm olan doğal kenarlı kaç farklı dikdörtgen vardır?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Çevresi 14 cm olan doğal kenarlı kaç farklı dikdörtgen vardır?</p>
 <details><summary>Cevabı göster</summary><p>Yarı çevre 7 cm'dir: 1 ve 6, 2 ve 5, 3 ve 4. Üç farklı dikdörtgen vardır.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="birim-karelerle-alan">Birim Karelerle Alan Ölçme</h2>
 
 <p>Alan, bir şeklin kapladığı yüzeyin ölçüsüdür. Birim kare, kenarı 1 birim olan karedir. Alanı saymak için şekli birim karelere bölüp kaç tane olduğunu sayarsın.</p>
@@ -84,9 +91,11 @@
 <p>Bir dikdörtgeni kesip bütün parçalarını boşluk bırakmadan ve üst üste getirmeden yeni bir dikdörtgen oluşturacak biçimde birleştirirsen alan değişmez. Çevre ise dizilişe bağlı olarak değişebilir.</p>
 <figure class="msekil"><svg viewBox="-71.0 -62.0 240.0 75.0" style="max-width:300px" role="img" aria-label="Birim karelerden oluşan dikdörtgen"><polygon points="0.00,-0.00 24.48,-0.00 24.48,-24.48 0.00,-24.48" fill="#c4b5fd" stroke="#4c1d95" stroke-width="1.6" stroke-linejoin="round"/><polygon points="0.00,-24.48 24.48,-24.48 24.48,-48.96 0.00,-48.96" fill="#c4b5fd" stroke="#4c1d95" stroke-width="1.6" stroke-linejoin="round"/><polygon points="24.48,-0.00 48.96,-0.00 48.96,-24.48 24.48,-24.48" fill="#c4b5fd" stroke="#4c1d95" stroke-width="1.6" stroke-linejoin="round"/><polygon points="24.48,-24.48 48.96,-24.48 48.96,-48.96 24.48,-48.96" fill="#c4b5fd" stroke="#4c1d95" stroke-width="1.6" stroke-linejoin="round"/><polygon points="48.96,-0.00 73.44,-0.00 73.44,-24.48 48.96,-24.48" fill="#c4b5fd" stroke="#4c1d95" stroke-width="1.6" stroke-linejoin="round"/><polygon points="48.96,-24.48 73.44,-24.48 73.44,-48.96 48.96,-48.96" fill="#c4b5fd" stroke="#4c1d95" stroke-width="1.6" stroke-linejoin="round"/><polygon points="73.44,-0.00 97.92,-0.00 97.92,-24.48 73.44,-24.48" fill="#c4b5fd" stroke="#4c1d95" stroke-width="1.6" stroke-linejoin="round"/><polygon points="73.44,-24.48 97.92,-24.48 97.92,-48.96 73.44,-48.96" fill="#c4b5fd" stroke="#4c1d95" stroke-width="1.6" stroke-linejoin="round"/><polygon points="0.00,-0.00 97.92,-0.00 97.92,-48.96 0.00,-48.96" fill="none" stroke="#1e1b4b" stroke-width="3.5" stroke-linejoin="round"/></svg></figure>
 <p>Şekildeki dikdörtgen eş birim karelerden oluşuyor.</p>
-<p><strong>Sen dene:</strong> Bir sıradaki kare sayısını ve sıra sayısını bul. Bu şekilde kaç birim kare vardır?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Bir sıradaki kare sayısını ve sıra sayısını bul. Bu şekilde kaç birim kare vardır?</p>
 <details><summary>Cevabı göster</summary><p>Her sırada 4 kare, toplam 2 sıra vardır: 2 × 4 = 8 birim kare.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="alan-bagintisi">Alan Bağıntısı; cm² ve m²</h2>
 
 <p>Birim kareleri tek tek saymak yerine iki ardışık kenarın uzunluklarını çarpabilirsin. <strong>Alan = uzun kenar × kısa kenar.</strong> Dikdörtgenin alanı, kare sayısıyla aynıdır.</p>
@@ -97,9 +106,11 @@
 <p><strong>Adım adım:</strong> 7 × 3 = 21. Kenarlar cm olduğundan alan 21 cm² yazılır. cm × cm = cm² olur; çevre ise cm kalır.</p>
 <div class="formul">Alan, iki ardışık kenarın çarpımıdır.<small>1 m × 1 m = 1 m²'dir. Kenarı 1 m olan karenin alanı 1 m²'dir; sınıf zemini gibi büyük yüzeylerde kullanılır.</small></div>
 <p>Birimleri karıştırma: 21 cm bir uzunluk, 21 cm² bir yüzey ölçüsüdür. Aynı problemde tek uzunluk birimi ve ona uygun alan birimini kullan.</p>
-<p><strong>Sen dene:</strong> 9 cm × 2 cm dikdörtgenin alanı kaç cm²'dir?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> 9 cm × 2 cm dikdörtgenin alanı kaç cm²'dir?</p>
 <details><summary>Cevabı göster</summary><p>9 × 2 = 18 cm².</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="ayni-alan">Aynı Alan, Farklı Çevre</h2>
 
 <p>Aynı alana sahip birden çok dikdörtgen olabilir. 12 birim kareyle farklı dikdörtgenler kurabilirsin.</p>
@@ -109,9 +120,11 @@
 <div class="tablo-kap"><table><tr><th>Kenarlar</th><th>Alan</th><th>Çevre</th></tr><tr><td>1 cm ve 12 cm</td><td>12 cm²</td><td>26 cm</td></tr><tr><td>2 cm ve 6 cm</td><td>12 cm²</td><td>16 cm</td></tr><tr><td>3 cm ve 4 cm</td><td>12 cm²</td><td>14 cm</td></tr></table></div>
 <p>Günlük hayattan: 12 tane karoyla uzun ince ya da daha kareye yakın bir dikdörtgen döşeyebilirsin.</p>
 <p>Tabloda kenarlar birbirine yaklaştıkça çevre küçülüyor. Aynı alanlı dikdörtgenlerin çevreleri farklı olabilir.</p>
-<p><strong>Sen dene:</strong> Alanı 18 cm² olan, kenarları doğal sayı dikdörtgenleri yaz. Hangisinin çevresi en küçüktür?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Alanı 18 cm² olan, kenarları doğal sayı dikdörtgenleri yaz. Hangisinin çevresi en küçüktür?</p>
 <details><summary>Cevabı göster</summary><p>1 ve 18 (çevre 38 cm), 2 ve 9 (çevre 22 cm), 3 ve 6 (çevre 18 cm). En küçük çevre 3 cm × 6 cm dikdörtgenindedir.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="ayni-cevre">Aynı Çevre, Farklı Alan</h2>
 
 <p>Aynı çevreye sahip birden çok dikdörtgen de olabilir. 16 cm'lik bir çerçeve için yarı çevre 8 cm'dir; toplamı 8 olan kenar çiftlerini yaz.</p>
@@ -120,9 +133,11 @@
 <p>Şekilde 5 cm ve 3 cm kenarlı dikdörtgen; tabloda alanı 15 cm² olan satırı gösterir.</p>
 <p>Günlük hayattan: aynı uzunluktaki bir çerçeveyle farklı büyüklükte resim alanları elde edersin.</p>
 <p><strong>Adım adım:</strong> Kenarlar 3 ve 5 için alan 3 × 5 = 15 cm². Kenarlar 4 ve 4 için alan 16 cm². Kenarlar birbirine yaklaştıkça alan büyür. Aynı çevreli farklı dikdörtgenlerin alanları farklı olabilir.</p>
-<p><strong>Sen dene:</strong> Çevresi 20 cm olan dikdörtgenlerden en büyük alanlı olanın kenarları hangisidir?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Çevresi 20 cm olan dikdörtgenlerden en büyük alanlı olanın kenarları hangisidir?</p>
 <details><summary>Cevabı göster</summary><p>Yarı çevre 10 cm; 5 cm ve 5 cm kenarlar en yakın olduğundan alan 25 cm² olur.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="problem-cozme">Problem Çözme: Anlama, Şekil, Tahmin, Kontrol</h2>
 
 <p>Bir problemde önce istenen niceliği ayır. Çit, süpürgelik, kurdele ve çerçeve çevre ister; karo, halı, boya ve çim alan ister.</p>
@@ -130,12 +145,13 @@
 <figure class="msekil"><svg viewBox="-26.5 -159.7 300.0 208.5" style="max-width:375px" role="img" aria-label="Dikdörtgen çizimi"><polygon points="0.00,0.00 220.00,0.00 220.00,-146.67 0.00,-146.67" fill="#ede9fe" stroke="#1e1b4b" stroke-width="3" stroke-linejoin="round"/><line x1="14.00" y1="-0.00" x2="14.00" y2="-14.00" stroke="#6d28d9" stroke-width="2.5" stroke-linecap="round"/><line x1="14.00" y1="-14.00" x2="0.00" y2="-14.00" stroke="#6d28d9" stroke-width="2.5" stroke-linecap="round"/><line x1="220.00" y1="-14.00" x2="206.00" y2="-14.00" stroke="#6d28d9" stroke-width="2.5" stroke-linecap="round"/><line x1="206.00" y1="-14.00" x2="206.00" y2="-0.00" stroke="#6d28d9" stroke-width="2.5" stroke-linecap="round"/><line x1="206.00" y1="-146.67" x2="206.00" y2="-132.67" stroke="#6d28d9" stroke-width="2.5" stroke-linecap="round"/><line x1="206.00" y1="-132.67" x2="220.00" y2="-132.67" stroke="#6d28d9" stroke-width="2.5" stroke-linecap="round"/><line x1="-0.00" y1="-132.67" x2="14.00" y2="-132.67" stroke="#6d28d9" stroke-width="2.5" stroke-linecap="round"/><line x1="14.00" y1="-132.67" x2="14.00" y2="-146.67" stroke="#6d28d9" stroke-width="2.5" stroke-linecap="round"/><text x="110.00" y="29.35" text-anchor="middle" font-size="21" font-weight="800" fill="#1e1b4b" stroke="#ffffff" stroke-width="4" paint-order="stroke">9 m</text><text x="240.00" y="-65.98" text-anchor="middle" font-size="21" font-weight="800" fill="#be123c" stroke="#ffffff" stroke-width="4" paint-order="stroke">?</text></svg></figure>
 <p>Şekilde yatay kenar 9 m, dikey kenar bilinmiyor; birim metre.</p>
 <p>Problemi çözerken sırayla ilerle: <strong>anla, şekil çiz, tahmin et, çöz, kontrol et, başka bir yol düşün.</strong></p>
-<p><strong>Tahmin:</strong> Çevre 30 m ise iki komşu kenarın toplamı 15 m eder. Bir kenar 9 m olduğundan diğeri 9 m'den kısadır.</p>
+<p class="kutu kutu-dene"><strong>Tahmin:</strong> Çevre 30 m ise iki komşu kenarın toplamı 15 m eder. Bir kenar 9 m olduğundan diğeri 9 m'den kısadır.</p>
 <p><strong>Adım adım:</strong> Çevre 30 m olsun. Yarı çevre 30 ÷ 2 = 15 m. 9 + ? = 15 olduğundan dikey kenar 6 m'dir. Alan 9 × 6 = 54 m², çevre 30 m'dir. Kapı boşluğu hesaba katılmazsa 30 m süpürgelik ve 54 m² halı gerekir.</p>
 <p>Başka yol: 30 − 9 − 9 = 12; 12 ÷ 2 = 6. İki yol da aynı kenarı verir. Son kontrol: 2 × (9 + 6) = 30.</p>
 <p>Kapının önüne süpürgelik konmayacaksa kapının genişliğini çevreden çıkarman gerekir.</p>
-<p><strong>Sen dene:</strong> 8 m × 5 m bir odanın halı alanı ve süpürgelik uzunluğu kaçtır?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> 8 m × 5 m bir odanın halı alanı ve süpürgelik uzunluğu kaçtır?</p>
 <details><summary>Cevabı göster</summary><p>Alan 8 × 5 = 40 m², çevre 2 × (8 + 5) = 26 m'dir.</p></details>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

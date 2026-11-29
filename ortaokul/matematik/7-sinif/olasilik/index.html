@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/matematik/7-sinif/">‹ 7. Sınıf Matematik</a>
+      <span class="kapak-simge" aria-hidden="true">🎲</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="7. Sınıf Matematik">Veriden Olasılığa</h1></div>
       <p>Bir sayı küpünde «6 gelmesi» mi daha olasıdır, «6 gelmemesi» mi? Bu kez küpü hiç atmadan, yalnız düşünerek kesin bir sayıyla cevap vereceksin.</p>
       <div class="ybas-alt"><span>25 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,6 +51,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="uzay">Atmadan Önce: Neler Olabilir?</h2>
 
 <p>6. sınıfta bir olayın olasılığını <strong>deney yaparak</strong> tahmin ettin. Şimdi deney yapmadan, olabilecek sonuçları inceleyeceksin. Bu sayfadaki paralar, küpler ve çarklar <strong>hilesizdir</strong>; deneylerin her biri <strong>tek aşamalıdır</strong>.</p>
@@ -56,8 +59,10 @@
 <table><tr><th>Deney</th><th>Örnek uzay</th></tr><tr><td>Para atma</td><td>yazı, tura</td></tr><tr><td>Sayı küpü atma</td><td>1, 2, 3, 4, 5, 6</td></tr><tr><td>A, B, C, D kartlarından birini çekme</td><td>A, B, C, D</td></tr></table>
 <p>Çıktıları <strong>listeleyebilir</strong> ya da <strong>ağaç şemasıyla</strong> gösterebilirsin. Aşağıda küpün altı çıktısı tek ve çift diye dallanıyor. Bu yine <em>tek bir atıştır</em>:</p>
 <figure class="msekil"><svg viewBox="0 0 320 196" style="max-width:400px" role="img" aria-label="Ağaç şeması. Sayı küpü. Tek: 1, 3, 5. Çift: 2, 4, 6"><text x="160.0" y="26.0" text-anchor="middle" font-size="19" font-weight="800" fill="#1e1b4b" stroke="#ffffff" stroke-width="3" paint-order="stroke">Sayı küpü</text><line x1="160.0" y1="36" x2="85.0" y2="82" stroke="#64748b" stroke-width="2.5"/><text x="85.0" y="104.0" text-anchor="middle" font-size="19" font-weight="800" fill="#6d28d9" stroke="#ffffff" stroke-width="3" paint-order="stroke">Tek</text><line x1="85.0" y1="114" x2="35.0" y2="160" stroke="#64748b" stroke-width="2.5"/><text x="35.0" y="184.0" text-anchor="middle" font-size="20" font-weight="800" fill="#6d28d9" stroke="#ffffff" stroke-width="3" paint-order="stroke">1</text><line x1="85.0" y1="114" x2="85.0" y2="160" stroke="#64748b" stroke-width="2.5"/><text x="85.0" y="184.0" text-anchor="middle" font-size="20" font-weight="800" fill="#6d28d9" stroke="#ffffff" stroke-width="3" paint-order="stroke">3</text><line x1="85.0" y1="114" x2="135.0" y2="160" stroke="#64748b" stroke-width="2.5"/><text x="135.0" y="184.0" text-anchor="middle" font-size="20" font-weight="800" fill="#6d28d9" stroke="#ffffff" stroke-width="3" paint-order="stroke">5</text><line x1="160.0" y1="36" x2="235.0" y2="82" stroke="#64748b" stroke-width="2.5"/><text x="235.0" y="104.0" text-anchor="middle" font-size="19" font-weight="800" fill="#c2410c" stroke="#ffffff" stroke-width="3" paint-order="stroke">Çift</text><line x1="235.0" y1="114" x2="185.0" y2="160" stroke="#64748b" stroke-width="2.5"/><text x="185.0" y="184.0" text-anchor="middle" font-size="20" font-weight="800" fill="#c2410c" stroke="#ffffff" stroke-width="3" paint-order="stroke">2</text><line x1="235.0" y1="114" x2="235.0" y2="160" stroke="#64748b" stroke-width="2.5"/><text x="235.0" y="184.0" text-anchor="middle" font-size="20" font-weight="800" fill="#c2410c" stroke="#ffffff" stroke-width="3" paint-order="stroke">4</text><line x1="235.0" y1="114" x2="285.0" y2="160" stroke="#64748b" stroke-width="2.5"/><text x="285.0" y="184.0" text-anchor="middle" font-size="20" font-weight="800" fill="#c2410c" stroke="#ffffff" stroke-width="3" paint-order="stroke">6</text></svg></figure>
-<p><strong>Sen yap:</strong> 1’den 8’e kadar numaralı kartlardan çekme deneyini önce listeyle, sonra «4’ten büyük olanlar / olmayanlar» dallı ağaçla göster. Hiçbir çıktıyı atladın mı, iki kez yazdın mı?</p>
+<p class="kutu kutu-dene"><strong>Sen yap:</strong> 1’den 8’e kadar numaralı kartlardan çekme deneyini önce listeyle, sonra «4’ten büyük olanlar / olmayanlar» dallı ağaçla göster. Hiçbir çıktıyı atladın mı, iki kez yazdın mı?</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="teorik">Tekrar Eden Yapıyı Bul</h2>
 
 <p><strong>Önce tahmin et</strong>, sonra tabloyu incele:</p>
@@ -68,34 +73,42 @@
 <p><strong>Koşulu unutma: Çıktılar eşit olasılıklı olmalı.</strong> 3 kırmızı ve 1 mavi özdeş topta «renkler» iki tanedir ama olasılıkları eşit değildir. Eşit olasılıklı çıktılar <strong>tek tek toplardır</strong>: kırmızı <span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 4"><span class="ks"><span>3</span><span>4</span></span></span>,</span> mavi <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 4"><span class="ks"><span>1</span><span>4</span></span></span>.</span></p>
 <figure class="msekil"><svg viewBox="38 0 324 182" style="max-width:384px" role="img" aria-label="Torbada özdeş toplar: 3 kırmızı, 1 mavi"><path d="M130.0 14 Q200.0 34 270.0 14 L258.0 40 C390.0 60 380.0 132 310.0 132 L90.0 132 C20.0 132 10.0 60 142.0 40 Z" fill="#fef3c7" stroke="#92400e" stroke-width="3"/><circle class="top" cx="122.0" cy="78" r="21" fill="#dc2626" stroke="#1e1b4b" stroke-width="1.5"/><text x="122.0" y="84.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">K</text><circle class="top" cx="174.0" cy="78" r="21" fill="#2563eb" stroke="#1e1b4b" stroke-width="1.5"/><text x="174.0" y="84.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">M</text><circle class="top" cx="226.0" cy="78" r="21" fill="#dc2626" stroke="#1e1b4b" stroke-width="1.5"/><text x="226.0" y="84.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">K</text><circle class="top" cx="278.0" cy="78" r="21" fill="#dc2626" stroke="#1e1b4b" stroke-width="1.5"/><text x="278.0" y="84.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">K</text><circle cx="112.0" cy="162" r="11" fill="#dc2626"/><text x="112.0" y="167.0" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">K</text><text x="129.0" y="167.0" text-anchor="start" font-size="15" font-weight="700" fill="#1e1b4b">kırmızı</text><circle cx="212.0" cy="162" r="11" fill="#2563eb"/><text x="212.0" y="167.0" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">M</text><text x="229.0" y="167.0" text-anchor="start" font-size="15" font-weight="700" fill="#1e1b4b">mavi</text></svg></figure>
 <p><strong>Fen Bilimleri bağlantısı:</strong> Alyuvar naklinde, yalnız AB0 sistemine bakılan basit bir modelde A grubu alıcı <strong>A ve 0</strong> gruplarından alabilir. A, B, AB ve 0 yazılı <em>dört özdeş karttan</em> biri çekilirse «A grubu alıcıya verebilen grup» olasılığı <span class="bitisik"><span class="kesir" role="img" aria-label="2 bölü 4"><span class="ks"><span>2</span><span>4</span></span></span></span> = <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 2"><span class="ks"><span>1</span><span>2</span></span></span></span> olur. Bu, kart deneyinin olasılığıdır: gerçek hayatta grupların görülme sıklığı eşit değildir; kan nakline Rh ve başka testlere de bakarak sağlık uzmanları karar verir.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="deney">Teori ile Deney Buluşuyor mu?</h2>
 
 <p>Küpte çift sayı gelmesinin teorik olasılığı <span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 6"><span class="ks"><span>3</span><span>6</span></span></span></span> = 0,5’tir. Bilgisayar benzetiminde küp art arda «atıldı»:</p>
 <table><tr><th>Atış sayısı (çift sayı sayısı)</th><th>Göreli sıklık</th></tr><tr><td>20 (11)</td><td>0,550</td></tr><tr><td>100 (53)</td><td>0,530</td></tr><tr><td>1000 (507)</td><td>0,507</td></tr><tr><td>10000 (4938)</td><td>0,494</td></tr></table>
 <p>Tekrar sayısı büyüdükçe göreli sıklık <strong>genellikle teorik değere yaklaşır</strong>. Her adımda tam yaklaşmak ya da 0,5’e eşit olmak zorunda değildir. Teorik olasılık, sıradaki birkaç atışın sonucunu garanti etmez.</p>
-<p><strong>Dene:</strong> Bir matematik yazılımında ya da elektronik tabloda tek küp benzetimini 100, 1000 ve 5000 kez çalıştır. Sonuçlarını teorik değerle karşılaştır.</p>
+<p class="kutu kutu-dene"><strong>Dene:</strong> Bir matematik yazılımında ya da elektronik tabloda tek küp benzetimini 100, 1000 ve 5000 kez çalıştır. Sonuçlarını teorik değerle karşılaştır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="tumleyen">Olursa ve Olmazsa: Tümleyen Olay</h2>
 
 <p>Bir olayda <strong>bulunmayan bütün çıktıların</strong> oluşturduğu olaya o olayın <strong>tümleyeni</strong> denir. «Küpte 3 gelmesi»nin tümleyeni «3 gelmemesi»dir: 1, 2, 4, 5, 6.</p>
-<p><strong>İncele ve ilişkiyi bul:</strong></p>
+<p class="kutu kutu-dene"><strong>İncele ve ilişkiyi bul:</strong></p>
 <table><tr><th>Olay → tümleyeni</th><th>Olasılıklar</th></tr><tr><td>Parada tura → tura gelmemesi</td><td><span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 2"><span class="ks"><span>1</span><span>2</span></span></span></span> ve <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 2"><span class="ks"><span>1</span><span>2</span></span></span></span></td></tr><tr><td>Küpte 3 → 3 gelmemesi</td><td><span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 6"><span class="ks"><span>1</span><span>6</span></span></span></span> ve <span class="bitisik"><span class="kesir" role="img" aria-label="5 bölü 6"><span class="ks"><span>5</span><span>6</span></span></span></span></td></tr><tr><td>A–D kartlarında A → A gelmemesi</td><td><span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 4"><span class="ks"><span>1</span><span>4</span></span></span></span> ve <span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 4"><span class="ks"><span>3</span><span>4</span></span></span></span></td></tr></table>
 <p>Çıktı sayılarına bak: olayınkiler + tümleyeninkiler = <strong>örnek uzayın tamamı</strong>; hiçbir çıktı iki kez sayılmaz. İkisinin olasılıklarını toplayınca her satırda ne çıkıyor?</p>
 <details><summary>Genellemeyi kontrol et</summary><p>Her satırda <strong>1</strong>. Parça sayıları bütünü tamamlar. Bu nedenle <strong>olayın olmama olasılığı = 1 − olma olasılığı</strong>. Yüzde ile yazarsan toplam yüzde 100’dür.</p></details>
 <p>Dikkat: Olay ve tümleyeninin olasılıkları <em>eşit olmak zorunda değildir</em>.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="esit">Eşit Olasılıklı mı, Değil mi?</h2>
 
 <p>Bu torbada 4 kırmızı, 3 sarı ve 2 mavi özdeş top var:</p>
 <figure class="msekil"><svg viewBox="38 0 324 234" style="max-width:384px" role="img" aria-label="Torbada özdeş toplar: 4 kırmızı, 3 sarı, 2 mavi"><path d="M130.0 14 Q200.0 34 270.0 14 L258.0 40 C390.0 60 380.0 184 310.0 184 L90.0 184 C20.0 184 10.0 60 142.0 40 Z" fill="#fef3c7" stroke="#92400e" stroke-width="3"/><circle class="top" cx="96.0" cy="78" r="21" fill="#dc2626" stroke="#1e1b4b" stroke-width="1.5"/><text x="96.0" y="84.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">K</text><circle class="top" cx="148.0" cy="78" r="21" fill="#2563eb" stroke="#1e1b4b" stroke-width="1.5"/><text x="148.0" y="84.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">M</text><circle class="top" cx="200.0" cy="78" r="21" fill="#facc15" stroke="#1e1b4b" stroke-width="1.5"/><text x="200.0" y="84.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">S</text><circle class="top" cx="252.0" cy="78" r="21" fill="#dc2626" stroke="#1e1b4b" stroke-width="1.5"/><text x="252.0" y="84.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">K</text><circle class="top" cx="304.0" cy="78" r="21" fill="#dc2626" stroke="#1e1b4b" stroke-width="1.5"/><text x="304.0" y="84.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">K</text><circle class="top" cx="122.0" cy="130" r="21" fill="#2563eb" stroke="#1e1b4b" stroke-width="1.5"/><text x="122.0" y="136.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">M</text><circle class="top" cx="174.0" cy="130" r="21" fill="#facc15" stroke="#1e1b4b" stroke-width="1.5"/><text x="174.0" y="136.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">S</text><circle class="top" cx="226.0" cy="130" r="21" fill="#facc15" stroke="#1e1b4b" stroke-width="1.5"/><text x="226.0" y="136.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">S</text><circle class="top" cx="278.0" cy="130" r="21" fill="#dc2626" stroke="#1e1b4b" stroke-width="1.5"/><text x="278.0" y="136.0" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">K</text><circle cx="62.0" cy="214" r="11" fill="#dc2626"/><text x="62.0" y="219.0" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">K</text><text x="79.0" y="219.0" text-anchor="start" font-size="15" font-weight="700" fill="#1e1b4b">kırmızı</text><circle cx="162.0" cy="214" r="11" fill="#facc15"/><text x="162.0" y="219.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">S</text><text x="179.0" y="219.0" text-anchor="start" font-size="15" font-weight="700" fill="#1e1b4b">sarı</text><circle cx="262.0" cy="214" r="11" fill="#2563eb"/><text x="262.0" y="219.0" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">M</text><text x="279.0" y="219.0" text-anchor="start" font-size="15" font-weight="700" fill="#1e1b4b">mavi</text></svg></figure>
 <p><strong>Önce ölçüt belirle:</strong> Aynı torbadan çekilen iki olayın olasılığı hangi durumda eşit olur? Neyi karşılaştırmalısın?</p>
 <details><summary>Ölçütü gör</summary><p>Aynı örnek uzayda (çıktılar eşit olasılıklıyken) iki olayın <strong>çıktı sayıları eşitse</strong> olaylar <strong>eşit olasılıklıdır</strong>; değilse eşit olasılıklı değildir.</p></details>
-<p><strong>Hesapla:</strong> Kırmızı <span class="bitisik"><span class="kesir" role="img" aria-label="4 bölü 9"><span class="ks"><span>4</span><span>9</span></span></span>,</span> sarı <span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 9"><span class="ks"><span>3</span><span>9</span></span></span>,</span> mavi <span class="bitisik"><span class="kesir" role="img" aria-label="2 bölü 9"><span class="ks"><span>2</span><span>9</span></span></span>.</span> Sayılar farklı: bu üç renk olayı <strong>eşit olasılıklı değildir</strong>.</p>
-<p><strong>Düzelt ve sına:</strong> Üç rengin olasılığı eşit olsun diye (1) yalnız top ekleyerek, (2) yalnız top çıkararak torbayı nasıl değiştirirsin? Her yeni torbada olasılıkları hesaplayıp ölçütünle karşılaştır ve yargını yaz.</p>
+<p class="kutu kutu-dene"><strong>Hesapla:</strong> Kırmızı <span class="bitisik"><span class="kesir" role="img" aria-label="4 bölü 9"><span class="ks"><span>4</span><span>9</span></span></span>,</span> sarı <span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 9"><span class="ks"><span>3</span><span>9</span></span></span>,</span> mavi <span class="bitisik"><span class="kesir" role="img" aria-label="2 bölü 9"><span class="ks"><span>2</span><span>9</span></span></span>.</span> Sayılar farklı: bu üç renk olayı <strong>eşit olasılıklı değildir</strong>.</p>
+<p class="kutu kutu-dene"><strong>Düzelt ve sına:</strong> Üç rengin olasılığı eşit olsun diye (1) yalnız top ekleyerek, (2) yalnız top çıkararak torbayı nasıl değiştirirsin? Her yeni torbada olasılıkları hesaplayıp ölçütünle karşılaştır ve yargını yaz.</p>
 <details><summary>Örnek cevaplar</summary><p>Ekleyerek: 1 sarı ve 2 mavi ekle; her renk 4 olur, olasılıklar <span class="bitisik"><span class="kesir" role="img" aria-label="4 bölü 12"><span class="ks"><span>4</span><span>12</span></span></span>.</span> Çıkararak: 2 kırmızı ve 1 sarı çıkar; her renk 2 olur, olasılıklar <span class="bitisik"><span class="kesir" role="img" aria-label="2 bölü 6"><span class="ks"><span>2</span><span>6</span></span></span>.</span></p></details>
 <p><strong>Farklı çıktılar, eşit olasılık:</strong> Küpte «1 ya da 2 gelmesi» ile «5 ya da 6 gelmesi» eşit olasılıklıdır; ikisinde de iki çıktı vardır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="ayrik">Ortak Çıktı Var mı?</h2>
 
 <p>Aynı deneye ait iki olayı sınıflandırmanın ölçütü <strong>ortak çıktıdır</strong>.</p>
@@ -110,17 +123,22 @@
 <details><summary>Cevabı göster</summary><p>Ayrık: Ç–T. Ayrık değil: Ç–A (2), Ç–B (4, 6), T–A (3, 5), T–B (3, 5), A–B (3, 5).</p></details>
 <p><strong>Tümleyen ile ilişkisi:</strong> «4 gelmesi» ve «4 gelmemesi» ayrıktır. Bir olay ile tümleyeni <strong>her zaman ayrıktır</strong>. Tersi doğru değildir: «1 gelmesi» ile «2 gelmesi» ayrıktır ama tümleyen değildir, çünkü 3–6 dışarıda kalır.</p>
 <p><strong>Karıştırma:</strong> <em>Ayrık</em> olmak ortak çıktılarla, <em>eşit olasılıklı</em> olmak çıktı sayılarıyla ilgilidir.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="merak">Merak Köşesi: Salih Zeki</h2>
 
 <p><strong>Salih Zeki (1864–1921)</strong>, matematik ve bilim tarihi üzerine çalışmış bir Türk bilim insanıdır. Olasılık hesabı üzerine de kitaplar yazmıştır; bunlardan biri <em>Hülâsa-i Hesâb-ı İhtimâlî</em> adını taşır. Daha sonra Darülfünundaki (o dönemin üniversitesi) derslerinden bir olasılık kitabı daha doğmuştur.</p>
-<p><strong>Araştır:</strong> Üniversite, kütüphane ya da resmî kurum kaynaklarından Salih Zeki’nin olasılık çalışmalarını incele. O dönemde bir konuyu Türkçe ders kitabı olarak yazmak nasıl bir emek istemiş olabilir? Bulduğun her bilginin kaynağını yaz; kaynaklar farklı tarih veriyorsa bunu da belirt.</p>
+<p class="kutu kutu-dene"><strong>Araştır:</strong> Üniversite, kütüphane ya da resmî kurum kaynaklarından Salih Zeki’nin olasılık çalışmalarını incele. O dönemde bir konuyu Türkçe ders kitabı olarak yazmak nasıl bir emek istemiş olabilir? Bulduğun her bilginin kaynağını yaz; kaynaklar farklı tarih veriyorsa bunu da belirt.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="gorev">Afiş ve Oyun Görevi</h2>
 
 <p><strong>Grup afişi:</strong> Tek aşamalı bir deney seçin (12 eş dilimli çark, numaralı kartlar ya da düzgün on iki yüzlü cisim). Örnek uzayı gösterin; bir olay ve tümleyeni, eşit olasılıklı olan ve olmayan birer çift, ayrık olan ve olmayan birer çift bulun. Her etiketin nedenini şemayla açıklayın.</p>
 <p><strong>Oyun tasarla:</strong> İki oyuncunun kazanma olaylarını eşit olasılıklı seç. Sonra kuralı değiştirip eşit olmayan hâle getir; iki durumu hesapla. Oyunu parasız ve ödülsüz oyna. Oyunda herkesin fikrini saygıyla dinle.</p>
-<p><strong>Kendini ve grubunu değerlendir:</strong> Örnek uzay eksiksiz mi? Çıktılar eşit olasılıklı mı? Ortak çıktıları gösterdik mi? Hesaplarımızı başka bir grup doğrulayabiliyor mu?</p>
+<p class="kutu kutu-dene"><strong>Kendini ve grubunu değerlendir:</strong> Örnek uzay eksiksiz mi? Çıktılar eşit olasılıklı mı? Ortak çıktıları gösterdik mi? Hesaplarımızı başka bir grup doğrulayabiliyor mu?</p>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

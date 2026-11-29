@@ -13,8 +13,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#15803d;--da:#e8f6ec">
+<body class="y-konu y-canli canli-fen" style="--d:#15803d;--da:#e8f6ec">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/fen/8-sinif/">‹ 8. Sınıf Fen Bilimleri</a>
+      <span class="kapak-simge" aria-hidden="true">⚙️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg></span><h1 data-yer="8. Sınıf Fen Bilimleri">Basit Makineler</h1></div>
       <p>El arabası, makas, bayrak direği, rampa ve bisiklet… Hepsi işimizi kolaylaştıran basit makinelerdir. Peki nasıl çalışırlar?</p>
       <div class="ybas-alt"><span>10 dk okuma</span><a href="#test-bolumu">10 soruluk teste git ›</a></div>
@@ -49,6 +51,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="nedir">Basit Makine Nedir?</h2>
 
         <p>İş yapmamızı kolaylaştıran araçlara <strong>basit makine</strong> denir. Basit makineler işimizi şu yollarla kolaylaştırır:</p>
@@ -61,14 +64,16 @@
           <div><strong>Altın kural:</strong> Basit makinelerde <strong>kuvvetten kazanç varsa yoldan kayıp vardır</strong>.
           Basit makineler <strong>işten kazanç sağlamaz</strong>; yapılan iş aynı kalır, sadece daha kolay yapılır.</div>
         </div>
+        </section>
 
+        <section class="bolum">
         <h2 id="kaldirac">Kaldıraçlar</h2>
 
         <p>Bir <strong>destek noktası</strong> etrafında dönebilen sert çubuğa <strong>kaldıraç</strong> denir.
           Yükün destek noktasına uzaklığına <strong>yük kolu</strong>, kuvvetin destek noktasına uzaklığına
           <strong>kuvvet kolu</strong> denir.</p>
         <div class="formul">Kuvvet × Kuvvet kolu = Yük × Yük kolu<small>Kuvvet kolu yük kolundan uzunsa kuvvetten kazanç sağlanır.</small></div>
-        <p><strong>Örnek:</strong> 400 N'luk bir yük, destek noktasından 0,5 m uzaktadır. Kuvvet destek noktasından
+        <p class="kutu kutu-ornek"><strong>Örnek:</strong> 400 N'luk bir yük, destek noktasından 0,5 m uzaktadır. Kuvvet destek noktasından
           2 m uzaktan uygulanırsa: Kuvvet × 2 = 400 × 0,5 → Kuvvet = <strong>100 N</strong>.</p>
 
         <figure class="sekil">
@@ -239,7 +244,9 @@
         </div>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="makara">Makaralar</h2>
 
         <p>Ekseni etrafında dönebilen, çevresinde ip geçecek bir oluk bulunan tekerleğe <strong>makara</strong> denir.</p>
@@ -318,7 +325,9 @@
           <div class="kavram"><b>Hareketli makara</b><span>Yükle birlikte hareket eder. Kuvvet yükün <strong>yarısı</strong> kadardır, ama ip <strong>iki kat</strong> çekilir. Kuvvetin yönü değişmez.</span></div>
           <div class="kavram"><b>Palanga</b><span>Sabit ve hareketli makaraların birlikte kullanılmasıdır. Hem kuvvetten kazanç hem yön değişikliği sağlar. Ör. inşaat vinçleri.</span></div>
         </div>
+        </section>
 
+        <section class="bolum">
         <h2 id="egik">Eğik Düzlem, Vida ve Kama</h2>
 
         <p><strong>Eğik düzlem:</strong> Yükleri yükseğe çıkarmak için kullanılan eğimli yüzeydir (rampa).
@@ -328,14 +337,18 @@
           sıklaştıkça</strong> vidayı çevirmek için gereken kuvvet azalır. Örnekler: vida, cıvata, kavanoz kapağı, matkap ucu.</p>
         <p><strong>Kama:</strong> İki eğik düzlemin sırt sırta birleşmesiyle oluşur. Maddeleri kesmeye veya yarmaya yarar.
           Kama ne kadar <strong>ince ve sivri</strong> ise o kadar az kuvvet gerekir. Örnekler: balta, bıçak, keski, çivi ucu.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="cikrik">Çıkrık</h2>
 
         <p>Aynı eksen etrafında birlikte dönen büyük bir kol (veya tekerlek) ile küçük bir silindirden oluşan
           basit makineye <strong>çıkrık</strong> denir. Kuvvet büyük kola, yük küçük silindire uygulanır.
           <strong>Kol ne kadar uzun</strong> (büyük çemberin yarıçapı ne kadar büyük) ise o kadar <strong>az kuvvet</strong> gerekir.</p>
         <p>Örnekler: kuyu çıkrığı, direksiyon, kapı kolu, tornavida, el ile çalışan kahve değirmeni, el matkabı.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="disli">Dişli Çarklar</h2>
 
         <p>Kenarlarında dişler bulunan ve birbirini döndüren çarklara <strong>dişli çark</strong> denir.</p>
@@ -345,9 +358,11 @@
           <div class="kavram"><b>Aynı mile bağlı dişliler</b><span>Aynı yönde ve aynı sayıda tur atar.</span></div>
         </div>
         <div class="formul">Diş sayısı × Tur sayısı (büyük dişli) = Diş sayısı × Tur sayısı (küçük dişli)<small>Diş sayısı az olan (küçük) dişli daha çok tur atar.</small></div>
-        <p><strong>Örnek:</strong> 40 dişli bir çark 1 tur attığında, ona bağlı 20 dişli çark 40 × 1 ÷ 20 = <strong>2 tur</strong> atar.
+        <p class="kutu kutu-ornek"><strong>Örnek:</strong> 40 dişli bir çark 1 tur attığında, ona bağlı 20 dişli çark 40 × 1 ÷ 20 = <strong>2 tur</strong> atar.
           Dişliler saatlerde, bisikletlerde, mikserlerde ve arabaların vites kutusunda kullanılır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="bilesik">Bileşik Makineler</h2>
 
         <p>Birden fazla basit makinenin bir araya gelmesiyle oluşan makinelere <strong>bileşik makine</strong> denir.</p>
@@ -360,6 +375,7 @@
             <tr><td>Konserve açacağı</td><td>Kaldıraç, çıkrık, dişli ve kama</td></tr>
           </table>
         </div>
+        </section>
 
         <div class="deney-kutu">
           <div class="ikon">⚖️</div>

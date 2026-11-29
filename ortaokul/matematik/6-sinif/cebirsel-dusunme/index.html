@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/matematik/6-sinif/">‹ 6. Sınıf Matematik</a>
+      <span class="kapak-simge" aria-hidden="true">⚖️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="6. Sınıf Matematik">İşlemlerle Cebirsel Düşünme ve Değişimler</h1></div>
       <p>Aklından bir sayı tut, 2 ile çarp, 10 ekle, yarısını al ve tuttuğun sayıyı çıkar. Cevabın 5! Bunu senin sayını bilmeden nasıl biliyoruz?</p>
       <div class="ybas-alt"><span>28 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,6 +51,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="nicelik">Bilinenden Bilinmeyene</h2>
 
 <p>Sayılabilen ya da ölçülebilen şeylere <strong>nicelik</strong> diyelim: satılan tişört sayısı, toplanan para, alınan kitap sayısı…</p>
@@ -59,9 +62,11 @@
 <p>Sık kullanılan yapılar:</p>
 <div class="tablo-kap"><table><tr><th>Sözel</th><th>Cebirsel</th></tr><tr><td>k’nin 3 fazlası</td><td>k + 3</td></tr><tr><td>d’nin 4 eksiği</td><td>d − 4</td></tr><tr><td>x’in 4 katı</td><td>4 · x (kısaca 4x)</td></tr><tr><td>y’nin beşte biri</td><td>y ÷ 5</td></tr><tr><td>3x’in 1 fazlasının 4 katı</td><td>4 · (3x + 1)</td></tr><tr><td>m’nin 2 fazlasının üçte biri</td><td>(m + 2) ÷ 3</td></tr></table></div>
 <p>Sayı ile değişken arasındaki nokta çoğu zaman yazılmaz: 4 · x = 4x. x · 4 de aynı sayıdır; yine <strong>4x</strong> biçiminde yazarız.</p>
-<p><strong>Sen dene:</strong> Barınaktaki hayvanlar için h paket mama alınacak, her paket 150 lira; ayrıca bir kez 90 lira taşıma ücreti ödenecek. Hangi nicelikler var? h = 1, 2, 3 için tablo yap, sonra toplam gideri ifade et ve ifadeni kendi cümlenle anlat.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Barınaktaki hayvanlar için h paket mama alınacak, her paket 150 lira; ayrıca bir kez 90 lira taşıma ücreti ödenecek. Hangi nicelikler var? h = 1, 2, 3 için tablo yap, sonra toplam gideri ifade et ve ifadeni kendi cümlenle anlat.</p>
 <details><summary>Cevabı göster</summary><p>Paket sayısı, paket fiyatı, taşıma ücreti, toplam gider. Tablo: 240, 390, 540 lira. İfade: 150h + 90. «Paket sayısının 150 katına 90 eklenince toplam gider bulunur.»</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="ifade">İfadenin Parçaları</h2>
 
 <p><strong>6m + 4</strong> ifadesine bakalım:</p>
@@ -69,26 +74,30 @@
 <p>Bu parçalar bir durumda anlam kazanır. Tanesi 6 lira olan m tane silgi ve 4 liralık bir poşet alınıyorsa 6 <strong>bir silginin fiyatı</strong>, 4 ise <strong>silgi sayısına bağlı olmayan</strong> poşet ücretidir.</p>
 <p><strong>Değer bulma:</strong> Değişkenin yerine sayı yazıp işlem sırasına uy. m = 5 için 6 · 5 + 4 = 34.</p>
 <p>m tek başına yazılırsa katsayısı 1’dir: m = 1 · m. Bu derste (m + 2) gibi parantez, önce içindeki işlemin sonucunu bir bütün olarak alacağını gösterir.</p>
-<p><strong>Sen dene:</strong> 150h + 90 ifadesinde katsayı ve sabit terim neyi anlatıyor?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> 150h + 90 ifadesinde katsayı ve sabit terim neyi anlatıyor?</p>
 <details><summary>Cevabı göster</summary><p>150 bir paket mamanın fiyatı, 90 paket sayısına bağlı olmayan taşıma ücretidir.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="anlam">Aynı İfade, Farklı Durumlar; Denk İfadeler</h2>
 
 <p>Bir cebirsel ifade tek bir hikâyeye ait değildir. <strong>2x + 2y</strong> için «kenarları x ve y birim olan dikdörtgenin çevresi» de «iki sayının ikişer katının toplamı» da diyebilirsin. <strong>9m + 5n</strong> bir kantinde «tanesi 9 liradan m simit ve tanesi 5 liradan n ayran» olabilir; «tanesi m liradan 9 simit ve tanesi n liradan 5 ayran» da olabilir.</p>
-<p><strong>Varsayımda bulun, sonra sına:</strong> 3(k + 1), x + y + z ve a ÷ 4 ifadelerinin her biri için bir durum yaz. Değişkenin neyi gösterdiğini belirt. Sayılar vererek hikâyen ile ifadenin aynı sonucu verip vermediğini kontrol et. (Kişi sayısı anlatan bir değişken yarım olamaz: değişkenin alabileceği değerler duruma bağlıdır.)</p>
+<p class="kutu kutu-dene"><strong>Varsayımda bulun, sonra sına:</strong> 3(k + 1), x + y + z ve a ÷ 4 ifadelerinin her biri için bir durum yaz. Değişkenin neyi gösterdiğini belirt. Sayılar vererek hikâyen ile ifadenin aynı sonucu verip vermediğini kontrol et. (Kişi sayısı anlatan bir değişken yarım olamaz: değişkenin alabileceği değerler duruma bağlıdır.)</p>
 <p>Genelleme: <strong>Değişken, durumdaki değişebilen bir niceliği temsil eder; ifade ise ona bağlı yeni bir niceliği.</strong></p>
 <h3>Tersinden anlatma</h3>
 <p>Ahmet’in parası x lira, Mehmet’inki ondan 8 lira fazlaysa Mehmet’in parası x + 8’dir. Mehmet’in parasına y dersen Ahmet’inki <strong>y − 8</strong> olur.</p>
 <h3>Denk ifadeler</h3>
 <p>Değişkenin <strong>her</strong> değerinde aynı sonucu veren ifadelere <strong>denk ifadeler</strong> denir. 4a = a + 2a + a = a + 3a. Nedeni: hepsi dört tane a demektir. 3(k + 1) = 3k + 3 de dağılma özelliğinden gelir.</p>
 <div class="bilgi"><div><strong>Dikkat:</strong> Birkaç sayıda aynı sonucu görmek denkliği <em>kanıtlamaz</em>. a + 3 ile 2a, a = 3 için ikisi de 6’dır; a = 5 için 8 ve 10 çıkar. Farklı sonuç veren <strong>tek bir değer</strong> denk olmadıklarını gösterir. Denk olduklarını söylemek için bir gerekçe gerekir.</div></div>
-<p><strong>Sen dene:</strong> 2(n + 4) ile 2n + 4 denk mi? Değer vererek sına ve gerekçeni yaz.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> 2(n + 4) ile 2n + 4 denk mi? Değer vererek sına ve gerekçeni yaz.</p>
 <details><summary>Cevabı göster</summary><p>Denk değil: n = 1 için 10 ve 6. 2(n + 4) = 2n + 8’dir; 4 de 2 ile çarpılır.</p></details>
 <p><strong>Cebir ne işe yarar?</strong> Bir ilişkiyi bütün sayılar için bir kez yazmanı, problem çözmeni ve bütçe ya da alışveriş gibi durumlarda seçenekleri karşılaştırmanı sağlar.</p>
 <p><strong>Şimdi o sayı oyunu:</strong> Tuttuğun sayı x olsun.</p>
 <div class="tablo-kap"><table><tr><th>Adım</th><th>İfade</th><th>x = 7 ile</th></tr><tr><td>Tut</td><td>x</td><td>7</td></tr><tr><td>2 ile çarp</td><td>2x</td><td>14</td></tr><tr><td>10 ekle</td><td>2x + 10</td><td>24</td></tr><tr><td>Yarısını al</td><td>x + 5</td><td>12</td></tr><tr><td>Tuttuğunu çıkar</td><td>5</td><td>5</td></tr></table></div>
 <p>2x’in yarısı x, 10’un yarısı 5’tir. x çıkınca her zaman 5 kalır. Kendi sayı oyununu kur.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="oruntu">Örüntünün Kuralını Cebirle Yaz</h2>
 
 <figure class="msekil"><svg viewBox="0 0 298 88" style="max-width:298px" role="img" aria-label="Karelerden oluşan şekil örüntüsünün ilk 3 adımı"><rect x="11" y="30" width="22" height="22" fill="#fb923c" stroke="#1e1b4b" stroke-width="1.6"/><rect x="38" y="30" width="22" height="22" fill="#8b5cf6" stroke="#1e1b4b" stroke-width="1.6"/><rect x="38" y="8" width="22" height="22" fill="#8b5cf6" stroke="#1e1b4b" stroke-width="1.6"/><text x="35.5" y="78" text-anchor="middle" font-size="16" font-weight="800" fill="#1e1b4b">1. adım</text><rect x="94" y="30" width="22" height="22" fill="#fb923c" stroke="#1e1b4b" stroke-width="1.6"/><rect x="121" y="30" width="22" height="22" fill="#8b5cf6" stroke="#1e1b4b" stroke-width="1.6"/><rect x="121" y="8" width="22" height="22" fill="#8b5cf6" stroke="#1e1b4b" stroke-width="1.6"/><rect x="143" y="30" width="22" height="22" fill="#8b5cf6" stroke="#1e1b4b" stroke-width="1.6"/><rect x="143" y="8" width="22" height="22" fill="#8b5cf6" stroke="#1e1b4b" stroke-width="1.6"/><text x="129.5" y="78" text-anchor="middle" font-size="16" font-weight="800" fill="#1e1b4b">2. adım</text><rect x="199" y="30" width="22" height="22" fill="#fb923c" stroke="#1e1b4b" stroke-width="1.6"/><rect x="226" y="30" width="22" height="22" fill="#8b5cf6" stroke="#1e1b4b" stroke-width="1.6"/><rect x="226" y="8" width="22" height="22" fill="#8b5cf6" stroke="#1e1b4b" stroke-width="1.6"/><rect x="248" y="30" width="22" height="22" fill="#8b5cf6" stroke="#1e1b4b" stroke-width="1.6"/><rect x="248" y="8" width="22" height="22" fill="#8b5cf6" stroke="#1e1b4b" stroke-width="1.6"/><rect x="270" y="30" width="22" height="22" fill="#8b5cf6" stroke="#1e1b4b" stroke-width="1.6"/><rect x="270" y="8" width="22" height="22" fill="#8b5cf6" stroke="#1e1b4b" stroke-width="1.6"/><text x="245.5" y="78" text-anchor="middle" font-size="16" font-weight="800" fill="#1e1b4b">3. adım</text></svg></figure>
@@ -99,9 +108,11 @@
 <p>Sözle: «Kare sayısı, adım sayısının 2 katından 1 fazladır.» Grafikte adım 1 artınca nokta 2 birim yükselir. Adım sayısı doğal sayı olduğu için noktaları birleştirmedik: 2,5. adım yoktur.</p>
 <p>Cebirsel kural sayesinde 40. adımı tek tek çizmeden bulursun: 2 · 40 + 1 = <strong>81</strong>.</p>
 <p><strong>Kuralı kurma yolu</strong> (artış sabitse): artışı katsayı yap, sonra 1. adıma uyması için gereken sayıyı ekle ya da çıkar. Kuralı en az üç adımda sına. Birkaç terim, örüntünün sonsuza kadar aynı gideceğini tek başına kanıtlamaz; «aynı kural sürerse» koşulunu ya da şeklin kuruluş biçimini kullan.</p>
-<p><strong>Sen dene:</strong> 2, 5, 8, 11, … örüntüsü sabit artışla sürüyor. Tablo ve grafik çiz, kuralı sözle ve cebirle yaz, 30. terimi bul.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> 2, 5, 8, 11, … örüntüsü sabit artışla sürüyor. Tablo ve grafik çiz, kuralı sözle ve cebirle yaz, 30. terimi bul.</p>
 <details><summary>Cevabı göster</summary><p>Artış 3; 3 · 1’den 1 eksik: 3n − 1. 30. terim 89.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="cokgen">Bir Örüntü Daha: Çokgenlerin Açıları</h2>
 
 <p>Bir <strong>dışbükey</strong> çokgende bir köşeden bütün köşegenleri çizersen üçgenler oluşur. Her üçgenin iç açıları toplamı 180°’dir.</p>
@@ -109,10 +120,12 @@
 <p>Kendin çiz ve üçgenleri say; tablodaki ilişkiyi gör.</p>
 <p><strong>Düzgün çokgende</strong> (bütün kenarları ve iç açıları eş) açılar eşit paylaşılır. Geometrik Şekiller konusunda dış açıların toplamının 360° olduğunu gördün:</p>
 <div class="formul">Bir dış açı = 360° ÷ n<small>Bir iç açı = 180° − bir dış açı. Bu iki kural yalnız DÜZGÜN çokgen içindir.</small></div>
-<p><strong>Örnek:</strong> Düzgün beşgende bir dış açı 360 ÷ 5 = 72°, bir iç açı 180 − 72 = 108°. Kontrol: 5 · 108 = 540°.</p>
-<p><strong>Sen dene:</strong> Düzgün altıgen ve düzgün ongenin bir iç açısını bul. Kenar sayısı arttıkça dış açıya ne oluyor?</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Düzgün beşgende bir dış açı 360 ÷ 5 = 72°, bir iç açı 180 − 72 = 108°. Kontrol: 5 · 108 = 540°.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Düzgün altıgen ve düzgün ongenin bir iç açısını bul. Kenar sayısı arttıkça dış açıya ne oluyor?</p>
 <details><summary>Cevabı göster</summary><p>Altıgende dış 60°, iç 120°. Ongende dış 36°, iç 144°. Kenar sayısı arttıkça bir dış açı küçülür, bir iç açı büyür.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="algoritma">Cebirsel İfadeli Algoritmaları Oku</h2>
 
 <p>Algoritmayı doğal dille, sözde kodla ya da akış şemasıyla gösterebilirsin. Aşağıdaki algoritma, <strong>3k − 1</strong> kuralıyla örüntünün ilk n terimini yazdırır. <strong>n, 1 ya da daha büyük bir doğal sayı</strong> olmalıdır.</p>
@@ -124,18 +137,21 @@
 <div class="tablo-kap"><table><tr><th>k</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr><tr><td>Yazılan 3k − 1</td><td>2</td><td>5</td><td>8</td><td>11</td><td>14</td></tr></table></div>
 <p>5. adımda k = n olur ve algoritma biter. Sözle: «k, 1’den n’ye kadar birer artar; her seferinde k’nin 3 katının 1 eksiği yazılır.»</p>
 <p><strong>Neden n en az 1?</strong> n = 0 girilirse k ilk kontrolde 1 olur ve artmaya devam eder; k = 0 bir daha olmaz, algoritma durmaz.</p>
-<p><strong>Değiştir ve incele:</strong> «3k − 1 yaz» yerine «3k + 2 yaz» koyarsan n = 4 için hangi sayılar yazılır? Önce tahmin et, sonra tablo yap.</p>
+<p class="kutu kutu-dene"><strong>Değiştir ve incele:</strong> «3k − 1 yaz» yerine «3k + 2 yaz» koyarsan n = 4 için hangi sayılar yazılır? Önce tahmin et, sonra tablo yap.</p>
 <details><summary>Cevabı göster</summary><p>5, 8, 11, 14. Ardışık sayıların farkı yine 3’tür: artış aynı, başlangıç farklı.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="hata">Hata Bul, Yöntemleri Karşılaştır</h2>
 
 <p><strong>Hatalı karar:</strong> Yukarıdaki algoritmada karar kutusu «k, n’den büyükse bitir; değilse 4. adıma dön» olsaydı k = n iken durmaz, bir sayı daha yazardı. n = 5 için 17 de yazılırdı: toplam <strong>n + 1</strong> terim.</p>
 <p><strong>İki yöntem:</strong> 2, 5, 8, … dizisinin yalnız 100. terimi isteniyor.</p>
 <ul><li><strong>A:</strong> 2’den başla, 99 kez 3 ekle.</li><li><strong>B:</strong> n = 100 al, 3n − 1 hesapla.</li></ul>
 <p>İkisi de 299 bulur. A, ardışık terimleri görmeni sağlar ve kolay anlaşılır ama çok adımlıdır; hata yapma fırsatı artar. B kısa yoldur ama kuralın doğru kurulduğunu önceden bilmen gerekir.</p>
-<p><strong>Sen dene:</strong> «Fiyat 300 liradan büyükse fiyattan 40 çıkar, değilse fiyatı değiştirme» algoritmasını x değişkeniyle sözde kod ve akış şeması olarak yaz. x = 280, 300 ve 320 için tablo yap. Tam 300’de ne olur? «büyükse» yerine «büyük ya da eşitse» deseydik?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> «Fiyat 300 liradan büyükse fiyattan 40 çıkar, değilse fiyatı değiştirme» algoritmasını x değişkeniyle sözde kod ve akış şeması olarak yaz. x = 280, 300 ve 320 için tablo yap. Tam 300’de ne olur? «büyükse» yerine «büyük ya da eşitse» deseydik?</p>
 <details><summary>Cevabı göster</summary><p>Sonuçlar 280, 300, 280. 300, 300’den büyük olmadığı için değişmez. «Büyük ya da eşitse» deseydik 300 için 260 çıkardı.</p></details>
-<p><strong>Performans görevi:</strong> Matematikte ve Fen Bilimleri gibi başka derslerde gördüğün sembolleri ve cebirsel ifadeleri araştır; anlamlarını gösteren bir bilgi görseli (infografik) hazırla ve kaynaklarını yaz. İstersen Harizmi ya da Ömer Hayyam’ın cebir çalışmalarını da ekle.</p>
+<p class="kutu kutu-dene"><strong>Performans görevi:</strong> Matematikte ve Fen Bilimleri gibi başka derslerde gördüğün sembolleri ve cebirsel ifadeleri araştır; anlamlarını gösteren bir bilgi görseli (infografik) hazırla ve kaynaklarını yaz. İstersen Harizmi ya da Ömer Hayyam’ın cebir çalışmalarını da ekle.</p>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

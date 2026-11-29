@@ -13,8 +13,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#15803d;--da:#e8f6ec">
+<body class="y-konu y-canli canli-fen" style="--d:#15803d;--da:#e8f6ec">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/fen/8-sinif/">‹ 8. Sınıf Fen Bilimleri</a>
+      <span class="kapak-simge" aria-hidden="true">⚡</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg></span><h1 data-yer="8. Sınıf Fen Bilimleri">Elektrik Yükleri ve Elektrik Enerjisi</h1></div>
       <p>Balon neden duvara yapışır? Paratoner bizi yıldırımdan nasıl korur? Evimize gelen elektrik nerede üretilir?</p>
       <div class="ybas-alt"><span>10 dk okuma</span><a href="#test-bolumu">10 soruluk teste git ›</a></div>
@@ -49,6 +51,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="yukler">Elektrik Yükleri</h2>
 
         <p>Maddeler atomlardan oluşur. Atomun çekirdeğinde <strong>pozitif (+) yüklü protonlar</strong> ve yüksüz
@@ -104,7 +107,9 @@
           </g></g></svg>
           <figcaption>Aynı cins yükler birbirini iter, zıt cins yükler birbirini çeker.</figcaption>
         </figure>
+        </section>
 
+        <section class="bolum">
         <h2 id="elektriklenme">Elektriklenme Çeşitleri</h2>
 
         <p>Nötr bir cismin elektron alarak veya vererek yüklü hâle gelmesine <strong>elektriklenme</strong> denir.</p>
@@ -118,7 +123,9 @@
           Yüklü cisimler <strong>nötr cisimleri de çeker</strong>.</p>
 
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
 
+        <section class="bolum">
         <h2 id="elektroskop">Elektroskop</h2>
 
         <p>Bir cismin <strong>yüklü olup olmadığını</strong> ve yükünün cinsini anlamak için kullanılan araca
@@ -129,7 +136,9 @@
           <li>Yüklü bir cisim topuza dokundurulursa yapraklar aynı cins yükle yüklenir, birbirini iter ve <strong>açılır</strong>.</li>
           <li>Yüklü bir elektroskoba <strong>aynı cins</strong> yüklü cisim yaklaştırılırsa yapraklar <strong>daha çok açılır</strong>; <strong>zıt cins</strong> yüklü cisim yaklaştırılırsa yapraklar <strong>kapanır</strong>.</li>
         </ul>
+        </section>
 
+        <section class="bolum">
         <h2 id="iletken">İletken ve Yalıtkan Maddeler</h2>
 
         <div class="tablo-kap">
@@ -141,7 +150,9 @@
           </table>
         </div>
         <p>Elektrik kablolarının içi iletken bakırdan, dışı ise bizi korumak için yalıtkan plastikten yapılır.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="topraklama">Topraklama, Şimşek ve Yıldırım</h2>
 
         <p>Yüklü bir cismin fazla yükünün bir iletken yardımıyla toprağa aktarılarak cismin nötr hâle getirilmesine
@@ -157,7 +168,9 @@
           <div><strong>Yıldırımdan korunmak için:</strong> Açık alanda yalnız ve yüksek ağaçların altına sığınmayın,
           denizden ve göllerden uzaklaşın, metal eşyalardan uzak durun. Kapalı bir binanın veya otomobilin içi güvenlidir.</div>
         </div>
+        </section>
 
+        <section class="bolum">
         <h2 id="donusum">Elektrik Enerjisinin Dönüşümü</h2>
 
         <p>Evlerimizde kullandığımız elektrikli araçlar elektrik enerjisini başka enerji türlerine dönüştürür.</p>
@@ -173,11 +186,13 @@
         <p>Bir elektrikli aracın bir saniyede harcadığı enerjiye <strong>güç</strong> denir; birimi
           <strong>watt (W)</strong>'tır. 1000 W = 1 kilowatt (kW).</p>
         <div class="formul">Harcanan enerji = Güç × Süre<small>Evlerde kilowatt-saat (kWh) ile ölçülür ve faturaya bu birimle yansır.</small></div>
-        <p><strong>Örnek:</strong> Gücü 2000 W (2 kW) olan bir ütü 2 saat çalışırsa 2 × 2 = <strong>4 kWh</strong> enerji harcar.</p>
+        <p class="kutu kutu-ornek"><strong>Örnek:</strong> Gücü 2000 W (2 kW) olan bir ütü 2 saat çalışırsa 2 × 2 = <strong>4 kWh</strong> enerji harcar.</p>
         <p><strong>Enerji tasarrufu:</strong> Aynı ışığı veren LED ampuller, eski akkor ampullere göre çok daha az enerji
           harcar. Elektrikli ev aletlerini alırken <strong>enerji kimlik etiketine</strong> bakmalı ve enerji verimliliği
           yüksek olanları (A sınıfı gibi) tercih etmeliyiz.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="santraller">Elektrik Enerjisi Nerede Üretilir?</h2>
 
         <p>Elektrik enerjisi <strong>santrallerde</strong> üretilir. Çoğu santralde bir türbin döndürülür; türbine bağlı
@@ -199,6 +214,7 @@
           Rüzgâr ve güneş enerjisi temizdir, ancak rüzgârın esmediği ve güneşin olmadığı zamanlarda üretim azalır.
           Bu yüzden <strong>yenilenebilir enerji kaynaklarının</strong> kullanımını artırmak ve enerjiyi tasarruflu
           kullanmak çok önemlidir.</p>
+        </section>
 
         <div class="deney-kutu">
           <div class="ikon">⚡</div>

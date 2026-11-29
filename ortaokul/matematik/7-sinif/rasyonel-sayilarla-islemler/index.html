@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/matematik/7-sinif/">‹ 7. Sınıf Matematik</a>
+      <span class="kapak-simge" aria-hidden="true">🧮</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="7. Sınıf Matematik">Rasyonel Sayılarla İşlemler</h1></div>
       <p>Eksi bir sayıyla eksi bir sayıyı çarpınca neden artı çıkar? «Kural böyle» demek yok: bir örüntü kurup kendin göreceksin.</p>
       <div class="ybas-alt"><span>35 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,13 +51,16 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="problem">Probleme Başlarken</h2>
 
 <p><strong>Durum (hayalî):</strong> Dağ evinde sabah sıcaklık −6 °C. Öğlene kadar 11 °C yükseliyor, geceye kadar 9 °C düşüyor. Gece sıcaklığı kaç derece?</p>
 <p>Hemen işlem yapma. Önce üç soruyu cevapla:</p>
 <div class="kavramlar"><div class="kavram"><b>Ne verilmiş?</b><span>Başlangıç −6 °C; değişimler: +11 ve −9.</span></div><div class="kavram"><b>Ne isteniyor?</b><span>Gece sıcaklığı.</span></div><div class="kavram"><b>Hangi işlem, neden?</b><span>Yükselme ekleme, düşme çıkarma ile anlatılır.</span></div></div>
 <p>Dikey bir sayı doğrusu (termometre gibi) çiz, −6’dan başlayıp adımlarını göster ve problemi <strong>kendi cümlenle</strong> anlat. Cevaba geçmeden önce bir tahmin yaz. Bu sayfada işlemleri öğrenince sonucunu kontrol edeceksin.</p>
+        </section>
 
+        <section class="bolum">
         <h2 id="topla">Tam Sayılarla Toplama</h2>
 
 <p><strong>Sayı doğrusunda:</strong> İlk sayıdan başla. Eklediğin sayı pozitifse <strong>sağa</strong>, negatifse <strong>sola</strong> git. 2 + (−7) için 2’den 7 birim sola:</p>
@@ -66,9 +71,11 @@
 <p>Geriye 2 eksi pul kaldı: 3 + (−5) = −2.</p>
 <p><strong>Gördüğün örüntüden kural:</strong></p>
 <ul><li><strong>Aynı işaretli</strong> iki sayı: mutlak değerleri topla, ortak işareti yaz. (−4) + (−3) = −7.</li><li><strong>Farklı işaretli</strong> iki sayı: mutlak değerlerin büyüğünden küçüğünü çıkar; mutlak değeri büyük olanın işaretini yaz. 8 + (−3) = 5, (−8) + 3 = −5.</li><li><strong>Ters işaretli</strong> iki sayının toplamı 0’dır: 6 + (−6) = 0.</li></ul>
-<p><strong>Sen dene:</strong> (−5) + 5, (−2) + (−6) ve 9 + (−4) işlemlerini önce pul ya da sayı doğrusuyla yap, sonra kuralla kontrol et. Biri için bir hikâye uydur.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> (−5) + 5, (−2) + (−6) ve 9 + (−4) işlemlerini önce pul ya da sayı doğrusuyla yap, sonra kuralla kontrol et. Biri için bir hikâye uydur.</p>
 <details><summary>Cevabı göster</summary><p>0; −8; 5. Örnek hikâye: 9 lira paran var, 4 lira borcun var; borcu ödeyince 5 liran kalır.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="cikar">Tam Sayılarla Çıkarma</h2>
 
 <p><strong>Pullarla (+2) − (+6):</strong> 2 artı pulun içinden 6 artı pul çıkaramazsın. Değeri değiştirmeden <strong>4 sıfır çifti ekle</strong>: şimdi 6 artı, 4 eksi pulun var. 6 artıyı al; <strong>4 eksi</strong> kalır. Sonuç −4.</p>
@@ -77,20 +84,24 @@
 <p><strong>(−3) − (−5):</strong> 3 eksi pul koy. 5 eksi pul çıkarman gerekiyor, 2 eksik: 2 sıfır çifti ekle. 5 eksi pulu al; 2 artı pul kalır. (−3) − (−5) = (−3) + 5 = 2.</p>
 <p><strong>Fark ne demek?</strong> «4 °C ile −7 °C arasında kaç derece fark var?» sorusunun cevabı 4 − (−7) = 4 + 7 = <strong>11</strong>’dir. Sayı doğrusunda −7’den 4’e 11 birim gidilir.</p>
 <p>Not: Pulları yalnız toplama ve çıkarmada kullanıyoruz. Çarpma ve bölmede başka bir yol izleyeceğiz.</p>
-<p><strong>Sen dene:</strong> 3 − 10, (−8) − 2 ve (−1) − (−9) işlemlerini toplamaya çevirip yap. Sonuçlarını toplama ile kontrol et (fark + çıkan = eksilen).</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> 3 − 10, (−8) − 2 ve (−1) − (−9) işlemlerini toplamaya çevirip yap. Sonuçlarını toplama ile kontrol et (fark + çıkan = eksilen).</p>
 <details><summary>Cevabı göster</summary><p>−7 (kontrol: −7 + 10 = 3); −10 (−10 + 2 = −8); 8 (8 + (−9) = −1).</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="carp">Tam Sayılarla Çarpma: Örüntüyü İzle</h2>
 
 <p><strong>Pozitif · negatif:</strong> 4 · (−3), dört tane −3’ün toplamıdır: (−3) + (−3) + (−3) + (−3) = −12.</p>
 <p>Şimdi birinci çarpanı birer birer azaltalım ve sonuçlara bakalım:</p>
 <div class="tablo-kap"><table><tr><th>İşlem</th><th>Sonuç</th></tr><tr><td>3 · (−3)</td><td>−9</td></tr><tr><td>2 · (−3)</td><td>−6</td></tr><tr><td>1 · (−3)</td><td>−3</td></tr><tr><td>0 · (−3)</td><td>0</td></tr><tr><td>(−1) · (−3)</td><td><strong>?</strong></td></tr><tr><td>(−2) · (−3)</td><td><strong>?</strong></td></tr></table></div>
-<p><strong>Tahmin et:</strong> Sonuçlar her satırda kaç artıyor? Soru işaretlerine ne gelmeli?</p>
+<p class="kutu kutu-dene"><strong>Tahmin et:</strong> Sonuçlar her satırda kaç artıyor? Soru işaretlerine ne gelmeli?</p>
 <details><summary>Cevabı göster</summary><p>Her satırda 3 artıyor: −9, −6, −3, 0, <strong>3</strong>, <strong>6</strong>. Örüntü sürsün istiyorsak iki negatifin çarpımı pozitif olmalı. Bu, kuralın neden böyle seçildiğini gösteren bir gerekçedir.</p></details>
 <div class="formul">Aynı işaretli iki sayının çarpımı pozitif, farklı işaretli iki sayının çarpımı negatiftir.<small>Çarpanlar sıfırdan farklıyken. Çarpanlardan biri 0 ise sonuç 0’dır.</small></div>
-<p><strong>Sen dene:</strong> (−5) · 6, (−4) · (−9), 7 · 0. Sonra kendi örüntünü kur: 2 · (−5), 1 · (−5), … diye aşağı in.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> (−5) · 6, (−4) · (−9), 7 · 0. Sonra kendi örüntünü kur: 2 · (−5), 1 · (−5), … diye aşağı in.</p>
 <details><summary>Cevabı göster</summary><p>−30; 36; 0. Örüntü: −10, −5, 0, 5, 10.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="bol">Tam Sayılarla Bölme</h2>
 
 <p>Bölme, çarpmanın tersidir: <strong>(−20) ÷ 4 = ?</strong> demek, «4’ü hangi sayıyla çarparsam −20 olur?» demektir. 4 · (−5) = −20 olduğundan bölüm −5’tir.</p>
@@ -98,19 +109,23 @@
 <p>İşaret kuralı çarpmadakiyle aynıdır: aynı işaretlerde bölüm pozitif, farklı işaretlerde negatiftir.</p>
 <div class="bilgi"><div>0 ÷ (−7) = 0’dır; ama <strong>bir sayı 0’a bölünemez.</strong> (−7) ÷ 0 = ? için 0 ile çarpılınca −7 veren bir sayı gerekirdi; böyle bir sayı yoktur.</div></div>
 <p>Her bölümün sonucu tam sayı olmak zorunda değildir: (−7) ÷ 2 = <span class="bitisik">−<span class="kesir" role="img" aria-label="7 bölü 2"><span class="ks"><span>7</span><span>2</span></span></span></span> bir rasyonel sayıdır.</p>
-<p><strong>Sen dene:</strong> 36 ÷ (−4), (−45) ÷ (−5), (−9) ÷ 6. Her birini çarpma ile kontrol et.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> 36 ÷ (−4), (−45) ÷ (−5), (−9) ÷ 6. Her birini çarpma ile kontrol et.</p>
 <details><summary>Cevabı göster</summary><p>−9; 9; <span class="bitisik">−<span class="kesir" role="img" aria-label="3 bölü 2"><span class="ks"><span>3</span><span>2</span></span></span></span> (= −1,5).</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="rtopla">Rasyonel Sayılarla Toplama ve Çıkarma</h2>
 
 <p>Kesirlerle bildiğin yol aynı: <strong>paydaları eşitle</strong>, sonra payları tam sayı kurallarıyla topla ya da çıkar. İşaretlere tam sayılardaki gibi davran.</p>
-<p><strong>Örnek 1:</strong> <span class="bitisik">−<span class="kesir" role="img" aria-label="3 bölü 4"><span class="ks"><span>3</span><span>4</span></span></span></span> + <span class="bitisik"><span class="kesir" role="img" aria-label="5 bölü 6"><span class="ks"><span>5</span><span>6</span></span></span>.</span> Ortak payda 12: <span class="bitisik">−<span class="kesir" role="img" aria-label="9 bölü 12"><span class="ks"><span>9</span><span>12</span></span></span></span> + <span class="bitisik"><span class="kesir" role="img" aria-label="10 bölü 12"><span class="ks"><span>10</span><span>12</span></span></span></span> = <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 12"><span class="ks"><span>1</span><span>12</span></span></span>.</span></p>
-<p><strong>Örnek 2:</strong> <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 2"><span class="ks"><span>1</span><span>2</span></span></span></span> − <span class="bitisik"><span class="kesir" role="img" aria-label="4 bölü 5"><span class="ks"><span>4</span><span>5</span></span></span></span> = <span class="bitisik"><span class="kesir" role="img" aria-label="5 bölü 10"><span class="ks"><span>5</span><span>10</span></span></span></span> − <span class="bitisik"><span class="kesir" role="img" aria-label="8 bölü 10"><span class="ks"><span>8</span><span>10</span></span></span></span> = <span class="bitisik">−<span class="kesir" role="img" aria-label="3 bölü 10"><span class="ks"><span>3</span><span>10</span></span></span>.</span> Büyük sayıyı küçükten çıkardığımız için sonuç negatif: tahminle uyuşuyor.</p>
-<p><strong>Örnek 3 (ondalık):</strong> −2,5 + 1,75 = −0,75. İşaretler farklı; mutlak değerlerin farkı 2,50 − 1,75 = 0,75 ve büyük olan −2,5 olduğu için sonuç negatif. Virgülleri alt alta getir.</p>
+<p class="kutu kutu-ornek"><strong>Örnek 1:</strong> <span class="bitisik">−<span class="kesir" role="img" aria-label="3 bölü 4"><span class="ks"><span>3</span><span>4</span></span></span></span> + <span class="bitisik"><span class="kesir" role="img" aria-label="5 bölü 6"><span class="ks"><span>5</span><span>6</span></span></span>.</span> Ortak payda 12: <span class="bitisik">−<span class="kesir" role="img" aria-label="9 bölü 12"><span class="ks"><span>9</span><span>12</span></span></span></span> + <span class="bitisik"><span class="kesir" role="img" aria-label="10 bölü 12"><span class="ks"><span>10</span><span>12</span></span></span></span> = <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 12"><span class="ks"><span>1</span><span>12</span></span></span>.</span></p>
+<p class="kutu kutu-ornek"><strong>Örnek 2:</strong> <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 2"><span class="ks"><span>1</span><span>2</span></span></span></span> − <span class="bitisik"><span class="kesir" role="img" aria-label="4 bölü 5"><span class="ks"><span>4</span><span>5</span></span></span></span> = <span class="bitisik"><span class="kesir" role="img" aria-label="5 bölü 10"><span class="ks"><span>5</span><span>10</span></span></span></span> − <span class="bitisik"><span class="kesir" role="img" aria-label="8 bölü 10"><span class="ks"><span>8</span><span>10</span></span></span></span> = <span class="bitisik">−<span class="kesir" role="img" aria-label="3 bölü 10"><span class="ks"><span>3</span><span>10</span></span></span>.</span> Büyük sayıyı küçükten çıkardığımız için sonuç negatif: tahminle uyuşuyor.</p>
+<p class="kutu kutu-ornek"><strong>Örnek 3 (ondalık):</strong> −2,5 + 1,75 = −0,75. İşaretler farklı; mutlak değerlerin farkı 2,50 − 1,75 = 0,75 ve büyük olan −2,5 olduğu için sonuç negatif. Virgülleri alt alta getir.</p>
 <p><strong>Sayı doğrusu temsili:</strong> <span class="bitisik">−<span class="kesir" role="img" aria-label="3 bölü 4"><span class="ks"><span>3</span><span>4</span></span></span>’ten</span> sağa <span class="bitisik"><span class="kesir" role="img" aria-label="5 bölü 6"><span class="ks"><span>5</span><span>6</span></span></span></span> gidince 0’ı biraz geçersin. İşlemden önce sonucun <em>işaretini ve yaklaşık büyüklüğünü</em> tahmin etmek hatayı yakalar.</p>
-<p><strong>Sen dene:</strong> <span class="bitisik">−<span class="kesir" role="img" aria-label="2 bölü 3"><span class="ks"><span>2</span><span>3</span></span></span></span> − <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 4"><span class="ks"><span>1</span><span>4</span></span></span></span> ve 1<span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 2"><span class="ks"><span>1</span><span>2</span></span></span></span> + (−2<span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 4"><span class="ks"><span>3</span><span>4</span></span></span></span>). Önce işareti tahmin et.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> <span class="bitisik">−<span class="kesir" role="img" aria-label="2 bölü 3"><span class="ks"><span>2</span><span>3</span></span></span></span> − <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 4"><span class="ks"><span>1</span><span>4</span></span></span></span> ve 1<span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 2"><span class="ks"><span>1</span><span>2</span></span></span></span> + (−2<span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 4"><span class="ks"><span>3</span><span>4</span></span></span></span>). Önce işareti tahmin et.</p>
 <details><summary>Cevabı göster</summary><p><span class="bitisik">−<span class="kesir" role="img" aria-label="11 bölü 12"><span class="ks"><span>11</span><span>12</span></span></span>.</span> İkincisi: <span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 2"><span class="ks"><span>3</span><span>2</span></span></span></span> − <span class="bitisik"><span class="kesir" role="img" aria-label="11 bölü 4"><span class="ks"><span>11</span><span>4</span></span></span></span> = <span class="bitisik">−<span class="kesir" role="img" aria-label="5 bölü 4"><span class="ks"><span>5</span><span>4</span></span></span>.</span></p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="rcarp">Rasyonel Sayılarla Çarpma ve Bölme</h2>
 
 <p><strong>Çarpma:</strong> Önce işarete karar ver, sonra paylar kendi arasında, paydalar kendi arasında çarpılır.</p>
@@ -119,49 +134,58 @@
 <div class="formul">Bir sayıya bölmek, o sayının <strong>çarpmaya göre tersiyle</strong> çarpmaktır.<small><span class="bitisik"><span class="kesir" role="img" aria-label="a bölü b"><span class="ks"><span>a</span><span>b</span></span></span></span> sayısının tersi <span class="bitisik"><span class="kesir" role="img" aria-label="b bölü a"><span class="ks"><span>b</span><span>a</span></span></span>’dır</span> (a ve b sıfırdan farklı). 0’ın çarpmaya göre tersi yoktur.</small></div>
 <p>İşaretli örnek: <span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 4"><span class="ks"><span>3</span><span>4</span></span></span></span> ÷ (<span class="bitisik">−<span class="kesir" role="img" aria-label="1 bölü 8"><span class="ks"><span>1</span><span>8</span></span></span></span>) = <span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 4"><span class="ks"><span>3</span><span>4</span></span></span></span> · (−8) = −6.</p>
 <p>Ondalık sayılarda da işaret kuralı aynıdır: (−0,6) · 0,5 = −0,3.</p>
-<p><strong>Sen dene:</strong> (<span class="bitisik">−<span class="kesir" role="img" aria-label="4 bölü 7"><span class="ks"><span>4</span><span>7</span></span></span></span>) · (<span class="bitisik">−<span class="kesir" role="img" aria-label="14 bölü 8"><span class="ks"><span>14</span><span>8</span></span></span></span>), <span class="bitisik"><span class="kesir" role="img" aria-label="5 bölü 9"><span class="ks"><span>5</span><span>9</span></span></span></span> ÷ (<span class="bitisik">−<span class="kesir" role="img" aria-label="10 bölü 3"><span class="ks"><span>10</span><span>3</span></span></span></span>), (−2,4) ÷ (−0,6).</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> (<span class="bitisik">−<span class="kesir" role="img" aria-label="4 bölü 7"><span class="ks"><span>4</span><span>7</span></span></span></span>) · (<span class="bitisik">−<span class="kesir" role="img" aria-label="14 bölü 8"><span class="ks"><span>14</span><span>8</span></span></span></span>), <span class="bitisik"><span class="kesir" role="img" aria-label="5 bölü 9"><span class="ks"><span>5</span><span>9</span></span></span></span> ÷ (<span class="bitisik">−<span class="kesir" role="img" aria-label="10 bölü 3"><span class="ks"><span>10</span><span>3</span></span></span></span>), (−2,4) ÷ (−0,6).</p>
 <details><summary>Cevabı göster</summary><p>1; <span class="bitisik">−<span class="kesir" role="img" aria-label="1 bölü 6"><span class="ks"><span>1</span><span>6</span></span></span>;</span> 4.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="ozellik">İşi Kolaylaştıran Özellikler</h2>
 
 <div class="tablo-kap"><table><tr><th>Özellik</th><th>Toplama ve çarpmada</th></tr><tr><td><strong>Değişme</strong></td><td>a + b = b + a<br>a · b = b · a</td></tr><tr><td><strong>Birleşme</strong></td><td>(a + b) + c = a + (b + c)<br>(a · b) · c = a · (b · c)</td></tr><tr><td><strong>Etkisiz eleman</strong></td><td>Toplamada 0: a + 0 = a<br>Çarpmada 1: a · 1 = a</td></tr><tr><td><strong>Ters eleman</strong></td><td>a + (−a) = 0<br>a ≠ 0 ise a · (1 ÷ a) = 1</td></tr></table></div>
 <p>Çıkarma ve bölmede değişme özelliği <strong>yoktur</strong>: 5 − 2 = 3 ama 2 − 5 = −3; 8 ÷ 2 = 4 ama 2 ÷ 8 = <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 4"><span class="ks"><span>1</span><span>4</span></span></span>.</span></p>
 <p><strong>Akıllı hesap:</strong> <span class="bitisik">−<span class="kesir" role="img" aria-label="7 bölü 9"><span class="ks"><span>7</span><span>9</span></span></span></span> + <span class="bitisik"><span class="kesir" role="img" aria-label="5 bölü 4"><span class="ks"><span>5</span><span>4</span></span></span></span> + <span class="bitisik"><span class="kesir" role="img" aria-label="7 bölü 9"><span class="ks"><span>7</span><span>9</span></span></span></span> işleminde yerleri değiştirip ters elemanları yan yana getir: sonuç doğrudan <span class="bitisik"><span class="kesir" role="img" aria-label="5 bölü 4"><span class="ks"><span>5</span><span>4</span></span></span>.</span> (−25) · 17 · (−4) için önce (−25) · (−4) = 100, sonra 100 · 17 = 1700.</p>
-<p><strong>Sen dene:</strong> <span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 8"><span class="ks"><span>3</span><span>8</span></span></span></span> · (<span class="bitisik">−<span class="kesir" role="img" aria-label="5 bölü 11"><span class="ks"><span>5</span><span>11</span></span></span></span>) · <span class="bitisik"><span class="kesir" role="img" aria-label="8 bölü 3"><span class="ks"><span>8</span><span>3</span></span></span></span> işlemini özellikleri kullanarak yap. Hangi özellikleri kullandın?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> <span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 8"><span class="ks"><span>3</span><span>8</span></span></span></span> · (<span class="bitisik">−<span class="kesir" role="img" aria-label="5 bölü 11"><span class="ks"><span>5</span><span>11</span></span></span></span>) · <span class="bitisik"><span class="kesir" role="img" aria-label="8 bölü 3"><span class="ks"><span>8</span><span>3</span></span></span></span> işlemini özellikleri kullanarak yap. Hangi özellikleri kullandın?</p>
 <details><summary>Cevabı göster</summary><p><span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 8"><span class="ks"><span>3</span><span>8</span></span></span></span> · <span class="bitisik"><span class="kesir" role="img" aria-label="8 bölü 3"><span class="ks"><span>8</span><span>3</span></span></span></span> = 1 olduğundan sonuç <span class="bitisik">−<span class="kesir" role="img" aria-label="5 bölü 11"><span class="ks"><span>5</span><span>11</span></span></span>.</span> Değişme, birleşme, ters eleman ve etkisiz eleman.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="us">Tekrarlı Çarpım: Üslü Yazılış</h2>
 
 <p>Bir sayının kendisiyle tekrar tekrar çarpımını üslü yazarız. Üs, o sayının <strong>kaç kez çarpan olduğunu</strong> söyler:</p>
 <div class="formul">(−2) · (−2) · (−2) = (−2)³ = −8<br><span class="bitisik"><span class="kesir" role="img" aria-label="2 bölü 5"><span class="ks"><span>2</span><span>5</span></span></span></span> · <span class="bitisik"><span class="kesir" role="img" aria-label="2 bölü 5"><span class="ks"><span>2</span><span>5</span></span></span></span> = (<span class="bitisik"><span class="kesir" role="img" aria-label="2 bölü 5"><span class="ks"><span>2</span><span>5</span></span></span></span>)² = <span class="bitisik"><span class="kesir" role="img" aria-label="4 bölü 25"><span class="ks"><span>4</span><span>25</span></span></span></span></div>
 <p><strong>Ayraca dikkat:</strong></p>
 <div class="tablo-kap"><table><tr><th>Yazılış</th><th>Ne çarpılıyor?</th><th>Değer</th></tr><tr><td>(−3)²</td><td>(−3) · (−3)</td><td>9</td></tr><tr><td>−3²</td><td>−(3 · 3)</td><td>−9</td></tr></table></div>
-<p><strong>Keşfet:</strong> (−1)¹, (−1)², (−1)³, (−1)⁴ değerlerini yaz. Negatif bir sayının üssü çift ya da tek olunca sonucun işareti ne oluyor? Neden?</p>
+<p class="kutu kutu-dene"><strong>Keşfet:</strong> (−1)¹, (−1)², (−1)³, (−1)⁴ değerlerini yaz. Negatif bir sayının üssü çift ya da tek olunca sonucun işareti ne oluyor? Neden?</p>
 <details><summary>Cevabı göster</summary><p>−1, 1, −1, 1. Negatif çarpanlar ikişerli eşleşince pozitif olur. Üs çiftse sonuç pozitif, tekse bir negatif çarpan eşsiz kalır ve sonuç negatiftir (üs pozitif tam sayı).</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="cok">Birden Çok İşlem: Hangisi Önce?</h2>
 
 <ol><li><strong>Ayraç</strong> içi.</li><li><strong>Üslü</strong> nicelik.</li><li><strong>Çarpma ve bölme</strong>, soldan sağa.</li><li><strong>Toplama ve çıkarma</strong>, soldan sağa.</li></ol>
 <p><strong>Kesir çizgisi de bir ayraçtır:</strong> payın tamamı ve paydanın tamamı ayrı ayrı hesaplanır, sonra bölünür.</p>
 <div class="formul"><span class="bitisik"><span class="kesir" role="img" aria-label="10−25 bölü 3"><span class="ks"><span>10−25</span><span>3</span></span></span></span> = (10 − 25) ÷ 3 = −5</div>
 <p>Karışıklığı önlemek için önce yapmak istediğin işlemi <strong>ayraçla belirt.</strong> Örnek: «−2 ile 6’nın toplamını −5 ile çarp, sonuca 7 ekle» cümlesi (−2 + 6) · (−5) + 7 olarak yazılır: 4 · (−5) = −20, sonra −20 + 7 = −13.</p>
-<p><strong>Hata bul:</strong> Bir öğrenci −8 + 5 · (−2) işlemini «−8 + 5 = −3, sonra −3 · (−2) = 6» diye çözmüş. Yanlışı bul ve düzelt. Öğrencinin istediği işlem sırası için ayracı nereye koyman gerekirdi?</p>
+<p class="kutu kutu-dene"><strong>Hata bul:</strong> Bir öğrenci −8 + 5 · (−2) işlemini «−8 + 5 = −3, sonra −3 · (−2) = 6» diye çözmüş. Yanlışı bul ve düzelt. Öğrencinin istediği işlem sırası için ayracı nereye koyman gerekirdi?</p>
 <details><summary>Cevabı göster</summary><p>Çarpma önce yapılır: 5 · (−2) = −10, −8 + (−10) = −18. Öğrencinin sırası için (−8 + 5) · (−2) yazılmalıydı.</p></details>
-<p><strong>Sen dene:</strong> <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 2"><span class="ks"><span>1</span><span>2</span></span></span></span> − <span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 4"><span class="ks"><span>3</span><span>4</span></span></span></span> · <span class="bitisik"><span class="kesir" role="img" aria-label="2 bölü 3"><span class="ks"><span>2</span><span>3</span></span></span></span> ve (<span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 2"><span class="ks"><span>1</span><span>2</span></span></span></span> − <span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 4"><span class="ks"><span>3</span><span>4</span></span></span></span>) · <span class="bitisik"><span class="kesir" role="img" aria-label="2 bölü 3"><span class="ks"><span>2</span><span>3</span></span></span></span> işlemlerini yap, sonuçları karşılaştır.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 2"><span class="ks"><span>1</span><span>2</span></span></span></span> − <span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 4"><span class="ks"><span>3</span><span>4</span></span></span></span> · <span class="bitisik"><span class="kesir" role="img" aria-label="2 bölü 3"><span class="ks"><span>2</span><span>3</span></span></span></span> ve (<span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 2"><span class="ks"><span>1</span><span>2</span></span></span></span> − <span class="bitisik"><span class="kesir" role="img" aria-label="3 bölü 4"><span class="ks"><span>3</span><span>4</span></span></span></span>) · <span class="bitisik"><span class="kesir" role="img" aria-label="2 bölü 3"><span class="ks"><span>2</span><span>3</span></span></span></span> işlemlerini yap, sonuçları karşılaştır.</p>
 <details><summary>Cevabı göster</summary><p>İlki <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 2"><span class="ks"><span>1</span><span>2</span></span></span></span> − <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 2"><span class="ks"><span>1</span><span>2</span></span></span></span> = 0. İkincisi <span class="bitisik">−<span class="kesir" role="img" aria-label="1 bölü 4"><span class="ks"><span>1</span><span>4</span></span></span></span> · <span class="bitisik"><span class="kesir" role="img" aria-label="2 bölü 3"><span class="ks"><span>2</span><span>3</span></span></span></span> = <span class="bitisik">−<span class="kesir" role="img" aria-label="1 bölü 6"><span class="ks"><span>1</span><span>6</span></span></span>.</span></p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="coz">Problem Çöz, Kontrol Et, Genelle</h2>
 
-<p><strong>Problem (hayalî):</strong> Bir dalgıç deniz yüzeyinden başlayıp 6 dakika boyunca her dakika 3,5 m iniyor. Sonra 8 m yükseliyor. Şimdi hangi konumda?</p>
+<p class="kutu kutu-dene"><strong>Problem (hayalî):</strong> Bir dalgıç deniz yüzeyinden başlayıp 6 dakika boyunca her dakika 3,5 m iniyor. Sonra 8 m yükseliyor. Şimdi hangi konumda?</p>
 <ul><li><strong>Verilen:</strong> başlangıç 0; dakikada −3,5 m, 6 dakika; sonra +8 m.</li><li><strong>İstenen:</strong> son konum.</li><li><strong>Temsil:</strong> dikey sayı doğrusu; yüzey 0.</li><li><strong>Strateji ve çözüm:</strong> 6 · (−3,5) + 8 = −21 + 8 = <strong>−13</strong>. Dalgıç yüzeyin 13 m altında.</li><li><strong>Kontrol:</strong> Geriye git: −13’ten 8 m in: −21. −21 ÷ 6 = −3,5. Tutuyor.</li><li><strong>Başka yol:</strong> Önce derinlikleri pozitif say: 21 m iniş, 8 m çıkış, 21 − 8 = 13 m derinde.</li></ul>
 <p><strong>Başa dön:</strong> Sayfanın başındaki dağ evi problemini aynı adımlarla çöz ve tahminini kontrol et.</p>
 <details><summary>Cevabı göster</summary><p>−6 + 11 − 9 = −4 °C. İkinci yol: net değişim 11 − 9 = 2; −6 + 2 = −4.</p></details>
-<p><strong>Tasarruf problemi (hayalî):</strong> Zeynep’in kumbarasında 60 lira var. 6 hafta boyunca her hafta 45 lira ekliyor. Almak istediği oyun seti bir mağazada 340 lira; başka bir mağazada 380 liralık etiket fiyatının <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 5"><span class="ks"><span>1</span><span>5</span></span></span>’i</span> indirimde. Parası yeter mi, hangisi daha uygun? Stratejini yaz, çöz ve bir yetişkinle fiyat araştırmasının neden önemli olduğunu konuş.</p>
+<p class="kutu kutu-dene"><strong>Tasarruf problemi (hayalî):</strong> Zeynep’in kumbarasında 60 lira var. 6 hafta boyunca her hafta 45 lira ekliyor. Almak istediği oyun seti bir mağazada 340 lira; başka bir mağazada 380 liralık etiket fiyatının <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 5"><span class="ks"><span>1</span><span>5</span></span></span>’i</span> indirimde. Parası yeter mi, hangisi daha uygun? Stratejini yaz, çöz ve bir yetişkinle fiyat araştırmasının neden önemli olduğunu konuş.</p>
 <details><summary>Cevabı göster</summary><p>Birikim 60 + 6 · 45 = 330 lira. İkinci mağazada indirim 76, fiyat 304 lira. İkinci mağaza uygun; parası yeter ve 26 lira artar. Birinci mağaza için 10 lirası eksik kalırdı.</p></details>
 <h3>Genellemeni sına</h3>
 <p>«Bir sayıyı başka bir sayıyla çarpınca sonuç büyür» doğru mu? Pozitif, negatif ve 0 ile 1 arasındaki sayılarla dene. Doğru olması için hangi koşul gerekir?</p>
 <details><summary>Cevabı göster</summary><p>Her zaman doğru değil: 10 · <span class="bitisik"><span class="kesir" role="img" aria-label="1 bölü 2"><span class="ks"><span>1</span><span>2</span></span></span></span> = 5 ve 10 · (−2) = −20 küçülür. Çarpılan sayı pozitif ve çarpan 1’den büyükse sonuç büyür. Negatif bir sayı 1’den büyük bir sayıyla çarpılırsa sonuç küçülür: (−10) · 2 = −20.</p></details>
-<p><strong>Problem kur (istersen grupça):</strong> Cevabı <span class="bitisik">−<span class="kesir" role="img" aria-label="15 bölü 2"><span class="ks"><span>15</span><span>2</span></span></span></span> olan, borç, sıcaklık ya da derinlik içeren bir problem yaz. Arkadaşınla değiş tokuş yap; hangi stratejiyi neden seçtiğinizi anlatın. Sonra kendini değerlendir: Verileni ve isteneni yazdım mı? Sonucumu kontrol ettim mi? Takılınca yolumu değiştirdim mi?</p>
+<p class="kutu kutu-dene"><strong>Problem kur (istersen grupça):</strong> Cevabı <span class="bitisik">−<span class="kesir" role="img" aria-label="15 bölü 2"><span class="ks"><span>15</span><span>2</span></span></span></span> olan, borç, sıcaklık ya da derinlik içeren bir problem yaz. Arkadaşınla değiş tokuş yap; hangi stratejiyi neden seçtiğinizi anlatın. Sonra kendini değerlendir: Verileni ve isteneni yazdım mı? Sonucumu kontrol ettim mi? Takılınca yolumu değiştirdim mi?</p>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>

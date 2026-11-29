@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
 </head>
-<body class="y-konu" style="--d:#6d28d9;--da:#f1ebfd">
+<body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -40,6 +41,7 @@
   <section class="ybas">
     <div class="kap">
       <a class="geri" href="/ortaokul/matematik/5-sinif/">‹ 5. Sınıf Matematik</a>
+      <span class="kapak-simge" aria-hidden="true">⚖️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="5. Sınıf Matematik">İşlemlerle Cebirsel Düşünme</h1></div>
       <p>Eşitliğin iki tarafına aynı şeyi yapsak denge bozulur mu? 5² ile 5 × 2 aynı mı? Bir örüntünün 50. adımını nasıl buluruz?</p>
       <div class="ybas-alt"><span>15 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
@@ -49,6 +51,7 @@
   <main class="kap">
     <div class="yazi-duzen">
       <article class="yazi">
+        <section class="bolum">
         <h2 id="esitligin-korunumu">Eşitliğin Korunumu</h2>
 
 <p><strong>=</strong> işareti «sonuç budur» demek değildir; <strong>«iki taraf eşittir»</strong> demektir. Bunu dengede duran kefeli bir terazi gibi düşün: iki kefede aynı ağırlık vardır.</p>
@@ -60,12 +63,14 @@
 <li>İki tarafı 3'e böl: (9 + 3) ÷ 3 = 12 ÷ 3</li>
 </ul>
 <div class="formul">İki tarafa aynı sayıyı eklersen ya da iki taraftan aynı sayıyı çıkarırsan eşitlik korunur.<small>İki tarafı 0 hariç aynı sayıyla çarpar ya da bölersen de eşitlik korunur.</small></div>
-<p><strong>Örnek:</strong> 8 + 4 = □ + 5 eşitliğinde □ yerine ne yazılır?</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> 8 + 4 = □ + 5 eşitliğinde □ yerine ne yazılır?</p>
 <ol><li>Sol taraf 8 + 4 = 12'dir.</li><li>Sağ taraf da 12 olmalıdır.</li><li>7 + 5 = 12 olduğu için □ = 7'dir.</li></ol>
 <p>Kutuya hemen 12 yazarsan sağ taraf 12 + 5 = 17 olur ve eşitlik bozulur.</p>
-<p><strong>Sen dene:</strong> 6 + 5 = □ + 4 eşitliğinde kutuya hangi sayı gelir?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> 6 + 5 = □ + 4 eşitliğinde kutuya hangi sayı gelir?</p>
 <details><summary>Cevabı göster</summary><p>Sol taraf 11'dir. 7 + 4 = 11 olduğu için kutuya 7 gelir.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="degisme-birlestme">Değişme ve Birleşme Özellikleri</h2>
 
 <p><strong>Değişme özelliği:</strong> Toplananların ya da çarpanların yeri değişince sonuç değişmez: 25 + 48 = 48 + 25 ve 4 × 7 = 7 × 4.</p>
@@ -77,10 +82,12 @@
 <li>(48 − 25) − 3 = 20 iken 48 − (25 − 3) = 26'dır.</li>
 <li>(48 ÷ 6) ÷ 2 = 4 iken 48 ÷ (6 ÷ 2) = 16'dır.</li>
 </ul>
-<p><strong>Örnek:</strong> 25 + 48 = 45 + 28 eşitliği doğru mudur? İki tarafı hesapla: 73 = 73, doğrudur. Fakat sağdaki sayılar soldakilerin aynısı değildir; bu yüzden bu eşitlik <strong>değişme özelliğini göstermez</strong>. Değişme özelliği 25 + 48 = 48 + 25 eşitliğinde görülür.</p>
-<p><strong>Sen dene:</strong> (5 + 8) + 2 = 5 + (□ + 2) eşitliğinde kutuya hangi sayı gelir? Hangi özelliği kullandın?</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> 25 + 48 = 45 + 28 eşitliği doğru mudur? İki tarafı hesapla: 73 = 73, doğrudur. Fakat sağdaki sayılar soldakilerin aynısı değildir; bu yüzden bu eşitlik <strong>değişme özelliğini göstermez</strong>. Değişme özelliği 25 + 48 = 48 + 25 eşitliğinde görülür.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> (5 + 8) + 2 = 5 + (□ + 2) eşitliğinde kutuya hangi sayı gelir? Hangi özelliği kullandın?</p>
 <details><summary>Cevabı göster</summary><p>Kutuya 8 gelir. Toplamanın birleşme özelliğidir.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="dagilma">Dağılma Özelliği</h2>
 
 <p>Bir bahçede 4 sıra var. Her sırada 12 domates ve 3 biber fidesi dikili. Toplam fide sayısı 4 × (12 + 3) olarak yazılır. Dikili alanı iki parçaya ayırabilirsin:</p>
@@ -89,31 +96,37 @@
 <p>Aynı kural çıkarma için de geçerlidir: 4 × (12 − 3) = 4 × 12 − 4 × 3 = 48 − 12 = 36.</p>
 <p><strong>Zihinden işlem:</strong> 6 × 98 işlemini şöyle yapabilirsin:</p>
 <ol><li>98 = 100 − 2 diye düşün.</li><li>6 × 100 = 600 ve 6 × 2 = 12.</li><li>600 − 12 = 588.</li></ol>
-<p><strong>Sen dene:</strong> 5 × (10 + 2) işlemini dağılma özelliğiyle yap.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> 5 × (10 + 2) işlemini dağılma özelliğiyle yap.</p>
 <details><summary>Cevabı göster</summary><p>5 × 10 = 50 ve 5 × 2 = 10; toplam 60'tır.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="kus-ve-oncelik">Karesi, Küpü ve İşlem Önceliği</h2>
 
 <p>Bir sayının <strong>karesi</strong>, o sayının iki kez çarpan olarak yazılmasıdır: 5² = 5 × 5 = 25. <strong>Küpü</strong> ise üç kez çarpan olarak yazılmasıdır: 2³ = 2 × 2 × 2 = 8. 5², 5 × 2 demek değildir.</p>
 <p>Birden fazla işlem varsa şu sırayı izle:</p>
 <ol><li>Parantez içi</li><li>Üslü ifade</li><li>Çarpma ve bölme: eşit önceliklidir, <strong>soldan sağa</strong> yapılır</li><li>Toplama ve çıkarma: eşit önceliklidir, <strong>soldan sağa</strong> yapılır</li></ol>
 <p>3 paketin her birinde 4 defter var, ayrıca 2 tane de tek defter aldın: 2 + 3 × 4. Önce 3 × 4 = 12, sonra 2 + 12 = 14. Soldan başlayıp 5 × 4 = 20 bulmak yanlıştır.</p>
-<p><strong>Örnek:</strong> 24 ÷ 3 × 2 + 5²</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> 24 ÷ 3 × 2 + 5²</p>
 <ol><li>Üs: 5² = 25</li><li>Soldan sağa bölme ve çarpma: 24 ÷ 3 = 8, 8 × 2 = 16</li><li>Toplama: 16 + 25 = 41</li></ol>
 <p>(7 + 3) × 2² işleminde önce parantez (10), sonra üs (4), sonra çarpma yapılır: 40. 20 − 8 + 5 işleminde ise soldan sağa gidersin: 12 + 5 = 17.</p>
-<p><strong>Sen dene:</strong> 7 + 2 × 3² işleminin sonucu kaçtır?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> 7 + 2 × 3² işleminin sonucu kaçtır?</p>
 <details><summary>Cevabı göster</summary><p>3² = 9, 2 × 9 = 18, 7 + 18 = 25.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="problem-cumle">Problemden Sayı Cümlesine</h2>
 
 <p>Bir problemi sayı cümlesine çevirirken <strong>önce neyin bulunması gerektiğini</strong> düşün.</p>
-<p><strong>Örnek:</strong> Bir markette 6 pakette 8'er defter var. 10 defter satıldı. Kaç defter kaldı?</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Bir markette 6 pakette 8'er defter var. 10 defter satıldı. Kaç defter kaldı?</p>
 <ol><li>Önce toplam defter sayısı gerekir: 6 × 8.</li><li>Sonra satılanlar çıkarılır: 6 × 8 − 10.</li><li>48 − 10 = 38 defter kalır.</li></ol>
 <p>Tersini de yapabilirsin: sayı cümlesine uygun bir problem kur. <strong>4 + 3 × 5</strong> için: «4 topum vardı. 3 kutunun her birinden 5 top daha aldım.» Önce 3 × 5 = 15, sonra 4 + 15 = 19 top.</p>
 <p>Toplanan ya da çıkarılan miktarın çarpılacak grubun içinde olup olmadığına dikkat et. «Her kutuda 4 beyaz ve 3 kırmızı top var, 5 kutu aldım» cümlesi 5 × (4 + 3) olur; parantez gerekir.</p>
-<p><strong>Sen dene:</strong> 6 × 8 − 10 sayı cümlesine uygun bir problem kur.</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> 6 × 8 − 10 sayı cümlesine uygun bir problem kur.</p>
 <details><summary>Cevabı göster</summary><p>Örnek: 6 sırada 8'er sandalye vardı, 10 sandalye başka salona taşındı. Kaç sandalye kaldı? (38)</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="oruntuler">Sayı ve Şekil Örüntüleri</h2>
 
 <p>2, 4, 6, 8… örüntüsünde her adımda 2 artar. Terim = 2 × adım sayısı'dır.</p>
@@ -124,9 +137,11 @@
 <p>Her adımda 1 sabit kare (turuncu) vardır; mor sütunların sayısı adım sayısı kadardır ve her sütunda 3 kare bulunur.</p>
 <p><strong>Uzak adım:</strong> 20. adım 3 × 20 + 1 = 61'dir. Kuralın tamamını uygulamalısın.</p>
 <p>Bazı kurallarda sayı çıkarılır: 2, 7, 12, 17… için terim = 5 × adım sayısı − 3'tür. Bu yöntem artışı <strong>sabit</strong> olan örüntüler içindir; önce artışın hep aynı olduğunu kontrol et.</p>
-<p><strong>Sen dene:</strong> 4, 7, 10, 13… örüntüsü aynı kurala göre sürüyor. 30. terim kaçtır?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> 4, 7, 10, 13… örüntüsü aynı kurala göre sürüyor. 30. terim kaçtır?</p>
 <details><summary>Cevabı göster</summary><p>3 × 30 + 1 = 91.</p></details>
+        </section>
 
+        <section class="bolum">
         <h2 id="algoritma">Algoritma: Doğal Dil, Sözde Kod, Akış Şeması</h2>
 
 <p><strong>Algoritma</strong>, bir işi yapmak için izlenen sıralı adımlardır. Bu sözcük, bilim insanı Harizmi'nin adından gelir.</p>
@@ -136,11 +151,12 @@
 <p><strong>Akış şeması:</strong> Başla ve Bitir oval, giriş ve yazdırma paralelkenar, işlem dikdörtgen, karar eşkenar dörtgenle gösterilir. Geriye dönen ok <strong>döngüyü</strong> gösterir.</p>
 <figure class="msekil"><svg viewBox="0 0 282 570" style="max-width:340px" role="img" aria-label="Akış şeması: 1. Başla; 2. Kalan sayı olarak 22 al; 3. Kalandan 4 çıkar; 4. Kalan 4&#x27;ten küçük mü? (Hayır ise 3. kutuya dön); 5. Kalanı yazdır; 6. Bitir"><rect x="80" y="8" width="120" height="50" rx="25.0" fill="#dcfce7" stroke="#1e1b4b" stroke-width="2.5"/><text x="140" y="39.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">Başla</text><text x="6" y="38.0" text-anchor="start" font-size="15" font-weight="800" fill="#6d28d9">1.</text><line x1="140" y1="58" x2="140" y2="88" stroke="#1e1b4b" stroke-width="2.5" fill="none"/><polygon points="140,98 133,86 147,86" fill="#1e1b4b"/><polygon points="54,98 242,98 226,160 38,160" fill="#e0f2fe" stroke="#1e1b4b" stroke-width="2.5"/><text x="140" y="125.5" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">Kalan sayı olarak</text><text x="140" y="144.5" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">22 al</text><text x="6" y="134.0" text-anchor="start" font-size="15" font-weight="800" fill="#6d28d9">2.</text><line x1="140" y1="160" x2="140" y2="190" stroke="#1e1b4b" stroke-width="2.5" fill="none"/><polygon points="140,200 133,188 147,188" fill="#1e1b4b"/><rect x="44" y="200" width="192" height="50" fill="#ede9fe" stroke="#1e1b4b" stroke-width="2.5"/><text x="140" y="231.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">Kalandan 4 çıkar</text><text x="6" y="230.0" text-anchor="start" font-size="15" font-weight="800" fill="#6d28d9">3.</text><line x1="140" y1="250" x2="140" y2="280" stroke="#1e1b4b" stroke-width="2.5" fill="none"/><polygon points="140,290 133,278 147,278" fill="#1e1b4b"/><polygon points="140,290 248,336.0 140,382 32,336.0" fill="#fef3c7" stroke="#1e1b4b" stroke-width="2.5"/><text x="140" y="332.5" text-anchor="middle" font-size="16" font-weight="800" fill="#1e1b4b">Kalan 4'ten</text><text x="140" y="351.5" text-anchor="middle" font-size="16" font-weight="800" fill="#1e1b4b">küçük mü?</text><text x="6" y="341.0" text-anchor="start" font-size="15" font-weight="800" fill="#6d28d9">4.</text><line x1="140" y1="382" x2="140" y2="412" stroke="#1e1b4b" stroke-width="2.5" fill="none"/><polygon points="140,422 133,410 147,410" fill="#1e1b4b"/><text x="154" y="404" text-anchor="start" font-size="15" font-weight="800" fill="#047857">Evet</text><polygon points="54,422 242,422 226,472 38,472" fill="#e0f2fe" stroke="#1e1b4b" stroke-width="2.5"/><text x="140" y="453.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">Kalanı yazdır</text><text x="6" y="452.0" text-anchor="start" font-size="15" font-weight="800" fill="#6d28d9">5.</text><line x1="140" y1="472" x2="140" y2="502" stroke="#1e1b4b" stroke-width="2.5" fill="none"/><polygon points="140,512 133,500 147,500" fill="#1e1b4b"/><rect x="80" y="512" width="120" height="50" rx="25.0" fill="#fee2e2" stroke="#1e1b4b" stroke-width="2.5"/><text x="140" y="543.0" text-anchor="middle" font-size="17" font-weight="800" fill="#1e1b4b">Bitir</text><text x="6" y="542.0" text-anchor="start" font-size="15" font-weight="800" fill="#6d28d9">6.</text><polyline points="248,336.0 272,336.0 272,225.0 246,225.0" stroke="#1e1b4b" stroke-width="2.5" fill="none"/><polygon points="236,225.0 248,218.0 248,232.0" fill="#1e1b4b"/><text x="218" y="316.0" text-anchor="start" font-size="15" font-weight="800" fill="#b91c1c">Hayır</text></svg></figure>
 <p>4. kutudaki sorunun cevabı «Hayır» ise ok 3. kutuya döner, «Evet» ise aşağı iner.</p>
-<p><strong>Örnek:</strong> Adımları tabloya dönüştürelim.</p>
+<p class="kutu kutu-ornek"><strong>Örnek:</strong> Adımları tabloya dönüştürelim.</p>
 <div class="tablo-kap"><table><tr><th>Çıkarma sayısı</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr><tr><td>Kalan</td><td>18</td><td>14</td><td>10</td><td>6</td><td>2</td></tr></table></div>
 <p>2 yazdırılır. Bu algoritma tekrarlı çıkarmayla bölme yapar: 22 = 4 × 5 + 2. Beş kez çıkardın (bölüm 5) ve 2 kaldı.</p>
-<p><strong>Sen dene:</strong> Aynı algoritmaya 22 yerine 25 verilirse hangi sayı yazdırılır?</p>
+<p class="kutu kutu-dene"><strong>Sen dene:</strong> Aynı algoritmaya 22 yerine 25 verilirse hangi sayı yazdırılır?</p>
 <details><summary>Cevabı göster</summary><p>21, 17, 13, 9, 5, 1 bulunur. 1 yazdırılır.</p></details>
+        </section>
 
         <div class="ozet" id="ozet">
           <ul>
