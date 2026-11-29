@@ -147,3 +147,22 @@ body.y-kampus { background: #e1e0f0; }
 
 @media (prefers-reduced-motion: reduce) { .y-kampus * { transition: none !important; } }
 @media print { .a-kahraman, .a-hizli { display: none !important; } }
+
+/* --- «Kaldığın yerden devam et»: Günün Bilgisi ile aynı dilde ince lacivert şerit --- */
+.y-kampus .a-panel .a-devam { display: flex; align-items: center; gap: 12px; padding: 8px 10px; border: 0; border-radius: 16px; background: linear-gradient(100deg, #061c47, #0b336f); color: #fff; text-decoration: none; box-shadow: 0 6px 16px rgba(6, 28, 71, .25); transition: transform .15s, box-shadow .15s; }
+.y-kampus .a-panel .a-devam[hidden] { display: none; }
+.a-devam::after { content: none; }
+.a-devam-sim { display: flex; align-items: center; justify-content: center; width: 42px; height: 42px; flex: none; border-radius: 12px; background: #be123c; font-style: normal; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .35); }
+.a-devam-sim .si { width: 24px; height: 24px; color: #fff; }
+.a-devam > span { display: flex; flex: 1; min-width: 0; flex-direction: column; line-height: 1.3; }
+.y-kampus .a-devam small { color: #b9d0ff; font-size: .76rem; font-weight: 800; }
+.a-devam b { color: #fff; font-size: 1rem; font-weight: 900; }
+.a-devam em { display: flex; align-items: center; justify-content: center; gap: 6px; flex: none; min-height: 40px; padding: 0 16px; border-radius: 99px; background: #ffd21f; color: #0a1f4d; font-style: normal; font-weight: 900; font-size: .9rem; white-space: nowrap; }
+.a-devam u { text-decoration: none; font-size: 1.1rem; }
+@media (hover: hover) { .y-kampus .a-panel .a-devam:hover { transform: translateY(-2px); box-shadow: 0 12px 24px rgba(6, 28, 71, .35); } .a-devam:hover em { background: #ffdf55; } }
+@media (max-width: 480px) { .a-devam em { width: 40px; padding: 0; font-size: 0; } .a-devam u { font-size: 1.2rem; } .a-devam b { font-size: .95rem; } }
+@media (min-width: 900px) {
+  .a-devam > span { flex-direction: row; align-items: baseline; gap: 14px; }
+  .y-kampus .a-devam small { flex: none; padding-right: 14px; border-right: 2px solid rgba(255, 255, 255, .3); font-size: .88rem; }
+  .a-devam b { font-size: 1.08rem; }
+}

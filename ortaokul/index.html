@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="/ortak/css/ortaokul2.css">
   <link rel="preload" as="image" href="/ortak/img/ortaokul/kahraman.webp">
 </head>
-<body class="y-ortaokul y-o2">
+<body class="y-ortaokul y-o2 y-o3">
   <header class="yust">
     <div class="kap yust-ic">
       <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
@@ -54,7 +54,6 @@
     <div class="o-ic o-panel">
       <div class="o-panel-bas">
         <div class="o-baslik"><img src="/ortak/img/ortaokul/kep.webp" width="59" height="37" alt="" decoding="async"><div><h1>Ortaokul</h1><p>5-8. sınıf · LGS</p></div></div>
-        <ul class="o-bilgi"><li><img src="/ortak/img/ortaokul/kitap.webp" width="37" height="34" alt="" decoding="async"><span><b>Konu Anlatımı</b><small>Özet ve testlerle</small></span></li><li><img src="/ortak/img/ortaokul/oyun.webp" width="47" height="33" alt="" decoding="async"><span><b>Etkileşimli İçerik</b><small>Testler ve Fen oyunları</small></span></li><li><img src="/ortak/img/ortaokul/deney.webp" width="38" height="40" alt="" decoding="async"><span><b>Deneyler</b><small>Uygula, keşfet</small></span></li><li><img src="/ortak/img/ortaokul/hedef.webp" width="44" height="40" alt="" decoding="async"><span><b>LGS Hazırlık</b><small>8. sınıf konuları</small></span></li></ul>
       </div>
       <h2 class="o-etiket">Sınıfını Seç</h2>
       <ul class="o-siniflar">
@@ -63,6 +62,23 @@
         <li><a class="o-sinif o-s7" href="/ortaokul/7-sinif/"><img class="o-cizim" src="/ortak/img/ortaokul/v2/sinif7.webp" width="202" height="129" alt="" decoding="async"><span class="o-sinif-yazi"><b>7.</b><span>Sınıf</span></span><i aria-hidden="true">→</i></a></li>
         <li><a class="o-sinif o-s8" href="/ortaokul/8-sinif/"><img class="o-cizim" src="/ortak/img/ortaokul/v2/sinif8.webp" width="144" height="129" alt="" decoding="async"><span class="o-sinif-yazi"><b>8.<small>Sınıf</small></b><span>LGS</span></span><i aria-hidden="true">→</i></a></li>
       </ul>
+      <ul class="o-baglanti">
+        <li><button type="button" class="o-kart o-k1" aria-expanded="false" aria-controls="o-dersbag"><img src="/ortak/img/ortaokul/kitap.webp" width="37" height="34" alt="" decoding="async"><span><b>Konu Anlatımı</b><small>Dersini seç, konunu oku</small></span><i aria-hidden="true">▾</i></button></li>
+        <li><a class="o-kart o-k2" href="/ortaokul/fen/oyunlar/"><img src="/ortak/img/ortaokul/oyun.webp" width="47" height="33" alt="" decoding="async"><span><b>Etkileşimli İçerik</b><small>Fen oyunları</small></span><i aria-hidden="true">→</i></a></li>
+        <li><a class="o-kart o-k3" href="/ortaokul/fen/deneyler/"><img src="/ortak/img/ortaokul/deney.webp" width="38" height="40" alt="" decoding="async"><span><b>Deneyler</b><small>Evde fen deneyleri</small></span><i aria-hidden="true">→</i></a></li>
+        <li><a class="o-kart o-k4" href="/ortaokul/8-sinif/"><img src="/ortak/img/ortaokul/hedef.webp" width="44" height="40" alt="" decoding="async"><span><b>LGS Hazırlık</b><small>8. sınıf dersleri</small></span><i aria-hidden="true">→</i></a></li>
+      </ul>
+      <nav id="o-dersbag" class="o-dersbag" aria-label="Derse göre konu anlatımı" hidden><a href="/ortaokul/fen/">Fen Bilimleri</a><a href="/ortaokul/matematik/">Matematik</a><a href="/ortaokul/sosyal-bilgiler/">Sosyal Bilgiler</a><a href="/ortaokul/turkce/">Türkçe</a><a href="/ortaokul/ingilizce/">İngilizce</a><a href="/ortaokul/din-kulturu/">Din Kültürü ve Ahlak Bilgisi</a><a href="/ortaokul/inkilap-tarihi/">T.C. İnkılap Tarihi ve Atatürkçülük</a></nav>
+      <script>
+        (function () {
+          var d = document.querySelector(".o-k1"), k = document.getElementById("o-dersbag");
+          d.addEventListener("click", function () {
+            var ac = k.hidden;
+            k.hidden = !ac;
+            d.setAttribute("aria-expanded", ac ? "true" : "false");
+          });
+        })();
+      </script>
       <aside class="o-bilgi-gun" aria-labelledby="o-bilgi-baslik">
         <img class="o-bilgi-kitap" src="/ortak/img/ortaokul/ders-turkce.webp" width="70" height="48" alt="">
         <h2 id="o-bilgi-baslik">Günün Bilgisi</h2>
@@ -85,10 +101,6 @@
       </script>
     </div>
 
-    <nav class="o-ic o-hizli" aria-label="Hızlı erişim">
-      <p><span aria-hidden="true">⚡</span> Hızlı Erişim</p>
-      <ul><li><a href="/ortaokul/fen/oyunlar/"><img src="/ortak/img/ortaokul/oyun.webp" width="47" height="33" alt="" decoding="async"><span><b>Oyun Merkezi</b><small>Fen oyunları</small></span></a></li><li><a href="/ortaokul/fen/deneyler/"><img src="/ortak/img/ortaokul/deney.webp" width="38" height="40" alt="" decoding="async"><span><b>Deney Köşesi</b><small>Fen deneyleri</small></span></a></li><li><a href="/ortaokul/8-sinif/"><img src="/ortak/img/ortaokul/kupa.webp" width="44" height="37" alt="" decoding="async"><span><b>LGS Merkezi</b><small>8. sınıf dersleri</small></span></a></li></ul>
-    </nav>
   </main>
 
   <footer class="alt">
