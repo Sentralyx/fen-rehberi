@@ -1,0 +1,134 @@
+/* 9. sınıf ve sonrası lise konu sayfaları. Kaynak: fen-araclar/tema/lise/ (sitede elle düzenleme). */
+.lyazi { overflow-wrap: break-word; }
+.lyazi h2 { scroll-margin-top: 96px; }
+.lyazi h3 { margin: 22px 0 10px; font-size: 1.12rem; color: var(--lacivert); }
+.lyazi ul, .lyazi ol { margin: 0 0 14px; padding-left: 22px; }
+.lyazi li { margin-bottom: 6px; }
+
+/* Formüller: uzun olan kendi içinde kayar, sayfa taşmaz */
+.lyazi .katex { font-size: 1.06em; }
+.lyazi .katex-display { overflow-x: auto; overflow-y: hidden; padding: 4px 0; margin: 12px 0; }
+.lf.genis { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: middle; padding: 2px 0 4px; }
+
+.ltablo { overflow-x: auto; margin: 0 0 16px; }
+.ltablo table { border-collapse: collapse; width: 100%; font-size: .97rem; }
+.ltablo th, .ltablo td { border: 1px solid #cbd5e1; padding: 7px 9px; text-align: left; vertical-align: top; }
+.lyazi .ltablo th { background: #e8eefb; color: #0f172a; }
+
+/* Şekiller: dar ekranda küçülmek yerine yana kayar; yazıların arkasına ince beyaz kenar */
+.lsekil { margin: 14px 0 18px; }
+.lsekil .lkaydir { overflow-x: auto; }
+.lsekil svg { display: block; width: 100%; min-width: 580px; max-width: 760px; height: auto; margin: 0 auto; }
+.lsekil svg text { paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; }
+.lsekil figcaption { font-size: .9rem; color: #475569; margin-top: 6px; }
+.lkaydir-not { display: none; font-size: .82rem; color: #64748b; margin: 0 0 4px; }
+@media (max-width: 640px) { .lkaydir-not { display: block; } }
+
+/* Gizli cevap ve çözümler */
+.lcozum { margin: 8px 0 16px; border: 1px solid #cbd5e1; border-radius: 12px; background: #fff; }
+.lcozum > summary { cursor: pointer; padding: 11px 14px; font-weight: 800; color: #1e40af; }
+.lcozum > .lcozum-ic { padding: 2px 14px 10px; }
+.lornek { border-left: 4px solid #2c5cbe; background: #f8fafc; border-radius: 0 12px 12px 0; padding: 12px 14px 1px; margin: 0 0 14px; }
+
+/* Testler */
+.ltest { border: 2px solid #c7d6f5; border-radius: 14px; margin: 0 0 14px; background: #fff; }
+.ltest > summary { cursor: pointer; padding: 14px 16px; font-weight: 900; font-size: 1.08rem; color: var(--lacivert); }
+.ltest-ic { padding: 0 12px 14px; }
+.ltest-sayac { font-weight: 800; color: #334155; margin: 0 0 10px; }
+.lsoru { border: 1px solid #dbe2ee; border-radius: 12px; padding: 12px; margin-bottom: 14px; }
+.lsoru-metin p { margin: 0 0 10px; }
+.lsoru-metin > p:first-of-type { display: inline; }
+.lsecenek { display: flex; gap: 10px; align-items: center; width: 100%; text-align: left; font: inherit; color: inherit;
+  background: #fff; border: 2px solid #dbe2ee; border-radius: 10px; padding: 9px 12px; margin-top: 8px; cursor: pointer; }
+.lsecenek > span:last-child { min-width: 0; }
+.lsecenek:disabled { cursor: default; }
+.lsecenek:hover:not(:disabled) { border-color: #2c5cbe; }
+.lsecenek:focus-visible { outline: 3px solid #f59e0b; outline-offset: 1px; }
+.lharf { flex: 0 0 auto; width: 28px; height: 28px; border-radius: 50%; background: #e8eefb; font-weight: 900; display: grid; place-items: center; }
+.lsecenek.dogru { border-color: #15803d; background: #dcfce7; }
+.lsecenek.yanlis { border-color: #b91c1c; background: #fee2e2; }
+.laciklama { margin-top: 10px; background: #fef9c3; border-radius: 10px; padding: 10px 12px; }
+.ltekrar { font: inherit; font-weight: 800; border: 0; border-radius: 10px; padding: 10px 16px; background: #1e40af; color: #fff; cursor: pointer; }
+.lsonraki { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin-top: 22px; }
+.lsonraki a { font-weight: 800; }
+@media (max-width: 480px) {
+  .ltest-ic { padding: 0 6px 10px; }
+  .lsoru { padding: 9px 8px; }
+  .lsecenek { padding: 8px; gap: 8px; }
+}
+
+/* ===== LİSE GÖRÜNÜMÜ: kampüs arka planı, temaya özel renk, matematik desenli kapak.
+   Emoji ve hareketli süs yok. Yalnız .y-lise sayfaları etkilenir; yazı hep beyaz ya da çok açık zeminde. ===== */
+
+/* Kapak (konu ve liste sayfaları) */
+body.y-lise.y-lise .ybas { background: transparent; border-bottom: 0; }
+body.y-lise.y-lise .ybas > .kap { position: relative; overflow: hidden; width: calc(100% - 20px); border: 0; border-radius: 22px; padding-top: 16px; padding-bottom: 20px; color: #fff;
+  background: url(/ortak/img/lise/desen-matematik.svg) right top / 320px 200px, linear-gradient(118deg, var(--koyu) 0%, var(--d) 100%);
+  box-shadow: 0 14px 30px rgba(10, 20, 55, .32); }
+body.y-lise.y-lise .ybas > .kap::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: linear-gradient(90deg, var(--vurgu), rgba(255, 255, 255, .25)); }
+body.y-lise.y-lise .ybas h1, body.y-lise.y-lise .ybas p { color: #fff; text-shadow: 0 1px 6px rgba(0, 0, 0, .3); }
+body.y-lise.y-lise .ybas .geri { display: inline-block; padding: 6px 14px; border-radius: 99px; background: rgba(255, 255, 255, .18); color: #fff; }
+body.y-lise.y-lise .ybas .ders-sim { background: #fff; color: var(--d); }
+
+/* Ders kâğıdı ve bölüm kartları: dört renk sırayla döner, ilki temanın rengi */
+body.y-lise.y-canli.y-yetiskin .yazi { background: var(--kagit-lise); }
+body.y-lise .bolum:nth-of-type(4n+1) { --b: var(--d); --b2: var(--koyu); --bz: var(--da); }
+body.y-lise .bolum:nth-of-type(4n+2) { --b: #0e7490; --b2: #155e75; --bz: #e8f6fa; }
+body.y-lise .bolum:nth-of-type(4n+3) { --b: #6d28d9; --b2: #5b21b6; --bz: #f2edfd; }
+body.y-lise .bolum:nth-of-type(4n) { --b: #a16207; --b2: #854d0e; --bz: #fbf4e2; }
+body.y-lise.y-canli.y-yetiskin .yazi .bolum > h2 { background: linear-gradient(100deg, var(--b2), var(--b)); color: #fff; border: 0; }
+body.y-lise.y-canli.y-yetiskin .yazi .bolum > h2::before { background: #fff; color: var(--b2); border-radius: 12px; }
+body.y-lise.y-lise .bolum h3 { color: var(--b2); padding-left: 12px; border-left: 5px solid var(--b); line-height: 1.35; }
+body.y-lise .bolum li::marker { color: var(--b); font-weight: 900; }
+
+/* Tablo, şekil, formül, örnek ve açılır cevaplar */
+body.y-lise.y-lise .bolum .ltablo th { background: var(--bz); color: var(--b2); border-bottom: 3px solid var(--b); }
+body.y-lise .bolum .ltablo tbody tr:nth-child(even) td { background: #f8fafc; }
+body.y-lise .bolum .lsekil .lkaydir { border: 1px solid #dbe2ee; border-top: 4px solid var(--b); border-radius: 14px; background: #f8fafc; }
+body.y-lise .bolum .katex-display { background: var(--bz); border-radius: 12px; padding: 10px 8px; }
+body.y-lise .bolum .lornek { border-left-color: var(--b); background: var(--bz); }
+body.y-lise.y-canli .yazi details.lcozum { border: 1px solid #dbe2ee; border-radius: 12px; background: #fff; padding: 6px; }
+body.y-lise.y-canli .yazi details.lcozum > summary { background: var(--b2); color: #fff; }
+body.y-lise.y-canli .yazi details.lcozum[open] > .lcozum-ic { margin-top: 8px; border-left: 5px solid #15803d; border-radius: 10px; background: #effaf3; padding: 10px 14px 2px; }
+
+/* Testler: düzeye göre renk */
+body.y-lise .ltest { --t: var(--d); --tz: var(--da); }
+body.y-lise .ltest[data-test="K"] { --t: #15803d; --tz: #eaf7ee; }
+body.y-lise .ltest[data-test="O"] { --t: #1d4ed8; --tz: #eaf0ff; }
+body.y-lise .ltest[data-test="Z"] { --t: #6d28d9; --tz: #f2edfd; }
+body.y-lise .ltest[data-test="Y"] { --t: #a14a08; --tz: #fdf1e4; }
+body.y-lise.y-canli .yazi details.ltest { border: 2px solid var(--t); background: #fff; padding: 0; overflow: hidden; }
+body.y-lise.y-canli .yazi details.ltest > summary { display: flex; width: 100%; box-sizing: border-box; border-radius: 0; background: var(--tz); color: var(--t); padding: 12px 18px; }
+body.y-lise.y-canli .yazi details.ltest > summary::after { content: "Aç ›"; margin-left: auto; padding-left: 10px; font-size: .9rem; }
+body.y-lise.y-canli .yazi details.ltest[open] > summary { background: var(--t); color: #fff; }
+body.y-lise.y-canli .yazi details.ltest[open] > summary::after { content: "Kapat"; }
+body.y-lise.y-canli .yazi details.ltest[open] > .ltest-ic { margin-top: 12px; padding: 0 12px 14px; border: 0; border-radius: 0; background: none; }
+body.y-lise .ltest .lharf { background: var(--tz); color: var(--t); }
+body.y-lise .ltest .lsecenek:hover:not(:disabled) { border-color: var(--t); background: var(--tz); }
+body.y-lise .ltest .ltekrar { background: var(--t); }
+
+/* Sağdaki «Bu konuda» kutusu */
+body.y-lise.y-lise .yan .icin { border-top: 6px solid var(--d); }
+
+@media (max-width: 600px) {
+  body.y-lise.y-lise .ybas > .kap { background-size: 240px 150px, auto; }
+  body.y-lise.y-canli .yazi details.ltest[open] > .ltest-ic { padding: 0 6px 10px; }
+}
+
+/* Desen başlığın arkasında kalabalık yapmasın: soldan temanın koyu rengiyle örtülür.
+   Liste sayfalarındaki genel «yetişkin» lacivert kapağı da burada ezilir. */
+body.y-lise.y-lise.y-lise .ybas > .kap, .ap-var body.y-lise.y-lise.y-liste .ybas > .kap {
+  border: 0; border-radius: 22px;
+  background: linear-gradient(90deg, var(--koyu) 0%, var(--koyu) 38%, transparent 88%),
+              url(/ortak/img/lise/desen-matematik.svg) right top / 320px 200px,
+              linear-gradient(118deg, var(--koyu) 0%, var(--d) 100%); }
+@media (max-width: 600px) {
+  body.y-lise.y-lise.y-lise .ybas > .kap, .ap-var body.y-lise.y-lise.y-liste .ybas > .kap {
+    background: linear-gradient(180deg, transparent 0%, var(--koyu) 100%),
+                url(/ortak/img/lise/desen-matematik.svg) right top / 260px 163px,
+                linear-gradient(118deg, var(--koyu) 0%, var(--d) 100%); }
+}
+
+/* Cevap düğmesi kapalıyken çevresinde boş kutu görünmesin */
+body.y-lise.y-canli .yazi details.lcozum { border: 0; background: none; padding: 0; }
+body.y-lise.y-canli .yazi details.lcozum[open] > .lcozum-ic { margin-top: 8px; }
