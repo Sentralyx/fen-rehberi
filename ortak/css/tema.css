@@ -437,11 +437,11 @@ a.sk:active { transform: scale(.98); }
    Referans tasarımdaki gibi manzaranın üstünde açık renkli, yuvarlak köşeli paneller. */
 .ap-var .ybas { background: transparent; border-bottom: 0; padding-bottom: 0; }
 .ap-var .ybas > .kap,
-.ap-var body:not(.y-konu):not(.y-kesif) main {
+.ap-var body:not(.y-konu):not(.y-kesif) main:not(.k-sahne) {
   width: calc(100% - 20px); background: rgba(247, 249, 254, .95); border-radius: 18px; box-shadow: 0 14px 36px rgba(8, 27, 70, .25);
 }
 .ap-var .ybas > .kap { padding-top: 14px; padding-bottom: 16px; }
-.ap-var body:not(.y-konu):not(.y-kesif) main { margin: 12px auto; padding: 16px; }
+.ap-var body:not(.y-konu):not(.y-kesif) main:not(.k-sahne) { margin: 12px auto; padding: 16px; }
 .ap-var .y-konu main.kap > :not(.yazi-duzen) { background: rgba(247, 249, 254, .95); border-radius: 14px; padding-left: 12px; padding-right: 12px; }
 .ap-var .tablo-ipucu { color: #334155; }
 .ap-var .alt { position: relative; }
@@ -451,7 +451,7 @@ a.sk:active { transform: scale(.98); }
   .ap-var .y-konu main.kap { padding-left: 6px; padding-right: 6px; }
   .ap-var .y-konu .yazi { border-radius: 16px; padding-left: 12px; padding-right: 12px; }
   .ap-var .y-konu .yan { padding-left: 0; padding-right: 0; }
-  .ap-var body:not(.y-konu):not(.y-kesif) main { padding: 12px 10px; }
+  .ap-var body:not(.y-konu):not(.y-kesif) main:not(.k-sahne) { padding: 12px 10px; }
 }
 @media (prefers-reduced-motion: reduce) { .ap-resim { animation: none !important; } .ap-katman { transition: none; } }
 @media print { .ap-katman { display: none !important; } }

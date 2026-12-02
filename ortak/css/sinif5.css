@@ -20,35 +20,6 @@ body.y-kesif { --gece: #0b2150; background: linear-gradient(180deg, #4f9fe6 0, #
 .y-kesif .secici > summary { color: #fff; border-color: rgba(255, 255, 255, .35); padding: 10px 16px; }
 .y-kesif .secici[open] > summary { background: rgba(255, 255, 255, .14); }
 
-.y-kesif main.k-sahne { padding: 0 0 26px; }
-.k-ic { width: calc(100% - 20px); max-width: 1380px; margin: 0 auto; }
-
-/* --- Karşılama: manzara görünsün diye zeminsiz. Telefonda başlık öğrencilerin altında --- */
-.k-kahraman { display: flex; align-items: flex-end; justify-content: center; height: clamp(310px, 92vw, 440px); padding: 0 12px 22px; }
-.k-karsilama { text-align: center; padding: 10px 20px 12px; border-radius: 22px; background: rgba(255, 255, 255, .9); box-shadow: 0 10px 28px rgba(10, 40, 90, .22); }
-.y-kesif .k-karsilama h1 { display: inline-block; margin: 0; padding: 0 18px; border-radius: 12px; background: #ffd84a; color: #0c2468; font-size: clamp(1.7rem, 8vw, 2.5rem); font-weight: 900; line-height: 1.25; transform: rotate(-1.2deg); }
-.k-dunya { margin: 4px 0 0; color: #0c2468; font-size: clamp(1.55rem, 7.4vw, 3.1rem); font-weight: 900; line-height: 1.15; }
-.k-slogan { margin: 4px 0 0; color: #0c2468; font-size: .9rem; font-weight: 800; line-height: 1.4; }
-
-/* --- Panel --- */
-.k-panel { padding: 0 12px 16px; border-radius: 22px; background: rgba(246, 249, 255, .96); box-shadow: 0 18px 44px rgba(8, 40, 80, .28); }
-.k-panel-bas { margin: 0 -12px; padding: 12px; border-radius: 22px 22px 18px 18px; background: linear-gradient(90deg, #e6eefc, #f4f7ff); }
-.k-geri { display: flex; align-items: center; gap: 14px; min-height: 48px; padding: 0 6px; text-decoration: none; color: #0c1c4b; }
-.k-geri img { width: 54px; height: auto; flex: none; }
-.k-geri span { display: flex; flex-direction: column; line-height: 1.2; }
-.k-geri b { font-size: 1.5rem; font-weight: 900; }
-.k-geri small { font-size: .9rem; font-weight: 700; color: #33446f; }
-.y-kesif .k-bilgi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 10px; }
-.k-bilgi li { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px 4px; border-radius: 12px; background: rgba(255, 255, 255, .8); text-align: center; line-height: 1.3; }
-.k-bilgi img { width: 34px; height: 30px; object-fit: contain; }
-.k-bilgi span { display: flex; flex-direction: column; }
-.k-bilgi b { font-size: .8rem; color: #0c1c4b; }
-.k-bilgi small { font-size: .72rem; font-weight: 700; color: #3b4a72; }
-
-.y-kesif .k-etiket { display: flex; align-items: center; gap: 10px; margin: 14px 4px 10px; font-size: 1.2rem; font-weight: 900; color: #0c1c4b; }
-.k-etiket::before { content: ""; width: 7px; height: 21px; border-radius: 6px; background: #8b22e0; }
-.k-aciklama { margin: -6px 4px 10px; font-size: .9rem; font-weight: 700; color: #475569; }
-
 /* --- Ders kartları: /ortaokul/ sayfasındaki görünüm; üstüne gelince ders rengine döner --- */
 .k-dersler { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .k-ders { border-radius: 16px; background: linear-gradient(160deg, var(--a), var(--b)); box-shadow: 0 5px 14px rgba(24, 45, 100, .13); overflow: hidden; scroll-margin-top: 74px; }
@@ -125,12 +96,6 @@ body.y-kesif { --gece: #0b2150; background: linear-gradient(180deg, #4f9fe6 0, #
 
 /* --- Tablet --- */
 @media (min-width: 701px) {
-  .k-kahraman { align-items: center; justify-content: flex-end; height: clamp(260px, 18.5vw, 370px); padding: 0 3vw 0 0; }
-  .k-karsilama { width: min(46%, 520px); margin-right: 5%; background: rgba(255, 255, 255, .84); }
-  .k-dunya { font-size: clamp(1.8rem, 3.1vw, 3.1rem); }
-  .k-slogan { font-size: clamp(.9rem, 1.3vw, 1.25rem); }
-  .k-panel { padding: 0 20px 18px; }
-  .k-panel-bas { margin: 0 -20px; padding: 12px 20px; }
   .k-dersler { grid-template-columns: repeat(3, 1fr); gap: 12px; }
   .y-kesif .k-ders ol { grid-template-columns: repeat(4, 1fr); gap: 12px; }
   .k-degistir span { flex-basis: auto; }
@@ -138,24 +103,11 @@ body.y-kesif { --gece: #0b2150; background: linear-gradient(180deg, #4f9fe6 0, #
 }
 
 /* Dik tutulan tablet: karşılama alanı yüksek olur ki yüzler panelin üstünde kalsın; başlık gökyüzünde */
-@media (min-width: 701px) and (orientation: portrait) {
-  .k-kahraman { height: min(43vh, 520px); align-items: flex-start; padding-top: 20px; }
-}
 
 /* --- Geniş ekran: referans düzeni --- */
 @media (min-width: 1100px) {
   .y-kesif .o-menu { display: flex; }
-  .k-karsilama { margin-right: 18%; }
   .y-kesif .secici { margin-left: auto; }
-  .k-panel { padding: 0 36px 18px; }
-  .k-panel-bas { display: flex; align-items: center; gap: 24px; margin: 0 -36px; padding: 10px 36px; }
-  .k-geri { min-width: 270px; }
-  .y-kesif .k-bilgi { flex: 1; margin-top: 0; gap: 0; }
-  .k-bilgi li { flex-direction: row; justify-content: center; gap: 12px; text-align: left; background: none; border-radius: 0; border-left: 1px solid #cdd8ee; }
-  .k-bilgi img { width: 42px; height: 38px; }
-  .k-bilgi b { font-size: .95rem; }
-  .k-bilgi small { font-size: .84rem; }
-  .k-aciklama { margin-top: -6px; }
   .k-dersler { grid-template-columns: repeat(6, 1fr); }
   .y-kesif .alt-izgara { grid-template-columns: 1.1fr 1.5fr 1.2fr; }
   .y-kesif .alt-izgara > div + div { border-left: 1px solid rgba(255, 255, 255, .18); padding-left: 32px; }
