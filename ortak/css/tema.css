@@ -379,6 +379,43 @@ a.sk:active { transform: scale(.98); }
 @media (min-width: 1100px) { .sk-izgara.sk-secim.sk-dersler { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (prefers-reduced-motion: reduce) { .sk, .sk-emoji, .sk-resim, .sk-sinif-resmi { transition: none !important; } }
 
+
+/* ---- Büyük görselli ders kartı (.sk-gorsel): görsel kartın sağ yarısını kaplar, başlık solda büyük ----
+   Görsel yok sayılırsa (ör. KPSS, görselleri sonra gelecek) kart eski düzeniyle kalır. */
+.sk:has(.sk-gorsel) { min-height: 132px; padding: 16px 14px 14px 20px; overflow: visible; isolation: isolate;
+  background: radial-gradient(ellipse 62% 95% at 78% 52%, rgba(255, 255, 255, .36), rgba(255, 255, 255, 0) 72%),
+              radial-gradient(circle at 0 115%, rgba(0, 0, 0, .3), rgba(0, 0, 0, 0) 58%),
+              linear-gradient(120deg, var(--k1) 0%, var(--k2) 100%);
+  box-shadow: 0 10px 22px rgba(12, 28, 75, .28), inset 0 0 0 2px rgba(255, 255, 255, .22); }
+.sk:has(.sk-gorsel) .sk-yazi { position: relative; z-index: 2; max-width: 58%; }
+.sk:has(.sk-gorsel) .sk-yazi b { font-size: 1.55rem; line-height: 1.12; letter-spacing: -.01em; text-shadow: 0 2px 8px rgba(0, 0, 0, .4); }
+.sk:has(.sk-gorsel) .sk-yazi small { font-size: .9rem; }
+.sk:has(.sk-gorsel) .sk-no { display: none; }
+.sk:has(.sk-gorsel) .sk-simge { min-width: 0; width: 0; margin: 0; }
+.sk:has(.sk-gorsel) .sk-ok { position: relative; z-index: 3; }
+.sk-gorsel { position: absolute; right: 16px; bottom: -4px; z-index: 1; height: 110%; width: auto; aspect-ratio: 1; object-fit: contain; pointer-events: none;
+  filter: drop-shadow(0 10px 12px rgba(0, 0, 0, .4)); transition: transform .2s; transform-origin: 70% 90%; }
+.sk-gorsel[src*="/yks-"] { -webkit-mask-image: radial-gradient(ellipse at center, #000 52%, transparent 74%); mask-image: radial-gradient(ellipse at center, #000 52%, transparent 74%); }
+@media (hover: hover) { a.sk:hover .sk-gorsel, .sk-ac:not([open]) > summary:hover .sk-gorsel { transform: scale(1.07) rotate(-2deg); } }
+@media (max-width: 359px) { .sk:has(.sk-gorsel) .sk-yazi b { font-size: 1.3rem; } }
+/* Lise ve YKS: koyu, derin lacivert geçiş ve parlak mavi kenar */
+.sk-lise:has(.sk-gorsel), .sk-yks:has(.sk-gorsel) {
+  background: radial-gradient(ellipse 62% 95% at 78% 52%, rgba(110, 185, 255, .34), rgba(110, 185, 255, 0) 72%),
+              linear-gradient(125deg, #081538 0%, var(--k1) 40%, var(--k2) 100%);
+  box-shadow: 0 10px 24px rgba(4, 12, 45, .5), inset 0 0 0 1.5px rgba(120, 190, 255, .5), 0 0 18px rgba(60, 140, 255, .22); }
+/* Hazırlanıyor kartları solmaz; yalnız tıklanmaz */
+.sk-bekliyor { filter: none; opacity: 1; cursor: default; }
+
+/* ---- Lise 9-12. sınıf kartı: ortaokulun sınıf kartları gibi büyük numara solda, büyük 3D görsel sağda ---- */
+.sk:has(.sk-sinifli) { min-height: 150px; }
+.sk:has(.sk-sinifli) .sk-yazi { gap: 4px; max-width: 54%; }
+.sk:has(.sk-sinifli) .sk-yazi b { display: flex; flex-direction: column; gap: 0; line-height: 1; }
+.sk-snf-no { font-size: 3.4rem; font-weight: 900; line-height: .95; letter-spacing: -.02em; }
+.sk-snf-yazi { margin-top: 2px; font-size: 1.3rem; font-weight: 900; line-height: 1.1; }
+.sk:has(.sk-sinifli) .sk-yazi small { margin-top: 4px; }
+.sk-sinifli { height: 118%; right: 14px; }
+@media (max-width: 559px) { .sk:has(.sk-sinifli) { min-height: 140px; } .sk-snf-no { font-size: 3rem; } }
+
 /* ===== Merkezi arka plan. Kurallar yalnız görsel başarıyla yüklenince (html.ap-var) işler. ===== */
 .ap-katman { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; height: 100lvh; z-index: -1; overflow: hidden; pointer-events: none; transition: opacity .35s; }
 .ap-resim, .ap-ortu { position: absolute; top: 0; right: 0; bottom: 0; left: 0; }
