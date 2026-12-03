@@ -70,6 +70,10 @@ body.y-lise.ld-biyoloji { --desen-lise: url(/ortak/img/lise/desen-biyoloji.svg);
 body.y-lise.ld-kimya { --desen-lise: url(/ortak/img/lise/desen-kimya.svg); }
 body.y-lise.ld-cografya { --desen-lise: url(/ortak/img/lise/desen-cografya.svg); }
 body.y-lise.ld-fizik { --desen-lise: url(/ortak/img/lise/desen-fizik.svg); }
+body.y-lise.ld-arapca { --desen-lise: url(/ortak/img/lise/desen-arapca.svg); }
+/* Arapça: harekeler okunsun diye yalnız Arap harfleri büyütülür (Türkçe yazı değişmez) */
+@font-face { font-family: 'LiseArapca'; src: local('Traditional Arabic'), local('TraditionalArabic'), local('Noto Naskh Arabic'), local('NotoNaskhArabic'), local('Geeza Pro'), local('Arial'), local('ArialMT'), local('Segoe UI'); unicode-range: U+0600-06FF; size-adjust: 145%; }
+body.y-lise.ld-arapca, body.y-lise.ld-arapca button, body.y-lise.ld-arapca h2, body.y-lise.ld-arapca h3 { font-family: 'LiseArapca', "Nunito", "Segoe UI", Roboto, Arial, sans-serif; }
 body.y-lise.y-lise .ybas { background: transparent; border-bottom: 0; }
 body.y-lise.y-lise .ybas > .kap { position: relative; overflow: hidden; width: calc(100% - 20px); border: 0; border-radius: 22px; padding-top: 16px; padding-bottom: 20px; color: #fff;
   background: var(--desen-lise) right top / 320px 200px, linear-gradient(118deg, var(--koyu) 0%, var(--d) 100%);
