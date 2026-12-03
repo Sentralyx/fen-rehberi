@@ -61,9 +61,12 @@
    Emoji ve hareketli süs yok. Yalnız .y-lise sayfaları etkilenir; yazı hep beyaz ya da çok açık zeminde. ===== */
 
 /* Kapak (konu ve liste sayfaları) */
+/* Kapak deseni derse göre: ders sınıfı yoksa matematik deseni (genel lise sayfaları dahil) */
+body.y-lise { --desen-lise: url(/ortak/img/lise/desen-matematik.svg); }
+body.y-lise.ld-edebiyat { --desen-lise: url(/ortak/img/lise/desen-edebiyat.svg); }
 body.y-lise.y-lise .ybas { background: transparent; border-bottom: 0; }
 body.y-lise.y-lise .ybas > .kap { position: relative; overflow: hidden; width: calc(100% - 20px); border: 0; border-radius: 22px; padding-top: 16px; padding-bottom: 20px; color: #fff;
-  background: url(/ortak/img/lise/desen-matematik.svg) right top / 320px 200px, linear-gradient(118deg, var(--koyu) 0%, var(--d) 100%);
+  background: var(--desen-lise) right top / 320px 200px, linear-gradient(118deg, var(--koyu) 0%, var(--d) 100%);
   box-shadow: 0 14px 30px rgba(10, 20, 55, .32); }
 body.y-lise.y-lise .ybas > .kap::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: linear-gradient(90deg, var(--vurgu), rgba(255, 255, 255, .25)); }
 body.y-lise.y-lise .ybas h1, body.y-lise.y-lise .ybas p { color: #fff; text-shadow: 0 1px 6px rgba(0, 0, 0, .3); }
@@ -120,12 +123,12 @@ body.y-lise.y-lise .yan .icin { border-top: 6px solid var(--d); }
 body.y-lise.y-lise.y-lise .ybas > .kap, .ap-var body.y-lise.y-lise.y-liste .ybas > .kap {
   border: 0; border-radius: 22px;
   background: linear-gradient(90deg, var(--koyu) 0%, var(--koyu) 38%, transparent 88%),
-              url(/ortak/img/lise/desen-matematik.svg) right top / 320px 200px,
+              var(--desen-lise) right top / 320px 200px,
               linear-gradient(118deg, var(--koyu) 0%, var(--d) 100%); }
 @media (max-width: 600px) {
   body.y-lise.y-lise.y-lise .ybas > .kap, .ap-var body.y-lise.y-lise.y-liste .ybas > .kap {
     background: linear-gradient(180deg, transparent 0%, var(--koyu) 100%),
-                url(/ortak/img/lise/desen-matematik.svg) right top / 260px 163px,
+                var(--desen-lise) right top / 260px 163px,
                 linear-gradient(118deg, var(--koyu) 0%, var(--d) 100%); }
 }
 
