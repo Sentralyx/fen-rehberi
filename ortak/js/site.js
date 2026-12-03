@@ -72,6 +72,47 @@
   } catch (e) { /* tarayıcı saklamaya izin vermiyorsa bağlantı gösterilmez */ }
 })();
 
+// Seçim kartlarında uzun sözcük ortadan bölünmesin: yalnız sığmayan başlığın yazısı sığacak kadar küçülür
+(function () {
+  var EN_KUCUK = 12; // px; bu boyutta da sığmayan başlık küçültülmez, eskisi gibi görünür
+  var basliklar = document.querySelectorAll(".sk-yazi b");
+  if (!basliklar.length) return;
+  function sigdir(b) {
+    b.style.fontSize = "";
+    var kapali = b.closest && b.closest("details:not([open])");
+    if (kapali && !b.closest("summary")) return; // kapalı bölümdeki kart: açılınca ölçülür
+    var boyut = parseFloat(window.getComputedStyle(b).fontSize);
+    for (var i = 0; i < 6; i++) {
+      var yer = b.getBoundingClientRect().width;
+      b.style.overflowWrap = "normal";
+      b.style.maxWidth = "none"; // stildeki max-width ölçümü kırpmasın
+      b.style.width = "min-content";
+      var gereken = b.getBoundingClientRect().width; // en uzun sözcüğün genişliği
+      b.style.overflowWrap = "";
+      b.style.width = "";
+      b.style.maxWidth = "";
+      if (!yer || gereken <= yer + 0.05) return;
+      if (boyut <= EN_KUCUK) break;
+      boyut = Math.max(EN_KUCUK, Math.floor(boyut * yer / gereken * 10 - 1) / 10);
+      b.style.fontSize = boyut + "px";
+    }
+    b.style.fontSize = "";
+  }
+  var bekleyen;
+  function hepsi() {
+    window.clearTimeout(bekleyen);
+    bekleyen = window.setTimeout(function () { Array.prototype.forEach.call(basliklar, sigdir); }, 50);
+  }
+  Array.prototype.forEach.call(basliklar, sigdir);
+  window.addEventListener("resize", hepsi);
+  window.addEventListener("load", hepsi);
+  document.addEventListener("toggle", hepsi, true);
+  if (document.fonts) {
+    document.fonts.ready.then(hepsi);
+    if (document.fonts.addEventListener) document.fonts.addEventListener("loadingdone", hepsi);
+  }
+})();
+
 // Merkezi arka plan: sayfanın adresinden en özel tanımı seçer. Kaynak: fen-araclar/arkaplan/
 (function () {
   var TANIM = {"kpss": {"g": {"masaustu": "/ortak/img/arkaplan/kahraman/kpss.webp?v=a4225d71"}, "karartma": 0, "konum": "46% center"}, "lise": {"g": {"masaustu": "/ortak/img/arkaplan/kahraman/lise.webp?v=2aaf79db"}, "karartma": 0, "konum": "42% center"}, "platform": {"g": {"masaustu": "/ortak/img/arkaplan/platform/masaustu.webp?v=15780db7", "mobil": "/ortak/img/arkaplan/platform/mobil.webp?v=ea42328c"}, "karartma": 0, "konum": "12% top"}, "yks": {"g": {"masaustu": "/ortak/img/arkaplan/kahraman/yks.webp?v=929be395"}, "karartma": 0, "konum": "46% center"}};
