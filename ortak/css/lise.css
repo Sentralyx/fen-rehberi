@@ -20,6 +20,7 @@
 .lsekil .lkaydir { overflow-x: auto; }
 .lsekil svg { display: block; width: 100%; min-width: 580px; max-width: 760px; height: auto; margin: 0 auto; }
 .lsekil svg text { paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; }
+.lsekil img { display: block; width: 100%; min-width: 580px; max-width: 760px; height: auto; margin: 0 auto; }
 .lsekil figcaption { font-size: .9rem; color: #475569; margin-top: 6px; }
 .lkaydir-not { display: none; font-size: .82rem; color: #64748b; margin: 0 0 4px; }
 @media (max-width: 640px) { .lkaydir-not { display: block; } }
@@ -67,6 +68,7 @@ body.y-lise.ld-edebiyat { --desen-lise: url(/ortak/img/lise/desen-edebiyat.svg);
 body.y-lise.ld-tarih { --desen-lise: url(/ortak/img/lise/desen-tarih.svg); }
 body.y-lise.ld-biyoloji { --desen-lise: url(/ortak/img/lise/desen-biyoloji.svg); }
 body.y-lise.ld-kimya { --desen-lise: url(/ortak/img/lise/desen-kimya.svg); }
+body.y-lise.ld-cografya { --desen-lise: url(/ortak/img/lise/desen-cografya.svg); }
 body.y-lise.y-lise .ybas { background: transparent; border-bottom: 0; }
 body.y-lise.y-lise .ybas > .kap { position: relative; overflow: hidden; width: calc(100% - 20px); border: 0; border-radius: 22px; padding-top: 16px; padding-bottom: 20px; color: #fff;
   background: var(--desen-lise) right top / 320px 200px, linear-gradient(118deg, var(--koyu) 0%, var(--d) 100%);
