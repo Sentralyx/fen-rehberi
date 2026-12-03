@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mekânsal Bilgi Teknolojileri – 9. Sınıf Coğrafya | Ders Rehberi</title>
+  <meta name="description" content="Coğrafi Bilgi Sistemleri ve bileşenleri, uzaktan algılama, GPS'nin yapısı ve kullanım alanları; Bartın yangın riski örneği.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/katex/katex.min.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/lise.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Mekânsal Bilgi Teknolojileri", "url": "https://fen.sentralyx.com/lise/9-sinif/cografya/mekansal-bilgi-teknolojileri/mekansal-bilgi-teknolojileri/", "inLanguage": "tr", "image": [{"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/cografya/cbs-katmanlari.svg", "name": "CBS'de farklı veriler katmanlar hâlinde birleştirilir", "description": "Üst üste dört katman: taşkın alanı, parsel, arazi kullanımı ve yükselti"}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/cografya/cbs-bilesenleri.svg", "name": "CBS'nin en az beş ana bileşeni", "description": "Merkezde CBS; çevresinde kullanıcı, veri, donanım, yazılım ve yöntem bileşenleri"}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/cografya/gps-bilesenleri.svg", "name": "GPS'nin üç bileşeni: uydular, yer kontrol ağı ve alıcılar", "description": "GPS'nin üç bileşeni: yörüngedeki uydular, yer kontrol istasyonu ve alıcı cihaz arasında sinyal akışı"}]}</script>
+</head>
+<body class="y-konu y-canli y-yetiskin y-lise ld-cografya" style="--d:#4338ca;--da:#ecedfd;--koyu:#1e1b6e;--vurgu:#a5b4fc;--kagit-lise:#eef0fb">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/" aria-current="true">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>Lise</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a href="/ortaokul/">Ortaokul</a><a class="aktif" aria-current="true" href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/lise/9-sinif/cografya/mekansal-bilgi-teknolojileri/">‹ Mekânsal Bilgi Teknolojileri</a>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg></span><h1 data-yer="Mekânsal Bilgi Teknolojileri">Mekânsal Bilgi Teknolojileri</h1></div>
+      <p>4 çözümlü örnek · 20 test sorusu · 4 açık uçlu soru</p>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi lyazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Bu bölümün hedefi, mekânsal bilgi teknolojilerinin bileşenlerini çözümleyebilmendir.</p>
+<h3>Coğrafi Bilgi Sistemleri (CBS)</h3>
+<p>Doğal ortam, insan ve zamana ait verileri toplayıp depolayan, analiz eden ve harita, tablo, grafik olarak gösteren <strong>bilgisayar tabanlı bilgi yönetim sistemidir</strong>. Haritaya aktarılabilen konumlu her veriye <strong>mekânsal veri</strong> denir.</p>
+<p>CBS'de unsurlar ayrı <strong>katmanlar</strong> hâlinde haritalanır; sorgulama ve mekânsal analiz yapılır.</p>
+<figure class="lsekil"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/cografya/cbs-katmanlari.svg" alt="Üst üste dört katman: taşkın alanı, parsel, arazi kullanımı ve yükselti" width="760" height="330" loading="lazy" decoding="async"></div><figcaption>CBS'de farklı veriler katmanlar hâlinde birleştirilir.</figcaption></figure>
+<p>Avantajları: veri toplama ve yönetme hızlanır; konumlu ve sözel veriler birlikte kullanılır; yakınlık, uzunluk, alan ve eğim ölçülür; zaman içindeki değişim izlenir; haritalar kolay güncellenip paylaşılır; mekânsal planlama yapılır.</p>
+<h3>CBS'nin beş bileşeni</h3>
+<figure class="lsekil"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/cografya/cbs-bilesenleri.svg" alt="Merkezde CBS; çevresinde kullanıcı, veri, donanım, yazılım ve yöntem bileşenleri" width="760" height="410" loading="lazy" decoding="async"></div><figcaption>CBS'nin en az beş ana bileşeni.</figcaption></figure>
+<div class="ltablo"><table>
+<thead>
+<tr>
+<th>Bileşen</th>
+<th>Açıklama</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kullanıcı</td>
+<td>Sorunlara çözüm için sistemi organize edip yönetir</td>
+</tr>
+<tr>
+<td>Veri</td>
+<td>Uydu görüntüsü, hava fotoğrafı, anket, saha araştırması, kurum verileri</td>
+</tr>
+<tr>
+<td>Donanım</td>
+<td>Bilgisayar, telefon, tablet, tarayıcı, yazıcı, GPS gibi araçlar</td>
+</tr>
+<tr>
+<td>Yazılım</td>
+<td>Veriyi işleyen, harita üreten, sorgulayan programlar</td>
+</tr>
+<tr>
+<td>Yöntem</td>
+<td>Verinin nasıl toplanacağı, depolanacağı, analiz edileceğine ilişkin tercihler</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Etik:</strong> Veriler güvenilir olmalı, kaynağı belirtilmeli, izinsiz kullanılmamalı, kişisel verilerin gizliliği korunmalıdır.</p>
+<h3>Örnek: Bartın orman yangını risk haritası</h3>
+<p>Arazi kullanımı, yükseklik, eğim, bakı, sıcaklık, nem ile itfaiye, gözetleme kulesi ve su kaynağına yakınlık verileri toplanmıştır. Arazi kullanımı uydu görüntülerinden, hava verileri Meteoroloji Genel Müdürlüğünden alınmış; uzman, CBS yazılımıyla haritalar üretip birleştirmiştir.</p>
+<h3>Uzaktan algılama</h3>
+<p>Yörüngedeki uydular görünür ışığın yanında insanın göremediği <strong>kızılötesi ve morötesi</strong> ışınları da algılar. Dünya'dan yansıyan elektromanyetik dalgalar bilgisayarda görüntüye dönüştürülür. Sıcaklık, hava kirliliği, iklim değişikliği, deniz seviyesi, bitki örtüsü, toprak nemi, arazi kullanımı, kentleşme ve tarım izlenir. Farklı tarihli görüntüler değişimi gösterir.</p>
+<h3>Küresel Konumlandırma Sistemi (GPS)</h3>
+<p>Uydulardan gelen <strong>radyo sinyalleriyle</strong> konum belirler. Her hava koşulunda, dünyanın her yerinde 24 saat çalışır; halka açık ve ücretsizdir.</p>
+<figure class="lsekil"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/cografya/gps-bilesenleri.svg" alt="GPS'nin üç bileşeni: yörüngedeki uydular, yer kontrol istasyonu ve alıcı cihaz arasında sinyal akışı" width="760" height="358" loading="lazy" decoding="async"></div><figcaption>GPS'nin üç bileşeni: uydular, yer kontrol ağı ve alıcılar.</figcaption></figure>
+<ol>
+<li><strong>Uydu ağı:</strong> Konum ve zaman verisi içeren sinyaller yollar.</li>
+<li><strong>Yer kontrol ağı:</strong> İstasyonlar uyduları izler ve yönlendirir.</li>
+<li><strong>GPS alıcıları:</strong> Saat, telefon, araç navigasyonu, el cihazı gibi araçlar.</li>
+</ol>
+<p>GPS ile enlem, boylam, yükselti, zaman ve hız bilgisi elde edilir; uydulardaki <strong>atomik saatler</strong> hassas zaman sağlar. Ulaşım, lojistik, savunma, bankacılık, arama kurtarma, araç takibi, insansız hava araçları, yaban hayatı izleme ve yerel yönetim altyapısında kullanılır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="etkinlik">Etkinlik</h2>
+<p>Bartın örneğinde CBS'nin beş bileşenine birer karşılık bul.</p>
+<details class="lcozum"><summary>Cevapları göster</summary><div class="lcozum-ic"><ul>
+<li><strong>Kullanıcı:</strong> CBS uzmanı. <strong>Veri:</strong> eğim, sıcaklık, arazi kullanımı. <strong>Donanım:</strong> bilgisayar. <strong>Yazılım:</strong> CBS programı. <strong>Yöntem:</strong> verileri toplayıp yakınlık analizi yapmak ve haritaları birleştirmek.</li>
+</ul>
+</div></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="hizli-ozet">Hızlı özet</h2>
+<ul>
+<li>CBS: kullanıcı, veri, donanım, yazılım, yöntem.</li>
+<li>Uzaktan algılama uydulardan veri toplar.</li>
+<li>GPS: uydular, yer kontrol ağı ve alıcılar.</li>
+</ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="cozumlu-ornekler">Çözümlü örnekler</h2>
+<div class="lornek"><p><strong>Örnek 1.</strong> Yeni itfaiye binası için yer seçerken CBS nasıl yardımcı olur?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Yol, nüfus ve risk katmanları birleştirilip <strong>yakınlık analizi</strong> yapılır.</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 2.</strong> Bir gölün 20 yılda küçüldüğü nasıl izlenir?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Farklı tarihlerde alınan <strong>uydu görüntüleri</strong> karşılaştırılır (uzaktan algılama).</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 3.</strong> Göçmen bir kuşun yolunu izlemek için hangi teknoloji kullanılır?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Hayvana takılan alıcıyla <strong>GPS</strong>; veriler CBS'de haritalanabilir.</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 4.</strong> CBS'de güçlü yazılım ve donanım olsa da yanlış veri kullanılırsa ne olur?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Sonuç haritası da <strong>yanlış</strong> olur; doğru ve güncel veri gerekir.</p>
+</div></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="testler">Testler</h2>
+<details class="ltest" data-test="K"><summary>Kolay · 8 soru</summary><div class="ltest-ic"></div></details>
+<details class="ltest" data-test="O"><summary>Orta · 8 soru</summary><div class="ltest-ic"></div></details>
+<details class="ltest" data-test="Z"><summary>Zor · 4 soru</summary><div class="ltest-ic"></div></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu-sorular">Açık uçlu sorular</h2>
+<div class="lornek"><p><strong>1.</strong> CBS'nin beş bileşeninden biri eksik olursa ne olur? Bir örnekle açıkla.</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>Sistem tam çalışmaz. Örneğin veri güncel değilse yazılım ve donanım iyi olsa da harita yanıltıcı olur.</p>
+</div></details>
+<div class="lornek"><p><strong>2.</strong> Uzaktan algılamanın çevre sorunlarını izlemede yararını anlat.</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>Geniş alanlar farklı tarihlerde görüntülenip orman kaybı, kirlilik ya da su çekilmesi izlenebilir.</p>
+</div></details>
+<div class="lornek"><p><strong>3.</strong> GPS'den yararlanan yeni bir uygulama fikri öner; bir güçlü ve bir zayıf yanını yaz.</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>Örnek: Yaşlılar için güvenli alan uyarısı veren saat. Güçlü yan: hızlı bulma. Zayıf yan: pil ve gizlilik sorunu.</p>
+</div></details>
+<div class="lornek"><p><strong>4.</strong> Konum verisi paylaşırken hangi etik kurallara uyulmalıdır?</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>İzin alınmalı, kişisel veriler korunmalı, kaynak belirtilmeli ve güvenliği tehlikeye atan paylaşım yapılmamalıdır.</p>
+</div></details>
+        </section>
+
+        <nav class="lsonraki"><a href="/lise/9-sinif/cografya/mekansal-bilgi-teknolojileri/turkiyenin-cografi-konumu/">‹ Türkiye'nin Coğrafi Konumu</a><a href="/lise/9-sinif/cografya/mekansal-bilgi-teknolojileri/tema-degerlendirmesi/">Tema değerlendirmesi ›</a></nav>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>6 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#etkinlik">Etkinlik</a></li>
+            <li><a href="#hizli-ozet">Hızlı özet</a></li>
+            <li><a href="#cozumlu-ornekler">Çözümlü örnekler</a></li>
+            <li><a href="#testler">Testler</a></li>
+            <li><a href="#acik-uclu-sorular">Açık uçlu sorular</a></li>
+          </ol>
+        </details>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>window.LISE_TESTLER = {"K": [{"soru": "<p>Mekânsal verileri toplayan, analiz eden ve gösteren bilgisayar tabanlı sistem hangisidir?<\/p>\n", "secenekler": ["Kabartma yöntemi", "Projeksiyon sistemi", "Saat dilimi sistemi", "Coğrafi Bilgi Sistemleri", "Lejant"], "dogru": 3, "aciklama": "Tanım CBS'dir."}, {"soru": "<p>Aşağıdakilerden hangisi CBS'nin bileşenlerinden değildir?<\/p>\n", "secenekler": ["Yöntem", "Kullanıcı", "Yazılım", "Veri", "Meridyen"], "dogru": 4, "aciklama": "Beş bileşen: kullanıcı, veri, donanım, yazılım, yöntem."}, {"soru": "<p>Bilgisayar ve tablet CBS'nin hangi bileşenidir?<\/p>\n", "secenekler": ["Veri", "Donanım", "Yöntem", "Yazılım", "Kullanıcı"], "dogru": 1, "aciklama": "Fiziksel araçlar donanımdır."}, {"soru": "<p>Harita üreten ve sorgulama yapan programlar hangi bileşendir?<\/p>\n", "secenekler": ["Kullanıcı", "Yazılım", "Veri", "Donanım", "Uydu"], "dogru": 1, "aciklama": "Programlar yazılımdır."}, {"soru": "<p>Uydularla Dünya hakkında veri toplanmasına ne denir?<\/p>\n", "secenekler": ["Kabartma", "Kroki çizimi", "Uzaktan algılama", "Niceleme", "Profil çıkarma"], "dogru": 2, "aciklama": "Uzaydan veri toplama uzaktan algılamadır."}, {"soru": "<p>GPS hangi sinyallerle çalışır?<\/p>\n", "secenekler": ["Deniz dalgaları", "Duman işaretleri", "Deprem dalgaları", "Radyo sinyalleri", "Ses dalgaları"], "dogru": 3, "aciklama": "Sistem radyo sinyalleri kullanır."}, {"soru": "<p>Aşağıdakilerden hangisi GPS'nin bileşenidir?<\/p>\n", "secenekler": ["İzohips", "Lejant", "Yer kontrol ağı", "Projeksiyon konisi", "Kartogram"], "dogru": 2, "aciklama": "Bileşenler uydu, yer kontrol ve alıcıdır."}, {"soru": "<p>Akıllı telefon GPS sisteminde hangi rolü üstlenir?<\/p>\n", "secenekler": ["Yer kontrol istasyonu", "Atomik saat merkezi", "Yörünge", "Alıcı", "Uydu"], "dogru": 3, "aciklama": "Telefon GPS alıcısıdır."}], "O": [{"soru": "<p>CBS'de farklı coğrafi unsurların üst üste incelenmesini sağlayan yapı hangisidir?<\/p>\n", "secenekler": ["Katmanlar", "Boylamlar", "Meridyenler", "Saat dilimleri", "Profiller"], "dogru": 0, "aciklama": "Veriler katmanlar hâlinde tutulur."}, {"soru": "<p>Anket ve saha araştırması sonuçları CBS'nin hangi bileşenini oluşturur?<\/p>\n", "secenekler": ["Yazılım", "Veri", "Donanım", "Uydu", "Yörünge"], "dogru": 1, "aciklama": "Bunlar veri kaynağıdır."}, {"soru": "<p>Uyduların insanın göremediği hangi ışınları algılayabildiği belirtilir?<\/p>\n", "secenekler": ["Manyetik kokular", "Yalnız ses", "Kızılötesi ve morötesi", "Radyoaktif olmayan sesler", "Yalnız görünür"], "dogru": 2, "aciklama": "Kızılötesi ve morötesi algılanır."}, {"soru": "<p>GPS'de uyduları izleyip yönlendiren bölüm hangisidir?<\/p>\n", "secenekler": ["Yer kontrol ağı", "Lejant", "Yazılım katmanı", "Uydu ağı", "Alıcılar"], "dogru": 0, "aciklama": "İstasyonlar uyduları kontrol eder."}, {"soru": "<p>Aşağıdakilerden hangisi GPS'nin özelliğidir?<\/p>\n", "secenekler": ["Yalnız tek ülkede çalışması", "Yükselti bilgisi verememesi", "Her hava koşulunda 24 saat çalışması", "Halka kapalı olması", "Yalnız gündüz çalışması"], "dogru": 2, "aciklama": "GPS kesintisiz ve küreseldir."}, {"soru": "<p>GPS'de hassas zaman ve hız hesabını destekleyen nedir?<\/p>\n", "secenekler": ["Saat dilimi sınırları", "Kabartma modeller", "Güneş saatleri", "Uydulardaki atomik saatler", "Kâğıt haritalar"], "dogru": 3, "aciklama": "Atomik saatler kullanılır."}, {"soru": "<p>CBS verileriyle ilgili etik davranış hangisidir?<\/p>\n", "secenekler": ["Kaynağı belirtmek", "Kişisel verileri yaymak", "Sonucu istenen yöne değiştirmek", "İzinsiz kullanmak", "Eski veriyi güncel göstermek"], "dogru": 0, "aciklama": "Kaynak göstermek etik gereğidir."}, {"soru": "<p>CBS'nin avantajlarından biri hangisidir?<\/p>\n", "secenekler": ["Haritaların kolay güncellenmesi", "Yalnız kâğıt üzerinde çalışması", "Kullanıcısız karar vermesi", "Paylaşımı zorlaştırması", "Veriye ihtiyaç duymaması"], "dogru": 0, "aciklama": "Dijital ortamda güncelleme kolaydır."}], "Z": [{"soru": "<p>Bartın çalışmasında &quot;verilerin toplanıp yakınlık analizi yapılması ve haritaların birleştirilmesi&quot; biçimindeki tercihler hangi bileşenle ilgilidir?<\/p>\n", "secenekler": ["Donanım", "Alıcı", "Lejant", "Uydu ağı", "Yöntem"], "dogru": 4, "aciklama": "İşin nasıl yapılacağı yöntemdir."}, {"soru": "<p>I. Orman alanındaki değişimi farklı yıllardaki görüntülerle izlemek, II. Bir aracın anlık konumunu belirlemek. Bu işler için sırasıyla en doğrudan hangi teknolojiler kullanılır?<\/p>\n", "secenekler": ["Kroki ve izohips", "Uzaktan algılama ve GPS", "Projeksiyon ve saat dilimi", "Kartogram ve uzaktan algılama", "GPS ve kabartma"], "dogru": 1, "aciklama": "Görüntü uzaktan algılama, konum GPS işidir."}, {"soru": "<p>Taşkın riski altındaki parselleri bulmak isteyen uzman için en uygun CBS işlemi hangisidir?<\/p>\n", "secenekler": ["Yalnız yön oku eklemek", "Yalnız saat dilimini hesaplamak", "Parselleri lejanttan silmek", "Haritanın başlığını değiştirmek", "Taşkın alanı ve parsel katmanlarını çakıştırıp sorgulamak"], "dogru": 4, "aciklama": "Katman analizi kesişen alanları gösterir."}, {"soru": "<p>Aşağıdakilerden hangisi mekânsal veriye örnek değildir?<\/p>\n", "secenekler": ["Haritada çizilebilen bir yol", "Koordinatı bilinen bir okul", "Sınırı belli bir orman", "Konumu ölçülmüş bir kuyu", "Yeri belli olmayan bir sayı"], "dogru": 4, "aciklama": "Mekânsal veri konum içerir."}]};</script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/lise-test.js"></script>
+</body>
+</html>

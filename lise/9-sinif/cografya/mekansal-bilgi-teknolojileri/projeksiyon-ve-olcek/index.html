@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeksiyon ve Ölçek – 9. Sınıf Coğrafya | Ders Rehberi</title>
+  <meta name="description" content="Silindirik, konik ve düzlem projeksiyon; kesir ölçek, çizgi ölçek, büyük ve küçük ölçekli haritalar. Çözümlü ölçek hesapları.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/katex/katex.min.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/lise.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Projeksiyon ve Ölçek", "url": "https://fen.sentralyx.com/lise/9-sinif/cografya/mekansal-bilgi-teknolojileri/projeksiyon-ve-olcek/", "inLanguage": "tr", "image": [{"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/cografya/projeksiyon-yontemleri.svg", "name": "Üç projeksiyon yöntemi ve bozulmanın az olduğu yerler (şematik)", "description": "Silindirik, konik ve düzlem projeksiyonda yerküreyi saran silindir, koni ve kutba değen düzlem"}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/cografya/cizgi-olcek-ve-kesir-olcek.svg", "name": "Çizgi ölçeğin kesir ölçek karşılığı", "description": "0, 1, 2, 3 kilometre bölmeli çizgi ölçek; bir santimetrenin bir kilometreye ve 1 bölü 100.000 kesir ölçeğine karşılık geldiği"}]}</script>
+</head>
+<body class="y-konu y-canli y-yetiskin y-lise ld-cografya" style="--d:#4338ca;--da:#ecedfd;--koyu:#1e1b6e;--vurgu:#a5b4fc;--kagit-lise:#eef0fb">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/" aria-current="true">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>Lise</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a href="/ortaokul/">Ortaokul</a><a class="aktif" aria-current="true" href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/lise/9-sinif/cografya/mekansal-bilgi-teknolojileri/">‹ Mekânsal Bilgi Teknolojileri</a>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg></span><h1 data-yer="Mekânsal Bilgi Teknolojileri">Projeksiyon ve Ölçek</h1></div>
+      <p>4 çözümlü örnek · 20 test sorusu · 4 açık uçlu soru</p>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi lyazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Bu bölümün hedefi, projeksiyon seçebilmen ve ölçeği kullanarak hesap yapabilmendir.</p>
+<h3>Projeksiyon neden gerekir?</h3>
+<p>Dünya küreseldir ve üç boyutludur; harita yüzeyi ise iki boyutludur. Küre düz zemine aktarılırken <strong>şekil ve alan bozulmaları</strong> olur. Koordinatları haritaya aktarmak ve bozulmaları azaltmak için kullanılan yöntemlere <strong>projeksiyon yöntemleri</strong> denir.</p>
+<figure class="lsekil"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/cografya/projeksiyon-yontemleri.svg" alt="Silindirik, konik ve düzlem projeksiyonda yerküreyi saran silindir, koni ve kutba değen düzlem" width="760" height="350" loading="lazy" decoding="async"></div><figcaption>Üç projeksiyon yöntemi ve bozulmanın az olduğu yerler (şematik).</figcaption></figure>
+<div class="ltablo"><table>
+<thead>
+<tr>
+<th>Yöntem</th>
+<th>Yüzey</th>
+<th>Bozulmanın az olduğu yer</th>
+<th>Bozulmanın arttığı yön</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Silindirik</td>
+<td>Küreyi silindir gibi sarar</td>
+<td>Ekvator çevresi</td>
+<td>Kutuplara doğru</td>
+</tr>
+<tr>
+<td>Konik</td>
+<td>Küreyi koni gibi sarar</td>
+<td>Orta kuşak</td>
+<td>Ekvator'a ve kutuplara doğru</td>
+</tr>
+<tr>
+<td>Düzlem</td>
+<td>Genellikle kutba değen düz yüzey</td>
+<td>Kutup çevresi</td>
+<td>Ekvator'a doğru</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Ölçek</h3>
+<p>Yeryüzü yaklaşık 510 milyon km²'dir. Coğrafi unsurlar haritaya aktarılırken kullanılan küçültme oranına <strong>ölçek</strong> denir.</p>
+<ul>
+<li><strong>Kesir ölçek:</strong> Payı her zaman 1'dir; birim cm'dir. 1/100.000 ölçekte haritadaki 1 cm gerçekte 100.000 cm, yani <strong>1 km</strong>'dir.</li>
+<li><strong>Çizgi ölçek:</strong> Grafikle gösterilir. Harita büyütülüp küçültülünce ölçek de aynı oranda değiştiği için daha çok tercih edilir.</li>
+</ul>
+<figure class="lsekil"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/cografya/cizgi-olcek-ve-kesir-olcek.svg" alt="0, 1, 2, 3 kilometre bölmeli çizgi ölçek; bir santimetrenin bir kilometreye ve 1 bölü 100.000 kesir ölçeğine karşılık geldiği" width="760" height="270" loading="lazy" decoding="async"></div><figcaption>Çizgi ölçeğin kesir ölçek karşılığı.</figcaption></figure>
+<p>Çizgi ölçekle uzaklık bulmak için iki nokta bir kâğıt kenarına işaretlenir ve kâğıt ölçekle çakıştırılır. Dijital haritalarda uzunluk ve alan ölçümü mekânsal bilgi teknolojileriyle kolayca yapılır.</p>
+<h3>Büyük ve küçük ölçekli haritalar</h3>
+<div class="ltablo"><table>
+<thead>
+<tr>
+<th>Özellik</th>
+<th>Büyük ölçekli</th>
+<th>Küçük ölçekli</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Küçültme oranı</td>
+<td>Az</td>
+<td>Fazla</td>
+</tr>
+<tr>
+<td>Ayrıntı</td>
+<td>Fazla</td>
+<td>Az</td>
+</tr>
+<tr>
+<td>Gösterilen alan</td>
+<td>Dar</td>
+<td>Geniş</td>
+</tr>
+<tr>
+<td>Örnek</td>
+<td>1/2.000.000: 1 cm = 20 km</td>
+<td>1/20.000.000: 1 cm = 200 km</td>
+</tr>
+</tbody>
+</table></div>
+<p>Burada örnekler birbirine göre büyük ve küçük ölçeklidir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="etkinlik">Etkinlik</h2>
+<p>1/500.000 ölçekli haritada 6 cm olan yol gerçekte kaç km'dir?</p>
+<details class="lcozum"><summary>Cevapları göster</summary><div class="lcozum-ic"><ul>
+<li>1 cm = 500.000 cm = 5 km. 6 cm = <strong>30 km</strong>.</li>
+</ul>
+</div></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="hizli-ozet">Hızlı özet</h2>
+<ul>
+<li>Küreyi düzleme aktarmak bozulmaya yol açar; projeksiyon bunu azaltır.</li>
+<li>Silindirik Ekvator, konik orta kuşak, düzlem kutup çevresi için uygundur.</li>
+<li>Payda büyüdükçe ölçek küçülür ve ayrıntı azalır.</li>
+</ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="cozumlu-ornekler">Çözümlü örnekler</h2>
+<div class="lornek"><p><strong>Örnek 1.</strong> Grönland çevresinin buzullarını en az hatayla haritalamak için hangi projeksiyon uygundur?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Alan kutba yakındır; kutup çevresinde bozulmanın az olduğu <strong>düzlem projeksiyon</strong> seçilir.</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 2.</strong> 1/100.000 ölçekli haritada 4,5 cm gerçekte kaç km'dir?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> <span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4,5</mn><mo>×</mo><mn>100000</mn><mo>=</mo><mn>450000</mn></mrow><annotation encoding="application/x-tex">4{,}5 \times 100000 = 450000</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">4</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">100000</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">450000</span></span></span></span></span> cm <span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>4,5</mn></mrow><annotation encoding="application/x-tex">= 4{,}5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">4</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">5</span></span></span></span></span> km.</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 3.</strong> Gerçekte 60 km olan uzaklık haritada 3 cm ise kesir ölçek nedir?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> <span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn></mrow><annotation encoding="application/x-tex">60</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">60</span></span></span></span></span> km <span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>6000000</mn></mrow><annotation encoding="application/x-tex">= 6000000</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">6000000</span></span></span></span></span> cm. <span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6000000</mn><mo>÷</mo><mn>3</mn><mo>=</mo><mn>2000000</mn></mrow><annotation encoding="application/x-tex">6000000 \div 3 = 2000000</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">6000000</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">÷</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2000000</span></span></span></span></span>. Ölçek <strong>1/2.000.000</strong>'dur.</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 4.</strong> Bir mahallenin sokaklarını göstermek için nasıl bir ölçek seçilmelidir?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Dar alan ve çok ayrıntı gerektiği için <strong>büyük ölçek</strong>.</p>
+</div></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="testler">Testler</h2>
+<details class="ltest" data-test="K"><summary>Kolay · 8 soru</summary><div class="ltest-ic"></div></details>
+<details class="ltest" data-test="O"><summary>Orta · 8 soru</summary><div class="ltest-ic"></div></details>
+<details class="ltest" data-test="Z"><summary>Zor · 4 soru</summary><div class="ltest-ic"></div></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu-sorular">Açık uçlu sorular</h2>
+<div class="lornek"><p><strong>1.</strong> Hiçbir projeksiyonun Dünya'yı hatasız gösterememesinin nedeni nedir?</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>Küresel yüzey düz zemine aktarılırken şekil ve alanlar bozulur.</p>
+</div></details>
+<div class="lornek"><p><strong>2.</strong> Türkiye gibi orta kuşaktaki bir ülke için hangi projeksiyonu seçerdin? Gerekçele.</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>Konik projeksiyon; çünkü orta kuşakta bozulma azdır.</p>
+</div></details>
+<div class="lornek"><p><strong>3.</strong> Aynı yer için büyük ve küçük ölçekli haritayı ne zaman kullanırsın?</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>Sokak ayrıntısı için büyük ölçek, ülkeyi ya da bölgeyi bütün görmek için küçük ölçek.</p>
+</div></details>
+<div class="lornek"><p><strong>4.</strong> 1/250.000 ölçekli haritada 12 cm'nin gerçek uzunluğunu adım adım hesapla.</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p><span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mo>×</mo><mn>250000</mn><mo>=</mo><mn>3000000</mn></mrow><annotation encoding="application/x-tex">12 \times 250000 = 3000000</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">12</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">250000</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">3000000</span></span></span></span></span> cm <span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">= 30</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">30</span></span></span></span></span> km.</p>
+</div></details>
+        </section>
+
+        <nav class="lsonraki"><a href="/lise/9-sinif/cografya/mekansal-bilgi-teknolojileri/harita-koordinat-ve-saat/">‹ Harita, Koordinat ve Saat</a><a href="/lise/9-sinif/cografya/mekansal-bilgi-teknolojileri/haritalama-teknikleri/">Haritalama Teknikleri ›</a></nav>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>6 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#etkinlik">Etkinlik</a></li>
+            <li><a href="#hizli-ozet">Hızlı özet</a></li>
+            <li><a href="#cozumlu-ornekler">Çözümlü örnekler</a></li>
+            <li><a href="#testler">Testler</a></li>
+            <li><a href="#acik-uclu-sorular">Açık uçlu sorular</a></li>
+          </ol>
+        </details>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>window.LISE_TESTLER = {"K": [{"soru": "<p>Haritalardaki bozulmaları azaltmak için kullanılan yöntemlere ne denir?<\/p>\n", "secenekler": ["Niceleme yöntemleri", "Kabartma teknikleri", "Lejant yöntemleri", "Projeksiyon yöntemleri", "Saat dilimleri"], "dogru": 3, "aciklama": "Tanım projeksiyondur."}, {"soru": "<p>Ekvator çevresinde bozulmanın az olduğu projeksiyon hangisidir?<\/p>\n", "secenekler": ["Konik", "Düzlem", "Kartogram", "İzometrik", "Silindirik"], "dogru": 4, "aciklama": "Silindirik yöntemde Ekvator çevresi uygundur."}, {"soru": "<p>Orta kuşakta bozulmanın az olduğu projeksiyon hangisidir?<\/p>\n", "secenekler": ["Noktalama", "Akış", "Konik", "Düzlem", "Silindirik"], "dogru": 2, "aciklama": "Konik yöntem orta enlemlere uygundur."}, {"soru": "<p>Kutup çevresinin haritalarında daha çok hangi projeksiyon kullanılır?<\/p>\n", "secenekler": ["Düzlem", "Koroplet", "Korokromatik", "Silindirik", "Konik"], "dogru": 0, "aciklama": "Düzlem projeksiyon kutup çevresine uygundur."}, {"soru": "<p>Harita çizilirken kullanılan küçültme oranı hangisidir?<\/p>\n", "secenekler": ["Projeksiyon", "Ölçek", "Enlem", "Profil", "Lejant"], "dogru": 1, "aciklama": "Küçültme oranı ölçektir."}, {"soru": "<p>Kesir ölçekte pay her zaman kaçtır?<\/p>\n", "secenekler": ["1", "10", "100", "100.000", "1.000"], "dogru": 0, "aciklama": "Pay 1'dir."}, {"soru": "<p>Grafik olarak gösterilen ölçek hangisidir?<\/p>\n", "secenekler": ["Alan ölçeği", "Çizgi ölçek", "Saat ölçeği", "Renk ölçeği", "Kesir ölçek"], "dogru": 1, "aciklama": "Çizgi ölçek grafiktir."}, {"soru": "<p>1/100.000 ölçekli haritada 1 cm gerçekte ne kadardır?<\/p>\n", "secenekler": ["1 m", "100 m", "1 km", "10 km", "100 km"], "dogru": 2, "aciklama": "100.000 cm 1 km'dir."}], "O": [{"soru": "<p>Dünya düz zemine aktarılırken ne meydana gelir?<\/p>\n", "secenekler": ["Şekil ve alan bozulmaları", "Yer şekillerinin yok olması", "Saat dilimlerinin kaybolması", "Ölçeğin gereksizleşmesi", "Enlemlerin silinmesi"], "dogru": 0, "aciklama": "Küre düzleme tam aktarılamaz."}, {"soru": "<p>Kesir ölçekte kullanılan birim hangisidir?<\/p>\n", "secenekler": ["Santimetre", "Derece", "Dakika", "Metre", "Kilometre"], "dogru": 0, "aciklama": "Kesir ölçekte birim cm'dir."}, {"soru": "<p>Dijital cihazla büyütülen haritada çizgi ölçeğin tercih edilme nedeni nedir?<\/p>\n", "secenekler": ["Saati belirtmesi", "Renkleri açıklaması", "Yönü göstermesi", "Hiç değişmemesi", "Ölçeğin de aynı oranda değişmesi"], "dogru": 4, "aciklama": "Çizgi ölçek harita ile birlikte büyür."}, {"soru": "<p>Büyük ölçekli haritanın özelliği hangisidir?<\/p>\n", "secenekler": ["Paydası çok büyüktür", "Çok geniş alanı gösterir", "Küçültme oranı fazladır", "Ayrıntısı azdır", "Ayrıntısı fazladır"], "dogru": 4, "aciklama": "Küçültme azdır, ayrıntı fazladır."}, {"soru": "<p>Aynı boyuttaki iki haritadan hangisi daha geniş alan gösterir: 1/2.000.000 mı, 1/20.000.000 mu?<\/p>\n", "secenekler": ["1/2.000.000", "Yalnız yön okuna bağlıdır", "1/20.000.000", "Ölçekle alan ilişkisizdir", "İkisi eşit alan gösterir"], "dogru": 2, "aciklama": "Küçük ölçekli harita geniş alanı gösterir."}, {"soru": "<p>1/2.000.000 ölçekte 1 cm kaç km'dir?<\/p>\n", "secenekler": ["200 km", "20 km", "0,2 km", "2.000 km", "2 km"], "dogru": 1, "aciklama": "2.000.000 cm 20 km'dir."}, {"soru": "<p>Konik projeksiyonda bozulma hangi yönde artar?<\/p>\n", "secenekler": ["Ekvator'dan orta enleme doğru azalıp sıfırlanır", "Hiçbir yönde", "Yalnız doğuya doğru", "Yalnız başlangıç meridyenine doğru", "Orta enlemlerden Ekvator'a ve kutuplara doğru"], "dogru": 4, "aciklama": "Orta enlemden uzaklaştıkça bozulma artar."}, {"soru": "<p>Silindirik projeksiyonla çizilen dünya haritasında bozulma en çok nerede görülür?<\/p>\n", "secenekler": ["Yalnız denizlerde", "Yalnız karalarda", "Kutuplara doğru", "Ekvator üzerinde", "Orta noktada hiç yok"], "dogru": 2, "aciklama": "Kutuplara doğru şekil ve alan bozulur."}], "Z": [{"soru": "<p>1/400.000 ölçekli haritada 7 cm olan mesafe gerçekte kaç km'dir?<\/p>\n", "secenekler": ["11 km", "57 km", "280 km", "28 km", "2,8 km"], "dogru": 3, "aciklama": "7 × 4 km = 28 km."}, {"soru": "<p>Gerçekte 15 km olan uzaklık 1/300.000 ölçekli haritada kaç cm'dir?<\/p>\n", "secenekler": ["3 cm", "5 cm", "45 cm", "0,5 cm", "20 cm"], "dogru": 1, "aciklama": "1 cm = 3 km; 15 ÷ 3 = 5."}, {"soru": "<p>Haritada 8 cm olan uzaklık gerçekte 40 km ise ölçek nedir?<\/p>\n", "secenekler": ["1/200.000", "1/50.000", "1/320.000", "1/500.000", "1/5.000.000"], "dogru": 3, "aciklama": "40 km = 4.000.000 cm; 8'e bölünce 500.000."}, {"soru": "<p>Aşağıdaki ölçeklerden hangisiyle çizilen harita ayrıntıyı en çok gösterir?<\/p>\n", "secenekler": ["1/100.000", "1/500.000", "1/2.000.000", "1/25.000", "1/20.000.000"], "dogru": 3, "aciklama": "Paydası en küçük olan en büyük ölçektir."}]};</script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/lise-test.js"></script>
+</body>
+</html>
