@@ -64,6 +64,7 @@
 /* Kapak deseni derse göre: ders sınıfı yoksa matematik deseni (genel lise sayfaları dahil) */
 body.y-lise { --desen-lise: url(/ortak/img/lise/desen-matematik.svg); }
 body.y-lise.ld-edebiyat { --desen-lise: url(/ortak/img/lise/desen-edebiyat.svg); }
+body.y-lise.ld-tarih { --desen-lise: url(/ortak/img/lise/desen-tarih.svg); }
 body.y-lise.y-lise .ybas { background: transparent; border-bottom: 0; }
 body.y-lise.y-lise .ybas > .kap { position: relative; overflow: hidden; width: calc(100% - 20px); border: 0; border-radius: 22px; padding-top: 16px; padding-bottom: 20px; color: #fff;
   background: var(--desen-lise) right top / 320px 200px, linear-gradient(118deg, var(--koyu) 0%, var(--d) 100%);
