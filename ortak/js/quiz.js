@@ -76,6 +76,18 @@
       metinYaz(metin, (i + 1) + ". " + s.soru);
       kutu.appendChild(metin);
 
+      if (s.gorsel) {
+        var resim = document.createElement("img");
+        resim.className = "soru-gorsel";
+        resim.src = s.gorsel.src;
+        resim.alt = s.gorsel.alt;
+        resim.width = s.gorsel.en;
+        resim.height = s.gorsel.boy;
+        resim.loading = "lazy";
+        resim.decoding = "async";
+        kutu.appendChild(resim);
+      }
+
       var aciklama = document.createElement("div");
       aciklama.className = "aciklama";
       metinYaz(aciklama, "💡 " + s.aciklama);
