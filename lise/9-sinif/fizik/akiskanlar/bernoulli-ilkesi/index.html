@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bernoulli İlkesi – 9. Sınıf Fizik | Ders Rehberi</title>
+  <meta name="description" content="Bernoulli İlkesi, akışkan sürati ve basınç ilişkisi, Venturi tüpü, uçak kanadı, çatı ve şemsiye örnekleri. Şekiller ve testler.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/katex/katex.min.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/lise.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Bernoulli İlkesi", "url": "https://fen.sentralyx.com/lise/9-sinif/fizik/akiskanlar/bernoulli-ilkesi/", "inLanguage": "tr", "image": [{"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/fizik/venturi-tupu.svg", "name": "Kesit daraldıkça sürat artar, basınç düşer", "description": "Daralan boruda sürat artarken basıncın ve dik borulardaki su yüksekliğinin azaldığını gösteren Venturi tüpü"}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/fizik/ucak-kanadi-hava-akisi.svg", "name": "Kanattaki basınç farkı yukarı yönlü kuvvet oluşturur", "description": "Uçak kanadının üstünde süratli hava ve alçak basınç, altında yüksek basınç"}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/fizik/ruzgarda-cati.svg", "name": "Süratli rüzgâr çatının üzerinde basıncı düşürür", "description": "Fırtınada çatının üzerindeki alçak basınç ile içerideki yüksek basıncın çatıyı kaldırması"}]}</script>
+</head>
+<body class="y-konu y-canli y-yetiskin y-lise ld-fizik" style="--d:#0f766e;--da:#e6f6f3;--koyu:#0b3d46;--vurgu:#5eead4;--kagit-lise:#e8f4f3">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/" aria-current="true">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>Lise</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a href="/ortaokul/">Ortaokul</a><a class="aktif" aria-current="true" href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/lise/9-sinif/fizik/akiskanlar/">‹ Akışkanlar</a>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg></span><h1 data-yer="Akışkanlar">Bernoulli İlkesi</h1></div>
+      <p>4 çözümlü örnek · 14 test sorusu · 3 açık uçlu soru</p>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi lyazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Bu bölümün hedefi, akışkanların sürati ile basıncı arasındaki ilişkiyi günlük hayat örneklerinden genelleyebilmendir.</p>
+<h3>Sürat ve basınç</h3>
+<p>Akışkanların sürati ile basıncı arasında ilişki olduğunu <strong>Daniel Bernoulli</strong> ortaya koymuştur. <strong>Bir boruda veya kanalda akmakta olan akışkanın basıncı, durgun hâldeki basıncından küçüktür.</strong> Kısaca: <strong>akışkanın sürati arttığı yerde basıncı azalır.</strong></p>
+<h3>Venturi tüpü</h3>
+<p>Kesit alanı değişen bir boruda akışkan, dar bölümde daha süratli akar.</p>
+<figure class="lsekil"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/fizik/venturi-tupu.svg" alt="Daralan boruda sürat artarken basıncın ve dik borulardaki su yüksekliğinin azaldığını gösteren Venturi tüpü" width="760" height="380" loading="lazy" decoding="async"></div><figcaption>Kesit daraldıkça sürat artar, basınç düşer.</figcaption></figure>
+<ul>
+<li>Kesit alanları: <span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mn>1</mn></msub><mo>&gt;</mo><msub><mi>A</mi><mn>2</mn></msub><mo>&gt;</mo><msub><mi>A</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">A_1 &gt; A_2 &gt; A_3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></li>
+<li>Süratler: <span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mn>3</mn></msub><mo>&gt;</mo><msub><mi>v</mi><mn>2</mn></msub><mo>&gt;</mo><msub><mi>v</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">v_3 &gt; v_2 &gt; v_1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6891em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6891em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></li>
+<li>Basınçlar: <span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>1</mn></msub><mo>&gt;</mo><msub><mi>P</mi><mn>2</mn></msub><mo>&gt;</mo><msub><mi>P</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">P_1 &gt; P_2 &gt; P_3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></li>
+</ul>
+<p>Sürekli akışta her kesitten birim zamanda geçen sıvı hacmi eşittir; bu yüzden dar kesitte sıvı hızlanır. Bahçe hortumunun ucu sıkılınca suyun daha uzağa gitmesi de bununla ilgilidir.</p>
+<h3>Uçak kanadı</h3>
+<p>Kanadın üst yüzeyi genellikle daha bombelidir. Kanadın üstünden geçen hava alttakinden daha süratli akar; üstte basınç azalır, alttaki daha yüksek basınç kanada yukarı yönlü <strong>kaldırma kuvveti</strong> uygular.</p>
+<figure class="lsekil"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/fizik/ucak-kanadi-hava-akisi.svg" alt="Uçak kanadının üstünde süratli hava ve alçak basınç, altında yüksek basınç" width="760" height="330" loading="lazy" decoding="async"></div><figcaption>Kanattaki basınç farkı yukarı yönlü kuvvet oluşturur.</figcaption></figure>
+<p>Uçuşta yalnızca bu ilke değil; <strong>ağırlık, kaldırma, itme ve sürükleme</strong> kuvvetleri birlikte etkilidir.</p>
+<h3>Günlük hayattan örnekler</h3>
+<figure class="lsekil"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/fizik/ruzgarda-cati.svg" alt="Fırtınada çatının üzerindeki alçak basınç ile içerideki yüksek basıncın çatıyı kaldırması" width="760" height="340" loading="lazy" decoding="async"></div><figcaption>Süratli rüzgâr çatının üzerinde basıncı düşürür.</figcaption></figure>
+<ul>
+<li><strong>Şemsiye:</strong> Bombeli üst yüzeyden süratli geçen rüzgâr basıncı düşürür; şemsiye ters dönebilir. Şemsiyeyi rüzgârın geldiği yöne eğmek bunu önleyebilir.</li>
+<li><strong>Yan yana giden hızlı araçlar:</strong> Aradaki hava hızlanır, basınç düşer; dıştaki basınç araçları birbirine doğru iter.</li>
+<li><strong>Sprey püskürtücü:</strong> Hızlı hava akımı borunun ağzında basıncı düşürür; sıvı yükselip püskürür.</li>
+<li><strong>Yarış arabası kanadı:</strong> Uçak kanadının ters çevrilmişi gibidir; yere doğru kuvvet oluşturup yol tutuşunu artırır.</li>
+<li><strong>Damarlar:</strong> Bir atardamardaki daralmada kanın sürati artar, bu bölgede basınç düşer.</li>
+</ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="cozumlu-ornekler">Çözümlü örnekler</h2>
+<div class="lornek"><p><strong>Örnek 1.</strong> İki kâğıt şerit arasına üflenince kâğıtlar neden birbirine yaklaşır?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Aradaki havanın sürati artar, basıncı düşer. Dıştaki hava basıncı daha büyük olduğundan kâğıtlar içeri itilir.</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 2.</strong> Yatay bir boruda kesit alanları <span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mi>K</mi></msub><mo>&gt;</mo><msub><mi>A</mi><mi>L</mi></msub><mo>&gt;</mo><msub><mi>A</mi><mi>M</mi></msub></mrow><annotation encoding="application/x-tex">A_K &gt; A_L &gt; A_M</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0715em;">K</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">L</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.109em;">M</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span>'dir. Süratleri ve basınçları sırala.</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Dar kesitte sürat büyüktür: <span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mi>M</mi></msub><mo>&gt;</mo><msub><mi>v</mi><mi>L</mi></msub><mo>&gt;</mo><msub><mi>v</mi><mi>K</mi></msub></mrow><annotation encoding="application/x-tex">v_M &gt; v_L &gt; v_K</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6891em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.109em;">M</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6891em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">L</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0715em;">K</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span>. Basınç sıralaması tersidir: <span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>K</mi></msub><mo>&gt;</mo><msub><mi>P</mi><mi>L</mi></msub><mo>&gt;</mo><msub><mi>P</mi><mi>M</mi></msub></mrow><annotation encoding="application/x-tex">P_K &gt; P_L &gt; P_M</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0715em;">K</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">L</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.109em;">M</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span>.</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 3.</strong> Masadaki bir kâğıdın bir ucunu çenene yakın tutup üstünden üflersen kâğıt neden yükselir?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Üst yüzeydeki hava hızlanıp basıncı düşürür; alttaki daha büyük basınç kâğıdı yukarı iter.</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 4.</strong> Yarış arabasının arka kanadında bombeli yüzey neden altta yapılır?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Alttan geçen hava hızlanır ve altta basınç azalır. Üstteki daha büyük basınç aracı yere doğru bastırır.</p>
+</div></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="hizli-ozet">Hızlı özet</h2>
+<ul>
+<li>Akışkanın sürati arttığı yerde basıncı azalır.</li>
+<li>Yatay boruda dar kesit: sürat büyük, basınç küçük.</li>
+<li>Çatı, şemsiye, sprey, kanat örnekleri basınç farkıyla açıklanır.</li>
+</ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="testler">Testler</h2>
+<details class="ltest" data-test="K"><summary>Kolay · 6 soru</summary><div class="ltest-ic"></div></details>
+<details class="ltest" data-test="O"><summary>Orta · 5 soru</summary><div class="ltest-ic"></div></details>
+<details class="ltest" data-test="Z"><summary>Zor · 3 soru</summary><div class="ltest-ic"></div></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu-sorular">Açık uçlu sorular</h2>
+<div class="lornek"><p><strong>1.</strong> Daralan bir atardamarda kanın sürati ve basıncı nasıl değişir?</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>Daralmada sürat artar, bu bölgede basınç azalır.</p>
+</div></details>
+<div class="lornek"><p><strong>2.</strong> Sprey püskürtücüde sıvının yükselmesini açıkla.</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>Borunun ağzından geçen süratli hava orada basıncı düşürür; kaptaki sıvı yüzeyine etki eden daha büyük basınç sıvıyı yukarı iter, sıvı püskürür.</p>
+</div></details>
+<div class="lornek"><p><strong>3.</strong> Uçağın havada kalmasını yalnız Bernoulli İlkesi ile açıklamak neden yetersizdir?</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>Uçuşta ağırlık, kaldırma, itme ve sürükleme kuvvetleri birlikte etkilidir; motorların sağladığı itme olmadan kanatta gerekli hava akışı sürmez.</p>
+</div></details>
+        </section>
+
+        <nav class="lsonraki"><a href="/lise/9-sinif/fizik/akiskanlar/kaldirma-kuvveti/">‹ Kaldırma Kuvveti</a><a href="/lise/9-sinif/fizik/akiskanlar/tema-degerlendirmesi/">Tema değerlendirmesi ›</a></nav>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>5 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#cozumlu-ornekler">Çözümlü örnekler</a></li>
+            <li><a href="#hizli-ozet">Hızlı özet</a></li>
+            <li><a href="#testler">Testler</a></li>
+            <li><a href="#acik-uclu-sorular">Açık uçlu sorular</a></li>
+          </ol>
+        </details>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>window.LISE_TESTLER = {"K": [{"soru": "<p>Bernoulli İlkesi'ne göre akışkanın sürati artarsa basıncı ne olur?<\/p>\n", "secenekler": ["Azalır", "Sürate eşit olur", "İki katına çıkar", "Değişmez", "Artar"], "dogru": 0, "aciklama": "Sürat ve basınç ters yönde değişir."}, {"soru": "<p>Akışkanların sürati ile basıncı arasındaki ilişkiyi ortaya koyan bilim insanı kimdir?<\/p>\n", "secenekler": ["Blaise Pascal", "Arşimet", "Torricelli", "Daniel Bernoulli", "Newton"], "dogru": 3, "aciklama": "İlke Bernoulli'nin adını taşır."}, {"soru": "<p>Kesit alanı daralan bir boruda akışkanın sürati nasıl değişir?<\/p>\n", "secenekler": ["Önce sıfırlanır sonra azalır", "Değişmez", "Azalır", "Sıfır olur", "Artar"], "dogru": 4, "aciklama": "Dar kesitte akışkan hızlanır."}, {"soru": "<p>Aşağıdakilerden hangisi Bernoulli İlkesi'yle açıklanır?<\/p>\n", "secenekler": ["Bıçağın keskin olması", "Fırtınada çatının uçması", "Baraj duvarının kalınlığı", "Hidrolik lift", "Pusulanın kuzeyi göstermesi"], "dogru": 1, "aciklama": "Çatı üstünde hızlı hava basıncı düşürür."}, {"soru": "<p>Venturi tüpünde en dar bölümde hangisi doğrudur?<\/p>\n", "secenekler": ["Sürat ve basınç en küçük", "Sürat en küçük, basınç en büyük", "Sürat en büyük, basınç en küçük", "Sürat ve basınç en büyük", "Akış durur"], "dogru": 2, "aciklama": "Dar bölümde hız artar, basınç azalır."}, {"soru": "<p>Uçağa uçuş sırasında etki eden kuvvetlerden biri hangisi değildir?<\/p>\n", "secenekler": ["Kaldırma", "İtme", "Ağırlık", "Sürükleme", "Güçlü çekirdek kuvveti"], "dogru": 4, "aciklama": "Dört kuvvet: ağırlık, kaldırma, itme, sürükleme."}], "O": [{"soru": "<p>Uçak kanadında yukarı yönlü kuvvet için hangisi doğrudur?<\/p>\n", "secenekler": ["İki yüzde basınç eşittir", "Üstte basınç alttakinden küçüktür", "Altta hava yoktur", "Üstte basınç alttakinden büyüktür", "Üstte hava durgundur"], "dogru": 1, "aciklama": "Basınç farkı yukarı kuvvet oluşturur."}, {"soru": "<p>Yan yana süratle giden iki tır birbirine neden yaklaşır?<\/p>\n", "secenekler": ["Aradaki havanın basıncı dıştakinden küçük olduğu için", "Aradaki basınç büyük olduğu için", "Lastikler elektriklendiği için", "Dıştaki hava yok olduğu için", "Kütleleri azaldığı için"], "dogru": 0, "aciklama": "Dış basınç araçları içeri iter."}, {"soru": "<p>Yatay borunun A, B, C kesit alanları sırasıyla 4S, S, 2S'dir. Süratlerin sıralaması hangisidir?<\/p>\n", "secenekler": ["v(A) &gt; v(C) &gt; v(B)", "v(A) = v(B) = v(C)", "v(C) &gt; v(B) &gt; v(A)", "v(B) &gt; v(C) &gt; v(A)", "v(B) &gt; v(A) &gt; v(C)"], "dogru": 3, "aciklama": "Alan küçüldükçe sürat büyür."}, {"soru": "<p>Aynı boruda (A: 4S, B: S, C: 2S) basınçların sıralaması hangisidir?<\/p>\n", "secenekler": ["P(A) = P(B) = P(C)", "P(B) &gt; P(C) &gt; P(A)", "P(A) &gt; P(C) &gt; P(B)", "P(B) &gt; P(A) &gt; P(C)", "P(C) &gt; P(A) &gt; P(B)"], "dogru": 2, "aciklama": "Basınç süratle ters sıralanır."}, {"soru": "<p>Rüzgârda şemsiyenin ters dönmesinin nedeni hangisidir?<\/p>\n", "secenekler": ["Havanın yoğunluğunun sonsuz olması", "Şemsiyenin kütlesinin artması", "Üst yüzeyde havanın durması", "Üstten süratli geçen havanın basıncı düşürmesi", "Alttaki havanın basıncının sıfır olması"], "dogru": 3, "aciklama": "Alt üst basınç farkı oluşur."}], "Z": [{"soru": "<p>Yatay Venturi tüpüne bağlı dik borularda su yükseklikleri h(X) &lt; h(Y) &lt; h(Z) ise akış süratleri nasıl sıralanır?<\/p>\n", "secenekler": ["v(Z) &gt; v(X) &gt; v(Y)", "v(Z) &gt; v(Y) &gt; v(X)", "v(Y) &gt; v(X) &gt; v(Z)", "v(X) = v(Y) = v(Z)", "v(X) &gt; v(Y) &gt; v(Z)"], "dogru": 4, "aciklama": "Düşük yükseklik küçük basınç, büyük sürat demektir."}, {"soru": "<p>Yarış arabasının ters kanat profili için hangisi doğrudur?<\/p>\n", "secenekler": ["Üst yüzeyde basınç azalır, araç havalanır", "Kanat havayı tamamen durdurur", "Alt yüzeyde hava hızlanır, yere doğru kuvvet oluşur", "Kanat aracın kütlesini azaltır", "İki yüzde basınç eşitlenir"], "dogru": 2, "aciklama": "Bombeli taraf altta olunca basınç altta düşer."}, {"soru": "<p>Fırtınada evin penceresi açık değilken çatıya etki eden net kuvvetin yönü ve nedeni hangisidir?<\/p>\n", "secenekler": ["Yukarı; içerideki basınç dışarıdakinden büyüktür", "Net kuvvet oluşamaz", "Aşağı; içeride hava yoktur", "Aşağı; dışarıdaki basınç büyüktür", "Yatay; basınçlar eşittir"], "dogru": 0, "aciklama": "Dışarıda hızlı hava basıncı düşürür."}]};</script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/lise-test.js"></script>
+</body>
+</html>
