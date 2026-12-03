@@ -141,3 +141,6 @@ body.y-lise.y-lise.y-lise .ybas > .kap, .ap-var body.y-lise.y-lise.y-liste .ybas
 /* Cevap düğmesi kapalıyken çevresinde boş kutu görünmesin */
 body.y-lise.y-canli .yazi details.lcozum { border: 0; background: none; padding: 0; }
 body.y-lise.y-canli .yazi details.lcozum[open] > .lcozum-ic { margin-top: 8px; }
+
+/* KaTeX vektör oku vb. iç SVG ölçüleri genel «svg{max-width:100%}» kuralından etkilenmesin */
+.katex svg { max-width: none; }
