@@ -293,3 +293,7 @@
   .oyun-kart, .oyun-kart-ust.resimli img { transition: none; }
   .oyun-kart:hover, .oyun-kart:hover .oyun-kart-ust.resimli img { transform: none; }
 }
+
+/* Oyun listesi başlığı: arka plan görseli yüklendiyse düz fon kalkar, yazı görsel üzerinde yuvarlak panelde durur */
+.ap-var .sayfa-bas.sb-oyun-liste { background: transparent; border-bottom: 0; padding-bottom: 0; }
+.ap-var .sayfa-bas.sb-oyun-liste > .kap { width: calc(100% - 20px); padding-top: 14px; padding-bottom: 16px; background: rgba(247, 249, 254, .95); border-radius: 18px; box-shadow: 0 14px 36px rgba(8, 27, 70, .25); }
