@@ -17,6 +17,8 @@
 .oyun-kart-ust { font-size: 3.4rem; text-align: center; padding: 26px 0; color: #fff; }
 .oyun-kart-ust.mor { background: linear-gradient(135deg, #7c3aed, #4c1d95); }
 .oyun-kart-ust.turuncu { background: linear-gradient(135deg, #f97316, #c2410c); }
+.oyun-kart-ust.resimli { padding: 0; aspect-ratio: 4 / 3; line-height: 0; }
+.oyun-kart-ust.resimli img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .oyun-kart-ic { padding: 16px 18px 18px; }
 .oyun-kart-ic h3 { margin: 6px 0 6px; color: var(--lacivert); }
 .oyun-kart-ic p { margin: 0 0 10px; color: var(--soluk); font-size: .94rem; }
