@@ -286,7 +286,7 @@
 .oyun-kart.ok-gri { --isik: 100, 116, 139; }
 .oyun-kart.ok-sakli { --isik: 14, 165, 233; }
 @media (hover: hover) {
-  .oyun-kart:hover { transform: translateY(-4px); border-color: rgba(var(--isik), .7); box-shadow: 0 0 0 1px rgba(var(--isik), .45), 0 0 18px rgba(var(--isik), .35), 0 18px 34px rgba(15, 23, 42, .2); }
+  .oyun-kart:hover { transform: translateY(-4px); border-color: rgb(var(--isik)); box-shadow: 0 0 0 3px rgb(var(--isik)), 0 0 30px 8px rgba(var(--isik), .6), 0 24px 44px rgba(15, 23, 42, .35); }
   .oyun-kart:hover .oyun-kart-ust.resimli img { transform: scale(1.05); }
 }
 @media (prefers-reduced-motion: reduce) {
