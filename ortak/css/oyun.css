@@ -12,13 +12,12 @@
 
 /* Oyun listesi */
 .oyunlar { display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); margin: 12px 0 30px; }
-.oyun-kart { display: block; background: #fff; border: 1px solid var(--cizgi); border-radius: var(--radius); overflow: hidden; text-decoration: none; color: var(--yazi); box-shadow: var(--golge-kucuk); transition: transform .18s, box-shadow .18s; }
-.oyun-kart:hover { transform: translateY(-4px); box-shadow: var(--golge); }
+.oyun-kart { display: block; background: #fff; border: 1px solid var(--cizgi); border-radius: var(--radius); overflow: hidden; text-decoration: none; color: var(--yazi); box-shadow: var(--golge-kucuk); transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease; }
 .oyun-kart-ust { font-size: 3.4rem; text-align: center; padding: 26px 0; color: #fff; }
 .oyun-kart-ust.mor { background: linear-gradient(135deg, #7c3aed, #4c1d95); }
 .oyun-kart-ust.turuncu { background: linear-gradient(135deg, #f97316, #c2410c); }
-.oyun-kart-ust.resimli { padding: 0; aspect-ratio: 4 / 3; line-height: 0; }
-.oyun-kart-ust.resimli img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.oyun-kart-ust.resimli { padding: 0; aspect-ratio: 4 / 3; line-height: 0; overflow: hidden; }
+.oyun-kart-ust.resimli img { display: block; width: 100%; height: 100%; object-fit: contain; transition: transform .3s ease; }
 .oyun-kart-ic { padding: 16px 18px 18px; }
 .oyun-kart-ic h3 { margin: 6px 0 6px; color: var(--lacivert); }
 .oyun-kart-ic p { margin: 0 0 10px; color: var(--soluk); font-size: .94rem; }
@@ -273,3 +272,24 @@
 .ys-cevir[hidden] { display: none; }
 .ys-cark-sonuc { text-align: center; }
 .ys-cark-sonuc .btn { border: 0; font-family: inherit; cursor: pointer; }
+
+/* Üzerine gelme efekti: yalnız fare gibi üzerine gelebilen aygıtlarda; yerleşimi değiştirmez */
+.oyun-kart.ok-mor { --isik: 124, 58, 237; }
+.oyun-kart.ok-turuncu { --isik: 249, 115, 22; }
+.oyun-kart.ok-mavi { --isik: 37, 99, 235; }
+.oyun-kart.ok-yesil { --isik: 22, 163, 74; }
+.oyun-kart.ok-pembe { --isik: 219, 39, 119; }
+.oyun-kart.ok-sari { --isik: 234, 179, 8; }
+.oyun-kart.ok-kirmizi { --isik: 239, 68, 68; }
+.oyun-kart.ok-turkuaz { --isik: 20, 184, 166; }
+.oyun-kart.ok-indigo { --isik: 99, 102, 241; }
+.oyun-kart.ok-gri { --isik: 100, 116, 139; }
+.oyun-kart.ok-sakli { --isik: 14, 165, 233; }
+@media (hover: hover) {
+  .oyun-kart:hover { transform: translateY(-4px); border-color: rgba(var(--isik), .7); box-shadow: 0 0 0 1px rgba(var(--isik), .45), 0 0 18px rgba(var(--isik), .35), 0 18px 34px rgba(15, 23, 42, .2); }
+  .oyun-kart:hover .oyun-kart-ust.resimli img { transform: scale(1.05); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .oyun-kart, .oyun-kart-ust.resimli img { transition: none; }
+  .oyun-kart:hover, .oyun-kart:hover .oyun-kart-ust.resimli img { transform: none; }
+}
