@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mekânsal Verilerin Haritalara Aktarılması – 10. Sınıf Coğrafya | Ders Rehberi</title>
+  <meta name="description" content="Mekânsal ve mekânsal olmayan veri, nokta-çizgi-alan sembolleri, vektör verilerle harita oluşturma; örnek haritalar ve testler.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/katex/katex.min.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/lise.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Mekânsal Verilerin Haritalara Aktarılması", "url": "https://fen.sentralyx.com/lise/10-sinif/cografya/mekansal-bilgi-teknolojileri/mekansal-verilerin-haritalara-aktarilmasi/", "inLanguage": "tr", "image": [{"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/cografya10/mekansal-veri-ve-mekansal-olmayan-veri-farki.svg", "name": "Konum bir veridir; o konumdaki özelliğin bilgisi başka bir veridir", "description": "Mekânsal veri ile mekânsal olmayan veriyi okul ve yol örnekleriyle karşılaştıran şema"}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/cografya10/mekansal-veri-gosterimi-nokta-cizgi-alan-semboller.svg", "name": "Aynı krokide üç sembol", "description": "Okul, ev ve lokantayı nokta; yol ve akarsuyu çizgi; göl ve ormanı alan sembolüyle gösteren örnek kroki"}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/cografya10/cbs-katman-mantigi-yerlesme-yol-akarsu-arazi.svg", "name": "CBS'de katman mantığı", "description": "Yerleşme, ulaşım yolu, akarsu ve arazi kullanımı katmanlarının üst üste getirilmesini gösteren şema"}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/cografya10/dijital-harita-olusturma-adimlari.svg", "name": "Amaçtan haritaya beş adım", "description": "Yakın çevre haritası için amaç belirleme, veri toplama, sınıflandırma, sembolle çizim ve kontrol adımları"}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/cografya10/toplanma-alani-haritasi-ornegi-mekansal-veriler.svg", "name": "Amacı belli, sembolleri açıklanmış örnek harita", "description": "Konut, park, yol, okul ve toplanma alanlarını nokta, çizgi ve alan sembolleriyle gösteren temsilî mahalle haritası"}]}</script>
+</head>
+<body class="y-konu y-canli y-yetiskin y-lise ld-cografya" style="--d:#4338ca;--da:#ecedfd;--koyu:#1e1b6e;--vurgu:#a5b4fc;--kagit-lise:#eef0fb">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/" aria-current="true">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>Lise</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a href="/ortaokul/">Ortaokul</a><a class="aktif" aria-current="true" href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/lise/10-sinif/cografya/mekansal-bilgi-teknolojileri/">‹ Mekânsal Bilgi Teknolojileri</a>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg></span><h1 data-yer="Mekânsal Bilgi Teknolojileri">Mekânsal Verilerin Haritalara Aktarılması</h1></div>
+      <p>5 çözümlü örnek · 25 test sorusu · 4 açık uçlu soru</p>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi lyazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Bu bölümün hedefi, vektör veri yapısını (nokta, çizgi, alan) harita oluşturma yoluyla kazanabilmendir.</p>
+<h3>Mekânsal veri nedir?</h3>
+<p><strong>Mekânsal veri</strong>, bir özelliğin <strong>konumunu</strong>, yani nerede olduğunu ifade eder. <strong>Mekânsal olmayan veri</strong> ise belirli bir konuma sahip özellik hakkında <strong>tanıtıcı bilgi</strong> verir.</p>
+<figure class="lsekil lsekil-dar"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/cografya10/mekansal-veri-ve-mekansal-olmayan-veri-farki.svg" alt="Mekânsal veri ile mekânsal olmayan veriyi okul ve yol örnekleriyle karşılaştıran şema" width="400" height="284" loading="lazy" decoding="async"></div><figcaption>Konum bir veridir; o konumdaki özelliğin bilgisi başka bir veridir.</figcaption></figure>
+<h3>Üç sembol: nokta, çizgi, alan</h3>
+<p>Mekânsal veriler haritada üç sembolle gösterilir. Bu gösterime <strong>vektör veri yapısı</strong> denir.</p>
+<div class="ltablo"><table>
+<thead>
+<tr>
+<th>Sembol</th>
+<th>Hangi veriler?</th>
+<th>Örnek</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nokta</td>
+<td>Şekli ve sınırları küçük olanlar</td>
+<td>okul, ev, lokanta</td>
+</tr>
+<tr>
+<td>Çizgi</td>
+<td>Uzanıp giden ögeler</td>
+<td>yol, akarsu</td>
+</tr>
+<tr>
+<td>Alan</td>
+<td>Belli bir yüzey kaplayanlar</td>
+<td>göl, orman</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="lsekil lsekil-dar"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/cografya10/mekansal-veri-gosterimi-nokta-cizgi-alan-semboller.svg" alt="Okul, ev ve lokantayı nokta; yol ve akarsuyu çizgi; göl ve ormanı alan sembolüyle gösteren örnek kroki" width="400" height="364" loading="lazy" decoding="async"></div><figcaption>Aynı krokide üç sembol.</figcaption></figure>
+<p>Hangi sembolün seçileceği haritanın <strong>ölçeğine ve amacına</strong> da bağlıdır: Ülke haritasında nokta olan bir şehir, ayrıntılı il planında alan olarak çizilebilir.</p>
+<h3>Katmanlar</h3>
+<p>Dijital haritalarda her veri türü ayrı bir <strong>katman</strong> olarak tutulur. Amaca göre katmanlar açılır, kapatılır ve üst üste getirilir.</p>
+<figure class="lsekil lsekil-dar"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/cografya10/cbs-katman-mantigi-yerlesme-yol-akarsu-arazi.svg" alt="Yerleşme, ulaşım yolu, akarsu ve arazi kullanımı katmanlarının üst üste getirilmesini gösteren şema" width="400" height="370" loading="lazy" decoding="async"></div><figcaption>CBS'de katman mantığı.</figcaption></figure>
+<h3>Harita oluşturma adımları</h3>
+<figure class="lsekil lsekil-dar"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/cografya10/dijital-harita-olusturma-adimlari.svg" alt="Yakın çevre haritası için amaç belirleme, veri toplama, sınıflandırma, sembolle çizim ve kontrol adımları" width="400" height="452" loading="lazy" decoding="async"></div><figcaption>Amaçtan haritaya beş adım.</figcaption></figure>
+<p>Dijital harita uygulamaları (örneğin OGM Materyal CBS Platformu) veri incelemek ve harita oluşturmak için kullanılabilir. Çizimde başlık, lejant (işaretlerin açıklaması), ölçek ve yön gibi <strong>harita ögeleri</strong> unutulmamalıdır.</p>
+<figure class="lsekil lsekil-dar"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/cografya10/toplanma-alani-haritasi-ornegi-mekansal-veriler.svg" alt="Konut, park, yol, okul ve toplanma alanlarını nokta, çizgi ve alan sembolleriyle gösteren temsilî mahalle haritası" width="400" height="362" loading="lazy" decoding="async"></div><figcaption>Amacı belli, sembolleri açıklanmış örnek harita.</figcaption></figure>
+<h3>Amaç değişince veri değişir</h3>
+<p>Aynı yöre için hazırlanan nüfus haritasında yerleşmeler ve nüfus miktarları öne çıkar; ulaşım haritasında kara yolu, demir yolu ve istasyonlar öne çıkar. Havza topoğrafya haritasında ise yükselti basamakları, yerleşmeler, yollar, akarsu ve göletler gösterilir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sembolunu-sec">Sembolünü seç</h2>
+<p>Aşağıdaki veriler için küçük ölçekli bir ilçe haritasında hangi sembolü kullanırsın: sağlık ocağı, demir yolu, tarım alanı, çeşme, dere, mezarlık?</p>
+<details class="lcozum"><summary>Cevapları göster</summary><div class="lcozum-ic"><p>Nokta: sağlık ocağı, çeşme. Çizgi: demir yolu, dere. Alan: tarım alanı, mezarlık. (Ölçek çok küçülürse mezarlık nokta ile de gösterilebilir.)</p>
+</div></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="hizli-ozet">Hızlı özet</h2>
+<ul>
+<li>Mekânsal veri konumu, mekânsal olmayan veri o özelliğin tanıtıcı bilgisini verir.</li>
+<li>Nokta: okul, ev; çizgi: yol, akarsu; alan: göl, orman.</li>
+<li>Harita oluşturmanın sırası: amaç, veri, sınıflandırma, çizim, kontrol.</li>
+<li>Amaç değişirse haritada seçilen veriler de değişir.</li>
+</ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="cozumlu-ornekler">Çözümlü örnekler</h2>
+<div class="lornek"><p><strong>Örnek 1.</strong> &quot;Hastanenin haritadaki yeri&quot; ve &quot;hastanenin yatak sayısı&quot; hangi tür verilerdir?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> İlki mekânsal veri (konum), ikincisi mekânsal olmayan (tanıtıcı) veridir.</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 2.</strong> Bir öğrenci akarsuyu alan, ormanı çizgiyle göstermiştir. Genel kullanıma göre nasıl düzeltilir?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Akarsu çizgi, orman alan sembolüyle gösterilmelidir.</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 3.</strong> Bir demir yolu haritasında istasyon ile hat hangi sembollerle gösterilir?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> İstasyon nokta, demir yolu hattı çizgi.</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 4.</strong> Ulaşım amaçlı haritada toprak türleri gösterilmeli mi?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Genellikle hayır; amaçla ilgisiz veri haritayı karmaşıklaştırır. Ulaşım ağı ve duraklar öne çıkarılır.</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 5.</strong> Şehirler küçük ölçekli ülke haritasında neden nokta ile gösterilir?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Ölçek küçüldükçe şehrin kapladığı yer haritada çok küçülür; sınırlarını çizmek mümkün ya da yararlı olmaz.</p>
+</div></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="testler">Testler</h2>
+<p>Soruları çöz; seçeneğini işaretledikten sonra açıklamayı oku.</p>
+<details class="ltest" data-test="K"><summary>Kolay · 10 soru</summary><div class="ltest-ic"></div></details>
+<details class="ltest" data-test="O"><summary>Orta · 10 soru</summary><div class="ltest-ic"></div></details>
+<details class="ltest" data-test="Z"><summary>Zor · 5 soru</summary><div class="ltest-ic"></div></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu-sorular">Açık uçlu sorular</h2>
+<div class="lornek"><p><strong>1.</strong> Mekânsal ve mekânsal olmayan veriyi bir park örneğiyle açıkla.</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>.</p>
+</div></details>
+<div class="lornek"><p><strong>2.</strong> Okulunun çevresi için harita yapacaksın. Amacını, üç veriyi ve sembollerini yaz.</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>.</p>
+</div></details>
+<div class="lornek"><p><strong>3.</strong> Nokta, çizgi ve alan seçiminde ölçeğin etkisini örnekle açıkla.</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>.</p>
+</div></details>
+<div class="lornek"><p><strong>4.</strong> Ürettiğin bir haritanın günlük hayatta sağlayacağı iki kolaylığı yaz.</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>.</p>
+</div></details>
+        </section>
+
+        <nav class="lsonraki"><a href="/lise/10-sinif/cografya/mekansal-bilgi-teknolojileri/cbs-ve-uzaktan-algilama-uygulama-alanlari/">‹ CBS ve Uzaktan Algılamanın Uygulama Alanları</a><a href="/lise/10-sinif/cografya/mekansal-bilgi-teknolojileri/tema-degerlendirmesi/">Tema değerlendirmesi ›</a></nav>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>6 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sembolunu-sec">Sembolünü seç</a></li>
+            <li><a href="#hizli-ozet">Hızlı özet</a></li>
+            <li><a href="#cozumlu-ornekler">Çözümlü örnekler</a></li>
+            <li><a href="#testler">Testler</a></li>
+            <li><a href="#acik-uclu-sorular">Açık uçlu sorular</a></li>
+          </ol>
+        </details>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>window.LISE_TESTLER = {"K": [{"soru": "<p>Bir özelliğin nerede olduğunu ifade eden veri hangisidir?<\/p>\n", "secenekler": ["Mekânsal olmayan veri", "Rastgele veri", "Mekânsal veri", "Sözlü veri", "Şiirsel veri"], "dogru": 2, "aciklama": "Mekânsal veri konumu ifade eder."}, {"soru": "<p>Haritada okul genellikle hangi sembolle gösterilir?<\/p>\n", "secenekler": ["Çizgi", "Grafik", "Tablo", "Alan", "Nokta"], "dogru": 4, "aciklama": "Küçük şekilli ögeler nokta ile gösterilir."}, {"soru": "<p>Haritada yol hangi sembolle gösterilir?<\/p>\n", "secenekler": ["Çizgi", "Nokta", "Sütun", "Daire grafik", "Alan"], "dogru": 0, "aciklama": "Yol uzanan bir ögedir."}, {"soru": "<p>Haritada göl hangi sembolle gösterilir?<\/p>\n", "secenekler": ["Nokta", "Çizgi", "Ok", "Alan", "Rakam"], "dogru": 3, "aciklama": "Göl yüzey kaplar."}, {"soru": "<p>Aşağıdakilerden hangisi çizgi sembolüyle gösterilir?<\/p>\n", "secenekler": ["Ev", "Akarsu", "Göl", "Lokanta", "Orman"], "dogru": 1, "aciklama": "Akarsu uzanıp giden bir ögedir."}, {"soru": "<p>Aşağıdakilerden hangisi mekânsal olmayan veridir?<\/p>\n", "secenekler": ["Okulun koordinatı", "Yolun güzergâhı", "İstasyonun yeri", "Bir okulun öğrenci sayısı", "Gölün sınırı"], "dogru": 3, "aciklama": "Öğrenci sayısı tanıtıcı bilgidir."}, {"soru": "<p>Vektör gösterimin üç temel sembolü hangi seçenektedir?<\/p>\n", "secenekler": ["Kuzey, güney, doğu", "Isı, ışık, ses", "Başlık, yazar, tarih", "Büyük, orta, küçük", "Nokta, çizgi, alan"], "dogru": 4, "aciklama": "Mekânsal veriler nokta, çizgi ve alanla gösterilir."}, {"soru": "<p>Haritadaki işaretlerin anlamını açıklayan bölüm hangisidir?<\/p>\n", "secenekler": ["Lejant", "Kaynakça", "Dizin", "Önsöz", "Kapak"], "dogru": 0, "aciklama": "Lejant harita işaretlerinin anahtarıdır."}, {"soru": "<p>Harita oluşturmaya başlarken ilk yapılması gereken hangisidir?<\/p>\n", "secenekler": ["Haritayı paylaşmak", "Haritanın amacını belirlemek", "Sonuç raporunu yazmak", "Lejantı silmek", "Rastgele renklendirmek"], "dogru": 1, "aciklama": "Hangi verinin toplanacağını amaç belirler."}, {"soru": "<p>Aşağıdakilerden hangisi alan sembolüyle gösterilmeye en uygundur?<\/p>\n", "secenekler": ["Dere", "Patika", "Orman", "Direk", "Çeşme"], "dogru": 2, "aciklama": "Orman geniş bir yüzey kaplar."}], "O": [{"soru": "<p>Bir ulaşım haritasında demir yolu hattı ve istasyon için doğru eşleştirme hangisidir?<\/p>\n", "secenekler": ["Hat: çizgi – istasyon: nokta", "Hat: nokta – istasyon: alan", "Hat: alan – istasyon: alan", "Hat: nokta – istasyon: çizgi", "Hat: alan – istasyon: çizgi"], "dogru": 0, "aciklama": "Hat uzanır, istasyon belli bir yerdir."}, {"soru": "<p>Aşağıdaki veri-sembol eşleştirmelerinden hangisi yanlıştır?<\/p>\n", "secenekler": ["Ev – nokta", "Kara yolu – alan", "Akarsu – çizgi", "Orman – alan", "Okul – nokta"], "dogru": 1, "aciklama": "Kara yolu çizgiyle gösterilir."}, {"soru": "<p>Nüfus miktarı haritası için en gerekli veri hangisidir?<\/p>\n", "secenekler": ["Yolların asfalt rengi", "Dağların efsaneleri", "Bulut şekilleri", "Okulların zil saati", "Yerleşmelerin yeri ve nüfusları"], "dogru": 4, "aciklama": "Amaç nüfusu göstermektir."}, {"soru": "<p>Bir göletin konumu, sınırı ve adı birlikte verilmiştir. Bunlardan hangisi mekânsal olmayan veridir?<\/p>\n", "secenekler": ["Konumu", "Kapladığı yer", "Sınırı", "Adı", "Komşu parsele uzaklığı"], "dogru": 3, "aciklama": "Ad tanıtıcı bilgidir."}, {"soru": "<p>Ülke haritasında nokta olan bir şehrin ayrıntılı planda alan olarak çizilmesinin nedeni nedir?<\/p>\n", "secenekler": ["Planlarda konum bilgisi bulunmaz.", "Şehir bir günde büyümüştür.", "Ölçeğin büyümesiyle ayrıntı ve kapladığı yer görünür hâle gelir.", "Alan sembolü her zaman akarsudur.", "Nokta sembolü yasaklanmıştır."], "dogru": 2, "aciklama": "Sembol seçimi ölçek ve amaca bağlıdır."}, {"soru": "<p>Arazi kullanımı, yol ve yerleşme verilerinin ayrı ayrı tutulup üst üste getirilmesine ne denir?<\/p>\n", "secenekler": ["Demografik dönüşüm", "Yalın hâl", "Katmanlarla çalışma", "Hece ölçüsü", "Yerel saat"], "dogru": 2, "aciklama": "CBS'de veriler katmanlar hâlinde analiz edilir."}, {"soru": "<p>Topoğrafya haritasında yerleşmeler ve ulaşım yolları için uygun gösterim hangisidir?<\/p>\n", "secenekler": ["Yerleşme: nokta – yol: çizgi", "İkisi de aynı nokta", "Yerleşme: çizgi – yol: nokta", "Yerleşme: yazısız boşluk – yol: alan", "İkisi de alan"], "dogru": 0, "aciklama": "Belirli yer nokta, güzergâh çizgidir."}, {"soru": "<p>Aynı yöre için nüfus ve ulaşım haritalarındaki verilerin farklı olmasının temel nedeni nedir?<\/p>\n", "secenekler": ["Birinde konum olmaması", "Haritacının sevdiği renk", "Yörenin iki farklı gezegende olması", "Sembollerin anlamsız olması", "Haritaların amaçlarının farklı olması"], "dogru": 4, "aciklama": "Veri seçimi amaca göre yapılır."}, {"soru": "<p>Harita çiziminden sonra diğer grupların haritalarıyla karşılaştırmanın yararı nedir?<\/p>\n", "secenekler": ["Verileri silmek", "Sembolleri karıştırmak", "Amacı ortadan kaldırmak", "Eksik ve hataları görüp haritayı güncellemek", "Haritayı gizlemek"], "dogru": 3, "aciklama": "Karşılaştırma kontrol sağlar."}, {"soru": "<p>Bir haritada akarsu ve göletlerin aynı sembolle gösterilmesi neden sorunludur?<\/p>\n", "secenekler": ["Su unsurlarının konumu yoktur.", "Biri çizgi, diğeri alan olarak ayırt edilmelidir.", "İkisi de nokta olmak zorundadır.", "İkisi de haritada gösterilmez.", "Göletler yalnız grafikle gösterilir."], "dogru": 1, "aciklama": "Farklı biçimli veriler ayrı sembollerle okunur olur."}], "Z": [{"soru": "<p>Bir öğrencinin haritasında başlık var, ancak lejant yok ve üç farklı renkli nokta kullanılmış. En temel sorun hangisidir?<\/p>\n", "secenekler": ["Üç veri aynı haritada olamaz.", "Haritada renk yasaktır.", "Haritada başlık olamaz.", "Nokta sembolü kullanılamaz.", "Okuyucu renkli noktaların neyi gösterdiğini bilemez."], "dogru": 4, "aciklama": "Semboller lejantla açıklanmalıdır."}, {"soru": "<p>Orman yangınına müdahale için hazırlanan haritada hangi veri seti en işlevseldir?<\/p>\n", "secenekler": ["Sinema salonları, il marşı, nüfus cinsiyeti", "Yalnız komşu ülkelerin başkentleri", "Orman alanı (nokta), yollar (alan), su (yazısız)", "Orman alanı (alan), yollar (çizgi), su alma noktaları (nokta)", "Yalnız yerleşme adlarının kökeni"], "dogru": 3, "aciklama": "Veri hem amaca hem sembol biçimine uygundur."}, {"soru": "<p>12 okul, 3 yol ve 2 parkı olan bir mahalle haritasında kaç nokta sembolü gerekir? (Her okul bir nokta; yollar çizgi, parklar alan.)<\/p>\n", "secenekler": ["<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2<\/mn><\/mrow><annotation encoding=\"application/x-tex\">2<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">2<\/span><\/span><\/span><\/span><\/span>", "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3<\/mn><\/mrow><annotation encoding=\"application/x-tex\">3<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">3<\/span><\/span><\/span><\/span><\/span>", "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>5<\/mn><\/mrow><annotation encoding=\"application/x-tex\">5<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">5<\/span><\/span><\/span><\/span><\/span>", "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>12<\/mn><\/mrow><annotation encoding=\"application/x-tex\">12<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">12<\/span><\/span><\/span><\/span><\/span>", "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>17<\/mn><\/mrow><annotation encoding=\"application/x-tex\">17<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">17<\/span><\/span><\/span><\/span><\/span>"], "dogru": 3, "aciklama": "Yalnız okullar nokta ile gösterilir."}, {"soru": "<p>&quot;Daha çok veri eklemek haritayı her zaman daha iyi yapar.&quot; görüşünü en iyi hangisi değerlendirir?<\/p>\n", "secenekler": ["Doğrudur, sınır yoktur.", "Amaçla ilgisiz veriler okunmayı güçleştirir; veri amaca göre seçilmelidir.", "Yanlıştır, yalnız nokta kullanılmalıdır.", "Yanlıştır, haritada hiç veri olmamalıdır.", "Doğrudur, lejant gereksizleşir."], "dogru": 1, "aciklama": "Harita bir amaca hizmet eder."}, {"soru": "<p>Bir akarsuyun adı, uzunluğu, geçtiği güzergâh ve debisi verilmiştir. Haritadaki çizginin biçimini doğrudan belirleyen hangisidir?<\/p>\n", "secenekler": ["Uzunluk sayısı tek başına", "Ad", "Güzergâh", "Debi tek başına", "Adın harf sayısı"], "dogru": 2, "aciklama": "Çizginin geçtiği yeri mekânsal veri belirler."}]};</script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/lise-test.js"></script>
+</body>
+</html>
