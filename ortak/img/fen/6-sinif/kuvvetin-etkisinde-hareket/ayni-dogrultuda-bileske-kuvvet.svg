@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI,Arial,sans-serif" viewBox="0 0 540 250" role="img" aria-label="Aynı yönlü ve zıt yönlü kuvvetlerin bileşkesi">
+            <rect x="0" y="0" width="540" height="250" rx="16" fill="#eff6ff"/>
+            <defs>
+              <marker id="okm" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto"><path d="M0,0 L14,7 L0,14 z" fill="#2563eb"/></marker>
+              <marker id="oky" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto"><path d="M0,0 L14,7 L0,14 z" fill="#16a34a"/></marker>
+            </defs>
+            <text x="20" y="28" font-size="14" font-weight="900" fill="#1e3a8a">1) Aynı yönlü kuvvetler</text>
+            <rect x="230" y="45" width="50" height="40" rx="6" fill="#94a3b8"/>
+            <line x1="280" y1="58" x2="340" y2="58" stroke="#2563eb" stroke-width="5" marker-end="url(#okm)"/>
+            <line x1="280" y1="74" x2="370" y2="74" stroke="#16a34a" stroke-width="5" marker-end="url(#oky)"/>
+            <text x="350" y="54" font-size="12" font-weight="800" fill="#2563eb">20 N</text>
+            <text x="380" y="80" font-size="12" font-weight="800" fill="#16a34a">30 N</text>
+            <text x="20" y="108" font-size="13" font-weight="800" fill="#334155">Bileşke = 20 + 30 = <tspan fill="#dc2626">50 N</tspan>, sağa doğru (kuvvetlerle aynı yönde)</text>
+            <line x1="20" y1="125" x2="520" y2="125" stroke="#cbd5e1" stroke-width="2"/>
+            <text x="20" y="150" font-size="14" font-weight="900" fill="#1e3a8a">2) Zıt yönlü kuvvetler</text>
+            <rect x="245" y="165" width="50" height="40" rx="6" fill="#94a3b8"/>
+            <line x1="295" y1="185" x2="385" y2="185" stroke="#16a34a" stroke-width="5" marker-end="url(#oky)"/>
+            <line x1="245" y1="185" x2="185" y2="185" stroke="#2563eb" stroke-width="5" marker-end="url(#okm)"/>
+            <text x="395" y="190" font-size="12" font-weight="800" fill="#16a34a">30 N</text>
+            <text x="140" y="190" font-size="12" font-weight="800" fill="#2563eb">20 N</text>
+            <text x="20" y="232" font-size="13" font-weight="800" fill="#334155">Bileşke = 30 − 20 = <tspan fill="#dc2626">10 N</tspan>, sağa doğru (büyük kuvvetin yönünde)</text>
+          </svg>
