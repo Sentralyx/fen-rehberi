@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basit Elektrik Devreleri – 10. Sınıf Fizik | Ders Rehberi</title>
+  <meta name="description" content="10. sınıf fizik basit elektrik devresi: üreteç, potansiyel fark, direnç, anahtar, su tesisatı benzetimi; devre şemaları ve testler.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/katex/katex.min.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/lise.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Basit Elektrik Devreleri", "url": "https://fen.sentralyx.com/lise/10-sinif/fizik/elektrik/basit-elektrik-devreleri/", "inLanguage": "tr", "image": [{"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/fizik10/basit-elektrik-devresi-uretec-lamba-anahtar-semasi.svg", "name": "Basit devrede akımın yönü", "description": "Üreteç, anahtar, lamba ve iletken tellerden oluşan basit elektrik devresi ve akım yönü"}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/fizik10/elektrik-devre-elemanlari-sembolleri-tablosu.svg", "name": "Şemalarda kullanılan semboller", "description": "Üreteç, direnç, lamba, anahtar, ampermetre ve voltmetre devre sembolleri"}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/fizik10/su-tesisati-ve-elektrik-devresi-benzetimi.svg", "name": "Benzetim anlamayı kolaylaştırır, ama birebir değildir", "description": "Su tesisatındaki pompa, vana ve dar borunun devredeki üreteç, anahtar ve dirençle eşleştirilmesi"}]}</script>
+</head>
+<body class="y-konu y-canli y-yetiskin y-lise ld-fizik" style="--d:#0f766e;--da:#e6f6f3;--koyu:#0b3d46;--vurgu:#5eead4;--kagit-lise:#e8f4f3">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/" aria-current="true">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>Lise</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a href="/ortaokul/">Ortaokul</a><a class="aktif" aria-current="true" href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/lise/10-sinif/fizik/elektrik/">‹ Elektrik</a>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg></span><h1 data-yer="Elektrik">Basit Elektrik Devreleri</h1></div>
+      <p>4 çözümlü örnek · 15 test sorusu · 3 açık uçlu soru</p>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi lyazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Bu bölümün hedefi, basit bir devredeki potansiyel fark, akım ve direnç kavramlarını benzetim yoluyla tanımlayabilmendir.</p>
+<h3>Devre ne işe yarar?</h3>
+<p><strong>Elektrik devresi</strong>, elektrik enerjisinin üretildiği, iletildiği ve tüketildiği sistemdir. El feneri basit, telefon ve televizyon karmaşık devrelerle çalışır; karmaşık devreleri anlamanın yolu basit devreden geçer.</p>
+<figure class="lsekil lsekil-dar"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/fizik10/basit-elektrik-devresi-uretec-lamba-anahtar-semasi.svg" alt="Üreteç, anahtar, lamba ve iletken tellerden oluşan basit elektrik devresi ve akım yönü" width="400" height="338" loading="lazy" decoding="async"></div><figcaption>Basit devrede akımın yönü.</figcaption></figure>
+<h3>Devre elemanları</h3>
+<ul>
+<li><strong>Üreteç:</strong> Devreye enerji sağlar; uçları arasında <strong>potansiyel fark</strong> oluşturur. Pil, akü, jeneratör, güneş paneli, yakıt hücresi üreteç olabilir.</li>
+<li><strong>Potansiyel fark (<span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi></mrow><annotation encoding="application/x-tex">V</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span></span></span></span></span>):</strong> Birim yükün devreyi dolaşması için gereken enerjidir; SI birimi <strong>volt (V)</strong>.</li>
+<li><strong>Direnç (<span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi></mrow><annotation encoding="application/x-tex">R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span></span></span></span></span>):</strong> İletkenin elektrik akımına gösterdiği zorluktur; birimi <strong>ohm (<span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">\Omega</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord">Ω</span></span></span></span></span>)</strong>. Telin boyu, kesit alanı ve cinsine bağlıdır. Ütüde ısıtır, lambada aydınlatır; elektronik devrelerde akımı sınırlar ve böler.</li>
+<li><strong>İletken tel:</strong> Elemanları birbirine bağlar.</li>
+<li><strong>Anahtar:</strong> Devreyi açıp kapatır. Anahtar açıksa devreden akım geçmez.</li>
+</ul>
+<figure class="lsekil lsekil-dar"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/fizik10/elektrik-devre-elemanlari-sembolleri-tablosu.svg" alt="Üreteç, direnç, lamba, anahtar, ampermetre ve voltmetre devre sembolleri" width="400" height="403" loading="lazy" decoding="async"></div><figcaption>Şemalarda kullanılan semboller.</figcaption></figure>
+<h3>Su tesisatı benzetimi</h3>
+<p>Pompa suyu dolaştırır, vana akışı açıp kapatır, daralmış boru akışı zorlaştırır. Devrede bunların karşılığı üreteç, anahtar ve dirençtir.</p>
+<figure class="lsekil lsekil-dar"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/fizik10/su-tesisati-ve-elektrik-devresi-benzetimi.svg" alt="Su tesisatındaki pompa, vana ve dar borunun devredeki üreteç, anahtar ve dirençle eşleştirilmesi" width="400" height="382" loading="lazy" decoding="async"></div><figcaption>Benzetim anlamayı kolaylaştırır, ama birebir değildir.</figcaption></figure>
+<p>Benzetimin sınırı vardır: su borunun bir ucundan öbür ucuna hızla akar; metaldeki elektronlar ise çok yavaş <strong>sürüklenir</strong> (mm/s düzeyinde ya da daha az). Anahtar kapanınca lambanın hemen yanması, elektriksel etkinin devre boyunca çok hızlı yayılmasındandır; her elektronun pilden lambaya koşması gerekmez. İçi bilye dolu boruda bir uca vurunca öbür uçtaki bilyenin hemen çıkması buna benzer.</p>
+<h3>Atık piller</h3>
+<p>Ömrü biten ya da hasar gören pillerdeki zararlı maddeler toprağı, suyu ve havayı kirletir. Atık pilleri toplama noktalarına bırakmak gerekir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="etkinlik">Etkinlik</h2>
+<p>Bir öğrenci pil, lamba, anahtar ve üç tel parçasıyla devre kuruyor; anahtar kapalı olduğu hâlde lamba yanmıyor.</p>
+<ol>
+<li>Olası üç nedeni yaz.</li>
+<li>Her nedeni nasıl sınarsın?</li>
+<li>Telin biri koparsa su tesisatında neye benzer?</li>
+</ol>
+<details class="lcozum"><summary>Cevapları göster</summary><div class="lcozum-ic"><ol>
+<li>Pil bitmiş, lamba patlamış, bağlantılardan biri temassız (ya da tel içten kopuk).</li>
+<li>Pili çalıştığı bilinen bir devrede dene; lambayı değiştir; bağlantıları tek tek sıkılaştır ya da teli değiştir.</li>
+<li>Borunun kopması ya da tamamen tıkanması gibi: kapalı yol bozulur, akış sürmez.</li>
+</ol>
+</div></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="hizli-ozet">Hızlı özet</h2>
+<ul>
+<li>Üreteç potansiyel fark sağlar (V), direnç akımı zorlaştırır (Ω).</li>
+<li>Akım için devre <strong>kapalı</strong> olmalıdır.</li>
+<li>Pompa–üreteç, vana–anahtar, dar boru–direnç.</li>
+<li>Elektronlar yavaş sürüklenir; etki hızlı yayılır.</li>
+</ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="cozumlu-ornekler">Çözümlü örnekler</h2>
+<div class="lornek"><p><strong>Örnek 1.</strong> Kıvrımlı ve düz iki kaydırak benzetiminde &quot;kıvrım&quot; ve &quot;yükseklik&quot; devrede neye karşılık gelir?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Kıvrım, hareketi zorlaştırdığı için dirence; yükseklik farkı potansiyel farka karşılık gelir.</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 2.</strong> Anahtar açıkken pilin gerilimi sıfır mıdır?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Hayır. Pilin uçları arasında potansiyel fark vardır; yalnız kapalı yol olmadığından akım geçmez.</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 3.</strong> Neden ütü teli ile bağlantı kablosu farklı malzeme ve ölçüde yapılır?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Isınması istenen telin direnci görece büyük, enerjiyi iletmesi istenen kablonun direnci küçük olmalıdır.</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 4.</strong> Su deposu–pompa sisteminde pompa daha güçlü olursa devrede hangi değişikliğe benzer?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Daha büyük potansiyel farklı bir üreteç kullanmaya; direnç aynıysa akım artar.</p>
+</div></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="testler">Testler</h2>
+<p>Soruları çöz; seçeneğini işaretledikten sonra açıklamayı oku.</p>
+<details class="ltest" data-test="K"><summary>Kolay · 6 soru</summary><div class="ltest-ic"></div></details>
+<details class="ltest" data-test="O"><summary>Orta · 6 soru</summary><div class="ltest-ic"></div></details>
+<details class="ltest" data-test="Z"><summary>Zor · 3 soru</summary><div class="ltest-ic"></div></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu-sorular">Açık uçlu sorular</h2>
+<div class="lornek"><p><strong>1.</strong> Su tesisatı benzetiminin elektrik devresini tam olarak anlatamadığı bir noktayı yaz.</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>Su borunun bir ucundan öbürüne gerçekten taşınır; elektronlar ise iletken içinde çok yavaş sürüklenir ve enerji elektriksel etkiyle hızla aktarılır. Ayrıca kopan borudan su dökülür, kopan telden elektron &quot;dökülmez&quot;.</p>
+</div></details>
+<div class="lornek"><p><strong>2.</strong> Bir evde her odanın lambası için ayrı anahtar bulunmasının yararını devre kavramıyla açıkla.</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>Anahtar yalnız bulunduğu kolu açıp kapatır; paralel kollar sayesinde her lamba bağımsız kontrol edilir ve gereksiz enerji harcanmaz.</p>
+</div></details>
+<div class="lornek"><p><strong>3.</strong> Pil, direnç ve lambayı bir yolculuk benzetimiyle anlat.</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>Pil araca yakıt veren istasyon, akım yoldaki araç akışı, direnç yoldaki darlık ve engeller, lamba ise enerjinin kullanıldığı duraktır.</p>
+</div></details>
+        </section>
+
+        <nav class="lsonraki"><span></span><a href="/lise/10-sinif/fizik/elektrik/elektrik-akimi/">Elektrik Akımı ›</a></nav>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>6 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#etkinlik">Etkinlik</a></li>
+            <li><a href="#hizli-ozet">Hızlı özet</a></li>
+            <li><a href="#cozumlu-ornekler">Çözümlü örnekler</a></li>
+            <li><a href="#testler">Testler</a></li>
+            <li><a href="#acik-uclu-sorular">Açık uçlu sorular</a></li>
+          </ol>
+        </details>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>window.LISE_TESTLER = {"K": [{"soru": "<p>Devrede potansiyel fark oluşturan eleman hangisidir?<\/p>\n", "secenekler": ["İletken tel", "Direnç", "Yalıtkan kılıf", "Anahtar", "Üreteç"], "dogru": 4, "aciklama": "Pil, akü gibi üreteçler enerji sağlar."}, {"soru": "<p>Direncin birimi hangisidir?<\/p>\n", "secenekler": ["Ohm", "Coulomb", "Volt", "Amper", "Watt"], "dogru": 0, "aciklama": "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">Ω<\/mi><\/mrow><annotation encoding=\"application/x-tex\">\\Omega<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"><\/span><span class=\"mord\">Ω<\/span><\/span><\/span><\/span><\/span>."}, {"soru": "<p>Potansiyel farkın birimi hangisidir?<\/p>\n", "secenekler": ["Hertz", "Volt", "Amper", "Joule", "Ohm"], "dogru": 1, "aciklama": "V."}, {"soru": "<p>Devreyi açıp kapatmaya yarayan eleman hangisidir?<\/p>\n", "secenekler": ["Üreteç", "Lamba", "Anahtar", "Direnç", "Voltmetre"], "dogru": 2, "aciklama": "Anahtar kapalıyken devre tamamlanır."}, {"soru": "<p>Su tesisatı benzetiminde vananın karşılığı hangisidir?<\/p>\n", "secenekler": ["İletkenin cinsi", "Direnç", "Üreteç", "Anahtar", "Elektrik akımı"], "dogru": 3, "aciklama": "İkisi de akışı kontrol eder."}, {"soru": "<p>Aşağıdakilerden hangisi üreteç olarak kullanılamaz?<\/p>\n", "secenekler": ["Pil", "Anahtar", "Akü", "Jeneratör", "Güneş paneli"], "dogru": 1, "aciklama": "Anahtar enerji sağlamaz."}], "O": [{"soru": "<p>Bir iletkenin direnci aşağıdakilerden hangisine bağlı değildir? (Sıcaklık sabit.)<\/p>\n", "secenekler": ["Telin cinsine", "Telin kesit alanına", "Devrede anahtarın rengine", "Telin boyuna", "Telin yapıldığı maddenin özdirencine"], "dogru": 2, "aciklama": "Direnç telin boyutları ve malzemesiyle belirlenir."}, {"soru": "<p>Anahtar kapatılınca lambanın hemen yanmasının açıklaması hangisidir?<\/p>\n", "secenekler": ["Anahtarın yük üretmesi", "Lambada hazır ışık depolanmış olması", "Elektronların ışık hızıyla pilden lambaya koşması", "Telin direncinin sıfırdan küçük olması", "Elektriksel etkinin devre boyunca çok hızlı yayılması"], "dogru": 4, "aciklama": "Elektronlar yavaş sürüklenir, etki hızlı yayılır."}, {"soru": "<p>Kireçlenip daralan boru devrede en çok neye benzer?<\/p>\n", "secenekler": ["Pil geriliminin artmasına", "Akımın artmasına", "Üretecin dolmasına", "Direncin artmasına", "Anahtarın kapanmasına"], "dogru": 3, "aciklama": "Akış zorlaşır."}, {"soru": "<p>Aşağıdaki devrelerin hangisinde lamba yanar?<\/p>\n", "secenekler": ["Pilin iki ucundan lambanın iki bağlantı noktasına kapalı yol kurulmuş", "Anahtar açık", "Pilsiz, yalnız tel ve lamba", "Teller arasına yalıtkan plastik konmuş", "Lamba yalnız pilin (+) ucuna bağlı"], "dogru": 0, "aciklama": "Üreteç ve kapalı yol gerekir."}, {"soru": "<p>Atık piller için doğru davranış hangisidir?<\/p>\n", "secenekler": ["Suya bırakmak", "Atık pil toplama kutusuna bırakmak", "Ateşe atmak", "Toprağa gömmek", "Evsel çöple karıştırmak"], "dogru": 1, "aciklama": "Zararlı maddeler çevreye karışmamalıdır."}, {"soru": "<p>Sinir sistemindeki elektriksel sinyaller ile devre akımının ortak yönü hangisidir?<\/p>\n", "secenekler": ["İkisinin de bakır telden geçmesi", "İkisinde de elektron yükünün sıfır olması", "İkisinin de yalnız pille çalışması", "İkisinin de yalnız aydınlatma yapması", "Yüklü taneciklerin hareketine dayanmaları"], "dogru": 4, "aciklama": "Yük hareketi ortak noktadır; sinir sistemi bilgi taşır."}], "Z": [{"soru": "<p>Aynı pile bağlı, aynı maddeden iki telden biri diğerinden uzun ve kesitleri eşit. Hangisi doğrudur?<\/p>\n", "secenekler": ["Uzun telin direnci büyük, geçen akım küçüktür.", "Kısa telden akım geçmez.", "İki telden aynı akım geçer.", "Uzun telde potansiyel fark oluşmaz.", "Uzun telin direnci küçüktür."], "dogru": 0, "aciklama": "Boy arttıkça direnç artar."}, {"soru": "<p>Aynı maddeden, boyları eşit iki telden K'nin kesit alanı L'ninkinin 2 katı. <span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>R<\/mi><mi>K<\/mi><\/msub><mi mathvariant=\"normal\">/<\/mi><msub><mi>R<\/mi><mi>L<\/mi><\/msub><\/mrow><annotation encoding=\"application/x-tex\">R_K/R_L<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"><\/span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0077em;\">R<\/span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"><\/span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0715em;\">K<\/span><\/span><\/span><\/span><span class=\"vlist-s\">​<\/span><\/span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span><\/span><\/span><\/span><\/span><\/span><\/span><span class=\"mord\">/<\/span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0077em;\">R<\/span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"><\/span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">L<\/span><\/span><\/span><\/span><span class=\"vlist-s\">​<\/span><\/span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span><\/span><\/span><\/span><\/span><\/span><\/span><\/span><\/span><\/span><\/span> kaçtır?<\/p>\n", "secenekler": ["<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2<\/mn><\/mrow><annotation encoding=\"application/x-tex\">2<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">2<\/span><\/span><\/span><\/span><\/span>", "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>4<\/mn><\/mrow><annotation encoding=\"application/x-tex\">4<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">4<\/span><\/span><\/span><\/span><\/span>", "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1<\/mn><mi mathvariant=\"normal\">/<\/mi><mn>4<\/mn><\/mrow><annotation encoding=\"application/x-tex\">1/4<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"><\/span><span class=\"mord\">1/4<\/span><\/span><\/span><\/span><\/span>", "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1<\/mn><mi mathvariant=\"normal\">/<\/mi><mn>2<\/mn><\/mrow><annotation encoding=\"application/x-tex\">1/2<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"><\/span><span class=\"mord\">1/2<\/span><\/span><\/span><\/span><\/span>", "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1<\/mn><\/mrow><annotation encoding=\"application/x-tex\">1<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">1<\/span><\/span><\/span><\/span><\/span>"], "dogru": 3, "aciklama": "Direnç kesit alanıyla ters orantılıdır."}, {"soru": "<p>Bir telin boyu 2 katına, kesit alanı da 2 katına çıkarılırsa direnci nasıl değişir?<\/p>\n", "secenekler": ["Dörtte birine iner.", "Yarıya iner.", "Değişmez.", "4 katına çıkar.", "2 katına çıkar."], "dogru": 2, "aciklama": "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>R<\/mi><mo>∝<\/mo><mi>L<\/mi><mi mathvariant=\"normal\">/<\/mi><mi>A<\/mi><\/mrow><annotation encoding=\"application/x-tex\">R \\propto L/A<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"><\/span><span class=\"mord mathnormal\" style=\"margin-right:0.0077em;\">R<\/span><span class=\"mspace\" style=\"margin-right:0.2778em;\"><\/span><span class=\"mrel\">∝<\/span><span class=\"mspace\" style=\"margin-right:0.2778em;\"><\/span><\/span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"><\/span><span class=\"mord mathnormal\">L<\/span><span class=\"mord\">/<\/span><span class=\"mord mathnormal\">A<\/span><\/span><\/span><\/span><\/span>."}]};</script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/lise-test.js"></script>
+</body>
+</html>
