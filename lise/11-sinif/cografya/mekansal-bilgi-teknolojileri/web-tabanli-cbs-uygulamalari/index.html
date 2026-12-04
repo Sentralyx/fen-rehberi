@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Tabanlı CBS Uygulamaları – 11. Sınıf Coğrafya | Ders Rehberi</title>
+  <meta name="description" content="Web tabanlı CBS nasıl çalışır? Katman ve çözümlemeler, kullanım alanları, Göksu Havzası ve deprem haritası örnekleri; testler.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/katex/katex.min.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/lise.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Web Tabanlı CBS Uygulamaları", "url": "https://fen.sentralyx.com/lise/11-sinif/cografya/mekansal-bilgi-teknolojileri/web-tabanli-cbs-uygulamalari/", "inLanguage": "tr", "image": [{"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/cografya11/bilgisayar-tabanli-ve-web-tabanli-cbs-farki.svg", "name": "Web CBS erişimde güçlü, ileri çözümlemede daha sınırlıdır", "description": "Bilgisayar tabanlı CBS ile web tabanlı CBS’nin kurulum, erişim, kullanıcı, güncelleme ve çözümleme gücü bakımından karşılaştırılması"}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/cografya11/cbs-katman-raster-vektor-oz-nitelik-tablosu.svg", "name": "Haritadaki her detayın tabloda bir satırı vardır", "description": "Yol, akarsu, bina ve uydu görüntüsü katmanları ile vektör detaya bağlı öz nitelik tablosunu gösteren şema"}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/cografya11/web-cbs-kullanim-alanlari.svg", "name": "Hemen her alanda mekânsal soru vardır", "description": "Web tabanlı CBS’nin ulaşım, turizm, güvenlik, ormancılık, sağlık, ticaret, afet yönetimi, şehir planlama, eğitim ve tarım alanlarında kullanımını örnekleyen kartlar"}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/cografya11/web-cbs-mekansal-cozumleme-zinciri.svg", "name": "Veriden okunabilir haritaya beş adım", "description": "Web tabanlı CBS’de birleştirme, çakıştırma, sorgulama, genelleştirme ve sembolleştirme adımlarını sırasıyla gösteren akış şeması"}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/cografya11/hikaye-haritasi-ve-yasayan-atlas-farki.svg", "name": "Biri anlatır, diğeri sürekli güncel veri sunar", "description": "Hikâye haritası ile yaşayan atlas platformunun içerik, güncelleme ve kullanım bakımından karşılaştırılması"}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/cografya11/goksu-havzasi-arazi-ortusu-degisimi-2000-2020.svg", "name": "Kitaptaki değişim tablosu (km²)", "description": "Göksu Nehri Havzası’nda 2000 ve 2020 yıllarında tarım, yapılaşma, yarı kurak alan, çalılık, orman ve sulak alan büyüklüklerini ve değişim oranlarını gösteren tablo şeması"}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/cografya11/web-cbs-ile-harita-olusturma-adimlari-deprem.svg", "name": "Amaçtan haritaya izlenen yol", "description": "Pazarcık depremi için veri toplama, doğrulama, parsel sorgulama, KML aktarma, katman ekleme, mesafe ölçme ve harita yorumlama adımlarını gösteren akış şeması"}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/lise/cografya11/tablodan-tematik-harita-olusturma.svg", "name": "Bir tablonun tematik haritaya dönüşmesi", "description": "Excel tablosundaki il verilerinin sütun eşleştirme, sınıflandırma, renk skalası ve lejant ayarlarıyla tematik haritaya dönüşmesini gösteren akış şeması"}]}</script>
+</head>
+<body class="y-konu y-canli y-yetiskin y-lise ld-cografya" style="--d:#4338ca;--da:#ecedfd;--koyu:#1e1b6e;--vurgu:#a5b4fc;--kagit-lise:#eef0fb">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/" aria-current="true">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>Lise</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a href="/ortaokul/">Ortaokul</a><a class="aktif" aria-current="true" href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/lise/11-sinif/cografya/mekansal-bilgi-teknolojileri/">‹ Mekânsal Bilgi Teknolojileri</a>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg></span><h1 data-yer="Mekânsal Bilgi Teknolojileri">Web Tabanlı CBS Uygulamaları</h1></div>
+      <p>5 çözümlü örnek · 20 test sorusu · 4 açık uçlu soru</p>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi lyazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Bu bölümün hedefi, web tabanlı CBS ile tematik haritaları okuyup çözümleyebilmen, çıkarım yapabilmen ve harita oluşturabilmendir.</p>
+<h3>Bilgisayardan web’e CBS</h3>
+<p>Mozaik nasıl binlerce küçük taştan oluşuyorsa yeryüzü de çok sayıda doğal ve beşerî unsurdan oluşur. Bu unsurlara ait verileri toplamak, birleştirmek ve depolamak uzun süre büyük emek ve maliyet gerektirmiştir. Bilgisayar teknolojisi ile haritacılığın birleşmesiyle <strong>bilgisayar tabanlı CBS</strong> doğmuş; ancak daha çok uzmanların kullandığı bir araç olarak kalmıştır.</p>
+<p>Genel ağın yaygınlaşması ve verilerle yazılımların sanal ortamda depolanıp kullanılmasını sağlayan <strong>bulut bilişim</strong>, CBS’yi web’e taşımıştır. İlk örnekleri <strong>1990’lı yıllarda</strong> ortaya çıkan web tabanlı CBS; veri toplama, düzenleme, sorgulama ve çözümleme yeteneklerini kullanıcıya doğrudan genel ağ üzerinden sunar.</p>
+<figure class="lsekil lsekil-dar"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/cografya11/bilgisayar-tabanli-ve-web-tabanli-cbs-farki.svg" alt="Bilgisayar tabanlı CBS ile web tabanlı CBS’nin kurulum, erişim, kullanıcı, güncelleme ve çözümleme gücü bakımından karşılaştırılması" width="400" height="324" loading="lazy" decoding="async"></div><figcaption>Web CBS erişimde güçlü, ileri çözümlemede daha sınırlıdır.</figcaption></figure>
+<figure class="lsekil lfoto"><img src="/ortak/img/lise/cografya11/akilli-telefonda-navigasyon-haritasi.webp" srcset="/ortak/img/lise/cografya11/akilli-telefonda-navigasyon-haritasi-640.webp 640w, /ortak/img/lise/cografya11/akilli-telefonda-navigasyon-haritasi.webp 1280w" sizes="(max-width: 800px) 94vw, 720px" alt="Elde tutulan akıllı telefonun ekranında açık bir harita uygulaması" width="1280" height="960" loading="lazy" decoding="async"><figcaption>Akıllı telefonda harita uygulaması: web üzerinden harita hizmetleri günlük hayatın parçasıdır.<span class="lkaynak">Görsel: Santeri Viinamäki · <a href="https://commons.wikimedia.org/wiki/File:Smartphone_with_navigation_map_app.jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license">CC BY-SA 4.0</a> · yeniden boyutlandırıldı</span></figcaption></figure>
+<h3>Nasıl çalışır?</h3>
+<p>Temel bileşenler <strong>kullanıcı (istemci)</strong>, <strong>genel ağ</strong> ve <strong>sunucu</strong>dur. Kullanıcı tarayıcıdan bir komut gönderir; sunucu komutu işler ve cevabı harita ya da veri olarak geri gönderir. Toplama, çözümleme ve depolama gibi ağır işlerin çoğu sunucuda yapılır.</p>
+<h3>Katman, detay ve öz nitelik tablosu</h3>
+<p>Her mekânsal veri kümesi bir <strong>katman</strong> olarak temsil edilir. Katmanlar <strong>raster</strong> (hücrelerden oluşan görüntü) ya da <strong>vektör</strong> (nokta, çizgi, alan) biçimindedir. Vektör katmandaki <strong>detayların</strong> bilgileri <strong>öz nitelik tablosunda</strong> tutulur; yetkisi olan kullanıcı bu tabloya veri girebilir ve güncelleyebilir. Sonuçlar harita, grafik ya da tablo olarak görüntülenebilir.</p>
+<figure class="lsekil lsekil-dar"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/cografya11/cbs-katman-raster-vektor-oz-nitelik-tablosu.svg" alt="Yol, akarsu, bina ve uydu görüntüsü katmanları ile vektör detaya bağlı öz nitelik tablosunu gösteren şema" width="400" height="423" loading="lazy" decoding="async"></div><figcaption>Haritadaki her detayın tabloda bir satırı vardır.</figcaption></figure>
+<figure class="lsekil lfoto"><img src="/ortak/img/lise/cografya11/arazide-gnss-olcumu.webp" srcset="/ortak/img/lise/cografya11/arazide-gnss-olcumu-640.webp 640w, /ortak/img/lise/cografya11/arazide-gnss-olcumu.webp 1280w" sizes="(max-width: 800px) 94vw, 720px" alt="Turuncu yelekli bir ölçmeci arazide GNSS alıcısı taşıyan direkle konum ölçüyor" width="1280" height="907" loading="lazy" decoding="async"><figcaption>Arazide GNSS alıcısıyla ölçüm: toplanan konumlar CBS katmanlarına aktarılabilir.<span class="lkaynak">Görsel: Cvstr · <a href="https://commons.wikimedia.org/wiki/File:GNSS_surveyor_on_a_wet_development_site.jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/4.0" rel="license">CC BY 4.0</a> · yeniden boyutlandırıldı</span></figcaption></figure>
+<h3>Kullanım alanları ve sağladığı kolaylıklar</h3>
+<figure class="lsekil lsekil-dar"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/cografya11/web-cbs-kullanim-alanlari.svg" alt="Web tabanlı CBS’nin ulaşım, turizm, güvenlik, ormancılık, sağlık, ticaret, afet yönetimi, şehir planlama, eğitim ve tarım alanlarında kullanımını örnekleyen kartlar" width="400" height="388" loading="lazy" decoding="async"></div><figcaption>Hemen her alanda mekânsal soru vardır.</figcaption></figure>
+<ul>
+<li>Anlık trafik yoğunluğu, kaza, yol çalışması ve orman yangını bilgisi güvenli yolculuğa yardım eder.</li>
+<li>Acil durumda <strong>konum paylaşımı</strong> sağlık, güvenlik ve afet ekiplerinin işini kolaylaştırır.</li>
+<li>Yabancı bir şehirde otel, müze, eczane, durak gibi yerler kolayca bulunur.</li>
+<li>Ek yazılım ve pahalı donanım gerekmeden güncel veriye ulaşılır; mobil cihazlar yeterli olabilir.</li>
+<li>Verilerin harita üzerinde görülmesi <strong>gizli kalan bağlantıları</strong> ortaya çıkarır.</li>
+<li>Veri ve harita okuryazarlığını geliştirerek <strong>küresel vatandaşlık</strong> bilincine katkı sağlar.</li>
+</ul>
+<p><strong>Sınırlılıkları:</strong> genel ağ bağlantısı gerekir; analiz imkânları bilgisayar tabanlı CBS’deki güçlü ve karmaşık analizlere göre daha <strong>temeldir</strong>.</p>
+<figure class="lsekil lfoto"><img src="/ortak/img/lise/cografya11/tarimda-insansiz-hava-araci.webp" srcset="/ortak/img/lise/cografya11/tarimda-insansiz-hava-araci-640.webp 640w, /ortak/img/lise/cografya11/tarimda-insansiz-hava-araci.webp 1280w" sizes="(max-width: 800px) 94vw, 720px" alt="Çeltik tarlasının üzerinde ilaçlama yapan tarım dronu" width="1280" height="854" loading="lazy" decoding="async"><figcaption>Çeltik tarlasında tarım dronu: tarım, mekânsal teknolojilerin kullanıldığı alanlardandır.<span class="lkaynak">Görsel: Shreesha Sharma · <a href="https://commons.wikimedia.org/wiki/File:Agricultural_drone_spraying_on_paddy_field.jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license">CC BY-SA 4.0</a> · yeniden boyutlandırıldı</span></figcaption></figure>
+<h3>Çözümleme zinciri</h3>
+<figure class="lsekil lsekil-dar"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/cografya11/web-cbs-mekansal-cozumleme-zinciri.svg" alt="Web tabanlı CBS’de birleştirme, çakıştırma, sorgulama, genelleştirme ve sembolleştirme adımlarını sırasıyla gösteren akış şeması" width="400" height="452" loading="lazy" decoding="async"></div><figcaption>Veriden okunabilir haritaya beş adım.</figcaption></figure>
+<div class="ltablo"><table>
+<thead>
+<tr>
+<th>İşlem</th>
+<th>Ne yapar?</th>
+<th>Örnek</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Birleştirme</strong></td>
+<td>Parçalı ya da farklı kaynaklı verileri tek, tutarlı katman yapar</td>
+<td>İlçelerin bina verilerini “yapı” katmanında toplamak</td>
+</tr>
+<tr>
+<td><strong>Çakıştırma</strong></td>
+<td>Katmanları üst üste bindirir; örtüşme ve örüntüleri gösterir</td>
+<td>Yol ile içme suyu hattını birlikte açmak</td>
+</tr>
+<tr>
+<td><strong>Sorgulama</strong></td>
+<td>Ölçüte uyan verileri seçer</td>
+<td>Son 5 yılda yapılan binaları süzmek</td>
+</tr>
+<tr>
+<td><strong>Genelleştirme</strong></td>
+<td>Ölçeğe göre ayrıntıyı ve veri boyutunu azaltır</td>
+<td>Küçük ölçekte yalnız ana yolları göstermek</td>
+</tr>
+<tr>
+<td><strong>Sembolleştirme</strong></td>
+<td>Veriyi renk, sembol ve boyutla görselleştirir</td>
+<td>Hastaneleri özel simgeyle göstermek</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Anlatısal sunum: hikâye haritaları ve yaşayan atlaslar</h3>
+<p><strong>Hikâye haritaları</strong> metin, fotoğraf, video ve harita katmanlarını tek akışta birleştirir; kullanıcı kaydırarak çözümleme sürecini adım adım izler. <strong>Yaşayan atlas</strong> platformları ise bulutta barındırılan ve sürekli güncellenen katmanları bir araya getirir. Hazır tematik haritalar kullanılabilir, kullanıcının kendi verisi yüklenebilir, hava durumu ve afet uyarısı gibi gerçek zamanlı akışlar eklenebilir.</p>
+<figure class="lsekil lsekil-dar"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/cografya11/hikaye-haritasi-ve-yasayan-atlas-farki.svg" alt="Hikâye haritası ile yaşayan atlas platformunun içerik, güncelleme ve kullanım bakımından karşılaştırılması" width="400" height="377" loading="lazy" decoding="async"></div><figcaption>Biri anlatır, diğeri sürekli güncel veri sunar.</figcaption></figure>
+<h3>Tematik haritayı okuma: Göksu Havzası</h3>
+<p>Göksu Nehri Havzası’nın 2000 ve 2020 yıllarına ait arazi örtüsü verileri web CBS ile haritalanmıştır.</p>
+<figure class="lsekil lsekil-dar"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/cografya11/goksu-havzasi-arazi-ortusu-degisimi-2000-2020.svg" alt="Göksu Nehri Havzası’nda 2000 ve 2020 yıllarında tarım, yapılaşma, yarı kurak alan, çalılık, orman ve sulak alan büyüklüklerini ve değişim oranlarını gösteren tablo şeması" width="400" height="513" loading="lazy" decoding="async"></div><figcaption>Kitaptaki değişim tablosu (km²).</figcaption></figure>
+<div class="ltablo"><table>
+<thead>
+<tr>
+<th>Arazi sınıfı</th>
+<th>2000 (km²)</th>
+<th>2020 (km²)</th>
+<th>Değişim (kitap, %)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tarım arazisi</td>
+<td>263</td>
+<td>210</td>
+<td>−20</td>
+</tr>
+<tr>
+<td>Yapılaşma</td>
+<td>191</td>
+<td>402</td>
+<td>+110</td>
+</tr>
+<tr>
+<td>Yarı kurak alan</td>
+<td>6520</td>
+<td>6370</td>
+<td>−2</td>
+</tr>
+<tr>
+<td>Kısa çalılık alan</td>
+<td>2840</td>
+<td>2790</td>
+<td>−1</td>
+</tr>
+<tr>
+<td>Orman örtüsü</td>
+<td>884</td>
+<td>901</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>Sulak alan, seyrek bitki örtüsü</td>
+<td>27</td>
+<td>12</td>
+<td>−54</td>
+</tr>
+</tbody>
+</table></div>
+<p>En geniş sınıf yarı kurak alandır. Oran olarak en büyük değişim <strong>yapılaşmada</strong> (iki katından fazla) ve sulak alan sınıfındadır (yarıdan fazla azalma). Oran büyük olsa da alan küçük olabilir; bu yüzden hem <strong>km² farkına</strong> hem <strong>yüzdeye</strong> bakılır.</p>
+<h3>Değişimi karşılaştırma</h3>
+<p>Web CBS verileri düzenli depoladığı için geçmiş ile bugün karşılaştırılabilir: 6 Şubat 2023 depremleri öncesi ve sonrasına ait Hatay şehir merkezi uydu görüntüleri ya da 2021 Marmaris orman yangını sonrasındaki arazi örtüsü değişimi buna örnektir.</p>
+<figure class="lsekil lfoto"><img src="/ortak/img/lise/cografya11/marmaris-orman-yangini-uydu-goruntusu.webp" srcset="/ortak/img/lise/cografya11/marmaris-orman-yangini-uydu-goruntusu-640.webp 640w, /ortak/img/lise/cografya11/marmaris-orman-yangini-uydu-goruntusu.webp 1280w" sizes="(max-width: 800px) 94vw, 720px" alt="Marmaris yakınında kıyıya inen yanık alan ve duman şeridini gösteren uydu görüntüsü" width="1280" height="649" loading="lazy" decoding="async"><figcaption>Marmaris yakınındaki orman yangınının Landsat 8 uydu görüntüsü (2021).<span class="lkaynak">Görsel: Pierre Markuse from Hamm, Germany · <a href="https://commons.wikimedia.org/wiki/File:Forest_Fires_near_Marmaris,_Turkey_-_June_27th,_2021_(51275356352).jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/2.0" rel="license">CC BY 2.0</a> · yeniden boyutlandırıldı</span></figcaption></figure>
+<figure class="lsekil lfoto"><img src="/ortak/img/lise/cografya11/antakya-deprem-sonrasi-gece-isiklari.webp" srcset="/ortak/img/lise/cografya11/antakya-deprem-sonrasi-gece-isiklari-640.webp 640w, /ortak/img/lise/cografya11/antakya-deprem-sonrasi-gece-isiklari.webp 1280w" sizes="(max-width: 800px) 94vw, 720px" alt="Antakya çevresinde gece ışıklarının farklı tarihlerdeki yoğunluğunu gösteren dört bölmeli uydu verisi görseli" width="1280" height="1280" loading="lazy" decoding="async"><figcaption>Şubat 2023 depremlerinden sonra Antakya çevresinde gece ışıklarının geri dönüşü (NASA).<span class="lkaynak">Görsel: NASA Earth Observatory · <a href="https://commons.wikimedia.org/wiki/File:Antakyarecover_bmhd_2023120_lrg.jpg">Wikimedia Commons</a> · Kamu malı · yeniden boyutlandırıldı</span></figcaption></figure>
+<h3>Harita oluşturma: 6 Şubat Pazarcık depremi</h3>
+<p>Kitaptaki etkinlikte <strong>6 Şubat 2023, saat 04.17</strong>’de, büyüklüğü <strong>7,7 Mw</strong>, derinliği 8,6 km olarak verilen Pazarcık depreminin merkez üssü (37,2880 K – 37,0430 D) ile hasar gören Çöçelli kara yolu incelenir.</p>
+<figure class="lsekil lsekil-dar"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/cografya11/web-cbs-ile-harita-olusturma-adimlari-deprem.svg" alt="Pazarcık depremi için veri toplama, doğrulama, parsel sorgulama, KML aktarma, katman ekleme, mesafe ölçme ve harita yorumlama adımlarını gösteren akış şeması" width="400" height="534" loading="lazy" decoding="async"></div><figcaption>Amaçtan haritaya izlenen yol.</figcaption></figure>
+<ol>
+<li>Araştırma yap; koordinatları not al ve <strong>verinin güvenilirliğini denetle</strong>.</li>
+<li>Tapu ve Kadastro Genel Müdürlüğünün parsel sorgulama uygulamasında <strong>coğrafi sorgu</strong> ile noktaları bul, aradaki mesafeyi ölç.</li>
+<li>Parselin öz nitelik bilgisini açıp <strong>KML dosyası</strong> olarak indir.</li>
+<li>Dosyayı MTA <strong>Yer Bilimleri Harita Görüntüleyici</strong>’ye ekle.</li>
+<li>Jeolojik birim, <strong>diri fay</strong> ve yüzey kırığı katmanlarını açıp mesafeleri ölç.</li>
+<li>Haritayı yorumla: yolun merkez üssüne ve faylara uzaklığı, üzerinde bulunduğu jeolojik birim hasarı nasıl etkilemiş olabilir?</li>
+</ol>
+<h3>Tablodan haritaya</h3>
+<p>Kitaptaki performans görevinde TÜİK veri portalından illere göre hane halkı büyüklüğü tablosu indirilir ve OGM Materyal CBS Platformu’nda <strong>Veri Görselleştirme</strong> bölümüne aktarılır. Konum tipi “il seviyesi” seçilip il ve veri sütunları eşleştirilir; görselleştirme türü, sınıf sayısı, sınıflandırma yöntemi, renk skalası ve lejant belirlenir; başlık ve yön oku düzenlenir.</p>
+<figure class="lsekil lsekil-dar"><p class="lkaydir-not">Şeklin tamamı için yana kaydır.</p><div class="lkaydir"><img src="/ortak/img/lise/cografya11/tablodan-tematik-harita-olusturma.svg" alt="Excel tablosundaki il verilerinin sütun eşleştirme, sınıflandırma, renk skalası ve lejant ayarlarıyla tematik haritaya dönüşmesini gösteren akış şeması" width="400" height="452" loading="lazy" decoding="async"></div><figcaption>Bir tablonun tematik haritaya dönüşmesi.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="harita-yorumlama-uygulamasi">Harita yorumlama uygulaması</h2>
+<p>Göksu tablosuna göre cevapla:</p>
+<ol>
+<li>2000 yılında en geniş yer kaplayan arazi sınıfı hangisidir?</li>
+<li>Km² olarak en fazla artan sınıf hangisidir ve artış ne kadardır?</li>
+<li>Yapılaşma artarken tarım ve sulak alanların azalması neyi düşündürür?</li>
+</ol>
+<details class="lcozum"><summary>Cevapları göster</summary><div class="lcozum-ic"><p><strong>1.</strong> Yarı kurak alan (6520 km²). <strong>2.</strong> Yapılaşma: <span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>402</mn><mo>−</mo><mn>191</mn><mo>=</mo><mn>211</mn></mrow><annotation encoding="application/x-tex">402-191=211</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">402</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">191</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">211</span></span></span></span></span> km². <strong>3.</strong> Yeni yapıların bir bölümü tarım ve sulak alanların yerine yapılmış olabilir; kesin yargı için iki haritanın çakıştırılması gerekir.</p>
+</div></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="hizli-ozet">Hızlı özet</h2>
+<ul>
+<li>Web CBS; <strong>istemci, genel ağ ve sunucu</strong> ile çalışır.</li>
+<li>Veri <strong>katmanlar</strong> (raster, vektör) ve <strong>öz nitelik tablosu</strong> ile yönetilir.</li>
+<li>Çözümleme zinciri: <strong>birleştirme → çakıştırma → sorgulama → genelleştirme → sembolleştirme</strong>.</li>
+<li>Erişimi kolaydır; ileri analizde bilgisayar CBS’den daha sınırlıdır.</li>
+<li><strong>Hikâye haritaları</strong> ve <strong>yaşayan atlaslar</strong> sonuçları etkileşimli sunar.</li>
+</ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="cozumlu-ornekler">Çözümlü örnekler</h2>
+<div class="lornek"><p><strong>Örnek 1.</strong> Bir belediye, taşkın alanı katmanı ile okul katmanını üst üste açıp taşkın alanında kalan okulları listeliyor. Hangi iki işlem yapılmıştır?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Katmanları üst üste açmak <strong>çakıştırma</strong>, yalnız taşkın alanındaki okulları seçmek <strong>sorgulamadır</strong>.</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 2.</strong> Göksu Havzası’nda orman örtüsü 884 km²’den 901 km²’ye çıkmıştır. Artış kaç km²’dir ve yaklaşık yüzde kaçtır?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> <span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>901</mn><mo>−</mo><mn>884</mn><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">901-884=17</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">901</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">884</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">17</span></span></span></span></span> km². <span class="lf"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>17</mn><mi mathvariant="normal">/</mi><mn>884</mn><mo>×</mo><mn>100</mn><mo>≈</mo><mn>1,9</mn></mrow><annotation encoding="application/x-tex">17/884\times100\approx 1{,}9</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">17/884</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">100</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">9</span></span></span></span></span>. Yaklaşık <strong>%2</strong>’dir (kitap tablosunda +1 olarak verilir).</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 3.</strong> Telefonda haritayı uzaklaştırınca ara sokaklar kayboluyor. Bu hangi işlemdir?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> <strong>Genelleştirme</strong>: ölçek küçüldükçe okunabilirlik için ayrıntı azaltılır.</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 4.</strong> Bir gezi planlayan öğrenci için web CBS’nin iki üstünlüğünü yaz.</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Mesafe ve alternatif güzergâhlar belirlenebilir; yol üzerindeki sağlık kuruluşu, müze, konaklama gibi yerler tek dokunuşla sorgulanabilir.</p>
+</div></details>
+<div class="lornek"><p><strong>Örnek 5.</strong> Harita oluştururken neden önce verinin güvenilirliği denetlenir?</p>
+</div>
+<details class="lcozum"><summary>Çözümü göster</summary><div class="lcozum-ic"><p><strong>Çözüm.</strong> Yanlış koordinat ya da eski veri, doğru çözümlemeyle bile yanlış sonuca götürür.</p>
+</div></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="testler">Testler</h2>
+<details class="ltest" data-test="K"><summary>Kolay · 8 soru</summary><div class="ltest-ic"></div></details>
+<details class="ltest" data-test="O"><summary>Orta · 8 soru</summary><div class="ltest-ic"></div></details>
+<details class="ltest" data-test="Z"><summary>Zor · 4 soru</summary><div class="ltest-ic"></div></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu-sorular">Açık uçlu sorular</h2>
+<div class="lornek"><p><strong>1.</strong> Web tabanlı CBS’nin günümüzde bu kadar yaygınlaşmasını sağlayan üç özelliği açıkla.</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>Genel ağ olan her yerden mobil cihazla erişim; ücretsiz ya da düşük maliyet ve az teknik bilgi gereksinimi; verilerin güncel olması ve harita üzerinde kolay anlaşılması.</p>
+</div></details>
+<div class="lornek"><p><strong>2.</strong> Okul çevrendeki güvenli yürüyüş yollarını haritalamak için hangi katmanları ve işlemleri kullanırsın?</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>Örnek: yollar, yaya geçitleri, kaza noktaları ve okul konumu katmanları birleştirilir ve çakıştırılır; kaza sayısı yüksek yerler sorgulanır; güvenli güzergâh farklı sembolle gösterilir.</p>
+</div></details>
+<div class="lornek"><p><strong>3.</strong> Doğurganlık hızı yüksek ve düşük illeri gösteren haritalar planlamacıya nasıl yardımcı olabilir?</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>Yüksek olan yerlerde okul, sağlık ve istihdam ihtiyacının artacağı; düşük olan yerlerde yaşlı nüfusa yönelik hizmetlerin ve iş gücü açığının planlanması gerektiği görülür.</p>
+</div></details>
+<div class="lornek"><p><strong>4.</strong> Deprem sonrasında vadiyi kapatan bir heyelanın arkasında göl oluşmuşsa web CBS hangi bakımlardan yararlı olur?</p>
+</div>
+<details class="lcozum"><summary>Örnek çözümü göster</summary><div class="lcozum-ic"><p>Uydu görüntüleriyle gölün büyümesi izlenir; mansaptaki yerleşme ve yollar çakıştırılarak risk altındaki alanlar belirlenir; uyarı, tahliye ve ulaşım planı hazırlanır.</p>
+</div></details>
+        </section>
+
+        <nav class="lsonraki"><span></span><a href="/lise/11-sinif/cografya/mekansal-bilgi-teknolojileri/tema-degerlendirmesi/">Tema değerlendirmesi ›</a></nav>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>6 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#harita-yorumlama-uygulamasi">Harita yorumlama uygulaması</a></li>
+            <li><a href="#hizli-ozet">Hızlı özet</a></li>
+            <li><a href="#cozumlu-ornekler">Çözümlü örnekler</a></li>
+            <li><a href="#testler">Testler</a></li>
+            <li><a href="#acik-uclu-sorular">Açık uçlu sorular</a></li>
+          </ol>
+        </details>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>window.LISE_TESTLER = {"K": [{"soru": "<p>Web tabanlı CBS uygulamalarının temel bileşenleri hangi seçenekte birlikte verilmiştir?<\/p>\n", "secenekler": ["Meridyen, paralel, kutup", "Yazıcı, tarayıcı, kablo", "Teleskop, mikroskop, mercek", "Pusula, ölçek, atlas", "Kullanıcı, genel ağ, sunucu"], "dogru": 4, "aciklama": "İstemci genel ağ üzerinden sunucuya komut gönderir."}, {"soru": "<p>Web tabanlı CBS’de her bir mekânsal veri kümesi nasıl temsil edilir?<\/p>\n", "secenekler": ["Katman", "Bölüm başlığı", "Paragraf", "Dipnot", "Ölçü birimi"], "dogru": 0, "aciklama": "Veri kümeleri katman olarak yönetilir."}, {"soru": "<p>Vektör katmandaki detaylara ait bilgiler nerede tutulur?<\/p>\n", "secenekler": ["Pusula gülünde", "Öz nitelik tablosunda", "Çizgi ölçekte", "Harita çerçevesinde", "Yön okunda"], "dogru": 1, "aciklama": "Her detayın öz nitelikleri tabloda yer alır."}, {"soru": "<p>İlk web tabanlı CBS uygulamaları hangi yıllarda ortaya çıkmıştır?<\/p>\n", "secenekler": ["1850’li yıllar", "1950’li yıllar", "1990’lı yıllar", "1750’li yıllar", "1920’li yıllar"], "dogru": 2, "aciklama": "Kitaba göre ilk örnekler 1990’larda görülür."}, {"soru": "<p>Farklı katmanların üst üste bindirilmesi işlemine ne ad verilir?<\/p>\n", "secenekler": ["Basım", "Sayısallaştırma", "Genelleştirme", "Çakıştırma", "Arşivleme"], "dogru": 3, "aciklama": "Çakıştırma mekânsal ilişkileri ortaya çıkarır."}, {"soru": "<p>Parçalı verileri bütünleştirip tek ve tutarlı bir katman oluşturan işlem hangisidir?<\/p>\n", "secenekler": ["Sorgulama", "Birleştirme", "Sembolleştirme", "Ölçme", "Silme"], "dogru": 1, "aciklama": "Bu işlem çözümlemenin ilk adımıdır."}, {"soru": "<p>Metin, fotoğraf, video ve harita katmanlarını tek akışta sunan araç hangisidir?<\/p>\n", "secenekler": ["Çizgi ölçek", "Koordinat sistemi", "Hikâye haritası", "Öz nitelik tablosu", "Profil kesiti"], "dogru": 2, "aciklama": "Hikâye haritaları anlatısal sunum aracıdır."}, {"soru": "<p>Aşağıdakilerden hangisi web tabanlı CBS kullanımı için genellikle gereklidir?<\/p>\n", "secenekler": ["Kâğıt harita arşivi", "Pahalı bir sunucu satın almak", "Baskı makinesi", "İleri düzey programlama bilgisi", "Genel ağ bağlantısı"], "dogru": 4, "aciklama": "Uygulamaya tarayıcı ve genel ağ ile erişilir."}], "O": [{"soru": "<p>Aşağıdakilerden hangisi web tabanlı CBS’nin bilgisayar tabanlı CBS’ye göre üstünlüklerinden biri değildir?<\/p>\n", "secenekler": ["Her yerden erişilebilmesi", "Birden çok kullanıcının çalışabilmesi", "Güncellemenin kolay olması", "En karmaşık analizleri daha güçlü biçimde yapması", "Kurulum gereksinimini azaltması"], "dogru": 3, "aciklama": "İleri analizlerde bilgisayar tabanlı CBS daha güçlüdür."}, {"soru": "<p>“Şehirdeki binalardan son beş yılda yapılanların belirlenmesi” hangi işleme örnektir?<\/p>\n", "secenekler": ["Sorgulama", "Genelleştirme", "Sayfalama", "Sembolleştirme", "Birleştirme"], "dogru": 0, "aciklama": "Ölçüte uyan veriler seçilmiştir."}, {"soru": "<p>Bir şehir ulaşım haritasında yalnız ana yolların bırakılıp ara sokakların kaldırılması hangisidir?<\/p>\n", "secenekler": ["Birleştirme", "Genelleştirme", "Sorgulama", "Çakıştırma", "Veri girişi"], "dogru": 1, "aciklama": "Ayrıntı amaca ve ölçeğe göre azaltılmıştır."}, {"soru": "<p>Göksu Havzası tablosunda 2000 yılında en geniş alan kaplayan sınıf hangisidir?<\/p>\n", "secenekler": ["Orman örtüsü", "Yapılaşma", "Tarım arazisi", "Kısa çalılık alan", "Yarı kurak alan"], "dogru": 4, "aciklama": "Yarı kurak alan 6520 km²’dir."}, {"soru": "<p>Göksu Havzası’nda yapılaşma alanı 2000’den 2020’ye kaç km² artmıştır?<\/p>\n", "secenekler": ["<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>17<\/mn><\/mrow><annotation encoding=\"application/x-tex\">17<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">17<\/span><\/span><\/span><\/span><\/span>", "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>53<\/mn><\/mrow><annotation encoding=\"application/x-tex\">53<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">53<\/span><\/span><\/span><\/span><\/span>", "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>150<\/mn><\/mrow><annotation encoding=\"application/x-tex\">150<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">150<\/span><\/span><\/span><\/span><\/span>", "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>211<\/mn><\/mrow><annotation encoding=\"application/x-tex\">211<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">211<\/span><\/span><\/span><\/span><\/span>", "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>593<\/mn><\/mrow><annotation encoding=\"application/x-tex\">593<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">593<\/span><\/span><\/span><\/span><\/span>"], "dogru": 3, "aciklama": "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>402<\/mn><mo>−<\/mo><mn>191<\/mn><mo>=<\/mo><mn>211<\/mn><\/mrow><annotation encoding=\"application/x-tex\">402-191=211<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"><\/span><span class=\"mord\">402<\/span><span class=\"mspace\" style=\"margin-right:0.2222em;\"><\/span><span class=\"mbin\">−<\/span><span class=\"mspace\" style=\"margin-right:0.2222em;\"><\/span><\/span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">191<\/span><span class=\"mspace\" style=\"margin-right:0.2778em;\"><\/span><span class=\"mrel\">=<\/span><span class=\"mspace\" style=\"margin-right:0.2778em;\"><\/span><\/span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">211<\/span><\/span><\/span><\/span><\/span> km²."}, {"soru": "<p>Göksu Havzası’nda tarım arazisindeki azalma kaç km²’dir?<\/p>\n", "secenekler": ["<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>15<\/mn><\/mrow><annotation encoding=\"application/x-tex\">15<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">15<\/span><\/span><\/span><\/span><\/span>", "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>20<\/mn><\/mrow><annotation encoding=\"application/x-tex\">20<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">20<\/span><\/span><\/span><\/span><\/span>", "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>50<\/mn><\/mrow><annotation encoding=\"application/x-tex\">50<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">50<\/span><\/span><\/span><\/span><\/span>", "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>53<\/mn><\/mrow><annotation encoding=\"application/x-tex\">53<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">53<\/span><\/span><\/span><\/span><\/span>", "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>473<\/mn><\/mrow><annotation encoding=\"application/x-tex\">473<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">473<\/span><\/span><\/span><\/span><\/span>"], "dogru": 3, "aciklama": "<span class=\"lf\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>263<\/mn><mo>−<\/mo><mn>210<\/mn><mo>=<\/mo><mn>53<\/mn><\/mrow><annotation encoding=\"application/x-tex\">263-210=53<\/annotation><\/semantics><\/math><\/span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"><\/span><span class=\"mord\">263<\/span><span class=\"mspace\" style=\"margin-right:0.2222em;\"><\/span><span class=\"mbin\">−<\/span><span class=\"mspace\" style=\"margin-right:0.2222em;\"><\/span><\/span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">210<\/span><span class=\"mspace\" style=\"margin-right:0.2778em;\"><\/span><span class=\"mrel\">=<\/span><span class=\"mspace\" style=\"margin-right:0.2778em;\"><\/span><\/span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"><\/span><span class=\"mord\">53<\/span><\/span><\/span><\/span><\/span> km²."}, {"soru": "<p>Yaşayan atlas platformlarını basılı atlastan ayıran temel özellik hangisidir?<\/p>\n", "secenekler": ["Veri yüklemeye izin vermemeleri", "Hiç harita içermemeleri", "Sürekli güncellenen veri katmanları sunmaları", "Yalnız tek kullanıcıya açık olmaları", "Yalnız siyah-beyaz olmaları"], "dogru": 2, "aciklama": "Bulut tabanlı katmanlar güncel kalır."}, {"soru": "<p>Parsel bilgisini bir uygulamadan indirip başka uygulamada açmak için kitaptaki etkinlikte hangi dosya türü kullanılır?<\/p>\n", "secenekler": ["Metin belgesi", "GIF", "MP3", "PDF form", "KML"], "dogru": 4, "aciklama": "Parsel KML olarak indirilip harita görüntüleyiciye eklenir."}], "Z": [{"soru": "<p>Bir araştırmacı depremde hasar gören bir yolun faya yakınlığını ve zemin özelliğini birlikte incelemek istiyor. En uygun işlem hangisidir?<\/p>\n", "secenekler": ["Fay katmanını kapatıp tek fotoğrafa bakmak", "Yol, diri fay ve jeolojik birim katmanlarını çakıştırıp mesafe ölçmek", "Yalnız yolun adını aramak", "Haritayı yalnız renklendirmek", "Hane halkı büyüklüğü tablosunu açmak"], "dogru": 1, "aciklama": "İlişki ancak ilgili katmanlar birlikte incelenirse görülür."}, {"soru": "<p>Göksu Havzası’nda sulak alan sınıfı 27 km²’den 12 km²’ye inmiş, yarı kurak alan 6520’den 6370’e düşmüştür. Doğru yorum hangisidir?<\/p>\n", "secenekler": ["Km² kaybı yarı kurak alanda daha büyük, oransal kayıp sulak alanda daha büyüktür.", "Oransal kayıp yarı kurak alanda daha büyüktür.", "İki sınıfta da alan artmıştır.", "İki kayıp km² olarak eşittir.", "Km² kaybı da oransal kayıp da sulak alanda daha büyüktür."], "dogru": 0, "aciklama": "Kayıplar 150 km² ve 15 km²; oranlar yaklaşık %2 ve %56’dır."}, {"soru": "<p>Bir kafe açmak isteyen girişimci web CBS ile yer seçecek. Hangi katman bileşimi en işe yarar olur?<\/p>\n", "secenekler": ["Gezegen yörüngeleri, saat dilimleri, kutup noktaları", "Fay hatları, maden yatakları, deniz akıntıları", "Yalnız yükselti basamakları", "Nüfus yoğunluğu, mevcut kafeler, toplu taşıma durakları", "Yalnız il sınırları"], "dogru": 3, "aciklama": "Müşteri, rekabet ve erişim verileri birlikte değerlendirilir."}, {"soru": "<p>Bir haritada iller doğurganlık hızına göre renklendirilmiş. Haritadan doğrudan çıkarılabilecek yargı hangisidir?<\/p>\n", "secenekler": ["Gelecek yılın kesin nüfusu", "Bir ildeki farkın kesin nedeni", "Hangi illerin daha yüksek değer sınıfında olduğu", "İllerin yer altı kaynaklarının miktarı", "Her ailenin gelirinin ne olduğu"], "dogru": 2, "aciklama": "Tematik harita dağılışı gösterir; neden için ek veri gerekir."}]};</script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/lise-test.js"></script>
+</body>
+</html>
