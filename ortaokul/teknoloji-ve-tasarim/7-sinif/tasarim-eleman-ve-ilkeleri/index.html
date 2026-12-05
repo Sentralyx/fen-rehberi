@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanat-Tasarım Eleman ve İlkeleri – 7. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Nokta, çizgi, renk, doku, valör ve biçimi; denge, ritim, vurgu, zıtlık gibi ilkeleri ürün ve eserlerde gözlemle.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>7. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/7-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/7-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/7-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/7-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/7-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/7-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">‹ 7. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🎨</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="7. Sınıf Teknoloji ve Tasarım">Sanat-Tasarım Eleman ve İlkeleri</h1></div>
+      <p>Nokta, çizgi, renk, doku, valör ve biçimi; denge, ritim, vurgu, zıtlık gibi ilkeleri ürün ve eserlerde gözlemle.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<h3>Eleman: yapı taşı</h3>
+<p><strong>Tasarım elemanları</strong> bir görseli ya da nesneyi oluşturan temel ögelerdir.</p>
+<ul>
+<li><strong>Nokta:</strong> En küçük görsel iz; yan yana gelince çizgi ya da yüzey etkisi verebilir.</li>
+<li><strong>Çizgi:</strong> Noktanın hareketi gibi düşünülür. Yatay çizgi durgunluk, dikey çizgi yükseklik, eğik çizgi hareket izlenimi verebilir.</li>
+<li><strong>Şekil ve biçim-form:</strong> Şekil iki boyutludur (en, boy); biçim ya da form hacimlidir (en, boy, derinlik).</li>
+<li><strong>Renk:</strong> Işığın algılanışıyla ilgilidir. Boya karışımında geleneksel ana renkler kırmızı, sarı, mavidir; ikisi karışınca turuncu, yeşil, mor gibi ara renkler elde edilir. Kırmızı-turuncu-sarı <strong>sıcak</strong>, mavi-yeşil-mor <strong>soğuk</strong> renkler olarak anılır.</li>
+<li><strong>Ton ve valör (değer):</strong> Bir rengin ya da grinin açıklık-koyuluk derecesidir.</li>
+<li><strong>Doku:</strong> Yüzeyin dokunulan (gerçek) ya da yalnız görülen (görsel) özelliğidir.</li>
+<li><strong>Mekân:</strong> Nesnelerin içinde yer aldığı boşluk ve derinlik izlenimidir.</li>
+</ul>
+<h3>İlke: düzenleme kuralı</h3>
+<p><strong>Tasarım ilkeleri</strong> elemanların nasıl düzenlendiğini anlatır.</p>
+<ul>
+<li><strong>Denge:</strong> Görsel ağırlığın dağılımı; iki yanın benzer olduğu simetrik ya da farklı ögelerle sağlanan asimetrik olabilir.</li>
+<li><strong>Ritim:</strong> Ögelerin düzenli ya da değişen aralıklarla yinelenmesi.</li>
+<li><strong>Vurgu:</strong> Bir ögenin ilk bakışta öne çıkarılması.</li>
+<li><strong>Zıtlık:</strong> Açık-koyu, büyük-küçük, düz-eğri gibi karşıtlıklar.</li>
+<li><strong>Oran-orantı:</strong> Parçaların birbirine ve bütüne göre büyüklük ilişkisi.</li>
+<li><strong>Hareket:</strong> Gözün bir yönden diğerine yönlendirilmesi.</li>
+<li><strong>Birlik ve çeşitlilik:</strong> Birlik bütünlüğü, çeşitlilik tekdüzeliği kıran farklılığı sağlar.</li>
+</ul>
+<h3>Nasıl gözlemlenir?</h3>
+<p>Önce yargı vermeden gördüğünü say: hangi çizgiler, renkler, yüzeyler? Sonra düzeni sor: göz nereye gidiyor, ne yineleniyor, ağırlık nerede? Son olarak etkiyi ve olası amacı gerekçeyle yorumla. Aynı eser farklı kişilerde farklı duygu uyandırabilir; yorumunu görülen özelliğe dayandır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-renk-valor.svg" width="360" height="372" alt="Kırmızı, sarı, mavi ve karışımları; beş basamaklı gri şerit." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Ana ve ara renkler ile valör <a href="/ortak/img/teknoloji/7/tt7-renk-valor.svg">Görseli büyük aç</a></figcaption></figure><figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-cizgi.svg" width="360" height="346" alt="Yatay, dikey, eğik, dalgalı ve zikzak çizgi örnekleri." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Çizgi türleri <a href="/ortak/img/teknoloji/7/tt7-cizgi.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Yaya geçidindeki eşit aralıklı beyaz şeritler ritim ve güçlü açık-koyu zıtlığı oluşturur.</li><li>Kilim motiflerinde yinelenen biçimler ritim, ortak renkler birlik sağlar.</li><li>Acil çıkış levhasındaki yeşil zemin ve beyaz figür, bilgiyi çevresinden ayırır.</li><li>Ağaç gövdesinin pürüzlü kabuğu gerçek dokuya, onun fotoğrafı görsel dokuya örnektir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Gözlem sorusu</th><th scope="col">İlgili eleman ya da ilke</th></tr></thead><tbody><tr><th scope="row">Göz ilk nereye gidiyor?</th><td>Vurgu</td></tr><tr><th scope="row">Ne, hangi aralıkla yineleniyor?</th><td>Ritim</td></tr><tr><th scope="row">Görsel ağırlık iki yana nasıl dağılmış?</th><td>Denge</td></tr><tr><th scope="row">Yan yana hangi karşıtlar var?</th><td>Zıtlık</td></tr><tr><th scope="row">Bir rengin açığı-koyusu nasıl değişiyor?</th><td>Valör (ton)</td></tr><tr><th scope="row">Parçalar bütüne göre ne büyüklükte?</th><td>Oran-orantı</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Afişi okumak</h3><p>Sınıfta ağaç dikme etkinliği afişi inceleniyor: büyük yeşil fidan, küçük koyu yazılar, altta yinelenen yaprak sırası.</p><ol><li>Görülen elemanları listele</li><li>Göz yolunu okla işaretle</li><li>Yinelenen ve zıt ögeleri bul</li><li>Bir güçlü yön ve bir okunurluk önerisi yaz</li></ol><p><strong>Sonuç:</strong> Fidan vurgu, yaprak sırası ritim sağlar; koyu zeminde koyu yazı varsa açık-koyu zıtlığı artırılmalıdır.</p><h3>Beş basamaklı valör şeridi</h3><p>Kurşun kalemle yan yana beş kare çizilir.</p><ol><li>3 cm kenarlı beş kare çiz</li><li>İlkini kâğıt beyazı bırak</li><li>Baskıyı ve tarama sıklığını adım adım artır</li><li>Sonuncuyu en koyu yap</li><li>Uzaktan bakıp ayırt edilemeyen basamakları düzelt</li></ol><p><strong>Sonuç:</strong> Açıktan koyuya düzenli geçiş elde edilir; aynı kalemle değer farkı yaratılır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<h3>Eleman-ilke dedektifi</h3><p><strong>Malzemeler:</strong> Güvenli bir ürün ya da sanat eseri görseli, saydam kâğıt, renkli kalem</p><ol><li>İki görsel seç</li><li>Saydam kâğıtla baskın çizgi ve şekilleri çıkar</li><li>Tekrarları ve vurguyu farklı renkle işaretle</li><li>İki görseli bir tabloda karşılaştır</li><li>Yorumunu «… gördüğüm için … düşünüyorum» kalıbıyla yaz</li></ol><p><strong>Güvenlik:</strong> Kesici araç kullanılmaz; görseller yaşa uygun kaynaklardan seçilir ve kaynağı yazılır.</p><p><strong>Ölçüt:</strong> En az üç eleman ve iki ilke doğru işaretlenmiş mi; her yorum gözleme dayanıyor mu?</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<h3>Okul bahçesinden doku koleksiyonu</h3><p>Beş farklı yüzeyin kâğıt üzerine kurşun kalemle sürtme baskısını al; her dokuyu bir kullanım yeri önerisiyle (ör. kaymayı azaltacak zemin) albümde sun.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Simetrik ve asimetrik dengeyi birer örnekle karşılaştır.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Kelebek çizimi iki yanı benzer olduğu için simetrik; bir yanda büyük tek daire, öteki yanda birkaç küçük koyu kare asimetrik denge kurabilir.</p><p>İki denge türünde görsel ağırlık açıklanmalı.</p></details><p>Aynı yazıyı daha görünür yapmak için iki ayrı yöntem öner.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Zeminle yazı arasındaki açık-koyu zıtlığını artırabilir ve çevresinde boşluk bırakıp büyüklüğünü yükseltebilirim.</p><p>Yöntemler eleman/ilke adıyla ilişkilendirilmeli.</p></details><p>Bir su bardağının biçiminde hangi eleman ve ilkeleri görebilirsin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Silindirik form, saydam yüzey dokusu, dikey kenar çizgileri; ağız ve taban oranı dengeli durmasını etkileyebilir.</p><p>En az iki eleman ve bir ilke, görülen özellikle açıklanmalı.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Şekil ile form aynıdır. <strong>Doğrusu:</strong> Şekil düzlemsel, form hacimlidir.</li><li><strong>Yanlış:</strong> Denge yalnız simetriyle olur. <strong>Doğrusu:</strong> Farklı büyüklük ve değerlerle asimetrik denge de kurulabilir.</li><li><strong>Yanlış:</strong> Her yeri vurgulamak dikkati artırır. <strong>Doğrusu:</strong> Her öge öne çıkarılırsa belirgin bir vurgu kalmaz.</li><li><strong>Yanlış:</strong> Valör rengin adıdır. <strong>Doğrusu:</strong> Valör açıklık-koyuluk derecesidir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li aria-current="page">Sanat-Tasarım Eleman ve İlkeleri</li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/urunu-yeniden-yorumlama/">Bir Ürünü veya Eseri Yeniden Yorumlama</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/tasarimda-analoji/">Sanat-Tasarım Eleman ve İlkeleriyle Analoji</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/ozgun-tasarim-olusturma/">Eleman ve İlkelerle Özgün Tasarım</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/temel-tasarim-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/202651415165252-teknotasardöp.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Elemanlar yapı taşlarıdır: nokta, çizgi, şekil, form, renk, valör, doku, mekân.</li>
+            <li>İlkeler düzeni anlatır: denge, ritim, vurgu, zıtlık, oran, hareket, birlik, çeşitlilik.</li>
+            <li>İnceleme sırası: gör, düzeni bul, etkiyi gerekçeyle yorumla.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Görsel düzenlemede en küçük iz hangisidir?",
+    "secenekler": [
+      "Form",
+      "Mekân",
+      "Ritim",
+      "Nokta"
+    ],
+    "dogru": 3,
+    "aciklama": "Nokta en küçük görsel ögedir; form hacim, ritim ise düzenleme ilkesidir."
+  },
+  {
+    "soru": "Aşağıdakilerden hangisi bir tasarım ilkesidir?",
+    "secenekler": [
+      "Nokta",
+      "Çizgi",
+      "Denge",
+      "Doku"
+    ],
+    "dogru": 2,
+    "aciklama": "Denge elemanların düzenlenişiyle ilgilidir; diğerleri elemandır."
+  },
+  {
+    "soru": "En, boy ve derinliği olan eleman hangisidir?",
+    "secenekler": [
+      "Form",
+      "Şekil",
+      "Nokta",
+      "Çizgi"
+    ],
+    "dogru": 0,
+    "aciklama": "Form hacimlidir; şekil iki boyutta algılanır."
+  },
+  {
+    "soru": "Boya karışımında sarı ile mavi hangi ara rengi verir?",
+    "secenekler": [
+      "Turuncu",
+      "Yeşil",
+      "Mor",
+      "Kırmızı"
+    ],
+    "dogru": 1,
+    "aciklama": "Sarı ve mavi pigment karışımı yeşil ara rengini oluşturur."
+  },
+  {
+    "soru": "Hangisi sıcak renk grubundadır?",
+    "secenekler": [
+      "Mavi",
+      "Mor",
+      "Turuncu",
+      "Yeşil"
+    ],
+    "dogru": 2,
+    "aciklama": "Turuncu, kırmızı ve sarı ile birlikte sıcak renkler arasında anılır."
+  },
+  {
+    "soru": "Bir rengin açıklık-koyuluk derecesine ne denir?",
+    "secenekler": [
+      "Ritim",
+      "Oran",
+      "Mekân",
+      "Valör"
+    ],
+    "dogru": 3,
+    "aciklama": "Valör ya da değer açıktan koyuya dereceyi anlatır."
+  },
+  {
+    "soru": "Zımpara kâğıdının dokununca pürüzlü gelmesi neye örnektir?",
+    "secenekler": [
+      "Görsel ritim",
+      "Simetrik denge",
+      "Gerçek doku",
+      "Sıcak renk"
+    ],
+    "dogru": 2,
+    "aciklama": "Dokunarak hissedilen yüzey özelliği gerçek dokudur."
+  },
+  {
+    "soru": "Korkuluktaki eşit aralıklı çubuklar en çok hangi ilkeyi gösterir?",
+    "secenekler": [
+      "Vurgu",
+      "Ritim",
+      "Zıtlık",
+      "Çeşitlilik"
+    ],
+    "dogru": 1,
+    "aciklama": "Ögelerin düzenli yinelenmesi ritim oluşturur."
+  },
+  {
+    "soru": "Beyaz sayfadaki tek kırmızı daire hangi ilkeyi belirginleştirir?",
+    "secenekler": [
+      "Birlik",
+      "Vurgu",
+      "Oran",
+      "Ritim"
+    ],
+    "dogru": 1,
+    "aciklama": "Tek ve farklı öge ilk bakışta öne çıkar."
+  },
+  {
+    "soru": "Bir kelebek çiziminde iki yanın ayna görüntüsü gibi olması nedir?",
+    "secenekler": [
+      "Asimetrik denge",
+      "Görsel doku",
+      "Valör geçişi",
+      "Simetrik denge"
+    ],
+    "dogru": 3,
+    "aciklama": "Eksenin iki yanındaki benzerlik simetriyi gösterir."
+  },
+  {
+    "soru": "Siyah zemine beyaz yazı yazmak neyi güçlendirir?",
+    "secenekler": [
+      "Açık-koyu zıtlığını",
+      "Gerçek dokuyu",
+      "Form derinliğini",
+      "Ritmik aralığı"
+    ],
+    "dogru": 0,
+    "aciklama": "Siyah ve beyaz en belirgin açık-koyu karşıtlıklarındandır."
+  },
+  {
+    "soru": "Yükseklik izlenimi vermek için en sık hangi çizgi kullanılır?",
+    "secenekler": [
+      "Yatay",
+      "Dikey",
+      "Kesik",
+      "Dalgalı"
+    ],
+    "dogru": 1,
+    "aciklama": "Dikey çizgiler gözü aşağıdan yukarı yönlendirir."
+  },
+  {
+    "soru": "Parçaların büyüklüklerinin bütüne göre uygunluğu neyle ilgilidir?",
+    "secenekler": [
+      "Oran-orantı",
+      "Renk sıcaklığı",
+      "Nokta sıklığı",
+      "Gerçek doku"
+    ],
+    "dogru": 0,
+    "aciklama": "Oran parçaların birbirine ve bütüne göre ölçü ilişkisidir."
+  },
+  {
+    "soru": "Bir takvimde her sayfada aynı yazı yeri ve renk ailesi kullanılması neyi destekler?",
+    "secenekler": [
+      "Gerçek dokuyu",
+      "Birliği",
+      "Hacmi",
+      "Ana renk karışımını"
+    ],
+    "dogru": 1,
+    "aciklama": "Ortak özellikler sayfaları bir bütün gibi gösterir."
+  },
+  {
+    "soru": "Hangisi iki boyutlu bir şekildir?",
+    "secenekler": [
+      "Küp",
+      "Küre",
+      "Silindir",
+      "Kare"
+    ],
+    "dogru": 3,
+    "aciklama": "Kare yalnız en ve boyla tanımlanır; diğerleri hacimlidir."
+  },
+  {
+    "soru": "Gri kalemle açık yüzü koyu yüze doğru taranan bir top çizimi en çok neyi sağlar?",
+    "secenekler": [
+      "Renk ayrımı",
+      "Simetri ekseni",
+      "Hacim izlenimi",
+      "Yazı hiyerarşisi"
+    ],
+    "dogru": 2,
+    "aciklama": "Valör değişimi ışık-gölge etkisiyle düz daireyi hacimli gösterir."
+  },
+  {
+    "soru": "Bir tişörtte büyük bir motif sol üstte; sağ altta üç küçük koyu motif var. Amaç dengeyse bu ne olabilir?",
+    "secenekler": [
+      "Tam ayna simetrisi",
+      "Asimetrik denge",
+      "Gerçek doku",
+      "Tek renk uyumu"
+    ],
+    "dogru": 1,
+    "aciklama": "Farklı sayı ve büyüklükteki ögeler karşılıklı görsel ağırlık oluşturabilir."
+  },
+  {
+    "soru": "Yol çizgileri uzakta birbirine yaklaşır gibi çizildiğinde hangi eleman izlenimi güçlenir?",
+    "secenekler": [
+      "Gerçek doku",
+      "Sıcak renk",
+      "Mekân (derinlik)",
+      "Simetrik motif"
+    ],
+    "dogru": 2,
+    "aciklama": "Uzağa doğru yakınlaşan çizgiler derinlik algısı verir."
+  },
+  {
+    "soru": "Bir davetiyede bütün sözcükler kalın, büyük ve kırmızı. Sorun hangisidir?",
+    "secenekler": [
+      "Belirgin bir vurgu kalmaması",
+      "Çok güçlü bir ritim kurulması",
+      "Form elemanının eksilmesi",
+      "Gerçek dokunun artması"
+    ],
+    "dogru": 0,
+    "aciklama": "Her öge aynı güçte öne çıkınca hangisinin önemli olduğu anlaşılmaz."
+  },
+  {
+    "soru": "Duvarda kare-daire-kare-daire sırası uzuyor. Düzeni en iyi hangisi açıklar?",
+    "secenekler": [
+      "Tek ögeyle vurgu",
+      "Dönüşümlü yinelemeyle ritim",
+      "Açık-koyu valör şeridi",
+      "Merkezî tek simetri"
+    ],
+    "dogru": 1,
+    "aciklama": "İki biçimin sırayla tekrarı ritmik düzendir."
+  },
+  {
+    "soru": "Tek renk kartlardan oluşan düzen sıkıcı bulunuyor. Birliği tümden bozmadan ne yapılabilir?",
+    "secenekler": [
+      "Her kartta birbiriyle ilgisiz yazı ve biçim kullanmak",
+      "Bütün kartları aynı noktaya üst üste yapıştırmak",
+      "Aynı aileden birkaç ton ve bir farklı boy eklemek",
+      "Kartların hepsini zemin rengine boyayıp gizlemek"
+    ],
+    "dogru": 2,
+    "aciklama": "Ölçülü ton ve boyut farkı çeşitlilik sağlar, ortak renk ailesi birliği korur."
+  },
+  {
+    "soru": "Ahşap görünümlü baskılı kâğıt düz hissediliyor. Buradaki doku türü nedir?",
+    "secenekler": [
+      "Gerçek doku",
+      "Hacimli form",
+      "Dönüşümlü ritim",
+      "Görsel doku"
+    ],
+    "dogru": 3,
+    "aciklama": "Doku yalnız gözle algılanıyor; yüzey dokununca düz."
+  },
+  {
+    "soru": "Okuma köşesi sakin algılansın isteniyor. Hangi çizgi ağırlığı en uyumlu olabilir?",
+    "secenekler": [
+      "Sık zikzak çizgiler",
+      "Uzun yatay çizgiler",
+      "Karmaşık çapraz çizgiler",
+      "Kırık sivri çizgiler"
+    ],
+    "dogru": 1,
+    "aciklama": "Yatay çizgiler çoğunlukla durgunluk ve sakinlik izlenimi verir; yorum bağlama göre değişebilir."
+  },
+  {
+    "soru": "Kırmızı ile sarı boya karışınca hangi renk ve grup elde edilir?",
+    "secenekler": [
+      "Turuncu, ara renk",
+      "Yeşil, ara renk",
+      "Mor, ana renk",
+      "Turuncu, ana renk"
+    ],
+    "dogru": 0,
+    "aciklama": "İki ana boya rengi karışarak ara renk olan turuncuyu verir."
+  },
+  {
+    "soru": "Bir heykelin çevresinde dolaşınca farklı yüzleri görülüyor. Bu özellik neyi ayırt eder?",
+    "secenekler": [
+      "Yalnız düzlemsel şekil olmasını",
+      "Görsel dokusuz bulunmasını",
+      "Simetrik olmak zorunda oluşunu",
+      "Üç boyutlu form olmasını"
+    ],
+    "dogru": 3,
+    "aciklama": "Derinliği olan form farklı yönlerden farklı görünüm sunar."
+  },
+  {
+    "soru": "Müze rehberinde başlık büyük, alt başlık orta, açıklama küçük. Bu hangi iki düşünceyi destekler?",
+    "secenekler": [
+      "Gerçek doku ve pigment karışımı",
+      "Hacimli form ve ayna simetrisi",
+      "Oran farkı ve bilgi hiyerarşisinde vurgu",
+      "Rastgele ritim ve renk sıcaklığı"
+    ],
+    "dogru": 2,
+    "aciklama": "Büyüklük sıralaması neyin önce okunacağını belirtir."
+  },
+  {
+    "soru": "Kesik noktalar bir yöne giderek sıklaşıyor. Göz çoğunlukla hangi etkiyi izler?",
+    "secenekler": [
+      "Yönlendirilmiş hareket",
+      "Simetrik durgunluk",
+      "Gerçek pürüz",
+      "Renk ısısı"
+    ],
+    "dogru": 0,
+    "aciklama": "Sıklık değişimi bakışı yoğunlaşan bölgeye taşıyabilir."
+  },
+  {
+    "soru": "Bir resimde büyük figür önde, küçülen ağaçlar arkada. Hangi ilişki derinliği destekler?",
+    "secenekler": [
+      "Uzaktaki ögelerin küçük çizilmesi",
+      "Bütün ögelerin eşit boyda dizilmesi",
+      "Ön figürün tek çizgiyle gösterilmesi",
+      "Ağaçların hepsinin aynı noktaya konması"
+    ],
+    "dogru": 0,
+    "aciklama": "Boyut azalması uzaklık algısını destekler."
+  },
+  {
+    "soru": "Afiş incelemesinde hangi ifade gözleme dayalı yorumdur?",
+    "secenekler": [
+      "«Bu afiş benim sevdiğim sanatçıya ait olduğu için kusursuzdur.»",
+      "«Sarı daire koyu zeminde ayrıştığı için gözüm önce oraya gidiyor.»",
+      "«Afiş güzel, çünkü herkes güzel afişleri güzel bulur.»",
+      "«Daire var; bu yüzden herkes aynı duyguyu yaşamak zorundadır.»"
+    ],
+    "dogru": 1,
+    "aciklama": "Yorum görülen özelliği ve kişisel dikkat yolunu ilişkilendirir; mutlak genelleme yapmaz."
+  },
+  {
+    "soru": "Soğuk renklerle yapılan bir kış resmine tek turuncu pencere eklenirse en olası etki?",
+    "secenekler": [
+      "Bütün resmin gerçek doku kazanması",
+      "Mekânın tamamen düzleşmesi",
+      "Ritmin zorunlu olarak kaybolması",
+      "Pencerenin odak olması"
+    ],
+    "dogru": 3,
+    "aciklama": "Sıcak-soğuk karşıtlığı küçük alanı belirginleştirir."
+  },
+  {
+    "soru": "Aynı kırmızı daire kırmızı-turuncu zeminde fark edilmiyor, mavi-yeşil zeminde belirginleşiyor. Hangi açıklama en doğrudur?",
+    "secenekler": [
+      "Kırmızı her zeminde aynı ölçüde dikkat çeker; fark gözlem hatasıdır.",
+      "Mavi zemin dairenin gerçek boyutunu büyüttüğü için daire seçilir.",
+      "Vurgu ögenin kendisinden çok çevresiyle kurduğu zıtlığa da bağlıdır.",
+      "Turuncu zeminde daire iki boyuttan üç boyuta geçtiği için kaybolur."
+    ],
+    "dogru": 2,
+    "aciklama": "Algılanan vurgu karşıtlığa bağlıdır; fiziksel boyut değişmez."
+  },
+  {
+    "soru": "Bir poster simetrik fakat sıkıcı bulunuyor. Dengeyi koruyup ilgiyi artıracak en bilinçli deneme hangisidir?",
+    "secenekler": [
+      "Eksen yapısını koruyup merkezde ölçülü bir renk ya da boyut zıtlığı denemek",
+      "Sol yarıdaki ögelerin hepsini silip sağ yarıyı aynen bırakmak",
+      "Her ögeye farklı renk, yön ve yazı karakteri vermek",
+      "Posterin kenar boşluklarını kaldırıp ögeleri üst üste getirmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Küçük bir karşıtlık odak yaratır; diğer değişiklikler denge ve birliği bozabilir."
+  },
+  {
+    "soru": "Karakalem küre düz görünüyor; öğrenci dış çizgiyi kalınlaştırmayı düşünüyor. Daha doğru geliştirme nedir?",
+    "secenekler": [
+      "Işık yönüne göre kademeli valör ve yere düşen gölge eklemek",
+      "Dış çizgiyi iki kat koyultup iç yüzeyi tek ton bırakmak",
+      "Küreyi daha büyük çizip bütün yüzeyi aynı griye boyamak",
+      "Zemine aynı kalınlıkta yatay çizgiler doldurmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Hacim ışık-gölge değer geçişiyle güçlenir; kontur tek başına yetmez."
+  },
+  {
+    "soru": "Bir yönlendirme panosunda renk körü kullanıcı kırmızı-yeşil okları karıştırıyor. Eleman-ilke bilgisine dayalı düzeltme?",
+    "secenekler": [
+      "Kırmızı ve yeşili aynı parlaklıkta daha geniş yüzeye yaymak",
+      "Renge ek olarak biçim, yazı ve açık-koyu farkı kullanmak",
+      "Okları küçük yapıp daha fazla renk açıklaması eklemek",
+      "Bütün okları aynı biçim ve yönle yalnız renkte ayırmaya devam etmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Anlam yalnız renge bağlı kalmamalı; biçim ve valör ayrımı da sağlamalı."
+  },
+  {
+    "soru": "Bir logoda ayrıntılı ince dokular küçük kart üzerinde lekeye dönüşüyor. Hangi sonuç çıkar?",
+    "secenekler": [
+      "Logo büyük ekranda net olduğuna göre kartta da aynı okunur.",
+      "Doku yoğunluğu artırılırsa küçük boyutta ayrıntılar kendiliğinden açılır.",
+      "Ölçek küçülünce okunurluk için şekil sadeleştirilmeli ve denenmeli.",
+      "Küçük ölçekte tasarım ilkeleri uygulanamadığı için inceleme bırakılır."
+    ],
+    "dogru": 2,
+    "aciklama": "Oran ve basım ölçeği algıyı değiştirir; gerçek boyutta sınanmalıdır."
+  },
+  {
+    "soru": "İki öğrenci aynı soyut resmi biri «hareketli», diğeri «huzurlu» buluyor. Hangi sınıf tartışması en üretkendir?",
+    "secenekler": [
+      "Her birinin hangi çizgi, renk ve düzeni dayanak aldığını karşılaştırmak",
+      "İlk konuşanın duygusunu doğru yanıt ilan etmek",
+      "Resimdeki bütün farklı yorumları silip tek sıfat ezberletmek",
+      "Eleman ve ilkelerden bağımsız olarak çoğunluk oyu almak"
+    ],
+    "dogru": 0,
+    "aciklama": "Algı farklı olabilir; ortak gözlemle gerekçeler incelenebilir."
+  },
+  {
+    "soru": "Bir sergi afişinde başlık büyük ama fotoğraftaki parlak çiçek yazıyı gölgede bırakıyor. İletişim amacı sergi tarihiyse ne önceliklidir?",
+    "secenekler": [
+      "Çiçeği daha parlak yapıp tarih bilgisini alt köşede küçültmek",
+      "Her yazıya çiçekle aynı renk ve dokuyu verip bütünleştirmek",
+      "Tarihi birkaç farklı yöne tekrarlayıp okuma yolunu dağıtmak",
+      "Tarih ve başlığın görsel hiyerarşisini güçlendirip çiçeğin rekabetini azaltmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Vurgu amaçlanan bilgiyi desteklemeli."
+  },
+  {
+    "soru": "Bir zemin kaplaması kaymayı azaltmalı ama temizlenebilir olmalı. Doku seçimi nasıl değerlendirilir?",
+    "secenekler": [
+      "Görsel pürüz yeterlidir; dokunulan yüzey davranışı incelenmez.",
+      "En derin doku seçilir; temizleme ve takılma riski ölçüt dışı bırakılır.",
+      "Düz yüzey her koşulda kaymaz kabul edilip numuneye gerek duyulmaz.",
+      "Gerçek dokunun tutunma ve kir tutma etkileri güvenli numunelerde birlikte karşılaştırılır."
+    ],
+    "dogru": 3,
+    "aciklama": "İşlevsel doku yalnız görünüşle değerlendirilemez; iki ölçüt çatışabilir."
+  },
+  {
+    "soru": "Kare kartlarda aynı büyüklükte noktalar eşit dizilmiş. Gözü yavaşça sağa yönlendirmek için hangi düzen daha uygundur?",
+    "secenekler": [
+      "Bütün noktaları aynı boyutta daha koyu boyayıp aralıkları korumak",
+      "Noktaların boyut ve aralıklarını sağa doğru kontrollü değiştirmek",
+      "Sağ ve sol kenara iki eşit büyük nokta koyup arayı boş bırakmak",
+      "Noktaları rastgele dört yöne saçıp ortak bir yön bırakmamak"
+    ],
+    "dogru": 1,
+    "aciklama": "Aşamalı değişim görsel yön ve hareket oluşturur."
+  },
+  {
+    "soru": "Ağaç şeklindeki oturakta dalların ince olması hoş görünüyor, fakat yük taşıması gerekiyor. Hangi yaklaşım doğrudur?",
+    "secenekler": [
+      "Dalların ritmi güzel olduğu için yük bilgisini göz ardı etmek",
+      "İnce görünümü korumak için kullanıcı kütlesini ölçüsüz varsaymak",
+      "Biçim ve oranı güvenli taşıyıcı kesitle birlikte uzman denetiminde değerlendirmek",
+      "Sadece koyu renk kullanarak ince parçaların sağlamlaştığını düşünmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Görsel ilke yapısal güvenliğin yerine geçmez."
+  },
+  {
+    "soru": "Bir motif 12 kez tam aynı aralıkla yineleniyor. İzleyici bir bölüme baksın isteniyor. Hangi küçük değişiklik en kontrollüdür?",
+    "secenekler": [
+      "Bütün motiflerin boyutunu ayrı ayrı rastgele değiştirmek",
+      "Motiflerin tamamını aynı yeni renge boyamak",
+      "Yinelemeyi kaldırıp zemini boş bırakmak",
+      "Tek motifte yön ya da ton farkı yapıp diğer tekrarları korumak"
+    ],
+    "dogru": 3,
+    "aciklama": "Tek farklılık ritim içinde vurgu yaratır."
+  },
+  {
+    "soru": "Üç boyutlu paketin ön yüzü dengeli, yandan bakınca marka kesiliyor. Tasarımcı ne yapmalıdır?",
+    "secenekler": [
+      "Ön yüzün simetrisini bütün hacimde doğru yerleşim garantisi saymak",
+      "Yan yüzü hiç görünmeyecek varsayıp yazıyı kenar çizgisine yaklaştırmak",
+      "Açınım ve gerçek maket üzerinde farklı bakış yönlerinden düzeni sınamak",
+      "Markayı küçültmeden yalnız ön yüzün rengini koyulaştırmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Form farklı yüzlerden algılanır; düzlem tasarımı hacimde sınanmalı."
+  },
+  {
+    "soru": "Bir okul panosunda farklı çalışmalar dağınık görünüyor, ama hepsi aynı renge boyanamaz. Birlik için en uygun yöntem?",
+    "secenekler": [
+      "Her çalışmanın köşesine farklı yönlü oklar ve yazılar eklemek",
+      "Ortak çerçeve boşluğu, hizalama ve tekrarlanan başlık biçimi kullanmak",
+      "Çalışmaları renk adlarına göre üst üste yapıştırıp bir kısmını gizlemek",
+      "En büyük işi merkeze alıp kalanları rastgele boşluklara koymak"
+    ],
+    "dogru": 1,
+    "aciklama": "Ortak yerleşim sistemi içerik çeşitliliğini korurken birlik sağlar."
+  },
+  {
+    "soru": "Dikey çizgili tabela uzaktan okunurluğu bozuyor. Hangi test yalnız çizgi yoğunluğunun etkisini sınar?",
+    "secenekler": [
+      "Aynı yazı ve uzaklıkta farklı çizgi aralıklarını karşılaştırmak",
+      "Yazı, zemin ve mesafeyi birlikte değiştirip beğeni sormak",
+      "Bir tabelayı öğlen yakından, diğerini akşam uzaktan okutmak",
+      "Çizgisiz tabelaya yeni slogan ekleyip tek kişiye göstermek"
+    ],
+    "dogru": 0,
+    "aciklama": "Tek değişkenli karşılaştırma çizgi aralığını ayırır."
+  },
+  {
+    "soru": "Afişte yeşil ağaçlar ve yeşil yazı birbirine karışıyor; yeşil tema korunacak. Hangi çözüm daha dengelidir?",
+    "secenekler": [
+      "Yazının altında açık düz alan oluşturup koyu yeşil harf ve yeterli boşluk kullanmak",
+      "Aynı yeşili daha geniş yüzeye yayıp ince yazının üstüne desen eklemek",
+      "Bütün ağaçları ve yazıyı tam aynı açıklığa getirip bütünlük sağlamak",
+      "Temayı korumak için okunamayan yazıyı yalnız köşede küçültmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Aynı renk ailesinde valör farkı ve boşluk okunurluğu artırır."
+  },
+  {
+    "soru": "Elif müze bileti tasarlıyor: tarihin ilk görülmesini istiyor. Denemede ziyaretçiler önce büyük desenleri, sonra reklamı, en son tarihi buluyor. Revizyonun en tutarlı parçası hangisi?",
+    "secenekler": [
+      "Desene daha canlı renk verip tarihi aynı boyutta bırakmak",
+      "Reklamı ve tarihi aynı kalın harflerle yazıp büyük desenlerle birlikte biletin ortasında birbirine daha çok yaklaştırmak",
+      "Tarihi arka yüze alıp ön yüzde simetriyi korumak",
+      "Deseni sakinleştirip tarihe büyüklük, boşluk ve açık-koyu farkıyla öncelik vermek"
+    ],
+    "dogru": 3,
+    "aciklama": "Gözlenen okuma sırasını değiştirmek için rekabeti azaltıp hedef bilgiyi vurgulamak gerekir."
+  },
+  {
+    "soru": "Okul spor odası levhası kırmızı-yeşil «dolu-boş» noktaları kullanıyor. Bazı öğrenciler ayırt edemiyor. En iyi küçük prototip?",
+    "secenekler": [
+      "Boş-dolu yazıları ile farklı simgeleri kullanıp uzaktan sınamak",
+      "Noktaların parlaklığını eşitleyip daha büyük daireler yapmak",
+      "Levhaya yeni bir renk ekleyip açıklamayı rehbere taşımak",
+      "Dolu noktasını yeşil, boşu kırmızı yaparak yer değiştirmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Metin ve biçim anlamı renkten bağımsız iletir."
+  },
+  {
+    "soru": "Kâğıttan karton lamba maketinde sık delik deseni güzel gölge yapıyor ama gövde yırtılıyor. Hangi tasarım denemesi mantıklıdır?",
+    "secenekler": [
+      "Delikleri sıklaştırıp yalnız duvar gölgesine puan vermek",
+      "Yırtılan yerleri renkli bantla kapatıp delikleri, aralıkları ve gözlenen dayanımı ölçmeden rapora aynı sayılarla yazmak",
+      "Aynı kartonda delik aralığı ve motif boyutunu değiştirip gölge ile dayanımı gözlemek",
+      "Kartonu sıcak ampule doğrudan temas ettirip dayanımı sınamak"
+    ],
+    "dogru": 2,
+    "aciklama": "Desen ritmi ve yapısal dayanım birlikte sınanır; sıcak ampul kullanılmaz."
+  },
+  {
+    "soru": "Sınıf defter kapağında simetrik büyük motif var; ad alanı motifin üstünde kayboluyor. Hangi revizyon görsel amacı ve kullanımı korur?",
+    "secenekler": [
+      "Motifi daha yoğunlaştırıp ad alanını aynı renkle işaretlemek",
+      "Ad alanını kâğıt dışında düşünerek sadece simetriyi tamamlamak",
+      "Motiflerin bir yarısını rastgele silip ad alanını yine üstte bırakmak",
+      "Motif eksenini koruyup yazılabilir açık ad alanı ve çevre boşluğu bırakmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Yazı alanı için sade mekân gerekir; dengeli motif korunabilir."
+  },
+  {
+    "soru": "Bir tişört logosu tek renkli baskıda kayboluyor; ekranda renkle ayrılıyor. Hangi geliştirme basımdan bağımsız daha sağlamdır?",
+    "secenekler": [
+      "Birbirine yakın değerde iki rengi daha doygun yapmak",
+      "Logoyu ekranda büyütüp basım numunesi almamak",
+      "İnce ayrıntı sayısını artırıp renk farkının yerine koymak",
+      "Şekli açık-koyu ve boşluk ilişkisiyle tek renkte de okunur kılmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Siyah-beyaz okunurluk yalnız renge bağımlılığı azaltır."
+  },
+  {
+    "soru": "Okul bahçesindeki duvar resmi çok sayıda hareket çizgisi içeriyor; yakındaki sessiz okuma köşesi için fikir isteniyor. En uygun öneri?",
+    "secenekler": [
+      "Aynı zikzakları daha parlak karşıt renklerle tüm köşeye çoğaltmak",
+      "Yalnız resimdeki ana renk sayısını artırıp çizgi ve boşluğu korumak",
+      "Yatay akış, daha az zıtlık ve boş alanlı taslağı öğrencilerle algı bakımından denemek",
+      "Köşenin algısını sormadan her yatay çizginin kesin sakinlik vereceğini yazmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Amaç sakin algıdır; tasarım ipuçları kullanıcıda sınanmalı."
+  },
+  {
+    "soru": "Müze hediyelik kutusunda ön yüz güzel; arka yüzde ürün bilgisi yoğun desen üstünde. En güçlü değerlendirme?",
+    "secenekler": [
+      "Desen her yüzde tekrarlandığı için bilgi okunurluğu değerlendirilmemeli.",
+      "Arka yüz görünmeyeceği düşünülerek tüm metinler küçültülmeli.",
+      "Desen koyulaştırılıp yazı da aynı koyulukta yapılmalı.",
+      "Ön yüz estetiği korunurken arka yüzde sade alanla okuma ve bilgi hiyerarşisi geliştirilmeli."
+    ],
+    "dogru": 3,
+    "aciklama": "Tasarım bütün yüzlerin işlevini kapsar."
+  },
+  {
+    "soru": "Kafe menüsünde tüm fiyatlar sağda hizalı ama büyük süs yazıları satırlar arasından geçiyor. Hangi eylem yalnız süsü azaltmaktan daha bilinçlidir?",
+    "secenekler": [
+      "Fiyatları ve süsü aynı çapraz yönde üst üste yerleştirmek",
+      "Satır ritmi ve boşluğu düzenleyip süsü okuma hizasını kesmeyen alana almak",
+      "Her satıra farklı yazı boyutu vererek çeşitliliği artırmak",
+      "Sağ hizayı kaldırıp süs çizgisini fiyatların altından geçirmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Okuma ritmi, hizalama ve negatif alan birlikte değerlendirilir."
+  },
+  {
+    "soru": "Tek renk geri dönüşüm kutularında şekil simgeleri uzaktan seçilemiyor. Test planı hangisi olmalı?",
+    "secenekler": [
+      "Aynı mesafede farklı simge büyüklüğü ve zemin değer farklarını deneyip doğru seçimi saymak",
+      "Her kutuyu farklı uzaklıkta gösterip en hoş simgeyi seçmek",
+      "Simgeyi büyütürken yazıyı kaldırıp yalnız tasarımcıya sormak",
+      "Koyu kutudaki koyu simgeyi daha ince çizgilerle yeniden çizip hiçbir uzaklık denemesi yapmadan bütün kutuları yerine asmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Kontrollü okunurluk testi hedef ihtiyacı karşılar."
+  },
+  {
+    "soru": "Kültür gününde yinelenen kilim motifinden poster yapılacak. Özgün ve saygılı yaklaşım hangisi?",
+    "secenekler": [
+      "Hazır deseni izinsiz birebir kopyalayıp kendi çizimin diye sunmak",
+      "Motifin kaynağını araştırıp oran ve ritmi kendi düzenlemende kullanmak, kaynağı belirtmek",
+      "Motifin anlamı hakkında doğrulamadığın hikâyeyi kesin bilgi yazmak",
+      "Her kilim motifinin dünyanın her yerinde tek ve aynı anlama geldiğini hiçbir kaynağa dayanmadan posterin üstüne yazmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Yeniden yorum özgün katkı, kaynak ve doğrulama gerektirir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

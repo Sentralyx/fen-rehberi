@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taslaktan İki ve Üç Boyutlu Tasarıma – 7. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="El taslağını iki ve üç boyutlu tasarım programında ölçülü modele dönüştür; görünüş, ölçek, katman ve dosya düzenini öğren.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>7. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/7-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/7-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/7-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/7-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/7-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/7-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">‹ 7. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🖥️</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="7. Sınıf Teknoloji ve Tasarım">Taslaktan İki ve Üç Boyutlu Tasarıma</h1></div>
+      <p>El taslağını iki ve üç boyutlu tasarım programında ölçülü modele dönüştür; görünüş, ölçek, katman ve dosya düzenini öğren.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<h3>Bilgisayar destekli tasarım</h3>
+<p><strong>Bilgisayar destekli tasarım (BDT)</strong>, çizim ve modellemeyi bilgisayar programlarıyla yapmaktır. Ölçü vermeyi, kopyalamayı, değiştirmeyi ve farklı açılardan bakmayı kolaylaştırır. Fikir, karar ve deneme yine tasarımcıya aittir.</p>
+<h3>Önce el taslağı</h3>
+<p>Problemi ve ölçütleri yaz, kâğıda eskiz çiz, ana ölçüleri belirle. Programı açmadan neyi çizeceğini bilmek zaman kazandırır.</p>
+<h3>İki boyut ve üç boyut</h3>
+<p><strong>2B</strong> çizimde genişlik ve yükseklik (x, y) vardır: plan, etiket, kesim şablonu. <strong>3B</strong> modelde derinlik (z) eklenir: hacmi döndürerek incelersin. Bir 3B nesne çoğu zaman <strong>ön</strong>, <strong>üst</strong> ve <strong>yan görünüş</strong> adlı 2B resimlerle anlatılır.</p>
+<h3>Temel işlemler</h3>
+<ul>
+<li>Çizgi, dikdörtgen, daire çizme ve <strong>tam ölçü</strong> girme</li>
+<li>Taşıma, döndürme, kopyalama, hizalama, gruplama</li>
+<li>3B'de yüzeyi <strong>itip çekme (yükseltme)</strong>, delik açma, birleştirme</li>
+<li><strong>Katman:</strong> Çizimin ayrı ayrı gizlenip düzenlenebilen bölümleri</li>
+</ul>
+<h3>Ölçek</h3>
+<p><strong>1:5 ölçek</strong>, çizimdeki 1 birimin gerçekte 5 birim olduğunu gösterir. 50 cm'lik raf 1:5 ölçekte 10 cm çizilir. Dijital modelde gerçek ölçü girilip baskıda ölçek seçilebilir.</p>
+<h3>Kaydetme ve güvenli kullanım</h3>
+<p>Dosyaya anlamlı ad ve sürüm ver (kalemlik_v2). Düzenli kaydet. Yalnız öğretmenin onayladığı programı kullan; hesap açmak gerekirse yetişkin yardımı al, kişisel bilgi paylaşma. Ekran çalışmasında düzenli ara ver, dik otur. 3B yazıcının sıcak parçaları yalnız yetişkin tarafından kullanılır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-gorunus.svg" width="360" height="406" alt="80 × 80 × 100 milimetrelik açık kalemliğin ön, yan, üst ve üç boyutlu görünüşü." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Üç görünüş ve hacim çizimi <a href="/ortak/img/teknoloji/7/tt7-gorunus.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Mutfak dolabı üreticisi, evin ölçülerine göre üç boyutlu yerleşim gösterebilir.</li><li>Okul tişörtü baskısı için logo iki boyutlu vektör programında düzenlenir.</li><li>Kırılan bir düğme kapağının yenisi 3B modellenip yetkili atölyede basılabilir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope="row">x, y, z</th><td>Genişlik, derinlik ve yükseklik yönlerini anlatan eksenler</td></tr><tr><th scope="row">Görünüş</th><td>Nesnenin bir yönden bakılan iki boyutlu resmi</td></tr><tr><th scope="row">Ölçek</th><td>Çizim ölçüsü ile gerçek ölçü arasındaki oran</td></tr><tr><th scope="row">Katman</th><td>Ayrı yönetilebilen çizim tabakası</td></tr><tr><th scope="row">Sürüm</th><td>Değişiklikleri izlemek için numaralanmış kayıt</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>2B kapı etiketi</h3><p>15 cm × 6 cm boyutunda sınıf köşesi etiketi.</p><ol><li>El taslağı çiz</li><li>Programda 150 × 60 mm dikdörtgen oluştur</li><li>Yazıyı ortala ve boşluk bırak</li><li>Simge için ayrı katman aç</li><li>Gerçek boyutta deneme çıktısı al</li></ol><p><strong>Sonuç:</strong> 2 metreden okunmuyorsa yazı büyütülür ve kayıt v2 olarak saklanır.</p><h3>3B kalemlik modeli</h3><p>Dış ölçü 80 × 80 × 100 mm, duvar 5 mm.</p><ol><li>Üç görünüşlü eskiz çiz</li><li>80 × 80 mm kare oluştur</li><li>100 mm yükselt</li><li>İçeriden 5 mm duvar ve taban bırakarak boşalt</li><li>Dört yandan döndürüp ölçüleri denetle</li></ol><p><strong>Sonuç:</strong> İç genişlik 80 − 2×5 = 70 mm olur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<h3>Küpten kullanışlı nesneye</h3><p><strong>Malzemeler:</strong> Kareli kâğıt, cetvel, okulda onaylı 2B/3B tasarım programı (yoksa küp şekerli kâğıt model)</p><ol><li>Küçük bir düzenleyici problemi yaz</li><li>El eskizinde ön, üst, yan görünüş çiz</li><li>Programda ölçülü temel biçimleri kur</li><li>Döndür ve ölçü kontrolü yap</li><li>Akran dönütüyle ikinci sürümü kaydet</li></ol><p><strong>Güvenlik:</strong> Yazılım kurulumu ve hesap açma öğretmen işidir; 3B yazıcı sıcak parçalarına dokunulmaz.</p><p><strong>Ölçüt:</strong> Eskiz, ölçülü model ve sürüm farkı var mı; ölçüler tutarlı mı?</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<h3>Sınıf kablo toplayıcısı</h3><p>Tahtaya yakın şarj kablolarını düzenli tutacak parçanın el eskizini, 3B modelini ve karton ölçü maketini hazırla; elektrik bağlantısına dokunma.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>3B modelin ön ve üst görünüşü neden birlikte gerekir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Ön görünüş genişlik ve yüksekliği, üst görünüş genişlik ve derinliği gösterir; tek görünüşte bir boyut eksik kalır.</p><p>Eksik boyut açıklanmalı.</p></details><p>Sürüm numarasıyla kaydetmenin yararını yaz.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Hatalı değişiklikte önceki sürüme dönebilir, hangi dönüt sonrası ne değiştiğini izleyebilirim.</p><p>Geri dönüş ya da izleme belirtilmeli.</p></details><p>Programda güzel görünen parçanın gerçekte neden uymayabileceğini açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Ölçü yanlış girilmiş, malzeme kalınlığı ve üretim payı düşünülmemiş olabilir; deneme modeli gerekir.</p><p>Ölçü ya da malzeme koşulu ve sınama olmalı.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Program tasarım kararını kendisi verir. <strong>Doğrusu:</strong> Program araçtır; amaç ve ölçütü tasarımcı belirler.</li><li><strong>Yanlış:</strong> Ekranda büyük görünen parça gerçekte de büyüktür. <strong>Doğrusu:</strong> Gerçek ölçü girilen değer ve ölçekle belirlenir.</li><li><strong>Yanlış:</strong> Tek dosyanın üzerine hep yazmak yeterlidir. <strong>Doğrusu:</strong> Sürümler değişikliği izlemeyi ve geri dönmeyi sağlar.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li aria-current="page">Taslaktan İki ve Üç Boyutlu Tasarıma</li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/coklu-ortam-sunusu/">Çoklu Ortam Sunusu Hazırlama</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/bilgisayar-destekli-tasarim-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/202651415165252-teknotasardöp.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Önce problem, ölçü ve el taslağı; sonra dijital model.</li>
+            <li>2B en-boy, 3B derinlikle hacim verir; görünüşler 3B&#x27;yi anlatır.</li>
+            <li>Ölçü, katman, ölçek ve sürüm düzeni hataları azaltır.</li>
+            <li>Dijital model gerçek denemenin yerini tutmaz.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "BDT açılımındaki «D» neyi belirtir?",
+    "secenekler": [
+      "Dijital",
+      "Düzlem",
+      "Dosya",
+      "Destekli"
+    ],
+    "dogru": 3,
+    "aciklama": "BDT, bilgisayar destekli tasarımdır."
+  },
+  {
+    "soru": "Programdan önce hangisi yapılır?",
+    "secenekler": [
+      "Son baskı",
+      "Satış",
+      "Sergi",
+      "El taslağı"
+    ],
+    "dogru": 3,
+    "aciklama": "Taslak neyin modelleneceğini netleştirir."
+  },
+  {
+    "soru": "İki boyutlu çizimde hangi boyut yoktur?",
+    "secenekler": [
+      "Genişlik",
+      "Yükseklik",
+      "Derinlik",
+      "Uzunluk"
+    ],
+    "dogru": 2,
+    "aciklama": "2B düzlemde hacim derinliği bulunmaz."
+  },
+  {
+    "soru": "3B modelde eklenen özellik?",
+    "secenekler": [
+      "Renk",
+      "Başlık",
+      "Derinlik",
+      "Tarih"
+    ],
+    "dogru": 2,
+    "aciklama": "Derinlik üçüncü boyuttur; düz çizimde bu ölçü yoktur."
+  },
+  {
+    "soru": "Nesneye üstten bakışın çizimi?",
+    "secenekler": [
+      "Üst görünüş",
+      "Ön görünüş",
+      "Yan görünüş",
+      "Perspektif adı"
+    ],
+    "dogru": 0,
+    "aciklama": "Bakış yönü görünüşün adını verir."
+  },
+  {
+    "soru": "1:5 ölçekte 5 cm gerçek uzunluk çizimde kaç cm?",
+    "secenekler": [
+      "5",
+      "1",
+      "10",
+      "25"
+    ],
+    "dogru": 1,
+    "aciklama": "Gerçek ölçü 5'e bölünür."
+  },
+  {
+    "soru": "Ayrı gizlenebilen çizim bölümüne ne denir?",
+    "secenekler": [
+      "Sürüm",
+      "Katman",
+      "Eksen",
+      "Doku"
+    ],
+    "dogru": 1,
+    "aciklama": "Katman, çizim parçalarını ayrı ayrı gizleyip düzenlemeyi sağlar."
+  },
+  {
+    "soru": "Dosya adı için uygun örnek?",
+    "secenekler": [
+      "kalemlik_v2",
+      "yeni",
+      "aaaa",
+      "son-son"
+    ],
+    "dogru": 0,
+    "aciklama": "Ad içeriği ve sürümü belirtir."
+  },
+  {
+    "soru": "Hacmi farklı açıdan görmek için?",
+    "secenekler": [
+      "Modeli döndürmek",
+      "Yazıyı silmek",
+      "Ekranı kapatmak",
+      "Rengi değiştirmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Döndürme farklı yüzleri gösterir."
+  },
+  {
+    "soru": "Aynı parçadan ikinci örnek için?",
+    "secenekler": [
+      "Silme",
+      "Kopyalama",
+      "Gizleme",
+      "Kapatma"
+    ],
+    "dogru": 1,
+    "aciklama": "Kopya aynı ölçüde parça üretir."
+  },
+  {
+    "soru": "Yazıyı dikdörtgenin ortasına almak?",
+    "secenekler": [
+      "Yükseltme",
+      "Delme",
+      "Hizalama",
+      "Dışa aktarma"
+    ],
+    "dogru": 2,
+    "aciklama": "Hizalama, yazıyı şeklin kenar ya da merkez çizgisine göre oturtur."
+  },
+  {
+    "soru": "2B kesim şablonu hangisine örnektir?",
+    "secenekler": [
+      "Hacim modeli",
+      "Düzlem çizimi",
+      "Animasyon",
+      "Ses kaydı"
+    ],
+    "dogru": 1,
+    "aciklama": "Kesim şablonu yalnız en ve boyu olan düz bir çizimdir."
+  },
+  {
+    "soru": "3B yazıcının sıcak ucuna kim müdahale eder?",
+    "secenekler": [
+      "İlk bitiren öğrenci",
+      "Yetkili yetişkin",
+      "Grup üyesi",
+      "Herkes"
+    ],
+    "dogru": 1,
+    "aciklama": "Sıcak parça yanık riski taşır."
+  },
+  {
+    "soru": "BDT'nin kolaylığı hangisidir?",
+    "secenekler": [
+      "Fikri kendiliğinden bulmak",
+      "Testi gereksiz kılmak",
+      "Malzeme üretmek",
+      "Ölçüyü hızla değiştirmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Sayısal ölçü kolay güncellenir."
+  },
+  {
+    "soru": "Çevrim içi araçta hesap gerekiyorsa?",
+    "secenekler": [
+      "Rastgele bilgi yazılır.",
+      "Arkadaşın parolası alınır.",
+      "Adres herkese paylaşılır.",
+      "Yetişkin yardımıyla açılır."
+    ],
+    "dogru": 3,
+    "aciklama": "Güvenli hesap için yetişkin desteği gerekir."
+  },
+  {
+    "soru": "80 cm raf 1:10 ölçekte kaç cm çizilir?",
+    "secenekler": [
+      "8",
+      "10",
+      "70",
+      "800"
+    ],
+    "dogru": 0,
+    "aciklama": "80 / 10 = 8 cm çizilir."
+  },
+  {
+    "soru": "Çizimde 4 cm, ölçek 1:20 ise gerçek?",
+    "secenekler": [
+      "5 cm",
+      "24 cm",
+      "80 cm",
+      "8 cm"
+    ],
+    "dogru": 2,
+    "aciklama": "4 × 20 = 80 cm gerçek ölçüdür."
+  },
+  {
+    "soru": "Dış genişlik 90 mm, iki yan duvar 6 mm. İç genişlik?",
+    "secenekler": [
+      "78 mm",
+      "84 mm",
+      "96 mm",
+      "90 mm"
+    ],
+    "dogru": 0,
+    "aciklama": "90 − 6 − 6 = 78 mm kalır."
+  },
+  {
+    "soru": "Etiket 150×60 mm. Alanı?",
+    "secenekler": [
+      "210 mm²",
+      "9000 mm²",
+      "420 mm²",
+      "900 mm²"
+    ],
+    "dogru": 1,
+    "aciklama": "150 × 60 = 9000 mm² eder."
+  },
+  {
+    "soru": "Ön görünüş hangi ikiliyi verir?",
+    "secenekler": [
+      "Genişlik–derinlik",
+      "Derinlik–yükseklik",
+      "Genişlik–yükseklik",
+      "Yalnız derinlik"
+    ],
+    "dogru": 2,
+    "aciklama": "Önden bakınca en ve boy görülür."
+  },
+  {
+    "soru": "Bir kutuya tam yukarıdan bakan çizimde hangi ölçü okunamaz?",
+    "secenekler": [
+      "Yükseklik",
+      "Genişlik",
+      "Derinlik",
+      "Genişlik ile derinlik arasındaki oran"
+    ],
+    "dogru": 0,
+    "aciklama": "Bakış yönü yükseklik doğrultusunda olduğundan bu ölçü görünmez."
+  },
+  {
+    "soru": "Logo ve ölçü yazıları ayrı gizlensin. Ne kullanılır?",
+    "secenekler": [
+      "Gruplar silinir",
+      "Yeni bilgisayar",
+      "Aynı renk",
+      "Katmanlar"
+    ],
+    "dogru": 3,
+    "aciklama": "Her öğe ayrı katmanda olunca biri gizlenirken öteki görünür kalır."
+  },
+  {
+    "soru": "İki dikdörtgenin sol kenarları aynı çizgide olsun. Komut?",
+    "secenekler": [
+      "Döndür",
+      "Yükselt",
+      "Sola hizala",
+      "Büyüt"
+    ],
+    "dogru": 2,
+    "aciklama": "Kenarlar aynı x konumuna alınır."
+  },
+  {
+    "soru": "Modelde çember delik açmak için ilk adım?",
+    "secenekler": [
+      "Yüzeye daire çizmek",
+      "Dosyayı silmek",
+      "Başlık yazmak",
+      "Ölçeği yok saymak"
+    ],
+    "dogru": 0,
+    "aciklama": "Delik biçimi çemberle tanımlanır."
+  },
+  {
+    "soru": "40×30×20 mm kutunun hacmi?",
+    "secenekler": [
+      "90 mm³",
+      "24000 mm³",
+      "1200 mm³",
+      "2400 mm³"
+    ],
+    "dogru": 1,
+    "aciklama": "40 × 30 × 20 = 24000 mm³ bulunur."
+  },
+  {
+    "soru": "Küpün her ayrıtı iki katına çıkarsa hacim?",
+    "secenekler": [
+      "2 katı",
+      "8 katı",
+      "4 katı",
+      "6 katı"
+    ],
+    "dogru": 1,
+    "aciklama": "2 × 2 × 2 = 8 olduğundan hacim sekiz katına çıkar."
+  },
+  {
+    "soru": "Dönüt sonrası taban büyütülecek. Dosya yönetimi?",
+    "secenekler": [
+      "v2 olarak kaydetmek",
+      "v1'i silip ad vermemek",
+      "Ekran görüntüsünü yok etmek",
+      "Değişiklik yapmamak"
+    ],
+    "dogru": 0,
+    "aciklama": "Yeni sürüm adıyla kaydedilince eski çalışma kaybolmaz."
+  },
+  {
+    "soru": "Taslakta 30 mm delik, kalem çapı 34 mm. Sorun?",
+    "secenekler": [
+      "Delik fazla geniş.",
+      "Ölçek yok olur.",
+      "Kalem deliğe giremez.",
+      "Kalem kısalır."
+    ],
+    "dogru": 2,
+    "aciklama": "34 mm'lik kalem 30 mm'lik delikten 4 mm geniştir."
+  },
+  {
+    "soru": "Tasarımda parçalar birlikte taşınacak. İşlem?",
+    "secenekler": [
+      "Gruplama",
+      "Dışa taşıma",
+      "Görünüm kapatma",
+      "Metin yazma"
+    ],
+    "dogru": 0,
+    "aciklama": "Grup tek nesne gibi taşınır."
+  },
+  {
+    "soru": "El taslağında ana ölçü yoksa ilk risk?",
+    "secenekler": [
+      "Ekranın kapanması",
+      "Rengin kaybolması",
+      "Dosyanın şifrelenmesi",
+      "Modelin hedefe uymaması"
+    ],
+    "dogru": 3,
+    "aciklama": "Ölçü gereksinimi belirsiz kalır."
+  },
+  {
+    "soru": "Rafın gerçek boyu 1,2 m; A4 kâğıtta çizim en fazla 25 cm olacak. En büyük uygun yaygın ölçek?",
+    "secenekler": [
+      "1:2",
+      "1:4",
+      "1:1",
+      "1:5"
+    ],
+    "dogru": 3,
+    "aciklama": "120/5=24 cm sığar; 1:4 30 cm olur."
+  },
+  {
+    "soru": "Kutu dışı 100 mm; kapağın içine her yanda 0,5 mm boşluk bırakılacak iç parça 90 mm yuvaya. Parça genişliği?",
+    "secenekler": [
+      "89,5 mm",
+      "89 mm",
+      "90,5 mm",
+      "91 mm"
+    ],
+    "dogru": 1,
+    "aciklama": "90 − 0,5 − 0,5 = 89 mm olur."
+  },
+  {
+    "soru": "İki parça ekranda temas ediyor ama farklı derinlikte. Nasıl fark edilir?",
+    "secenekler": [
+      "Ön görünüşü büyüterek",
+      "Rengi eşitleyerek",
+      "Üst ya da yan görünüşe geçerek",
+      "Dosya adını bakarak"
+    ],
+    "dogru": 2,
+    "aciklama": "Derinlik ön görünüşte gizlenebilir."
+  },
+  {
+    "soru": "3B kalemlik ince duvarlı; baskıda kırılıyor. İlk model değişikliği?",
+    "secenekler": [
+      "Ekran ışığını artırmak",
+      "Dosyayı yeniden adlandırmak",
+      "Görünüş sayısını azaltmak",
+      "Duvar kalınlığını kontrollü artırmak"
+    ],
+    "dogru": 3,
+    "aciklama": "İnce kesit dayanımı sınırlar."
+  },
+  {
+    "soru": "Kartondan yapılacak şablonda katlama paylarını unutursan?",
+    "secenekler": [
+      "Yüzler kapanırken ölçü uyuşmayabilir.",
+      "Alan otomatik düzelir.",
+      "Dijital model kendiliğinden sertleşir ve ekranda artık düzenlenemez hale gelir",
+      "Ölçek 1:1 olur."
+    ],
+    "dogru": 0,
+    "aciklama": "Kalınlık ve katlama pay ister."
+  },
+  {
+    "soru": "80×80 mm kare tabanlı kutunun 100 mm yükseklikte 5 mm taban ve duvarı var. İç yükseklik?",
+    "secenekler": [
+      "90 mm",
+      "95 mm",
+      "100 mm",
+      "70 mm"
+    ],
+    "dogru": 1,
+    "aciklama": "Üst açık; yalnız taban düşülür."
+  },
+  {
+    "soru": "Bir model v3'te devriliyor, v2 dengeliydi. Neden sürümler yararlı?",
+    "secenekler": [
+      "v3'ü otomatik onarmaya",
+      "Testi kaldırmaya",
+      "Sürümler, devrilmeye yol açan kullanıcıyı bulup değiştirmeye yarar",
+      "Değişen ölçüyü karşılaştırıp nedeni aramaya"
+    ],
+    "dogru": 3,
+    "aciklama": "Sürüm farkı karar kaynağını gösterir."
+  },
+  {
+    "soru": "Aynı şablonda yalnız genişlik sürekli değişecek. İyi yaklaşım?",
+    "secenekler": [
+      "Ölçüyü parametre ya da net ayrı değer olarak yönetmek",
+      "Her değişiklikte bütün parçaları fareyle sürükleyip genişliği göz kararıyla yeniden ayarlamak",
+      "Resmi kopyalayıp germek",
+      "Ölçüsüz biçim çizmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Kontrollü ölçü tutarlı değişim sağlar."
+  },
+  {
+    "soru": "Ekran çıktısında “sayfaya sığdır” açıkken 10 cm çizgi 9 cm basıldı. Düzeltme?",
+    "secenekler": [
+      "Eksik kalan bir santimetreyi basılı kâğıtta kalemle göz kararı uzatıp şablonu kullanmak",
+      "9'u 10 diye yazmak",
+      "%100 gerçek boyutta yazdırıp kontrol çizgisiyle ölçmek",
+      "Ölçüyü silmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Baskı ölçeklemesi gerçek boyutu bozar."
+  },
+  {
+    "soru": "İki grup aynı kutuyu modelledi; biri iç, biri dış ölçü yazdı. Birleştirme sorunu?",
+    "secenekler": [
+      "Gruplar farklı renk seçtiği için parçaların ekranda ayrı ayrı görünmesi",
+      "Sürüm adı kısalır.",
+      "Hacim hesaplanamaz.",
+      "Ölçü referansı açık olmayınca parçalar uyuşmayabilir."
+    ],
+    "dogru": 3,
+    "aciklama": "İç-dış ölçü farkı kalınlık kadardır."
+  },
+  {
+    "soru": "Modelde keskin köşe ekranda küçük görünüyor. Güvenlik için?",
+    "secenekler": [
+      "Gerçek ölçüde numune ya da yarıçap değeriyle köşeyi yumuşatmak",
+      "Keskinlik görünmesin diye ekrandaki yakınlaştırmayı azaltıp modeli olduğu gibi onaylamak",
+      "Köşeyi aynı renk yapmak",
+      "Parçayı gizlemek"
+    ],
+    "dogru": 0,
+    "aciklama": "Görünüm yakınlığı gerçek riski değiştirmez."
+  },
+  {
+    "soru": "Bir tasarımın hazır model sitesinden indirildiği söylenmiyor. Doğru adım?",
+    "secenekler": [
+      "Dosyanın adını ve rengini değiştirip modeli baştan kendisi çizmiş gibi teslim etmek",
+      "Lisans ve kaynak koşulunu doğrulayıp kendi katkını belirtmek",
+      "Kaynağı silmek",
+      "Sadece rengini değiştirmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Dijital içerik de hak ve kaynak gerektirir."
+  },
+  {
+    "soru": "Güçlü bir CAD modeli için hangi sıra?",
+    "secenekler": [
+      "Model, satış duyurusu, problem arama, numune, eskiz, ölçü",
+      "Renk, baskı, ölçü",
+      "Sunum, kopya, taslak",
+      "Problem, eskiz, ölçülü model, kontrol, numune, revizyon"
+    ],
+    "dogru": 3,
+    "aciklama": "Dijital model süreç içinde sınanır."
+  },
+  {
+    "soru": "Bir kalem tutacağının üç görünüşünde delik konumu uyuşmuyor. İlk iş?",
+    "secenekler": [
+      "Uyuşmazlığı gidermek için görünüşlerden birini silip kalan ikisini doğru saymak",
+      "Delikleri saklamak",
+      "Renk ayarı yapmak",
+      "Aynı referans noktasından ölçüleri kontrol etmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Görünüşler aynı nesnenin tutarlı ölçülerini vermelidir."
+  },
+  {
+    "soru": "Bilgisayar bozulursa proje kaybını azaltmak için okul içinde uygun yöntem?",
+    "secenekler": [
+      "Kişisel parolayı panoya yazmak",
+      "İzinli ortak klasöre sürümlü yedek",
+      "Dosyayı hiç kaydetmemek",
+      "Bilinmeyen siteye yüklemek"
+    ],
+    "dogru": 1,
+    "aciklama": "Güvenli yedek veri kaybını azaltır."
+  },
+  {
+    "soru": "Elif'in 3B telefon standı programda dik, karton makette öne kayıyor. En iyi iterasyon?",
+    "secenekler": [
+      "Yalnız ekrandaki bakış açısını değiştirip makette görülen kaymayı ve yapılan testi hiç yazmamak",
+      "Taban ağzını ve desteği ayrı değiştirip aynı telefon ağırlığı yerine güvenli maket yükle denemek",
+      "Telefonu pahalı modelle ağır yüke koymak",
+      "Standı daha parlak renge boyamak"
+    ],
+    "dogru": 1,
+    "aciklama": "Denge güvenli yük ve tek değişkenle sınanır."
+  },
+  {
+    "soru": "Kablo toplayıcıda kablo çapı 4 mm, kanal 3,8 mm. Kablo ezilmemeli. Karar?",
+    "secenekler": [
+      "Kanalı 3,8 mm bırakıp kabloyu parmakla bastırarak her seferinde zorla içine yerleştirmek",
+      "Kanalı 3 mm yapmak",
+      "Kanalı ölçü toleransıyla 4 mm'den biraz geniş denemek",
+      "Elektrik fişini sökmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Boyut uyumu gerekir; elektrik işlemi yapılmaz."
+  },
+  {
+    "soru": "Okul haritası 2B hazır, giriş basamakları ekranda belli değil. 3B ihtiyacı?",
+    "secenekler": [
+      "Daha küçük yazı",
+      "Basamakları da öteki yollarla aynı düz çizgiyle gösterip yükseklik bilgisini haritadan çıkarmak",
+      "Yükseklik farkını ve erişim yolunu görünür kılacak model",
+      "Haritadan yön kaldırmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Derinlik/yükseklik bilgisi engeli gösterebilir."
+  },
+  {
+    "soru": "Grup 3B model sunumunda yalnız dönen güzel nesne gösteriyor. Üretim için eksik?",
+    "secenekler": [
+      "Nesnenin ekranda daha hızlı ve farklı açılardan döndüğünü gösteren ek bir animasyon",
+      "Kişisel fotoğraf",
+      "Satış sözü",
+      "Ana ölçüler, görünüşler, malzeme ve birleşim notları"
+    ],
+    "dogru": 3,
+    "aciklama": "Üretecek kişi ölçüyü, malzemeyi ve parçaların nasıl birleşeceğini bilmelidir."
+  },
+  {
+    "soru": "Dijital model 120 mm, karton parça 121 mm; iki parça geçmiyor. Bulgu?",
+    "secenekler": [
+      "Bilgisayar ölçüsü kesin olduğundan bir milimetrelik farkı yok sayıp karton parçayı yuvaya zorla sokmak",
+      "Ölçümü sil",
+      "Parçayı ıslatmak",
+      "Kesim ve ölçü toleransını kontrol edip numune düzeltmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir milimetrelik pay kesimden doğabilir; numune düzeltilip yeniden denenir."
+  },
+  {
+    "soru": "Bir öğrenci hazır hesapla model yüklemek istiyor; adres alanı gönüllü ve gereksiz. Ne yapmalı?",
+    "secenekler": [
+      "Boş bırakıp öğretmen yönergesine uymak",
+      "Hesap eksik görünmesin diye gönüllü alana ev adresini ve kapı numarasını tam yazmak",
+      "Arkadaş adresi yazmak",
+      "Adresi herkese açmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Gereksiz kişisel veri paylaşılmaz."
+  },
+  {
+    "soru": "Rafta üç kitaplık derinlik gerekli. Kitap en fazla 19 cm; sınır 25 cm. En mantıklı model?",
+    "secenekler": [
+      "15 cm",
+      "30 cm",
+      "Raf sınırı aşılmasın diye derinliği tam 19 cm yapıp kitapları araya zorla sıkıştırmak",
+      "21–23 cm denemeli, güvenli sabitleme uzman işi"
+    ],
+    "dogru": 3,
+    "aciklama": "İhtiyaç ve alan arasında paylı ölçü."
+  },
+  {
+    "soru": "İki model: A az malzeme ama baskıda destek atığı çok; B biraz kalın, destek yok. Karar verisi?",
+    "secenekler": [
+      "Yalnız ekrandaki parçanın hacmine bakıp destek atığını ve dayanımı hiç hesaba katmamak",
+      "Renk",
+      "Dosya adı",
+      "Toplam malzeme, atık, süre ve dayanım numunesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Üretim süreci toplam etkisi gerekir."
+  },
+  {
+    "soru": "Etiket afişi yazdırılınca renk ekrandan farklı. En iyi plan?",
+    "secenekler": [
+      "Ekrandaki renk doğru göründüğü için deneme yapmadan bütün afişleri tek seferde bastırmak",
+      "Yazıyı küçült",
+      "Küçük deneme baskısında okunurluk ve renk karşıtlığını kontrol",
+      "Baskı almadan teslim"
+    ],
+    "dogru": 2,
+    "aciklama": "Baskı cihazı ve kâğıt görünümü değiştirir."
+  },
+  {
+    "soru": "Bir 3B maket gerçek merdivene uygulanacak sanılıyor. Doğru sınır?",
+    "secenekler": [
+      "Üç boyutlu model ekranda sorunsuz dönüyorsa gerçek merdivene uygulanması da güvenlidir",
+      "Öğrenci tornavidayla kurar.",
+      "Maket yalnız öneridir; yapı değişikliği yetkili uzman ve onay ister.",
+      "Renk doğruysa yeterlidir."
+    ],
+    "dogru": 2,
+    "aciklama": "Dijital model yapısal güvenlik onayı değildir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Telif Hakkı – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Telif hakkı, özgün bir eseri üreten kişinin eseri üzerindeki haklarını korur.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/6-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">‹ 6. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🛡️</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="6. Sınıf Bilişim Teknolojileri ve Yazılım">Telif Hakkı</h1></div>
+      <p>Telif hakkı, özgün bir eseri üreten kişinin eseri üzerindeki haklarını korur.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Telif hakkı, özgün bir eseri üreten kişinin eseri üzerindeki haklarını korur. İnternette bulunması bir görselin, müziğin veya metnin serbestçe kullanılabileceği anlamına gelmez. Bir çalışmayı kullanmadan önce sahibini, lisansını ve izin koşulunu kontrol ederiz; atıf yapmak iyi bir uygulamadır ama her durumda tek başına izin yerine geçmez. Kamu malı ve bazı açık lisanslı eserler belirli şartlarla kullanılabilir. Lisans şartları kaynakta okunmalıdır. Öğrenci çalışmasında kendi üretimini kullanabilir veya öğretmenle uygun lisansı bulabilir.</p><p>Günlük yaşam: Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir. Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Telif Hakkı. Amaç: Telif hakkı · Bilgi/araç: Eser sahibi · Uygulama: Lisans · Kontrol: Atıf"><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Telif Hakkı</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Amaç</text><text x="29" y="83" fill="#193649" font-size="13">Telif hakkı</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Bilgi/araç</text><text x="29" y="171" fill="#193649" font-size="13">Eser sahibi</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Uygulama</text><text x="29" y="259" fill="#193649" font-size="13">Lisans</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Kontrol</text><text x="29" y="347" fill="#193649" font-size="13">Atıf</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Telif Hakkı. Amaç: Telif hakkı · Bilgi/araç: Eser sahibi · Uygulama: Lisans · Kontrol: Atıf</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Telif hakkı</th><td>Özgün eseri üreten kişinin eser üzerindeki haklarını korur.</td></tr><tr><th scope='row'>Eser sahibi</th><td>İçeriği üreten kişidir.</td></tr><tr><th scope='row'>Lisans</th><td>Eserin nasıl kullanılabileceğini açıklayan koşullardır.</td></tr><tr><th scope='row'>Atıf</th><td>Üretici ve kaynağı uygun biçimde belirtmektir.</td></tr><tr><th scope='row'>Kamu malı</th><td>Telif koruması sona ermiş veya uygulanmayan eser durumudur.</td></tr><tr><th scope='row'>Creative Commons</th><td>Eser paylaşımına belirli koşullar getiren lisans ailesidir.</td></tr><tr><th scope='row'>İzin</th><td>Hak sahibinin belirli kullanıma onay vermesidir.</td></tr><tr><th scope='row'>Değiştirme koşulu</th><td>Eseri uyarlama veya değiştirmeye ilişkin lisans kuralıdır.</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Örnek 1</h3><p>Eser sahibini ve resmî kaynak sayfasını bul.</p><p>Bu adımın gerekçesi: Özgün eseri üreten kişinin eser üzerindeki haklarını korur.</p><h3>Örnek 2</h3><p>Lisans veya kullanım iznini oku.</p><p>Bu adımın gerekçesi: İçeriği üreten kişidir.</p><h3>Örnek 3</h3><p>Atıf, değiştirme ve paylaşım şartlarını not et.</p><p>Bu adımın gerekçesi: Eserin nasıl kullanılabileceğini açıklayan koşullardır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<p>Bir sunum için görsel seç.</p><details><summary>Örnek çözüm ve kontrol</summary><p>Sayfada üretici, lisans ve izin koşulu bulunmadan dosyayı kullanma.</p><p>Atıf bilgilerini not et; izin yoksa kendi çizimini hazırla.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>İnternette görülen eser neden otomatik olarak serbest kullanım sayılmaz?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Eser sahibini ve resmî kaynak sayfasını bul. Örneğin Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir. Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Atıf ile kullanım izni arasındaki farkı örnekle anlat.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Eser sahibi kavramı burada önemlidir; İçeriği üreten kişidir.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Lisans şartı belirsiz bir içeriğe nasıl güvenli yaklaşırız?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Önce eser sahibini ve resmî kaynak sayfasını bul. Ardından atıf, değiştirme ve paylaşım şartlarını not et. Bu sıra amaca uygun sonucu kontrol etmeyi sağlar.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li>İnternette görülen her eseri serbest kullanıma açık sanmak.</li><li>Atfın her durumda izin yerine geçtiğini düşünmek.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/bilisim-etigi-ve-guvenlik-onlemleri/">Bilişim Etiği ve Güvenlik Önlemleri</a></li><li aria-current="page">Telif Hakkı</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/guvenli-siber-ortam/">Güvenli Siber Ortam</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/lisans-turleri/">Lisans Türleri</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/bilisim-etigi-ve-siber-guvenlik-degerlendirmesi/">Tema değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/685">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 93–99</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Telif hakkı, özgün bir eseri üreten kişinin eseri üzerindeki haklarını korur.</li>
+            <li>Uygulama sırası: Eser sahibini ve resmî kaynak sayfasını bul. Lisans veya kullanım iznini oku.</li>
+            <li>Sık yapılan hata: İnternette görülen her eseri serbest kullanıma açık sanmak.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "“Özgün eseri üreten kişinin eser üzerindeki haklarını korur.” tanımı hangi kavramı anlatır?",
+    "secenekler": [
+      "Lisans",
+      "Atıf",
+      "Telif hakkı",
+      "Kamu malı"
+    ],
+    "dogru": 2,
+    "aciklama": "Telif hakkı, özgün eseri üreten kişinin eser üzerindeki haklarını korur."
+  },
+  {
+    "soru": "Bir kavram kartında şu açıklama yazıyor: İçeriği üreten kişidir. Kartın başlığı hangisi olmalıdır?",
+    "secenekler": [
+      "Eser sahibi",
+      "Creative Commons",
+      "Kamu malı",
+      "Atıf"
+    ],
+    "dogru": 0,
+    "aciklama": "Eser sahibi, i̇çeriği üreten kişidir."
+  },
+  {
+    "soru": "Ders notundaki “Eserin nasıl kullanılabileceğini açıklayan koşullardır.” cümlesi hangi terimle tamamlanır?",
+    "secenekler": [
+      "Lisans",
+      "Creative Commons",
+      "Kamu malı",
+      "İzin"
+    ],
+    "dogru": 0,
+    "aciklama": "Lisans, eserin nasıl kullanılabileceğini açıklayan koşullardır."
+  },
+  {
+    "soru": "Telif Hakkı konusunda şu özelliğe sahip kavram hangisidir: Üretici ve kaynağı uygun biçimde belirtmektir.",
+    "secenekler": [
+      "İzin",
+      "Değiştirme koşulu",
+      "Atıf",
+      "Creative Commons"
+    ],
+    "dogru": 2,
+    "aciklama": "Atıf, üretici ve kaynağı uygun biçimde belirtmektir."
+  },
+  {
+    "soru": "Aşağıdaki seçeneklerden hangisi şu açıklamaya karşılık gelir: Telif koruması sona ermiş veya uygulanmayan eser durumudur.",
+    "secenekler": [
+      "Değiştirme koşulu",
+      "İzin",
+      "Kamu malı",
+      "Telif hakkı"
+    ],
+    "dogru": 2,
+    "aciklama": "Kamu malı, telif koruması sona ermiş veya uygulanmayan eser durumudur."
+  },
+  {
+    "soru": "Bir öğrenci kavramı “Eser paylaşımına belirli koşullar getiren lisans ailesidir.” diye tanımlıyor. Hangi terimi anlatıyor?",
+    "secenekler": [
+      "Değiştirme koşulu",
+      "Creative Commons",
+      "Telif hakkı",
+      "Eser sahibi"
+    ],
+    "dogru": 1,
+    "aciklama": "Creative Commons, eser paylaşımına belirli koşullar getiren lisans ailesidir."
+  },
+  {
+    "soru": "Sözlükte “Hak sahibinin belirli kullanıma onay vermesidir.” yazıyor. Bu tanımın karşılığı nedir?",
+    "secenekler": [
+      "İzin",
+      "Eser sahibi",
+      "Telif hakkı",
+      "Lisans"
+    ],
+    "dogru": 0,
+    "aciklama": "İzin, hak sahibinin belirli kullanıma onay vermesidir."
+  },
+  {
+    "soru": "Telif Hakkı çalışma kartında Eseri uyarlama veya değiştirmeye ilişkin lisans kuralıdır. bilgisi hangi başlığın altına yazılır?",
+    "secenekler": [
+      "Lisans",
+      "Değiştirme koşulu",
+      "Atıf",
+      "Eser sahibi"
+    ],
+    "dogru": 1,
+    "aciklama": "Değiştirme koşulu, eseri uyarlama veya değiştirmeye ilişkin lisans kuralıdır."
+  },
+  {
+    "soru": "Öğretmen Özgün eseri üreten kişinin eser üzerindeki haklarını korur. ifadesini tahtaya yazdı. Hangi kavramı açıklıyor?",
+    "secenekler": [
+      "Telif hakkı",
+      "Kamu malı",
+      "Atıf",
+      "Lisans"
+    ],
+    "dogru": 0,
+    "aciklama": "Telif hakkı, özgün eseri üreten kişinin eser üzerindeki haklarını korur."
+  },
+  {
+    "soru": "Tanım-eşleştirme etkinliğinde “İçeriği üreten kişidir.” hangi seçenekle eşleşir?",
+    "secenekler": [
+      "Atıf",
+      "Eser sahibi",
+      "Kamu malı",
+      "Creative Commons"
+    ],
+    "dogru": 1,
+    "aciklama": "Eser sahibi, i̇çeriği üreten kişidir."
+  },
+  {
+    "soru": "Eserin nasıl kullanılabileceğini açıklayan koşullardır. özelliğini taşıyan araç veya durum hangi kavramla adlandırılır?",
+    "secenekler": [
+      "İzin",
+      "Lisans",
+      "Creative Commons",
+      "Kamu malı"
+    ],
+    "dogru": 1,
+    "aciklama": "Lisans, eserin nasıl kullanılabileceğini açıklayan koşullardır."
+  },
+  {
+    "soru": "Kavram haritasında Üretici ve kaynağı uygun biçimde belirtmektir. açıklaması hangi düğüme bağlanır?",
+    "secenekler": [
+      "Creative Commons",
+      "Değiştirme koşulu",
+      "Atıf",
+      "İzin"
+    ],
+    "dogru": 2,
+    "aciklama": "Atıf, üretici ve kaynağı uygun biçimde belirtmektir."
+  },
+  {
+    "soru": "Bir bilgi kartı doğru biçimde Telif koruması sona ermiş veya uygulanmayan eser durumudur. diyorsa başlıkta ne yazmalıdır?",
+    "secenekler": [
+      "Değiştirme koşulu",
+      "Telif hakkı",
+      "Kamu malı",
+      "İzin"
+    ],
+    "dogru": 2,
+    "aciklama": "Kamu malı, telif koruması sona ermiş veya uygulanmayan eser durumudur."
+  },
+  {
+    "soru": "Telif Hakkı ünitesinde Eser paylaşımına belirli koşullar getiren lisans ailesidir. tanımı hangi terime aittir?",
+    "secenekler": [
+      "Eser sahibi",
+      "Telif hakkı",
+      "Değiştirme koşulu",
+      "Creative Commons"
+    ],
+    "dogru": 3,
+    "aciklama": "Creative Commons, eser paylaşımına belirli koşullar getiren lisans ailesidir."
+  },
+  {
+    "soru": "Hangi seçenek Hak sahibinin belirli kullanıma onay vermesidir. açıklamasını en doğru biçimde adlandırır?",
+    "secenekler": [
+      "Eser sahibi",
+      "Lisans",
+      "İzin",
+      "Telif hakkı"
+    ],
+    "dogru": 2,
+    "aciklama": "İzin, hak sahibinin belirli kullanıma onay vermesidir."
+  },
+  {
+    "soru": "Telif Hakkı: Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Bu durumda hangi kavram olayın temel özelliğini açıklar?",
+    "secenekler": [
+      "Telif hakkı",
+      "Lisans",
+      "Kamu malı",
+      "Atıf"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez durumu vardır. Telif hakkı, çünkü özgün eseri üreten kişinin eser üzerindeki haklarını korur."
+  },
+  {
+    "soru": "Telif Hakkı: Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez İhtiyaca uygun kararda önce hangi özellik dikkate alınmalıdır?",
+    "secenekler": [
+      "Eser sahibi",
+      "Creative Commons",
+      "Kamu malı",
+      "Atıf"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez durumu vardır. Eser sahibi, çünkü i̇çeriği üreten kişidir."
+  },
+  {
+    "soru": "Telif Hakkı: Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Bu işi doğru tanımlayan kavram hangisidir?",
+    "secenekler": [
+      "Kamu malı",
+      "İzin",
+      "Creative Commons",
+      "Lisans"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez durumu vardır. Lisans, çünkü eserin nasıl kullanılabileceğini açıklayan koşullardır."
+  },
+  {
+    "soru": "Telif Hakkı: Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Öğrenci hangi ölçüte göre seçim yapmalıdır?",
+    "secenekler": [
+      "Değiştirme koşulu",
+      "Creative Commons",
+      "İzin",
+      "Atıf"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez durumu vardır. Atıf, çünkü üretici ve kaynağı uygun biçimde belirtmektir."
+  },
+  {
+    "soru": "Telif Hakkı: Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Hangi açıklama yapılan işlemi doğru yorumlar?",
+    "secenekler": [
+      "Telif hakkı",
+      "Kamu malı",
+      "İzin",
+      "Değiştirme koşulu"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez durumu vardır. Kamu malı, çünkü telif koruması sona ermiş veya uygulanmayan eser durumudur."
+  },
+  {
+    "soru": "Telif Hakkı: Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Bu örnekte kullanılacak aracın hangi niteliği önemlidir?",
+    "secenekler": [
+      "Telif hakkı",
+      "Eser sahibi",
+      "Creative Commons",
+      "Değiştirme koşulu"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez durumu vardır. Creative Commons, çünkü eser paylaşımına belirli koşullar getiren lisans ailesidir."
+  },
+  {
+    "soru": "Telif Hakkı: Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Karar vermeden önce hangi bilgiyi karşılaştırmak gerekir?",
+    "secenekler": [
+      "Lisans",
+      "Telif hakkı",
+      "Eser sahibi",
+      "İzin"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez durumu vardır. İzin, çünkü hak sahibinin belirli kullanıma onay vermesidir."
+  },
+  {
+    "soru": "Telif Hakkı: Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Öğrenci hangi uygulamayla amaca daha güvenli ulaşır?",
+    "secenekler": [
+      "Atıf",
+      "Eser sahibi",
+      "Değiştirme koşulu",
+      "Lisans"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez durumu vardır. Değiştirme koşulu, çünkü eseri uyarlama veya değiştirmeye ilişkin lisans kuralıdır."
+  },
+  {
+    "soru": "Telif Hakkı: Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Kayıttaki hangi özellik doğru sınıflandırmayı sağlar?",
+    "secenekler": [
+      "Atıf",
+      "Telif hakkı",
+      "Kamu malı",
+      "Lisans"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez durumu vardır. Telif hakkı, çünkü özgün eseri üreten kişinin eser üzerindeki haklarını korur."
+  },
+  {
+    "soru": "Telif Hakkı: Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Bu seçimi hangi tanımla gerekçelendirebiliriz?",
+    "secenekler": [
+      "Kamu malı",
+      "Creative Commons",
+      "Eser sahibi",
+      "Atıf"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez durumu vardır. Eser sahibi, çünkü i̇çeriği üreten kişidir."
+  },
+  {
+    "soru": "Telif Hakkı: Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez İlk olarak hangi kavramı belirlemek gerekir?",
+    "secenekler": [
+      "İzin",
+      "Creative Commons",
+      "Lisans",
+      "Kamu malı"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez durumu vardır. Lisans, çünkü eserin nasıl kullanılabileceğini açıklayan koşullardır."
+  },
+  {
+    "soru": "Telif Hakkı: Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Sonucu doğru yorumlamak için hangi ölçüt kullanılır?",
+    "secenekler": [
+      "Değiştirme koşulu",
+      "Creative Commons",
+      "İzin",
+      "Atıf"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez durumu vardır. Atıf, çünkü üretici ve kaynağı uygun biçimde belirtmektir."
+  },
+  {
+    "soru": "Telif Hakkı: Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Hangi adım amaca uygunluğu artırır?",
+    "secenekler": [
+      "İzin",
+      "Değiştirme koşulu",
+      "Kamu malı",
+      "Telif hakkı"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez durumu vardır. Kamu malı, çünkü telif koruması sona ermiş veya uygulanmayan eser durumudur."
+  },
+  {
+    "soru": "Telif Hakkı: Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Bu durumda hangi bilgi gereksizdir ve dışarıda bırakılmalıdır?",
+    "secenekler": [
+      "Eser sahibi",
+      "Telif hakkı",
+      "Creative Commons",
+      "Değiştirme koşulu"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez durumu vardır. Creative Commons, çünkü eser paylaşımına belirli koşullar getiren lisans ailesidir."
+  },
+  {
+    "soru": "Telif Hakkı: Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Hangi özellik seçimin doğru olduğunu gösterir?",
+    "secenekler": [
+      "İzin",
+      "Lisans",
+      "Telif hakkı",
+      "Eser sahibi"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez durumu vardır. İzin, çünkü hak sahibinin belirli kullanıma onay vermesidir."
+  },
+  {
+    "soru": "Telif Hakkı: Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir Bir öğrenci “Lisans ve Telif hakkı aynı anlama gelir” diyor. Hangi değerlendirme doğrudur?",
+    "secenekler": [
+      "Telif hakkı",
+      "Atıf",
+      "Kamu malı",
+      "Lisans"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Telif hakkı özgün eseri üreten kişinin eser üzerindeki haklarını korur."
+  },
+  {
+    "soru": "Telif Hakkı: Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir Amaç korunurken belirtilen sınırlamayı da gözeten seçim hangisidir?",
+    "secenekler": [
+      "Kamu malı",
+      "Atıf",
+      "Eser sahibi",
+      "Creative Commons"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Eser sahibi i̇çeriği üreten kişidir."
+  },
+  {
+    "soru": "Telif Hakkı: Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir Bir iddianın doğru olup olmadığını sınamak için hangi kavramı ayırt etmek gerekir?",
+    "secenekler": [
+      "Creative Commons",
+      "Lisans",
+      "İzin",
+      "Kamu malı"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Lisans eserin nasıl kullanılabileceğini açıklayan koşullardır."
+  },
+  {
+    "soru": "Telif Hakkı: Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir Hangi seçenek hem verilen amaca uyar hem de yanlış genellemeyi önler?",
+    "secenekler": [
+      "Creative Commons",
+      "İzin",
+      "Atıf",
+      "Değiştirme koşulu"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Atıf üretici ve kaynağı uygun biçimde belirtmektir."
+  },
+  {
+    "soru": "Telif Hakkı: Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir Öğrencinin kararını gerekçelendirmesi için hangi bilgi belirleyicidir?",
+    "secenekler": [
+      "Kamu malı",
+      "İzin",
+      "Değiştirme koşulu",
+      "Telif hakkı"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Kamu malı telif koruması sona ermiş veya uygulanmayan eser durumudur."
+  },
+  {
+    "soru": "Telif Hakkı: Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir İki seçenekten hangisi tanıma uyar; diğerinin eksik yanı nedir?",
+    "secenekler": [
+      "Telif hakkı",
+      "Eser sahibi",
+      "Creative Commons",
+      "Değiştirme koşulu"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Creative Commons eser paylaşımına belirli koşullar getiren lisans ailesidir."
+  },
+  {
+    "soru": "Telif Hakkı: Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir Yanlış sonuca yol açabilecek varsayım hangisidir?",
+    "secenekler": [
+      "Lisans",
+      "İzin",
+      "Telif hakkı",
+      "Eser sahibi"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: İzin hak sahibinin belirli kullanıma onay vermesidir."
+  },
+  {
+    "soru": "Telif Hakkı: Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir Kanıt ile tahmini birbirinden ayıran yorum hangisidir?",
+    "secenekler": [
+      "Lisans",
+      "Eser sahibi",
+      "Atıf",
+      "Değiştirme koşulu"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Değiştirme koşulu eseri uyarlama veya değiştirmeye ilişkin lisans kuralıdır."
+  },
+  {
+    "soru": "Telif Hakkı: Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir Hangi bilgi olmadan güvenilir karar verilemez?",
+    "secenekler": [
+      "Atıf",
+      "Kamu malı",
+      "Lisans",
+      "Telif hakkı"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Telif hakkı özgün eseri üreten kişinin eser üzerindeki haklarını korur."
+  },
+  {
+    "soru": "Telif Hakkı: Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir Bir sınıf arkadaşı farklı bir seçim öneriyor. Hangi ölçütle karşılaştırma yapmalısın?",
+    "secenekler": [
+      "Atıf",
+      "Eser sahibi",
+      "Kamu malı",
+      "Creative Commons"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Eser sahibi i̇çeriği üreten kişidir."
+  },
+  {
+    "soru": "Telif Hakkı: Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir Kullanıcı güvenliğini koruyan çıkarım hangisidir?",
+    "secenekler": [
+      "İzin",
+      "Kamu malı",
+      "Creative Commons",
+      "Lisans"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Lisans eserin nasıl kullanılabileceğini açıklayan koşullardır."
+  },
+  {
+    "soru": "Telif Hakkı: Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir Hangi seçenek hem veriye hem kullanım amacına dayanır?",
+    "secenekler": [
+      "Creative Commons",
+      "Değiştirme koşulu",
+      "Atıf",
+      "İzin"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Atıf üretici ve kaynağı uygun biçimde belirtmektir."
+  },
+  {
+    "soru": "Telif Hakkı: Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir Bir özelliği genellemeden önce hangi karşı örneği düşünmek gerekir?",
+    "secenekler": [
+      "Değiştirme koşulu",
+      "İzin",
+      "Telif hakkı",
+      "Kamu malı"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Kamu malı telif koruması sona ermiş veya uygulanmayan eser durumudur."
+  },
+  {
+    "soru": "Telif Hakkı: Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir Kararın sınırını doğru belirten değerlendirme hangisidir?",
+    "secenekler": [
+      "Eser sahibi",
+      "Creative Commons",
+      "Değiştirme koşulu",
+      "Telif hakkı"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Creative Commons eser paylaşımına belirli koşullar getiren lisans ailesidir."
+  },
+  {
+    "soru": "Telif Hakkı: Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir Hangi gerekçe, benzer görünen iki kavramı ayırır?",
+    "secenekler": [
+      "Telif hakkı",
+      "Eser sahibi",
+      "İzin",
+      "Lisans"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: İzin hak sahibinin belirli kullanıma onay vermesidir."
+  },
+  {
+    "soru": "Vaka (Telif Hakkı): Bir sunum için görsel seç. Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Telif hakkı ile ilgili hangi karar amaç ve sınırlılığı birlikte karşılar?",
+    "secenekler": [
+      "Lisans",
+      "Atıf",
+      "Kamu malı",
+      "Telif hakkı"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Telif hakkı uygundur; özgün eseri üreten kişinin eser üzerindeki haklarını korur."
+  },
+  {
+    "soru": "Bir ekip (Telif Hakkı) kapsamında şu işi planlıyor: Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Atıf bilgilerini not et; izin yoksa kendi çizimini hazırla. Ekip kararını hangi kavramla gerekçelendirmelidir?",
+    "secenekler": [
+      "Eser sahibi",
+      "Creative Commons",
+      "Atıf",
+      "Kamu malı"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Eser sahibi uygundur; i̇çeriği üreten kişidir."
+  },
+  {
+    "soru": "Telif Hakkı vaka çözümü: Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Ekip hem ihtiyacı hem güvenli kullanım koşulunu gözetiyor. Hangi kavram seçimi açıklar?",
+    "secenekler": [
+      "Creative Commons",
+      "İzin",
+      "Lisans",
+      "Kamu malı"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Lisans uygundur; eserin nasıl kullanılabileceğini açıklayan koşullardır."
+  },
+  {
+    "soru": "İki bilgi birlikte değerlendiriliyor: Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Ayrıca Hak sahibinin belirli kullanıma onay vermesidir. Bu durumda hangi kavram sorunun çözümüne en doğrudan katkı verir?",
+    "secenekler": [
+      "İzin",
+      "Değiştirme koşulu",
+      "Atıf",
+      "Creative Commons"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Atıf uygundur; üretici ve kaynağı uygun biçimde belirtmektir."
+  },
+  {
+    "soru": "Senaryo (Telif Hakkı): Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir. Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez. Ekip hangi ölçütü kullanırsa sonucu amaca uygun ve güvenli değerlendirebilir?",
+    "secenekler": [
+      "Kamu malı",
+      "Değiştirme koşulu",
+      "İzin",
+      "Telif hakkı"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Kamu malı uygundur; telif koruması sona ermiş veya uygulanmayan eser durumudur."
+  },
+  {
+    "soru": "Bir grup Telif Hakkı projesinde Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez gözlemliyor. Başarı ölçütü ve sınırlılığı birlikte düşününce hangi kavram öne çıkar?",
+    "secenekler": [
+      "Eser sahibi",
+      "Creative Commons",
+      "Telif hakkı",
+      "Değiştirme koşulu"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Creative Commons uygundur; eser paylaşımına belirli koşullar getiren lisans ailesidir."
+  },
+  {
+    "soru": "Karar dosyası (Telif Hakkı): Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Atıf bilgilerini not et; izin yoksa kendi çizimini hazırla. Hangi açıklama kanıta dayanır?",
+    "secenekler": [
+      "İzin",
+      "Eser sahibi",
+      "Lisans",
+      "Telif hakkı"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında İzin uygundur; hak sahibinin belirli kullanıma onay vermesidir."
+  },
+  {
+    "soru": "Vaka incelemesi (Telif Hakkı): Sunum için arama motorunda bulunan fotoğrafı indirmek yerine kullanım izni açık olan görsel seçilir. Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez. Ekipten ilk önce doğru sınıflandırmayı yapması isteniyor. Hangi kavramı seçmelidir?",
+    "secenekler": [
+      "Lisans",
+      "Atıf",
+      "Değiştirme koşulu",
+      "Eser sahibi"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Değiştirme koşulu uygundur; eseri uyarlama veya değiştirmeye ilişkin lisans kuralıdır."
+  },
+  {
+    "soru": "Telif Hakkı için hazırlanan ürün Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez koşuluyla karşılaşıyor. Hangi ölçüt, işe yarar sonucu güvenli sınırda tutar?",
+    "secenekler": [
+      "Lisans",
+      "Atıf",
+      "Kamu malı",
+      "Telif hakkı"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Telif hakkı uygundur; özgün eseri üreten kişinin eser üzerindeki haklarını korur."
+  },
+  {
+    "soru": "Uygulama raporu (Telif Hakkı): Lisans atıf istiyorsa eser adı, üretici ve lisans bilgisi belirtilir; değişiklik izni yoksa görsel kırpılıp değiştirilmez Sonuç beklenenden farklıysa hangi kavram sorunun kaynağını bulmaya yardım eder?",
+    "secenekler": [
+      "Atıf",
+      "Eser sahibi",
+      "Kamu malı",
+      "Creative Commons"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Eser sahibi uygundur; i̇çeriği üreten kişidir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

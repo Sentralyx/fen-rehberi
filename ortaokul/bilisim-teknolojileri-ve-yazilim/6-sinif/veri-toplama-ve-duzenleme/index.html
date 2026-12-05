@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veri Toplama ve Düzenleme – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Tablonun güvenilir sonucu, düzenli veri toplama ile başlar.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/6-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">‹ 6. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🎨</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="6. Sınıf Bilişim Teknolojileri ve Yazılım">Veri Toplama ve Düzenleme</h1></div>
+      <p>Tablonun güvenilir sonucu, düzenli veri toplama ile başlar.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Tablonun güvenilir sonucu, düzenli veri toplama ile başlar. Önce kimden veya neyden, hangi dönemde ve hangi yöntemle veri alınacağını planlarız. Kaynağı izinli ve güvenli olmalı; ölçüm birimi ve seçenekler herkes için aynı kullanılmalıdır. Kayıtlar tabloya aktarılınca boş hücre, yazım farkı, yinelenen kayıt ve yanlış değer aranır. Örneğin “Pzt”, “Pazartesi” ve “pazartesi” aynı kategoriyse ortak yazıma dönüştürülür. Eksik değeri tahmin ederek doldurmayız; eksik olduğunu işaretler ve nedenini not ederiz.</p><p>Günlük yaşam: Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir. Bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir. Veriler aktarılınca 0 dakika ile boş bırakılmış hücrenin aynı şey olmadığını kontrol ederiz.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Veri Toplama ve Düzenleme. Amaç: Veri planı · Bilgi/araç: Tutarlı kayıt · Uygulama: Eksik değer · Kontrol: Yinelenen kayıt"><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Veri Toplama ve Düzenleme</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Amaç</text><text x="29" y="83" fill="#193649" font-size="13">Veri planı</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Bilgi/araç</text><text x="29" y="171" fill="#193649" font-size="13">Tutarlı kayıt</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Uygulama</text><text x="29" y="259" fill="#193649" font-size="13">Eksik değer</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Kontrol</text><text x="29" y="347" fill="#193649" font-size="13">Yinelenen kayıt</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Veri Toplama ve Düzenleme. Amaç: Veri planı · Bilgi/araç: Tutarlı kayıt · Uygulama: Eksik değer · Kontrol: Yinelenen kayıt</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Veri planı</th><td>Kaynak, dönem, yöntem, birim ve sütunları önceden belirler.</td></tr><tr><th scope='row'>Tutarlı kayıt</th><td>Aynı özellik tüm satırlarda aynı biçimde yazılır.</td></tr><tr><th scope='row'>Eksik değer</th><td>Bilinmeyen veya kaydedilmemiş bilgidir; sıfırla aynı değildir.</td></tr><tr><th scope='row'>Yinelenen kayıt</th><td>Aynı gözlemin yanlışlıkla birden çok yazılmasıdır.</td></tr><tr><th scope='row'>Standartlaştırma</th><td>Aynı anlamdaki farklı yazımları ortak biçime getirir.</td></tr><tr><th scope='row'>Birim</th><td>Ölçülen değerin neyi ve hangi ölçekte gösterdiğini söyler.</td></tr><tr><th scope='row'>Güvenli kaynak</th><td>Veri toplama izni ve saklama koşulu uygun kaynaktır.</td></tr><tr><th scope='row'>Değişiklik kaydı</th><td>Düzenlemede neyin, neden değiştiğini açıklar.</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Örnek 1</h3><p>Sütun adlarını, birimleri ve veri kaynağını belirle.</p><p>Bu adımın gerekçesi: Kaynak, dönem, yöntem, birim ve sütunları önceden belirler.</p><h3>Örnek 2</h3><p>Kayıt yöntemini tüm ölçümler için aynı uygula.</p><p>Bu adımın gerekçesi: Aynı özellik tüm satırlarda aynı biçimde yazılır.</p><h3>Örnek 3</h3><p>Veriyi aktar; boş, yinelenen ve biçimi farklı değerleri işaretle.</p><p>Bu adımın gerekçesi: Bilinmeyen veya kaydedilmemiş bilgidir; sıfırla aynı değildir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<p>Dört günün sınıfça okunan toplam dakikasını kaydet.</p><details><summary>Örnek çözüm ve kontrol</summary><p>Dakika birimini sabit tut; eksik gün hücresini &#x27;eksik&#x27; olarak not et.</p><p>Pazartesi/Pzt yazımlarını tek kategoriye birleştir ve yapılan değişikliği kaydet.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Bir veri toplama planında bulunması gereken beş bilgiyi açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Sütun adlarını, birimleri ve veri kaynağını belirle. Örneğin Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir. Bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir. Veriler aktarılınca 0 dakika ile boş bırakılmış hücrenin aynı şey olmadığını kontrol ederiz.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Eksik kayıt ile sıfır değer arasındaki farkı bir örnekle anlat.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Tutarlı kayıt kavramı burada önemlidir; Aynı özellik tüm satırlarda aynı biçimde yazılır.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Veriyi düzenlerken yaptığın bir değişikliği nasıl şeffaf biçimde kaydedersin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Önce sütun adlarını, birimleri ve veri kaynağını belirle. Ardından veriyi aktar; boş, yinelenen ve biçimi farklı değerleri işaretle. Bu sıra amaca uygun sonucu kontrol etmeyi sağlar.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li>Boş hücreyi sıfır değer saymak.</li><li>Farklı birimleri ve yazımları düzenlemeden birleştirmek.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/tablolama-programlarina-giris/">Tablolama Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/gercek-yasam-problemleri-ile-tablolama/">Gerçek Yaşam Problemleri ile Tablolama</a></li><li aria-current="page">Veri Toplama ve Düzenleme</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/veri-analizi-ve-gorsellestirme/">Veri Analizi ve Görselleştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-duzenleme-programlarina-giris/">Ses Düzenleme Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-dosyasi-icin-kurgu-olusturma/">Ses Dosyası İçin Kurgu Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-dosyasi-gelistirme/">Ses Dosyası Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-duzenleme-programlarina-giris/">Video Düzenleme Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-dosyasi-icin-kurgu-olusturma/">Video Dosyası İçin Kurgu Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-dosyasi-gelistirme/">Video Dosyası Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/dijital-urun-tasarimi-ve-gelistirme-degerlendirmesi/">Tema değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/683">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 72–85</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Tablonun güvenilir sonucu, düzenli veri toplama ile başlar.</li>
+            <li>Uygulama sırası: Sütun adlarını, birimleri ve veri kaynağını belirle. Kayıt yöntemini tüm ölçümler için aynı uygula.</li>
+            <li>Sık yapılan hata: Boş hücreyi sıfır değer saymak.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "“Kaynak, dönem, yöntem, birim ve sütunları önceden belirler.” tanımı hangi kavramı anlatır?",
+    "secenekler": [
+      "Veri planı",
+      "Yinelenen kayıt",
+      "Standartlaştırma",
+      "Eksik değer"
+    ],
+    "dogru": 0,
+    "aciklama": "Veri planı, kaynak, dönem, yöntem, birim ve sütunları önceden belirler."
+  },
+  {
+    "soru": "Bir kavram kartında şu açıklama yazıyor: Aynı özellik tüm satırlarda aynı biçimde yazılır. Kartın başlığı hangisi olmalıdır?",
+    "secenekler": [
+      "Tutarlı kayıt",
+      "Standartlaştırma",
+      "Yinelenen kayıt",
+      "Birim"
+    ],
+    "dogru": 0,
+    "aciklama": "Tutarlı kayıt, aynı özellik tüm satırlarda aynı biçimde yazılır."
+  },
+  {
+    "soru": "Ders notundaki “Bilinmeyen veya kaydedilmemiş bilgidir; sıfırla aynı değildir.” cümlesi hangi terimle tamamlanır?",
+    "secenekler": [
+      "Güvenli kaynak",
+      "Eksik değer",
+      "Standartlaştırma",
+      "Birim"
+    ],
+    "dogru": 1,
+    "aciklama": "Eksik değer, bilinmeyen veya kaydedilmemiş bilgidir; sıfırla aynı değildir."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme konusunda şu özelliğe sahip kavram hangisidir: Aynı gözlemin yanlışlıkla birden çok yazılmasıdır.",
+    "secenekler": [
+      "Güvenli kaynak",
+      "Birim",
+      "Değişiklik kaydı",
+      "Yinelenen kayıt"
+    ],
+    "dogru": 3,
+    "aciklama": "Yinelenen kayıt, aynı gözlemin yanlışlıkla birden çok yazılmasıdır."
+  },
+  {
+    "soru": "Aşağıdaki seçeneklerden hangisi şu açıklamaya karşılık gelir: Aynı anlamdaki farklı yazımları ortak biçime getirir.",
+    "secenekler": [
+      "Değişiklik kaydı",
+      "Güvenli kaynak",
+      "Standartlaştırma",
+      "Veri planı"
+    ],
+    "dogru": 2,
+    "aciklama": "Standartlaştırma, aynı anlamdaki farklı yazımları ortak biçime getirir."
+  },
+  {
+    "soru": "Bir öğrenci kavramı “Ölçülen değerin neyi ve hangi ölçekte gösterdiğini söyler.” diye tanımlıyor. Hangi terimi anlatıyor?",
+    "secenekler": [
+      "Değişiklik kaydı",
+      "Birim",
+      "Tutarlı kayıt",
+      "Veri planı"
+    ],
+    "dogru": 1,
+    "aciklama": "Birim, ölçülen değerin neyi ve hangi ölçekte gösterdiğini söyler."
+  },
+  {
+    "soru": "Sözlükte “Veri toplama izni ve saklama koşulu uygun kaynaktır.” yazıyor. Bu tanımın karşılığı nedir?",
+    "secenekler": [
+      "Güvenli kaynak",
+      "Tutarlı kayıt",
+      "Eksik değer",
+      "Veri planı"
+    ],
+    "dogru": 0,
+    "aciklama": "Güvenli kaynak, veri toplama izni ve saklama koşulu uygun kaynaktır."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme çalışma kartında Düzenlemede neyin, neden değiştiğini açıklar. bilgisi hangi başlığın altına yazılır?",
+    "secenekler": [
+      "Eksik değer",
+      "Değişiklik kaydı",
+      "Yinelenen kayıt",
+      "Tutarlı kayıt"
+    ],
+    "dogru": 1,
+    "aciklama": "Değişiklik kaydı, düzenlemede neyin, neden değiştiğini açıklar."
+  },
+  {
+    "soru": "Öğretmen Kaynak, dönem, yöntem, birim ve sütunları önceden belirler. ifadesini tahtaya yazdı. Hangi kavramı açıklıyor?",
+    "secenekler": [
+      "Veri planı",
+      "Yinelenen kayıt",
+      "Eksik değer",
+      "Standartlaştırma"
+    ],
+    "dogru": 0,
+    "aciklama": "Veri planı, kaynak, dönem, yöntem, birim ve sütunları önceden belirler."
+  },
+  {
+    "soru": "Tanım-eşleştirme etkinliğinde “Aynı özellik tüm satırlarda aynı biçimde yazılır.” hangi seçenekle eşleşir?",
+    "secenekler": [
+      "Birim",
+      "Standartlaştırma",
+      "Yinelenen kayıt",
+      "Tutarlı kayıt"
+    ],
+    "dogru": 3,
+    "aciklama": "Tutarlı kayıt, aynı özellik tüm satırlarda aynı biçimde yazılır."
+  },
+  {
+    "soru": "Bilinmeyen veya kaydedilmemiş bilgidir; sıfırla aynı değildir. özelliğini taşıyan araç veya durum hangi kavramla adlandırılır?",
+    "secenekler": [
+      "Standartlaştırma",
+      "Güvenli kaynak",
+      "Eksik değer",
+      "Birim"
+    ],
+    "dogru": 2,
+    "aciklama": "Eksik değer, bilinmeyen veya kaydedilmemiş bilgidir; sıfırla aynı değildir."
+  },
+  {
+    "soru": "Kavram haritasında Aynı gözlemin yanlışlıkla birden çok yazılmasıdır. açıklaması hangi düğüme bağlanır?",
+    "secenekler": [
+      "Birim",
+      "Yinelenen kayıt",
+      "Güvenli kaynak",
+      "Değişiklik kaydı"
+    ],
+    "dogru": 1,
+    "aciklama": "Yinelenen kayıt, aynı gözlemin yanlışlıkla birden çok yazılmasıdır."
+  },
+  {
+    "soru": "Bir bilgi kartı doğru biçimde Aynı anlamdaki farklı yazımları ortak biçime getirir. diyorsa başlıkta ne yazmalıdır?",
+    "secenekler": [
+      "Standartlaştırma",
+      "Değişiklik kaydı",
+      "Veri planı",
+      "Güvenli kaynak"
+    ],
+    "dogru": 0,
+    "aciklama": "Standartlaştırma, aynı anlamdaki farklı yazımları ortak biçime getirir."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme ünitesinde Ölçülen değerin neyi ve hangi ölçekte gösterdiğini söyler. tanımı hangi terime aittir?",
+    "secenekler": [
+      "Birim",
+      "Veri planı",
+      "Değişiklik kaydı",
+      "Tutarlı kayıt"
+    ],
+    "dogru": 0,
+    "aciklama": "Birim, ölçülen değerin neyi ve hangi ölçekte gösterdiğini söyler."
+  },
+  {
+    "soru": "Hangi seçenek Veri toplama izni ve saklama koşulu uygun kaynaktır. açıklamasını en doğru biçimde adlandırır?",
+    "secenekler": [
+      "Tutarlı kayıt",
+      "Güvenli kaynak",
+      "Eksik değer",
+      "Veri planı"
+    ],
+    "dogru": 1,
+    "aciklama": "Güvenli kaynak, veri toplama izni ve saklama koşulu uygun kaynaktır."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir Bu durumda hangi kavram olayın temel özelliğini açıklar?",
+    "secenekler": [
+      "Standartlaştırma",
+      "Yinelenen kayıt",
+      "Veri planı",
+      "Eksik değer"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir durumu vardır. Veri planı, çünkü kaynak, dönem, yöntem, birim ve sütunları önceden belirler."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir İhtiyaca uygun kararda önce hangi özellik dikkate alınmalıdır?",
+    "secenekler": [
+      "Birim",
+      "Standartlaştırma",
+      "Tutarlı kayıt",
+      "Yinelenen kayıt"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir durumu vardır. Tutarlı kayıt, çünkü aynı özellik tüm satırlarda aynı biçimde yazılır."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Veriler aktarılınca 0 dakika ile boş bırakılmış hücrenin aynı şey olmadığını kontrol ederiz Bu işi doğru tanımlayan kavram hangisidir?",
+    "secenekler": [
+      "Birim",
+      "Standartlaştırma",
+      "Eksik değer",
+      "Güvenli kaynak"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte veriler aktarılınca 0 dakika ile boş bırakılmış hücrenin aynı şey olmadığını kontrol ederiz durumu vardır. Eksik değer, çünkü bilinmeyen veya kaydedilmemiş bilgidir; sıfırla aynı değildir."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir Öğrenci hangi ölçüte göre seçim yapmalıdır?",
+    "secenekler": [
+      "Güvenli kaynak",
+      "Birim",
+      "Değişiklik kaydı",
+      "Yinelenen kayıt"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir durumu vardır. Yinelenen kayıt, çünkü aynı gözlemin yanlışlıkla birden çok yazılmasıdır."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir Hangi açıklama yapılan işlemi doğru yorumlar?",
+    "secenekler": [
+      "Veri planı",
+      "Değişiklik kaydı",
+      "Güvenli kaynak",
+      "Standartlaştırma"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir durumu vardır. Standartlaştırma, çünkü aynı anlamdaki farklı yazımları ortak biçime getirir."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Veriler aktarılınca 0 dakika ile boş bırakılmış hücrenin aynı şey olmadığını kontrol ederiz Bu örnekte kullanılacak aracın hangi niteliği önemlidir?",
+    "secenekler": [
+      "Veri planı",
+      "Birim",
+      "Tutarlı kayıt",
+      "Değişiklik kaydı"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte veriler aktarılınca 0 dakika ile boş bırakılmış hücrenin aynı şey olmadığını kontrol ederiz durumu vardır. Birim, çünkü ölçülen değerin neyi ve hangi ölçekte gösterdiğini söyler."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir Karar vermeden önce hangi bilgiyi karşılaştırmak gerekir?",
+    "secenekler": [
+      "Eksik değer",
+      "Güvenli kaynak",
+      "Veri planı",
+      "Tutarlı kayıt"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir durumu vardır. Güvenli kaynak, çünkü veri toplama izni ve saklama koşulu uygun kaynaktır."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir Öğrenci hangi uygulamayla amaca daha güvenli ulaşır?",
+    "secenekler": [
+      "Eksik değer",
+      "Değişiklik kaydı",
+      "Tutarlı kayıt",
+      "Yinelenen kayıt"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir durumu vardır. Değişiklik kaydı, çünkü düzenlemede neyin, neden değiştiğini açıklar."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir Kayıttaki hangi özellik doğru sınıflandırmayı sağlar?",
+    "secenekler": [
+      "Eksik değer",
+      "Veri planı",
+      "Yinelenen kayıt",
+      "Standartlaştırma"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir durumu vardır. Veri planı, çünkü kaynak, dönem, yöntem, birim ve sütunları önceden belirler."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir Bu seçimi hangi tanımla gerekçelendirebiliriz?",
+    "secenekler": [
+      "Tutarlı kayıt",
+      "Birim",
+      "Yinelenen kayıt",
+      "Standartlaştırma"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir durumu vardır. Tutarlı kayıt, çünkü aynı özellik tüm satırlarda aynı biçimde yazılır."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Veriler aktarılınca 0 dakika ile boş bırakılmış hücrenin aynı şey olmadığını kontrol ederiz İlk olarak hangi kavramı belirlemek gerekir?",
+    "secenekler": [
+      "Eksik değer",
+      "Standartlaştırma",
+      "Birim",
+      "Güvenli kaynak"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte veriler aktarılınca 0 dakika ile boş bırakılmış hücrenin aynı şey olmadığını kontrol ederiz durumu vardır. Eksik değer, çünkü bilinmeyen veya kaydedilmemiş bilgidir; sıfırla aynı değildir."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir Sonucu doğru yorumlamak için hangi ölçüt kullanılır?",
+    "secenekler": [
+      "Yinelenen kayıt",
+      "Değişiklik kaydı",
+      "Birim",
+      "Güvenli kaynak"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir durumu vardır. Yinelenen kayıt, çünkü aynı gözlemin yanlışlıkla birden çok yazılmasıdır."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir Hangi adım amaca uygunluğu artırır?",
+    "secenekler": [
+      "Değişiklik kaydı",
+      "Güvenli kaynak",
+      "Veri planı",
+      "Standartlaştırma"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir durumu vardır. Standartlaştırma, çünkü aynı anlamdaki farklı yazımları ortak biçime getirir."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Veriler aktarılınca 0 dakika ile boş bırakılmış hücrenin aynı şey olmadığını kontrol ederiz Bu durumda hangi bilgi gereksizdir ve dışarıda bırakılmalıdır?",
+    "secenekler": [
+      "Veri planı",
+      "Değişiklik kaydı",
+      "Birim",
+      "Tutarlı kayıt"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte veriler aktarılınca 0 dakika ile boş bırakılmış hücrenin aynı şey olmadığını kontrol ederiz durumu vardır. Birim, çünkü ölçülen değerin neyi ve hangi ölçekte gösterdiğini söyler."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir Hangi özellik seçimin doğru olduğunu gösterir?",
+    "secenekler": [
+      "Güvenli kaynak",
+      "Veri planı",
+      "Eksik değer",
+      "Tutarlı kayıt"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir durumu vardır. Güvenli kaynak, çünkü veri toplama izni ve saklama koşulu uygun kaynaktır."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir Bir öğrenci “Eksik değer ve Veri planı aynı anlama gelir” diyor. Hangi değerlendirme doğrudur?",
+    "secenekler": [
+      "Yinelenen kayıt",
+      "Eksik değer",
+      "Standartlaştırma",
+      "Veri planı"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Veri planı kaynak, dönem, yöntem, birim ve sütunları önceden belirler."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir Amaç korunurken belirtilen sınırlamayı da gözeten seçim hangisidir?",
+    "secenekler": [
+      "Standartlaştırma",
+      "Yinelenen kayıt",
+      "Tutarlı kayıt",
+      "Birim"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Tutarlı kayıt aynı özellik tüm satırlarda aynı biçimde yazılır."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Veriler aktarılınca 0 dakika ile boş bırakılmış hücrenin aynı şey olmadığını kontrol ederiz Bir iddianın doğru olup olmadığını sınamak için hangi kavramı ayırt etmek gerekir?",
+    "secenekler": [
+      "Standartlaştırma",
+      "Eksik değer",
+      "Güvenli kaynak",
+      "Birim"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Eksik değer bilinmeyen veya kaydedilmemiş bilgidir; sıfırla aynı değildir."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir Hangi seçenek hem verilen amaca uyar hem de yanlış genellemeyi önler?",
+    "secenekler": [
+      "Değişiklik kaydı",
+      "Yinelenen kayıt",
+      "Birim",
+      "Güvenli kaynak"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Yinelenen kayıt aynı gözlemin yanlışlıkla birden çok yazılmasıdır."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir Öğrencinin kararını gerekçelendirmesi için hangi bilgi belirleyicidir?",
+    "secenekler": [
+      "Değişiklik kaydı",
+      "Standartlaştırma",
+      "Veri planı",
+      "Güvenli kaynak"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Standartlaştırma aynı anlamdaki farklı yazımları ortak biçime getirir."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Veriler aktarılınca 0 dakika ile boş bırakılmış hücrenin aynı şey olmadığını kontrol ederiz İki seçenekten hangisi tanıma uyar; diğerinin eksik yanı nedir?",
+    "secenekler": [
+      "Tutarlı kayıt",
+      "Birim",
+      "Değişiklik kaydı",
+      "Veri planı"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Birim ölçülen değerin neyi ve hangi ölçekte gösterdiğini söyler."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir Yanlış sonuca yol açabilecek varsayım hangisidir?",
+    "secenekler": [
+      "Eksik değer",
+      "Veri planı",
+      "Tutarlı kayıt",
+      "Güvenli kaynak"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Güvenli kaynak veri toplama izni ve saklama koşulu uygun kaynaktır."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir Kanıt ile tahmini birbirinden ayıran yorum hangisidir?",
+    "secenekler": [
+      "Değişiklik kaydı",
+      "Yinelenen kayıt",
+      "Tutarlı kayıt",
+      "Eksik değer"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Değişiklik kaydı düzenlemede neyin, neden değiştiğini açıklar."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir Hangi bilgi olmadan güvenilir karar verilemez?",
+    "secenekler": [
+      "Eksik değer",
+      "Yinelenen kayıt",
+      "Standartlaştırma",
+      "Veri planı"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Veri planı kaynak, dönem, yöntem, birim ve sütunları önceden belirler."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir Bir sınıf arkadaşı farklı bir seçim öneriyor. Hangi ölçütle karşılaştırma yapmalısın?",
+    "secenekler": [
+      "Yinelenen kayıt",
+      "Standartlaştırma",
+      "Tutarlı kayıt",
+      "Birim"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Tutarlı kayıt aynı özellik tüm satırlarda aynı biçimde yazılır."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Veriler aktarılınca 0 dakika ile boş bırakılmış hücrenin aynı şey olmadığını kontrol ederiz Kullanıcı güvenliğini koruyan çıkarım hangisidir?",
+    "secenekler": [
+      "Standartlaştırma",
+      "Birim",
+      "Eksik değer",
+      "Güvenli kaynak"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Eksik değer bilinmeyen veya kaydedilmemiş bilgidir; sıfırla aynı değildir."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir Hangi seçenek hem veriye hem kullanım amacına dayanır?",
+    "secenekler": [
+      "Yinelenen kayıt",
+      "Birim",
+      "Değişiklik kaydı",
+      "Güvenli kaynak"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Yinelenen kayıt aynı gözlemin yanlışlıkla birden çok yazılmasıdır."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir Bir özelliği genellemeden önce hangi karşı örneği düşünmek gerekir?",
+    "secenekler": [
+      "Standartlaştırma",
+      "Değişiklik kaydı",
+      "Veri planı",
+      "Güvenli kaynak"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Standartlaştırma aynı anlamdaki farklı yazımları ortak biçime getirir."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Veriler aktarılınca 0 dakika ile boş bırakılmış hücrenin aynı şey olmadığını kontrol ederiz Kararın sınırını doğru belirten değerlendirme hangisidir?",
+    "secenekler": [
+      "Tutarlı kayıt",
+      "Birim",
+      "Değişiklik kaydı",
+      "Veri planı"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Birim ölçülen değerin neyi ve hangi ölçekte gösterdiğini söyler."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme: Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir Hangi gerekçe, benzer görünen iki kavramı ayırır?",
+    "secenekler": [
+      "Güvenli kaynak",
+      "Tutarlı kayıt",
+      "Eksik değer",
+      "Veri planı"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Güvenli kaynak veri toplama izni ve saklama koşulu uygun kaynaktır."
+  },
+  {
+    "soru": "Vaka (Veri Toplama ve Düzenleme): Dört günün sınıfça okunan toplam dakikasını kaydet. Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir Veri planı ile ilgili hangi karar amaç ve sınırlılığı birlikte karşılar?",
+    "secenekler": [
+      "Eksik değer",
+      "Yinelenen kayıt",
+      "Veri planı",
+      "Standartlaştırma"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Veri planı uygundur; kaynak, dönem, yöntem, birim ve sütunları önceden belirler."
+  },
+  {
+    "soru": "Bir ekip (Veri Toplama ve Düzenleme) kapsamında şu işi planlıyor: Bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir Pazartesi/Pzt yazımlarını tek kategoriye birleştir ve yapılan değişikliği kaydet. Ekip kararını hangi kavramla gerekçelendirmelidir?",
+    "secenekler": [
+      "Tutarlı kayıt",
+      "Birim",
+      "Yinelenen kayıt",
+      "Standartlaştırma"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Tutarlı kayıt uygundur; aynı özellik tüm satırlarda aynı biçimde yazılır."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme vaka çözümü: Veriler aktarılınca 0 dakika ile boş bırakılmış hücrenin aynı şey olmadığını kontrol ederiz Ekip hem ihtiyacı hem güvenli kullanım koşulunu gözetiyor. Hangi kavram seçimi açıklar?",
+    "secenekler": [
+      "Eksik değer",
+      "Güvenli kaynak",
+      "Birim",
+      "Standartlaştırma"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Eksik değer uygundur; bilinmeyen veya kaydedilmemiş bilgidir; sıfırla aynı değildir."
+  },
+  {
+    "soru": "İki bilgi birlikte değerlendiriliyor: Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir Ayrıca Veri toplama izni ve saklama koşulu uygun kaynaktır. Bu durumda hangi kavram sorunun çözümüne en doğrudan katkı verir?",
+    "secenekler": [
+      "Değişiklik kaydı",
+      "Birim",
+      "Güvenli kaynak",
+      "Yinelenen kayıt"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Yinelenen kayıt uygundur; aynı gözlemin yanlışlıkla birden çok yazılmasıdır."
+  },
+  {
+    "soru": "Senaryo (Veri Toplama ve Düzenleme): Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir. Bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir. Veriler aktarılınca 0 dakika ile boş bırakılmış hücrenin aynı şey olmadığını kontrol ederiz. Ekip hangi ölçütü kullanırsa sonucu amaca uygun ve güvenli değerlendirebilir?",
+    "secenekler": [
+      "Güvenli kaynak",
+      "Standartlaştırma",
+      "Değişiklik kaydı",
+      "Veri planı"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Standartlaştırma uygundur; aynı anlamdaki farklı yazımları ortak biçime getirir."
+  },
+  {
+    "soru": "Bir grup Veri Toplama ve Düzenleme projesinde Veriler aktarılınca 0 dakika ile boş bırakılmış hücrenin aynı şey olmadığını kontrol ederiz gözlemliyor. Başarı ölçütü ve sınırlılığı birlikte düşününce hangi kavram öne çıkar?",
+    "secenekler": [
+      "Birim",
+      "Veri planı",
+      "Değişiklik kaydı",
+      "Tutarlı kayıt"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Birim uygundur; ölçülen değerin neyi ve hangi ölçekte gösterdiğini söyler."
+  },
+  {
+    "soru": "Karar dosyası (Veri Toplama ve Düzenleme): Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir Pazartesi/Pzt yazımlarını tek kategoriye birleştir ve yapılan değişikliği kaydet. Hangi açıklama kanıta dayanır?",
+    "secenekler": [
+      "Veri planı",
+      "Güvenli kaynak",
+      "Eksik değer",
+      "Tutarlı kayıt"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Güvenli kaynak uygundur; veri toplama izni ve saklama koşulu uygun kaynaktır."
+  },
+  {
+    "soru": "Vaka incelemesi (Veri Toplama ve Düzenleme): Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir. Bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir. Veriler aktarılınca 0 dakika ile boş bırakılmış hücrenin aynı şey olmadığını kontrol ederiz. Ekipten ilk önce doğru sınıflandırmayı yapması isteniyor. Hangi kavramı seçmelidir?",
+    "secenekler": [
+      "Tutarlı kayıt",
+      "Yinelenen kayıt",
+      "Eksik değer",
+      "Değişiklik kaydı"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Değişiklik kaydı uygundur; düzenlemede neyin, neden değiştiğini açıklar."
+  },
+  {
+    "soru": "Veri Toplama ve Düzenleme için hazırlanan ürün Sınıfın kitap okuma süresini araştırırken bir hafta boyunca her gün dakika cinsinden ölçüm kaydedilir koşuluyla karşılaşıyor. Hangi ölçüt, işe yarar sonucu güvenli sınırda tutar?",
+    "secenekler": [
+      "Eksik değer",
+      "Veri planı",
+      "Standartlaştırma",
+      "Yinelenen kayıt"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Veri planı uygundur; kaynak, dönem, yöntem, birim ve sütunları önceden belirler."
+  },
+  {
+    "soru": "Uygulama raporu (Veri Toplama ve Düzenleme): Bir öğrenci adını yazmak yerine sınıf toplamı tutulabilir Sonuç beklenenden farklıysa hangi kavram sorunun kaynağını bulmaya yardım eder?",
+    "secenekler": [
+      "Birim",
+      "Tutarlı kayıt",
+      "Standartlaştırma",
+      "Yinelenen kayıt"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Tutarlı kayıt uygundur; aynı özellik tüm satırlarda aynı biçimde yazılır."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

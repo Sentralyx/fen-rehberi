@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Problem Belirleme ve Algoritma Oluşturma – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Problem, girdi, çıktı, adım, karar, döngü ve akış şeması bir çözümü açıklamaya yarar.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>5. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/5-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/5-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/5-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/5-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/5-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/5-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">‹ 5. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🧩</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="5. Sınıf Bilişim Teknolojileri ve Yazılım">Problem Belirleme ve Algoritma Oluşturma</h1></div>
+      <p>Problem, girdi, çıktı, adım, karar, döngü ve akış şeması bir çözümü açıklamaya yarar.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Problem, olduğu durumla ulaşmak istediğimiz durum arasındaki farktır. “Okul bahçesindeki bitkiler bazen gereksiz sulanıyor” bir gözlemdir. Çözülebilir hedef olarak “Toprak kuru ve bugün yağmur beklenmiyorsa sula, diğer durumda bekle” diye kural kurabiliriz. Girdi, sorunu çözmek için gereken bilgidir: toprağın kuru olması ve yağmur beklentisi. Çıktı ise elde etmek istediğimiz sonuç veya yapacağımız iş: sula ya da bekle. Hedefe etkisi olmayan ayrıntıları dışarıda bırak, problemi küçük parçalara ayır.</p><p>Algoritma açık, sıralı ve sonlu adımlardan oluşan çözüm tarifidir. “Çantanı hazırla” tek başına eksik kalabilir. “Yarınki ders çizelgesine bak, gereken kitapları kontrol et, eksik varsa listeye ekle, çantayı kapat” daha belirli bir sıralamadır. Bir koşul olduğunda iki farklı yol kurulabilir. Tekrarlanan iş için döngü kullanılabilir. Döngünün kaç kez çalıştığını veya hangi durumda durduğunu yazmak gerekir.</p><p>Akış şeması, adımları sembol ve oklarla gösterir. Oval başla/bitir, paralelkenar girdi ve çıktı, dikdörtgen işlem, eşkenar dörtgen karar için kullanılır. Karar oklarını «Evet» ve «Hayır» diye etiketle. Okların gidilecek yolu göstermesi gerekir. Örneğin «Kitap boş mu?» gibi belirsiz bir soru yerine «Raflarda aranan kitap var mı?» sorusuyla karar kur. Şemayı örnek girdilerle parmağınla takip et.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 409" width="360" height="409" style="max-width:100%;height:auto" role="img" aria-label="Başla: Başla: kitabı belirle. · Girdi: Raf durumunu oku. · Karar: Rafta mı? · Evet: Kitabı al. · Hayır: Görevliye sor. · Bitir: Sonucu kaydet ve bitir."><defs><marker id="bty-karar-oku" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#193649"/></marker></defs><rect width="360" height="409" rx="16" fill="#eef5fd"/><text x="16" y="30" fill="#123250" font-size="18" font-weight="700">Kütüphane kitabı kararı</text><g stroke="#19586e" fill="#fff" stroke-width="1.5"><ellipse cx="180" cy="70" rx="108" ry="24"/><polygon points="103,116 273,116 257,154 87,154"/><polygon points="180,176 247,208 180,240 113,208" fill="#fbf2d8"/><rect x="25" y="267" width="132" height="39" rx="4"/><rect x="203" y="267" width="132" height="39" rx="4"/><ellipse cx="180" cy="367" rx="108" ry="23"/></g><g stroke="#193649" stroke-width="1.7" fill="none" marker-end="url(#bty-karar-oku)"><path d="M180 94v20"/><path d="M180 154v20"/><path d="M113 208H91v57"/><path d="M247 208h22v57"/><path d="M91 306v21h89v16"/><path d="M269 306v21h-89v16"/></g><g fill="#193649" text-anchor="middle" font-size="14"><text x="180" y="75">Başla: kitabı belirle.</text><text x="180" y="140">Raf durumunu oku.</text><text x="180" y="213">Rafta mı?</text><text x="65" y="238">Evet</text><text x="295" y="238">Hayır</text><text x="91" y="291">Kitabı al.</text><text x="269" y="291">Görevliye sor.</text><text x="180" y="372">Sonucu kaydet ve bitir.</text></g></svg><figcaption style="padding:8px 14px 0;font-size:.9rem;text-align:center">Kütüphane kitabı kararı. Başla: Başla: kitabı belirle. · Girdi: Raf durumunu oku. · Karar: Rafta mı? · Evet: Kitabı al. · Hayır: Görevliye sor. · Bitir: Sonucu kaydet ve bitir.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Problem</th><td>Mevcut durumla ulaşılmak istenen durum arasındaki fark</td></tr><tr><th scope='row'>Hedef</th><td>Çözümle ulaşılmak istenen belirli sonuç</td></tr><tr><th scope='row'>Girdi</th><td>Çözümü çalıştırmak için kullanılan başlangıç bilgisi</td></tr><tr><th scope='row'>Çıktı</th><td>Adımlar yürütülünce elde edilen sonuç veya önerilen eylem</td></tr><tr><th scope='row'>Algoritma</th><td>Bir problemi çözmek için anlaşılır ve sonlu adım dizisi</td></tr><tr><th scope='row'>Problemi parçalama</th><td>Büyük işi çözülmesi kolay alt işlere ayırma</td></tr><tr><th scope='row'>Gereksiz ayrıntıyı ayırma</th><td>Hedefe etkisi olmayan bilgiyi çözümden çıkarma</td></tr><tr><th scope='row'>Sıralı işlem</th><td>Adımları önceden belirlenmiş düzende tek tek yapma</td></tr><tr><th scope='row'>Karar</th><td>Bir koşula göre izlenecek yolun belirlenmesi</td></tr><tr><th scope='row'>Döngü</th><td>Bir veya daha çok adımı belirli sayıda ya da koşula göre yineleme</td></tr><tr><th scope='row'>Durma ölçütü</th><td>Tekrarlı işlemin ne zaman bitirileceğini belirleyen koşul</td></tr><tr><th scope='row'>Oval</th><td>Akış şemasında genellikle başlangıç veya bitişi gösteren şekil</td></tr><tr><th scope='row'>Paralelkenar</th><td>Akış şemasında girdi veya çıktıyı gösteren sembol</td></tr><tr><th scope='row'>Dikdörtgen</th><td>Akış şemasında sıradan işlem adımını gösteren sembol</td></tr><tr><th scope='row'>Eşkenar dörtgen</th><td>Akış şemasında karar düğümünü gösteren sembol</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Uygulama 1</h3><p>Bir sulama kararını yaz</p><ol><li>Toprağın durumunu girdi al</li><li>Yağmur kontrolünü ekle</li><li>Koşula göre sula veya bekle</li></ol><p><strong>Sonuç</strong> Karar sonucunda uygun tek eylem seçilir.</p><h3>Uygulama 2</h3><p>Üç kitabı sırala</p><ol><li>Her kitabın etiketini oku</li><li>Uygun rafa koy</li><li>Kitap kalmayınca bitir</li></ol><p><strong>Sonuç</strong> Aynı işlem her kitap için yinelenir.</p><h3>Uygulama 3</h3><p>Kütüphane kararının sembollerini göster</p><ol><li>Ovalla başla</li><li>Paralelkenarla durumu al</li><li>Karar kutusunda evet ve hayırı ayır</li><li>Ovalla bitir</li></ol><p><strong>Sonuç</strong> Sembol ve oklar adımların işlevini gösterir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<h3>Problemi çöz</h3><p>Yağmurlu gün için beden eğitimi etkinliğini planla.</p><ol><li>Gerekli girdi ve amacı yaz</li><li>İki yol belirle</li><li>Şemayı çiz</li><li>Yağmur var ve yok örneklerini yürüt</li></ol><details><summary>Örnek çözüm ve kontrol</summary><p>Yağmur varsa salon planı, değilse bahçe planı seçilebilir. İki yol da açık bir sonuca ulaşmalı.</p><p>Girdi, karar, sonlu ve doğru iki yol.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Bir ders çantası problemi için bir girdi ve bir çıktı ver.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Girdi yarınki ders çizelgesi, çıktı uygun kitapların konduğu çantadır.</p><p>Bir girdi ve bir sonuç.</p></details><p>Döngünün durma ölçütü neden yazılır?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Tekrarlı işlemin sona ereceği durumu açıklar. Örneğin kutu boşalınca kart ayırma biter.</p><p>Sonluluk ve somut örnek.</p></details><p>Akış şemasında karar ve işlemin şekillerini açıklayın.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Karar eşkenar dörtgenle ve iki etiketli okla, işlem dikdörtgenle gösterilir.</p><p>İki sembol ve karar yolları.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<p>Karar oklarını etiketsiz bırakma. Çözümün bitmesi gereken yeri veya gerekli girdiyi atlama.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li aria-current="page">Problem Belirleme ve Algoritma Oluşturma</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/algoritmayi-sinama-ve-duzeltme/">Algoritmayı Sınama ve Geri Bildirim Alma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/yazilim-bilesenleri/">Yazılımda Kullanılan Bileşenler</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/blok-tabanli-yazilim/">Blok Tabanlı Ortamda Yazılım Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/yazilim-tasarimi-ve-programlama-degerlendirme/">Yazılım Tasarımı ve Programlama · Tema Değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/679">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 59–67</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Problem, girdi, çıktı, adım, karar, döngü ve akış şeması bir çözümü açıklamaya yarar.</li>
+            <li>Karar oklarını etiketsiz bırakma. Çözümün bitmesi gereken yeri veya gerekli girdiyi atlama.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Mevcut durumla ulaşılmak istenen durum arasındaki fark Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Problem",
+      "Girdi",
+      "Problemi parçalama",
+      "Hedef"
+    ],
+    "dogru": 0,
+    "aciklama": "Mevcut durumla ulaşılmak istenen durum arasındaki fark. Karışıklık mevcut durum, düzenli raf ise istenen sonuçtur."
+  },
+  {
+    "soru": "Çözümle ulaşılmak istenen belirli sonuç Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Algoritma",
+      "Hedef",
+      "Gereksiz ayrıntıyı ayırma",
+      "Girdi"
+    ],
+    "dogru": 1,
+    "aciklama": "Çözümle ulaşılmak istenen belirli sonuç. Ölçülebilir amaç çözümün hangi işe yarayacağını belirler."
+  },
+  {
+    "soru": "Çözümü çalıştırmak için kullanılan başlangıç bilgisi Hangi terimle karşılanır?",
+    "secenekler": [
+      "Çıktı",
+      "Gereksiz ayrıntıyı ayırma",
+      "Girdi",
+      "Dikdörtgen"
+    ],
+    "dogru": 2,
+    "aciklama": "Çözümü çalıştırmak için kullanılan başlangıç bilgisi. Algoritmanın karar verebilmesi için kitap türü başlangıç verisidir."
+  },
+  {
+    "soru": "Adımlar yürütülünce elde edilen sonuç veya önerilen eylem Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Çıktı",
+      "Girdi",
+      "Algoritma",
+      "Hedef"
+    ],
+    "dogru": 0,
+    "aciklama": "Adımlar yürütülünce elde edilen sonuç veya önerilen eylem. Raf numarası işlem sonunda bulunmuştur."
+  },
+  {
+    "soru": "Bir problemi çözmek için anlaşılır ve sonlu adım dizisi Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Hedef",
+      "Döngü",
+      "Algoritma",
+      "Karar"
+    ],
+    "dogru": 2,
+    "aciklama": "Bir problemi çözmek için anlaşılır ve sonlu adım dizisi. Sıralı ve biten adımlar izlenebilir çözüm oluşturur."
+  },
+  {
+    "soru": "Büyük işi çözülmesi kolay alt işlere ayırma Hangi terimle karşılanır?",
+    "secenekler": [
+      "Durma ölçütü",
+      "Problemi parçalama",
+      "Döngü",
+      "Gereksiz ayrıntıyı ayırma"
+    ],
+    "dogru": 1,
+    "aciklama": "Büyük işi çözülmesi kolay alt işlere ayırma. Her küçük görev ayrı planlanabilir."
+  },
+  {
+    "soru": "Hedefe etkisi olmayan bilgiyi çözümden çıkarma Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Oval",
+      "Gereksiz ayrıntıyı ayırma",
+      "Problemi parçalama",
+      "Çıktı"
+    ],
+    "dogru": 1,
+    "aciklama": "Hedefe etkisi olmayan bilgiyi çözümden çıkarma. Renk, raf kuralı için gereken girdi değildir."
+  },
+  {
+    "soru": "Adımları önceden belirlenmiş düzende tek tek yapma Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Sıralı işlem",
+      "Oval",
+      "Problemi parçalama",
+      "Algoritma"
+    ],
+    "dogru": 0,
+    "aciklama": "Adımları önceden belirlenmiş düzende tek tek yapma. Bazı adımların sırası değiştirilirse amaç gerçekleşmez."
+  },
+  {
+    "soru": "Bir koşula göre izlenecek yolun belirlenmesi Hangi terimle karşılanır?",
+    "secenekler": [
+      "Karar",
+      "Oval",
+      "Algoritma",
+      "Sıralı işlem"
+    ],
+    "dogru": 0,
+    "aciklama": "Bir koşula göre izlenecek yolun belirlenmesi. Koşul iki farklı yol seçmeye yol açıyor."
+  },
+  {
+    "soru": "Bir veya daha çok adımı belirli sayıda ya da koşula göre yineleme Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Oval",
+      "Sıralı işlem",
+      "Döngü",
+      "Karar"
+    ],
+    "dogru": 2,
+    "aciklama": "Bir veya daha çok adımı belirli sayıda ya da koşula göre yineleme. Aynı işlem farklı öğeler için tekrar eder."
+  },
+  {
+    "soru": "Tekrarlı işlemin ne zaman bitirileceğini belirleyen koşul Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Oval",
+      "Problem",
+      "Durma ölçütü",
+      "Eşkenar dörtgen"
+    ],
+    "dogru": 2,
+    "aciklama": "Tekrarlı işlemin ne zaman bitirileceğini belirleyen koşul. Bitiş tanımı işlemin gereksiz sürmesini engeller."
+  },
+  {
+    "soru": "Akış şemasında genellikle başlangıç veya bitişi gösteren şekil Hangi terimle karşılanır?",
+    "secenekler": [
+      "Durma ölçütü",
+      "Karar",
+      "Sıralı işlem",
+      "Oval"
+    ],
+    "dogru": 3,
+    "aciklama": "Akış şemasında genellikle başlangıç veya bitişi gösteren şekil. Başlama ve bitiş sembolü ovaldir."
+  },
+  {
+    "soru": "Akış şemasında girdi veya çıktıyı gösteren sembol Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Paralelkenar",
+      "Hedef",
+      "Durma ölçütü",
+      "Eşkenar dörtgen"
+    ],
+    "dogru": 0,
+    "aciklama": "Akış şemasında girdi veya çıktıyı gösteren sembol. Verinin alınması veya gösterilmesi paralelkenarla belirtilir."
+  },
+  {
+    "soru": "Akış şemasında sıradan işlem adımını gösteren sembol Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Çıktı",
+      "Dikdörtgen",
+      "Hedef",
+      "Döngü"
+    ],
+    "dogru": 1,
+    "aciklama": "Akış şemasında sıradan işlem adımını gösteren sembol. Puan değiştirme bir işlem adımıdır."
+  },
+  {
+    "soru": "Akış şemasında karar düğümünü gösteren sembol Hangi terimle karşılanır?",
+    "secenekler": [
+      "Hedef",
+      "Eşkenar dörtgen",
+      "Paralelkenar",
+      "Oval"
+    ],
+    "dogru": 1,
+    "aciklama": "Akış şemasında karar düğümünü gösteren sembol. İki sonuçlu koşul bu şekille gösterilir."
+  },
+  {
+    "soru": "Sınıfın ödünç kitapları karışıyor ve hepsi doğru rafa dönmüyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Problemi parçalama",
+      "Hedef",
+      "Girdi",
+      "Problem"
+    ],
+    "dogru": 3,
+    "aciklama": "Karışıklık mevcut durum, düzenli raf ise istenen sonuçtur."
+  },
+  {
+    "soru": "Öğrenci bir haftada doğru rafa dönen kitap sayısını artırmayı istiyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Hedef",
+      "Girdi",
+      "Gereksiz ayrıntıyı ayırma",
+      "Algoritma"
+    ],
+    "dogru": 0,
+    "aciklama": "Ölçülebilir amaç çözümün hangi işe yarayacağını belirler."
+  },
+  {
+    "soru": "Raf kartındaki kitap türü işlemden önce okunuyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Çıktı",
+      "Gereksiz ayrıntıyı ayırma",
+      "Girdi",
+      "Dikdörtgen"
+    ],
+    "dogru": 2,
+    "aciklama": "Algoritmanın karar verebilmesi için kitap türü başlangıç verisidir."
+  },
+  {
+    "soru": "Liste, kitabın gideceği rafın «4» olduğunu gösteriyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Hedef",
+      "Çıktı",
+      "Algoritma",
+      "Girdi"
+    ],
+    "dogru": 1,
+    "aciklama": "Raf numarası işlem sonunda bulunmuştur."
+  },
+  {
+    "soru": "Kütüphane önce kitabı tanı, sonra raf numarasını bul, en son yerleştir adımlarını yazıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Hedef",
+      "Döngü",
+      "Karar",
+      "Algoritma"
+    ],
+    "dogru": 3,
+    "aciklama": "Sıralı ve biten adımlar izlenebilir çözüm oluşturur."
+  },
+  {
+    "soru": "Şenlik hazırlığı yer seçimi, araç listesi ve görev sırasına bölünüyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Problemi parçalama",
+      "Döngü",
+      "Durma ölçütü",
+      "Gereksiz ayrıntıyı ayırma"
+    ],
+    "dogru": 0,
+    "aciklama": "Her küçük görev ayrı planlanabilir."
+  },
+  {
+    "soru": "Kitabın rafı türüne göre belirlenecek ve kapak rengi kullanılmıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Oval",
+      "Gereksiz ayrıntıyı ayırma",
+      "Problemi parçalama",
+      "Çıktı"
+    ],
+    "dogru": 1,
+    "aciklama": "Renk, raf kuralı için gereken girdi değildir."
+  },
+  {
+    "soru": "Dosya önce yazılıyor, sonra kaydediliyor, en son teslim ediliyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Oval",
+      "Algoritma",
+      "Problemi parçalama",
+      "Sıralı işlem"
+    ],
+    "dogru": 3,
+    "aciklama": "Bazı adımların sırası değiştirilirse amaç gerçekleşmez."
+  },
+  {
+    "soru": "Çanta doluysa defter elde taşınıyor, değilse içine konuyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Karar",
+      "Oval",
+      "Algoritma",
+      "Sıralı işlem"
+    ],
+    "dogru": 0,
+    "aciklama": "Koşul iki farklı yol seçmeye yol açıyor."
+  },
+  {
+    "soru": "Rafın her kitabı için etiket kontrolü baştan yapılıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Karar",
+      "Sıralı işlem",
+      "Oval",
+      "Döngü"
+    ],
+    "dogru": 3,
+    "aciklama": "Aynı işlem farklı öğeler için tekrar eder."
+  },
+  {
+    "soru": "Kutudaki bütün kartlar okununca oyun sona eriyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Problem",
+      "Oval",
+      "Eşkenar dörtgen",
+      "Durma ölçütü"
+    ],
+    "dogru": 3,
+    "aciklama": "Bitiş tanımı işlemin gereksiz sürmesini engeller."
+  },
+  {
+    "soru": "Şemanın ilk kutusuna «Başla» yazılıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Sıralı işlem",
+      "Karar",
+      "Oval",
+      "Durma ölçütü"
+    ],
+    "dogru": 2,
+    "aciklama": "Başlama ve bitiş sembolü ovaldir."
+  },
+  {
+    "soru": "Şemaya «Kitap adını oku» girdi adımı olarak ekleniyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Eşkenar dörtgen",
+      "Paralelkenar",
+      "Durma ölçütü",
+      "Hedef"
+    ],
+    "dogru": 1,
+    "aciklama": "Verinin alınması veya gösterilmesi paralelkenarla belirtilir."
+  },
+  {
+    "soru": "«Puanı bir artır» adımı şemada işlem olarak çiziliyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Çıktı",
+      "Döngü",
+      "Hedef",
+      "Dikdörtgen"
+    ],
+    "dogru": 3,
+    "aciklama": "Puan değiştirme bir işlem adımıdır."
+  },
+  {
+    "soru": "«Puan 5’e ulaştı mı?» adımından evet ve hayır yolu ayrılıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Eşkenar dörtgen",
+      "Hedef",
+      "Oval",
+      "Paralelkenar"
+    ],
+    "dogru": 0,
+    "aciklama": "İki sonuçlu koşul bu şekille gösterilir."
+  },
+  {
+    "soru": "Bir kulüp kuralı «Hava yağmurluysa salona geç. Salon doluysa sınıfta kal». Yağmur var ve salon boş. Hangi yol izlenir?",
+    "secenekler": [
+      "Sınıfta kalınır çünkü yağmur var",
+      "Önce bahçeye sonra sınıfa geçilir",
+      "İki karar da sonucu etkilemez, yol rastgele seçilir",
+      "Salona geçilir çünkü ikinci koşul dolu değil"
+    ],
+    "dogru": 3,
+    "aciklama": "İlk koşul salon incelemesini başlatır. Salon boşsa sınıfta kalma koşulu gerçekleşmez."
+  },
+  {
+    "soru": "Bir ekip elindeki kitapları boş raf yerlerine koyuyor. Her adımda bir kitap alınıyor ve bir boş yer kullanılıyor. Hangi koşul bu döngüyü güvenli biçimde bitirir?",
+    "secenekler": [
+      "Kitap kalmadığında veya konacak yer kalmadığında bitirmek",
+      "Bir kez boşluk gördükten sonra koşulu yeniden kontrol etmemek",
+      "Bir kitap yerleştirdikten sonra her zaman bitirmek",
+      "Raf dolana dek kitabı olup olmadığına bakmadan işlemi sürdürmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Yineleme hem işlenecek kitap hem kullanılabilir yer gerektirir. Bunlardan biri kalmazsa durulmalıdır."
+  },
+  {
+    "soru": "Bir öğrenci su miktarını alıp musluk açık mı diye soruyor. Açık değilse şemada yol bitiyor ama nereye gideceği yazmıyor. Hangi düzeltme yararlıdır?",
+    "secenekler": [
+      "Su miktarı girdisini gereksiz bir renk koduna çevirmek",
+      "Başlangıç sembolünü çıktı sembolüyle değiştirmek",
+      "Hayır dalına uygun sonucu yazıp oku bitişe bağlamak",
+      "Karar kutusunu kaldırıp iki yolu aynı anda uygulamak"
+    ],
+    "dogru": 2,
+    "aciklama": "Koşul sağlanmadığında izlenecek eylem ve bitiş görünür olmalıdır."
+  },
+  {
+    "soru": "I. Liste, kitabın gideceği rafın «4» olduğunu gösteriyor.\nII. Çanta doluysa defter elde taşınıyor, değilse içine konuyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Karar. II — Çıktı.",
+      "I — Çıktı. II — Girdi.",
+      "I — Algoritma. II — Karar.",
+      "I — Çıktı. II — Karar."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Raf numarası işlem sonunda bulunmuştur. II. Koşul iki farklı yol seçmeye yol açıyor."
+  },
+  {
+    "soru": "I. Kütüphane önce kitabı tanı, sonra raf numarasını bul, en son yerleştir adımlarını yazıyor.\nII. Şemanın ilk kutusuna «Başla» yazılıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Algoritma. II — Oval.",
+      "I — Algoritma. II — Döngü.",
+      "I — Karar. II — Oval.",
+      "I — Hedef. II — Karar."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Sıralı ve biten adımlar izlenebilir çözüm oluşturur. II. Başlama ve bitiş sembolü ovaldir."
+  },
+  {
+    "soru": "I. Şenlik hazırlığı yer seçimi, araç listesi ve görev sırasına bölünüyor.\nII. Rafın her kitabı için etiket kontrolü baştan yapılıyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Döngü. II — Gereksiz ayrıntıyı ayırma.",
+      "I — Problemi parçalama. II — Döngü.",
+      "I — Durma ölçütü. II — Döngü.",
+      "I — Problemi parçalama. II — Sıralı işlem."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Her küçük görev ayrı planlanabilir. II. Aynı işlem farklı öğeler için tekrar eder."
+  },
+  {
+    "soru": "I. Kitabın rafı türüne göre belirlenecek ve kapak rengi kullanılmıyor.\nII. Şemanın ilk kutusuna «Başla» yazılıyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Oval. II — Gereksiz ayrıntıyı ayırma.",
+      "I — Gereksiz ayrıntıyı ayırma. II — Oval.",
+      "I — Çıktı. II — Oval.",
+      "I — Gereksiz ayrıntıyı ayırma. II — Problemi parçalama."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Renk, raf kuralı için gereken girdi değildir. II. Başlama ve bitiş sembolü ovaldir."
+  },
+  {
+    "soru": "I. Dosya önce yazılıyor, sonra kaydediliyor, en son teslim ediliyor.\nII. «Puan 5’e ulaştı mı?» adımından evet ve hayır yolu ayrılıyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Algoritma. II — Oval.",
+      "I — Sıralı işlem. II — Problemi parçalama.",
+      "I — Oval. II — Eşkenar dörtgen.",
+      "I — Sıralı işlem. II — Eşkenar dörtgen."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Bazı adımların sırası değiştirilirse amaç gerçekleşmez. II. İki sonuçlu koşul bu şekille gösterilir."
+  },
+  {
+    "soru": "I. Çanta doluysa defter elde taşınıyor, değilse içine konuyor.\nII. Şemaya «Kitap adını oku» girdi adımı olarak ekleniyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Sıralı işlem. II — Paralelkenar.",
+      "I — Karar. II — Oval.",
+      "I — Karar. II — Paralelkenar.",
+      "I — Paralelkenar. II — Algoritma."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Koşul iki farklı yol seçmeye yol açıyor. II. Verinin alınması veya gösterilmesi paralelkenarla belirtilir."
+  },
+  {
+    "soru": "I. Rafın her kitabı için etiket kontrolü baştan yapılıyor.\nII. «Puan 5’e ulaştı mı?» adımından evet ve hayır yolu ayrılıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Oval. II — Eşkenar dörtgen.",
+      "I — Döngü. II — Eşkenar dörtgen.",
+      "I — Döngü. II — Karar.",
+      "I — Eşkenar dörtgen. II — Döngü."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Aynı işlem farklı öğeler için tekrar eder. II. İki sonuçlu koşul bu şekille gösterilir."
+  },
+  {
+    "soru": "I. Kutudaki bütün kartlar okununca oyun sona eriyor.\nII. Raf kartındaki kitap türü işlemden önce okunuyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Eşkenar dörtgen. II — Girdi.",
+      "I — Oval. II — Eşkenar dörtgen.",
+      "I — Durma ölçütü. II — Girdi.",
+      "I — Durma ölçütü. II — Problem."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Bitiş tanımı işlemin gereksiz sürmesini engeller. II. Algoritmanın karar verebilmesi için kitap türü başlangıç verisidir."
+  },
+  {
+    "soru": "I. Şemanın ilk kutusuna «Başla» yazılıyor.\nII. Sınıfın ödünç kitapları karışıyor ve hepsi doğru rafa dönmüyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Oval. II — Karar.",
+      "I — Durma ölçütü. II — Problem.",
+      "I — Problem. II — Sıralı işlem.",
+      "I — Oval. II — Problem."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Başlama ve bitiş sembolü ovaldir. II. Karışıklık mevcut durum, düzenli raf ise istenen sonuçtur."
+  },
+  {
+    "soru": "I. Şemaya «Kitap adını oku» girdi adımı olarak ekleniyor.\nII. Raf kartındaki kitap türü işlemden önce okunuyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Eşkenar dörtgen. II — Girdi.",
+      "I — Paralelkenar. II — Girdi.",
+      "I — Paralelkenar. II — Hedef.",
+      "I — Girdi. II — Paralelkenar."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Verinin alınması veya gösterilmesi paralelkenarla belirtilir. II. Algoritmanın karar verebilmesi için kitap türü başlangıç verisidir."
+  },
+  {
+    "soru": "I. «Puanı bir artır» adımı şemada işlem olarak çiziliyor.\nII. Şenlik hazırlığı yer seçimi, araç listesi ve görev sırasına bölünüyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Dikdörtgen. II — Problemi parçalama.",
+      "I — Döngü. II — Problemi parçalama.",
+      "I — Hedef. II — Döngü.",
+      "I — Dikdörtgen. II — Çıktı."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Puan değiştirme bir işlem adımıdır. II. Her küçük görev ayrı planlanabilir."
+  },
+  {
+    "soru": "I. «Puan 5’e ulaştı mı?» adımından evet ve hayır yolu ayrılıyor.\nII. Liste, kitabın gideceği rafın «4» olduğunu gösteriyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Eşkenar dörtgen. II — Hedef.",
+      "I — Eşkenar dörtgen. II — Çıktı.",
+      "I — Paralelkenar. II — Çıktı.",
+      "I — Çıktı. II — Oval."
+    ],
+    "dogru": 1,
+    "aciklama": "I. İki sonuçlu koşul bu şekille gösterilir. II. Raf numarası işlem sonunda bulunmuştur."
+  },
+  {
+    "soru": "Bir kitap algoritması önce türü okuyor. Sonra raf numarası yazdırılıyor.\nİlk bilginin türü nedir?",
+    "secenekler": [
+      "Döngü",
+      "Çıktı",
+      "Sıralı işlem",
+      "Girdi"
+    ],
+    "dogru": 3,
+    "aciklama": "Kitap türü çözüm başlamadan okunan girdidir."
+  },
+  {
+    "soru": "Bir kitap algoritması önce türü okuyor. Sonra raf numarası yazdırılıyor.\nRaf numarası hangi basamaktır?",
+    "secenekler": [
+      "Girdi",
+      "Durma ölçütü",
+      "Karar",
+      "Çıktı"
+    ],
+    "dogru": 3,
+    "aciklama": "Raf numarası baştaki bilgiyle hesaplanan sonuçtur."
+  },
+  {
+    "soru": "Bir öğrenci her kartı okuyacak. Kutuda hiç kart kalmayınca duracak.\nİlk işlemin genel yapısı hangisidir?",
+    "secenekler": [
+      "Döngü",
+      "Karar",
+      "Sıralı işlem",
+      "Problemi parçalama"
+    ],
+    "dogru": 0,
+    "aciklama": "Her kart için aynı adımlar tekrarlanır."
+  },
+  {
+    "soru": "Bir öğrenci her kartı okuyacak. Kutuda hiç kart kalmayınca duracak.\nKutunun boş olması neyi belirler?",
+    "secenekler": [
+      "Problemi parçalama",
+      "Oval",
+      "Durma ölçütü",
+      "Karar"
+    ],
+    "dogru": 2,
+    "aciklama": "Kutuda kart kalmaması tekrarın sona erdiğini gösterir."
+  },
+  {
+    "soru": "Akış çizelgesinde «Kapı açık mı?» ve «Işığı yak» adımları bulunuyor.\nİlk adım için uygun şekil nedir?",
+    "secenekler": [
+      "Oval",
+      "Paralelkenar",
+      "Dikdörtgen",
+      "Eşkenar dörtgen"
+    ],
+    "dogru": 3,
+    "aciklama": "Soruya verilen yanıta göre yollar ayrıldığı için karar vardır."
+  },
+  {
+    "soru": "Akış çizelgesinde «Kapı açık mı?» ve «Işığı yak» adımları bulunuyor.\nİkinci adımın sembolü hangisidir?",
+    "secenekler": [
+      "Paralelkenar",
+      "Eşkenar dörtgen",
+      "Dikdörtgen",
+      "Oval"
+    ],
+    "dogru": 2,
+    "aciklama": "Işığı yakmak tek işlem olarak dikdörtgenle gösterilir."
+  },
+  {
+    "soru": "Kitapları yazar adına göre ayıran bir plan kapak rengi ile raf numarasını da listelemiş.\nYazar adı hangi işlevdedir?",
+    "secenekler": [
+      "Gereksiz ayrıntıyı ayırma",
+      "Durma ölçütü",
+      "Girdi",
+      "Çıktı"
+    ],
+    "dogru": 2,
+    "aciklama": "Kurala girdi olarak yazar bilgisi gerekir."
+  },
+  {
+    "soru": "Kitapları yazar adına göre ayıran bir plan kapak rengi ile raf numarasını da listelemiş.\nKapak rengi, kuraldan bağımsızsa hangi işlemle çıkarılır?",
+    "secenekler": [
+      "Gereksiz ayrıntıyı ayırma",
+      "Döngü",
+      "Problemi parçalama",
+      "Karar"
+    ],
+    "dogru": 0,
+    "aciklama": "Hedefe etkisi olmayan bilgi çözümde kullanılmaz."
+  },
+  {
+    "soru": "Karar «Kitap rafta mı?» ise Evet: al, Hayır: görevliye sor. Elindeki bilgi «rafta değil».\nİzlenecek adım hangisidir?",
+    "secenekler": [
+      "İki yolu art arda uygula",
+      "Görevliye sor",
+      "Raf bilgisini ters çevir",
+      "Kitabı al"
+    ],
+    "dogru": 1,
+    "aciklama": "Koşul yanlış olduğunda Hayır dalındaki eylem seçilir."
+  },
+  {
+    "soru": "Karar «Kitap rafta mı?» ise Evet: al, Hayır: görevliye sor. Elindeki bilgi «rafta değil».\nKarar iki yol gösterdiği hâlde adımlar her zaman aynı sırada mı ilerler?",
+    "secenekler": [
+      "Evet, iki yol her seferinde uygulanır",
+      "Evet, karar kutusu yalnız görseldir",
+      "Hayır, çıktı seçilmeden rastgele yol izlenir",
+      "Hayır, koşula göre izlenen yol değişir"
+    ],
+    "dogru": 3,
+    "aciklama": "Her yürütmede koşulun karşılığı olan bir yol izlenir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

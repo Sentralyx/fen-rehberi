@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ulaşım Araçlarının Tasarım İlkeleri – 8. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Ulaşım aracı tasarımında ortak ve farklı ilkeleri araştırır, güvenlik ve verimlilik önermeleri geliştirir.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>8. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/8-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/8-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/turkce/8-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/8-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/8-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a href="/ortaokul/inkilap-tarihi/8-sinif/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>İnkılap</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">‹ 8. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🚆</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Ulaşım Araçlarının Tasarım İlkeleri</h1></div>
+      <p>Ulaşım aracı tasarımında ortak ve farklı ilkeleri araştırır, güvenlik ve verimlilik önermeleri geliştirir.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Ulaşım aracı tasarımı, kullanıcıları veya yükü bir noktadan başka yere güvenli ve uygun biçimde taşımayı hedefler. Kara, su, hava ve uzay ortamları farklı koşullar getirir; ancak denge, dayanım, enerji kullanımı, yön kontrolü ve kullanıcı güvenliği gibi bazı sorular ortaktır. Araç hangi ortamda hareket edecek, hangi kuvvetlere maruz kalacak, nasıl duracak ve nasıl yön değiştirecek?</p>
+<p>Kara aracında tekerlek-zemin teması ve fren, teknede yüzme ve su direnci, hava aracında kaldırma ve sürüklenme, uzay aracında atmosfer dışı hareket koşulları önemlidir. Bu ayrımlar sınıflandırmayı sağlar; bir ortamın ilkesi diğerine olduğu gibi aktarılamaz. Örneğin kanat biçimi havada kaldırmaya katkı verir, ancak tekne tasarımında aynı görevde değildir.</p>
+<p>Tasarımda hız tek başına başarı değildir. Güvenlik, erişilebilirlik, enerji, bakım, çevre etkisi ve kullanım amacı birlikte değerlendirilir. Tasarım önerisi geliştirirken hangi koşulun varsayıldığı açıkça belirtilir; masa üstü maket gerçek araç sertifikası veya güvenlik kanıtı sayılmaz.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/8/8-6-1.svg" width="760" height="330" alt="Güvenlik, hareket, enerji, çevre ve kullanıcı ölçütlerinin ulaşım aracı tasarımındaki ilişkisi." loading="lazy" style="min-width:600px;display:block;max-width:none;width:100%;height:auto;margin:auto"></div><figcaption>Ulaşım tasarımında ortak ölçütler <a href="/ortak/img/teknoloji/8/8-6-1.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Bisiklette fren ve reflektör görünürlüğü güvenli ulaşımı destekler.</li><li>Teknede gövde biçimi su içinde denge ve hareketi etkiler.</li><li>Uçakta kanat ve gövde hava akışına göre tasarlanır.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Ortam</th><th scope="col">Önemli ilke</th><th scope="col">Örnek soru</th></tr></thead><tbody><tr><th scope="row">Kara</th><td>Tekerlek, tutunma, fren</td><td>Zemin eğiminde durabilir mi?</td></tr><tr><th scope="row">Su</th><td>Yüzme, denge, sürüklenme</td><td>Yükte devrilme eğilimi var mı?</td></tr><tr><th scope="row">Hava</th><td>Kaldırma, sürüklenme</td><td>Akış biçimi nasıl etkiler?</td></tr><tr><th scope="row">Uzay</th><td>Yönelim ve itki</td><td>Atmosfer olmadan hareket nasıl sağlanır?</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Güvenli bisiklet taşıyıcısı</h3><p>Bisiklete küçük bir okul çantası takılacak; denge ve görünürlük korunmalı.</p><ol><li>Taşınacak yükü ve bisikletin kullanım koşulunu tanımla.</li><li>Taşıyıcının ağırlık merkezi ve bağlantı noktalarını incele.</li><li>Görünürlüğü kapatmayan ve tekerleğe yaklaşmayan taslak çiz.</li><li>Küçük maket üzerinde denge ve bağlantı kontrolü yap; gerçek sürüş denemesi yapma.</li><li>Güvenlik risklerini ve daha ileri test gereksinimini not et.</li></ol><p><strong>Sonuç:</strong> Araç tasarım ilkeleri kullanım amacı ve güvenlikle birlikte ele alınır; sınıf maketi gerçek bisiklette güvenli kullanım onayı vermez.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<p>Dört ulaşım ortamından bir araç seçin; hangi kuvvet/ortam koşulunun tasarım kararını etkilediğini karşılaştırma tablosuyla açıklayın.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<p>Ulaşım aracı konsept dosyası: hedef yolcu/yük, ortam, güvenlik ve çevre ölçütleriyle özgün araç taslağı üretin.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Ulaşım aracında yüksek hız neden tek başına iyi tasarım ölçütü olamaz?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Araç güvenli durma ve yön değiştirme, yolcu güvenliği, enerji tüketimi, erişilebilirlik ve çevresel etkilerle birlikte değerlendirilmelidir. Hız bu ölçütlerden yalnız biridir.</p><p>Birden fazla güvenlik ve çevre ölçütü verir.</p></details><p>Aşağıdaki okul durumu için hangi ek bilgi ilk kararını değiştirebilir: Bir kara aracı ıslak zeminde duramıyor.? Açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Önce bu durumu yaşayan farklı kullanıcıların deneyimini ve kullanım koşullarını gözlerim. Önerdiğim değişikliği küçük prototipte dener, araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek. ölçütüne göre kaydederim. Yeni veri tahminimi desteklemiyorsa çözümü yeniden düzenlerim.</p><p>Kullanıcı kanıtı, ölçüt ve revizyon bağlantısı kurulur.</p></details><p>Şu ikinci durumda tasarım kararını nasıl sınarsın: Hız ölçümü güvenli olmayan şekilde denenmek isteniyor.? Bir ölçüt ve beklenen gözlemi yaz.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Ölçülebilir bir ölçüt seçer ve deneme koşulunu sabit tutarım. Örneğin model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.; sonra gözlemi, yorumdan ayrı kaydeder ve örneklemin sınırını belirtirim.</p><p>Uygulanabilir ölçüt, gözlem ve yorum ayrımı belirtilir.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Her ulaşım aracında aynı hareket ilkesi geçerlidir. <strong>Doğrusu:</strong> Ortam, kaldırma, yüzme, tutunma ve yön kontrolünü değiştirir.</li><li><strong>Yanlış:</strong> En hızlı araç en başarılı tasarımdır. <strong>Doğrusu:</strong> Güvenlik ve çevre etkisi de değerlendirilir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li aria-current="page">Ulaşım Araçlarının Tasarım İlkeleri</li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/ulasim-araclarini-siniflandirma/">Ulaşım Araçlarını Sınıflandırma</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/cok-ortamli-arac-tasarimi/">Farklı Ortamlarda Çalışan Araç Tasarımı</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/ulasim-teknolojileri-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/teknoloji-tasarim-dersi/unite/1451">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Ortam, araç tasarımında farklı fizik koşulları oluşturur.</li>
+            <li>Güvenlik, denge, enerji ve kullanıcı gereksinimi birlikte düşünülür.</li>
+            <li>Maket gerçek araç güvenliğini kanıtlamaz.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Kolay başlangıç kartında gözlem: Bisiklet çantası arka reflektörü kapatıyor. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Ulaşım ortamı hareketin fiziksel koşulunu değiştirir; güvenli çözüm buna göre biçimlenir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.”. Bisiklet çantası arka reflektörü kapatıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Kolay başlangıç kartında gözlem: Tekne modeli yük eklenince yana yatıyor. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Hız kadar durma, denge ve yön kontrolü de yolcu güvenliğini belirler. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.”. Tekne modeli yük eklenince yana yatıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Kolay başlangıç kartında gözlem: Kâğıt uçak kanat değişikliğiyle farklı sürede düşüyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Maket yalnız belli koşulu temsil eder; gerçek araç güvenliği uzmanlık ve kapsamlı test gerektirir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.”. Kâğıt uçak kanat değişikliğiyle farklı sürede düşüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Kolay başlangıç kartında gözlem: Uzay aracı maketinde yön değişimi açıklanmamış. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanım amacı ve yük koşulu tasarım ölçütlerini belirler; bağlam olmadan tasarım kararları değerlendirilemez. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.”. Uzay aracı maketinde yön değişimi açıklanmamış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Kolay başlangıç kartında gözlem: Bir kara aracı ıslak zeminde duramıyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Ulaşım ortamı hareketin fiziksel koşulunu değiştirir; güvenli çözüm buna göre biçimlenir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.”. Bir kara aracı ıslak zeminde duramıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Kolay başlangıç kartında gözlem: Tekne gövdesi suya batıyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Hız kadar durma, denge ve yön kontrolü de yolcu güvenliğini belirler. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.”. Tekne gövdesi suya batıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Kolay başlangıç kartında gözlem: Uçak modelinde kanat simetrisi bozulmuş. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Maket yalnız belli koşulu temsil eder; gerçek araç güvenliği uzmanlık ve kapsamlı test gerektirir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.”. Uçak modelinde kanat simetrisi bozulmuş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Kolay başlangıç kartında gözlem: Araç tasarımında enerji tüketimi yok sayılmış. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Kullanım amacı ve yük koşulu tasarım ölçütlerini belirler; bağlam olmadan tasarım kararları değerlendirilemez. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.”. Araç tasarımında enerji tüketimi yok sayılmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Kolay başlangıç kartında gözlem: Yük taşıyıcı tekerleğe yaklaşıyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Ulaşım ortamı hareketin fiziksel koşulunu değiştirir; güvenli çözüm buna göre biçimlenir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.”. Yük taşıyıcı tekerleğe yaklaşıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Kolay başlangıç kartında gözlem: Yolcu aracı giriş basamağı erişimi zor. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Hız kadar durma, denge ve yön kontrolü de yolcu güvenliğini belirler. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.”. Yolcu aracı giriş basamağı erişimi zor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Kolay başlangıç kartında gözlem: Hız ölçümü güvenli olmayan şekilde denenmek isteniyor. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Maket yalnız belli koşulu temsil eder; gerçek araç güvenliği uzmanlık ve kapsamlı test gerektirir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.”. Hız ölçümü güvenli olmayan şekilde denenmek isteniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Kolay başlangıç kartında gözlem: Denge merkezi yükle birlikte değişiyor. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanım amacı ve yük koşulu tasarım ölçütlerini belirler; bağlam olmadan tasarım kararları değerlendirilemez. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.”. Denge merkezi yükle birlikte değişiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Kolay başlangıç kartında gözlem: Bir modelde fren ve yön kontrolü bulunmuyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Ulaşım ortamı hareketin fiziksel koşulunu değiştirir; güvenli çözüm buna göre biçimlenir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.”. Bir modelde fren ve yön kontrolü bulunmuyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Kolay başlangıç kartında gözlem: Tasarım yalnız görünüş üzerinden puanlanıyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Hız kadar durma, denge ve yön kontrolü de yolcu güvenliğini belirler. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.”. Tasarım yalnız görünüş üzerinden puanlanıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Kolay başlangıç kartında gözlem: Bisiklet çantası arka reflektörü kapatıyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak."
+    ],
+    "dogru": 1,
+    "aciklama": "Maket yalnız belli koşulu temsil eder; gerçek araç güvenliği uzmanlık ve kapsamlı test gerektirir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.”. Bisiklet çantası arka reflektörü kapatıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Orta düzey karşılaştırma durumunda: Tekne modeli yük eklenince yana yatıyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak."
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanım amacı ve yük koşulu tasarım ölçütlerini belirler; bağlam olmadan tasarım kararları değerlendirilemez. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.”. Tekne modeli yük eklenince yana yatıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Orta düzey karşılaştırma durumunda: Kâğıt uçak kanat değişikliğiyle farklı sürede düşüyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Ulaşım ortamı hareketin fiziksel koşulunu değiştirir; güvenli çözüm buna göre biçimlenir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.”. Kâğıt uçak kanat değişikliğiyle farklı sürede düşüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Orta düzey karşılaştırma durumunda: Uzay aracı maketinde yön değişimi açıklanmamış. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Hız kadar durma, denge ve yön kontrolü de yolcu güvenliğini belirler. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.”. Uzay aracı maketinde yön değişimi açıklanmamış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Orta düzey karşılaştırma durumunda: Bir kara aracı ıslak zeminde duramıyor. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Maket yalnız belli koşulu temsil eder; gerçek araç güvenliği uzmanlık ve kapsamlı test gerektirir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.”. Bir kara aracı ıslak zeminde duramıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Orta düzey karşılaştırma durumunda: Tekne gövdesi suya batıyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Kullanım amacı ve yük koşulu tasarım ölçütlerini belirler; bağlam olmadan tasarım kararları değerlendirilemez. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.”. Tekne gövdesi suya batıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Orta düzey karşılaştırma durumunda: Uçak modelinde kanat simetrisi bozulmuş. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Ulaşım ortamı hareketin fiziksel koşulunu değiştirir; güvenli çözüm buna göre biçimlenir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.”. Uçak modelinde kanat simetrisi bozulmuş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Orta düzey karşılaştırma durumunda: Araç tasarımında enerji tüketimi yok sayılmış. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Hız kadar durma, denge ve yön kontrolü de yolcu güvenliğini belirler. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.”. Araç tasarımında enerji tüketimi yok sayılmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Orta düzey karşılaştırma durumunda: Yolcu aracı giriş basamağı erişimi zor. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Maket yalnız belli koşulu temsil eder; gerçek araç güvenliği uzmanlık ve kapsamlı test gerektirir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.”. Yolcu aracı giriş basamağı erişimi zor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Orta düzey karşılaştırma durumunda: Hız ölçümü güvenli olmayan şekilde denenmek isteniyor. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek."
+    ],
+    "dogru": 3,
+    "aciklama": "Kullanım amacı ve yük koşulu tasarım ölçütlerini belirler; bağlam olmadan tasarım kararları değerlendirilemez. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.”. Hız ölçümü güvenli olmayan şekilde denenmek isteniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Orta düzey karşılaştırma durumunda: Araç farklı ortamda aynı gövdeyle kullanılacak. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Ulaşım ortamı hareketin fiziksel koşulunu değiştirir; güvenli çözüm buna göre biçimlenir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.”. Araç farklı ortamda aynı gövdeyle kullanılacak. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Orta düzey karşılaştırma durumunda: Denge merkezi yükle birlikte değişiyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Hız kadar durma, denge ve yön kontrolü de yolcu güvenliğini belirler. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.”. Denge merkezi yükle birlikte değişiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Orta düzey karşılaştırma durumunda: Bir modelde fren ve yön kontrolü bulunmuyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Maket yalnız belli koşulu temsil eder; gerçek araç güvenliği uzmanlık ve kapsamlı test gerektirir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.”. Bir modelde fren ve yön kontrolü bulunmuyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Orta düzey karşılaştırma durumunda: Tasarım yalnız görünüş üzerinden puanlanıyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Kullanım amacı ve yük koşulu tasarım ölçütlerini belirler; bağlam olmadan tasarım kararları değerlendirilemez. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.”. Tasarım yalnız görünüş üzerinden puanlanıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Orta düzey karşılaştırma durumunda: Bisiklet çantası arka reflektörü kapatıyor. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Ulaşım ortamı hareketin fiziksel koşulunu değiştirir; güvenli çözüm buna göre biçimlenir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.”. Bisiklet çantası arka reflektörü kapatıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Orta düzey karşılaştırma durumunda: Tekne modeli yük eklenince yana yatıyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Hız kadar durma, denge ve yön kontrolü de yolcu güvenliğini belirler. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.”. Tekne modeli yük eklenince yana yatıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Zor düzeyde birden çok kısıt varken: Kâğıt uçak kanat değişikliğiyle farklı sürede düşüyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak."
+    ],
+    "dogru": 1,
+    "aciklama": "Maket yalnız belli koşulu temsil eder; gerçek araç güvenliği uzmanlık ve kapsamlı test gerektirir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.”. Kâğıt uçak kanat değişikliğiyle farklı sürede düşüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Zor düzeyde birden çok kısıt varken: Uzay aracı maketinde yön değişimi açıklanmamış. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanım amacı ve yük koşulu tasarım ölçütlerini belirler; bağlam olmadan tasarım kararları değerlendirilemez. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.”. Uzay aracı maketinde yön değişimi açıklanmamış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Zor düzeyde birden çok kısıt varken: Bir kara aracı ıslak zeminde duramıyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek."
+    ],
+    "dogru": 3,
+    "aciklama": "Ulaşım ortamı hareketin fiziksel koşulunu değiştirir; güvenli çözüm buna göre biçimlenir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.”. Bir kara aracı ıslak zeminde duramıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Zor düzeyde birden çok kısıt varken: Uçak modelinde kanat simetrisi bozulmuş. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak."
+    ],
+    "dogru": 1,
+    "aciklama": "Hız kadar durma, denge ve yön kontrolü de yolcu güvenliğini belirler. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.”. Uçak modelinde kanat simetrisi bozulmuş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Zor düzeyde birden çok kısıt varken: Araç tasarımında enerji tüketimi yok sayılmış. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Maket yalnız belli koşulu temsil eder; gerçek araç güvenliği uzmanlık ve kapsamlı test gerektirir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.”. Araç tasarımında enerji tüketimi yok sayılmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Zor düzeyde birden çok kısıt varken: Yük taşıyıcı tekerleğe yaklaşıyor. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Kullanım amacı ve yük koşulu tasarım ölçütlerini belirler; bağlam olmadan tasarım kararları değerlendirilemez. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.”. Yük taşıyıcı tekerleğe yaklaşıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Zor düzeyde birden çok kısıt varken: Yolcu aracı giriş basamağı erişimi zor. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Ulaşım ortamı hareketin fiziksel koşulunu değiştirir; güvenli çözüm buna göre biçimlenir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.”. Yolcu aracı giriş basamağı erişimi zor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Zor düzeyde birden çok kısıt varken: Hız ölçümü güvenli olmayan şekilde denenmek isteniyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Hız kadar durma, denge ve yön kontrolü de yolcu güvenliğini belirler. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.”. Hız ölçümü güvenli olmayan şekilde denenmek isteniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Zor düzeyde birden çok kısıt varken: Araç farklı ortamda aynı gövdeyle kullanılacak. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Maket yalnız belli koşulu temsil eder; gerçek araç güvenliği uzmanlık ve kapsamlı test gerektirir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.”. Araç farklı ortamda aynı gövdeyle kullanılacak. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Zor düzeyde birden çok kısıt varken: Denge merkezi yükle birlikte değişiyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek."
+    ],
+    "dogru": 3,
+    "aciklama": "Kullanım amacı ve yük koşulu tasarım ölçütlerini belirler; bağlam olmadan tasarım kararları değerlendirilemez. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.”. Denge merkezi yükle birlikte değişiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Zor düzeyde birden çok kısıt varken: Bir modelde fren ve yön kontrolü bulunmuyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Ulaşım ortamı hareketin fiziksel koşulunu değiştirir; güvenli çözüm buna göre biçimlenir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.”. Bir modelde fren ve yön kontrolü bulunmuyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Zor düzeyde birden çok kısıt varken: Tasarım yalnız görünüş üzerinden puanlanıyor. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Hız kadar durma, denge ve yön kontrolü de yolcu güvenliğini belirler. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.”. Tasarım yalnız görünüş üzerinden puanlanıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Zor düzeyde birden çok kısıt varken: Bisiklet çantası arka reflektörü kapatıyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Maket yalnız belli koşulu temsil eder; gerçek araç güvenliği uzmanlık ve kapsamlı test gerektirir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.”. Bisiklet çantası arka reflektörü kapatıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Zor düzeyde birden çok kısıt varken: Tekne modeli yük eklenince yana yatıyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Kullanım amacı ve yük koşulu tasarım ölçütlerini belirler; bağlam olmadan tasarım kararları değerlendirilemez. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.”. Tekne modeli yük eklenince yana yatıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Zor düzeyde birden çok kısıt varken: Uzay aracı maketinde yön değişimi açıklanmamış. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Ulaşım ortamı hareketin fiziksel koşulunu değiştirir; güvenli çözüm buna göre biçimlenir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.”. Uzay aracı maketinde yön değişimi açıklanmamış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Bir kara aracı ıslak zeminde duramıyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak."
+    ],
+    "dogru": 1,
+    "aciklama": "Hız kadar durma, denge ve yön kontrolü de yolcu güvenliğini belirler. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.”. Bir kara aracı ıslak zeminde duramıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Tekne gövdesi suya batıyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Maket yalnız belli koşulu temsil eder; gerçek araç güvenliği uzmanlık ve kapsamlı test gerektirir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.”. Tekne gövdesi suya batıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Uçak modelinde kanat simetrisi bozulmuş. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Kullanım amacı ve yük koşulu tasarım ölçütlerini belirler; bağlam olmadan tasarım kararları değerlendirilemez. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.”. Uçak modelinde kanat simetrisi bozulmuş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Araç tasarımında enerji tüketimi yok sayılmış. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Ulaşım ortamı hareketin fiziksel koşulunu değiştirir; güvenli çözüm buna göre biçimlenir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.”. Araç tasarımında enerji tüketimi yok sayılmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Yük taşıyıcı tekerleğe yaklaşıyor. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Hız kadar durma, denge ve yön kontrolü de yolcu güvenliğini belirler. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.”. Yük taşıyıcı tekerleğe yaklaşıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Yolcu aracı giriş basamağı erişimi zor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Maket yalnız belli koşulu temsil eder; gerçek araç güvenliği uzmanlık ve kapsamlı test gerektirir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.”. Yolcu aracı giriş basamağı erişimi zor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Hız ölçümü güvenli olmayan şekilde denenmek isteniyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Kullanım amacı ve yük koşulu tasarım ölçütlerini belirler; bağlam olmadan tasarım kararları değerlendirilemez. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Ortamın fizik koşullarını, kullanıcıyı ve güvenlik ölçütlerini birlikte incelemek.”. Hız ölçümü güvenli olmayan şekilde denenmek isteniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Araç farklı ortamda aynı gövdeyle kullanılacak. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek.",
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak."
+    ],
+    "dogru": 1,
+    "aciklama": "Ulaşım ortamı hareketin fiziksel koşulunu değiştirir; güvenli çözüm buna göre biçimlenir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Araç fikrini denge, yön, durma ve enerji gereksinimiyle gerekçelendirmek.”. Araç farklı ortamda aynı gövdeyle kullanılacak. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Denge merkezi yükle birlikte değişiyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "En yüksek hızı güvenliğin ve durma gereksiniminin önüne koymak.",
+      "Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.",
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Hız kadar durma, denge ve yön kontrolü de yolcu güvenliğini belirler. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Model denemesini sınırlı kabul edip gerçek kullanım güvenliği hakkında iddia kurmamak.”. Denge merkezi yükle birlikte değişiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ulaşım Araçlarının Tasarım İlkeleri — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Bir modelde fren ve yön kontrolü bulunmuyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Bir ortamda işe yarayan biçimi diğer ortama aynı şekilde aktarmak.",
+      "Görünüş beğenisini performans ölçütü olarak tek başına kullanmak.",
+      "Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.",
+      "Küçük maketle gerçek yolcu aracının güvenli olduğunu ilan etmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Maket yalnız belli koşulu temsil eder; gerçek araç güvenliği uzmanlık ve kapsamlı test gerektirir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Tasarım kararını hedeflenen ortam ve yük koşuluna göre uyarlamak.”. Bir modelde fren ve yön kontrolü bulunmuyor. bilgisi bu gerekçeyi sınar."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

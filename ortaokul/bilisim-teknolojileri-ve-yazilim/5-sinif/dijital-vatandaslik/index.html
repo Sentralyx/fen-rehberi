@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dijital Vatandaşlık Uygulamaları – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Dijital kimlik çevrim içi tanıtımın, ayak izi ise işlemlerin geride bıraktığı kayıtlardır.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>5. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/5-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/5-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/5-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/5-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/5-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/5-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">‹ 5. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">💻</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="5. Sınıf Bilişim Teknolojileri ve Yazılım">Dijital Vatandaşlık Uygulamaları</h1></div>
+      <p>Dijital kimlik çevrim içi tanıtımın, ayak izi ise işlemlerin geride bıraktığı kayıtlardır.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Dijital vatandaşlık çevrim içi ortamda haklarına sahip çıkarken başkalarının haklarına da saygı göstermendir. Dijital kimlik, internet ortamında seni tanıtan kullanıcı adı, profil resmi ve başkalarının seni nasıl tanıdığıyla ilgili ipuçlarıdır. Dijital ayak izi, paylaşımların ve çevrim içi işlemlerin geride bırakabileceği kayıtlardır. Bir fotoğrafı sen gönderirsen doğrudan iz bırakırsın. Başka biri fotoğrafı senden habersiz paylaşabilir veya bir hizmet ziyaret bilgisi tutabilir. Bir içeriği silmek, başkasının kopyasının da silineceği anlamına gelmez.</p><p>Okul portalından görev almak dijital eğitim, çevrim içi kütüphaneden kaynak bulmak bilgiye erişim, kulüpte saygılı konuşmak dijital iletişim, toplantı için oy kullanmak katılımdır. E-ticaret mal ya da hizmetin internetten alınmasıdır; çocuklar alışverişi ve ödeme bilgilerini güvenilir yetişkin desteğiyle değerlendirir. Dijital kamu hizmetleri bazı belediye veya devlet işlerini internetten yürütmeye yarar; sınıf etkinliği için gerçek e-Devlet bilgileri kullanılmaz.</p><p>Bir paylaşım öncesi amaç, kitle, izin ve gerekli veriyi birlikte düşün. Arkadaşın fotoğrafının sınıf içinde gösterilmesine tamam demesi, açık sitede yayımlanmasına izin verdiği anlamına gelmez. Herkesin okuyabilmesi için görsele kısa alternatif metin eklemek ve yalnız renk kullanmadan önemli bilgiyi yazmak erişilebilirliği artırır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Paylaşmadan önce dört soru. Amaç: Bu bilgiyi niçin paylaşacağım? · Kitle: Kimlerin görmesi gerekiyor? · İzin: Fotoğraf ve içerik için onay var mı? · Gereken veri: Ad, konum ya da fotoğraf şart mı?"><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Paylaşmadan önce dört soru</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Amaç</text><text x="29" y="83" fill="#193649" font-size="13">Bu bilgiyi niçin paylaşacağım?</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Kitle</text><text x="29" y="171" fill="#193649" font-size="13">Kimlerin görmesi gerekiyor?</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">İzin</text><text x="29" y="259" fill="#193649" font-size="13">Fotoğraf ve içerik için onay var mı?</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Gereken veri</text><text x="29" y="347" fill="#193649" font-size="13">Ad, konum ya da fotoğraf şart mı?</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Paylaşmadan önce dört soru. Amaç: Bu bilgiyi niçin paylaşacağım? · Kitle: Kimlerin görmesi gerekiyor? · İzin: Fotoğraf ve içerik için onay var mı? · Gereken veri: Ad, konum ya da fotoğraf şart mı?</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Dijital vatandaşlık</th><td>İnternette hak, sorumluluk ve saygıyla davranma</td></tr><tr><th scope='row'>Dijital kimlik</th><td>Çevrim içi profilde kişiyi tanıtan özellikler</td></tr><tr><th scope='row'>Dijital ayak izi</th><td>İnternetteki etkinliklerin geride bırakabildiği kayıtlar</td></tr><tr><th scope='row'>Doğrudan bırakılan iz</th><td>Kullanıcının bilerek yayımladığı yorum veya içerik</td></tr><tr><th scope='row'>Dolaylı bırakılan iz</th><td>Kişi hakkında başkasının paylaşımı veya hizmetin kaydı</td></tr><tr><th scope='row'>Dijital eğitim</th><td>Çevrim içi ortamda eğitim materyaline veya göreve katılma</td></tr><tr><th scope='row'>Bilgiye erişim</th><td>Güvenilir kaynak veya arşive çevrim içi ulaşma</td></tr><tr><th scope='row'>Dijital iletişim</th><td>İnternet üzerinden yazı, ses veya görüntüyle iletişim</td></tr><tr><th scope='row'>Dijital katılım</th><td>Ortak bir karar veya etkinliğe dijital araçla katkı</td></tr><tr><th scope='row'>E-ticaret</th><td>Ürün veya hizmetin genel ağ üzerinden alınıp satılması</td></tr><tr><th scope='row'>Dijital kamu hizmeti</th><td>Bir belediye veya devlet işlemini çevrim içi yürütmeye yarayan hizmet</td></tr><tr><th scope='row'>İzin alma</th><td>Başkasının verisini belirli amaç ve kitleyle kullanmadan önce onay isteme</td></tr><tr><th scope='row'>Kitleyi sınırlandırma</th><td>Bir dosyayı sadece görmesi gereken kişilerle paylaşma</td></tr><tr><th scope='row'>Gerekli olanı paylaşma</th><td>İş için yeterli olan en az bilgiyi kullanma</td></tr><tr><th scope='row'>Erişilebilir içerik</th><td>Bilgiyi farklı ihtiyaçları olan kişilerin de okuyabileceği biçimde sunma</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Uygulama 1</h3><p>Sınıf grubunda paylaşım seç</p><ol><li>Mesajın amacını belirle</li><li>Görecek kişileri seç</li><li>Gereksiz adları çıkar</li></ol><p><strong>Sonuç</strong> Ders notunu yalnız ilgili sınıfın erişimine açabilirsin.</p><h3>Uygulama 2</h3><p>Dijital kimlik kartı tasarla</p><ol><li>Gerçek olmayan takma ad uydur</li><li>Gerçek fotoğraf yerine bir şekil seç</li><li>Profil ile eski yorumun farkını yaz</li></ol><p><strong>Sonuç</strong> Profil kimliğin parçası, eski yorum ayak izi olabilir.</p><h3>Uygulama 3</h3><p>Erişilebilir duyuru yap</p><ol><li>Tarihi metinle yaz</li><li>Görsele durumu anlatan kısa açıklama ekle</li><li>Başkasına okutarak anlaşılıp anlaşılmadığına bak</li></ol><p><strong>Sonuç</strong> Bilgi tek bir renk veya görüntüye bağlı kalmaz.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<h3>Problemi çöz</h3><p>Okul pazarı için çevrim içi duyuru yapmanı istediler.</p><ol><li>Ne yazılacağını belirle</li><li>Ad ve yüz paylaşmadan ilk taslağı kur</li><li>Yayın kitlesini seç</li><li>Öğretmenle kontrol et</li></ol><details><summary>Örnek çözüm ve kontrol</summary><p>Örnek duyuru: «Cumartesi 11.00, okul çok amaçlı salonu.» Kişi listesi gerekmez. İlgili okul kanalı tercih edilir.</p><p>Amaç, kitle ve gerekli veri birer puan.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Bir içeriği silmek ayak izini niçin kesin olarak yok etmez?</p><details><summary>Örnek cevap ve ölçütler</summary><p>İçeriğin kopyası, ekran görüntüsü veya başka kayıtları kalmış olabilir.</p><p>En az bir bağımsız kopya örneği ve nedeni.</p></details><p>Bir izin örneğinde neden paylaşım kitlesini de yazarsın?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Sınıf içinde gösterme izni okul sitesinde herkese gösterme iznini içermez. Kitle değişince izin yeniden sorulur.</p><p>İki kitle ve yeniden izin.</p></details><p>Dijital katılım ile dijital kamu hizmetine birer örnek ver.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Okulun anketinde etkinlik seçmek katılım, belediyenin resmî sitesinden başvuru durumu öğrenmek kamu hizmeti örneğidir.</p><p>İki örnek ve amaçlarının ayrımı.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<p>Herkese açık bağlantıyı özel paylaşım sanma. Bir izin farklı amaç ve kitlelere kendiliğinden yayılmaz.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/bilisim-teknolojilerinin-siniflandirilmasi/">Bilişim Teknolojilerinin Sınıflandırılması</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/etkiler-ve-dijital-saglik/">Bilişim Teknolojilerinin Etkileri ve Dijital Sağlık</a></li><li aria-current="page">Dijital Vatandaşlık Uygulamaları</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/yapay-zeka-temel-kavramlar/">Yapay Zekâda Temel Kavram ve Özellikler</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/bilgisayar-sistemleri/">Bilgisayar Sistemlerinin Kullanımı</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/dosya-ve-klasor-yonetimi/">Dosya ve Klasör Yönetimi</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/bilisim-teknolojilerinin-hayatimizdaki-yeri-degerlendirme/">Bilişim Teknolojilerinin Hayatımızdaki Yeri · Tema Değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/674">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 15–27</a></li><li><a href="https://www.kvkk.gov.tr/Icerik/7890/-KVKK-Okulda-Projesi-Basladi">KVKK Okulda</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Dijital kimlik çevrim içi tanıtımın, ayak izi ise işlemlerin geride bıraktığı kayıtlardır.</li>
+            <li>Herkese açık bağlantıyı özel paylaşım sanma. Bir izin farklı amaç ve kitlelere kendiliğinden yayılmaz.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "İnternette hak, sorumluluk ve saygıyla davranma Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Dijital kimlik",
+      "Gerekli olanı paylaşma",
+      "Dijital vatandaşlık",
+      "Kitleyi sınırlandırma"
+    ],
+    "dogru": 2,
+    "aciklama": "İnternette hak, sorumluluk ve saygıyla davranma. Dijital yurttaşlık, çevrim içi haklarla sorumlulukları birlikte düşünür."
+  },
+  {
+    "soru": "Çevrim içi profilde kişiyi tanıtan özellikler Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Erişilebilir içerik",
+      "Doğrudan bırakılan iz",
+      "Dijital kimlik",
+      "Dijital vatandaşlık"
+    ],
+    "dogru": 2,
+    "aciklama": "Çevrim içi profilde kişiyi tanıtan özellikler. Bu öğeler kullanıcının çevrim içi görünümünü oluşturur."
+  },
+  {
+    "soru": "İnternetteki etkinliklerin geride bırakabildiği kayıtlar Hangi terimle karşılanır?",
+    "secenekler": [
+      "Dijital eğitim",
+      "Gerekli olanı paylaşma",
+      "Dijital iletişim",
+      "Dijital ayak izi"
+    ],
+    "dogru": 3,
+    "aciklama": "İnternetteki etkinliklerin geride bırakabildiği kayıtlar. Yorum ve yüklemeler geçmiş çevrim içi etkinliğin izleridir."
+  },
+  {
+    "soru": "Kullanıcının bilerek yayımladığı yorum veya içerik Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Dijital kimlik",
+      "Dijital eğitim",
+      "Bilgiye erişim",
+      "Doğrudan bırakılan iz"
+    ],
+    "dogru": 3,
+    "aciklama": "Kullanıcının bilerek yayımladığı yorum veya içerik. Yayını doğrudan öğrencinin eylemi oluşturdu."
+  },
+  {
+    "soru": "Kişi hakkında başkasının paylaşımı veya hizmetin kaydı Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Dolaylı bırakılan iz",
+      "Dijital katılım",
+      "Doğrudan bırakılan iz",
+      "Dijital eğitim"
+    ],
+    "dogru": 0,
+    "aciklama": "Kişi hakkında başkasının paylaşımı veya hizmetin kaydı. Öğrenci bu bilgiyi ayrıca yayımlamadığı hâlde kullanım kaydı oluşabilir."
+  },
+  {
+    "soru": "Çevrim içi ortamda eğitim materyaline veya göreve katılma Hangi terimle karşılanır?",
+    "secenekler": [
+      "Dijital ayak izi",
+      "Dolaylı bırakılan iz",
+      "Dijital eğitim",
+      "Dijital kamu hizmeti"
+    ],
+    "dogru": 2,
+    "aciklama": "Çevrim içi ortamda eğitim materyaline veya göreve katılma. Ortam eğitim amacına hizmet ediyor."
+  },
+  {
+    "soru": "Güvenilir kaynak veya arşive çevrim içi ulaşma Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Dijital iletişim",
+      "Dijital kamu hizmeti",
+      "Doğrudan bırakılan iz",
+      "Bilgiye erişim"
+    ],
+    "dogru": 3,
+    "aciklama": "Güvenilir kaynak veya arşive çevrim içi ulaşma. Dijital araç kaynak bulmayı sağlar."
+  },
+  {
+    "soru": "İnternet üzerinden yazı, ses veya görüntüyle iletişim Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Dijital iletişim",
+      "Bilgiye erişim",
+      "Dijital kamu hizmeti",
+      "E-ticaret"
+    ],
+    "dogru": 0,
+    "aciklama": "İnternet üzerinden yazı, ses veya görüntüyle iletişim. Mesaj alışverişi belirleyici kullanım biçimidir."
+  },
+  {
+    "soru": "Ortak bir karar veya etkinliğe dijital araçla katkı Hangi terimle karşılanır?",
+    "secenekler": [
+      "İzin alma",
+      "Dijital iletişim",
+      "Dijital eğitim",
+      "Dijital katılım"
+    ],
+    "dogru": 3,
+    "aciklama": "Ortak bir karar veya etkinliğe dijital araçla katkı. Çevrim içi araç ortak karara katılmayı sağlar."
+  },
+  {
+    "soru": "Ürün veya hizmetin genel ağ üzerinden alınıp satılması Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Kitleyi sınırlandırma",
+      "E-ticaret",
+      "Dijital katılım",
+      "Dijital iletişim"
+    ],
+    "dogru": 1,
+    "aciklama": "Ürün veya hizmetin genel ağ üzerinden alınıp satılması. İşlem bir alışverişe ilişkindir."
+  },
+  {
+    "soru": "Bir belediye veya devlet işlemini çevrim içi yürütmeye yarayan hizmet Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "E-ticaret",
+      "Erişilebilir içerik",
+      "Dijital iletişim",
+      "Dijital kamu hizmeti"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir belediye veya devlet işlemini çevrim içi yürütmeye yarayan hizmet. Kullanılan hizmet bir kamu kurumunun işlem veya bilgi kanalıdır."
+  },
+  {
+    "soru": "Başkasının verisini belirli amaç ve kitleyle kullanmadan önce onay isteme Hangi terimle karşılanır?",
+    "secenekler": [
+      "İzin alma",
+      "Dijital katılım",
+      "E-ticaret",
+      "Gerekli olanı paylaşma"
+    ],
+    "dogru": 0,
+    "aciklama": "Başkasının verisini belirli amaç ve kitleyle kullanmadan önce onay isteme. İzin belirli kullanım içindir; farklı paylaşım farklı değerlendirme ister."
+  },
+  {
+    "soru": "Bir dosyayı sadece görmesi gereken kişilerle paylaşma Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Dijital vatandaşlık",
+      "E-ticaret",
+      "Kitleyi sınırlandırma",
+      "Dijital kamu hizmeti"
+    ],
+    "dogru": 2,
+    "aciklama": "Bir dosyayı sadece görmesi gereken kişilerle paylaşma. Gereksiz izleyici erişimini azaltmak paylaşımı kontrol eder."
+  },
+  {
+    "soru": "İş için yeterli olan en az bilgiyi kullanma Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "E-ticaret",
+      "Dijital kimlik",
+      "Gerekli olanı paylaşma",
+      "Dijital vatandaşlık"
+    ],
+    "dogru": 2,
+    "aciklama": "İş için yeterli olan en az bilgiyi kullanma. Toplam, amacı karşılar ve kişisel ayrıntı yayılmaz."
+  },
+  {
+    "soru": "Bilgiyi farklı ihtiyaçları olan kişilerin de okuyabileceği biçimde sunma Hangi terimle karşılanır?",
+    "secenekler": [
+      "Erişilebilir içerik",
+      "İzin alma",
+      "Dijital kamu hizmeti",
+      "Gerekli olanı paylaşma"
+    ],
+    "dogru": 0,
+    "aciklama": "Bilgiyi farklı ihtiyaçları olan kişilerin de okuyabileceği biçimde sunma. Önemli anlam yalnız renge bırakılmaz."
+  },
+  {
+    "soru": "Bir öğrenci okul grubunda tartışırken başkasının hakkını ve kendi güvenliğini gözetiyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Dijital kimlik",
+      "Dijital vatandaşlık",
+      "Kitleyi sınırlandırma",
+      "Gerekli olanı paylaşma"
+    ],
+    "dogru": 1,
+    "aciklama": "Dijital yurttaşlık, çevrim içi haklarla sorumlulukları birlikte düşünür."
+  },
+  {
+    "soru": "Bir portalda takma ad, simge ve öğrenciye ayrılmış profil görünür. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Dijital vatandaşlık",
+      "Doğrudan bırakılan iz",
+      "Erişilebilir içerik",
+      "Dijital kimlik"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu öğeler kullanıcının çevrim içi görünümünü oluşturur."
+  },
+  {
+    "soru": "Öğrenci geçmiş yorumlarını ve yüklediği dosyaları listeliyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Dijital ayak izi",
+      "Dijital eğitim",
+      "Gerekli olanı paylaşma",
+      "Dijital iletişim"
+    ],
+    "dogru": 0,
+    "aciklama": "Yorum ve yüklemeler geçmiş çevrim içi etkinliğin izleridir."
+  },
+  {
+    "soru": "Bir öğrenci kulüp duyurusuna kendisi bir yorum ekliyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Doğrudan bırakılan iz",
+      "Bilgiye erişim",
+      "Dijital eğitim",
+      "Dijital kimlik"
+    ],
+    "dogru": 0,
+    "aciklama": "Yayını doğrudan öğrencinin eylemi oluşturdu."
+  },
+  {
+    "soru": "Bir oyun kullanılan cihaz bilgilerini kendi kayıtlarında tutuyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Doğrudan bırakılan iz",
+      "Dolaylı bırakılan iz",
+      "Dijital katılım",
+      "Dijital eğitim"
+    ],
+    "dogru": 1,
+    "aciklama": "Öğrenci bu bilgiyi ayrıca yayımlamadığı hâlde kullanım kaydı oluşabilir."
+  },
+  {
+    "soru": "Öğretmen portalda okuma görevi veriyor ve öğrenci cevap yazıyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Dijital kamu hizmeti",
+      "Dijital ayak izi",
+      "Dijital eğitim",
+      "Dolaylı bırakılan iz"
+    ],
+    "dogru": 2,
+    "aciklama": "Ortam eğitim amacına hizmet ediyor."
+  },
+  {
+    "soru": "Öğrenci kütüphanenin sayısal kataloğundan bir kitabı arıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Dijital iletişim",
+      "Dijital kamu hizmeti",
+      "Doğrudan bırakılan iz",
+      "Bilgiye erişim"
+    ],
+    "dogru": 3,
+    "aciklama": "Dijital araç kaynak bulmayı sağlar."
+  },
+  {
+    "soru": "İki öğrenci görev paylaşımı için saygılı kısa mesajlar gönderiyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "E-ticaret",
+      "Dijital iletişim",
+      "Bilgiye erişim",
+      "Dijital kamu hizmeti"
+    ],
+    "dogru": 1,
+    "aciklama": "Mesaj alışverişi belirleyici kullanım biçimidir."
+  },
+  {
+    "soru": "Sınıf, gezi günü için okulun onaylı anketinde oy veriyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Dijital katılım",
+      "İzin alma",
+      "Dijital iletişim",
+      "Dijital eğitim"
+    ],
+    "dogru": 0,
+    "aciklama": "Çevrim içi araç ortak karara katılmayı sağlar."
+  },
+  {
+    "soru": "Aile okul için gereken malzemeyi ödeme ve teslim koşulunu okuyarak çevrim içi alıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Dijital katılım",
+      "E-ticaret",
+      "Dijital iletişim",
+      "Kitleyi sınırlandırma"
+    ],
+    "dogru": 1,
+    "aciklama": "İşlem bir alışverişe ilişkindir."
+  },
+  {
+    "soru": "Bir yetişkin belediyenin resmî kanalından duyuru veya başvuru bilgisini kontrol ediyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Dijital kamu hizmeti",
+      "E-ticaret",
+      "Erişilebilir içerik",
+      "Dijital iletişim"
+    ],
+    "dogru": 0,
+    "aciklama": "Kullanılan hizmet bir kamu kurumunun işlem veya bilgi kanalıdır."
+  },
+  {
+    "soru": "Öğrenci kulüp fotoğrafını okul sitesinde paylaşmadan ilgili kişilerin ve öğretmenin onayını soruyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Dijital katılım",
+      "İzin alma",
+      "Gerekli olanı paylaşma",
+      "E-ticaret"
+    ],
+    "dogru": 1,
+    "aciklama": "İzin belirli kullanım içindir; farklı paylaşım farklı değerlendirme ister."
+  },
+  {
+    "soru": "Sınıf sunumunun bağlantısı herkese değil grubun öğretmenine açılıyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Kitleyi sınırlandırma",
+      "Dijital kamu hizmeti",
+      "E-ticaret",
+      "Dijital vatandaşlık"
+    ],
+    "dogru": 0,
+    "aciklama": "Gereksiz izleyici erişimini azaltmak paylaşımı kontrol eder."
+  },
+  {
+    "soru": "Etkinlikte katılımcı sayısı gerekirken tam ad listesi yerine yalnız toplam sayı bildiriliyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Dijital vatandaşlık",
+      "Dijital kimlik",
+      "Gerekli olanı paylaşma",
+      "E-ticaret"
+    ],
+    "dogru": 2,
+    "aciklama": "Toplam, amacı karşılar ve kişisel ayrıntı yayılmaz."
+  },
+  {
+    "soru": "Afişte kırmızı işarete ek olarak etkinliğin kapalı olduğunu yazan bir etiket yer alıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Dijital kamu hizmeti",
+      "Erişilebilir içerik",
+      "Gerekli olanı paylaşma",
+      "İzin alma"
+    ],
+    "dogru": 1,
+    "aciklama": "Önemli anlam yalnız renge bırakılmaz."
+  },
+  {
+    "soru": "Bir profil herkese açık değil ama bir arkadaş kapalı gruptaki fotoğrafın kopyasını dışarı gönderdi. Ne anlaşılıyor?",
+    "secenekler": [
+      "Profil gizliyse kimse dosyaya izin sormaz",
+      "Gruba giriş her dış paylaşımı da izinli yapar",
+      "Fotoğraf yalnız eski grupta kalır",
+      "Görünürlük ayarı kopya alınmasını kesin olarak önlemeyebilir"
+    ],
+    "dogru": 3,
+    "aciklama": "Kitle sınırı erişimi daraltır. İçerik bir üye tarafından kopyalanırsa yeni bir ayak izi oluşabilir."
+  },
+  {
+    "soru": "Sınıf anketinde gezi günü belirlenecek; kimliği doğrulamak için okul hesabı kullanılıyor. Sonuçta hangi veri herkese açık panoya konabilir?",
+    "secenekler": [
+      "Hesap adları ve zaman damgaları",
+      "Öğrenci adı ile sınıf numarası",
+      "Her öğrencinin oy verdiği gün",
+      "Her seçeneğin oy toplamı"
+    ],
+    "dogru": 3,
+    "aciklama": "Seçim sonucu için toplamlar yeterlidir. Kimlerin ne seçtiğini yaymak gereksiz özel veri paylaşımı olur."
+  },
+  {
+    "soru": "Bir afiş etkinliğin yerini yalnız kırmızı noktayla işaretliyor. Okul, hem renk ayrımı zor olan hem haritayı göremeyen öğrenciyi desteklemek istiyor. Ne eklenmeli?",
+    "secenekler": [
+      "Kırmızının daha parlak sürümü",
+      "Konumu gösteren açık yer adı ve kısa alternatif metin",
+      "Konum bilgisini yalnız simge biçiminde tekrar etmek",
+      "Noktanın yerini göstermeyen başka dekor"
+    ],
+    "dogru": 1,
+    "aciklama": "Yer adı ve metin açıklaması, konumu renk ve görüntüye bağlı kalmadan aktarır."
+  },
+  {
+    "soru": "I. Bir öğrenci kulüp duyurusuna kendisi bir yorum ekliyor.\nII. Sınıf, gezi günü için okulun onaylı anketinde oy veriyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Bilgiye erişim. II — Dijital katılım.",
+      "I — Doğrudan bırakılan iz. II — Dijital katılım.",
+      "I — Doğrudan bırakılan iz. II — Dijital kimlik.",
+      "I — Dijital katılım. II — Doğrudan bırakılan iz."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Yayını doğrudan öğrencinin eylemi oluşturdu. II. Çevrim içi araç ortak karara katılmayı sağlar."
+  },
+  {
+    "soru": "I. Bir oyun kullanılan cihaz bilgilerini kendi kayıtlarında tutuyor.\nII. Öğrenci kulüp fotoğrafını okul sitesinde paylaşmadan ilgili kişilerin ve öğretmenin onayını soruyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Dijital katılım. II — Dijital eğitim.",
+      "I — Dijital eğitim. II — İzin alma.",
+      "I — Dolaylı bırakılan iz. II — İzin alma.",
+      "I — Dolaylı bırakılan iz. II — Doğrudan bırakılan iz."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Öğrenci bu bilgiyi ayrıca yayımlamadığı hâlde kullanım kaydı oluşabilir. II. İzin belirli kullanım içindir; farklı paylaşım farklı değerlendirme ister."
+  },
+  {
+    "soru": "I. Öğretmen portalda okuma görevi veriyor ve öğrenci cevap yazıyor.\nII. Aile okul için gereken malzemeyi ödeme ve teslim koşulunu okuyarak çevrim içi alıyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Dijital eğitim. II — E-ticaret.",
+      "I — Dijital ayak izi. II — E-ticaret.",
+      "I — Dijital eğitim. II — Dijital kamu hizmeti.",
+      "I — E-ticaret. II — Dolaylı bırakılan iz."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Ortam eğitim amacına hizmet ediyor. II. İşlem bir alışverişe ilişkindir."
+  },
+  {
+    "soru": "I. Öğrenci kütüphanenin sayısal kataloğundan bir kitabı arıyor.\nII. Öğrenci kulüp fotoğrafını okul sitesinde paylaşmadan ilgili kişilerin ve öğretmenin onayını soruyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — İzin alma. II — Bilgiye erişim.",
+      "I — Bilgiye erişim. II — Dijital iletişim.",
+      "I — Bilgiye erişim. II — İzin alma.",
+      "I — Doğrudan bırakılan iz. II — İzin alma."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Dijital araç kaynak bulmayı sağlar. II. İzin belirli kullanım içindir; farklı paylaşım farklı değerlendirme ister."
+  },
+  {
+    "soru": "I. İki öğrenci görev paylaşımı için saygılı kısa mesajlar gönderiyor.\nII. Afişte kırmızı işarete ek olarak etkinliğin kapalı olduğunu yazan bir etiket yer alıyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Dijital iletişim. II — Erişilebilir içerik.",
+      "I — Dijital iletişim. II — Dijital kamu hizmeti.",
+      "I — E-ticaret. II — Bilgiye erişim.",
+      "I — Bilgiye erişim. II — Erişilebilir içerik."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Mesaj alışverişi belirleyici kullanım biçimidir. II. Önemli anlam yalnız renge bırakılmaz."
+  },
+  {
+    "soru": "I. Sınıf, gezi günü için okulun onaylı anketinde oy veriyor.\nII. Sınıf sunumunun bağlantısı herkese değil grubun öğretmenine açılıyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Dijital katılım. II — Kitleyi sınırlandırma.",
+      "I — Dijital katılım. II — Dijital eğitim.",
+      "I — İzin alma. II — Kitleyi sınırlandırma.",
+      "I — Kitleyi sınırlandırma. II — Dijital iletişim."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Çevrim içi araç ortak karara katılmayı sağlar. II. Gereksiz izleyici erişimini azaltmak paylaşımı kontrol eder."
+  },
+  {
+    "soru": "I. Aile okul için gereken malzemeyi ödeme ve teslim koşulunu okuyarak çevrim içi alıyor.\nII. Afişte kırmızı işarete ek olarak etkinliğin kapalı olduğunu yazan bir etiket yer alıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Dijital iletişim. II — Erişilebilir içerik.",
+      "I — E-ticaret. II — Kitleyi sınırlandırma.",
+      "I — E-ticaret. II — Erişilebilir içerik.",
+      "I — Erişilebilir içerik. II — E-ticaret."
+    ],
+    "dogru": 2,
+    "aciklama": "I. İşlem bir alışverişe ilişkindir. II. Önemli anlam yalnız renge bırakılmaz."
+  },
+  {
+    "soru": "I. Bir yetişkin belediyenin resmî kanalından duyuru veya başvuru bilgisini kontrol ediyor.\nII. Öğrenci geçmiş yorumlarını ve yüklediği dosyaları listeliyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Erişilebilir içerik. II — Dijital iletişim.",
+      "I — Dijital iletişim. II — Dijital ayak izi.",
+      "I — Dijital kamu hizmeti. II — Dijital ayak izi.",
+      "I — Dijital kamu hizmeti. II — E-ticaret."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Kullanılan hizmet bir kamu kurumunun işlem veya bilgi kanalıdır. II. Yorum ve yüklemeler geçmiş çevrim içi etkinliğin izleridir."
+  },
+  {
+    "soru": "I. Öğrenci kulüp fotoğrafını okul sitesinde paylaşmadan ilgili kişilerin ve öğretmenin onayını soruyor.\nII. Bir öğrenci okul grubunda tartışırken başkasının hakkını ve kendi güvenliğini gözetiyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — İzin alma. II — Dijital vatandaşlık.",
+      "I — Dijital katılım. II — Dijital vatandaşlık.",
+      "I — Dijital vatandaşlık. II — E-ticaret.",
+      "I — İzin alma. II — Gerekli olanı paylaşma."
+    ],
+    "dogru": 0,
+    "aciklama": "I. İzin belirli kullanım içindir; farklı paylaşım farklı değerlendirme ister. II. Dijital yurttaşlık, çevrim içi haklarla sorumlulukları birlikte düşünür."
+  },
+  {
+    "soru": "I. Sınıf sunumunun bağlantısı herkese değil grubun öğretmenine açılıyor.\nII. Öğrenci geçmiş yorumlarını ve yüklediği dosyaları listeliyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Kitleyi sınırlandırma. II — E-ticaret.",
+      "I — Dijital ayak izi. II — Kitleyi sınırlandırma.",
+      "I — Dijital vatandaşlık. II — Dijital ayak izi.",
+      "I — Kitleyi sınırlandırma. II — Dijital ayak izi."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Gereksiz izleyici erişimini azaltmak paylaşımı kontrol eder. II. Yorum ve yüklemeler geçmiş çevrim içi etkinliğin izleridir."
+  },
+  {
+    "soru": "I. Etkinlikte katılımcı sayısı gerekirken tam ad listesi yerine yalnız toplam sayı bildiriliyor.\nII. Öğretmen portalda okuma görevi veriyor ve öğrenci cevap yazıyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Dijital kimlik. II — Dijital eğitim.",
+      "I — Gerekli olanı paylaşma. II — Dijital vatandaşlık.",
+      "I — Gerekli olanı paylaşma. II — Dijital eğitim.",
+      "I — E-ticaret. II — Dijital kimlik."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Toplam, amacı karşılar ve kişisel ayrıntı yayılmaz. II. Ortam eğitim amacına hizmet ediyor."
+  },
+  {
+    "soru": "I. Afişte kırmızı işarete ek olarak etkinliğin kapalı olduğunu yazan bir etiket yer alıyor.\nII. Bir öğrenci kulüp duyurusuna kendisi bir yorum ekliyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Doğrudan bırakılan iz. II — İzin alma.",
+      "I — Gerekli olanı paylaşma. II — Doğrudan bırakılan iz.",
+      "I — Erişilebilir içerik. II — Doğrudan bırakılan iz.",
+      "I — Erişilebilir içerik. II — Dijital kamu hizmeti."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Önemli anlam yalnız renge bırakılmaz. II. Yayını doğrudan öğrencinin eylemi oluşturdu."
+  },
+  {
+    "soru": "Bir gezi fotoğrafına herkes sınıfta bakabiliyor. Kulüp onu açık sitede yayımlamak istiyor.\nYeni durumda hangi adım gerekir?",
+    "secenekler": [
+      "E-ticaret",
+      "Dijital katılım",
+      "Kitleyi sınırlandırma",
+      "İzin alma"
+    ],
+    "dogru": 3,
+    "aciklama": "İzin, kullanımın amacına ve kitlesine bağlıdır."
+  },
+  {
+    "soru": "Bir gezi fotoğrafına herkes sınıfta bakabiliyor. Kulüp onu açık sitede yayımlamak istiyor.\nYalnız ortalama katılımcı sayısını duyurmak hangi ilkeye uyar?",
+    "secenekler": [
+      "Dijital kamu hizmeti",
+      "Dolaylı bırakılan iz",
+      "Bilgiye erişim",
+      "Gerekli olanı paylaşma"
+    ],
+    "dogru": 3,
+    "aciklama": "Amacı karşılayan toplam, kişisel ayrıntı paylaşmayı gerektirmez."
+  },
+  {
+    "soru": "Portal profilinin adını ve eski yorumların listesini iki kutuya yazıyorsun.\nProfil kutusunun başlığı hangisi?",
+    "secenekler": [
+      "Dijital iletişim",
+      "Dijital kimlik",
+      "Bilgiye erişim",
+      "Dijital ayak izi"
+    ],
+    "dogru": 1,
+    "aciklama": "Profil öğeleri dijital kimliği görünür kılar."
+  },
+  {
+    "soru": "Portal profilinin adını ve eski yorumların listesini iki kutuya yazıyorsun.\nEski yorumların bütünü hangi kavramla ilişkilidir?",
+    "secenekler": [
+      "Bilgiye erişim",
+      "Dijital ayak izi",
+      "Dijital kamu hizmeti",
+      "Dijital kimlik"
+    ],
+    "dogru": 1,
+    "aciklama": "Yorum geçmişi çevrim içi etkinliğin ayak izidir."
+  },
+  {
+    "soru": "Afişin kapalı günleri yalnız kırmızı gösteriyor. Sesli okuyan arkadaş tabloyu anlamıyor.\nBilgiyi hangi değişiklik taşır?",
+    "secenekler": [
+      "Kırmızıyı koyulaştırmak",
+      "Tüm renklere aynı anlamı vermek",
+      "Renk yanında «kapalı» yazmak",
+      "Tabloyu resme çevirmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Yazı, renk ayrımı olmadan da bilgiyi iletir."
+  },
+  {
+    "soru": "Afişin kapalı günleri yalnız kırmızı gösteriyor. Sesli okuyan arkadaş tabloyu anlamıyor.\nBu iyileştirme hangi ilkeye girer?",
+    "secenekler": [
+      "Kitleyi sınırlandırma",
+      "Erişilebilir içerik",
+      "Dijital katılım",
+      "Dijital iletişim"
+    ],
+    "dogru": 1,
+    "aciklama": "Birden çok algılama yoluyla bilgi vermek erişilebilirliği artırır."
+  },
+  {
+    "soru": "Ekip çevrim içi anketle etkinlik gününe karar verdi. Bir aile de internetten malzeme aldı.\nİlk kullanım hangi başlıktadır?",
+    "secenekler": [
+      "Dijital kamu hizmeti",
+      "Dijital iletişim",
+      "Dijital eğitim",
+      "Dijital katılım"
+    ],
+    "dogru": 3,
+    "aciklama": "Anket ortak bir karara katılım sağlar."
+  },
+  {
+    "soru": "Ekip çevrim içi anketle etkinlik gününe karar verdi. Bir aile de internetten malzeme aldı.\nİkinci kullanım hangi başlıktadır?",
+    "secenekler": [
+      "Dijital katılım",
+      "E-ticaret",
+      "Bilgiye erişim",
+      "Dijital kamu hizmeti"
+    ],
+    "dogru": 1,
+    "aciklama": "Ürün internetten satın alınmıştır."
+  },
+  {
+    "soru": "Bir öğrenci yorumunu kendi yazıyor. Uygulama ziyaret saatini sisteminde tutuyor.\nİlk kayıt hangi tür izdir?",
+    "secenekler": [
+      "Dijital kimlik",
+      "Bilgiye erişim",
+      "Dolaylı bırakılan iz",
+      "Doğrudan bırakılan iz"
+    ],
+    "dogru": 3,
+    "aciklama": "Yorumu kullanıcı kendisi oluşturur."
+  },
+  {
+    "soru": "Bir öğrenci yorumunu kendi yazıyor. Uygulama ziyaret saatini sisteminde tutuyor.\nİkinci kayıt hangi tür izdir?",
+    "secenekler": [
+      "Doğrudan bırakılan iz",
+      "E-ticaret",
+      "Dijital eğitim",
+      "Dolaylı bırakılan iz"
+    ],
+    "dogru": 3,
+    "aciklama": "Ziyaret kaydı hizmetin sistemi tarafından oluşabilir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

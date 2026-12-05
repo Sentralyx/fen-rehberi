@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blok Tabanlı Programlama Ortamına Giriş – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Blok tabanlı ortam, komutları sürükleyerek bir araya getirip program akışını görmeyi sağlar.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/6-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">‹ 6. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🧩</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="6. Sınıf Bilişim Teknolojileri ve Yazılım">Blok Tabanlı Programlama Ortamına Giriş</h1></div>
+      <p>Blok tabanlı ortam, komutları sürükleyerek bir araya getirip program akışını görmeyi sağlar.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Blok tabanlı ortam, komutları sürükleyerek bir araya getirip program akışını görmeyi sağlar. Sahne ürünün göründüğü alan, karakter veya kukla ekrandaki nesnedir. Olay bloğu başlangıcı belirler; sıralı komutlar hareketi yürütür. Koşul bir duruma göre karar verir, döngü komutları tekrarlar. Fonksiyon, sık kullanılan komutları adlandırılmış bir parçada toplar. Blokların şekilleri ve bağlantıları hangi komutların birlikte kullanılabileceğine dair ipucu verir. Programı çalıştırmadan önce mantığı izlemek ve küçük parçalarla denemek hata bulmayı kolaylaştırır.</p><p>Günlük yaşam: Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir. Aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır. Döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Blok Tabanlı Programlama Ortamına Giriş. Amaç: Sahne · Bilgi/araç: Karakter/kukla · Uygulama: Olay bloğu · Kontrol: Sıralı komut"><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Blok Tabanlı Programlama Ortamına Giriş</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Amaç</text><text x="29" y="83" fill="#193649" font-size="13">Sahne</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Bilgi/araç</text><text x="29" y="171" fill="#193649" font-size="13">Karakter/kukla</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Uygulama</text><text x="29" y="259" fill="#193649" font-size="13">Olay bloğu</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Kontrol</text><text x="29" y="347" fill="#193649" font-size="13">Sıralı komut</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Blok Tabanlı Programlama Ortamına Giriş. Amaç: Sahne · Bilgi/araç: Karakter/kukla · Uygulama: Olay bloğu · Kontrol: Sıralı komut</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Sahne</th><td>Karakter ve olayların göründüğü çalışma alanıdır.</td></tr><tr><th scope='row'>Karakter/kukla</th><td>Programın hareket ettirdiği veya konuşturduğu nesnedir.</td></tr><tr><th scope='row'>Olay bloğu</th><td>Programın hangi olayla başlayacağını belirtir.</td></tr><tr><th scope='row'>Sıralı komut</th><td>İşlemlerin belirlenen sırayla yürütülmesidir.</td></tr><tr><th scope='row'>Koşul</th><td>Bir duruma göre farklı işlem seçer.</td></tr><tr><th scope='row'>Döngü</th><td>Komut grubunu belirli koşul veya sayıda tekrarlar.</td></tr><tr><th scope='row'>Fonksiyon</th><td>Adlandırılmış, yeniden kullanılabilir komut grubudur.</td></tr><tr><th scope='row'>Blok uyumu</th><td>Şekil ve bağlantı kurallarıyla geçerli komut dizisini gösterir.</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Örnek 1</h3><p>Sahneyi ve karakteri seç.</p><p>Bu adımın gerekçesi: Karakter ve olayların göründüğü çalışma alanıdır.</p><h3>Örnek 2</h3><p>Başlama olayını yerleştir; komutları istenen sırada bağla.</p><p>Bu adımın gerekçesi: Programın hareket ettirdiği veya konuşturduğu nesnedir.</p><h3>Örnek 3</h3><p>Koşul/döngü/fonksiyon gerekip gerekmediğine karar ver.</p><p>Bu adımın gerekçesi: Programın hangi olayla başlayacağını belirtir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<p>Bir karakteri başlat, sağa hareket ettir ve konuşma balonu göster.</p><details><summary>Örnek çözüm ve kontrol</summary><p>Komutları olay bloğunun altına doğru sırayla tak.</p><p>Bir komutu çıkarıp çalıştır; değişen davranışı not et.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Blokların şekil/bağlantı uyumu program yazmayı nasıl kolaylaştırır?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Sahneyi ve karakteri seç. Örneğin Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir. Aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır. Döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Döngü ile fonksiyonun amaç farkını örnekle açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Karakter/kukla kavramı burada önemlidir; Programın hareket ettirdiği veya konuşturduğu nesnedir.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Bir blok programındaki akış hatasını nasıl ararsın?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Önce sahneyi ve karakteri seç. Ardından koşul/döngü/fonksiyon gerekip gerekmediğine karar ver. Bu sıra amaca uygun sonucu kontrol etmeyi sağlar.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li>Koşul bloğunu sıralı komut gibi kullanmak.</li><li>Durdurma koşulu olmayan döngüyü fark etmemek.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li aria-current="page">Blok Tabanlı Programlama Ortamına Giriş</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/blok-tabanli-ortamda-tasarim-ve-programlama/">Blok Tabanlı Ortamda Tasarım ve Programlama</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/yapay-zeka-destekli-urun-gelistirme-ve-sunum/">Yapay Zekâ Destekli Ürün Geliştirme ve Sunum</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/yazilim-tasarimi-ve-programlama-degerlendirmesi/">Tema değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/688">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 107–113</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Blok tabanlı ortam, komutları sürükleyerek bir araya getirip program akışını görmeyi sağlar.</li>
+            <li>Uygulama sırası: Sahneyi ve karakteri seç. Başlama olayını yerleştir; komutları istenen sırada bağla.</li>
+            <li>Sık yapılan hata: Koşul bloğunu sıralı komut gibi kullanmak.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "“Karakter ve olayların göründüğü çalışma alanıdır.” tanımı hangi kavramı anlatır?",
+    "secenekler": [
+      "Koşul",
+      "Sıralı komut",
+      "Sahne",
+      "Olay bloğu"
+    ],
+    "dogru": 2,
+    "aciklama": "Sahne, karakter ve olayların göründüğü çalışma alanıdır."
+  },
+  {
+    "soru": "Bir kavram kartında şu açıklama yazıyor: Programın hareket ettirdiği veya konuşturduğu nesnedir. Kartın başlığı hangisi olmalıdır?",
+    "secenekler": [
+      "Karakter/kukla",
+      "Koşul",
+      "Sıralı komut",
+      "Döngü"
+    ],
+    "dogru": 0,
+    "aciklama": "Karakter/kukla, programın hareket ettirdiği veya konuşturduğu nesnedir."
+  },
+  {
+    "soru": "Ders notundaki “Programın hangi olayla başlayacağını belirtir.” cümlesi hangi terimle tamamlanır?",
+    "secenekler": [
+      "Koşul",
+      "Fonksiyon",
+      "Olay bloğu",
+      "Döngü"
+    ],
+    "dogru": 2,
+    "aciklama": "Olay bloğu, programın hangi olayla başlayacağını belirtir."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş konusunda şu özelliğe sahip kavram hangisidir: İşlemlerin belirlenen sırayla yürütülmesidir.",
+    "secenekler": [
+      "Blok uyumu",
+      "Döngü",
+      "Fonksiyon",
+      "Sıralı komut"
+    ],
+    "dogru": 3,
+    "aciklama": "Sıralı komut, i̇şlemlerin belirlenen sırayla yürütülmesidir."
+  },
+  {
+    "soru": "Aşağıdaki seçeneklerden hangisi şu açıklamaya karşılık gelir: Bir duruma göre farklı işlem seçer.",
+    "secenekler": [
+      "Blok uyumu",
+      "Koşul",
+      "Sahne",
+      "Fonksiyon"
+    ],
+    "dogru": 1,
+    "aciklama": "Koşul, bir duruma göre farklı işlem seçer."
+  },
+  {
+    "soru": "Bir öğrenci kavramı “Komut grubunu belirli koşul veya sayıda tekrarlar.” diye tanımlıyor. Hangi terimi anlatıyor?",
+    "secenekler": [
+      "Blok uyumu",
+      "Döngü",
+      "Karakter/kukla",
+      "Sahne"
+    ],
+    "dogru": 1,
+    "aciklama": "Döngü, komut grubunu belirli koşul veya sayıda tekrarlar."
+  },
+  {
+    "soru": "Sözlükte “Adlandırılmış, yeniden kullanılabilir komut grubudur.” yazıyor. Bu tanımın karşılığı nedir?",
+    "secenekler": [
+      "Olay bloğu",
+      "Sahne",
+      "Karakter/kukla",
+      "Fonksiyon"
+    ],
+    "dogru": 3,
+    "aciklama": "Fonksiyon, adlandırılmış, yeniden kullanılabilir komut grubudur."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş çalışma kartında Şekil ve bağlantı kurallarıyla geçerli komut dizisini gösterir. bilgisi hangi başlığın altına yazılır?",
+    "secenekler": [
+      "Karakter/kukla",
+      "Olay bloğu",
+      "Sıralı komut",
+      "Blok uyumu"
+    ],
+    "dogru": 3,
+    "aciklama": "Blok uyumu, şekil ve bağlantı kurallarıyla geçerli komut dizisini gösterir."
+  },
+  {
+    "soru": "Öğretmen Karakter ve olayların göründüğü çalışma alanıdır. ifadesini tahtaya yazdı. Hangi kavramı açıklıyor?",
+    "secenekler": [
+      "Sahne",
+      "Koşul",
+      "Sıralı komut",
+      "Olay bloğu"
+    ],
+    "dogru": 0,
+    "aciklama": "Sahne, karakter ve olayların göründüğü çalışma alanıdır."
+  },
+  {
+    "soru": "Tanım-eşleştirme etkinliğinde “Programın hareket ettirdiği veya konuşturduğu nesnedir.” hangi seçenekle eşleşir?",
+    "secenekler": [
+      "Koşul",
+      "Sıralı komut",
+      "Döngü",
+      "Karakter/kukla"
+    ],
+    "dogru": 3,
+    "aciklama": "Karakter/kukla, programın hareket ettirdiği veya konuşturduğu nesnedir."
+  },
+  {
+    "soru": "Programın hangi olayla başlayacağını belirtir. özelliğini taşıyan araç veya durum hangi kavramla adlandırılır?",
+    "secenekler": [
+      "Döngü",
+      "Koşul",
+      "Fonksiyon",
+      "Olay bloğu"
+    ],
+    "dogru": 3,
+    "aciklama": "Olay bloğu, programın hangi olayla başlayacağını belirtir."
+  },
+  {
+    "soru": "Kavram haritasında İşlemlerin belirlenen sırayla yürütülmesidir. açıklaması hangi düğüme bağlanır?",
+    "secenekler": [
+      "Blok uyumu",
+      "Fonksiyon",
+      "Döngü",
+      "Sıralı komut"
+    ],
+    "dogru": 3,
+    "aciklama": "Sıralı komut, i̇şlemlerin belirlenen sırayla yürütülmesidir."
+  },
+  {
+    "soru": "Bir bilgi kartı doğru biçimde Bir duruma göre farklı işlem seçer. diyorsa başlıkta ne yazmalıdır?",
+    "secenekler": [
+      "Sahne",
+      "Koşul",
+      "Fonksiyon",
+      "Blok uyumu"
+    ],
+    "dogru": 1,
+    "aciklama": "Koşul, bir duruma göre farklı işlem seçer."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş ünitesinde Komut grubunu belirli koşul veya sayıda tekrarlar. tanımı hangi terime aittir?",
+    "secenekler": [
+      "Döngü",
+      "Sahne",
+      "Karakter/kukla",
+      "Blok uyumu"
+    ],
+    "dogru": 0,
+    "aciklama": "Döngü, komut grubunu belirli koşul veya sayıda tekrarlar."
+  },
+  {
+    "soru": "Hangi seçenek Adlandırılmış, yeniden kullanılabilir komut grubudur. açıklamasını en doğru biçimde adlandırır?",
+    "secenekler": [
+      "Olay bloğu",
+      "Sahne",
+      "Fonksiyon",
+      "Karakter/kukla"
+    ],
+    "dogru": 2,
+    "aciklama": "Fonksiyon, adlandırılmış, yeniden kullanılabilir komut grubudur."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir Bu durumda hangi kavram olayın temel özelliğini açıklar?",
+    "secenekler": [
+      "Olay bloğu",
+      "Sıralı komut",
+      "Sahne",
+      "Koşul"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir durumu vardır. Sahne, çünkü karakter ve olayların göründüğü çalışma alanıdır."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır İhtiyaca uygun kararda önce hangi özellik dikkate alınmalıdır?",
+    "secenekler": [
+      "Koşul",
+      "Döngü",
+      "Karakter/kukla",
+      "Sıralı komut"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır durumu vardır. Karakter/kukla, çünkü programın hareket ettirdiği veya konuşturduğu nesnedir."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir Bu işi doğru tanımlayan kavram hangisidir?",
+    "secenekler": [
+      "Koşul",
+      "Döngü",
+      "Olay bloğu",
+      "Fonksiyon"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir durumu vardır. Olay bloğu, çünkü programın hangi olayla başlayacağını belirtir."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir Öğrenci hangi ölçüte göre seçim yapmalıdır?",
+    "secenekler": [
+      "Döngü",
+      "Fonksiyon",
+      "Sıralı komut",
+      "Blok uyumu"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir durumu vardır. Sıralı komut, çünkü i̇şlemlerin belirlenen sırayla yürütülmesidir."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır Hangi açıklama yapılan işlemi doğru yorumlar?",
+    "secenekler": [
+      "Blok uyumu",
+      "Sahne",
+      "Fonksiyon",
+      "Koşul"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır durumu vardır. Koşul, çünkü bir duruma göre farklı işlem seçer."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir Bu örnekte kullanılacak aracın hangi niteliği önemlidir?",
+    "secenekler": [
+      "Karakter/kukla",
+      "Sahne",
+      "Döngü",
+      "Blok uyumu"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir durumu vardır. Döngü, çünkü komut grubunu belirli koşul veya sayıda tekrarlar."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir Karar vermeden önce hangi bilgiyi karşılaştırmak gerekir?",
+    "secenekler": [
+      "Olay bloğu",
+      "Sahne",
+      "Karakter/kukla",
+      "Fonksiyon"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir durumu vardır. Fonksiyon, çünkü adlandırılmış, yeniden kullanılabilir komut grubudur."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır Öğrenci hangi uygulamayla amaca daha güvenli ulaşır?",
+    "secenekler": [
+      "Blok uyumu",
+      "Olay bloğu",
+      "Karakter/kukla",
+      "Sıralı komut"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır durumu vardır. Blok uyumu, çünkü şekil ve bağlantı kurallarıyla geçerli komut dizisini gösterir."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir Kayıttaki hangi özellik doğru sınıflandırmayı sağlar?",
+    "secenekler": [
+      "Sıralı komut",
+      "Koşul",
+      "Sahne",
+      "Olay bloğu"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir durumu vardır. Sahne, çünkü karakter ve olayların göründüğü çalışma alanıdır."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır Bu seçimi hangi tanımla gerekçelendirebiliriz?",
+    "secenekler": [
+      "Döngü",
+      "Karakter/kukla",
+      "Koşul",
+      "Sıralı komut"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır durumu vardır. Karakter/kukla, çünkü programın hareket ettirdiği veya konuşturduğu nesnedir."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir İlk olarak hangi kavramı belirlemek gerekir?",
+    "secenekler": [
+      "Koşul",
+      "Döngü",
+      "Fonksiyon",
+      "Olay bloğu"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir durumu vardır. Olay bloğu, çünkü programın hangi olayla başlayacağını belirtir."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir Sonucu doğru yorumlamak için hangi ölçüt kullanılır?",
+    "secenekler": [
+      "Blok uyumu",
+      "Fonksiyon",
+      "Sıralı komut",
+      "Döngü"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir durumu vardır. Sıralı komut, çünkü i̇şlemlerin belirlenen sırayla yürütülmesidir."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır Hangi adım amaca uygunluğu artırır?",
+    "secenekler": [
+      "Sahne",
+      "Koşul",
+      "Blok uyumu",
+      "Fonksiyon"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır durumu vardır. Koşul, çünkü bir duruma göre farklı işlem seçer."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir Bu durumda hangi bilgi gereksizdir ve dışarıda bırakılmalıdır?",
+    "secenekler": [
+      "Karakter/kukla",
+      "Sahne",
+      "Döngü",
+      "Blok uyumu"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir durumu vardır. Döngü, çünkü komut grubunu belirli koşul veya sayıda tekrarlar."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir Hangi özellik seçimin doğru olduğunu gösterir?",
+    "secenekler": [
+      "Karakter/kukla",
+      "Olay bloğu",
+      "Fonksiyon",
+      "Sahne"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir durumu vardır. Fonksiyon, çünkü adlandırılmış, yeniden kullanılabilir komut grubudur."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir Bir öğrenci “Olay bloğu ve Sahne aynı anlama gelir” diyor. Hangi değerlendirme doğrudur?",
+    "secenekler": [
+      "Olay bloğu",
+      "Sıralı komut",
+      "Sahne",
+      "Koşul"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Sahne karakter ve olayların göründüğü çalışma alanıdır."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır Amaç korunurken belirtilen sınırlamayı da gözeten seçim hangisidir?",
+    "secenekler": [
+      "Sıralı komut",
+      "Karakter/kukla",
+      "Döngü",
+      "Koşul"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Karakter/kukla programın hareket ettirdiği veya konuşturduğu nesnedir."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir Bir iddianın doğru olup olmadığını sınamak için hangi kavramı ayırt etmek gerekir?",
+    "secenekler": [
+      "Olay bloğu",
+      "Fonksiyon",
+      "Koşul",
+      "Döngü"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Olay bloğu programın hangi olayla başlayacağını belirtir."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir Hangi seçenek hem verilen amaca uyar hem de yanlış genellemeyi önler?",
+    "secenekler": [
+      "Sıralı komut",
+      "Döngü",
+      "Fonksiyon",
+      "Blok uyumu"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Sıralı komut i̇şlemlerin belirlenen sırayla yürütülmesidir."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır Öğrencinin kararını gerekçelendirmesi için hangi bilgi belirleyicidir?",
+    "secenekler": [
+      "Koşul",
+      "Sahne",
+      "Fonksiyon",
+      "Blok uyumu"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Koşul bir duruma göre farklı işlem seçer."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir İki seçenekten hangisi tanıma uyar; diğerinin eksik yanı nedir?",
+    "secenekler": [
+      "Karakter/kukla",
+      "Blok uyumu",
+      "Döngü",
+      "Sahne"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Döngü komut grubunu belirli koşul veya sayıda tekrarlar."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir Yanlış sonuca yol açabilecek varsayım hangisidir?",
+    "secenekler": [
+      "Fonksiyon",
+      "Sahne",
+      "Karakter/kukla",
+      "Olay bloğu"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Fonksiyon adlandırılmış, yeniden kullanılabilir komut grubudur."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır Kanıt ile tahmini birbirinden ayıran yorum hangisidir?",
+    "secenekler": [
+      "Blok uyumu",
+      "Olay bloğu",
+      "Karakter/kukla",
+      "Sıralı komut"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Blok uyumu şekil ve bağlantı kurallarıyla geçerli komut dizisini gösterir."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir Hangi bilgi olmadan güvenilir karar verilemez?",
+    "secenekler": [
+      "Sıralı komut",
+      "Sahne",
+      "Olay bloğu",
+      "Koşul"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Sahne karakter ve olayların göründüğü çalışma alanıdır."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır Bir sınıf arkadaşı farklı bir seçim öneriyor. Hangi ölçütle karşılaştırma yapmalısın?",
+    "secenekler": [
+      "Döngü",
+      "Karakter/kukla",
+      "Sıralı komut",
+      "Koşul"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Karakter/kukla programın hareket ettirdiği veya konuşturduğu nesnedir."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir Kullanıcı güvenliğini koruyan çıkarım hangisidir?",
+    "secenekler": [
+      "Döngü",
+      "Fonksiyon",
+      "Koşul",
+      "Olay bloğu"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Olay bloğu programın hangi olayla başlayacağını belirtir."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir Hangi seçenek hem veriye hem kullanım amacına dayanır?",
+    "secenekler": [
+      "Fonksiyon",
+      "Blok uyumu",
+      "Döngü",
+      "Sıralı komut"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Sıralı komut i̇şlemlerin belirlenen sırayla yürütülmesidir."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır Bir özelliği genellemeden önce hangi karşı örneği düşünmek gerekir?",
+    "secenekler": [
+      "Fonksiyon",
+      "Blok uyumu",
+      "Sahne",
+      "Koşul"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Koşul bir duruma göre farklı işlem seçer."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir Kararın sınırını doğru belirten değerlendirme hangisidir?",
+    "secenekler": [
+      "Sahne",
+      "Karakter/kukla",
+      "Blok uyumu",
+      "Döngü"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Döngü komut grubunu belirli koşul veya sayıda tekrarlar."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş: Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir Hangi gerekçe, benzer görünen iki kavramı ayırır?",
+    "secenekler": [
+      "Karakter/kukla",
+      "Fonksiyon",
+      "Olay bloğu",
+      "Sahne"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Fonksiyon adlandırılmış, yeniden kullanılabilir komut grubudur."
+  },
+  {
+    "soru": "Vaka (Blok Tabanlı Programlama Ortamına Giriş): Bir karakteri başlat, sağa hareket ettir ve konuşma balonu göster. Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir Sahne ile ilgili hangi karar amaç ve sınırlılığı birlikte karşılar?",
+    "secenekler": [
+      "Sıralı komut",
+      "Koşul",
+      "Sahne",
+      "Olay bloğu"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Sahne uygundur; karakter ve olayların göründüğü çalışma alanıdır."
+  },
+  {
+    "soru": "Bir ekip (Blok Tabanlı Programlama Ortamına Giriş) kapsamında şu işi planlıyor: Aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır Bir komutu çıkarıp çalıştır; değişen davranışı not et. Ekip kararını hangi kavramla gerekçelendirmelidir?",
+    "secenekler": [
+      "Döngü",
+      "Sıralı komut",
+      "Koşul",
+      "Karakter/kukla"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Karakter/kukla uygundur; programın hareket ettirdiği veya konuşturduğu nesnedir."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş vaka çözümü: Döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir Ekip hem ihtiyacı hem güvenli kullanım koşulunu gözetiyor. Hangi kavram seçimi açıklar?",
+    "secenekler": [
+      "Fonksiyon",
+      "Olay bloğu",
+      "Koşul",
+      "Döngü"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Olay bloğu uygundur; programın hangi olayla başlayacağını belirtir."
+  },
+  {
+    "soru": "İki bilgi birlikte değerlendiriliyor: Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir Ayrıca Adlandırılmış, yeniden kullanılabilir komut grubudur. Bu durumda hangi kavram sorunun çözümüne en doğrudan katkı verir?",
+    "secenekler": [
+      "Blok uyumu",
+      "Fonksiyon",
+      "Döngü",
+      "Sıralı komut"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Sıralı komut uygundur; i̇şlemlerin belirlenen sırayla yürütülmesidir."
+  },
+  {
+    "soru": "Senaryo (Blok Tabanlı Programlama Ortamına Giriş): Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir. Aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır. Döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir. Ekip hangi ölçütü kullanırsa sonucu amaca uygun ve güvenli değerlendirebilir?",
+    "secenekler": [
+      "Blok uyumu",
+      "Fonksiyon",
+      "Sahne",
+      "Koşul"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Koşul uygundur; bir duruma göre farklı işlem seçer."
+  },
+  {
+    "soru": "Bir grup Blok Tabanlı Programlama Ortamına Giriş projesinde Döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir gözlemliyor. Başarı ölçütü ve sınırlılığı birlikte düşününce hangi kavram öne çıkar?",
+    "secenekler": [
+      "Döngü",
+      "Sahne",
+      "Karakter/kukla",
+      "Blok uyumu"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Döngü uygundur; komut grubunu belirli koşul veya sayıda tekrarlar."
+  },
+  {
+    "soru": "Karar dosyası (Blok Tabanlı Programlama Ortamına Giriş): Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir Bir komutu çıkarıp çalıştır; değişen davranışı not et. Hangi açıklama kanıta dayanır?",
+    "secenekler": [
+      "Karakter/kukla",
+      "Sahne",
+      "Olay bloğu",
+      "Fonksiyon"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Fonksiyon uygundur; adlandırılmış, yeniden kullanılabilir komut grubudur."
+  },
+  {
+    "soru": "Vaka incelemesi (Blok Tabanlı Programlama Ortamına Giriş): Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir. Aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır. Döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir. Ekipten ilk önce doğru sınıflandırmayı yapması isteniyor. Hangi kavramı seçmelidir?",
+    "secenekler": [
+      "Karakter/kukla",
+      "Sıralı komut",
+      "Olay bloğu",
+      "Blok uyumu"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Blok uyumu uygundur; şekil ve bağlantı kurallarıyla geçerli komut dizisini gösterir."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş için hazırlanan ürün Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir koşuluyla karşılaşıyor. Hangi ölçüt, işe yarar sonucu güvenli sınırda tutar?",
+    "secenekler": [
+      "Olay bloğu",
+      "Koşul",
+      "Sahne",
+      "Sıralı komut"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Sahne uygundur; karakter ve olayların göründüğü çalışma alanıdır."
+  },
+  {
+    "soru": "Uygulama raporu (Blok Tabanlı Programlama Ortamına Giriş): Aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır Sonuç beklenenden farklıysa hangi kavram sorunun kaynağını bulmaya yardım eder?",
+    "secenekler": [
+      "Döngü",
+      "Karakter/kukla",
+      "Sıralı komut",
+      "Koşul"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Karakter/kukla uygundur; programın hareket ettirdiği veya konuşturduğu nesnedir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

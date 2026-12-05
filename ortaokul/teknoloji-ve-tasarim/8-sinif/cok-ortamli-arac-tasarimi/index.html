@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farklı Ortamlarda Çalışan Araç Tasarımı – 8. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="En az iki ortamda çalışması amaçlanan ulaşım aracı için malzeme, yöntem ve üretim sırasını planlayıp model oluşturur.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>8. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/8-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/8-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/turkce/8-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/8-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/8-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a href="/ortaokul/inkilap-tarihi/8-sinif/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>İnkılap</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">‹ 8. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🚆</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Farklı Ortamlarda Çalışan Araç Tasarımı</h1></div>
+      <p>En az iki ortamda çalışması amaçlanan ulaşım aracı için malzeme, yöntem ve üretim sırasını planlayıp model oluşturur.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Birden fazla ortamda kullanılacak araç tasarlamak, her ortamın koşullarını ayrı anlamayı gerektirir. Kara-su aracı için karada tekerlek veya palet zemine tutunmalı; suda gövde yeterli kaldırma sağlamalı ve su girişini azaltmalıdır. Geçiş biçimi, parçaların su içinde hareketi engelleyip engellemediği ve modelin devrilme riski önceden planlanır.</p>
+<p>İlk taslakta hangi iki ortamın seçildiği, taşıma amacı ve güvenlik sınırı yazılır. Malzeme seçerken suya dayanım, hafiflik, geri dönüştürülebilirlik ve birleştirme yöntemi karşılaştırılır. Üretim aşamaları sıraya konur: gövde, bağlantılar, hareket parçaları, sızdırmazlık ve etiket. Öğrenci gerçek suya elektronik cihaz koymaz; güvenli, öğretmen gözetimli model ve uygun tepsi kullanılır.</p>
+<p>Testler ayrı yapılır: kuru yüzeyde hareket; sığ ve güvenli su kabında yüzme ve denge; iki ortam arasındaki geçiş. Her turda bir ölçüt kaydedilir. Maket gerçek ulaşım aracı değildir; taşıma kapasitesi ve güvenlik iddiası model ölçeğinin sınırlarıyla açıklanır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/8/8-6-3.svg" width="760" height="330" alt="Kara ve su ortamı için tekerlek, yüzer gövde, sızdırmazlık ve geçiş test noktaları." loading="lazy" style="min-width:600px;display:block;max-width:none;width:100%;height:auto;margin:auto"></div><figcaption>Kara-su araç modeli: geçiş ve güvenlik parçaları <a href="/ortak/img/teknoloji/8/8-6-3.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Kurtarma aracı karada tekerlek ve sığ suda yüzen gövde kullanabilir.</li><li>Kıyı gözlem aracı için korozyon ve su sızdırmazlığı önem taşır.</li><li>Maket denemesi gerçek deniz koşulunu temsil etmez.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Parça/ölçüt</th><th scope="col">Kara koşulu</th><th scope="col">Su koşulu</th></tr></thead><tbody><tr><th scope="row">Hareket</th><td>Teker tutunması</td><td>Gövde yüzmesi</td></tr><tr><th scope="row">Gövde</th><td>Darbe dayanımı</td><td>Sızdırmazlık</td></tr><tr><th scope="row">Denge</th><td>Yük merkezde mi?</td><td>Devrilme eğilimi</td></tr><tr><th scope="row">Test</th><td>Düz yüzey mesafesi</td><td>Sığ kapta denge</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Kara-su kurtarma aracı modeli</h3><p>Küçük nesneyi masa üstü parkurda ve su tepsisinde taşıyan araç tasarlanacak.</p><ol><li>İki ortam ve taşınacak nesne için ölçütleri, güvenlik sınırını yaz.</li><li>Yüzer gövde ve teker yerleşimi için iki eskiz çiz.</li><li>Güvenli, hafif ve suya dayanıklı malzemeyi seç; bağlantı yöntemini belirle.</li><li>Gövdeyi ve tekerleri sırayla üret; sızdırmazlık ve keskin kenarı denetle.</li><li>Kara hareketi, yüzme dengesi ve geçişi ayrı kaydet; her seferinde tek düzeltme yap.</li></ol><p><strong>Sonuç:</strong> İki ortamda işlev için farklı gereksinimler dengelenir; model başarısı gerçek araç güvenliği veya taşıma kapasitesi iddiası oluşturmaz.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<p>Kara-hava veya kara-su aracı için gereksinim matrisi hazırlayın; her ortam için ayrı test ve ölçüt yazın.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<p>İki ortamlı araç maketi: güvenli malzemelerle model oluşturun; üretim adımları, test tablosu, başarısız deneme ve revizyonu sergileyin.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Bir kara-su aracı maketi iki ortamda çalışıyorsa gerçek ulaşım aracı olarak kullanıma hazır mıdır?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Hayır. Maket sınırlı ölçek ve koşullarda çalışır. Gerçek araç için dayanıklılık, yolcu güvenliği, malzeme, kontrol ve kapsamlı uzman testleri gerekir.</p><p>Model ile gerçek araç arasındaki ölçek ve güvenlik farkını belirtir.</p></details><p>Aşağıdaki okul durumu için hangi ek bilgi ilk kararını değiştirebilir: Elektronik bileşen su kabına yerleştirilmek isteniyor.? Açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Önce bu durumu yaşayan farklı kullanıcıların deneyimini ve kullanım koşullarını gözlerim. Önerdiğim değişikliği küçük prototipte dener, sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek. ölçütüne göre kaydederim. Yeni veri tahminimi desteklemiyorsa çözümü yeniden düzenlerim.</p><p>Kullanıcı kanıtı, ölçüt ve revizyon bağlantısı kurulur.</p></details><p>Şu ikinci durumda tasarım kararını nasıl sınarsın: Sığ su testinde kap devrilebilecek yerde.? Bir ölçüt ve beklenen gözlemi yaz.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Ölçülebilir bir ölçüt seçer ve deneme koşulunu sabit tutarım. Örneğin üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.; sonra gözlemi, yorumdan ayrı kaydeder ve örneklemin sınırını belirtirim.</p><p>Uygulanabilir ölçüt, gözlem ve yorum ayrımı belirtilir.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Kara-su tasarımında yalnız yüzmesi yeterlidir. <strong>Doğrusu:</strong> Kara hareketi, denge, geçiş ve güvenlik de sınanır.</li><li><strong>Yanlış:</strong> Maketin taşıdığı yük gerçek kapasiteyi gösterir. <strong>Doğrusu:</strong> Ölçekli model gerçek kapasite kanıtı değildir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/ulasim-araci-tasarim-prensipleri/">Ulaşım Araçlarının Tasarım İlkeleri</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/ulasim-araclarini-siniflandirma/">Ulaşım Araçlarını Sınıflandırma</a></li><li aria-current="page">Farklı Ortamlarda Çalışan Araç Tasarımı</li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/ulasim-teknolojileri-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/teknoloji-tasarim-dersi/unite/1451">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Her ortamın hareket ve güvenlik koşulu ayrı incelenir.</li>
+            <li>Malzeme ve üretim sırası işleve göre seçilir.</li>
+            <li>Testi ortam bazında yap; model sonucunu gerçek araca genelleme.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Kolay başlangıç kartında gözlem: Araç karada ilerliyor ama suya girince yan yatıyor. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Ortam değişince hareket ve denge koşulu da değişir; ayrı test tasarımın hangi bölümünün iyileşeceğini gösterir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.”. Araç karada ilerliyor ama suya girince yan yatıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Kolay başlangıç kartında gözlem: Su tepsisinde gövdeye sızıntı oluyor. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Malzeme özellikleri sızdırmazlık ve ağırlığı etkiler; koşulları kontrol etmek gerekir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.”. Su tepsisinde gövdeye sızıntı oluyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Kolay başlangıç kartında gözlem: Tekerlek yüzer gövdenin hareketini engelliyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Üretim sırası bağlantı ve testin güvenli biçimde yapılmasını sağlar. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.”. Tekerlek yüzer gövdenin hareketini engelliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Kolay başlangıç kartında gözlem: Modelde keskin kenar bulunuyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak."
+    ],
+    "dogru": 2,
+    "aciklama": "Model yalnız tasarım fikrini sınırlı koşulda inceler; gerçek araç için kapsamlı güvenlik değerlendirmesi gerekir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.”. Modelde keskin kenar bulunuyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Kolay başlangıç kartında gözlem: Elektronik bileşen su kabına yerleştirilmek isteniyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Ortam değişince hareket ve denge koşulu da değişir; ayrı test tasarımın hangi bölümünün iyileşeceğini gösterir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.”. Elektronik bileşen su kabına yerleştirilmek isteniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Kolay başlangıç kartında gözlem: Malzeme suyu emip ağırlaşıyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Malzeme özellikleri sızdırmazlık ve ağırlığı etkiler; koşulları kontrol etmek gerekir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.”. Malzeme suyu emip ağırlaşıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Kolay başlangıç kartında gözlem: Üretim aşamasında test sırası planlanmamış. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak."
+    ],
+    "dogru": 1,
+    "aciklama": "Üretim sırası bağlantı ve testin güvenli biçimde yapılmasını sağlar. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.”. Üretim aşamasında test sırası planlanmamış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Kolay başlangıç kartında gözlem: Kara ve su ölçütleri aynı kabul edilmiş. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Model yalnız tasarım fikrini sınırlı koşulda inceler; gerçek araç için kapsamlı güvenlik değerlendirmesi gerekir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.”. Kara ve su ölçütleri aynı kabul edilmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Kolay başlangıç kartında gözlem: Model sınırlı yükte denendi. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak."
+    ],
+    "dogru": 2,
+    "aciklama": "Ortam değişince hareket ve denge koşulu da değişir; ayrı test tasarımın hangi bölümünün iyileşeceğini gösterir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.”. Model sınırlı yükte denendi. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Kolay başlangıç kartında gözlem: Bağlantı yöntemi gevşek kalıyor. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Malzeme özellikleri sızdırmazlık ve ağırlığı etkiler; koşulları kontrol etmek gerekir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.”. Bağlantı yöntemi gevşek kalıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Kolay başlangıç kartında gözlem: Sığ su testinde kap devrilebilecek yerde. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Üretim sırası bağlantı ve testin güvenli biçimde yapılmasını sağlar. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.”. Sığ su testinde kap devrilebilecek yerde. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Kolay başlangıç kartında gözlem: Maket başarısından gerçek araç güvenliği sonucu çıkarılıyor. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Model yalnız tasarım fikrini sınırlı koşulda inceler; gerçek araç için kapsamlı güvenlik değerlendirmesi gerekir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.”. Maket başarısından gerçek araç güvenliği sonucu çıkarılıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Kolay başlangıç kartında gözlem: İki ortam arasında geçiş parçası yok. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Ortam değişince hareket ve denge koşulu da değişir; ayrı test tasarımın hangi bölümünün iyileşeceğini gösterir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.”. İki ortam arasında geçiş parçası yok. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Kolay başlangıç kartında gözlem: Geri dönüştürülebilir malzeme tasarımda araştırılıyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Malzeme özellikleri sızdırmazlık ve ağırlığı etkiler; koşulları kontrol etmek gerekir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.”. Geri dönüştürülebilir malzeme tasarımda araştırılıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Kolay başlangıç kartında gözlem: Araç karada ilerliyor ama suya girince yan yatıyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Üretim sırası bağlantı ve testin güvenli biçimde yapılmasını sağlar. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.”. Araç karada ilerliyor ama suya girince yan yatıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Orta düzey karşılaştırma durumunda: Su tepsisinde gövdeye sızıntı oluyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Model yalnız tasarım fikrini sınırlı koşulda inceler; gerçek araç için kapsamlı güvenlik değerlendirmesi gerekir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.”. Su tepsisinde gövdeye sızıntı oluyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Orta düzey karşılaştırma durumunda: Tekerlek yüzer gövdenin hareketini engelliyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Ortam değişince hareket ve denge koşulu da değişir; ayrı test tasarımın hangi bölümünün iyileşeceğini gösterir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.”. Tekerlek yüzer gövdenin hareketini engelliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Orta düzey karşılaştırma durumunda: Modelde keskin kenar bulunuyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Malzeme özellikleri sızdırmazlık ve ağırlığı etkiler; koşulları kontrol etmek gerekir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.”. Modelde keskin kenar bulunuyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Orta düzey karşılaştırma durumunda: Elektronik bileşen su kabına yerleştirilmek isteniyor. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Üretim sırası bağlantı ve testin güvenli biçimde yapılmasını sağlar. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.”. Elektronik bileşen su kabına yerleştirilmek isteniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Orta düzey karşılaştırma durumunda: Malzeme suyu emip ağırlaşıyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Model yalnız tasarım fikrini sınırlı koşulda inceler; gerçek araç için kapsamlı güvenlik değerlendirmesi gerekir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.”. Malzeme suyu emip ağırlaşıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Orta düzey karşılaştırma durumunda: Üretim aşamasında test sırası planlanmamış. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Ortam değişince hareket ve denge koşulu da değişir; ayrı test tasarımın hangi bölümünün iyileşeceğini gösterir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.”. Üretim aşamasında test sırası planlanmamış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Orta düzey karşılaştırma durumunda: Kara ve su ölçütleri aynı kabul edilmiş. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Malzeme özellikleri sızdırmazlık ve ağırlığı etkiler; koşulları kontrol etmek gerekir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.”. Kara ve su ölçütleri aynı kabul edilmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Orta düzey karşılaştırma durumunda: Bağlantı yöntemi gevşek kalıyor. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Üretim sırası bağlantı ve testin güvenli biçimde yapılmasını sağlar. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.”. Bağlantı yöntemi gevşek kalıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Orta düzey karşılaştırma durumunda: Sığ su testinde kap devrilebilecek yerde. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Model yalnız tasarım fikrini sınırlı koşulda inceler; gerçek araç için kapsamlı güvenlik değerlendirmesi gerekir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.”. Sığ su testinde kap devrilebilecek yerde. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Orta düzey karşılaştırma durumunda: Tekerler suda sürtünmeyi artırıyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Ortam değişince hareket ve denge koşulu da değişir; ayrı test tasarımın hangi bölümünün iyileşeceğini gösterir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.”. Tekerler suda sürtünmeyi artırıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Orta düzey karşılaştırma durumunda: Maket başarısından gerçek araç güvenliği sonucu çıkarılıyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak."
+    ],
+    "dogru": 2,
+    "aciklama": "Malzeme özellikleri sızdırmazlık ve ağırlığı etkiler; koşulları kontrol etmek gerekir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.”. Maket başarısından gerçek araç güvenliği sonucu çıkarılıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Orta düzey karşılaştırma durumunda: İki ortam arasında geçiş parçası yok. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Üretim sırası bağlantı ve testin güvenli biçimde yapılmasını sağlar. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.”. İki ortam arasında geçiş parçası yok. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Orta düzey karşılaştırma durumunda: Geri dönüştürülebilir malzeme tasarımda araştırılıyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Model yalnız tasarım fikrini sınırlı koşulda inceler; gerçek araç için kapsamlı güvenlik değerlendirmesi gerekir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.”. Geri dönüştürülebilir malzeme tasarımda araştırılıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Orta düzey karşılaştırma durumunda: Araç karada ilerliyor ama suya girince yan yatıyor. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Ortam değişince hareket ve denge koşulu da değişir; ayrı test tasarımın hangi bölümünün iyileşeceğini gösterir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.”. Araç karada ilerliyor ama suya girince yan yatıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Orta düzey karşılaştırma durumunda: Su tepsisinde gövdeye sızıntı oluyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Malzeme özellikleri sızdırmazlık ve ağırlığı etkiler; koşulları kontrol etmek gerekir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.”. Su tepsisinde gövdeye sızıntı oluyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Zor düzeyde birden çok kısıt varken: Tekerlek yüzer gövdenin hareketini engelliyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Üretim sırası bağlantı ve testin güvenli biçimde yapılmasını sağlar. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.”. Tekerlek yüzer gövdenin hareketini engelliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Zor düzeyde birden çok kısıt varken: Modelde keskin kenar bulunuyor. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Model yalnız tasarım fikrini sınırlı koşulda inceler; gerçek araç için kapsamlı güvenlik değerlendirmesi gerekir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.”. Modelde keskin kenar bulunuyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Zor düzeyde birden çok kısıt varken: Elektronik bileşen su kabına yerleştirilmek isteniyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Ortam değişince hareket ve denge koşulu da değişir; ayrı test tasarımın hangi bölümünün iyileşeceğini gösterir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.”. Elektronik bileşen su kabına yerleştirilmek isteniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Zor düzeyde birden çok kısıt varken: Üretim aşamasında test sırası planlanmamış. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Malzeme özellikleri sızdırmazlık ve ağırlığı etkiler; koşulları kontrol etmek gerekir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.”. Üretim aşamasında test sırası planlanmamış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Zor düzeyde birden çok kısıt varken: Kara ve su ölçütleri aynı kabul edilmiş. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Üretim sırası bağlantı ve testin güvenli biçimde yapılmasını sağlar. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.”. Kara ve su ölçütleri aynı kabul edilmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Zor düzeyde birden çok kısıt varken: Model sınırlı yükte denendi. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak."
+    ],
+    "dogru": 2,
+    "aciklama": "Model yalnız tasarım fikrini sınırlı koşulda inceler; gerçek araç için kapsamlı güvenlik değerlendirmesi gerekir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.”. Model sınırlı yükte denendi. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Zor düzeyde birden çok kısıt varken: Bağlantı yöntemi gevşek kalıyor. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Ortam değişince hareket ve denge koşulu da değişir; ayrı test tasarımın hangi bölümünün iyileşeceğini gösterir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.”. Bağlantı yöntemi gevşek kalıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Zor düzeyde birden çok kısıt varken: Sığ su testinde kap devrilebilecek yerde. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Malzeme özellikleri sızdırmazlık ve ağırlığı etkiler; koşulları kontrol etmek gerekir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.”. Sığ su testinde kap devrilebilecek yerde. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Zor düzeyde birden çok kısıt varken: Tekerler suda sürtünmeyi artırıyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Üretim sırası bağlantı ve testin güvenli biçimde yapılmasını sağlar. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.”. Tekerler suda sürtünmeyi artırıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Zor düzeyde birden çok kısıt varken: Maket başarısından gerçek araç güvenliği sonucu çıkarılıyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Model yalnız tasarım fikrini sınırlı koşulda inceler; gerçek araç için kapsamlı güvenlik değerlendirmesi gerekir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.”. Maket başarısından gerçek araç güvenliği sonucu çıkarılıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Zor düzeyde birden çok kısıt varken: İki ortam arasında geçiş parçası yok. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak."
+    ],
+    "dogru": 1,
+    "aciklama": "Ortam değişince hareket ve denge koşulu da değişir; ayrı test tasarımın hangi bölümünün iyileşeceğini gösterir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.”. İki ortam arasında geçiş parçası yok. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Zor düzeyde birden çok kısıt varken: Geri dönüştürülebilir malzeme tasarımda araştırılıyor. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Malzeme özellikleri sızdırmazlık ve ağırlığı etkiler; koşulları kontrol etmek gerekir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.”. Geri dönüştürülebilir malzeme tasarımda araştırılıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Zor düzeyde birden çok kısıt varken: Araç karada ilerliyor ama suya girince yan yatıyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Üretim sırası bağlantı ve testin güvenli biçimde yapılmasını sağlar. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.”. Araç karada ilerliyor ama suya girince yan yatıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Zor düzeyde birden çok kısıt varken: Su tepsisinde gövdeye sızıntı oluyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Model yalnız tasarım fikrini sınırlı koşulda inceler; gerçek araç için kapsamlı güvenlik değerlendirmesi gerekir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.”. Su tepsisinde gövdeye sızıntı oluyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Zor düzeyde birden çok kısıt varken: Modelde keskin kenar bulunuyor. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Ortam değişince hareket ve denge koşulu da değişir; ayrı test tasarımın hangi bölümünün iyileşeceğini gösterir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.”. Modelde keskin kenar bulunuyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Elektronik bileşen su kabına yerleştirilmek isteniyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Malzeme özellikleri sızdırmazlık ve ağırlığı etkiler; koşulları kontrol etmek gerekir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.”. Elektronik bileşen su kabına yerleştirilmek isteniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Malzeme suyu emip ağırlaşıyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Üretim sırası bağlantı ve testin güvenli biçimde yapılmasını sağlar. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.”. Malzeme suyu emip ağırlaşıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Üretim aşamasında test sırası planlanmamış. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Model yalnız tasarım fikrini sınırlı koşulda inceler; gerçek araç için kapsamlı güvenlik değerlendirmesi gerekir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.”. Üretim aşamasında test sırası planlanmamış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Kara ve su ölçütleri aynı kabul edilmiş. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Ortam değişince hareket ve denge koşulu da değişir; ayrı test tasarımın hangi bölümünün iyileşeceğini gösterir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.”. Kara ve su ölçütleri aynı kabul edilmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Model sınırlı yükte denendi. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Malzeme özellikleri sızdırmazlık ve ağırlığı etkiler; koşulları kontrol etmek gerekir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.”. Model sınırlı yükte denendi. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Bağlantı yöntemi gevşek kalıyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Üretim sırası bağlantı ve testin güvenli biçimde yapılmasını sağlar. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.”. Bağlantı yöntemi gevşek kalıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Sığ su testinde kap devrilebilecek yerde. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Model yalnız tasarım fikrini sınırlı koşulda inceler; gerçek araç için kapsamlı güvenlik değerlendirmesi gerekir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “İki ortamın gereksinimini ayırıp güvenli test ve malzeme seçimini buna göre yapmak.”. Sığ su testinde kap devrilebilecek yerde. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Tekerler suda sürtünmeyi artırıyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Ortam değişince hareket ve denge koşulu da değişir; ayrı test tasarımın hangi bölümünün iyileşeceğini gösterir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Sızıntı, denge ve hareketi ayrı ölçerek prototipi kontrollü biçimde düzeltmek.”. Tekerler suda sürtünmeyi artırıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Maket başarısından gerçek araç güvenliği sonucu çıkarılıyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Suyu emen malzemeyle yüzerlik testini sürdürmek.",
+      "Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.",
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Malzeme özellikleri sızdırmazlık ve ağırlığı etkiler; koşulları kontrol etmek gerekir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Üretim sırasını gövde, bağlantı, hareket parçası ve test mantığıyla planlamak.”. Maket başarısından gerçek araç güvenliği sonucu çıkarılıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Farklı Ortamlarda Çalışan Araç Tasarımı — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: İki ortam arasında geçiş parçası yok. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Tek ortam testini iki ortamda işlev kanıtı saymak.",
+      "Modelde başarıyı gerçek araç sertifikası gibi sunmak.",
+      "Elektronik parçayı suya karşı güvenlik planı olmadan çalıştırmak.",
+      "Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Üretim sırası bağlantı ve testin güvenli biçimde yapılmasını sağlar. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Maketin sınırlı koşulunu raporlayıp gerçek kullanım iddiasını dışarıda bırakmak.”. İki ortam arasında geçiş parçası yok. bilgisi bu gerekçeyi sınar."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

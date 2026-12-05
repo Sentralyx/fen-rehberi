@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tasarım Geliştirme Ölçütleri – 7. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="İşlevsellik, ergonomi, estetik, güvenlik, ekonomiklik ve sürdürülebilirlik ölçütleriyle bir ürünü analiz edip geliştir.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>7. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/7-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/7-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/7-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/7-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/7-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/7-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">‹ 7. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🧭</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="7. Sınıf Teknoloji ve Tasarım">Tasarım Geliştirme Ölçütleri</h1></div>
+      <p>İşlevsellik, ergonomi, estetik, güvenlik, ekonomiklik ve sürdürülebilirlik ölçütleriyle bir ürünü analiz edip geliştir.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<h3>Geliştirme neye göre?</h3>
+<p>Bir ürünü iyileştirmek için &quot;daha iyi&quot; demek yetmez; hangi <strong>ölçütte</strong> iyileşeceğini söylemek gerekir.</p>
+<ul>
+<li><strong>İşlevsellik:</strong> Ürün asıl işini yapıyor mu?</li>
+<li><strong>Ergonomi:</strong> İnsanın beden ölçüsüne, gücüne ve hareketine uyuyor mu?</li>
+<li><strong>Estetik:</strong> Görünüm amaç ve kullanıcıyla uyumlu mu?</li>
+<li><strong>Güvenlik:</strong> Keskin kenar, sıkışma, devrilme, boğulma gibi riskler var mı?</li>
+<li><strong>Ekonomiklik:</strong> Malzeme, zaman ve para makul mü?</li>
+<li><strong>Sürdürülebilirlik:</strong> Malzeme ve enerji israfı, onarım, tekrar kullanım nasıl?</li>
+<li><strong>Dayanıklılık ve erişilebilirlik:</strong> Yeterince uzun dayanıyor mu; farklı yetenekteki kişiler kullanabiliyor mu?</li>
+</ul>
+<h3>Ergonomi ve ölçü</h3>
+<p><strong>Antropometri</strong> insan beden ölçülerini inceler. Tutamak kalınlığı, raf yüksekliği, sandalye oturma yüksekliği hedef kullanıcının ölçülerine göre seçilir.</p>
+<h3>Analiz tablosu</h3>
+<p>Her ölçüt için gözlem, kanıt ve öneri yaz. Sonra en önemli sorunu seçip <strong>iyileştirilmiş eskiz</strong> çiz ve değişikliği okla göster.</p>
+<h3>Ölçütler çatışabilir</h3>
+<p>Daha kalın malzeme dayanımı artırabilir ama ağırlık ve maliyeti de artırır. Zorunlu ölçütleri (güvenlik) ayır, diğerlerini kullanıcı önceliğine göre tart.</p>
+<h3>Süreci paylaşmak</h3>
+<p>Çözümünü; sorun, ölçütler, eskiz, deneme sonucu ve yapılacak iyileştirmeyi içeren kısa bir sunumla anlat.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-olcutler.svg" width="360" height="280" alt="İşlevsellik, ergonomi, estetik, güvenlik, ekonomiklik ve sürdürülebilirlik soruları." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Ürün geliştirme ölçütleri <a href="/ortak/img/teknoloji/7/tt7-olcutler.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Kalın saplı diş fırçası küçük çocuğun tutmasını kolaylaştırabilir.</li><li>Doldurulabilir yazı kalemi, atık azaltma açısından değerlendirilir.</li><li>Kapı kolunun yuvarlatılmış ucu giysinin takılmasını azaltır.</li><li>Okul sırasının yüksekliği oturma duruşunu etkiler.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Ölçüt</th><th scope="col">Su matarasında sorulacak soru</th></tr></thead><tbody><tr><th scope="row">İşlevsellik</th><td>Suyu sızdırmadan taşıyor mu?</td></tr><tr><th scope="row">Ergonomi</th><td>Küçük elle tutulup kapağı açılabiliyor mu?</td></tr><tr><th scope="row">Güvenlik</th><td>Kopan küçük parça ya da keskin kenar var mı?</td></tr><tr><th scope="row">Ekonomiklik</th><td>Ömrü boyunca toplam gideri makul mü?</td></tr><tr><th scope="row">Sürdürülebilirlik</th><td>Parçası değiştirilebiliyor, tekrar kullanılıyor mu?</td></tr><tr><th scope="row">Estetik</th><td>Biçim ve renk hedef kullanıcıya uygun mu?</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Ürün analizinden öneriye</h3><p>Bir silgi sürekli sıradan yuvarlanıp düşüyor.</p><ol><li>Gözlemle ve sorunu yaz</li><li>Her ölçütü kısaca değerlendir</li><li>Yuvarlanmayı ana sorun seç</li><li>Düz yüzeyli iki eskiz çiz</li><li>Kil modelle aynı eğimde dene</li></ol><p><strong>Sonuç:</strong> Bir yüzü düzleştirilen model eğik tahtada daha az yuvarlanır; silme rahatlığı ayrıca denenir.</p><h3>Ergonomi ölçümü</h3><p>Sınıf için ortak kalemlik tutma boşluğu seçilecek.</p><ol><li>Gönüllü beş öğrencinin avuç genişliğini cetvelle ölç</li><li>İsim yazmadan kaydet</li><li>En geniş ölçüyü dikkate al</li><li>Karton model boşluğunu ayarla</li><li>Kullanımda dene</li></ol><p><strong>Sonuç:</strong> En geniş el rahat girecek, küçük el için de tutuş sağlanacak ölçü seçilir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<h3>Ürün doktoru</h3><p><strong>Malzemeler:</strong> Güvenli bir günlük ürün, analiz formu, eskiz kâğıdı, oyun hamuru</p><ol><li>Ürünü gözle</li><li>Altı ölçütte not al</li><li>En önemli iki sorunu kanıtla seç</li><li>İyileştirme eskizi çiz</li><li>Model yap</li><li>Sunumda önce-sonra farkını anlat</li></ol><p><strong>Güvenlik:</strong> Elektrikli, kesici ve kimyasal ürün incelenmez; ürün zorlanıp kırılmaz.</p><p><strong>Ölçüt:</strong> Her ölçütte gözlem var mı; öneri seçilen soruna bağlı mı; yeni risk yaratıp yaratmadığı yazılmış mı?</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<h3>Büyükler için kolay kapak</h3><p>Kavanoz yerine karton ya da hamur modellerle, tutuşu zayıf bir kullanıcı için açması kolay kapak biçimi geliştir; analiz tablosu, eskiz ve kısa metinle sun.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Bir okul çantasını ergonomi ve sürdürülebilirlik açısından değerlendir.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Geniş ve ayarlı askı yükü omza dengeli yayar; sağlam dikiş ve değiştirilebilir fermuar ucu ömrü uzatır.</p><p>İki ölçütte somut özellik ve etki olmalı.</p></details><p>Dayanıklılığı artırırken hangi başka ölçüt etkilenebilir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Daha kalın malzeme ağırlığı ve maliyeti artırabilir; denemeyle denge aranır.</p><p>Çatışan en az bir ölçüt belirtilmeli.</p></details><p>İyileştirme önerinin işe yaradığını nasıl gösterirsin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Aynı görev ve koşulda eski ve yeni modeli deneyip süre, hata ya da gözlemi karşılaştırırım.</p><p>Aynı koşul ve ölçülecek veri olmalı.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Estetik, ergonomiyle aynıdır. <strong>Doğrusu:</strong> Estetik görsel değerlendirme, ergonomi beden ve kullanıma uyumdur.</li><li><strong>Yanlış:</strong> Ucuz ürün her zaman ekonomiktir. <strong>Doğrusu:</strong> Ömür, bakım ve sarf giderleri de hesaplanır.</li><li><strong>Yanlış:</strong> Bir ölçütü iyileştirmek diğerlerini etkilemez. <strong>Doğrusu:</strong> Değişiklik ağırlık, maliyet ya da güvenlik gibi başka ölçütleri etkileyebilir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/tasarim-problemi-ve-surec/">Tasarım Problemi ve Süreç Basamakları</a></li><li aria-current="page">Tasarım Geliştirme Ölçütleri</li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/tasarim-odakli-surec-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/202651415165252-teknotasardöp.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>İyileştirme belirli ölçütlerle ve kanıtla yapılır.</li>
+            <li>Ergonomi insan ölçü ve hareketine uyumu, antropometri beden ölçülerini inceler.</li>
+            <li>Güvenlik zorunlu koşuldur; diğer ölçütler çatışabilir.</li>
+            <li>Eski ve yeni model aynı koşulda karşılaştırılır.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Ürünün asıl işini yapabilmesi hangi ölçüttür?",
+    "secenekler": [
+      "Estetik",
+      "İşlevsellik",
+      "Ekonomiklik",
+      "Sürdürülebilirlik"
+    ],
+    "dogru": 1,
+    "aciklama": "İşlevsellik temel görevin yerine gelmesidir."
+  },
+  {
+    "soru": "Sandalyenin beden ölçüsüne uyumu hangi ölçüttür?",
+    "secenekler": [
+      "Estetik",
+      "Maliyet",
+      "Ergonomi",
+      "Geri dönüşüm"
+    ],
+    "dogru": 2,
+    "aciklama": "Ergonomi insana uyumu inceler."
+  },
+  {
+    "soru": "İnsan beden ölçülerini inceleyen alan?",
+    "secenekler": [
+      "Tipografi",
+      "Topografya",
+      "Lojistik",
+      "Antropometri"
+    ],
+    "dogru": 3,
+    "aciklama": "Antropometri beden boyutlarını ölçer."
+  },
+  {
+    "soru": "Keskin köşe öncelikle hangi ölçütü ilgilendirir?",
+    "secenekler": [
+      "Estetik",
+      "Ekonomiklik",
+      "Sunum",
+      "Güvenlik"
+    ],
+    "dogru": 3,
+    "aciklama": "Keskin köşe yaralanma riski taşır."
+  },
+  {
+    "soru": "Parçası değiştirilebilen ürün hangi ölçüte katkı sağlar?",
+    "secenekler": [
+      "Sürdürülebilirlik",
+      "Gürültü",
+      "Valör",
+      "Analoji"
+    ],
+    "dogru": 0,
+    "aciklama": "Onarım atığı ve yeni ürün ihtiyacını azaltabilir."
+  },
+  {
+    "soru": "Az malzeme israfı en çok neyle ilgilidir?",
+    "secenekler": [
+      "Tipografi",
+      "Hareket ilkesi",
+      "Ekonomiklik ve çevre",
+      "Mekân adı"
+    ],
+    "dogru": 2,
+    "aciklama": "Kaynak kullanımı maliyet ve çevreyi etkiler."
+  },
+  {
+    "soru": "Görünümün kullanıcıyla uyumu hangi ölçüttür?",
+    "secenekler": [
+      "Güvenlik",
+      "Estetik",
+      "Antropometri",
+      "Onarım"
+    ],
+    "dogru": 1,
+    "aciklama": "Estetik görsel nitelikle ilgilidir."
+  },
+  {
+    "soru": "Tekerlekli sandalye kullananların da erişebilmesi?",
+    "secenekler": [
+      "Ritim",
+      "Valör",
+      "Erişilebilirlik",
+      "Analoji"
+    ],
+    "dogru": 2,
+    "aciklama": "Erişilebilirlik, ürünün ya da yerin farklı ihtiyaçtaki kişilerce kullanılabilmesidir."
+  },
+  {
+    "soru": "Ürünün uzun süre bozulmadan kullanılabilmesi?",
+    "secenekler": [
+      "Estetik",
+      "Gölge",
+      "Etiket",
+      "Dayanıklılık"
+    ],
+    "dogru": 3,
+    "aciklama": "Dayanıklılık kullanım ömrüyle ilgilidir."
+  },
+  {
+    "soru": "Hangisi zorunlu olarak öncelikli sayılır?",
+    "secenekler": [
+      "Kutu süsü",
+      "Marka adı",
+      "Fotoğraf açısı",
+      "Güvenlik"
+    ],
+    "dogru": 3,
+    "aciklama": "Güvensiz ürün diğer artılarla kabul edilmez."
+  },
+  {
+    "soru": "Analiz tablosunda her ölçüt için ne yazılır?",
+    "secenekler": [
+      "Gözlem ve öneri",
+      "Kişisel adres",
+      "Yalnız puan yok",
+      "Reklam sloganı"
+    ],
+    "dogru": 0,
+    "aciklama": "Gözlem öneriye dayanak olur."
+  },
+  {
+    "soru": "Eski ve yeni modeli kıyaslarken?",
+    "secenekler": [
+      "Farklı görev verilir.",
+      "Aynı koşul kullanılır.",
+      "Yalnız yenisi denenir.",
+      "Sonuç önceden yazılır."
+    ],
+    "dogru": 1,
+    "aciklama": "Aynı koşul farkı görünür kılar."
+  },
+  {
+    "soru": "Doldurulabilir kalem neyi azaltabilir?",
+    "secenekler": [
+      "Yazı boyutunu",
+      "Kâğıt sayısını",
+      "Atık",
+      "El ölçüsünü"
+    ],
+    "dogru": 2,
+    "aciklama": "Kalem atılmayıp yeniden doldurulunca daha az çöp çıkar."
+  },
+  {
+    "soru": "İyileştirilmiş eskizde değişiklik nasıl gösterilir?",
+    "secenekler": [
+      "Silip yazmadan",
+      "Gizli renkle",
+      "Ok ve kısa notla",
+      "Yalnız imzayla"
+    ],
+    "dogru": 2,
+    "aciklama": "Görünür işaret kararı anlatır."
+  },
+  {
+    "soru": "Raf yüksekliği kime göre belirlenir?",
+    "secenekler": [
+      "Satış günlerine",
+      "Kutu rengine",
+      "Sunum süresine",
+      "Hedef kullanıcıya"
+    ],
+    "dogru": 3,
+    "aciklama": "Erişim kullanıcı ölçüsüne bağlıdır."
+  },
+  {
+    "soru": "Kalem sapı çok ince, yazarken parmak ağrıyor. Hangi ölçüt zayıf?",
+    "secenekler": [
+      "Estetik",
+      "Ergonomi",
+      "Ekonomiklik",
+      "Geri dönüşüm"
+    ],
+    "dogru": 1,
+    "aciklama": "Sapın ele uymaması, beden ile ürün arasındaki rahatlığı bozar."
+  },
+  {
+    "soru": "Sandalye güzel ama bir ayağı sallanıyor. Öncelik?",
+    "secenekler": [
+      "Sandalyenin rengi ve odadaki öteki eşyalarla uyumu",
+      "Logo",
+      "Güvenlik ve dayanıklılık",
+      "Ambalaj"
+    ],
+    "dogru": 2,
+    "aciklama": "Sallanma düşme riski doğurur."
+  },
+  {
+    "soru": "Kutu sızdırmıyor ama kapağı iki yetişkin açabiliyor. Sonuç?",
+    "secenekler": [
+      "İşlev yok, estetik güçlü.",
+      "İşlev var, ergonomi zayıf.",
+      "Güvenlik tam, maliyet yok.",
+      "Sürdürülebilirlik zayıf, sızdırıyor."
+    ],
+    "dogru": 1,
+    "aciklama": "Sızdırmazlık işlev; açma güçlüğü ergonomi sorunu."
+  },
+  {
+    "soru": "Ürün A 50 TL, ayda bir değişiyor; B 200 TL, 12 ay dayanıyor. Bir yılda A kaç TL tutar?",
+    "secenekler": [
+      "50",
+      "250",
+      "120",
+      "600"
+    ],
+    "dogru": 3,
+    "aciklama": "12 ay × 50 TL = 600 TL tutar."
+  },
+  {
+    "soru": "Aynı veriyle B'nin bir yıllık farkı?",
+    "secenekler": [
+      "A'dan 150 TL fazla",
+      "A'dan 400 TL az",
+      "A ile eşit",
+      "A'dan 600 TL az"
+    ],
+    "dogru": 1,
+    "aciklama": "A 600 TL, B 200 TL olduğundan fark 400 TL'dir."
+  },
+  {
+    "soru": "Dirsek yüksekliği kimin ölçümüyle ilgilidir?",
+    "secenekler": [
+      "Estetik anket",
+      "Satış raporu",
+      "Antropometri",
+      "Renk karışımı"
+    ],
+    "dogru": 2,
+    "aciklama": "Beden boyutlarının ölçülüp tasarıma aktarılmasını antropometri inceler."
+  },
+  {
+    "soru": "Büyük harfli, kabartmalı etiket en çok neyi destekler?",
+    "secenekler": [
+      "Ürün ağırlığını",
+      "Erişilebilirliği",
+      "Maliyet düşüşünü",
+      "Malzeme sertliğini"
+    ],
+    "dogru": 1,
+    "aciklama": "Görme güçlüğü olanlar için erişimi artırabilir."
+  },
+  {
+    "soru": "Kalın karton daha dayanıklı ama daha ağır. Bu ne?",
+    "secenekler": [
+      "Problem yokluğu",
+      "Ölçüt çatışması",
+      "Kopya",
+      "Analoji"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir iyileşme diğerini etkiliyor."
+  },
+  {
+    "soru": "Hangi öneri sürdürülebilirliği destekler?",
+    "secenekler": [
+      "Yapışıp ayrılamayan çok parça",
+      "Tek kullanımlık süs",
+      "Vidayla sökülebilen parça",
+      "Fazla ambalaj katmanı"
+    ],
+    "dogru": 2,
+    "aciklama": "Sökme onarım ve ayrıştırmayı kolaylaştırır."
+  },
+  {
+    "soru": "Ürün analizinde «şık» demek yerine ne yazılmalı?",
+    "secenekler": [
+      "Hangi kullanıcı için hangi biçimin neden uygun olduğu",
+      "Yalnız ünlem",
+      "Fiyat etiketi",
+      "Tasarımcının adı, yaşı ve ürünü hangi mağazada satmayı düşündüğü"
+    ],
+    "dogru": 0,
+    "aciklama": "Gerekçeli estetik yorum işe yarar."
+  },
+  {
+    "soru": "Merdivende kaymayı azaltmak için eklenecek yüzey hangi ölçütle sınanır?",
+    "secenekler": [
+      "Estetik tek başına",
+      "Ambalaj",
+      "Güvenlik",
+      "Pazarlama"
+    ],
+    "dogru": 2,
+    "aciklama": "Kayma düşme riskidir; uygulama yetkiliye aittir."
+  },
+  {
+    "soru": "Mataranın ağzı dar, fırça girmiyor. Hangi sorun?",
+    "secenekler": [
+      "Temizlenebilirlik",
+      "Renk ısısı",
+      "Yazı hiyerarşisi",
+      "Görsel ritim"
+    ],
+    "dogru": 0,
+    "aciklama": "Hijyen için temizlik erişimi gerekir."
+  },
+  {
+    "soru": "Sunumda çözüm önerisini anlatırken hangisi gerekli?",
+    "secenekler": [
+      "Yalnız ürünün son halinin güzel ışıkta çekilmiş tek bir fotoğrafı",
+      "Yalnız övgü",
+      "Sorun, ölçüt, eskiz ve deneme sonucu",
+      "Kişisel bilgiler"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar zinciri görünür olur."
+  },
+  {
+    "soru": "Küçük çocuk oyuncağında vidalar açıkta. Hangi ölçüt?",
+    "secenekler": [
+      "Güvenlik",
+      "Ekonomi",
+      "Ritim",
+      "Marka"
+    ],
+    "dogru": 0,
+    "aciklama": "Açıkta kalan vidaya küçük çocuk takılabilir ya da parçayı yutabilir."
+  },
+  {
+    "soru": "Aynı işlevli iki askıdan biri daha az malzeme kullanıyor ve eşit yük taşıyor. Avantaj?",
+    "secenekler": [
+      "Daha zayıf ergonomi",
+      "Kaynak verimliliği",
+      "Daha yüksek atık",
+      "İşlev kaybı"
+    ],
+    "dogru": 1,
+    "aciklama": "Aynı performans az malzemeyle sağlanmış."
+  },
+  {
+    "soru": "Tabure oturağı genişletilince rahatlık artıyor, taban dar kalınca devrilme oluyor. Hangi geliştirme?",
+    "secenekler": [
+      "Taban dar kalsın, oturak daha da genişletilip rahatlık biraz daha artırılsın",
+      "Taban genişliği ve ayak açısını da deneyle uyarlamak",
+      "Rahatlık verisini silmek",
+      "Devrilmeyi renkle uyarmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Değişiklik dengeyi etkiledi; birlikte tasarlanmalı."
+  },
+  {
+    "soru": "İki model: A tüm ölçütlerde 4 puan, güvenlik 1; B tümünde 3, güvenlik 5. Güvenlik eşiği 3. Karar?",
+    "secenekler": [
+      "A; toplamı yüksek olabilir.",
+      "İkisi eşit; puan fark etmez.",
+      "A; estetik telafi eder.",
+      "B; A eşiği geçemiyor."
+    ],
+    "dogru": 3,
+    "aciklama": "Zorunlu eşik elenme koşuludur."
+  },
+  {
+    "soru": "Antropometri verisinde ortalama kol uzunluğu 55 cm; en kısa 45 cm. Herkes ulaşacaksa?",
+    "secenekler": [
+      "55 cm yeterlidir.",
+      "Erişim noktası 45 cm içinde olmalı.",
+      "65 cm uygundur.",
+      "Ortalama tek ölçüt olduğundan erişim noktası tam 55 cm uzağa konmalı."
+    ],
+    "dogru": 1,
+    "aciklama": "Erişimde en kısa uzanma sınırlayıcıdır."
+  },
+  {
+    "soru": "Kapı yüksekliği için hangi uç daha belirleyici?",
+    "secenekler": [
+      "En kısa kullanıcılar",
+      "Ortalama kullanıcılar",
+      "En genç tasarımcı",
+      "En uzun kullanıcılar"
+    ],
+    "dogru": 3,
+    "aciklama": "Geçişte en uzun kişinin sığması gerekir."
+  },
+  {
+    "soru": "Geri dönüştürülebilir ama iki haftada kırılan kalemlik için yargı?",
+    "secenekler": [
+      "Malzemesi geri dönüşebildiği için iki haftada kırılsa da kalemlik kusursuz sayılmalı.",
+      "Kırılma çevreyi etkilemez.",
+      "Her hafta yenisi daha iyidir.",
+      "Kullanım ömrü kısa; sürdürülebilirlik bütünüyle değerlendirilmeli."
+    ],
+    "dogru": 3,
+    "aciklama": "Sık değişim kaynak tüketimini artırır."
+  },
+  {
+    "soru": "Kullanıcı testinde estetik 9/10, açma başarısı 3/10. Amaç kolay saklama. Öncelik?",
+    "secenekler": [
+      "Açma mekanizmasını geliştirmek",
+      "Estetiği daha artırmak",
+      "Testi tekrar etmemek",
+      "Açma verisini çıkarmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Amaç kolay saklama olduğundan düşük açma başarısı önce çözülmelidir."
+  },
+  {
+    "soru": "Yeni sap malzemesi kaymıyor ama teri tutup koku yapıyor. Eksik ölçüt?",
+    "secenekler": [
+      "Ritim",
+      "Marka bilinirliği",
+      "Fotoğraf kalitesi",
+      "Hijyen ve temizlenebilirlik"
+    ],
+    "dogru": 3,
+    "aciklama": "Uzun kullanımda temizlik sorunu doğuyor."
+  },
+  {
+    "soru": "Bir tasarımcı eski ve yeni modeli farklı kişilere farklı görevle denetiyor. Sorun?",
+    "secenekler": [
+      "Çok kişi kullanılması yasaktır.",
+      "Eski model denenmez.",
+      "Görev sayısı hiç önemli değildir.",
+      "Farkın modelden geldiği anlaşılamaz."
+    ],
+    "dogru": 3,
+    "aciklama": "Kişi ve görev birlikte değişiyor."
+  },
+  {
+    "soru": "Kalemlik 3 cm geniş, 4 farklı kalem takımı 3,5 cm çap istiyor. Hangi karar?",
+    "secenekler": [
+      "Boşluğu en az 3,5 cm üzerine payla yeniden boyutlandırmak",
+      "Ölçüyü değiştirmeden 3,5 cm'lik kalemleri iterek 3 cm'lik bölmeye zorla sokmak",
+      "Kalem çapını yok saymak",
+      "Delik rengini değiştirmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Ölçü kullanım nesnesine uymuyor."
+  },
+  {
+    "soru": "Ergonomik görünen kıvrımlı sap sol elle rahatsız. Çözüm yönü?",
+    "secenekler": [
+      "İki elle kullanılabilen simetrik ya da seçenekli sap denemek",
+      "Sapı aynen bırakıp ürün kartına sol elini kullananlara uygun olmadığını yazarak onları dışlamak",
+      "Kıvrımı daha derinleştirmek",
+      "Rengi değiştirip aynı bırakmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Ergonomi farklı kullanıcıları kapsamalı."
+  },
+  {
+    "soru": "Üretimde atık %30'dan %12'ye indi ama montaj süresi iki katına çıktı. Rapor?",
+    "secenekler": [
+      "Süre artışını saklamak",
+      "Atık azalmasını yok saymak",
+      "İki sonucu birlikte verip öncelik ve montajı iyileştirme yolunu tartışmak",
+      "Atığın azalmasını saklayıp yalnız montaj süresini tek başarı ölçütü olarak raporlamak"
+    ],
+    "dogru": 2,
+    "aciklama": "Ölçütler arasında ödünleşim var."
+  },
+  {
+    "soru": "Bir ürünün güvenliği yalnız «sağlam görünüyor» diye bildirilmiş. Gerekli?",
+    "secenekler": [
+      "Daha güçlü ifade",
+      "Ürünün daha sağlam görünen açıdan çekilmiş büyük bir fotoğrafının eklenmesi",
+      "Puanın artırılması",
+      "Uygun, denetimli sınama ve riskli noktaların incelenmesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Görünüş dayanımı kanıtlamaz; riskli yerler denetimli koşulda sınanır."
+  },
+  {
+    "soru": "Sınıf rafında en sık kullanılan malzemeler nereye konmalı?",
+    "secenekler": [
+      "Düzenli görünsün diye merdivenle ulaşılan en üst rafın arka köşesine",
+      "Kapı arkasına",
+      "Göz-el seviyesinde kolay erişilen bölüme",
+      "Yere dağınık"
+    ],
+    "dogru": 2,
+    "aciklama": "Sık erişim ergonomik bölgede planlanmalı."
+  },
+  {
+    "soru": "Ekonomik bir tasarım için doğru yorum?",
+    "secenekler": [
+      "Kalitesine ve kaç gün dayanacağına bakmadan koşulsuz olarak en ucuz malzemeyi seçmek",
+      "İhtiyacı karşılayacak kaliteyi korurken gereksiz gideri azaltmak",
+      "Güvenlik parçasını çıkarmak",
+      "Onarımı imkânsız kılmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Ekonomiklik değer ve ömrü de kapsar."
+  },
+  {
+    "soru": "Estetik tercihler iki grupta farklı. Hangi yaklaşım?",
+    "secenekler": [
+      "Hedef kullanıcıyla seçenekleri deneyip işlevi koruyarak karar vermek",
+      "Zaman kaybetmemek için tasarımcının kendi zevkini herkes için zorunlu doğru saymak",
+      "Estetiği tamamen kaldırmak",
+      "En çok sesli grubu seçmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Estetik kullanıcı bağlamında değerlendirilir."
+  },
+  {
+    "soru": "Dedesi için ilaç kutusu tasarlayan Ela: günlerin yazısı küçük, kapaklar sert. Hangi ikinci model uygun?",
+    "secenekler": [
+      "Büyük ve kabartmalı gün adları, az kuvvetle açılan kapak; yetişkinle deneme",
+      "Daha parlak ama küçük yazılar",
+      "Daha sık kapak ve süs",
+      "Yer kazanmak için yedi günün bütün ilaçlarını sert kapaklı tek bir bölmede toplamak"
+    ],
+    "dogru": 0,
+    "aciklama": "Okuma ve kavrama güçlükleri hedeflenir; ilaç düzeni yetişkin sorumluluğundadır."
+  },
+  {
+    "soru": "Okul atölyesi için gönye askısı: kolay alınmalı, düşmemeli, duvara zarar vermemeli. Analiz tablosunda hangi test?",
+    "secenekler": [
+      "Askının hangi renginin daha çok sevildiğini sınıfta el kaldırtarak oylamak ve sonucu yazmak",
+      "Al-bırak süresi, düşme sayısı ve montajsız sabitliği aynı denemede kaydetmek",
+      "Gönyenin satış fiyatı",
+      "Sunumun uzunluğu"
+    ],
+    "dogru": 1,
+    "aciklama": "Her ölçüt gözlemle sınanır."
+  },
+  {
+    "soru": "Piknik masası katlanınca taşınıyor, ama parmak kıstırıyor. Güvenli geliştirme?",
+    "secenekler": [
+      "Kıstırma noktası oluşmayan mafsal aralığı ve kilit modeli denemek, yapımı yetişkine bırakmak",
+      "Daha hızlı katlama yayı eklemek",
+      "Parmak kıstıran noktayı dikkat çekici bir renge boyayıp masayı olduğu gibi katlamayı sürdürmek",
+      "Masayı daha ağır yapmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Risk kaynağı geometri ve mekanizmadır."
+  },
+  {
+    "soru": "Yeni su kabı atığı azaltıyor ama temizliği için özel fırça gerekiyor, öğrenciler temizlemiyor. En iyi iyileştirme?",
+    "secenekler": [
+      "Fırçayı daha süslü yapmak",
+      "Temizlik bilgisini kaldırmak",
+      "Temizlenmeyen kabı tek kullanımlık ilan edip her gün yenisini dağıtmak",
+      "Ağzı genişletip kolay sökülen az parçalı tasarım denemek"
+    ],
+    "dogru": 3,
+    "aciklama": "Kullanım davranışı temizlenebilirliğe bağlı."
+  },
+  {
+    "soru": "Sandviç kutusu için ekip estetik oylaması yapmış, sızdırma testi yapmamış. Sunum öncesi?",
+    "secenekler": [
+      "Oylamayı iki kez tekrar",
+      "Kutuya büyük logo",
+      "Kimse üzülmesin diye test yapmadan kutunun sızdırmayacağı tahminini sonuç olarak yazmak",
+      "Güvenli sıvı örneğiyle lavabo üstünde sızdırma ve açma testleri"
+    ],
+    "dogru": 3,
+    "aciklama": "Sızdırma ancak sıvıyla denenir; lavabo üstünde zarar oluşmaz."
+  },
+  {
+    "soru": "Okul sırasına çanta askısı: geçişte takılma var. Hangi tasarım yönü daha güçlü?",
+    "secenekler": [
+      "Askıyı geçişten içeride, yuvarlatılmış ve yükü sınanmış konuma almak",
+      "Askıyı daha dışarı uzatmak",
+      "Çantayı koridora koymak",
+      "Takılan askı fark edilsin diye ucunu sivriltip geçişe doğru daha görünür biçimde uzatmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Erişim ve geçiş güvenliği birlikte sağlanmalı."
+  },
+  {
+    "soru": "Ahmet «malzemeyi iki kat kalın yaptım, her şey iyileşti» diyor. Eksik analiz?",
+    "secenekler": [
+      "«Kalın» sözcüğünün sözlük anlamı ve eş anlamlılarının sunuma eklenmemiş olması",
+      "Ağırlık, maliyet ve kullanım rahatlığındaki değişim",
+      "Boya markası",
+      "Teslim saati"
+    ],
+    "dogru": 1,
+    "aciklama": "İyileşme tek ölçütte olabilir."
+  },
+  {
+    "soru": "Zaman sınırlı grup üç ölçütü ölçebiliyor; ürün ocak yanında kullanılacak. Hangisi mutlaka olmalı?",
+    "secenekler": [
+      "Isı güvenliği",
+      "Kutu fotoğrafı",
+      "Marka sesi",
+      "Süs sayısı"
+    ],
+    "dogru": 0,
+    "aciklama": "Kullanım ortamı risk belirliyor; testler yetişkin kontrolünde."
+  },
+  {
+    "soru": "Engelli bir arkadaş için kapı işareti geliştiriliyor. En doğru süreç?",
+    "secenekler": [
+      "Kullanıcıyı rahatsız etmemek için ona hiç sormadan ekibin en güzel bulduğu simgeyi seçmek",
+      "Yalnız renkle ayrım yapmak",
+      "Gerçek yönlendirmeyi kaldırmak",
+      "Gönüllü kullanıcıdan görüş alıp kabartma, yazı ve yerleşimi denemek"
+    ],
+    "dogru": 3,
+    "aciklama": "Hedef kullanıcının deneyimi kritik veridir."
+  },
+  {
+    "soru": "Önce-sonra test: eski kalemlikten kalem alma 6 sn, yeni 4 sn; devrilme 0'dan 3'e çıktı. Yargı?",
+    "secenekler": [
+      "Her açıdan iyileşti.",
+      "Hız verisi geçersiz.",
+      "Erişim hızlandı, denge bozuldu; taban yeniden tasarlanmalı.",
+      "Devrilme yalnız görünüşle ilgili olduğundan erişim hızlandığı için tasarım tamamlanmıştır."
+    ],
+    "dogru": 2,
+    "aciklama": "İki ölçüt farklı yönde değişti."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

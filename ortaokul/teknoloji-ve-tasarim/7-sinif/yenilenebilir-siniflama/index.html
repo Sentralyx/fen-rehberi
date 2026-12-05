@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yenilenebilir ve Yenilenemez Kaynakları Sınıflandırma – 7. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Enerji kaynaklarını ölçüt belirleyerek ayır, yenilenebilir ve yenilenemez olarak tasnif edip etiketle.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>7. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/7-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/7-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/7-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/7-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/7-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/7-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">‹ 7. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">⚡</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="7. Sınıf Teknoloji ve Tasarım">Yenilenebilir ve Yenilenemez Kaynakları Sınıflandırma</h1></div>
+      <p>Enerji kaynaklarını ölçüt belirleyerek ayır, yenilenebilir ve yenilenemez olarak tasnif edip etiketle.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<h3>Sınıflandırma ölçütü</h3>
+<p>Soru: «Kaynak, insan ömrü ölçeğinde doğada <strong>kendini yenileyebiliyor mu</strong>?»</p>
+<ul>
+<li><strong>Yenilenebilir:</strong> güneş, rüzgâr, hidrolik (akan su), jeotermal, biyokütle, dalga ve gelgit</li>
+<li><strong>Yenilenemez:</strong> kömür, petrol, doğal gaz (fosil yakıtlar) ve uranyum gibi nükleer yakıtlar</li>
+</ul>
+<h3>Dikkat edilecek noktalar</h3>
+<ul>
+<li>Biyokütle yenilenebilir sayılır, fakat tüketim yenilenme hızını aşarsa sürdürülebilir olmaz; yakılınca hava kirliliği de olabilir.</li>
+<li>Hidroelektrik yenilenebilirdir; büyük barajlar yine de çevreyi etkileyebilir.</li>
+<li>Elektrik bir <strong>taşıyıcıdır</strong>; kaynağına bakmadan yenilenebilir denmez.</li>
+<li>Nükleer enerji fosil yakıt değildir ama yakıtı yenilenemez.</li>
+</ul>
+<h3>Sınıflandırma adımları</h3>
+<p>Ölçütü yaz → kaynakları listele → tek tek ölçüte uygula → grupla → etiketle → kuşkulu olanları kaynaktan kontrol et.</p>
+<h3>Sınıflandırma ≠ iyi/kötü</h3>
+<p>Yenilenebilir olmak «hiç etkisi yok» demek değildir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-siniflama.svg" width="360" height="262" alt="Yenilenebilir ve yenilenemez enerji kaynakları." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Kaynak sınıflandırması <a href="/ortak/img/teknoloji/7/tt7-siniflama.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Çatıdaki güneşli su ısıtıcı yenilenebilir kaynağı kullanır.</li><li>Benzinli araç petrol türevi, yani yenilenemez yakıt tüketir.</li><li>Fındık kabuğu yakıtı biyokütleye örnektir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Yenilenebilir</th><th scope="col">Yenilenemez</th></tr></thead><tbody><tr><th scope="row">Güneş</th><td>Kömür</td></tr><tr><th scope="row">Rüzgâr</th><td>Petrol</td></tr><tr><th scope="row">Hidrolik</th><td>Doğal gaz</td></tr><tr><th scope="row">Jeotermal</th><td>Uranyum (nükleer yakıt)</td></tr><tr><th scope="row">Biyokütle</th><td>—</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Kart ayırma</h3><p>On kaynak kartı karışık.</p><ol><li>Ölçüt cümlesini yaz</li><li>Her karta «kısa sürede yenilenir mi?» sor</li><li>İki alana yerleştir</li><li>Kuşkulu kartı kaynaktan doğrula</li><li>Alanlara etiket yaz</li></ol><p><strong>Sonuç:</strong> Kartlar gerekçesiyle iki grupta toplanır; elektrik kartı «taşıyıcı» notuyla ayrı tutulur.</p><h3>Karma örnek çözme</h3><p>Elektrikli otobüs kömür santralinden gelen elektrikle şarj oluyor.</p><ol><li>Taşıyıcıyı belirle: elektrik</li><li>Kaynağa git: kömür</li><li>Ölçütü uygula</li><li>Yorumla</li></ol><p><strong>Sonuç:</strong> Aracın o şarj için kaynağı yenilenemezdir; egzozsuz olması bunu değiştirmez.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<h3>Kaynak haritası</h3><p><strong>Malzemeler:</strong> Kaynak kartları, iki renkli alan etiketi, atlas ya da resmî harita</p><ol><li>Kartları ölçütle ayır</li><li>Alanları etiketle</li><li>Türkiye&#x27;de örnek santral türünü resmî kaynaktan bul</li><li>Haritada simge koy</li><li>Gerekçeni anlat</li></ol><p><strong>Güvenlik:</strong> Santral gezisi yalnız kurum izniyle; araştırma öğretmen gözetiminde.</p><p><strong>Ölçüt:</strong> Ölçüt tutarlı mı; elektrik taşıyıcı olarak ayrılmış mı?</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<h3>Mahallemde enerji</h3><p>Çevrende gördüğün beş enerji kullanımını kaynağına kadar izle; yenilenebilir, yenilenemez ya da «kaynağı bilinmiyor» olarak gerekçeli sınıflandır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Elektriği neden tek başına yenilenebilir ya da yenilenemez diye sınıflandıramayız?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Elektrik farklı kaynaklardan dönüştürülür; hangi kaynaktan üretildiği belirler.</p><p>Taşıyıcı-kaynak ayrımı olmalı.</p></details><p>Biyokütle için «yenilenebilir ama koşullu dikkat ister» ne demektir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Bitkiler yeniden yetişebilir, fakat tüketim hızlıysa tükenir ve yakma kirlilik yapabilir.</p><p>Yenilenme ve etki belirtilmeli.</p></details><p>Kendi sınıflandırma ölçütünü bir cümleyle yaz ve doğal gaza uygula.</p><details><summary>Örnek cevap ve ölçütler</summary><p>İnsan ömrü ölçeğinde yenilenir mi? Doğal gaz milyonlarca yılda oluştuğu için hayır; yenilenemez.</p><p>Ölçüt ve uygulama tutarlı olmalı.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Elektrik temiz ve yenilenebilir kaynaktır. <strong>Doğrusu:</strong> Elektrik taşıyıcıdır, kaynağı sorulmalıdır.</li><li><strong>Yanlış:</strong> Nükleer yakıt fosil yakıttır. <strong>Doğrusu:</strong> Fosil değildir, ama yenilenemez.</li><li><strong>Yanlış:</strong> Yenilenebilir kaynak hiçbir zarar vermez. <strong>Doğrusu:</strong> Kurulum ve kullanımın çevreye etkisi olabilir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/enerji-bilgisi/">Enerji Kaynakları, Türleri ve Dönüşümleri</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/donusum-ve-korunum/">Enerji Dönüşümü ve Korunumu Üzerine Akıl Yürütme</a></li><li aria-current="page">Yenilenebilir ve Yenilenemez Kaynakları Sınıflandırma</li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/yenilenemez-etkiler/">Yenilenemez Kaynakların Dünyaya Etkisini Tahmin Etme</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/yenilenebilir-urun/">Yenilenebilir Enerjiyle Ürün Taslağı</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/enerji-donusumu-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/202651415165252-teknotasardöp.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Ölçüt, kaynağın insan ömrü ölçeğinde yenilenebilmesidir.</li>
+            <li>Güneş, rüzgâr, hidrolik, jeotermal, biyokütle yenilenebilirdir.</li>
+            <li>Fosil yakıtlar ve nükleer yakıt yenilenemez.</li>
+            <li>Elektrik taşıyıcıdır; yenilenebilir olmak etkisiz olmak değildir.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "İnsan ömrü ölçeğinde kendini yenileyen kaynak?",
+    "secenekler": [
+      "Yenilenebilir",
+      "Fosil",
+      "Tükenmiş",
+      "Yapay"
+    ],
+    "dogru": 0,
+    "aciklama": "Doğal döngüyle yeniden oluşur."
+  },
+  {
+    "soru": "Hangisi yenilenebilir?",
+    "secenekler": [
+      "Kömür",
+      "Petrol",
+      "Rüzgâr",
+      "Doğal gaz"
+    ],
+    "dogru": 2,
+    "aciklama": "Rüzgâr Güneş'in ısıtma farklarıyla sürekli yeniden oluşur."
+  },
+  {
+    "soru": "Hangisi yenilenemez?",
+    "secenekler": [
+      "Güneş",
+      "Jeotermal",
+      "Dalga",
+      "Kömür"
+    ],
+    "dogru": 3,
+    "aciklama": "Oluşumu milyonlarca yıl sürer."
+  },
+  {
+    "soru": "Fosil yakıt örneği?",
+    "secenekler": [
+      "Odun peleti",
+      "Petrol",
+      "Rüzgâr",
+      "Güneş ışığı"
+    ],
+    "dogru": 1,
+    "aciklama": "Eski canlı kalıntılarından oluşmuştur."
+  },
+  {
+    "soru": "Akan sudan yararlanan kaynak?",
+    "secenekler": [
+      "Nükleer",
+      "Hidrolik",
+      "Linyit",
+      "Benzin"
+    ],
+    "dogru": 1,
+    "aciklama": "Hidrolik kaynak, suyun akışı ya da düşüşüdür."
+  },
+  {
+    "soru": "Kaplıca suyuyla ev ısıtma hangi kaynağa örnektir?",
+    "secenekler": [
+      "Jeotermal",
+      "Gelgit",
+      "Petrol",
+      "Taş kömürü"
+    ],
+    "dogru": 0,
+    "aciklama": "Sıcak su ısısını yerin derinliklerinden alır."
+  },
+  {
+    "soru": "Nükleer santral yakıtı olan element?",
+    "secenekler": [
+      "Oksijen",
+      "Demir",
+      "Uranyum",
+      "Bakır"
+    ],
+    "dogru": 2,
+    "aciklama": "Santrallerde çekirdeği bölünerek ısı veren yakıt uranyumdur."
+  },
+  {
+    "soru": "Deniz seviyesinin düzenli yükselip alçalmasından yararlanan?",
+    "secenekler": [
+      "Biyogaz",
+      "Gelgit enerjisi",
+      "Linyit",
+      "Doğal gaz"
+    ],
+    "dogru": 1,
+    "aciklama": "Ay ve Güneş çekimi etkilidir."
+  },
+  {
+    "soru": "Hayvan gübresinden elde edilen yakıt gazı?",
+    "secenekler": [
+      "Doğal gaz kuyusu",
+      "Petrol buharı",
+      "Kömür gazı",
+      "Biyogaz"
+    ],
+    "dogru": 3,
+    "aciklama": "Gübre ve organik atık havasız ortamda ayrışınca yanabilen gaz çıkar."
+  },
+  {
+    "soru": "Elektrik için doğru ifade?",
+    "secenekler": [
+      "Enerji taşıyıcısıdır",
+      "Fosil yakıttır",
+      "Yenilenemez madendir",
+      "Rüzgâr türüdür"
+    ],
+    "dogru": 0,
+    "aciklama": "Elektrik başka bir kaynaktan üretilip kullanım yerine enerji taşır."
+  },
+  {
+    "soru": "Sınıflandırmadan önce ne belirlenir?",
+    "secenekler": [
+      "Slogan",
+      "Fiyat etiketi",
+      "Ölçüt",
+      "Kapak rengi"
+    ],
+    "dogru": 2,
+    "aciklama": "Ayrım ölçüte göre yapılır."
+  },
+  {
+    "soru": "Linyit nedir?",
+    "secenekler": [
+      "Bir rüzgâr türü",
+      "Bir güneş paneli",
+      "Bir biyogaz",
+      "Bir kömür türü"
+    ],
+    "dogru": 3,
+    "aciklama": "Linyit ısı değeri düşük, yaygın bir kömürdür."
+  },
+  {
+    "soru": "Güneş enerjisinden sıcak su sağlayan düzenek?",
+    "secenekler": [
+      "Yel değirmeni",
+      "Kömür sobası",
+      "Dinamo",
+      "Güneş kolektörü"
+    ],
+    "dogru": 3,
+    "aciklama": "Güneş ısısını suya aktarır."
+  },
+  {
+    "soru": "Benzin hangi kaynaktan elde edilir?",
+    "secenekler": [
+      "Uranyum",
+      "Rüzgâr",
+      "Petrol",
+      "Jeotermal su"
+    ],
+    "dogru": 2,
+    "aciklama": "Benzin ham petrolün rafineride ayrıştırılmasıyla elde edilir."
+  },
+  {
+    "soru": "Dalga enerjisi hangi gruptadır?",
+    "secenekler": [
+      "Yenilenebilir",
+      "Fosil",
+      "Nükleer",
+      "Tükenmiş"
+    ],
+    "dogru": 0,
+    "aciklama": "Rüzgâr esip dalga oluşturdukça bu kaynak yeniden ortaya çıkar."
+  },
+  {
+    "soru": "Hangi liste tümüyle yenilenebilir?",
+    "secenekler": [
+      "Güneş, kömür, rüzgâr",
+      "Petrol, hidrolik, güneş",
+      "Uranyum, rüzgâr, dalga",
+      "Güneş, rüzgâr, jeotermal"
+    ],
+    "dogru": 3,
+    "aciklama": "Diğer listelerde yenilenemez var."
+  },
+  {
+    "soru": "Bir santral yakıt rezervi tükenince duracaksa yakıtı hangi üçlüden biri olabilir?",
+    "secenekler": [
+      "Petrol, doğal gaz, uranyum",
+      "Kömür, güneş, petrol",
+      "Uranyum, dalga, gaz",
+      "Linyit, biyogaz, petrol"
+    ],
+    "dogru": 0,
+    "aciklama": "Üçü de sınırlı rezervden çıkarılır ve insan ömrü ölçeğinde yenilenmez."
+  },
+  {
+    "soru": "Elektrikli ısıtıcı rüzgâr santralinden besleniyor. Bu kullanımın kaynağı?",
+    "secenekler": [
+      "Elektrik, yenilenemez",
+      "Isı, fosil",
+      "Rüzgâr, yenilenebilir",
+      "Priz, taşıyıcı olmayan"
+    ],
+    "dogru": 2,
+    "aciklama": "Elektrik taşıyıcıdır; sınıf, onu üreten rüzgâra göre belirlenir."
+  },
+  {
+    "soru": "Odun kullanımı yenilenme hızını aşarsa?",
+    "secenekler": [
+      "Fosil yakıta dönüşür",
+      "Yenilenemez maden olur adı",
+      "Güneş kaynağı sayılır",
+      "Sürdürülebilir olmaz"
+    ],
+    "dogru": 3,
+    "aciklama": "Orman yetişmesi geride kalır."
+  },
+  {
+    "soru": "Nükleer için doğru sınıflama?",
+    "secenekler": [
+      "Yenilenebilir olan bir tür fosil yakıt",
+      "Rüzgâr türü",
+      "Yakıtı yenilenemez, fosil değil",
+      "Biyokütle"
+    ],
+    "dogru": 2,
+    "aciklama": "Uranyum eski canlılardan oluşmaz ama rezervi tükenebilir."
+  },
+  {
+    "soru": "Kömür sobası ile güneş ocağı farkı?",
+    "secenekler": [
+      "İkisi fosil",
+      "Kömür yenilenemez, güneş yenilenebilir kaynak",
+      "İkisi biyokütle",
+      "Güneş de kömür gibi yenilenemez sayılır"
+    ],
+    "dogru": 1,
+    "aciklama": "Kömür yatağı kısa sürede dolmaz, güneş ışığı ise her gün gelir."
+  },
+  {
+    "soru": "«Hızlı biten» yerine bilimsel ölçüt?",
+    "secenekler": [
+      "Fiyatının artıp artmadığı",
+      "Kaynağın renginin koyu ya da açık olup olmadığı",
+      "Hangi ülkede bulunduğu",
+      "İnsan ömrü ölçeğinde yenilenip yenilenmediği"
+    ],
+    "dogru": 3,
+    "aciklama": "Ölçüt kaynağın tüketildiği hızla yeniden oluşup oluşmadığını sorar."
+  },
+  {
+    "soru": "Öğrenci gelgiti fosil sütununa koymuş. Nereye taşınmalı?",
+    "secenekler": [
+      "Nükleer",
+      "Linyit",
+      "Kuşkulu fosil",
+      "Yenilenebilir"
+    ],
+    "dogru": 3,
+    "aciklama": "Gelgit Ay ve Güneş'in çekimiyle düzenli olarak yinelenir."
+  },
+  {
+    "soru": "Baraj için iki doğru not?",
+    "secenekler": [
+      "Fosildir; etkisizdir",
+      "Yenilenebilir kaynak kullanır; yaşam alanlarını etkileyebilir",
+      "Yenilenemez bir kaynaktır ve çalışmak için su gerektirmez",
+      "Nükleerdir; güneşsizdir"
+    ],
+    "dogru": 1,
+    "aciklama": "Sınıf ve etki ayrı."
+  },
+  {
+    "soru": "Atık yemek yağından yakıt hangi gruba girer?",
+    "secenekler": [
+      "Fosil kömür",
+      "Biyokütle kökenli",
+      "Uranyum",
+      "Jeotermal"
+    ],
+    "dogru": 1,
+    "aciklama": "Yağ bitkisel ya da hayvansal kökenli organik maddedir."
+  },
+  {
+    "soru": "Doğal gaz neden «doğal» adına rağmen yenilenemez?",
+    "secenekler": [
+      "Boru ile taşındığı için",
+      "Renksiz olduğu için",
+      "Oluşumu çok uzun sürdüğü için",
+      "Mutfakta kullanıldığı için"
+    ],
+    "dogru": 2,
+    "aciklama": "Ad doğada bulunduğunu anlatır; yenilenme süresi ise milyonlarca yıldır."
+  },
+  {
+    "soru": "Güneş panelli pil şarjında pil hangi roldedir?",
+    "secenekler": [
+      "Depolayıcı",
+      "Birincil kaynak",
+      "Fosil yakıt",
+      "Rüzgâr türbini"
+    ],
+    "dogru": 0,
+    "aciklama": "Enerjiyi güneşten alıp sonra kullanmak üzere pil saklar."
+  },
+  {
+    "soru": "Sınıflandırma tablosuna eklenmesi yararlı sütun?",
+    "secenekler": [
+      "Slogan",
+      "Sevme puanı",
+      "Gerekçe",
+      "Dosya boyutu"
+    ],
+    "dogru": 2,
+    "aciklama": "Gerekçe yazılınca her kaynağın neden o gruba konduğu denetlenebilir."
+  },
+  {
+    "soru": "Kuşkulu bir kaynak kartı için?",
+    "secenekler": [
+      "Güvenilir kaynaktan kontrol etmek",
+      "Yazı tura atmak",
+      "İki alana da gizlice koymak",
+      "Kartı yok etmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Kuşku, tahminle değil yetkili bir yayına bakılarak giderilir."
+  },
+  {
+    "soru": "Türkiye'de jeotermal örneği incelenirken ne aranır?",
+    "secenekler": [
+      "Kömür ocağı haritası",
+      "Yakındaki benzin istasyonlarının adres listesi",
+      "Resmî kaynakta santral ya da ısıtma uygulaması",
+      "Gaz faturası"
+    ],
+    "dogru": 2,
+    "aciklama": "İlgili veri kaynağa uyar."
+  },
+  {
+    "soru": "Bir şehirde elektrik: %50 doğal gaz, %30 hidrolik, %20 rüzgâr. Yenilenebilir pay?",
+    "secenekler": [
+      "%50",
+      "%30",
+      "%70",
+      "%20"
+    ],
+    "dogru": 0,
+    "aciklama": "Hidrolik yüzde 30 ve rüzgâr yüzde 20 toplanınca yüzde 50 eder."
+  },
+  {
+    "soru": "1200 birim elektriğin %35'i kömürden. Kömür payı?",
+    "secenekler": [
+      "350 birim",
+      "420 birim",
+      "780 birim",
+      "35 birim"
+    ],
+    "dogru": 1,
+    "aciklama": "1200'ün yüzde 35'i 420 birimdir."
+  },
+  {
+    "soru": "Hidrojenli araç tanıtımı «yenilenebilir» diyor. Ne sorulur?",
+    "secenekler": [
+      "Aracın hangi renkte ve kaç kapılı olduğu",
+      "Hidrojen hangi enerjiyle ve nasıl üretildi?",
+      "Depo yuvarlak mı?",
+      "Reklam kaç saniye?"
+    ],
+    "dogru": 1,
+    "aciklama": "Hidrojen kömürden ya da rüzgâr elektriğinden elde edilebilir; iddia buna bağlıdır."
+  },
+  {
+    "soru": "Öğrencinin ölçütü «dumanı yoksa yenilenebilir». Karşı örnek?",
+    "secenekler": [
+      "Rüzgâr türbini duman çıkarmaz ve yenilenebilir kaynak kullanır",
+      "Kömür dumanlı ve yenilenemezdir",
+      "Uranyum yakıtlı santral yakma dumanı olmadan da yenilenemez yakıt kullanır",
+      "Güneş dumansızdır"
+    ],
+    "dogru": 2,
+    "aciklama": "Ölçüt yanlış sonuç verir."
+  },
+  {
+    "soru": "Pelet için ağaçlar yeniden dikilmeden kesiliyor. Sınıflama notu?",
+    "secenekler": [
+      "Artık petroldür",
+      "Güneş enerjisidir",
+      "Kullanım biçiminin sınıfa ve doğaya hiçbir etkisi yoktur",
+      "Biyokütle kaynağı, fakat bu kullanım sürdürülebilir değil"
+    ],
+    "dogru": 3,
+    "aciklama": "Kaynak sınıfı ve kullanım biçimi ayrı."
+  },
+  {
+    "soru": "İki bölge: A güneşli, rüzgârsız; B bulutlu, rüzgârlı. «En iyi kaynak güneş» yargısı?",
+    "secenekler": [
+      "Güneş yenilenebilir olduğundan her yerde ve her koşulda en iyisidir",
+      "Rüzgâr yenilenemez",
+      "Yer verisine bağlıdır; A ve B için ayrı değerlendirilmeli",
+      "Veri gerekmez"
+    ],
+    "dogru": 2,
+    "aciklama": "Bir kaynağın uygunluğu o yerde ne kadar bulunduğuna bağlıdır."
+  },
+  {
+    "soru": "Kart: «Elektrikli tren». Hangi bilgi olmadan sınıflandırılamaz?",
+    "secenekler": [
+      "Trenin kaç vagondan oluştuğu",
+      "Elektriğin üretildiği kaynaklar",
+      "İstasyon adı",
+      "Bilet rengi"
+    ],
+    "dogru": 1,
+    "aciklama": "Aynı tren kömür ya da rüzgâr elektriğiyle çalışabilir."
+  },
+  {
+    "soru": "Yeraltı sıcak suyu hızla çekilip geri basılmazsa uzmanlar neden uyarır?",
+    "secenekler": [
+      "Kaynağın basıncı ve sürekliliği azalabilir",
+      "Su kömüre dönüşür",
+      "Güneş söner",
+      "Jeotermal su zamanla fosil yakıta dönüşür"
+    ],
+    "dogru": 0,
+    "aciklama": "Yenilenebilir kaynak da yönetim ister."
+  },
+  {
+    "soru": "Tabloda biyogaz «gaz» olduğu için doğal gazla aynı sütunda. Düzeltme?",
+    "secenekler": [
+      "İkisinin fiziksel hâli aynı olduğu için o sütunda kalmalı",
+      "İkisi de rüzgâr",
+      "Doğal gaz yenilenebilire alınmalı",
+      "Kökenine göre biyogaz yenilenebilir sütuna alınmalı"
+    ],
+    "dogru": 3,
+    "aciklama": "Ölçüt gaz olmak değil."
+  },
+  {
+    "soru": "Güneş panelleri yapımında madenler kullanılıyor. Sınıflama etkilenir mi?",
+    "secenekler": [
+      "Güneş fosil olur",
+      "Güneş kaynağı yenilenebilir kalır; panelin üretim etkisi ayrıca değerlendirilir",
+      "Güneş paneli kaynağın kendisi olduğundan güneş enerjisi tükenir sayılır",
+      "Etki konuşulamaz"
+    ],
+    "dogru": 1,
+    "aciklama": "Kaynak ile ekipman ayrılır."
+  },
+  {
+    "soru": "Bir santral hem doğal gaz hem güneş kullanıyor. Etiket?",
+    "secenekler": [
+      "Tümüyle yenilenebilir",
+      "Tümüyle fosil",
+      "Karma; payları ayrı yazılmalı",
+      "Sınıflandırılamaz ve yazılmaz"
+    ],
+    "dogru": 2,
+    "aciklama": "Karma sistem payla anlatılır."
+  },
+  {
+    "soru": "Elif listeye «pil»i kaynak olarak yenilenemez yazdı. En isabetli düzeltme?",
+    "secenekler": [
+      "Pil depolama aracıdır; doldurulup doldurulmaması ve elektriğin kökeni ayrı sorulur",
+      "Pil rüzgârdır",
+      "Pil fosil yakıttır",
+      "Her pil güneş ışığından üretildiği için yenilenebilir kaynak sütununa yazılmalıdır"
+    ],
+    "dogru": 0,
+    "aciklama": "Araç ile kaynak ayrımı."
+  },
+  {
+    "soru": "%40 yenilenebilir paylı 500 birimde yenilenemez miktar?",
+    "secenekler": [
+      "200",
+      "300",
+      "460",
+      "40"
+    ],
+    "dogru": 1,
+    "aciklama": "Kalan yüzde 60 yenilenemezdir: 500 × 0,60 = 300."
+  },
+  {
+    "soru": "Kaynak A 30 yılda yeniden yetişen orman atığı, B milyonlarca yılda oluşan. Ölçütle?",
+    "secenekler": [
+      "A fosil, B ise yenilenebilir sayılmalıdır",
+      "İkisi yenilenemez",
+      "İkisi sınırsız",
+      "A yönetildiğinde yenilenebilir, B yenilenemez"
+    ],
+    "dogru": 3,
+    "aciklama": "Biri bir insan ömründe yetişebilir, öteki yetişemez."
+  },
+  {
+    "soru": "«Yenilenebilir = sınırsız» sunumu için karşı soru?",
+    "secenekler": [
+      "Rengi nedir?",
+      "Adı kaç harf?",
+      "Fosil yakıt olup olmadığını sormaya hiç gerek var mı?",
+      "Her an istediğimiz miktarda ve her yerde bulunuyor mu?"
+    ],
+    "dogru": 3,
+    "aciklama": "Kesinti ve kapasite sınırları var."
+  },
+  {
+    "soru": "Okul kantini için üç öneri: tüplü gazlı ocak, güneşli su ısıtma, şebeke elektrikli su ısıtıcı (kaynağı bilinmiyor). Doğru etiketleme?",
+    "secenekler": [
+      "Üçü yenilenebilir",
+      "Yenilenemez; yenilenebilir; kaynak payı araştırılacak",
+      "Üçü yenilenemez",
+      "Gaz yenilenebilir, güneş fosil, şebeke ise güneş"
+    ],
+    "dogru": 1,
+    "aciklama": "Bilinen iki kaynak ölçüte göre ayrılır; şebekenin payı araştırılmadan yazılmaz."
+  },
+  {
+    "soru": "Kamp ekibi geceleri ışık istiyor: güneş panelli şarj lambası seçildi. Bulutlu hafta için plan?",
+    "secenekler": [
+      "Dolu yedek depolama ve tüketim sınırı planlamak, kaynak sınıfını değiştirmeden",
+      "Panel bulutta nükleere döner",
+      "Lambayı sobaya yaklaştırmak",
+      "Güneşi sınırsız sayıp yedek depolamayı çantadan çıkarmak ve lambaları sürekli açık tutmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Kesintililik tasarımda ele alınır."
+  },
+  {
+    "soru": "Belediye afişi «elektrikli otobüsümüz sıfır fosil» diyor; şarjın %60'ı gaz santrali.",
+    "secenekler": [
+      "Egzoz olmadığı için doğru",
+      "İddia yanlış; kaynak karışımı açıkça belirtilmeli",
+      "%40 yenilenebilir olunca fosil sayılmaz",
+      "Afiş rengi yeşil yapılmalı"
+    ],
+    "dogru": 1,
+    "aciklama": "Dolaylı fosil kullanımı vardır."
+  },
+  {
+    "soru": "Köyde hayvan atığı bol, rüzgâr zayıf. İlk fizibilite sorusu?",
+    "secenekler": [
+      "Rüzgâr gülünü boyamak yeter mi?",
+      "Biyogaz için düzenli atık miktarı, güvenli tesis ve uzman koşulları sağlanabiliyor mu?",
+      "Doğal gaz neden mavi?",
+      "Biriken hayvan atığını kapalı bir odada üst üste saklayıp gazı kendimiz toplayabilir miyiz?"
+    ],
+    "dogru": 1,
+    "aciklama": "Yerel kaynak ve güvenlik."
+  },
+  {
+    "soru": "Sınıf oyunu: bir takım ölçütü ortada değiştiriyor. Sonuç?",
+    "secenekler": [
+      "Önceki kartlar yeni ölçütle yeniden sınanmalı ya da tek ölçüt korunmalı",
+      "Karışık ölçüt kazandırır",
+      "Tartışma bitsin diye kartları iki alana rastgele dağıtıp etiketleri sonra uydurmak",
+      "Etiket gerekmez"
+    ],
+    "dogru": 0,
+    "aciklama": "Ölçüt ortada değişirse önceki yerleştirmeler artık aynı kurala dayanmaz."
+  },
+  {
+    "soru": "Defne «jeotermal ev ısıtma = yenilenebilir, o hâlde her ilçeye kurulur» diyor.",
+    "secenekler": [
+      "Sınıflama yanlış, fosildir",
+      "Yenilenebilir olduğuna göre her ilçenin altında kullanıma hazır aynı sıcak su vardır",
+      "Kurulum için veri gerekmez",
+      "Sınıflama doğru; kurulabilirlik yeraltı kaynağı ve uzman incelemesine bağlı"
+    ],
+    "dogru": 3,
+    "aciklama": "Sınıf ile uygunluk ayrı."
+  },
+  {
+    "soru": "Ev planında güneş, kömür ve şebeke kullanılıyor; aile payı bilmiyor. Rapor?",
+    "secenekler": [
+      "Bilinenleri sınıflandırıp şebeke payını resmî veriyle araştırılacak diye yazmak",
+      "Şebekeyi güneş saymak",
+      "Kömürü silmek",
+      "Bilinmeyen şebeke payını güneş ve kömürle birlikte eşit üçte bir diye tahmin edip yazmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Eksik bilgi açıkça belirtilirse rapor yanıltmaz ve araştırılacak yer görünür."
+  },
+  {
+    "soru": "Dalga enerjisi modeli yapan grup deniz canlılarını hiç anmıyor. Eklenecek?",
+    "secenekler": [
+      "Yenilenebilir kaynağın yer ve canlı etkisi için araştırma sorusu",
+      "Dalgayı fosil yazmak",
+      "Dalga yenilenebilir olduğu için canlılara etkisi olmadığını kesin dille yazmak",
+      "Modeli büyütmek yalnız"
+    ],
+    "dogru": 0,
+    "aciklama": "Sınıflandırma etki değerlendirmesinin yerini tutmaz."
+  },
+  {
+    "soru": "Kaynak kartı: «odun». İki öğrenci tartışıyor. Dengeli sonuç?",
+    "secenekler": [
+      "Yakıldığında duman çıkardığı için odun kömür gibi fosil yakıt sayılır",
+      "Sınırsızdır",
+      "Biyokütledir; yenilenmesi orman yönetimine bağlı ve yanması duman yapar",
+      "Rüzgâr kaynağıdır"
+    ],
+    "dogru": 2,
+    "aciklama": "Odun yeniden yetişebilen organik maddedir ama kesim hızı ve duman ayrıca önemlidir."
+  },
+  {
+    "soru": "Müze panosu için tek simge sistemi: yeşil=yenilenebilir, kırmızı=yenilenemez. Erişim iyileştirmesi?",
+    "secenekler": [
+      "Renge ek olarak farklı şekil ve yazı etiketi",
+      "Yeşil ile kırmızının tonlarını birbirine yaklaştırmak",
+      "Etiketleri küçültmek",
+      "Simgeleri kaldırmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Renk tek ipucu olmamalı."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

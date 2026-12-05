@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bilgisayar Ağ Türleri ve Bağlanma Yöntemleri – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Kapsam türü, cihaza bağlantı şekli ve sağlayıcı hattı farklı sorulara cevap verir.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>5. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/5-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/5-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/5-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/5-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/5-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/5-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">‹ 5. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🌐</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="5. Sınıf Bilişim Teknolojileri ve Yazılım">Bilgisayar Ağ Türleri ve Bağlanma Yöntemleri</h1></div>
+      <p>Kapsam türü, cihaza bağlantı şekli ve sağlayıcı hattı farklı sorulara cevap verir.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Ağ türlerini kapsadıkları uzaklığa göre incele. LAN bir ev veya okul gibi küçük bir alanı, MAN bir şehir ölçeğindeki ağı, WAN ise daha geniş bölgeler arasındaki bağlantıyı örnekler. Telefona kulaklık bağlamakla okul binasından bir kamu kütüphanesine erişmek aynı ölçek ve iş değildir. Bir ağın kapsadığı alan ile cihazın kullandığı bağlantı yolunu ayrı sorular olarak düşün.</p><p>Ethernet ağ kablosuyla yerel ağa bağlanabilir. Wi-Fi kablosuz olarak genellikle bir erişim noktasına bağlar. Mobil veri telefonun hücresel bağlantısı üzerinden hizmet alır; 4G ve 5G nesil adlarıdır. Fiber ise veri taşımak için ışık kullanan hattın teknolojisidir. Bir ev dışarıya fiberle bağlıyken içeride tabletler Wi-Fi kullanabilir. Bluetooth genellikle kulaklık ve klavye gibi yakın cihazları eşleştirmek içindir; kulaklık bağlantısının çalışması internet kanıtı değildir.</p><p>Kablo sabit bilgisayarda çoğu zaman daha kararlı bir yol olabilir. Kablosuz erişim hareket etmeyi kolaylaştırır, mesafe ve engeller sinyali etkileyebilir. Mobil veri her yerde çekmeyebilir ve kullanım kotası olabilir. Ortak bir alanda okulun ya da yetişkinin onayladığı bağlantıyı seç. Bir ağın adının “ücretsiz” olması güvenilir olduğuna kanıt değildir. Bağlantı sorunu gördüğünde önce hangi cihaz, hangi ağ ve hangi hizmetin etkilendiğini güvenli biçimde gözle.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Bağlantının üç ayrı sorusu. Kapsam: Okul içi, şehir içi veya bölgeler arası? · Cihaza erişim: Ethernet, Wi-Fi, mobil veri mi? · Yakın aygıt: Kulaklık gibi cihaz için Bluetooth mu? · Dış hat: Servis sağlayıcı hattı, örneğin fiber mi?"><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Bağlantının üç ayrı sorusu</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Kapsam</text><text x="29" y="83" fill="#193649" font-size="13">Okul içi, şehir içi veya bölgeler arası?</text><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Cihaza erişim</text><text x="29" y="171" fill="#193649" font-size="13">Ethernet, Wi-Fi, mobil veri mi?</text><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Yakın aygıt</text><text x="29" y="259" fill="#193649" font-size="13">Kulaklık gibi cihaz için Bluetooth mu?</text><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Dış hat</text><text x="29" y="347" fill="#193649" font-size="13">Servis sağlayıcı hattı, örneğin fiber mi?</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Bağlantının üç ayrı sorusu. Kapsam: Okul içi, şehir içi veya bölgeler arası? · Cihaza erişim: Ethernet, Wi-Fi, mobil veri mi? · Yakın aygıt: Kulaklık gibi cihaz için Bluetooth mu? · Dış hat: Servis sağlayıcı hattı, örneğin fiber mi?</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>LAN</th><td>Bina veya okul gibi küçük alandaki ağ</td></tr><tr><th scope='row'>MAN</th><td>Bir kent içinde birden fazla yerel ağı bağlayabilen ağ</td></tr><tr><th scope='row'>WAN</th><td>Uzak bölgelerdeki ağların geniş alanda bağlantısı</td></tr><tr><th scope='row'>Ethernet</th><td>Ağ kablosuyla yerel bağlantı sağlayan yaygın yöntem</td></tr><tr><th scope='row'>Wi-Fi</th><td>Aygıtın yerel kablosuz ağa katılması</td></tr><tr><th scope='row'>Mobil veri</th><td>Hücresel şebeke üzerinden bağlantı</td></tr><tr><th scope='row'>Bluetooth</th><td>Yakın mesafedeki aygıtları kablosuz bağlama yöntemi</td></tr><tr><th scope='row'>Fiber</th><td>Hat boyunca veriyi ışıkla taşıyan teknoloji</td></tr><tr><th scope='row'>Hücresel nesil</th><td>Mobil bağlantı teknolojilerini tanımlayan nesil adları</td></tr><tr><th scope='row'>Kablolu kararlılık</th><td>Yerinde duran cihazda fiziksel kablonun kopma ve engel etkisini sınırlayabilmesi</td></tr><tr><th scope='row'>Kablosuz hareket</th><td>Cihaza sabit ağ kablosu takmadan alan içinde yer değiştirme</td></tr><tr><th scope='row'>Sinyal engeli</th><td>Duvar, mesafe veya çevresel koşulların kablosuz bağlantıyı zayıflatması</td></tr><tr><th scope='row'>Veri kotası</th><td>Bir bağlantıda kullanılabilen veri miktarı sınırı</td></tr><tr><th scope='row'>Güvenilir ağ seçimi</th><td>Ağ sahibini ve kullanım iznini doğrulayarak bağlantıya katılma</td></tr><tr><th scope='row'>Bağlantı ve hizmet ayrımı</th><td>Cihazın ağa bağlı olmasının her hizmetin çalıştığı anlamına gelmemesi</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Uygulama 1</h3><p>Kapsam kartı yap</p><ol><li>Ev, kent, şehirler arası yaz</li><li>Her birine ağ türü ver</li><li>Ölçeği nedenini açıkla</li></ol><p><strong>Sonuç</strong> LAN ev, MAN kent, WAN geniş alan örneğidir.</p><h3>Uygulama 2</h3><p>Hat ve cihaz bağlantısını ayır</p><ol><li>Eve gelen fiber hattı çiz</li><li>Tablete giden Wi-Fi yolunu başka çizgiyle göster</li><li>İki görev yaz</li></ol><p><strong>Sonuç</strong> Aynı internet kullanımında iki farklı bağlantı tekniği vardır.</p><h3>Uygulama 3</h3><p>Kulaklık çalıştı diye interneti varsayma</p><ol><li>Bluetooth’u çiz</li><li>Dış site yolunu ayrı çiz</li><li>İki çizginin görevini yaz</li></ol><p><strong>Sonuç</strong> Kulaklık yakın cihaz; internet dış ağlarla iletişim sağlar.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<h3>Problemi çöz</h3><p>Hareketli tablet ve sabit masaüstüne bağlantı seç.</p><ol><li>Cihazın yerini belirle</li><li>Kablo ve hareket ihtiyacını karşılaştır</li><li>Onaylı seçeneği yaz</li><li>Duvar varsa kapsama notu koy</li></ol><details><summary>Örnek çözüm ve kontrol</summary><p>Tablet için onaylı Wi-Fi, sabit bilgisayar için Ethernet düşünülebilir.</p><p>Cihaz, yöntem ve gerekçe.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>MAN ile WAN arasındaki fark nedir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>MAN kent ölçeği, WAN daha uzak bölgeler arası geniş ağ. Örnekler şehrin kütüphaneleri ve üç şubeli şehirler arası sistemdir.</p><p>İki ölçek ve örnek.</p></details><p>Mobil veri ile Wi-Fi nerede farklı olabilir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Mobil veri telefonun şebekesine ve kotasına bağlıdır. Wi-Fi yakındaki yerel erişim noktasıyla ilişkilidir.</p><p>İki ayrı koşul.</p></details><p>Bilinmeyen halka açık ağ görünürse ne yaparsın?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Güvenilir yetişkin veya resmî görevliyle adı doğrularım. Doğrulanmadıysa ağa katılmadan beklerim.</p><p>Doğrulama ve güvenli adım.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<p>Wi-Fi, Bluetooth ve interneti eş anlamlı sayma. Ağ adının tanıdık görünmesiyle yetinme.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/aglar-ve-ag-bilesenleri/">Bilgisayar Ağları ve Ağ Bileşenleri</a></li><li aria-current="page">Bilgisayar Ağ Türleri ve Bağlanma Yöntemleri</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/internet-kaynaklari-ve-arama/">İnternette Bilgi Kaynakları ve Arama Yöntemleri</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/bilgisayar-aglari-ve-iletisim-degerlendirme/">Bilgisayar Ağları ve İletişim · Tema Değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/676">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 41–46</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Kapsam türü, cihaza bağlantı şekli ve sağlayıcı hattı farklı sorulara cevap verir.</li>
+            <li>Wi-Fi, Bluetooth ve interneti eş anlamlı sayma. Ağ adının tanıdık görünmesiyle yetinme.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Bina veya okul gibi küçük alandaki ağ Hangi kavramı tarif eder?",
+    "secenekler": [
+      "LAN",
+      "Bağlantı ve hizmet ayrımı",
+      "WAN",
+      "Veri kotası"
+    ],
+    "dogru": 0,
+    "aciklama": "Bina veya okul gibi küçük alandaki ağ. Ölçek yerel ve sınırlıdır."
+  },
+  {
+    "soru": "Bir kent içinde birden fazla yerel ağı bağlayabilen ağ Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Bluetooth",
+      "Ethernet",
+      "Mobil veri",
+      "MAN"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir kent içinde birden fazla yerel ağı bağlayabilen ağ. Kent ölçeği MAN örneğine uygundur."
+  },
+  {
+    "soru": "Uzak bölgelerdeki ağların geniş alanda bağlantısı Hangi terimle karşılanır?",
+    "secenekler": [
+      "WAN",
+      "Bluetooth",
+      "Fiber",
+      "LAN"
+    ],
+    "dogru": 0,
+    "aciklama": "Uzak bölgelerdeki ağların geniş alanda bağlantısı. Ağ kapsama alanı tek kentten büyüktür."
+  },
+  {
+    "soru": "Ağ kablosuyla yerel bağlantı sağlayan yaygın yöntem Hangi kavramı tarif eder?",
+    "secenekler": [
+      "WAN",
+      "Hücresel nesil",
+      "Ethernet",
+      "Fiber"
+    ],
+    "dogru": 2,
+    "aciklama": "Ağ kablosuyla yerel bağlantı sağlayan yaygın yöntem. Yerel veri aktarımı fiziksel ağ kablosuyla sürer."
+  },
+  {
+    "soru": "Aygıtın yerel kablosuz ağa katılması Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "WAN",
+      "LAN",
+      "Wi-Fi",
+      "Fiber"
+    ],
+    "dogru": 2,
+    "aciklama": "Aygıtın yerel kablosuz ağa katılması. Bağlantı cihaz ile yerel ağ arasındadır."
+  },
+  {
+    "soru": "Hücresel şebeke üzerinden bağlantı Hangi terimle karşılanır?",
+    "secenekler": [
+      "Kablolu kararlılık",
+      "Ethernet",
+      "MAN",
+      "Mobil veri"
+    ],
+    "dogru": 3,
+    "aciklama": "Hücresel şebeke üzerinden bağlantı. Cihaz yakındaki ev ağı yerine hücresel şebekeye bağlanır."
+  },
+  {
+    "soru": "Yakın mesafedeki aygıtları kablosuz bağlama yöntemi Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Bluetooth",
+      "Kablosuz hareket",
+      "Wi-Fi",
+      "Ethernet"
+    ],
+    "dogru": 0,
+    "aciklama": "Yakın mesafedeki aygıtları kablosuz bağlama yöntemi. Amaç yakın çevre birimini bağlamaktır."
+  },
+  {
+    "soru": "Hat boyunca veriyi ışıkla taşıyan teknoloji Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Ethernet",
+      "Kablosuz hareket",
+      "Bluetooth",
+      "Fiber"
+    ],
+    "dogru": 3,
+    "aciklama": "Hat boyunca veriyi ışıkla taşıyan teknoloji. Bu dış erişim hattının teknolojisidir."
+  },
+  {
+    "soru": "Mobil bağlantı teknolojilerini tanımlayan nesil adları Hangi terimle karşılanır?",
+    "secenekler": [
+      "Hücresel nesil",
+      "Wi-Fi",
+      "Bluetooth",
+      "Fiber"
+    ],
+    "dogru": 0,
+    "aciklama": "Mobil bağlantı teknolojilerini tanımlayan nesil adları. Bu işaretler ayrı mobil teknoloji kuşaklarını gösterir."
+  },
+  {
+    "soru": "Yerinde duran cihazda fiziksel kablonun kopma ve engel etkisini sınırlayabilmesi Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Kablosuz hareket",
+      "Kablolu kararlılık",
+      "Hücresel nesil",
+      "Güvenilir ağ seçimi"
+    ],
+    "dogru": 1,
+    "aciklama": "Yerinde duran cihazda fiziksel kablonun kopma ve engel etkisini sınırlayabilmesi. Sabit kablo yerinde kullanımda kararlılık sağlayabilir."
+  },
+  {
+    "soru": "Cihaza sabit ağ kablosu takmadan alan içinde yer değiştirme Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Kablosuz hareket",
+      "Kablolu kararlılık",
+      "Bluetooth",
+      "Bağlantı ve hizmet ayrımı"
+    ],
+    "dogru": 0,
+    "aciklama": "Cihaza sabit ağ kablosu takmadan alan içinde yer değiştirme. Kabloya bağlı olmamak hareket esnekliği sağlar."
+  },
+  {
+    "soru": "Duvar, mesafe veya çevresel koşulların kablosuz bağlantıyı zayıflatması Hangi terimle karşılanır?",
+    "secenekler": [
+      "Fiber",
+      "MAN",
+      "Kablosuz hareket",
+      "Sinyal engeli"
+    ],
+    "dogru": 3,
+    "aciklama": "Duvar, mesafe veya çevresel koşulların kablosuz bağlantıyı zayıflatması. Çevresel engeller kablosuz iletimi etkileyebilir."
+  },
+  {
+    "soru": "Bir bağlantıda kullanılabilen veri miktarı sınırı Hangi kavramı tarif eder?",
+    "secenekler": [
+      "LAN",
+      "Veri kotası",
+      "Kablosuz hareket",
+      "WAN"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir bağlantıda kullanılabilen veri miktarı sınırı. Mobil paket internet kullanımına bir miktar sınırı koyabilir."
+  },
+  {
+    "soru": "Ağ sahibini ve kullanım iznini doğrulayarak bağlantıya katılma Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Güvenilir ağ seçimi",
+      "Sinyal engeli",
+      "Kablosuz hareket",
+      "WAN"
+    ],
+    "dogru": 0,
+    "aciklama": "Ağ sahibini ve kullanım iznini doğrulayarak bağlantıya katılma. Görünen ağ adı sahibinin güvenilirliğini tek başına kanıtlamaz."
+  },
+  {
+    "soru": "Cihazın ağa bağlı olmasının her hizmetin çalıştığı anlamına gelmemesi Hangi terimle karşılanır?",
+    "secenekler": [
+      "LAN",
+      "Veri kotası",
+      "Güvenilir ağ seçimi",
+      "Bağlantı ve hizmet ayrımı"
+    ],
+    "dogru": 3,
+    "aciklama": "Cihazın ağa bağlı olmasının her hizmetin çalıştığı anlamına gelmemesi. Yerel kablosuz bağlantı kurulabilir, dış hizmet yine de erişilemeyebilir."
+  },
+  {
+    "soru": "Evde telefon ve bilgisayar aynı yerel yazıcıyı kullanıyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Bağlantı ve hizmet ayrımı",
+      "LAN",
+      "WAN",
+      "Veri kotası"
+    ],
+    "dogru": 1,
+    "aciklama": "Ölçek yerel ve sınırlıdır."
+  },
+  {
+    "soru": "Belediye aynı şehirdeki ayrı kütüphane binalarını birleştiriyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Mobil veri",
+      "MAN",
+      "Bluetooth",
+      "Ethernet"
+    ],
+    "dogru": 1,
+    "aciklama": "Kent ölçeği MAN örneğine uygundur."
+  },
+  {
+    "soru": "Bir kuruluş farklı şehirlerdeki ağlarını ortak sistemde birleştiriyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Fiber",
+      "Bluetooth",
+      "WAN",
+      "LAN"
+    ],
+    "dogru": 2,
+    "aciklama": "Ağ kapsama alanı tek kentten büyüktür."
+  },
+  {
+    "soru": "Masaüstü bilgisayardan ağ anahtarına kablo gidiyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "WAN",
+      "Hücresel nesil",
+      "Fiber",
+      "Ethernet"
+    ],
+    "dogru": 3,
+    "aciklama": "Yerel veri aktarımı fiziksel ağ kablosuyla sürer."
+  },
+  {
+    "soru": "Tablet, sınıfın kablosuz erişim noktasına bağlanıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "WAN",
+      "LAN",
+      "Fiber",
+      "Wi-Fi"
+    ],
+    "dogru": 3,
+    "aciklama": "Bağlantı cihaz ile yerel ağ arasındadır."
+  },
+  {
+    "soru": "Telefon ev ağından uzaklaşınca operatörün internet hizmetini kullanıyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "MAN",
+      "Ethernet",
+      "Mobil veri",
+      "Kablolu kararlılık"
+    ],
+    "dogru": 2,
+    "aciklama": "Cihaz yakındaki ev ağı yerine hücresel şebekeye bağlanır."
+  },
+  {
+    "soru": "Bir fare tabletle eşleştiriliyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Wi-Fi",
+      "Kablosuz hareket",
+      "Bluetooth",
+      "Ethernet"
+    ],
+    "dogru": 2,
+    "aciklama": "Amaç yakın çevre birimini bağlamaktır."
+  },
+  {
+    "soru": "Servis sağlayıcısının eve gelen kablosu ışıkla veri iletiyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Kablosuz hareket",
+      "Ethernet",
+      "Bluetooth",
+      "Fiber"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu dış erişim hattının teknolojisidir."
+  },
+  {
+    "soru": "Telefon kullanıcısı ekranda 4G ve 5G işaretleri görüyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Hücresel nesil",
+      "Wi-Fi",
+      "Bluetooth",
+      "Fiber"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu işaretler ayrı mobil teknoloji kuşaklarını gösterir."
+  },
+  {
+    "soru": "Aynı odada sürekli çalışan bilgisayar kablosuz hareket gereksinimi olmadığı için kabloya alınıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Kablolu kararlılık",
+      "Güvenilir ağ seçimi",
+      "Kablosuz hareket",
+      "Hücresel nesil"
+    ],
+    "dogru": 0,
+    "aciklama": "Sabit kablo yerinde kullanımda kararlılık sağlayabilir."
+  },
+  {
+    "soru": "Tablet ders sırasında aynı binada bir masadan diğerine götürülüyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Kablolu kararlılık",
+      "Kablosuz hareket",
+      "Bağlantı ve hizmet ayrımı",
+      "Bluetooth"
+    ],
+    "dogru": 1,
+    "aciklama": "Kabloya bağlı olmamak hareket esnekliği sağlar."
+  },
+  {
+    "soru": "Tablet yan odada iyi, üç duvarın ardında düşük bağlantı gösteriyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "MAN",
+      "Kablosuz hareket",
+      "Sinyal engeli",
+      "Fiber"
+    ],
+    "dogru": 2,
+    "aciklama": "Çevresel engeller kablosuz iletimi etkileyebilir."
+  },
+  {
+    "soru": "Telefonla büyük video izleyince operatör paketindeki kalan miktar düşüyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "WAN",
+      "Veri kotası",
+      "Kablosuz hareket",
+      "LAN"
+    ],
+    "dogru": 1,
+    "aciklama": "Mobil paket internet kullanımına bir miktar sınırı koyabilir."
+  },
+  {
+    "soru": "Gezide bir öğrenci rastgele ücretsiz ağ yerine öğretmenin gösterdiği ağı seçiyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Kablosuz hareket",
+      "WAN",
+      "Güvenilir ağ seçimi",
+      "Sinyal engeli"
+    ],
+    "dogru": 2,
+    "aciklama": "Görünen ağ adı sahibinin güvenilirliğini tek başına kanıtlamaz."
+  },
+  {
+    "soru": "Telefon Wi-Fi işareti gösterirken dış sayfa yüklenmiyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Veri kotası",
+      "Bağlantı ve hizmet ayrımı",
+      "LAN",
+      "Güvenilir ağ seçimi"
+    ],
+    "dogru": 1,
+    "aciklama": "Yerel kablosuz bağlantı kurulabilir, dış hizmet yine de erişilemeyebilir."
+  },
+  {
+    "soru": "Bir okul interneti fibere bağlı. Hareket eden tablette Wi-Fi, sabit sınıf bilgisayarında Ethernet var. İki cihaz arasında en iyi karşılaştırma nedir?",
+    "secenekler": [
+      "Tablet fiberi radyo ile, bilgisayar Wi-Fi’yi kabloyla alır",
+      "Dış hat aynı, yerel cihaza bağlantı yöntemleri farklıdır",
+      "Ağ türü bir cihazda LAN, ötekinde Bluetooth olarak belirlenmiştir",
+      "İki cihaz farklı internet servis sağlayıcılarına bağlıdır"
+    ],
+    "dogru": 1,
+    "aciklama": "Fiber dış hattı, Wi-Fi ve Ethernet yerel erişim yolunu açıklar."
+  },
+  {
+    "soru": "Tablet aynı odada iyi bağlanıyor ama iki duvar ileride zorlanıyor. Telefonun mobil verisi bahçede iyi çalışıyor. Hangi plan gerekçelidir?",
+    "secenekler": [
+      "Hareketli tablet için izinli erişim noktasının kapsamasını araştırmak",
+      "Duvar olup olmadığına bakmadan her yerde aynı sinyali varsaymak",
+      "Tabletin Bluetooth kulaklığını Wi-Fi tekrarlayıcı olarak kullanmak",
+      "Telefonun mobil veri kotasını okulun Ethernet kablosuyla ölçmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Yer ve engeller kablosuz erişimi değiştirebilir; önce işlevi ve güvenli kapsama seçeneklerini incelemek gerekir."
+  },
+  {
+    "soru": "Bir kuruluş birkaç şehirdeki şubeleri birbirine bağlıyor. Her şubenin içindeki dizüstüler ayrı bir yerel ağda. Ne doğrudur?",
+    "secenekler": [
+      "Şubeler arası ağ yalnız Bluetooth ile tanımlanır",
+      "Bina içindeki her kablo tek başına geniş alan ağıdır",
+      "Yerel ağlar birbirine bağlanıp geniş alan ağı oluşturabilir",
+      "WAN ile LAN arasında yalnız parola uzunluğu farkı vardır"
+    ],
+    "dogru": 2,
+    "aciklama": "Bir WAN farklı bölgelerdeki LAN’ları birbirine bağlayabilir."
+  },
+  {
+    "soru": "I. Masaüstü bilgisayardan ağ anahtarına kablo gidiyor.\nII. Telefon kullanıcısı ekranda 4G ve 5G işaretleri görüyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — WAN. II — Hücresel nesil.",
+      "I — Hücresel nesil. II — Ethernet.",
+      "I — Ethernet. II — Hücresel nesil.",
+      "I — Ethernet. II — Fiber."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Yerel veri aktarımı fiziksel ağ kablosuyla sürer. II. Bu işaretler ayrı mobil teknoloji kuşaklarını gösterir."
+  },
+  {
+    "soru": "I. Tablet, sınıfın kablosuz erişim noktasına bağlanıyor.\nII. Tablet yan odada iyi, üç duvarın ardında düşük bağlantı gösteriyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — LAN. II — Sinyal engeli.",
+      "I — Wi-Fi. II — Sinyal engeli.",
+      "I — WAN. II — LAN.",
+      "I — Wi-Fi. II — Fiber."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Bağlantı cihaz ile yerel ağ arasındadır. II. Çevresel engeller kablosuz iletimi etkileyebilir."
+  },
+  {
+    "soru": "I. Telefon ev ağından uzaklaşınca operatörün internet hizmetini kullanıyor.\nII. Aynı odada sürekli çalışan bilgisayar kablosuz hareket gereksinimi olmadığı için kabloya alınıyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Ethernet. II — Kablolu kararlılık.",
+      "I — Kablolu kararlılık. II — MAN.",
+      "I — Mobil veri. II — Wi-Fi.",
+      "I — Mobil veri. II — Kablolu kararlılık."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Cihaz yakındaki ev ağı yerine hücresel şebekeye bağlanır. II. Sabit kablo yerinde kullanımda kararlılık sağlayabilir."
+  },
+  {
+    "soru": "I. Bir fare tabletle eşleştiriliyor.\nII. Tablet yan odada iyi, üç duvarın ardında düşük bağlantı gösteriyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Bluetooth. II — Ethernet.",
+      "I — Kablosuz hareket. II — Sinyal engeli.",
+      "I — Sinyal engeli. II — Bluetooth.",
+      "I — Bluetooth. II — Sinyal engeli."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Amaç yakın çevre birimini bağlamaktır. II. Çevresel engeller kablosuz iletimi etkileyebilir."
+  },
+  {
+    "soru": "I. Servis sağlayıcısının eve gelen kablosu ışıkla veri iletiyor.\nII. Telefon Wi-Fi işareti gösterirken dış sayfa yüklenmiyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Fiber. II — Bağlantı ve hizmet ayrımı.",
+      "I — Kablosuz hareket. II — Bağlantı ve hizmet ayrımı.",
+      "I — Ethernet. II — Kablosuz hareket.",
+      "I — Fiber. II — Bluetooth."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Bu dış erişim hattının teknolojisidir. II. Yerel kablosuz bağlantı kurulabilir, dış hizmet yine de erişilemeyebilir."
+  },
+  {
+    "soru": "I. Telefon kullanıcısı ekranda 4G ve 5G işaretleri görüyor.\nII. Telefonla büyük video izleyince operatör paketindeki kalan miktar düşüyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Hücresel nesil. II — Wi-Fi.",
+      "I — Bluetooth. II — Veri kotası.",
+      "I — Veri kotası. II — Fiber.",
+      "I — Hücresel nesil. II — Veri kotası."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Bu işaretler ayrı mobil teknoloji kuşaklarını gösterir. II. Mobil paket internet kullanımına bir miktar sınırı koyabilir."
+  },
+  {
+    "soru": "I. Aynı odada sürekli çalışan bilgisayar kablosuz hareket gereksinimi olmadığı için kabloya alınıyor.\nII. Telefon Wi-Fi işareti gösterirken dış sayfa yüklenmiyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Kablolu kararlılık. II — Hücresel nesil.",
+      "I — Bağlantı ve hizmet ayrımı. II — Kablolu kararlılık.",
+      "I — Kablolu kararlılık. II — Bağlantı ve hizmet ayrımı.",
+      "I — Güvenilir ağ seçimi. II — Bağlantı ve hizmet ayrımı."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Sabit kablo yerinde kullanımda kararlılık sağlayabilir. II. Yerel kablosuz bağlantı kurulabilir, dış hizmet yine de erişilemeyebilir."
+  },
+  {
+    "soru": "I. Tablet ders sırasında aynı binada bir masadan diğerine götürülüyor.\nII. Bir kuruluş farklı şehirlerdeki ağlarını ortak sistemde birleştiriyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Kablosuz hareket. II — WAN.",
+      "I — Bluetooth. II — WAN.",
+      "I — Kablosuz hareket. II — Kablolu kararlılık.",
+      "I — Bağlantı ve hizmet ayrımı. II — Bluetooth."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Kabloya bağlı olmamak hareket esnekliği sağlar. II. Ağ kapsama alanı tek kentten büyüktür."
+  },
+  {
+    "soru": "I. Tablet yan odada iyi, üç duvarın ardında düşük bağlantı gösteriyor.\nII. Evde telefon ve bilgisayar aynı yerel yazıcıyı kullanıyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Fiber. II — LAN.",
+      "I — Sinyal engeli. II — MAN.",
+      "I — Sinyal engeli. II — LAN.",
+      "I — LAN. II — Kablosuz hareket."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Çevresel engeller kablosuz iletimi etkileyebilir. II. Ölçek yerel ve sınırlıdır."
+  },
+  {
+    "soru": "I. Telefonla büyük video izleyince operatör paketindeki kalan miktar düşüyor.\nII. Bir kuruluş farklı şehirlerdeki ağlarını ortak sistemde birleştiriyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Veri kotası. II — LAN.",
+      "I — WAN. II — Veri kotası.",
+      "I — Veri kotası. II — WAN.",
+      "I — Kablosuz hareket. II — WAN."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Mobil paket internet kullanımına bir miktar sınırı koyabilir. II. Ağ kapsama alanı tek kentten büyüktür."
+  },
+  {
+    "soru": "I. Gezide bir öğrenci rastgele ücretsiz ağ yerine öğretmenin gösterdiği ağı seçiyor.\nII. Telefon ev ağından uzaklaşınca operatörün internet hizmetini kullanıyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Güvenilir ağ seçimi. II — WAN.",
+      "I — Sinyal engeli. II — Mobil veri.",
+      "I — Kablosuz hareket. II — Sinyal engeli.",
+      "I — Güvenilir ağ seçimi. II — Mobil veri."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Görünen ağ adı sahibinin güvenilirliğini tek başına kanıtlamaz. II. Cihaz yakındaki ev ağı yerine hücresel şebekeye bağlanır."
+  },
+  {
+    "soru": "I. Telefon Wi-Fi işareti gösterirken dış sayfa yüklenmiyor.\nII. Masaüstü bilgisayardan ağ anahtarına kablo gidiyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Bağlantı ve hizmet ayrımı. II — Ethernet.",
+      "I — LAN. II — Ethernet.",
+      "I — Ethernet. II — Veri kotası.",
+      "I — Bağlantı ve hizmet ayrımı. II — Güvenilir ağ seçimi."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Yerel kablosuz bağlantı kurulabilir, dış hizmet yine de erişilemeyebilir. II. Yerel veri aktarımı fiziksel ağ kablosuyla sürer."
+  },
+  {
+    "soru": "Okul içi bilgisayarlar kabloyla bağlı. Eve dışarıdan fiber geliyor ama tablet kablosuz.\nOkuldaki cihaz bağlantısı hangisi?",
+    "secenekler": [
+      "Mobil veri",
+      "Ethernet",
+      "Fiber",
+      "Wi-Fi"
+    ],
+    "dogru": 1,
+    "aciklama": "Masaüstü bilgisayarı yerel ağa fiziksel ağ kablosu bağlar."
+  },
+  {
+    "soru": "Okul içi bilgisayarlar kabloyla bağlı. Eve dışarıdan fiber geliyor ama tablet kablosuz.\nTabletin ev içinde kullandığı yol hangisidir?",
+    "secenekler": [
+      "Bluetooth",
+      "Fiber",
+      "Ethernet",
+      "Wi-Fi"
+    ],
+    "dogru": 3,
+    "aciklama": "Fiber dış hattır; tablet yerel kablosuz ağa Wi-Fi ile bağlanır."
+  },
+  {
+    "soru": "A kütüphane odasının ağı, B kentin tüm kütüphaneleri, C birkaç şehrin ağı.\nB’nin kapsama türü nedir?",
+    "secenekler": [
+      "Wi-Fi",
+      "WAN",
+      "LAN",
+      "MAN"
+    ],
+    "dogru": 3,
+    "aciklama": "Kent içindeki farklı noktaları birleştiren ağ MAN olabilir."
+  },
+  {
+    "soru": "A kütüphane odasının ağı, B kentin tüm kütüphaneleri, C birkaç şehrin ağı.\nA’nın kapsamı C’den nasıl ayrılır?",
+    "secenekler": [
+      "A yerel, C geniş alan ağıdır",
+      "A internet değildir, C kablosuz olmak zorunda",
+      "A mobil veri, C yalnız Bluetooth",
+      "A kablosuz, C kesinlikle fiber"
+    ],
+    "dogru": 0,
+    "aciklama": "Verilen ayrım yerel ve farklı şehir ölçeğindeki ağ kapsamıdır."
+  },
+  {
+    "soru": "Kablosuz kulaklık çalışıyor, telefon 5G işareti gösteriyor ve Wi-Fi kapalı.\nKulaklığın bağlantısı hangisi olabilir?",
+    "secenekler": [
+      "Bluetooth",
+      "Mobil veri",
+      "Wi-Fi",
+      "Fiber"
+    ],
+    "dogru": 0,
+    "aciklama": "Bluetooth yakın aygıt iletişimidir."
+  },
+  {
+    "soru": "Kablosuz kulaklık çalışıyor, telefon 5G işareti gösteriyor ve Wi-Fi kapalı.\n5G hangi bağlantıya aittir?",
+    "secenekler": [
+      "Bluetooth",
+      "Mobil veri",
+      "Wi-Fi",
+      "Ethernet"
+    ],
+    "dogru": 1,
+    "aciklama": "5G mobil veri ve hücresel şebekeyle ilişkilidir."
+  },
+  {
+    "soru": "Sıranın yanında bağlantı iyi. Kalın duvarın arkasında tablet bağlantıyı kaybediyor.\nBu farkı hangi kavram açıklar?",
+    "secenekler": [
+      "Veri kotası",
+      "WAN",
+      "Sinyal engeli",
+      "Fiber"
+    ],
+    "dogru": 2,
+    "aciklama": "Mesafe ve engel kablosuz sinyali azaltabilir."
+  },
+  {
+    "soru": "Sıranın yanında bağlantı iyi. Kalın duvarın arkasında tablet bağlantıyı kaybediyor.\nYerinden taşınmayan bir bilgisayar için hangi diğer yol denenebilir?",
+    "secenekler": [
+      "Bluetooth",
+      "Güvenilir ağ seçimi",
+      "Ethernet",
+      "Hücresel nesil"
+    ],
+    "dogru": 2,
+    "aciklama": "Ethernet bir yerel kablolu bağlantı seçeneğidir."
+  },
+  {
+    "soru": "Bir tabelada iki açık ağ adı görünüyor, biri görevlinin verdiğinden bir harf farklı.\nHangi karar daha güvenlidir?",
+    "secenekler": [
+      "Yalnız güçlü sinyali seçmek",
+      "Hemen okul şifresini girmek",
+      "En kısa adla başlamak",
+      "Ağ adını görevliye doğrulatmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Benzer ad ağı güvenilir yapmaz; bilinen görevliyle doğrulamak gerekir."
+  },
+  {
+    "soru": "Bir tabelada iki açık ağ adı görünüyor, biri görevlinin verdiğinden bir harf farklı.\nAğda simge görülse bile dış site açılmıyorsa hangi ayrım önemlidir?",
+    "secenekler": [
+      "Kablolu kararlılık",
+      "Bağlantı ve hizmet ayrımı",
+      "MAN",
+      "Veri kotası"
+    ],
+    "dogru": 1,
+    "aciklama": "Yerel bağlantı ile internetteki belirli hizmetin çalışması ayrı konulardır."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

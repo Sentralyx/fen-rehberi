@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biyotaklit Yaklaşımıyla Ürün Geliştirme – 7. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Doğadan aldığın ilkeyle ürün taslağı çiz, modelini yap, akran dönütü al, dene ve ikinci sürümü geliştir.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>7. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/7-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/7-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/7-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/7-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/7-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/7-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">‹ 7. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🌿</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="7. Sınıf Teknoloji ve Tasarım">Biyotaklit Yaklaşımıyla Ürün Geliştirme</h1></div>
+      <p>Doğadan aldığın ilkeyle ürün taslağı çiz, modelini yap, akran dönütü al, dene ve ikinci sürümü geliştir.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<h3>Fikirden ürüne yol</h3>
+<ol>
+<li>Kullanıcı ve problem</li>
+<li>İşlev ve ölçütler</li>
+<li>Doğa örneği ve <strong>ilke</strong></li>
+<li>En az üç eskiz</li>
+<li>Seçim</li>
+<li>Ölçülü taslak</li>
+<li>Model</li>
+<li>Deneme ve akran dönütü</li>
+<li>İkinci sürüm</li>
+</ol>
+<h3>İlkeyi aktarmak</h3>
+<p>Doğadaki yapıyı aynen kopyalamak gerekmez; mantığını al. Balık pulunun bindirmesi → su almayan kapak şeritleri; petek → az malzemeli bölmeli kutu.</p>
+<h3>Ölçüt yaz</h3>
+<p>Ölçüt sınanabilir olsun: «Kutu 500 g kalemi taşısın», «Kapak tek elle açılsın».</p>
+<h3>Karar matrisi</h3>
+<p>Eskizleri aynı ölçütlerle puanla. Ağırlık veriyorsan nedenini yaz. En yüksek puan bile güvenlik koşulunu karşılamıyorsa seçilmez.</p>
+<h3>Akran dönütü</h3>
+<p>«Güzel» yetmez: güçlü yan + gözlediğim sorun + öneri.</p>
+<h3>Özgünlük ve emek</h3>
+<p>Esin kaynağını belirt; başkasının ürününü kendi buluşun gibi sunma.</p>
+<h3>Güvenlik</h3>
+<p>Temiz atık karton ve kâğıt kullan. Kesici aletlerde yetişkin desteği al; sıcak silikon ve solventli yapıştırıcı kullanma.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-petek-taslak.svg" width="360" height="335" alt="40 milimetre genişliğinde altıgen bölmeli düzenleyicinin üstten ölçülü taslağı." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Petek bölmeli düzenleyici taslağı <a href="/ortak/img/teknoloji/7/tt7-petek-taslak.svg">Görseli büyük aç</a></figcaption></figure><figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-surum.svg" width="360" height="387" alt="Eskiz, model, deneme, dönüt ve ikinci sürüm döngüsü." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Geliştirme döngüsü <a href="/ortak/img/teknoloji/7/tt7-surum.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Balık pulu bindirmesine benzer kiremit dizilişi suyu aşağı aktarır.</li><li>Petek bölmeli çekmece düzenleyici küçük eşyayı ayırır.</li><li>Kanca-ilmekli ayakkabı bağı tek elle kapatılabilir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Aşama</th><th scope="col">Ortaya çıkan kanıt</th></tr></thead><tbody><tr><th scope="row">Problem</th><td>Kullanıcı notu ya da gözlem</td></tr><tr><th scope="row">İlke</th><td>Kaynaklı doğa açıklaması ve şema</td></tr><tr><th scope="row">Eskiz</th><td>Üç farklı fikir</td></tr><tr><th scope="row">Model</th><td>Ölçülü basit ürün</td></tr><tr><th scope="row">Deneme</th><td>Sayı, süre ya da gözlem kaydı</td></tr><tr><th scope="row">İkinci sürüm</th><td>Değişiklik ve nedeni</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Bölmeli düzenleyici</h3><p>Çekmecede ataş ve silgiler karışıyor.</p><ol><li>Ölçütleri yaz</li><li>Petek ilkesini şemalaştır</li><li>Üç eskiz çiz</li><li>Çekmeceyi 24 × 18 cm ölç</li><li>Karton şeritlerden altıgen bölmeler modelle</li><li>Bir hafta kullanımda karışmayı not et</li><li>Gözü büyüt</li></ol><p><strong>Sonuç:</strong> İlk sürümde makas gözlere sığmadığı için iki hücre birleştirildi; değişiklik veriye dayandı.</p><h3>Karar matrisi</h3><p>Üç eskiz: A altıgen, B yaprak biçimli, C kanca-ilmekli. Ölçüt: kapasite 5, kolay yapım 5.</p><ol><li>A: 5+3=8</li><li>B: 3+2=5</li><li>C: 2+4=6</li><li>Güvenliği kontrol et</li><li>A&#x27;yı seç ve zayıf yanını yaz</li></ol><p><strong>Sonuç:</strong> A en yüksek toplamı alır; yapım kolaylığı ikinci sürümde iyileştirilecek noktadır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<h3>Doğadan atölyeye</h3><p><strong>Malzemeler:</strong> Kareli kâğıt, temiz atık karton, ip, kâğıt bant, makas</p><ol><li>Sorun seç</li><li>İlke şeması çiz</li><li>Üç eskiz üret</li><li>Matrisle seç</li><li>Model yap</li><li>Akran dönütü al</li><li>İkinci sürüm çiz ve anlat</li></ol><p><strong>Güvenlik:</strong> Makas oturarak kullanılır; kalın karton kesimini öğretmen yapar.</p><p><strong>Ölçüt:</strong> İlke açıkça görünüyor mu; deneme kaydı ve gerekçeli revizyon var mı?</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<h3>Tohum taşıyıcıdan paket</h3><p>Tohumların yayılma ya da korunma yollarından birini araştır; kırılabilir hafif bir nesne için kâğıt esaslı koruyucu paket tasarlayıp iki sürümünü karşılaştır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Biyotaklit ürününde «ilke şeması» neden gereklidir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Doğadan alınan işleyişi sade biçimde gösterir ve ürün parçasıyla bağını kurar.</p><p>İşleyiş ve ürün bağı olmalı.</p></details><p>Akran «kapağı zor açtım» dedi. İkinci sürümü nasıl planlarsın?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Zorluğun yerini gözler, tutma payı ya da menteşeyi değiştirir, aynı açma testini yinelerim.</p><p>Sorun-değişiklik-yeniden test bulunmalı.</p></details><p>Karar matrisinde en yüksek puanlı fikri neden bazen seçmezsin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Güvenlik gibi vazgeçilmez bir koşulu karşılamıyorsa toplam puan bunu telafi etmez.</p><p>Zorunlu koşul belirtilmeli.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> İlk model son üründür. <strong>Doğrusu:</strong> Deneme ve dönütle yeni sürüm geliştirilir.</li><li><strong>Yanlış:</strong> Doğadaki canlıyı çizmek ürün taslağıdır. <strong>Doğrusu:</strong> Taslak ürünün parça, ölçü ve işlevini gösterir.</li><li><strong>Yanlış:</strong> Karar matrisi güvenlik sorununu puanla kapatır. <strong>Doğrusu:</strong> Zorunlu güvenlik koşulu sağlanmadan fikir seçilmez.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/dogayi-gozlemlemek/">Doğayı Sanatsal Gözle İncelemek</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/dogada-problem-cozme/">Doğadan Problem Çözümü Öğrenmek</a></li><li aria-current="page">Biyotaklit Yaklaşımıyla Ürün Geliştirme</li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/dogadan-tasarima-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/202651415165252-teknotasardöp.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Problem, ölçüt, ilke, eskiz, model, deneme ve revizyon sırasıyla ilerlenir.</li>
+            <li>Doğanın görünüşü değil mantığı aktarılır.</li>
+            <li>Ölçüt sınanabilir yazılır; karar matrisi gerekçe sağlar.</li>
+            <li>Dönüt somut olur; kaynak ve güvenlik gözetilir.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Ürün geliştirmede ilk netleşmesi gereken?",
+    "secenekler": [
+      "Kutu rengi",
+      "Kullanıcı ve problem",
+      "Satış sloganı",
+      "Logo köşesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Çözüm ihtiyaca göre kurulur."
+  },
+  {
+    "soru": "Doğadan ürüne aktarılan temel şey?",
+    "secenekler": [
+      "İşleyiş ilkesi",
+      "Canlının adı",
+      "Fotoğraf çözünürlüğü",
+      "Yaşadığı ülke"
+    ],
+    "dogru": 0,
+    "aciklama": "İlke problemi çözmeye yardım eder."
+  },
+  {
+    "soru": "Fikrin hızlı çizimine ne denir?",
+    "secenekler": [
+      "Eskiz",
+      "Fatura",
+      "Patent",
+      "Rapor kapağı"
+    ],
+    "dogru": 0,
+    "aciklama": "Eskiz seçenek üretmeyi sağlar."
+  },
+  {
+    "soru": "Ürünün üç boyutlu deneme örneği?",
+    "secenekler": [
+      "Lejant",
+      "Slogan",
+      "Anket",
+      "Model"
+    ],
+    "dogru": 3,
+    "aciklama": "Model üzerinde parça ve kullanım denenir."
+  },
+  {
+    "soru": "Sınanabilir ölçüt hangisi?",
+    "secenekler": [
+      "Kutu çok şık olmalı",
+      "Kutu 20 kalemi taşımalı",
+      "Kutu herkesi mutlu etmeli",
+      "Kutu harika durmalı"
+    ],
+    "dogru": 1,
+    "aciklama": "Yirmi kalem sayılabildiği için ölçüt denenip sonucu görülebilir."
+  },
+  {
+    "soru": "Seçenekleri aynı ölçütlerle puanlayan araç?",
+    "secenekler": [
+      "Renk çemberi",
+      "Zaman çizelgesi",
+      "Karar matrisi",
+      "Kat planı"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar matrisi her fikri aynı satırlarda puanlayıp yan yana koyar."
+  },
+  {
+    "soru": "Akran dönütünün yararlı biçimi?",
+    "secenekler": [
+      "Gözlenen sorun ve öneri bildirmek",
+      "Yalnız alkışlamak",
+      "Kişiliği eleştirmek",
+      "Gerekçe söylemeden formda sessizce puan düşürmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Somut bilgi geliştirmeye yarar."
+  },
+  {
+    "soru": "Dönütten sonra geliştirilen model?",
+    "secenekler": [
+      "İlk problem",
+      "İkinci sürüm",
+      "Esin kaynağı",
+      "Ham veri"
+    ],
+    "dogru": 1,
+    "aciklama": "Değişiklikler yeni sürümde toplanır."
+  },
+  {
+    "soru": "Esin alınan kaynağı belirtmek neyle ilgilidir?",
+    "secenekler": [
+      "Ürün ağırlığı",
+      "Yapıştırma süresi",
+      "Kâğıt kalınlığı",
+      "Emeğe saygı ve dürüstlük"
+    ],
+    "dogru": 3,
+    "aciklama": "Okuyan bilginin kökenini görür."
+  },
+  {
+    "soru": "Çocuk atölyesinde uygun yapıştırma seçeneği?",
+    "secenekler": [
+      "Kâğıt bant",
+      "Solventli yapıştırıcı",
+      "Kaynak makinesi",
+      "Açık alev"
+    ],
+    "dogru": 0,
+    "aciklama": "Kâğıt bant ısı ve keskin araç gerektirmeden parçaları tutar."
+  },
+  {
+    "soru": "Balık pulu dizilişinden alınabilecek ilke?",
+    "secenekler": [
+      "Isınınca tek bir parçanın eriyip kapanması",
+      "Rengin silinmesi",
+      "Parçaların üst üste binerek koruması",
+      "Sesin artması"
+    ],
+    "dogru": 2,
+    "aciklama": "Pullar birbirinin üstüne bindiği için altta açık yer kalmadan koruma sağlar."
+  },
+  {
+    "soru": "Model denemesinde ne tutulur?",
+    "secenekler": [
+      "Sır",
+      "Reklam",
+      "Ceza",
+      "Kayıt"
+    ],
+    "dogru": 3,
+    "aciklama": "Her denemenin sonucu yazılınca sürümler karşılaştırılabilir."
+  },
+  {
+    "soru": "Ölçülü taslakta bulunması gereken?",
+    "secenekler": [
+      "Alışveriş listesi",
+      "Arkadaş adı",
+      "Boyut bilgisi",
+      "Şiir"
+    ],
+    "dogru": 2,
+    "aciklama": "Üretim ölçüye göre yapılır."
+  },
+  {
+    "soru": "En az üç eskiz üretmenin yararı?",
+    "secenekler": [
+      "Seçenekleri karşılaştırmak",
+      "Kâğıdı tüketmek",
+      "İlk fikri korumak",
+      "Süreyi doldurmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Birden çok eskiz olunca ilk fikre bağlı kalınmadan seçim yapılır."
+  },
+  {
+    "soru": "Kalın kartonu kesme işini kim yapmalı?",
+    "secenekler": [
+      "En aceleci öğrenci",
+      "Masadan geçen kişi",
+      "Sırayla herkes yalnız",
+      "Öğretmen ya da yetişkin"
+    ],
+    "dogru": 3,
+    "aciklama": "Kesici alet riski taşır."
+  },
+  {
+    "soru": "Ölçüt «tek elle açılsın». Uygun test?",
+    "secenekler": [
+      "Sınıfta kapağın fotoğrafını gösterip en kolay açılır görüneni oylamayla seçmek",
+      "Farklı kullanıcıların diğer elini kullanmadan açmayı denemesi",
+      "Ağırlığın tahmin edilmesi",
+      "Rengin tartışılması"
+    ],
+    "dogru": 1,
+    "aciklama": "Test ölçütteki davranışı gözler."
+  },
+  {
+    "soru": "A fikri 4+5+2, B fikri 5+3+4 puan. Toplamlar?",
+    "secenekler": [
+      "A 11, B 12",
+      "A 12, B 11",
+      "A 10, B 12",
+      "A 11, B 11"
+    ],
+    "dogru": 0,
+    "aciklama": "A = 4+5+2 = 11, B = 5+3+4 = 12 eder."
+  },
+  {
+    "soru": "Dayanım ağırlığı 2, görünüş 1. Fikir dayanım 4, görünüş 5. Ağırlıklı toplam?",
+    "secenekler": [
+      "9",
+      "14",
+      "13",
+      "18"
+    ],
+    "dogru": 2,
+    "aciklama": "4 × 2 + 5 × 1 = 13 bulunur."
+  },
+  {
+    "soru": "Petek bölmeli kutuda silgi sığmıyor. İlk veri?",
+    "secenekler": [
+      "Kutunun rengi",
+      "En büyük eşyanın ölçüsü",
+      "Arıların boyu",
+      "Kapak yazısı"
+    ],
+    "dogru": 1,
+    "aciklama": "Göz ölçüsü eşyaya göre ayarlanır."
+  },
+  {
+    "soru": "Taslakta ilke ile ürün parçası nasıl bağlanır?",
+    "secenekler": [
+      "Canlının büyük fotoğrafını açıklama yazmadan eskizin arka planına koyarak",
+      "Okla ve kısa açıklamayla ilgili parça gösterilerek",
+      "Ürüne canlı adı verilerek",
+      "Ayrı kâğıtlar karıştırılarak"
+    ],
+    "dogru": 1,
+    "aciklama": "Ok, doğadaki ilkenin üründe hangi parçada çalıştığını gösterir."
+  },
+  {
+    "soru": "Model ilk denemede açılmıyor. Doğru tepki?",
+    "secenekler": [
+      "Takılan yeri gözleyip tek bir değişiklik denemek",
+      "Fikri hemen bırakmak",
+      "Testi başarılı yazmak",
+      "Sorunu gizlemek için modele daha fazla süs ve renk eklemek"
+    ],
+    "dogru": 0,
+    "aciklama": "Neden bulunursa revizyon yapılır."
+  },
+  {
+    "soru": "İki sürümü karşılaştırmak için?",
+    "secenekler": [
+      "Aynı testi aynı koşulda uygulamak",
+      "Yeni sürüme daha kolay test vermek",
+      "Yalnız yeni sürümü denemek",
+      "Sonuçları hatırdan söylemek"
+    ],
+    "dogru": 0,
+    "aciklama": "Eşit koşul farkı gösterir."
+  },
+  {
+    "soru": "Akran «kenarı elimi çiziyor» diyor. Revizyon?",
+    "secenekler": [
+      "Uyarıyı silmek",
+      "Keskin kenarı yuvarlayıp ya da bantlayıp yeniden denemek",
+      "Kenarı sivriltmek",
+      "Şikâyet etmeyen başka bir kullanıcı bulup kenarı olduğu gibi bırakmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Sorun üründedir; kenar yumuşatılıp aynı elle yeniden sınanır."
+  },
+  {
+    "soru": "«Pul esinli bisiklet selesi kılıfı» için ilk model malzemesi?",
+    "secenekler": [
+      "Isıtılıp eritilen ve kalıba dökülen metal",
+      "Cam levha",
+      "Atık kâğıt ya da poşet şeritleri",
+      "Beton"
+    ],
+    "dogru": 2,
+    "aciklama": "Ucuz ve güvenli prototip yeter."
+  },
+  {
+    "soru": "Modelde 1 cm gerçekte 5 cm. 6 cm model parça gerçekte?",
+    "secenekler": [
+      "11 cm",
+      "1,2 cm",
+      "30 cm",
+      "56 cm"
+    ],
+    "dogru": 2,
+    "aciklama": "6 × 5 = 30 cm gerçek uzunluktur."
+  },
+  {
+    "soru": "Karar matrisinde ölçütler ne zaman belirlenmeli?",
+    "secenekler": [
+      "Seçenekleri puanlamadan önce",
+      "Kazanan seçildikten sonra",
+      "Sunum bitince",
+      "Ürün satılınca"
+    ],
+    "dogru": 0,
+    "aciklama": "Sonradan seçilen ölçüt yanlılık yaratır."
+  },
+  {
+    "soru": "İlke şemasında gereksiz olan?",
+    "secenekler": [
+      "Parçaların ilişkisi",
+      "Hareket yönü oku",
+      "Kuvvet ya da akış açıklaması",
+      "Canlının sevimli takma adı"
+    ],
+    "dogru": 3,
+    "aciklama": "Takma ad işleyişi anlatmaz."
+  },
+  {
+    "soru": "Aynı fikri üç grup farklı malzemeyle modelliyor. Ne öğrenilebilir?",
+    "secenekler": [
+      "Canlının gerçek yaşı",
+      "Grupların ev adresi",
+      "Kâğıdın tarihi",
+      "Malzemenin işleve etkisi"
+    ],
+    "dogru": 3,
+    "aciklama": "Aynı test ile malzeme karşılaştırılır."
+  },
+  {
+    "soru": "Ürünün kullanıcıya uygunluğunu en iyi ne gösterir?",
+    "secenekler": [
+      "Kullanıcının denemesi sırasında gözlem ve görüşü",
+      "Tasarımcının ürünü kullanıcının nasıl bulacağına ilişkin tahmini",
+      "Afişin büyüklüğü",
+      "Eskiz sayısı"
+    ],
+    "dogru": 0,
+    "aciklama": "Gerçek kullanım sorunları ortaya çıkarır."
+  },
+  {
+    "soru": "İkinci sürüm raporunda bulunmalı?",
+    "secenekler": [
+      "Yalnız son fotoğraf",
+      "Grup şakaları",
+      "İlk modelin parçalanıp çöpe atıldığı ve artık gösterilemeyeceği",
+      "Neyin, neden değiştiği ve test sonucu"
+    ],
+    "dogru": 3,
+    "aciklama": "Gerekçe ve kanıt izlenir."
+  },
+  {
+    "soru": "Üç fikirden en yüksek puanlı olan küçük parçalar içeriyor ve ürün küçük çocuk için. Karar?",
+    "secenekler": [
+      "Puan yüksek olduğu için üretilir",
+      "Uyarı etiketi küçük yazılır",
+      "Boğulma riski giderilmeden seçilmez; tasarım değiştirilir",
+      "Puanı en yüksek olduğu için güvenlik ölçütünü matristen çıkarıp ürünü olduğu gibi üretmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Zorunlu güvenlik koşulu önce gelir."
+  },
+  {
+    "soru": "Deneme: eski kapak 20 açışta 6 kez takıldı, yeni kapak 40 açışta 8 kez. Hangisi daha az takılıyor?",
+    "secenekler": [
+      "Eski kapak; 6 sayısı 8'den küçük",
+      "İkisi eşit",
+      "Yeni kapak; oran %20, eski %30",
+      "Veri karşılaştırılamaz"
+    ],
+    "dogru": 2,
+    "aciklama": "Eski 6/20 = %30, yeni 8/40 = %20 takılma oranı verir."
+  },
+  {
+    "soru": "Model hem boyutu hem malzemeyi değiştirerek daha iyi çıktı. Sorun?",
+    "secenekler": [
+      "İki şey birden değiştiği için ölçülen sonuç hiçbir biçimde doğru kaydedilmiş olamaz",
+      "Boyut hiç değiştirilemez",
+      "Malzeme testte kullanılmaz",
+      "Hangi değişikliğin etki ettiği ayrılamaz"
+    ],
+    "dogru": 3,
+    "aciklama": "Değişkenler tek tek sınanmalı."
+  },
+  {
+    "soru": "Yaprak katlamalı sandalye maketi güzel açılıyor. «Gerçekte 60 kg taşır» yazılmış. Düzeltme?",
+    "secenekler": [
+      "Maket yalnız açılma fikrini gösterir; taşıma için mühendislik ve gerçek test gerekir",
+      "Kâğıt maket açılırken güçlü göründüğüne göre gerçek sandalye de altmış kilogramı kesin taşır",
+      "60 yerine 50 yazmak yeterlidir",
+      "Fotoğraf eklenince kanıtlanır"
+    ],
+    "dogru": 0,
+    "aciklama": "Maket dayanım vaadi veremez."
+  },
+  {
+    "soru": "Akranlardan ikisi «büyük», ikisi «küçük» diyor. Nasıl ilerlenir?",
+    "secenekler": [
+      "Hedef kullanıcının el ve eşya ölçüsünü alıp deneme yapmak",
+      "Hiç ölçü almadan iki görüşün tam ortasında bir boy uydurup doğru diye yazmak",
+      "En yakın arkadaşın görüşünü seçmek",
+      "Boyutu rastgele bırakmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Ölçü ve kullanım verisi anlaşmazlığı çözer."
+  },
+  {
+    "soru": "Grup internette buldukları ürünü renk değiştirip «bizim buluşumuz» diyor. Uygun yol?",
+    "secenekler": [
+      "Kaynak adresini gizlemek",
+      "Yalnız adını değiştirmek",
+      "Fotoğraftaki marka yazısını kırpıp ürünü kaynak göstermeden kendi tasarımı olarak sunmak",
+      "Kaynağı açıklayıp işlev ya da yapı yönünden kendi geliştirmelerini üretmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Özgün katkı ve dürüstlük gerekir."
+  },
+  {
+    "soru": "Petek kutuda malzeme %20 azaldı, taşıma yükü %50 düştü. Hedef 2 kg; yeni sınır 1,5 kg. Sonuç?",
+    "secenekler": [
+      "Malzeme azaldığı için başarılı",
+      "Hedefi sessizce 1,5 kilograma indirip malzeme tasarrufunu tam başarı olarak duyurmak",
+      "Tasarruf var ama taşıma ölçütü sağlanmıyor; yeniden geliştirilmeli",
+      "Test sayılmamalı"
+    ],
+    "dogru": 2,
+    "aciklama": "Zorunlu hedefin altında kalıyor."
+  },
+  {
+    "soru": "Kanca-ilmekli kapak sınıfta sessiz çalışmayı bozuyor. Hangi yaklaşım dengeli?",
+    "secenekler": [
+      "Sesi ölçütten silmek",
+      "Kapağı hiç değiştirmeden kullanıcılara ders boyunca eşyalarını açmamalarını söylemek",
+      "Aynı tutma işlevi için daha sessiz bağlantı eskizleri deneyip karşılaştırmak",
+      "Bandı iki katına çıkarmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Yeni sorun ölçüt olarak ele alınır."
+  },
+  {
+    "soru": "Su geçirmezlik testinde ilk sürüme 5 damla, ikinciye 2 damla verildi. Eleştiri?",
+    "secenekler": [
+      "İkinci sürüm kesin daha iyi",
+      "Su miktarı eşit olmadığından karşılaştırma adil değil",
+      "Damla testi yapılamaz",
+      "İlk sürümün rengi koyu olduğu için daha çok damla kendiliğinden o sürüme düşmüştür"
+    ],
+    "dogru": 1,
+    "aciklama": "Verilen su 5 ve 2 damla olduğundan sürümler eşit koşulda değildir."
+  },
+  {
+    "soru": "Bir ürün ilkeye sadık ama kullanıcı kullanmak istemiyor çünkü temizlenmesi zor. Revizyon önceliği?",
+    "secenekler": [
+      "Aynı işlevi koruyup temizlenebilir açıklık ya da çıkarılır parça denemek",
+      "Temizlik sorununu önemsemeyip doğadaki ilkeyi daha da ayrıntılı biçimde kopyalamak",
+      "Kullanıcı görüşünü raporlamamak",
+      "Rengi doğaya benzetmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Bakım kolaylığı kullanım ölçütüdür."
+  },
+  {
+    "soru": "Karar matrisinde görünüş ağırlığı 5, güvenlik 1 verilmiş; mutfak aracı tasarlanıyor. Değerlendirme?",
+    "secenekler": [
+      "Görünüş her üründe en önemli ölçüt olduğu için verilen ağırlıklar aynen korunmalıdır",
+      "Ağırlıklar ürünün riskiyle uyumsuz; güvenlik zorunlu koşul yapılmalı",
+      "Ağırlık kullanılamaz",
+      "Güvenlik puanı sıfırlanmalı"
+    ],
+    "dogru": 1,
+    "aciklama": "Ölçüt ağırlığı gerekçeli olmalı."
+  },
+  {
+    "soru": "Takım zaman baskısıyla deneme yapmadan ikinci sürüm çiziyor. Eksik?",
+    "secenekler": [
+      "Daha kalın kalem",
+      "Yeni takım adı",
+      "Revizyonu dayandıracak gözlem ya da ölçüm",
+      "Sunumu doldurmak için ürünün farklı renkte üçüncü bir kapak resmi"
+    ],
+    "dogru": 2,
+    "aciklama": "İkinci sürüm kanıta dayanmalı."
+  },
+  {
+    "soru": "Doğadan alınan ilke yanlış anlaşılmış, ürün yine de işi yapıyor. Raporda?",
+    "secenekler": [
+      "Ürün işi yaptığına göre doğayla ilgili yanlış bilgiyi raporda olduğu gibi korumak",
+      "Ürünü yok saymak",
+      "Kaynak bölümünü silmek",
+      "Çalışan özelliği açıklayıp doğa bağlantısındaki yanlışı düzeltmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Bilgi doğruluğu ve ürün sonucu ayrı ele alınır."
+  },
+  {
+    "soru": "Üç test: taşıma 4 N, 6 N, 5 N. Ortalama ve hedef en az 5 N her denemede. Yorum?",
+    "secenekler": [
+      "Ortalama 5 N çıktığı için dört newtonluk denemeyi saymadan ölçütü tam sağlandı yazmak",
+      "Ortalama 5 N ama bir deneme hedefin altında, ölçüt tam sağlanmadı",
+      "En yüksek 6 N yazılmalı",
+      "Düşük sonuç silinmeli"
+    ],
+    "dogru": 1,
+    "aciklama": "Her deneme koşulu ayrıca bakılır."
+  },
+  {
+    "soru": "Ürün tek bir kullanıcıda iyi çalıştı. Hangi ifade uygun?",
+    "secenekler": [
+      "Herkes için uygundur",
+      "Bu kullanıcıyla olumlu sonuç; başka kullanıcılarla denenmeli",
+      "Başka teste gerek yok",
+      "Tek kullanıcının denemesi herkes için geçerli olduğundan ürün kesin başarılıdır"
+    ],
+    "dogru": 1,
+    "aciklama": "Tek örnek sınırlı kanıttır."
+  },
+  {
+    "soru": "Anaokulu için eşya askısı tasarlanıyor. Grup ahtapot kolundan kavrama ilkesi aldı; modelde sert kancalar yüz hizasında. En iyi ikinci sürüm?",
+    "secenekler": [
+      "Kancaları daha dikkat çeksin diye parlak renge boyayıp sert uçlarıyla yüz hizasında bırakmak",
+      "Kanca sayısını artırmak",
+      "Ahtapot gözü ekleyip dikkat çekmek",
+      "Yumuşak, yuvarlak uçlu ve güvenli yükseklik için yetişkinle değerlendirilen kavrama biçimi"
+    ],
+    "dogru": 3,
+    "aciklama": "İlke korunurken yaralanma riski azaltılır."
+  },
+  {
+    "soru": "Sınıf bitkileri tatilde susuz kalıyor. Grup bitki köklerinden esinle ipli sulama modeli kurdu; bir saksı taştı. Sonraki test?",
+    "secenekler": [
+      "Taşan saksıyı deneyden çıkarmak",
+      "İp kalınlığını tek değişken yapıp aynı sürede aktarılan suyu ölçmek",
+      "Taşma bir daha olmasın diye ipleri, kapları, süreyi ve saksıları aynı denemede birlikte değiştirmek",
+      "Başarılı saksının fotoğrafıyla bitirmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Kontrollü karşılaştırma ayar sağlar."
+  },
+  {
+    "soru": "Pazarcı için katlanır gölgelik fikri yaprak açılmasından geliyor. Hangi sunum güçlü?",
+    "secenekler": [
+      "Yalnız yaprakların güzel fotoğraflarını gösterip gölgeliğin her rüzgârda güvenle açılacağını söylemek",
+      "Satış fiyatı ve slogan",
+      "Renk seçenekleri kataloğu",
+      "İhtiyaç, ilke şeması, ölçülü eskiz, model açma testi ve gerçek rüzgâr güvenliği sınırı"
+    ],
+    "dogru": 3,
+    "aciklama": "Kanıt ve sınır birlikte sunulur."
+  },
+  {
+    "soru": "Kırılacak yumurta yerine kil bilye paketi tasarlanıyor. İki sürüm 50 cm'den bırakılacak. Güvenli ve adil plan?",
+    "secenekler": [
+      "Bir sürümü yüksek pencereden, ötekini masa kenarından bırakıp hangisinin sağlam kaldığına bakmak",
+      "Aynı bilye ve yükseklik, yere işaret, kimse altında durmadan tekrar testleri",
+      "Camdan bilye kullanmak",
+      "İkinci paketi daha yumuşak zemine bırakmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Eşit koşul ve güvenlik sağlanır."
+  },
+  {
+    "soru": "Mert'in petek rafı güzel ama arkadaşları büyük kitapların sığmadığını gösteriyor. Öğrenmeye en açık yanıt?",
+    "secenekler": [
+      "Raf güzel olduğuna göre sorunun büyük kitaplarda olduğunu savunup eskizi hiç değiştirmemek",
+      "Dönütü beğeni oyuna çevirmek",
+      "Modeli küçültüp sorunu gizlemek",
+      "Kitap ölçülerini alıp bazı hücreleri birleştiren eskizi taşıma testiyle denemek"
+    ],
+    "dogru": 3,
+    "aciklama": "Dönüt veriye ve revizyona dönüşür."
+  },
+  {
+    "soru": "Takım iki fikir arasında: A hafif ama kolay yırtılıyor, B sağlam ama çocuk eline büyük. Yaratıcı çözüm?",
+    "secenekler": [
+      "Yazı turayla birini seçmek",
+      "B'nin taşıma düzenini koruyup tutma bölümünü ölçüye göre küçülten yeni model denemek",
+      "İkisini bantlayıp ölçmeden teslim etmek",
+      "Model değişmesin diye çocuk kullanıcı yerine eli büyük bir yetişkini deneme kullanıcısı yapmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Güçlü yanlar ihtiyaca göre birleştirilir."
+  },
+  {
+    "soru": "Doğa esinli ürün için satış posteri «%100 çevre dostu» diyor; malzeme ve yaşam döngüsü incelenmemiş. Ne yapılır?",
+    "secenekler": [
+      "İddia daha büyük basılır",
+      "Postere daha çok yeşil yaprak ekleyip yüzde yüz çevre dostu iddiasını görselle kanıtlanmış saymak",
+      "Bilinen malzeme özelliği yazılır, kanıtsız genel iddia kaldırılır",
+      "Malzeme listesi saklanır"
+    ],
+    "dogru": 2,
+    "aciklama": "Doğadan esin otomatik çevre dostluğu göstermez."
+  },
+  {
+    "soru": "Yağmurda ıslanan okul bisiklet seleleri için pul düzenli örtü modeli yan rüzgârda açılıyor. Hangi geliştirme analiz temellidir?",
+    "secenekler": [
+      "Pulları farklı renklere boyayıp fan kullanmadan arkadaşlara hangisini daha çok beğendiklerini sormak",
+      "Rüzgâr testini programdan çıkarmak",
+      "Bağlantı noktalarını değiştirip aynı fan mesafesinde açılan parça sayısını karşılaştırmak",
+      "Fanı kapatıp başarı yazmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Aynı rüzgârda açılan parça sayısı değişikliğin etkisini gösterir."
+  },
+  {
+    "soru": "Ayşe, görme engelli kullanıcı için tohum kabı biçimli ilaçlık fikri üretti. Hassas konu için uygun sınır?",
+    "secenekler": [
+      "Dokunsal bölme fikrini boş kapla denemek; gerçek ilaç kullanımı için yetişkin ve sağlık uzmanına bırakmak",
+      "Fikri hızlı sınamak için bölmelere gerçek ilaçlar koyup sınıf arkadaşlarına dağıttırmak",
+      "Doz talimatını tahminle yazmak",
+      "Kullanıcıya sormadan tek başına teslim etmek"
+    ],
+    "dogru": 0,
+    "aciklama": "İlaç güvenliği uzman gerektirir."
+  },
+  {
+    "soru": "Sergi öncesi model kırıldı. Elde deneme kayıtları, eskizler ve fotoğraflar var. Dürüst sunum?",
+    "secenekler": [
+      "Modelin kırıldığını söylemeden eski sağlam fotoğrafı bugünkü çalışan model diye göstermek",
+      "Kırılma yerini, olası nedeni ve ikinci sürüm planını kayıtlarla anlatmak",
+      "Başka grubun modelini sunmak",
+      "Deneme kayıtlarını silmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Başarısızlık da geliştirme kanıtıdır."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

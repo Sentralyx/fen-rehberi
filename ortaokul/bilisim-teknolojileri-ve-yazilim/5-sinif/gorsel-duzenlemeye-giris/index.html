@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Görsel Düzenleme Programlarına Giriş – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Görselin piksel veya vektör yapısını tanı. Kırpma, boyutlandırma ve çıktı biçimini amaca göre seç.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>5. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/5-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/5-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/5-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/5-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/5-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/5-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">‹ 5. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🎨</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="5. Sınıf Bilişim Teknolojileri ve Yazılım">Görsel Düzenleme Programlarına Giriş</h1></div>
+      <p>Görselin piksel veya vektör yapısını tanı. Kırpma, boyutlandırma ve çıktı biçimini amaca göre seç.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Fotoğraf, resim ve çizim görsel anlatım araçlarıdır. Piksel tabanlı (bitmap) görseli küçük renkli kareler oluşturur. Fotoğrafın en ve boyu piksel cinsinden ölçülebilir. 800 × 600 piksel bir fotoğraf, 800 sütun ve 600 satır içerir. Çok büyütüldüğünde kareler belirginleşebilir. Vektörel çizim ise şekil, çizgi ve eğri gibi öğelerle tanımlanır. Bir logoyu vektör olarak saklamak, farklı boyutlarda kenarların düzgün olmasına yardım eder. Vektör dosyası piksel biçimine dışa aktarılınca oluşan kopya sınırlı çözünürlüğe sahiptir.</p><p>Düzenleme programı amaca göre seçilir. Fotoğraftan kenar kalabalığını çıkarmak için kırpma, tamamını daha küçük göstermek için yeniden boyutlandırma kullanılır. En-boy oranı korunursa biçim gerilmez. Yazı ve şekilleri ayrı katmanlarda tutmak bir öğeyi değiştirip diğerlerini korumayı kolaylaştırır. Araç çubuğu, çalışma alanı ve dosya menüsü farklı işler görür. Program adları ve düğmelerin yerleri değişebilir. Önce hangi işi yapmak istediğini belirle, sonra bu işe yarayan aracı ara.</p><p>PNG, şeffaf arka planı destekleyebilen piksel biçimidir. JPEG fotoğraflarda dosya boyutunu düşük tutabilir, kayıplı sıkıştırma uygular. SVG, vektörel çizim için yaygın bir biçimdir; dosya vektörlerin yanında gömülü piksel görsel de içerebilir. Ürün için hem düzenlenebilir dosyayı hem uygun çıktı kopyasını sakla.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Görseli seç ve düzenle. Piksel: Fotoğraf küçük renk birimlerinden oluşur. · Vektör: Şekiller yol ve eğrilerle tanımlanır. · Kırpma: Kenarlardan gereksiz alan çıkar. · Boyutlandırma: Görselin tamamını yeni ölçüye getir."><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Görseli seç ve düzenle</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Piksel</text><text x="29" y="83" fill="#193649" font-size="13">Fotoğraf küçük renk birimlerinden oluşur.</text><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Vektör</text><text x="29" y="171" fill="#193649" font-size="13">Şekiller yol ve eğrilerle tanımlanır.</text><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Kırpma</text><text x="29" y="259" fill="#193649" font-size="13">Kenarlardan gereksiz alan çıkar.</text><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Boyutlandırma</text><text x="29" y="347" fill="#193649" font-size="13">Görselin tamamını yeni ölçüye getir.</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Görseli seç ve düzenle. Piksel: Fotoğraf küçük renk birimlerinden oluşur. · Vektör: Şekiller yol ve eğrilerle tanımlanır. · Kırpma: Kenarlardan gereksiz alan çıkar. · Boyutlandırma: Görselin tamamını yeni ölçüye getir.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Piksel</th><td>Piksel tabanlı görüntünün küçük renk birimi</td></tr><tr><th scope='row'>Bitmap</th><td>Renkli karelerden oluşan görsel yapısı</td></tr><tr><th scope='row'>Vektör</th><td>Matematiksel şekil, yol ve eğriyle tanımlanan görsel</td></tr><tr><th scope='row'>Çözünürlük</th><td>Bu bağlamda görüntünün en ve boyundaki piksel sayısı</td></tr><tr><th scope='row'>Kırpma</th><td>Görüntünün kenarlarından bir alanı kaldırma</td></tr><tr><th scope='row'>Yeniden boyutlandırma</th><td>Görüntünün ölçülerini değiştirme</td></tr><tr><th scope='row'>En-boy oranı</th><td>En ile boyun birbirine göre büyüklüğü</td></tr><tr><th scope='row'>Katman</th><td>Görsel öğeyi diğerlerinden bağımsız tutan düzenleme bölümü</td></tr><tr><th scope='row'>Araç çubuğu</th><td>Çizim ve düzenleme komutlarının yer aldığı bölüm</td></tr><tr><th scope='row'>Çalışma alanı</th><td>Görselin düzenleyicide görüldüğü ve üzerinde değişiklik yapıldığı yer</td></tr><tr><th scope='row'>PNG</th><td>Şeffaf alan saklayabilen piksel görüntü biçimi</td></tr><tr><th scope='row'>JPEG</th><td>Fotoğraflarda yaygın, kayıplı sıkıştırma kullanan biçim</td></tr><tr><th scope='row'>SVG</th><td>Vektörel şekil ve yolları saklayabilen yaygın biçim</td></tr><tr><th scope='row'>Geri al</th><td>En son düzenleme işlemlerinden birini tersine çevirme</td></tr><tr><th scope='row'>Dışa aktarma</th><td>Düzenlenebilir çalışma dosyasından başka biçimde kopya üretme</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Uygulama 1</h3><p>Fotoğrafı kırp</p><ol><li>Kenar boşluğunu belirle</li><li>Kırpma aracını seç</li><li>Ana nesnenin tamamını kontrol et</li></ol><p><strong>Sonuç</strong> Kenardaki gereksiz alan çıkar.</p><h3>Uygulama 2</h3><p>En-boy oranını koru</p><ol><li>400 × 300 örnek seç</li><li>Eni ikiye böl</li><li>Boyu da ikiye böl</li></ol><p><strong>Sonuç</strong> 200 × 150 aynı oranı korur.</p><h3>Uygulama 3</h3><p>Çizime yazı ekle</p><ol><li>Metni ayrı katmana yaz</li><li>Yeri değiştir</li><li>Ana projenin yanında PNG kopyası çıkar</li></ol><p><strong>Sonuç</strong> Arka plan dururken yazı taşınabilir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<h3>Problemi çöz</h3><p>Okul müzesi için logo ve fotoğrafı uygun çift biçime ayır.</p><ol><li>Logonun büyütülme ihtiyacını yaz</li><li>Fotoğrafın kullanım yerini belirle</li><li>Ana proje ve çıktı için biçim seç</li><li>Küçük ekranda oku</li></ol><details><summary>Örnek çözüm ve kontrol</summary><p>Logo SVG kalabilir, küçük fotoğraf JPEG olabilir, şeffaf öğe için PNG seçilebilir.</p><p>Amaç, uygun biçim gerekçesi ve okunabilirlik kontrolü.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Piksel ve vektörü iki cümleyle ayır.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Piksel görsel renkli karelerden oluşur. Vektör şekil ve eğriyle tanımlanır, bu yüzden yeniden çizilebilir.</p><p>İki temel özellik ve sonuç.</p></details><p>Fotoğrafın kenarı silinmeden ölçüsünü küçültmek için ne yaparsın?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Oranı kilitleyip yeniden boyutlandırırım. Kırpma kenardaki görüntüyü kaldırır.</p><p>Doğru araç ve fark.</p></details><p>Düzenlenebilir dosya ile çıktı dosyası neden ayrı olabilir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Birinde katmanlar değiştirilebilir. Çıktı paylaşmak veya basmak için sade bir kopyadır.</p><p>İki amacın açıklanması.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<p>Uzantıyı değiştirmenin biçimi dönüştürdüğünü veya büyütmenin fotoğrafa yeni ayrıntı eklediğini varsayma.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li aria-current="page">Görsel Düzenleme Programlarına Giriş</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/gorsel-icin-kurgu/">Görsel Tasarıma Yönelik Kurgu Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/gorsel-urun-gelistirme/">Görsel Ürün Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/kelime-islemciye-giris/">Kelime İşlemci Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/kelime-islemci-dosyasi/">Kelime İşlemci Dosyası Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/sunum-programlarina-giris/">Sunum Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/sunum-dosyasi-olusturma/">Sunum Dosyası Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/dijital-urun-tasarimi-ve-gelistirme-degerlendirme/">Dijital Ürün Tasarımı ve Geliştirme · Tema Değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/675">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 28–40</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Görselin piksel veya vektör yapısını tanı. Kırpma, boyutlandırma ve çıktı biçimini amaca göre seç.</li>
+            <li>Uzantıyı değiştirmenin biçimi dönüştürdüğünü veya büyütmenin fotoğrafa yeni ayrıntı eklediğini varsayma.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Piksel tabanlı görüntünün küçük renk birimi Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Piksel",
+      "JPEG",
+      "Yeniden boyutlandırma",
+      "Dışa aktarma"
+    ],
+    "dogru": 0,
+    "aciklama": "Piksel tabanlı görüntünün küçük renk birimi. Kareler fotoğraftaki tekil görüntü birimlerini görünür kılar."
+  },
+  {
+    "soru": "Renkli karelerden oluşan görsel yapısı Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Yeniden boyutlandırma",
+      "Bitmap",
+      "Çözünürlük",
+      "Kırpma"
+    ],
+    "dogru": 1,
+    "aciklama": "Renkli karelerden oluşan görsel yapısı. Fotoğrafın her konumu renk değeriyle temsil edilir."
+  },
+  {
+    "soru": "Matematiksel şekil, yol ve eğriyle tanımlanan görsel Hangi terimle karşılanır?",
+    "secenekler": [
+      "Vektör",
+      "Geri al",
+      "Katman",
+      "En-boy oranı"
+    ],
+    "dogru": 0,
+    "aciklama": "Matematiksel şekil, yol ve eğriyle tanımlanan görsel. Yol ve eğriler hedef boyutta tekrar çizilebilir."
+  },
+  {
+    "soru": "Bu bağlamda görüntünün en ve boyundaki piksel sayısı Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Dışa aktarma",
+      "Çözünürlük",
+      "Araç çubuğu",
+      "Bitmap"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu bağlamda görüntünün en ve boyundaki piksel sayısı. Bu değerler görüntünün piksel ızgarası boyutunu verir."
+  },
+  {
+    "soru": "Görüntünün kenarlarından bir alanı kaldırma Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Piksel",
+      "Kırpma",
+      "En-boy oranı",
+      "Çözünürlük"
+    ],
+    "dogru": 1,
+    "aciklama": "Görüntünün kenarlarından bir alanı kaldırma. Kenardaki içerik çıkarılmış, tamamı küçültülmemiştir."
+  },
+  {
+    "soru": "Görüntünün ölçülerini değiştirme Hangi terimle karşılanır?",
+    "secenekler": [
+      "Yeniden boyutlandırma",
+      "Çözünürlük",
+      "Vektör",
+      "Kırpma"
+    ],
+    "dogru": 0,
+    "aciklama": "Görüntünün ölçülerini değiştirme. Görsel bir bütün olarak farklı ölçülere dönüştürülür."
+  },
+  {
+    "soru": "En ile boyun birbirine göre büyüklüğü Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Kırpma",
+      "En-boy oranı",
+      "Vektör",
+      "Araç çubuğu"
+    ],
+    "dogru": 1,
+    "aciklama": "En ile boyun birbirine göre büyüklüğü. İki ölçü aynı katsayıyla değişince oran korunur."
+  },
+  {
+    "soru": "Görsel öğeyi diğerlerinden bağımsız tutan düzenleme bölümü Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Katman",
+      "Araç çubuğu",
+      "Çalışma alanı",
+      "En-boy oranı"
+    ],
+    "dogru": 0,
+    "aciklama": "Görsel öğeyi diğerlerinden bağımsız tutan düzenleme bölümü. Ayrı katman düzenleme kontrolünü artırır."
+  },
+  {
+    "soru": "Çizim ve düzenleme komutlarının yer aldığı bölüm Hangi terimle karşılanır?",
+    "secenekler": [
+      "JPEG",
+      "Kırpma",
+      "Araç çubuğu",
+      "En-boy oranı"
+    ],
+    "dogru": 2,
+    "aciklama": "Çizim ve düzenleme komutlarının yer aldığı bölüm. Araç çubuğu sık kullanılan işlemlere erişim sağlar."
+  },
+  {
+    "soru": "Görselin düzenleyicide görüldüğü ve üzerinde değişiklik yapıldığı yer Hangi kavramı tarif eder?",
+    "secenekler": [
+      "JPEG",
+      "Araç çubuğu",
+      "Çalışma alanı",
+      "Yeniden boyutlandırma"
+    ],
+    "dogru": 2,
+    "aciklama": "Görselin düzenleyicide görüldüğü ve üzerinde değişiklik yapıldığı yer. Görselin kendisinin görüldüğü bölüm çalışma alanıdır."
+  },
+  {
+    "soru": "Şeffaf alan saklayabilen piksel görüntü biçimi Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Piksel",
+      "SVG",
+      "Geri al",
+      "PNG"
+    ],
+    "dogru": 3,
+    "aciklama": "Şeffaf alan saklayabilen piksel görüntü biçimi. PNG şeffaf alanı doğru biçimde saklayabilir."
+  },
+  {
+    "soru": "Fotoğraflarda yaygın, kayıplı sıkıştırma kullanan biçim Hangi terimle karşılanır?",
+    "secenekler": [
+      "JPEG",
+      "SVG",
+      "Piksel",
+      "Araç çubuğu"
+    ],
+    "dogru": 0,
+    "aciklama": "Fotoğraflarda yaygın, kayıplı sıkıştırma kullanan biçim. Kayıplı sıkıştırma bazı ayrıntıları geri alınamayacak biçimde değiştirir."
+  },
+  {
+    "soru": "Vektörel şekil ve yolları saklayabilen yaygın biçim Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Geri al",
+      "Araç çubuğu",
+      "Dışa aktarma",
+      "SVG"
+    ],
+    "dogru": 3,
+    "aciklama": "Vektörel şekil ve yolları saklayabilen yaygın biçim. Vektörel yolların saklanması ölçeklemeyi kolaylaştırır."
+  },
+  {
+    "soru": "En son düzenleme işlemlerinden birini tersine çevirme Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "JPEG",
+      "Piksel",
+      "Dışa aktarma",
+      "Geri al"
+    ],
+    "dogru": 3,
+    "aciklama": "En son düzenleme işlemlerinden birini tersine çevirme. Geri alma, son değişikliği iptal eder."
+  },
+  {
+    "soru": "Düzenlenebilir çalışma dosyasından başka biçimde kopya üretme Hangi terimle karşılanır?",
+    "secenekler": [
+      "SVG",
+      "Çözünürlük",
+      "Dışa aktarma",
+      "Vektör"
+    ],
+    "dogru": 2,
+    "aciklama": "Düzenlenebilir çalışma dosyasından başka biçimde kopya üretme. Çıktı kopyası ve düzenlenebilir proje ayrı saklanabilir."
+  },
+  {
+    "soru": "Öğrenci fotoğrafı çok büyüttüğünde renkli kareleri görüyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Yeniden boyutlandırma",
+      "JPEG",
+      "Dışa aktarma",
+      "Piksel"
+    ],
+    "dogru": 3,
+    "aciklama": "Kareler fotoğraftaki tekil görüntü birimlerini görünür kılar."
+  },
+  {
+    "soru": "Bir orman fotoğrafı 640 × 480 noktalık ızgarada saklanıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Çözünürlük",
+      "Kırpma",
+      "Bitmap",
+      "Yeniden boyutlandırma"
+    ],
+    "dogru": 2,
+    "aciklama": "Fotoğrafın her konumu renk değeriyle temsil edilir."
+  },
+  {
+    "soru": "Öğrenci bir logoyu büyüttüğünde eğri düzgün kalıyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "En-boy oranı",
+      "Geri al",
+      "Katman",
+      "Vektör"
+    ],
+    "dogru": 3,
+    "aciklama": "Yol ve eğriler hedef boyutta tekrar çizilebilir."
+  },
+  {
+    "soru": "İki fotoğrafın biri 800 × 600, diğeri 1600 × 1200 değerine sahip. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Çözünürlük",
+      "Bitmap",
+      "Dışa aktarma",
+      "Araç çubuğu"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu değerler görüntünün piksel ızgarası boyutunu verir."
+  },
+  {
+    "soru": "Fotoğrafta nesne kalacak şekilde gereksiz sol kenar atılıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Piksel",
+      "Çözünürlük",
+      "Kırpma",
+      "En-boy oranı"
+    ],
+    "dogru": 2,
+    "aciklama": "Kenardaki içerik çıkarılmış, tamamı küçültülmemiştir."
+  },
+  {
+    "soru": "Fotoğrafın tamamı 800 piksel en yerine 400 piksel ene getiriliyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Yeniden boyutlandırma",
+      "Kırpma",
+      "Vektör",
+      "Çözünürlük"
+    ],
+    "dogru": 0,
+    "aciklama": "Görsel bir bütün olarak farklı ölçülere dönüştürülür."
+  },
+  {
+    "soru": "400 × 200 görsel 200 × 100 yapılıyor ve şekil bozulmuyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Araç çubuğu",
+      "En-boy oranı",
+      "Vektör",
+      "Kırpma"
+    ],
+    "dogru": 1,
+    "aciklama": "İki ölçü aynı katsayıyla değişince oran korunur."
+  },
+  {
+    "soru": "Öğrenci yazıyı hareket ettirirken arka planı yerinden oynatmıyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "En-boy oranı",
+      "Araç çubuğu",
+      "Katman",
+      "Çalışma alanı"
+    ],
+    "dogru": 2,
+    "aciklama": "Ayrı katman düzenleme kontrolünü artırır."
+  },
+  {
+    "soru": "Kırpma ve metin ekleme düğmelerini aynı şeritte arıyorsun. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "JPEG",
+      "Kırpma",
+      "Araç çubuğu",
+      "En-boy oranı"
+    ],
+    "dogru": 2,
+    "aciklama": "Araç çubuğu sık kullanılan işlemlere erişim sağlar."
+  },
+  {
+    "soru": "Afişi ekranda sürükleyip öğeleri sayfanın üstüne taşıyorsun. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Çalışma alanı",
+      "Yeniden boyutlandırma",
+      "Araç çubuğu",
+      "JPEG"
+    ],
+    "dogru": 0,
+    "aciklama": "Görselin kendisinin görüldüğü bölüm çalışma alanıdır."
+  },
+  {
+    "soru": "Bir simge farklı afişlere satranç desenli boş zemin olmadan konabiliyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Piksel",
+      "Geri al",
+      "SVG",
+      "PNG"
+    ],
+    "dogru": 3,
+    "aciklama": "PNG şeffaf alanı doğru biçimde saklayabilir."
+  },
+  {
+    "soru": "Dışa aktarmada düşük kalite seçilince fotoğraf küçülüyor ancak ayrıntı azalıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "SVG",
+      "Piksel",
+      "Araç çubuğu",
+      "JPEG"
+    ],
+    "dogru": 3,
+    "aciklama": "Kayıplı sıkıştırma bazı ayrıntıları geri alınamayacak biçimde değiştirir."
+  },
+  {
+    "soru": "Bir okul logosu şekil yolları korunarak dışa aktarılıyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "SVG",
+      "Araç çubuğu",
+      "Geri al",
+      "Dışa aktarma"
+    ],
+    "dogru": 0,
+    "aciklama": "Vektörel yolların saklanması ölçeklemeyi kolaylaştırır."
+  },
+  {
+    "soru": "Öğrenci yanlış bir çizgi ekler eklemez önceki duruma dönüyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "JPEG",
+      "Dışa aktarma",
+      "Piksel",
+      "Geri al"
+    ],
+    "dogru": 3,
+    "aciklama": "Geri alma, son değişikliği iptal eder."
+  },
+  {
+    "soru": "Afişin düzenlenebilir projesi dururken bir PNG kopyası üretiliyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "SVG",
+      "Çözünürlük",
+      "Dışa aktarma",
+      "Vektör"
+    ],
+    "dogru": 2,
+    "aciklama": "Çıktı kopyası ve düzenlenebilir proje ayrı saklanabilir."
+  },
+  {
+    "soru": "Bir çizim 900 × 600 piksel. Boyu 300 piksele düşürülecek ve biçimi bozulmayacak. Yeni en ne olmalıdır?",
+    "secenekler": [
+      "500 piksel",
+      "450 piksel",
+      "300 piksel",
+      "600 piksel"
+    ],
+    "dogru": 1,
+    "aciklama": "Boy yarıya düşer. Aynı oran için 900 de yarıya iner ve 450 olur."
+  },
+  {
+    "soru": "Fotoğrafın kenarı kalabalık; üstelik tüm görüntü son dosyada 400 piksel genişliğe sığmalı. Hangi sıra uygundur?",
+    "secenekler": [
+      "Yalnız arka planı saydam yap ve genişliği olduğu gibi bırak",
+      "Resmi gererek genişliği ayarla, sonra kenar ölçülerini değiştir",
+      "Önce kopyayı PNG yap, sonra kenarı hiç değiştirme",
+      "Önce gereksiz kenarı kırp, sonra oranı koruyarak boyutlandır"
+    ],
+    "dogru": 3,
+    "aciklama": "İki hedef ayrı işlemler ister: içerik dışarı çıkarılır, kalan resmin ölçüsü değiştirilir."
+  },
+  {
+    "soru": "Vektörel logoyu telefon için küçük PNG olarak çıkardın. Yalnız bu kopyayı çok büyüteceksen ne beklemelisin?",
+    "secenekler": [
+      "Dosya adına SVG yazınca çizgi yolları geri gelir",
+      "PNG kopyasında pikseller belirginleşebilir; ana vektörü kullanmak daha uygun olur",
+      "PNG kopyası ana SVG gibi her ölçüde aynı ayrıntıyı kesin korur",
+      "Görseli büyütmeden önce her öğeyi kırpmak kaliteyi artırır"
+    ],
+    "dogru": 1,
+    "aciklama": "Küçük PNG piksel tabanlı çıktıdır. Ana vektör yolları büyük ölçekte yeniden çizebilir."
+  },
+  {
+    "soru": "I. İki fotoğrafın biri 800 × 600, diğeri 1600 × 1200 değerine sahip.\nII. Kırpma ve metin ekleme düğmelerini aynı şeritte arıyorsun.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Bitmap. II — Araç çubuğu.",
+      "I — Araç çubuğu. II — Çözünürlük.",
+      "I — Çözünürlük. II — Araç çubuğu.",
+      "I — Çözünürlük. II — Dışa aktarma."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Bu değerler görüntünün piksel ızgarası boyutunu verir. II. Araç çubuğu sık kullanılan işlemlere erişim sağlar."
+  },
+  {
+    "soru": "I. Fotoğrafta nesne kalacak şekilde gereksiz sol kenar atılıyor.\nII. Dışa aktarmada düşük kalite seçilince fotoğraf küçülüyor ancak ayrıntı azalıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Kırpma. II — JPEG.",
+      "I — Kırpma. II — Piksel.",
+      "I — En-boy oranı. II — JPEG.",
+      "I — Çözünürlük. II — En-boy oranı."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Kenardaki içerik çıkarılmış, tamamı küçültülmemiştir. II. Kayıplı sıkıştırma bazı ayrıntıları geri alınamayacak biçimde değiştirir."
+  },
+  {
+    "soru": "I. Fotoğrafın tamamı 800 piksel en yerine 400 piksel ene getiriliyor.\nII. Afişi ekranda sürükleyip öğeleri sayfanın üstüne taşıyorsun.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Yeniden boyutlandırma. II — Çözünürlük.",
+      "I — Çalışma alanı. II — Kırpma.",
+      "I — Vektör. II — Çalışma alanı.",
+      "I — Yeniden boyutlandırma. II — Çalışma alanı."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Görsel bir bütün olarak farklı ölçülere dönüştürülür. II. Görselin kendisinin görüldüğü bölüm çalışma alanıdır."
+  },
+  {
+    "soru": "I. 400 × 200 görsel 200 × 100 yapılıyor ve şekil bozulmuyor.\nII. Dışa aktarmada düşük kalite seçilince fotoğraf küçülüyor ancak ayrıntı azalıyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — En-boy oranı. II — JPEG.",
+      "I — JPEG. II — En-boy oranı.",
+      "I — Vektör. II — JPEG.",
+      "I — En-boy oranı. II — Kırpma."
+    ],
+    "dogru": 0,
+    "aciklama": "I. İki ölçü aynı katsayıyla değişince oran korunur. II. Kayıplı sıkıştırma bazı ayrıntıları geri alınamayacak biçimde değiştirir."
+  },
+  {
+    "soru": "I. Öğrenci yazıyı hareket ettirirken arka planı yerinden oynatmıyor.\nII. Afişin düzenlenebilir projesi dururken bir PNG kopyası üretiliyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Katman. II — Çalışma alanı.",
+      "I — Katman. II — Dışa aktarma.",
+      "I — Araç çubuğu. II — Dışa aktarma.",
+      "I — En-boy oranı. II — Araç çubuğu."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Ayrı katman düzenleme kontrolünü artırır. II. Çıktı kopyası ve düzenlenebilir proje ayrı saklanabilir."
+  },
+  {
+    "soru": "I. Kırpma ve metin ekleme düğmelerini aynı şeritte arıyorsun.\nII. Bir okul logosu şekil yolları korunarak dışa aktarılıyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Araç çubuğu. II — SVG.",
+      "I — SVG. II — Kırpma.",
+      "I — JPEG. II — SVG.",
+      "I — Araç çubuğu. II — En-boy oranı."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Araç çubuğu sık kullanılan işlemlere erişim sağlar. II. Vektörel yolların saklanması ölçeklemeyi kolaylaştırır."
+  },
+  {
+    "soru": "I. Afişi ekranda sürükleyip öğeleri sayfanın üstüne taşıyorsun.\nII. Afişin düzenlenebilir projesi dururken bir PNG kopyası üretiliyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Yeniden boyutlandırma. II — Dışa aktarma.",
+      "I — Çalışma alanı. II — Araç çubuğu.",
+      "I — Çalışma alanı. II — Dışa aktarma.",
+      "I — Dışa aktarma. II — Çalışma alanı."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Görselin kendisinin görüldüğü bölüm çalışma alanıdır. II. Çıktı kopyası ve düzenlenebilir proje ayrı saklanabilir."
+  },
+  {
+    "soru": "I. Bir simge farklı afişlere satranç desenli boş zemin olmadan konabiliyor.\nII. Öğrenci bir logoyu büyüttüğünde eğri düzgün kalıyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Geri al. II — Vektör.",
+      "I — PNG. II — SVG.",
+      "I — Piksel. II — Geri al.",
+      "I — PNG. II — Vektör."
+    ],
+    "dogru": 3,
+    "aciklama": "I. PNG şeffaf alanı doğru biçimde saklayabilir. II. Yol ve eğriler hedef boyutta tekrar çizilebilir."
+  },
+  {
+    "soru": "I. Dışa aktarmada düşük kalite seçilince fotoğraf küçülüyor ancak ayrıntı azalıyor.\nII. Öğrenci fotoğrafı çok büyüttüğünde renkli kareleri görüyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — JPEG. II — Çalışma alanı.",
+      "I — Piksel. II — Araç çubuğu.",
+      "I — JPEG. II — Piksel.",
+      "I — SVG. II — Piksel."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Kayıplı sıkıştırma bazı ayrıntıları geri alınamayacak biçimde değiştirir. II. Kareler fotoğraftaki tekil görüntü birimlerini görünür kılar."
+  },
+  {
+    "soru": "I. Bir okul logosu şekil yolları korunarak dışa aktarılıyor.\nII. Öğrenci bir logoyu büyüttüğünde eğri düzgün kalıyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Geri al. II — Vektör.",
+      "I — SVG. II — Araç çubuğu.",
+      "I — SVG. II — Vektör.",
+      "I — Vektör. II — SVG."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Vektörel yolların saklanması ölçeklemeyi kolaylaştırır. II. Yol ve eğriler hedef boyutta tekrar çizilebilir."
+  },
+  {
+    "soru": "I. Öğrenci yanlış bir çizgi ekler eklemez önceki duruma dönüyor.\nII. Fotoğrafın tamamı 800 piksel en yerine 400 piksel ene getiriliyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Dışa aktarma. II — Yeniden boyutlandırma.",
+      "I — Piksel. II — Dışa aktarma.",
+      "I — Geri al. II — JPEG.",
+      "I — Geri al. II — Yeniden boyutlandırma."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Geri alma, son değişikliği iptal eder. II. Görsel bir bütün olarak farklı ölçülere dönüştürülür."
+  },
+  {
+    "soru": "I. Afişin düzenlenebilir projesi dururken bir PNG kopyası üretiliyor.\nII. İki fotoğrafın biri 800 × 600, diğeri 1600 × 1200 değerine sahip.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Dışa aktarma. II — Geri al.",
+      "I — Dışa aktarma. II — Çözünürlük.",
+      "I — SVG. II — Çözünürlük.",
+      "I — Çözünürlük. II — Vektör."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Çıktı kopyası ve düzenlenebilir proje ayrı saklanabilir. II. Bu değerler görüntünün piksel ızgarası boyutunu verir."
+  },
+  {
+    "soru": "Bir çizimin taslak ölçüsü 600 × 300. Yeni sayfada eni 300 olacak ama çizim bozulmayacak.\nYeni boy kaç piksel olmalıdır?",
+    "secenekler": [
+      "200 piksel",
+      "150 piksel",
+      "100 piksel",
+      "300 piksel"
+    ],
+    "dogru": 1,
+    "aciklama": "En yarıya iniyorsa oran için boy da yarıya iner."
+  },
+  {
+    "soru": "Bir çizimin taslak ölçüsü 600 × 300. Yeni sayfada eni 300 olacak ama çizim bozulmayacak.\nBu işlem çizimin tamamını küçülttüğüne göre hangisidir?",
+    "secenekler": [
+      "Kırpma",
+      "Katman",
+      "Geri al",
+      "Yeniden boyutlandırma"
+    ],
+    "dogru": 3,
+    "aciklama": "Kenar kesilmeden ölçüler değiştiği için boyutlandırmadır."
+  },
+  {
+    "soru": "Logo farklı boyutta basılacak. Şeffaf bir küçük kopya da sunuma konacak.\nAna logoyu hangi biçimde tutmak uygundur?",
+    "secenekler": [
+      "JPEG",
+      "Bitmap",
+      "PNG",
+      "SVG"
+    ],
+    "dogru": 3,
+    "aciklama": "SVG, çizgi ve eğrileri vektörel olarak saklayabilir."
+  },
+  {
+    "soru": "Logo farklı boyutta basılacak. Şeffaf bir küçük kopya da sunuma konacak.\nSunuma alınacak şeffaf piksel kopya için hangisi uygundur?",
+    "secenekler": [
+      "JPEG",
+      "PNG",
+      "SVG",
+      "Çözünürlük"
+    ],
+    "dogru": 1,
+    "aciklama": "PNG şeffaf pikselleri destekler."
+  },
+  {
+    "soru": "Fotoğrafın solundaki boş yer atılacak, ana nesne aynı görünümde kalacak.\nHangi araç kullanılır?",
+    "secenekler": [
+      "Yeniden boyutlandırma",
+      "Kırpma",
+      "Katman",
+      "Geri al"
+    ],
+    "dogru": 1,
+    "aciklama": "Kırpma kenardaki alanı çıkarır."
+  },
+  {
+    "soru": "Fotoğrafın solundaki boş yer atılacak, ana nesne aynı görünümde kalacak.\nAyrı duran yazıyı arka planı bozmadan hareket ettirmek için ne gerekir?",
+    "secenekler": [
+      "Araç çubuğu",
+      "Geri al",
+      "En-boy oranı",
+      "Katman"
+    ],
+    "dogru": 3,
+    "aciklama": "Katman, yazının bağımsız düzenlenmesini sağlar."
+  },
+  {
+    "soru": "Fotoğraf küçülünce bütün içerik yerinde, yalnız eni ve boyu azaldı. Başka bir denemede nesnenin sağ kısmı kayboldu.\nİlk değişikliğin adı nedir?",
+    "secenekler": [
+      "Yeniden boyutlandırma",
+      "Kırpma",
+      "Çalışma alanı",
+      "Geri al"
+    ],
+    "dogru": 0,
+    "aciklama": "Bütün görüntü korunarak ölçüleri değişti."
+  },
+  {
+    "soru": "Fotoğraf küçülünce bütün içerik yerinde, yalnız eni ve boyu azaldı. Başka bir denemede nesnenin sağ kısmı kayboldu.\nİkinci değişiklik hangi işlemle açıklanabilir?",
+    "secenekler": [
+      "Katman",
+      "Kırpma",
+      "Geri al",
+      "Yeniden boyutlandırma"
+    ],
+    "dogru": 1,
+    "aciklama": "Kenardaki içerik artık yoksa bir bölüm kırpılmış olabilir."
+  },
+  {
+    "soru": "Afişin asıl dosyası var. Öğretmen görselin küçük bir kopyasını istiyor.\nAsıl dosyayı koruyarak hangi işlem yapılır?",
+    "secenekler": [
+      "Geri al",
+      "En-boy oranı",
+      "Araç çubuğu",
+      "Dışa aktarma"
+    ],
+    "dogru": 3,
+    "aciklama": "Dışa aktarma başka amaç için ayrı dosya oluşturabilir."
+  },
+  {
+    "soru": "Afişin asıl dosyası var. Öğretmen görselin küçük bir kopyasını istiyor.\nKüçük fotoğraf için ayrıntı kaybına izin veriliyorsa hangi biçim değerlendirilebilir?",
+    "secenekler": [
+      "SVG",
+      "JPEG",
+      "En-boy oranı",
+      "Çalışma alanı"
+    ],
+    "dogru": 1,
+    "aciklama": "JPEG fotoğrafta boyutu düşürürken bazı ayrıntıları kaybedebilir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yapay Zekâ Araçları – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Yapay zekâ araçları yazı taslağı, görsel, çeviri, ses tanıma veya sınıflama gibi farklı işlere yardım edebilir.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/6-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">‹ 6. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🤖</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="6. Sınıf Bilişim Teknolojileri ve Yazılım">Yapay Zekâ Araçları</h1></div>
+      <p>Yapay zekâ araçları yazı taslağı, görsel, çeviri, ses tanıma veya sınıflama gibi farklı işlere yardım edebilir.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Yapay zekâ araçları yazı taslağı, görsel, çeviri, ses tanıma veya sınıflama gibi farklı işlere yardım edebilir. Aracı seçerken önce görevi ve yaşa uygun kullanım koşulunu tanımlarız; her araç her işte iyi değildir. Komut açık, kapsamı belirli ve kişisel bilgi içermeyecek şekilde yazılır. Çıktıyı doğrudan doğru kabul etmeyiz: yanlış bilgi, önyargı, telif ve mahremiyet bakımından inceler, güvenilir kaynakla doğrularız. Verimlilik yalnız hız değildir; sonuç işe yarıyor mu, düzeltme ne kadar gerekli, erişilebilir mi soruları da önemlidir.</p><p>Günlük yaşam: Sınıf panosu için fikir listesi isteyen öğrenci, araca “6. sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der. Öneriler öğretmenle ve okul koşullarıyla karşılaştırılır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Yapay Zekâ Araçları. Amaç: Araç seçimi · Bilgi/araç: Açık komut · Uygulama: Girdi güvenliği · Kontrol: Çıktı doğrulama"><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Yapay Zekâ Araçları</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Amaç</text><text x="29" y="83" fill="#193649" font-size="13">Araç seçimi</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Bilgi/araç</text><text x="29" y="171" fill="#193649" font-size="13">Açık komut</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Uygulama</text><text x="29" y="259" fill="#193649" font-size="13">Girdi güvenliği</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Kontrol</text><text x="29" y="347" fill="#193649" font-size="13">Çıktı doğrulama</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Yapay Zekâ Araçları. Amaç: Araç seçimi · Bilgi/araç: Açık komut · Uygulama: Girdi güvenliği · Kontrol: Çıktı doğrulama</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Araç seçimi</th><td>Yapay zekâ aracını yapılacak işe göre belirlemektir.</td></tr><tr><th scope='row'>Açık komut</th><td>Amaç, kapsam ve beklenen çıktı açıkça yazılır.</td></tr><tr><th scope='row'>Girdi güvenliği</th><td>Gizli veya kişisel bilgiyi araca vermemektir.</td></tr><tr><th scope='row'>Çıktı doğrulama</th><td>Üretilen iddiayı güvenilir kaynakla karşılaştırmaktır.</td></tr><tr><th scope='row'>Uygunluk</th><td>Aracın görevi ve kullanıcı ihtiyacını karşılamasıdır.</td></tr><tr><th scope='row'>Verimlilik</th><td>Sonucun yararı, doğruluğu ve düzeltme yükü birlikte değerlendirilir.</td></tr><tr><th scope='row'>Önyargı</th><td>Veri veya tasarımın bazı gruplara sistematik olarak haksız sonuç vermesidir.</td></tr><tr><th scope='row'>İnsan denetimi</th><td>Önemli kararda insanın sonucu inceleyip sorumluluk almasıdır.</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Örnek 1</h3><p>İşi ve kabul edilebilir sonucu yaz.</p><p>Bu adımın gerekçesi: Yapay zekâ aracını yapılacak işe göre belirlemektir.</p><h3>Örnek 2</h3><p>Bu iş için uygun, yaşa izinli aracı seç; komutu sınırla.</p><p>Bu adımın gerekçesi: Amaç, kapsam ve beklenen çıktı açıkça yazılır.</p><h3>Örnek 3</h3><p>Gizli/kişisel bilgiyi girdi yapma; çıktıdaki iddiaları denetle.</p><p>Bu adımın gerekçesi: Gizli veya kişisel bilgiyi araca vermemektir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<p>Aynı okul duyurusu için iki farklı komut tasarla.</p><details><summary>Örnek çözüm ve kontrol</summary><p>Kısa ve belirsiz komutla açık, sınırlandırılmış komutu karşılaştır.</p><p>Çıktıdaki bir iddiayı kaynağa bakarak doğrula ve gerekli düzeltmeyi yaz.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Yapay zekâ aracını seçmeden önce hangi soruları sorarsın?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: İşi ve kabul edilebilir sonucu yaz. Örneğin Sınıf panosu için fikir listesi isteyen öğrenci, araca “6. sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der. Öneriler öğretmenle ve okul koşullarıyla karşılaştırılır.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Bir çıktıyı doğrulamak için izlenecek yolu anlat.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Açık komut kavramı burada önemlidir; Amaç, kapsam ve beklenen çıktı açıkça yazılır.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Hızlı ama hatalı çıktı neden verimli sayılmaz?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Önce i̇şi ve kabul edilebilir sonucu yaz. Ardından gizli/kişisel bilgiyi girdi yapma; çıktıdaki iddiaları denetle. Bu sıra amaca uygun sonucu kontrol etmeyi sağlar.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li>Yapay zekâ çıktısını kontrol etmeden doğru kabul etmek.</li><li>Aracı göreve değil yalnız popülerliğine göre seçmek.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/yapay-zekada-verinin-rolu/">Yapay Zekâda Verinin Rolü</a></li><li aria-current="page">Yapay Zekâ Araçları</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/yapay-zeka-araclari-ile-model-gelistirme/">Yapay Zekâ Araçları ile Model Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/yapay-zeka-degerlendirmesi/">Tema değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/687">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 100–106</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Yapay zekâ araçları yazı taslağı, görsel, çeviri, ses tanıma veya sınıflama gibi farklı işlere yardım edebilir.</li>
+            <li>Uygulama sırası: İşi ve kabul edilebilir sonucu yaz. Bu iş için uygun, yaşa izinli aracı seç; komutu sınırla.</li>
+            <li>Sık yapılan hata: Yapay zekâ çıktısını kontrol etmeden doğru kabul etmek.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "“Yapay zekâ aracını yapılacak işe göre belirlemektir.” tanımı hangi kavramı anlatır?",
+    "secenekler": [
+      "Uygunluk",
+      "Girdi güvenliği",
+      "Çıktı doğrulama",
+      "Araç seçimi"
+    ],
+    "dogru": 3,
+    "aciklama": "Araç seçimi, yapay zekâ aracını yapılacak işe göre belirlemektir."
+  },
+  {
+    "soru": "Bir kavram kartında şu açıklama yazıyor: Amaç, kapsam ve beklenen çıktı açıkça yazılır. Kartın başlığı hangisi olmalıdır?",
+    "secenekler": [
+      "Açık komut",
+      "Uygunluk",
+      "Verimlilik",
+      "Çıktı doğrulama"
+    ],
+    "dogru": 0,
+    "aciklama": "Açık komut, amaç, kapsam ve beklenen çıktı açıkça yazılır."
+  },
+  {
+    "soru": "Ders notundaki “Gizli veya kişisel bilgiyi araca vermemektir.” cümlesi hangi terimle tamamlanır?",
+    "secenekler": [
+      "Önyargı",
+      "Girdi güvenliği",
+      "Verimlilik",
+      "Uygunluk"
+    ],
+    "dogru": 1,
+    "aciklama": "Girdi güvenliği, gizli veya kişisel bilgiyi araca vermemektir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları konusunda şu özelliğe sahip kavram hangisidir: Üretilen iddiayı güvenilir kaynakla karşılaştırmaktır.",
+    "secenekler": [
+      "Önyargı",
+      "İnsan denetimi",
+      "Çıktı doğrulama",
+      "Verimlilik"
+    ],
+    "dogru": 2,
+    "aciklama": "Çıktı doğrulama, üretilen iddiayı güvenilir kaynakla karşılaştırmaktır."
+  },
+  {
+    "soru": "Aşağıdaki seçeneklerden hangisi şu açıklamaya karşılık gelir: Aracın görevi ve kullanıcı ihtiyacını karşılamasıdır.",
+    "secenekler": [
+      "İnsan denetimi",
+      "Önyargı",
+      "Araç seçimi",
+      "Uygunluk"
+    ],
+    "dogru": 3,
+    "aciklama": "Uygunluk, aracın görevi ve kullanıcı ihtiyacını karşılamasıdır."
+  },
+  {
+    "soru": "Bir öğrenci kavramı “Sonucun yararı, doğruluğu ve düzeltme yükü birlikte değerlendirilir.” diye tanımlıyor. Hangi terimi anlatıyor?",
+    "secenekler": [
+      "İnsan denetimi",
+      "Açık komut",
+      "Verimlilik",
+      "Araç seçimi"
+    ],
+    "dogru": 2,
+    "aciklama": "Verimlilik, sonucun yararı, doğruluğu ve düzeltme yükü birlikte değerlendirilir."
+  },
+  {
+    "soru": "Sözlükte “Veri veya tasarımın bazı gruplara sistematik olarak haksız sonuç vermesidir.” yazıyor. Bu tanımın karşılığı nedir?",
+    "secenekler": [
+      "Araç seçimi",
+      "Önyargı",
+      "Girdi güvenliği",
+      "Açık komut"
+    ],
+    "dogru": 1,
+    "aciklama": "Önyargı, veri veya tasarımın bazı gruplara sistematik olarak haksız sonuç vermesidir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları çalışma kartında Önemli kararda insanın sonucu inceleyip sorumluluk almasıdır. bilgisi hangi başlığın altına yazılır?",
+    "secenekler": [
+      "İnsan denetimi",
+      "Girdi güvenliği",
+      "Çıktı doğrulama",
+      "Açık komut"
+    ],
+    "dogru": 0,
+    "aciklama": "İnsan denetimi, önemli kararda insanın sonucu inceleyip sorumluluk almasıdır."
+  },
+  {
+    "soru": "Öğretmen Yapay zekâ aracını yapılacak işe göre belirlemektir. ifadesini tahtaya yazdı. Hangi kavramı açıklıyor?",
+    "secenekler": [
+      "Çıktı doğrulama",
+      "Girdi güvenliği",
+      "Uygunluk",
+      "Araç seçimi"
+    ],
+    "dogru": 3,
+    "aciklama": "Araç seçimi, yapay zekâ aracını yapılacak işe göre belirlemektir."
+  },
+  {
+    "soru": "Tanım-eşleştirme etkinliğinde “Amaç, kapsam ve beklenen çıktı açıkça yazılır.” hangi seçenekle eşleşir?",
+    "secenekler": [
+      "Açık komut",
+      "Verimlilik",
+      "Uygunluk",
+      "Çıktı doğrulama"
+    ],
+    "dogru": 0,
+    "aciklama": "Açık komut, amaç, kapsam ve beklenen çıktı açıkça yazılır."
+  },
+  {
+    "soru": "Gizli veya kişisel bilgiyi araca vermemektir. özelliğini taşıyan araç veya durum hangi kavramla adlandırılır?",
+    "secenekler": [
+      "Uygunluk",
+      "Önyargı",
+      "Girdi güvenliği",
+      "Verimlilik"
+    ],
+    "dogru": 2,
+    "aciklama": "Girdi güvenliği, gizli veya kişisel bilgiyi araca vermemektir."
+  },
+  {
+    "soru": "Kavram haritasında Üretilen iddiayı güvenilir kaynakla karşılaştırmaktır. açıklaması hangi düğüme bağlanır?",
+    "secenekler": [
+      "Önyargı",
+      "Çıktı doğrulama",
+      "Verimlilik",
+      "İnsan denetimi"
+    ],
+    "dogru": 1,
+    "aciklama": "Çıktı doğrulama, üretilen iddiayı güvenilir kaynakla karşılaştırmaktır."
+  },
+  {
+    "soru": "Bir bilgi kartı doğru biçimde Aracın görevi ve kullanıcı ihtiyacını karşılamasıdır. diyorsa başlıkta ne yazmalıdır?",
+    "secenekler": [
+      "İnsan denetimi",
+      "Araç seçimi",
+      "Önyargı",
+      "Uygunluk"
+    ],
+    "dogru": 3,
+    "aciklama": "Uygunluk, aracın görevi ve kullanıcı ihtiyacını karşılamasıdır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ünitesinde Sonucun yararı, doğruluğu ve düzeltme yükü birlikte değerlendirilir. tanımı hangi terime aittir?",
+    "secenekler": [
+      "Araç seçimi",
+      "Verimlilik",
+      "Açık komut",
+      "İnsan denetimi"
+    ],
+    "dogru": 1,
+    "aciklama": "Verimlilik, sonucun yararı, doğruluğu ve düzeltme yükü birlikte değerlendirilir."
+  },
+  {
+    "soru": "Hangi seçenek Veri veya tasarımın bazı gruplara sistematik olarak haksız sonuç vermesidir. açıklamasını en doğru biçimde adlandırır?",
+    "secenekler": [
+      "Girdi güvenliği",
+      "Araç seçimi",
+      "Açık komut",
+      "Önyargı"
+    ],
+    "dogru": 3,
+    "aciklama": "Önyargı, veri veya tasarımın bazı gruplara sistematik olarak haksız sonuç vermesidir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Sınıf panosu için fikir listesi isteyen öğrenci, araca “6 Bu durumda hangi kavram olayın temel özelliğini açıklar?",
+    "secenekler": [
+      "Girdi güvenliği",
+      "Çıktı doğrulama",
+      "Araç seçimi",
+      "Uygunluk"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte sınıf panosu için fikir listesi isteyen öğrenci, araca “6 durumu vardır. Araç seçimi, çünkü yapay zekâ aracını yapılacak işe göre belirlemektir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der İhtiyaca uygun kararda önce hangi özellik dikkate alınmalıdır?",
+    "secenekler": [
+      "Verimlilik",
+      "Açık komut",
+      "Çıktı doğrulama",
+      "Uygunluk"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der durumu vardır. Açık komut, çünkü amaç, kapsam ve beklenen çıktı açıkça yazılır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Öneriler öğretmenle ve okul koşullarıyla karşılaştırılır Bu işi doğru tanımlayan kavram hangisidir?",
+    "secenekler": [
+      "Verimlilik",
+      "Uygunluk",
+      "Önyargı",
+      "Girdi güvenliği"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte öneriler öğretmenle ve okul koşullarıyla karşılaştırılır durumu vardır. Girdi güvenliği, çünkü gizli veya kişisel bilgiyi araca vermemektir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Sınıf panosu için fikir listesi isteyen öğrenci, araca “6 Öğrenci hangi ölçüte göre seçim yapmalıdır?",
+    "secenekler": [
+      "Önyargı",
+      "Çıktı doğrulama",
+      "İnsan denetimi",
+      "Verimlilik"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte sınıf panosu için fikir listesi isteyen öğrenci, araca “6 durumu vardır. Çıktı doğrulama, çünkü üretilen iddiayı güvenilir kaynakla karşılaştırmaktır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der Hangi açıklama yapılan işlemi doğru yorumlar?",
+    "secenekler": [
+      "Uygunluk",
+      "Önyargı",
+      "Araç seçimi",
+      "İnsan denetimi"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der durumu vardır. Uygunluk, çünkü aracın görevi ve kullanıcı ihtiyacını karşılamasıdır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Öneriler öğretmenle ve okul koşullarıyla karşılaştırılır Bu örnekte kullanılacak aracın hangi niteliği önemlidir?",
+    "secenekler": [
+      "İnsan denetimi",
+      "Açık komut",
+      "Verimlilik",
+      "Araç seçimi"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte öneriler öğretmenle ve okul koşullarıyla karşılaştırılır durumu vardır. Verimlilik, çünkü sonucun yararı, doğruluğu ve düzeltme yükü birlikte değerlendirilir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Sınıf panosu için fikir listesi isteyen öğrenci, araca “6 Karar vermeden önce hangi bilgiyi karşılaştırmak gerekir?",
+    "secenekler": [
+      "Açık komut",
+      "Girdi güvenliği",
+      "Önyargı",
+      "Araç seçimi"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte sınıf panosu için fikir listesi isteyen öğrenci, araca “6 durumu vardır. Önyargı, çünkü veri veya tasarımın bazı gruplara sistematik olarak haksız sonuç vermesidir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der Öğrenci hangi uygulamayla amaca daha güvenli ulaşır?",
+    "secenekler": [
+      "İnsan denetimi",
+      "Açık komut",
+      "Girdi güvenliği",
+      "Çıktı doğrulama"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der durumu vardır. İnsan denetimi, çünkü önemli kararda insanın sonucu inceleyip sorumluluk almasıdır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Sınıf panosu için fikir listesi isteyen öğrenci, araca “6 Kayıttaki hangi özellik doğru sınıflandırmayı sağlar?",
+    "secenekler": [
+      "Uygunluk",
+      "Girdi güvenliği",
+      "Araç seçimi",
+      "Çıktı doğrulama"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte sınıf panosu için fikir listesi isteyen öğrenci, araca “6 durumu vardır. Araç seçimi, çünkü yapay zekâ aracını yapılacak işe göre belirlemektir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der Bu seçimi hangi tanımla gerekçelendirebiliriz?",
+    "secenekler": [
+      "Uygunluk",
+      "Çıktı doğrulama",
+      "Açık komut",
+      "Verimlilik"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der durumu vardır. Açık komut, çünkü amaç, kapsam ve beklenen çıktı açıkça yazılır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Öneriler öğretmenle ve okul koşullarıyla karşılaştırılır İlk olarak hangi kavramı belirlemek gerekir?",
+    "secenekler": [
+      "Girdi güvenliği",
+      "Uygunluk",
+      "Verimlilik",
+      "Önyargı"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte öneriler öğretmenle ve okul koşullarıyla karşılaştırılır durumu vardır. Girdi güvenliği, çünkü gizli veya kişisel bilgiyi araca vermemektir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Sınıf panosu için fikir listesi isteyen öğrenci, araca “6 Sonucu doğru yorumlamak için hangi ölçüt kullanılır?",
+    "secenekler": [
+      "Verimlilik",
+      "Çıktı doğrulama",
+      "İnsan denetimi",
+      "Önyargı"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte sınıf panosu için fikir listesi isteyen öğrenci, araca “6 durumu vardır. Çıktı doğrulama, çünkü üretilen iddiayı güvenilir kaynakla karşılaştırmaktır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der Hangi adım amaca uygunluğu artırır?",
+    "secenekler": [
+      "İnsan denetimi",
+      "Araç seçimi",
+      "Uygunluk",
+      "Önyargı"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der durumu vardır. Uygunluk, çünkü aracın görevi ve kullanıcı ihtiyacını karşılamasıdır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Öneriler öğretmenle ve okul koşullarıyla karşılaştırılır Bu durumda hangi bilgi gereksizdir ve dışarıda bırakılmalıdır?",
+    "secenekler": [
+      "Açık komut",
+      "Araç seçimi",
+      "Verimlilik",
+      "İnsan denetimi"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte öneriler öğretmenle ve okul koşullarıyla karşılaştırılır durumu vardır. Verimlilik, çünkü sonucun yararı, doğruluğu ve düzeltme yükü birlikte değerlendirilir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Sınıf panosu için fikir listesi isteyen öğrenci, araca “6 Hangi özellik seçimin doğru olduğunu gösterir?",
+    "secenekler": [
+      "Önyargı",
+      "Araç seçimi",
+      "Açık komut",
+      "Girdi güvenliği"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte sınıf panosu için fikir listesi isteyen öğrenci, araca “6 durumu vardır. Önyargı, çünkü veri veya tasarımın bazı gruplara sistematik olarak haksız sonuç vermesidir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Sınıf panosu için fikir listesi isteyen öğrenci, araca “6 Bir öğrenci “Girdi güvenliği ve Araç seçimi aynı anlama gelir” diyor. Hangi değerlendirme doğrudur?",
+    "secenekler": [
+      "Uygunluk",
+      "Araç seçimi",
+      "Girdi güvenliği",
+      "Çıktı doğrulama"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Araç seçimi yapay zekâ aracını yapılacak işe göre belirlemektir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der Amaç korunurken belirtilen sınırlamayı da gözeten seçim hangisidir?",
+    "secenekler": [
+      "Açık komut",
+      "Verimlilik",
+      "Uygunluk",
+      "Çıktı doğrulama"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Açık komut amaç, kapsam ve beklenen çıktı açıkça yazılır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Öneriler öğretmenle ve okul koşullarıyla karşılaştırılır Bir iddianın doğru olup olmadığını sınamak için hangi kavramı ayırt etmek gerekir?",
+    "secenekler": [
+      "Önyargı",
+      "Girdi güvenliği",
+      "Uygunluk",
+      "Verimlilik"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Girdi güvenliği gizli veya kişisel bilgiyi araca vermemektir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Sınıf panosu için fikir listesi isteyen öğrenci, araca “6 Hangi seçenek hem verilen amaca uyar hem de yanlış genellemeyi önler?",
+    "secenekler": [
+      "Çıktı doğrulama",
+      "İnsan denetimi",
+      "Verimlilik",
+      "Önyargı"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Çıktı doğrulama üretilen iddiayı güvenilir kaynakla karşılaştırmaktır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der Öğrencinin kararını gerekçelendirmesi için hangi bilgi belirleyicidir?",
+    "secenekler": [
+      "Araç seçimi",
+      "Önyargı",
+      "Uygunluk",
+      "İnsan denetimi"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Uygunluk aracın görevi ve kullanıcı ihtiyacını karşılamasıdır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Öneriler öğretmenle ve okul koşullarıyla karşılaştırılır İki seçenekten hangisi tanıma uyar; diğerinin eksik yanı nedir?",
+    "secenekler": [
+      "Verimlilik",
+      "İnsan denetimi",
+      "Açık komut",
+      "Araç seçimi"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Verimlilik sonucun yararı, doğruluğu ve düzeltme yükü birlikte değerlendirilir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Sınıf panosu için fikir listesi isteyen öğrenci, araca “6 Yanlış sonuca yol açabilecek varsayım hangisidir?",
+    "secenekler": [
+      "Önyargı",
+      "Girdi güvenliği",
+      "Araç seçimi",
+      "Açık komut"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Önyargı veri veya tasarımın bazı gruplara sistematik olarak haksız sonuç vermesidir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der Kanıt ile tahmini birbirinden ayıran yorum hangisidir?",
+    "secenekler": [
+      "Çıktı doğrulama",
+      "İnsan denetimi",
+      "Açık komut",
+      "Girdi güvenliği"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: İnsan denetimi önemli kararda insanın sonucu inceleyip sorumluluk almasıdır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Sınıf panosu için fikir listesi isteyen öğrenci, araca “6 Hangi bilgi olmadan güvenilir karar verilemez?",
+    "secenekler": [
+      "Girdi güvenliği",
+      "Uygunluk",
+      "Araç seçimi",
+      "Çıktı doğrulama"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Araç seçimi yapay zekâ aracını yapılacak işe göre belirlemektir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der Bir sınıf arkadaşı farklı bir seçim öneriyor. Hangi ölçütle karşılaştırma yapmalısın?",
+    "secenekler": [
+      "Açık komut",
+      "Çıktı doğrulama",
+      "Uygunluk",
+      "Verimlilik"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Açık komut amaç, kapsam ve beklenen çıktı açıkça yazılır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Öneriler öğretmenle ve okul koşullarıyla karşılaştırılır Kullanıcı güvenliğini koruyan çıkarım hangisidir?",
+    "secenekler": [
+      "Girdi güvenliği",
+      "Verimlilik",
+      "Uygunluk",
+      "Önyargı"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Girdi güvenliği gizli veya kişisel bilgiyi araca vermemektir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Sınıf panosu için fikir listesi isteyen öğrenci, araca “6 Hangi seçenek hem veriye hem kullanım amacına dayanır?",
+    "secenekler": [
+      "Çıktı doğrulama",
+      "Önyargı",
+      "İnsan denetimi",
+      "Verimlilik"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Çıktı doğrulama üretilen iddiayı güvenilir kaynakla karşılaştırmaktır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der Bir özelliği genellemeden önce hangi karşı örneği düşünmek gerekir?",
+    "secenekler": [
+      "Önyargı",
+      "Araç seçimi",
+      "İnsan denetimi",
+      "Uygunluk"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Uygunluk aracın görevi ve kullanıcı ihtiyacını karşılamasıdır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Öneriler öğretmenle ve okul koşullarıyla karşılaştırılır Kararın sınırını doğru belirten değerlendirme hangisidir?",
+    "secenekler": [
+      "İnsan denetimi",
+      "Araç seçimi",
+      "Verimlilik",
+      "Açık komut"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Verimlilik sonucun yararı, doğruluğu ve düzeltme yükü birlikte değerlendirilir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları: Sınıf panosu için fikir listesi isteyen öğrenci, araca “6 Hangi gerekçe, benzer görünen iki kavramı ayırır?",
+    "secenekler": [
+      "Önyargı",
+      "Girdi güvenliği",
+      "Açık komut",
+      "Araç seçimi"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Önyargı veri veya tasarımın bazı gruplara sistematik olarak haksız sonuç vermesidir."
+  },
+  {
+    "soru": "Vaka (Yapay Zekâ Araçları): Aynı okul duyurusu için iki farklı komut tasarla. Sınıf panosu için fikir listesi isteyen öğrenci, araca “6 Araç seçimi ile ilgili hangi karar amaç ve sınırlılığı birlikte karşılar?",
+    "secenekler": [
+      "Çıktı doğrulama",
+      "Uygunluk",
+      "Araç seçimi",
+      "Girdi güvenliği"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Araç seçimi uygundur; yapay zekâ aracını yapılacak işe göre belirlemektir."
+  },
+  {
+    "soru": "Bir ekip (Yapay Zekâ Araçları) kapsamında şu işi planlıyor: sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der Çıktıdaki bir iddiayı kaynağa bakarak doğrula ve gerekli düzeltmeyi yaz. Ekip kararını hangi kavramla gerekçelendirmelidir?",
+    "secenekler": [
+      "Uygunluk",
+      "Çıktı doğrulama",
+      "Verimlilik",
+      "Açık komut"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Açık komut uygundur; amaç, kapsam ve beklenen çıktı açıkça yazılır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları vaka çözümü: Öneriler öğretmenle ve okul koşullarıyla karşılaştırılır Ekip hem ihtiyacı hem güvenli kullanım koşulunu gözetiyor. Hangi kavram seçimi açıklar?",
+    "secenekler": [
+      "Uygunluk",
+      "Verimlilik",
+      "Önyargı",
+      "Girdi güvenliği"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Girdi güvenliği uygundur; gizli veya kişisel bilgiyi araca vermemektir."
+  },
+  {
+    "soru": "İki bilgi birlikte değerlendiriliyor: Sınıf panosu için fikir listesi isteyen öğrenci, araca “6 Ayrıca Veri veya tasarımın bazı gruplara sistematik olarak haksız sonuç vermesidir. Bu durumda hangi kavram sorunun çözümüne en doğrudan katkı verir?",
+    "secenekler": [
+      "Verimlilik",
+      "Çıktı doğrulama",
+      "İnsan denetimi",
+      "Önyargı"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Çıktı doğrulama uygundur; üretilen iddiayı güvenilir kaynakla karşılaştırmaktır."
+  },
+  {
+    "soru": "Senaryo (Yapay Zekâ Araçları): Sınıf panosu için fikir listesi isteyen öğrenci, araca “6. sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der. Öneriler öğretmenle ve okul koşullarıyla karşılaştırılır. Ekip hangi ölçütü kullanırsa sonucu amaca uygun ve güvenli değerlendirebilir?",
+    "secenekler": [
+      "Önyargı",
+      "İnsan denetimi",
+      "Uygunluk",
+      "Araç seçimi"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Uygunluk uygundur; aracın görevi ve kullanıcı ihtiyacını karşılamasıdır."
+  },
+  {
+    "soru": "Bir grup Yapay Zekâ Araçları projesinde Öneriler öğretmenle ve okul koşullarıyla karşılaştırılır gözlemliyor. Başarı ölçütü ve sınırlılığı birlikte düşününce hangi kavram öne çıkar?",
+    "secenekler": [
+      "Verimlilik",
+      "Açık komut",
+      "İnsan denetimi",
+      "Araç seçimi"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Verimlilik uygundur; sonucun yararı, doğruluğu ve düzeltme yükü birlikte değerlendirilir."
+  },
+  {
+    "soru": "Karar dosyası (Yapay Zekâ Araçları): Sınıf panosu için fikir listesi isteyen öğrenci, araca “6 Çıktıdaki bir iddiayı kaynağa bakarak doğrula ve gerekli düzeltmeyi yaz. Hangi açıklama kanıta dayanır?",
+    "secenekler": [
+      "Önyargı",
+      "Açık komut",
+      "Araç seçimi",
+      "Girdi güvenliği"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Önyargı uygundur; veri veya tasarımın bazı gruplara sistematik olarak haksız sonuç vermesidir."
+  },
+  {
+    "soru": "Vaka incelemesi (Yapay Zekâ Araçları): Sınıf panosu için fikir listesi isteyen öğrenci, araca “6. sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der. Öneriler öğretmenle ve okul koşullarıyla karşılaştırılır. Ekipten ilk önce doğru sınıflandırmayı yapması isteniyor. Hangi kavramı seçmelidir?",
+    "secenekler": [
+      "Çıktı doğrulama",
+      "İnsan denetimi",
+      "Girdi güvenliği",
+      "Açık komut"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında İnsan denetimi uygundur; önemli kararda insanın sonucu inceleyip sorumluluk almasıdır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları için hazırlanan ürün Sınıf panosu için fikir listesi isteyen öğrenci, araca “6 koşuluyla karşılaşıyor. Hangi ölçüt, işe yarar sonucu güvenli sınırda tutar?",
+    "secenekler": [
+      "Uygunluk",
+      "Girdi güvenliği",
+      "Araç seçimi",
+      "Çıktı doğrulama"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Araç seçimi uygundur; yapay zekâ aracını yapılacak işe göre belirlemektir."
+  },
+  {
+    "soru": "Uygulama raporu (Yapay Zekâ Araçları): sınıflar için okul kitaplığı haftasına yönelik beş kısa etkinlik fikri öner; kişisel veri kullanma” der Sonuç beklenenden farklıysa hangi kavram sorunun kaynağını bulmaya yardım eder?",
+    "secenekler": [
+      "Uygunluk",
+      "Açık komut",
+      "Verimlilik",
+      "Çıktı doğrulama"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Açık komut uygundur; amaç, kapsam ve beklenen çıktı açıkça yazılır."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

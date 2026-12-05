@@ -35,6 +35,16 @@ body.y-canli.canli-inkilap { --ders: #92400e; --ders2: #9f1239; --kagit: #f7eee4
 .canli-inkilap .bolum:nth-of-type(4n+2) { --b: #9f1239; --bz: #fdecef; }
 .canli-inkilap .bolum:nth-of-type(4n+3) { --b: #1e3a8a; --bz: #eaf0ff; }
 .canli-inkilap .bolum:nth-of-type(4n) { --b: #3f6212; --bz: #f0f7e4; }
+body.y-canli.canli-bilisim { --ders: #0e7490; --ders2: #2563eb; --kagit: #e4f4f8; --desen: url(/ortak/img/canli/desen-matematik.svg); }
+.canli-bilisim .bolum:nth-of-type(4n+1) { --b: #0e7490; --bz: #e6f5f9; }
+.canli-bilisim .bolum:nth-of-type(4n+2) { --b: #6d28d9; --bz: #f3edff; }
+.canli-bilisim .bolum:nth-of-type(4n+3) { --b: #1d4ed8; --bz: #eaf0ff; }
+.canli-bilisim .bolum:nth-of-type(4n) { --b: #0f766e; --bz: #e6f6f3; }
+body.y-canli.canli-teknoloji { --ders: #9a3412; --ders2: #b45309; --kagit: #fcf0e8; --desen: url(/ortak/img/canli/desen-fen.svg); }
+.canli-teknoloji .bolum:nth-of-type(4n+1) { --b: #9a3412; --bz: #fdf1ea; }
+.canli-teknoloji .bolum:nth-of-type(4n+2) { --b: #6d28d9; --bz: #f3edff; }
+.canli-teknoloji .bolum:nth-of-type(4n+3) { --b: #1d4ed8; --bz: #eaf0ff; }
+.canli-teknoloji .bolum:nth-of-type(4n) { --b: #0f766e; --bz: #e6f6f3; }
 
 /* --- Konu kapağı --- */
 body.y-canli .ybas > .kap { position: relative; overflow: hidden; width: calc(100% - 20px); border-radius: 22px; padding-top: 18px; padding-bottom: 18px; color: #fff;

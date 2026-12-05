@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yapay Zekâ Araçlarıyla Kurumsal Kimlik Seti – 7. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="YZ araçlarından gelen fikirleri kendi kararlarınla sentezle; hayali kurum için kimlik seti ve istem deneme kaydı oluştur.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>7. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/7-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/7-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/7-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/7-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/7-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/7-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">‹ 7. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🤖</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="7. Sınıf Teknoloji ve Tasarım">Yapay Zekâ Araçlarıyla Kurumsal Kimlik Seti</h1></div>
+      <p>YZ araçlarından gelen fikirleri kendi kararlarınla sentezle; hayali kurum için kimlik seti ve istem deneme kaydı oluştur.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<h3>Kurumsal kimlik</h3>
+<p>Bir kurumun tutarlı görsel ve sözel görünümüdür: ad, logo, renk paleti, yazı tipi, slogan, kartvizit, afiş ve kullanım kuralları.</p>
+<h3>Önce tasarım kararı</h3>
+<p>Hayali kurum, amaç, hedef kitle, üç değer, erişilebilirlik ölçütü. YZ bu kararların yerini almaz.</p>
+<h3>YZ ile üretim ve sentez</h3>
+<p>Metin aracı → ad/slogan seçenekleri. Görsel araç → fikir eskizi. Sen seçer, birleştirir, sadeleştirir ve kendin çizer/düzenlersin. <strong>Sentez</strong> farklı fikirleri ölçüte göre yeni bütün hâline getirmektir.</p>
+<h3>İstem kaydı</h3>
+<p>İstem, araç, tarih, çıktı notu, neyi aldın/reddettin, neden?</p>
+<h3>Test</h3>
+<p>Logo küçük boyutta okunuyor mu? Siyah-beyazda ayırt ediliyor mu? Metin-zemin karşıtlığı yeterli mi? Başka markaya benziyor mu? Hedef kitle ne anlıyor?</p>
+<h3>Etik</h3>
+<p>Gerçek marka/kişi taklidi yok. Araç koşulları, yaş ve telif kontrolü. YZ katkısı açıklanır. Hayali kurum açıkça etiketlenir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-kimlik.svg" width="360" height="326" alt="Hayali kurum için logo, renk paleti, kartvizit ve küçük boy testi." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Kurumsal kimlik seti örneği <a href="/ortak/img/teknoloji/7/tt7-kimlik.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Okul kulübünün aynı renk ve simgeyi pano ile davetiyede kullanması tanınırlık sağlar.</li><li>Küçük etikette ince ayrıntılı logo kaybolabilir.</li><li>Renk karşıtlığı düşük yazı uzaktan okunmaz.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Set öğesi</th><th scope="col">Kontrol sorusu</th></tr></thead><tbody><tr><th scope="row">Logo</th><td>Küçükken tanınıyor mu?</td></tr><tr><th scope="row">Renk</th><td>Okuma karşıtlığı yeterli mi?</td></tr><tr><th scope="row">Yazı tipi</th><td>Harfler karışıyor mu?</td></tr><tr><th scope="row">Slogan</th><td>Vaadi dürüst mü?</td></tr><tr><th scope="row">Afiş</th><td>Bilgi sırası açık mı?</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Hayali tamir kulübü</h3><p>«Yenile» adlı hayali okul tamir kulübü.</p><ol><li>Amaç/hedef/değer yaz</li><li>Üç istemle ad-simge fikirleri al</li><li>Marka benzerliğini araştırmak için yetişkin desteği al</li><li>Kendi sadeleştirilmiş logo eskizini çiz</li><li>İki renk ve yazı seç</li><li>Küçük/siyah-beyaz test</li><li>Kimlik sayfasını hazırla</li></ol><p><strong>Sonuç:</strong> Döngü oku ve basit anahtar biçimi, küçük boyutta test sonucu sadeleştirilir; çıktı hayali olarak etiketlenir.</p><h3>İstem revizyonu</h3><p>İlk görsel çok ayrıntılı.</p><ol><li>Sorunu belirt: küçükte kayboluyor</li><li>Basit düz biçim, en çok iki renk iste</li><li>Sonuçları aynı küçük boyda karşılaştır</li><li>Kendi çizimine dönüştür</li></ol><p><strong>Sonuç:</strong> Revizyon nedeni ölçütle kayıtlıdır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<h3>Kimlik atölyesi</h3><p><strong>Malzemeler:</strong> Kâğıt, renk kartı, yetişkin denetimli araç ya da hazır fikir kartları</p><ol><li>Hayali kurum seç</li><li>Karar föyü</li><li>İstem denemeleri</li><li>Sentez eskizi</li><li>Logo-renk-yazı sistemi</li><li>Kartvizit ve afiş</li><li>Kullanıcı testi</li><li>Revizyon</li></ol><p><strong>Güvenlik:</strong> Gerçek kişi/kurum taklidi, kişisel iletişim ve açık hesap yok.</p><p><strong>Ölçüt:</strong> Set tutarlı, okunur, hayali ve süreç kayıtlı mı?</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<h3>Kimlik rehberi</h3><p>Hayali sürdürülebilirlik kulübü için logo, renk, yazı, boşluk kuralı, afiş, kartvizit örneği, erişim testi ve istem günlüğü içeren rehber hazırla.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>YZ&#x27;nin ürettiği logo ile kendi sentezin arasındaki farkı nasıl gösterirsin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>İstem-çıktı notu, seçtiğim fikir, benim eskiz ve sadeleştirme kararlarım, test sonuçları yan yana sunulur.</p><p>Süreç ve karar.</p></details><p>Kimlik setinde tutarlılık ne demek?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Logo, renk, yazı ve dil aynı kurallarla farklı ürünlerde birbirini tanıtır; ihtiyaçlara göre uyarlanır.</p><p>En az iki öğe.</p></details><p>Erişilebilirlik için hangi testi yaparsın?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Küçük boy, siyah-beyaz, uzaktan okuma ve karşıtlık testi; renk dışında şekil/yazı ipucu.</p><p>Somut test.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> YZ&#x27;nin ilk logosu bitmiş kimliktir. <strong>Doğrusu:</strong> Sentez, test ve tutarlı kurallar gerekir.</li><li><strong>Yanlış:</strong> Çok renk daha güçlü kimliktir. <strong>Doğrusu:</strong> Okunurluk ve kullanım önemlidir.</li><li><strong>Yanlış:</strong> Başka markayı biraz değiştirmek özgündür. <strong>Doğrusu:</strong> Karıştırılabilir taklitten kaçınılır.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/yz-ve-algoritma/">Yapay Zekâ, Algoritma ve Akıllı Ürünler</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/model-egitimi/">Yapay Zekâ Modeli İçin Veri Toplama ve Eğitme</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/istem-muhendisligi/">İstem Mühendisliği ile Bilgi Toplama</a></li><li aria-current="page">Yapay Zekâ Araçlarıyla Kurumsal Kimlik Seti</li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/yapay-zeka-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/202651415165252-teknotasardöp.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Kimlik seti amaç ve hedefe dayanan tutarlı sistemdir.</li>
+            <li>YZ fikir sağlar; seçim, sentez ve doğrulama insandadır.</li>
+            <li>İstem denemeleri ve revizyon nedeni kaydedilir.</li>
+            <li>Erişim, özgünlük, mahremiyet, telif ve açık beyan gerekir.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Kurumun tutarlı görünüm ve dil sistemi?",
+    "secenekler": [
+      "Tek poster",
+      "Kurumsal kimlik",
+      "Veri testi",
+      "Ölçek"
+    ],
+    "dogru": 1,
+    "aciklama": "Ad, logo, renk ve dil birlikte kurumun tanınmasını sağlar."
+  },
+  {
+    "soru": "Marka simgesi/adının görsel işareti?",
+    "secenekler": [
+      "Lejant",
+      "Logo",
+      "Sensör",
+      "İstem"
+    ],
+    "dogru": 1,
+    "aciklama": "Logo kurumu bir bakışta tanıtan görsel işarettir."
+  },
+  {
+    "soru": "Seçili renkler kümesi?",
+    "secenekler": [
+      "Veri seti",
+      "Pil",
+      "Renk paleti",
+      "Ölçü"
+    ],
+    "dogru": 2,
+    "aciklama": "Palet, bütün materyallerde kullanılacak renkleri sınırlar."
+  },
+  {
+    "soru": "Yazının karakter ailesi?",
+    "secenekler": [
+      "İstem",
+      "Yazı tipi",
+      "Topografya",
+      "Ritim"
+    ],
+    "dogru": 1,
+    "aciklama": "Aynı çizgi karakterini paylaşan harfler bir yazı tipi oluşturur."
+  },
+  {
+    "soru": "Fikirleri ölçüte göre yeni bütün yapmak?",
+    "secenekler": [
+      "Kopya",
+      "Etiketleme",
+      "Yanlılık",
+      "Sentez"
+    ],
+    "dogru": 3,
+    "aciklama": "Sentez, parçaları seçip dönüştürerek yeni bir bütüne varır."
+  },
+  {
+    "soru": "İstem deneme kaydında?",
+    "secenekler": [
+      "Araca giriş yaparken kullanılan hesap parolası",
+      "Neden aldım/reddettim",
+      "Adres",
+      "Not"
+    ],
+    "dogru": 1,
+    "aciklama": "Alınan ve elenen fikirlerin gerekçesi tasarım sürecini gösterir."
+  },
+  {
+    "soru": "Gerçek marka taklidi?",
+    "secenekler": [
+      "Serbest her zaman",
+      "Gizli",
+      "Zorunlu",
+      "Yapılmaz"
+    ],
+    "dogru": 3,
+    "aciklama": "Karıştırılan işaret başkasının hakkını çiğner ve insanları yanıltır."
+  },
+  {
+    "soru": "Küçük boy testi neyi ölçer?",
+    "secenekler": [
+      "Okunur ayrıntı",
+      "Fiyat",
+      "Pil",
+      "Ses"
+    ],
+    "dogru": 0,
+    "aciklama": "Etiket boyutuna inince kaybolan çizgiler bu testte görülür."
+  },
+  {
+    "soru": "Siyah-beyaz test?",
+    "secenekler": [
+      "Logonun telif süresinin dolup dolmadığı",
+      "Renk olmadan ayırt edilme",
+      "Süre",
+      "Veri"
+    ],
+    "dogru": 1,
+    "aciklama": "Renk kalkınca biçimler hâlâ seçiliyorsa logo tek renkte de çalışır."
+  },
+  {
+    "soru": "Hayali kurum nasıl sunulur?",
+    "secenekler": [
+      "Gerçekmiş gibi",
+      "Sahte adresle",
+      "Açıkça hayali etiketle",
+      "Resmî logo"
+    ],
+    "dogru": 2,
+    "aciklama": "Etiket, görenlerin onu gerçek bir kuruluş sanmasını önler."
+  },
+  {
+    "soru": "Kartvizitte güvenli içerik?",
+    "secenekler": [
+      "Öğrencinin oturduğu evin gerçek adresi",
+      "Öğrenci telefonu",
+      "Parola",
+      "Uydurma olduğu belli örnek bilgi"
+    ],
+    "dogru": 3,
+    "aciklama": "Yer tutucu bilgi düzeni gösterir ve kimseyi açığa çıkarmaz."
+  },
+  {
+    "soru": "Sloganda vaadi?",
+    "secenekler": [
+      "Kesin abartı",
+      "Sağlık garantisi",
+      "Dürüst ve kanıtlı/ölçülü",
+      "Gizli"
+    ],
+    "dogru": 2,
+    "aciklama": "Tutulamayacak söz, kurumu güvenilmez gösterir ve okuru yanıltır."
+  },
+  {
+    "soru": "YZ katkısı?",
+    "secenekler": [
+      "Saklanır",
+      "Başkasına atılır",
+      "Açıkça belirtilir",
+      "Telifsiz sayılır kesin"
+    ],
+    "dogru": 2,
+    "aciklama": "İzleyici hangi kısmın araçtan geldiğini bilince değerlendirme dürüst olur."
+  },
+  {
+    "soru": "Tasarımın kime olduğu?",
+    "secenekler": [
+      "Veri etiketi",
+      "Hedef kitle",
+      "Test seti",
+      "Kalite"
+    ],
+    "dogru": 1,
+    "aciklama": "Renk, dil ve biçim kararları seslenilen kişilere göre verilir."
+  },
+  {
+    "soru": "Kimlik rehberi neye yarar?",
+    "secenekler": [
+      "YZ eğitmeye zorunlu",
+      "Fiyatı gizlemeye",
+      "Öğeleri tutarlı kullanmaya",
+      "Kopyaya"
+    ],
+    "dogru": 2,
+    "aciklama": "Kurallar yazılı olunca farklı kişiler de aynı görünümü sürdürebilir."
+  },
+  {
+    "soru": "Logo küçükte detay kayboluyor.",
+    "secenekler": [
+      "Daha ince detay",
+      "Renk ekle çok",
+      "Büyük boyu tek göster",
+      "Biçimi sadeleştir"
+    ],
+    "dogru": 3,
+    "aciklama": "İnce parçalar azalınca küçük boyutta biçim seçilir."
+  },
+  {
+    "soru": "Sarı yazı açık sarı zeminde.",
+    "secenekler": [
+      "Karşıtlığı artır",
+      "Yazı küçült",
+      "Zemin aynı",
+      "Efekt"
+    ],
+    "dogru": 0,
+    "aciklama": "Açık zemin üzerinde koyu yazı harflerin ayrılmasını sağlar."
+  },
+  {
+    "soru": "Renk seçerken erişim?",
+    "secenekler": [
+      "Yalnız kırmızı-yeşil",
+      "Benzer tonlar",
+      "Renk yanında şekil/etiket",
+      "Etiket sil"
+    ],
+    "dogru": 2,
+    "aciklama": "Rengi ayırt edemeyen kişi şekil ya da yazıdan anlayabilir."
+  },
+  {
+    "soru": "İstem günlüğünde A reddedildi: gerçek markaya benziyor. İyi kayıt?",
+    "secenekler": [
+      "Benzerlik nedeni ve yeni özgün yön",
+      "«Kötü»",
+      "Dosya sil",
+      "Benzeyen markanın adını kayıttan silip geçmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Neden elendiği ve nereye yönelineceği yazılınca sonraki istem gelişir."
+  },
+  {
+    "soru": "Üç logo puan: okuma 4/5/3, özgünlük 3/4/5. En yüksek toplam?",
+    "secenekler": [
+      "A7",
+      "B9",
+      "C8",
+      "B8"
+    ],
+    "dogru": 1,
+    "aciklama": "A = 4+3 = 7, B = 5+4 = 9, C = 3+5 = 8; en yüksek toplam B'dedir."
+  },
+  {
+    "soru": "Hangi istem özgün yön?",
+    "secenekler": [
+      "Sevilen ünlü logoya mümkün olduğunca benzeyen, aynı renk ve harflerle yeni bir işaret üret",
+      "Her şeyi çiz",
+      "Arkadaş yüzü",
+      "Hayali tamir kulübü, 2 renk, basit döngü-anahtar fikri, gerçek marka taklidi yok"
+    ],
+    "dogru": 3,
+    "aciklama": "Konu, renk sayısı, biçim yönü ve taklit sınırı açıkça verilmiş."
+  },
+  {
+    "soru": "Kartvizit ve afiş farklı renk anlamları.",
+    "secenekler": [
+      "Her materyale ayrı renk kuralı uydurmak",
+      "Logo kaldır",
+      "Rehberde ortak palet/kullanım",
+      "Rastgele"
+    ],
+    "dogru": 2,
+    "aciklama": "Ortak palet iki ürünün aynı kuruma ait olduğunu gösterir."
+  },
+  {
+    "soru": "Kullanıcı logoyu kilit sanıyor, amaç tamir.",
+    "secenekler": [
+      "Biçime dokunmadan logonun altındaki açıklama yazısını kaldırmak",
+      "Daha büyük kilit",
+      "Beğeni say",
+      "Anahtar/döngü biçimini revize ve yeniden anlama testi"
+    ],
+    "dogru": 3,
+    "aciklama": "Yanlış algı biçimden geliyorsa değiştirilip aynı soruyla sınanır."
+  },
+  {
+    "soru": "YZ slogan: «Her eşya garantili onarılır.»",
+    "secenekler": [
+      "Abartılı vaat; «Onarmayı öğreniyoruz» gibi doğru ifade",
+      "Sloganı bütün afişlerde daha büyük harflerle öne çıkarmak",
+      "İmza",
+      "Aynen"
+    ],
+    "dogru": 0,
+    "aciklama": "Her eşyanın onarılacağına söz verilemez; yapılan iş anlatılmalıdır."
+  },
+  {
+    "soru": "Dosyada araç ve tarih yok.",
+    "secenekler": [
+      "Süreç tekrar izlenemez; kayda ekle",
+      "Kayıt olmadığı için logo dosyasının kendiliğinden bozulması",
+      "Renk",
+      "Gereksiz"
+    ],
+    "dogru": 0,
+    "aciklama": "Araç ve tarih yazılmazsa çıktının hangi koşulda alındığı bilinemez."
+  },
+  {
+    "soru": "Gerçek telefon örneği gerekli?",
+    "secenekler": [
+      "Evet",
+      "Evet; inandırıcılık için öğretmenin numarası yazılmalı",
+      "Hayır, açık sahte/örnek yer tutucu",
+      "Veli"
+    ],
+    "dogru": 2,
+    "aciklama": "Düzeni göstermek için açıkça örnek olan bir ifade yeterlidir."
+  },
+  {
+    "soru": "Yazı tipi süslü, harfler karışıyor.",
+    "secenekler": [
+      "Daha süslü",
+      "Okunur tip ve test",
+      "Küçült",
+      "Sıkıştır"
+    ],
+    "dogru": 1,
+    "aciklama": "Harfler karışıyorsa sade bir tip seçilip okuma yeniden denenir."
+  },
+  {
+    "soru": "Sentez örneği?",
+    "secenekler": [
+      "B aracının verdiği çıktıyı hiç değiştirmeden kopyalamak",
+      "A'nın döngüsü + B'nin sade harfi, kendi yeni oranın",
+      "İki logoyu üst üste",
+      "Markayı al"
+    ],
+    "dogru": 1,
+    "aciklama": "İki fikrin seçilen yanları yeni bir orana kavuşturulmuştur."
+  },
+  {
+    "soru": "Kimlik setinde afiş bilgi sırası?",
+    "secenekler": [
+      "Başlık, eylem, yer-zaman, destek bilgi",
+      "Bütün bilgileri aynı büyüklükte rastgele dizmek",
+      "Kaynak önce dev",
+      "Rastgele"
+    ],
+    "dogru": 0,
+    "aciklama": "Göz önce ne olduğunu ve ne yapacağını, sonra ayrıntıyı bulmalıdır."
+  },
+  {
+    "soru": "YZ aracı yaş sınırına uymuyor.",
+    "secenekler": [
+      "Sahte yaş",
+      "Yaşı büyük bir arkadaşın hesabından gizlice girmek",
+      "Kullanma; öğretmen alternatif/fikir kartı",
+      "Gizli"
+    ],
+    "dogru": 2,
+    "aciklama": "Koşula uymayan araç kullanılmaz; aynı beceri kartlarla çalışılabilir."
+  },
+  {
+    "soru": "Karar matrisi okuma×2 + özgünlük + hedef. A 5,2,3; B3,5,5.",
+    "secenekler": [
+      "A15,B16",
+      "A13,B13",
+      "A10,B13",
+      "A16,B15"
+    ],
+    "dogru": 0,
+    "aciklama": "A = 5×2+2+3 = 15, B = 3×2+5+5 = 16."
+  },
+  {
+    "soru": "B toplam yüksek ama gerçek marka benzerliği.",
+    "secenekler": [
+      "B kazanır",
+      "Rengi değiştirmek yeter; puanı yüksek olan seçilir",
+      "Zorunlu özgünlük geçilmeden seçilmez",
+      "Marka sil"
+    ],
+    "dogru": 2,
+    "aciklama": "Özgünlük ön koşulsa yüksek toplam bu eksikliği kapatamaz."
+  },
+  {
+    "soru": "YZ görsel çıktısında okunmaz uydurma harf.",
+    "secenekler": [
+      "Bozuk harfleri logonun özgün üslubu sayıp çıktıyı aynen basmak",
+      "Metni kendin güvenli yazı tipiyle yerleştir ve kontrol",
+      "Aynen bas",
+      "OCR doğru"
+    ],
+    "dogru": 1,
+    "aciklama": "Üretilen harfler okunmayabilir; metni insanın dizmesi ve denetlemesi gerekir."
+  },
+  {
+    "soru": "Hedef yaşlı; ince açık gri küçük yazı.",
+    "secenekler": [
+      "Gri zarif",
+      "Zarif görünümü korumak için okuyandan her seferinde gözlük takmasını istemek",
+      "Metin sil",
+      "Boyut, ağırlık ve karşıtlığı kullanıcı testiyle artır"
+    ],
+    "dogru": 3,
+    "aciklama": "Sorun tasarımdadır ve düzeltmenin yeterliliği hedef kişilerle görülür."
+  },
+  {
+    "soru": "İstem sonuçları hepsi aynı kültürel stereotip.",
+    "secenekler": [
+      "Yanlılığı fark et, kaynaklı çeşitli temsil ve kullanıcı görüşü",
+      "Çıktıların çoğu aynı olduğu için bu temsili doğru kabul edip kullanmak",
+      "Seç",
+      "Yaygınlaştır"
+    ],
+    "dogru": 0,
+    "aciklama": "Tekrarlayan kalıp verideki yanlılığı gösterebilir."
+  },
+  {
+    "soru": "Logo renkli güzel, tek renk baskıda kayboluyor.",
+    "secenekler": [
+      "Tek renk biçim sürümü ve karşıtlık",
+      "Logoyu yalnız renkli basılacak diye zorunlu tutmak",
+      "Baskı suçlu",
+      "Küçült"
+    ],
+    "dogru": 0,
+    "aciklama": "Kullanım her zaman renkli olmaz; biçim tek renkte de ayrılmalıdır."
+  },
+  {
+    "soru": "İki araç farklı çizim; son tasarım ikisini kopyalıyor.",
+    "secenekler": [
+      "İki çizimin kopyaları üst üste konunca ortaya özgün bir iş çıktığını söylemek",
+      "Filigran sil",
+      "Gizle",
+      "Kullanım koşulu/benzerlik kontrol ve özgün sentez çizimi"
+    ],
+    "dogru": 3,
+    "aciklama": "Kopyaların birleşimi kendi tasarımın sayılmaz; hak ve benzerlik denetlenir."
+  },
+  {
+    "soru": "Afişte QR gerçek bilinmeyen siteye.",
+    "secenekler": [
+      "Rastgele link",
+      "Etkinlikte etkin olmayan hayali yer tutucu kullan",
+      "Kodu kendi kişisel sayfasına bağlayıp afişe eklemek",
+      "Gizli indirme"
+    ],
+    "dogru": 1,
+    "aciklama": "Bilinmeyen ya da kişisel bağlantı okuyanı ve sahibini riske atar."
+  },
+  {
+    "soru": "YZ'den «müşteri yorumu» üretip gerçek gibi koymak.",
+    "secenekler": [
+      "Yıldız",
+      "Sahte tanıklık koyma; açık örnek bile yanıltıcı olabilir",
+      "Yorumlara inandırıcı isim ve fotoğraf ekleyip afişe koymak",
+      "Gerçek de"
+    ],
+    "dogru": 1,
+    "aciklama": "Yaşanmamış deneyim gerçek gibi sunulursa okur aldatılır."
+  },
+  {
+    "soru": "Kimlik testi yalnız ekipte beğeni.",
+    "secenekler": [
+      "Hedef benzeri izinli kullanıcılarda anlama/okuma görevi",
+      "Beğeni yeter",
+      "Tanımadığı çocuklara habersizce logoyu gösterip tepkilerini kaydetmek",
+      "Test yok"
+    ],
+    "dogru": 0,
+    "aciklama": "Ekip logoyu zaten bilir; izinli yeni kişiler ne anladığını gösterir."
+  },
+  {
+    "soru": "Palet 8 renk, materyallerde tutarsız.",
+    "secenekler": [
+      "12 renk",
+      "Tutarsızlığı canlılık sayıp her gün paleti değiştirmek",
+      "Logo çok",
+      "Ana/destek renk sayısı ve kullanım oranı belirle"
+    ],
+    "dogru": 3,
+    "aciklama": "Sınırlı palet ve kullanım kuralı materyalleri birbirine bağlar."
+  },
+  {
+    "soru": "İstem günlüğü sadece başarılı çıktılar.",
+    "secenekler": [
+      "Reddedilen sorunlu denemeler ve revizyon nedeni de",
+      "Günlük daha temiz görünsün diye başarısız denemeleri çıkarmak",
+      "Silmek",
+      "Puan"
+    ],
+    "dogru": 0,
+    "aciklama": "Elenen denemeler hangi sorunun neyi değiştirdiğini gösterir."
+  },
+  {
+    "soru": "Sentez notu «YZ yaptı». İnsan katkısı?",
+    "secenekler": [
+      "İsteme rol yazmış olmayı tek başına yeterli katkı saymak",
+      "Seçim, çizim, değişiklik, test ve sınır açık yaz",
+      "İmza",
+      "Kopya"
+    ],
+    "dogru": 1,
+    "aciklama": "Okuyan, araç çıktısından sonra insanın ne yaptığını görebilmelidir."
+  },
+  {
+    "soru": "Kurumsal set gerçek belediye amblemi kullanıyor.",
+    "secenekler": [
+      "Belediye ambleminin yalnız rengini döndürüp kullanmak",
+      "Küçült",
+      "Belediye de",
+      "Hayali ve karışmayan simgeyle değiştir"
+    ],
+    "dogru": 3,
+    "aciklama": "Resmî işaret kurumu gerçek sanılır hâle getirir."
+  },
+  {
+    "soru": "Logo için 6 istem denendi; 4 çıktıda başka markaya benzerlik, 1 çıktıda okunmaz yazı var. İncelemeye uygun kalan oran?",
+    "secenekler": [
+      "6 çıktıdan 5’i; yazı sorunu benzerlikten daha önemsizdir",
+      "6 çıktıdan 2’si; benzeyen bir çıktı renkle kurtarılır",
+      "6 çıktıdan 6’sı; yapay zekâ ürettiği için hepsi özgündür",
+      "6 çıktıdan 1’i; yine de erişim ve özgünlük testi ister"
+    ],
+    "dogru": 3,
+    "aciklama": "Sorunlu beş çıktı elenince bir aday kalır ve o da henüz sınanmamıştır."
+  },
+  {
+    "soru": "Hayali bisiklet paylaşım kulübü. En güçlü süreç?",
+    "secenekler": [
+      "İlk görsel → bas",
+      "Beğenilen gerçek bir markayı seçmek, rengini değiştirmek ve test etmeden hemen afişlere basmak",
+      "Hedef-değer → istemler → benzerlik/erişim kontrolü → kendi sentez → rehber ve test",
+      "Adres topla"
+    ],
+    "dogru": 2,
+    "aciklama": "Zincir amaçtan başlar, hakkı ve okunurluğu denetleyip sınanmış rehberle biter."
+  },
+  {
+    "soru": "Kullanıcı testi 10 kişiden 4'ü ismi okuyamadı; hedef ≥9.",
+    "secenekler": [
+      "Altı kişi okuduğu için yüzde 60'ı yeterli sayıp teslim etmek",
+      "4'ü sil",
+      "Yazı/boyutu revize, aynı görevle yeni test",
+      "Hedefi 6"
+    ],
+    "dogru": 2,
+    "aciklama": "Hedef dokuz kişi iken altıda kalınmıştır; değişiklik aynı görevle ölçülür."
+  },
+  {
+    "soru": "YZ'nin kimlik metninde yanlış sürdürülebilirlik %100 vaadi.",
+    "secenekler": [
+      "Yeşil yap",
+      "Daha büyük",
+      "Vaadi güçlendirmek için bir kaynak adı uydurmak",
+      "Kanıtlanabilir somut eylem diline dönüştür"
+    ],
+    "dogru": 3,
+    "aciklama": "Gösterilebilen eylem yazılırsa okur yanıltılmaz."
+  },
+  {
+    "soru": "Araç çıktısında gerçek kişi yüzü gibi maskot.",
+    "secenekler": [
+      "İsim ver",
+      "Reklam yap",
+      "Gerçek kişiye benzer yüzü bırakıp soyut/özgün maskot tasarla",
+      "Benzerliği kimseye söylemeden maskotu bütün materyallerde kullanmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Gerçek birini andıran yüz rızasız temsil izlenimi yaratabilir."
+  },
+  {
+    "soru": "Rehberde açık-koyu zemin için tek logo.",
+    "secenekler": [
+      "Logonun koyu zeminde kullanılmasını bütünüyle yasaklamak",
+      "Renk rastgele",
+      "Gölgelerle sakla",
+      "İki karşıtlık sürümü ve boşluk/minimum boy kuralı"
+    ],
+    "dogru": 3,
+    "aciklama": "İki sürüm ve ölçü kuralı farklı yüzeylerde okunurluğu korur."
+  },
+  {
+    "soru": "Performans sunumunda zaman 2 dk: 12 istem var.",
+    "secenekler": [
+      "Kritik üç karar/revizyonu göster, tam günlük ek dosya",
+      "On iki istemin hepsini iki dakikaya sığdırıp hızla okumak",
+      "Süreci yok",
+      "Sadece son"
+    ],
+    "dogru": 0,
+    "aciklama": "Dinleyici belirleyici dönüşleri görür, ayrıntı ekte denetlenebilir."
+  },
+  {
+    "soru": "Öğrenci başka takımın promptunu kullandı ve sonucu kendi dedi.",
+    "secenekler": [
+      "İsim sil",
+      "Rengi",
+      "Katkıyı kaynak/ekip notu ile belirt, kendi karar ve revizyonunu üret",
+      "İstemlerin telifi olmadığını söyleyip sormadan kendi adıyla teslim etmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Alınan katkı belirtilir ve öğrencinin kendi emeği ayrıca görünür olur."
+  },
+  {
+    "soru": "Siyah-beyaz testte iki hizmet aynı simge.",
+    "secenekler": [
+      "Şekil veya metin farkı ekle",
+      "Renk açıklaması eklemek",
+      "Birini kaldır",
+      "Küçült"
+    ],
+    "dogru": 0,
+    "aciklama": "Renk kalkınca ayrım kalmadığı için biçim ya da yazı farkı gerekir."
+  },
+  {
+    "soru": "Araç hiç kullanılamıyor.",
+    "secenekler": [
+      "Araç varmış gibi birkaç çıktı uydurup istem günlüğüne tarih ve araç adı yazarak teslim etmek",
+      "Hazır fikir kartlarıyla istem tasarla, sentez ve kimlik testini elle yürüt; sınırı yaz",
+      "Sahte hesap",
+      "Proje yok"
+    ],
+    "dogru": 1,
+    "aciklama": "Süreç elle yürütülebilir; yapılmayan deneme yapılmış gibi yazılamaz."
+  },
+  {
+    "soru": "Son setin gerçekmiş gibi sosyal medyada paylaşılacağı söyleniyor.",
+    "secenekler": [
+      "Resmî de",
+      "Daha inandırıcı olsun diye gerçek adres ve müşteri yorumu ekleyip kurum açılmış gibi duyurmak",
+      "Hayali/eğitim etiketi, kişisiz içerik ve yetişkin onayı; gerçek kurum izlenimi verme",
+      "Sahte yorum"
+    ],
+    "dogru": 2,
+    "aciklama": "Etiket ve onay, eğitim çalışmasının gerçek kuruluş sanılmasını önler."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bilişim Teknolojilerinin Geleceği – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Gelecek hakkında düşünürken kesin tahmin ile kanıta dayalı varsayımı ayırırız.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/6-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">‹ 6. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">💻</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="6. Sınıf Bilişim Teknolojileri ve Yazılım">Bilişim Teknolojilerinin Geleceği</h1></div>
+      <p>Gelecek hakkında düşünürken kesin tahmin ile kanıta dayalı varsayımı ayırırız.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Gelecek hakkında düşünürken kesin tahmin ile kanıta dayalı varsayımı ayırırız. Geçmişte taşınabilir cihazların küçülmesi ve ağların yaygınlaşması, bugün telefonların pek çok işte kullanılmasını sağladı. Bu değişimden hareketle yeni cihazların daha çok işi destekleyeceğini öngörebiliriz; ancak hangi ürünün ne zaman çıkacağını kesinmiş gibi söyleyemeyiz. Örüntü ararken zaman içindeki değişimi, aynı kalan ihtiyacı ve yeni sınırlamaları birlikte inceleriz. Teknoloji gelecekte öğrenmeyi veya sağlık hizmetini kolaylaştırabilir; eşit erişim, enerji kullanımı, işlerin değişmesi ve mahremiyet gibi sonuçlar da tartışılmalıdır.</p><p>Günlük yaşam: Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır. Gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır. Sesli arama bazı kullanıcıları desteklerken sessiz alan ihtiyacı doğurabilir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Bilişim Teknolojilerinin Geleceği. Amaç: Gelişim örüntüsü · Bilgi/araç: Varsayım · Uygulama: Kesin bilgi · Kontrol: Karşılaştırma"><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Bilişim Teknolojilerinin Geleceği</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Amaç</text><text x="29" y="83" fill="#193649" font-size="13">Gelişim örüntüsü</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Bilgi/araç</text><text x="29" y="171" fill="#193649" font-size="13">Varsayım</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Uygulama</text><text x="29" y="259" fill="#193649" font-size="13">Kesin bilgi</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Kontrol</text><text x="29" y="347" fill="#193649" font-size="13">Karşılaştırma</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Bilişim Teknolojilerinin Geleceği. Amaç: Gelişim örüntüsü · Bilgi/araç: Varsayım · Uygulama: Kesin bilgi · Kontrol: Karşılaştırma</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Gelişim örüntüsü</th><td>Birden çok dönemde tekrarlanan değişim eğilimini gösterir.</td></tr><tr><th scope='row'>Varsayım</th><td>Eldeki kanıta dayanır ama kesin gelecek bilgisi değildir.</td></tr><tr><th scope='row'>Kesin bilgi</th><td>Gözlenmiş veya doğrulanmış durumu bildirir.</td></tr><tr><th scope='row'>Karşılaştırma</th><td>Geçmiş ve bugünkü özellikleri aynı ölçütle inceler.</td></tr><tr><th scope='row'>Toplumsal etki</th><td>Teknoloji değişiminin birey ve topluluklara sonucudur.</td></tr><tr><th scope='row'>Belirsizlik</th><td>Öngörünün hangi koşullarda gerçekleşmeyebileceğini belirtir.</td></tr><tr><th scope='row'>Erişim farkı</th><td>Herkesin teknolojiye aynı imkânla ulaşamamasıdır.</td></tr><tr><th scope='row'>Gerekçeli tahmin</th><td>Örüntü ve kanıta dayalı, sınırı belirtilmiş öngörüdür.</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Örnek 1</h3><p>Geçmiş, bugün ve değişen kullanıcı ihtiyacını kaydet.</p><p>Bu adımın gerekçesi: Birden çok dönemde tekrarlanan değişim eğilimini gösterir.</p><h3>Örnek 2</h3><p>En az iki tekrar eden örüntüyü bul.</p><p>Bu adımın gerekçesi: Eldeki kanıta dayanır ama kesin gelecek bilgisi değildir.</p><h3>Örnek 3</h3><p>İki gelecek senaryosu yaz; her birine dayanak ekle.</p><p>Bu adımın gerekçesi: Gözlenmiş veya doğrulanmış durumu bildirir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<p>Kütüphane arama yöntemleri için üç dönemli zaman çizelgesi oluştur.</p><details><summary>Örnek çözüm ve kontrol</summary><p>Gelecek öngörüsü: katalogda erişilebilir sesli arama sunulabilir; dayanak, ses tanımanın yaygınlaşmasıdır.</p><p>Öngörünün hangi şartlarda gerçekleşmeyebileceğini yaz.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Geleceğe yönelik bir teknoloji tahminini kanıt ve belirsizlikle açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Geçmiş, bugün ve değişen kullanıcı ihtiyacını kaydet. Örneğin Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır. Gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır. Sesli arama bazı kullanıcıları desteklerken sessiz alan ihtiyacı doğurabilir.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Bir yeniliğin topluma yarar ve zorluklarını iki ayrı örnekle anlat.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Varsayım kavramı burada önemlidir; Eldeki kanıta dayanır ama kesin gelecek bilgisi değildir.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Teknoloji gelişimini gösteren örüntü ile kesin tahmin arasındaki farkı örnekle.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Önce geçmiş, bugün ve değişen kullanıcı ihtiyacını kaydet. Ardından i̇ki gelecek senaryosu yaz; her birine dayanak ekle. Bu sıra amaca uygun sonucu kontrol etmeyi sağlar.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li>Bir örüntüyü geleceğin kesin kanıtı kabul etmek.</li><li>Öngörüde erişim, mahremiyet ve belirsizliği dışarıda bırakmak.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/yenilikci-bilisim-teknolojileri/">Yenilikçi Bilişim Teknolojileri</a></li><li aria-current="page">Bilişim Teknolojilerinin Geleceği</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/bilisim-teknolojilerinin-hayatimizdaki-yeri-degerlendirmesi/">Tema değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/681">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 68–71</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Gelecek hakkında düşünürken kesin tahmin ile kanıta dayalı varsayımı ayırırız.</li>
+            <li>Uygulama sırası: Geçmiş, bugün ve değişen kullanıcı ihtiyacını kaydet. En az iki tekrar eden örüntüyü bul.</li>
+            <li>Sık yapılan hata: Bir örüntüyü geleceğin kesin kanıtı kabul etmek.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "“Birden çok dönemde tekrarlanan değişim eğilimini gösterir.” tanımı hangi kavramı anlatır?",
+    "secenekler": [
+      "Toplumsal etki",
+      "Karşılaştırma",
+      "Gelişim örüntüsü",
+      "Kesin bilgi"
+    ],
+    "dogru": 2,
+    "aciklama": "Gelişim örüntüsü, birden çok dönemde tekrarlanan değişim eğilimini gösterir."
+  },
+  {
+    "soru": "Bir kavram kartında şu açıklama yazıyor: Eldeki kanıta dayanır ama kesin gelecek bilgisi değildir. Kartın başlığı hangisi olmalıdır?",
+    "secenekler": [
+      "Toplumsal etki",
+      "Belirsizlik",
+      "Karşılaştırma",
+      "Varsayım"
+    ],
+    "dogru": 3,
+    "aciklama": "Varsayım, eldeki kanıta dayanır ama kesin gelecek bilgisi değildir."
+  },
+  {
+    "soru": "Ders notundaki “Gözlenmiş veya doğrulanmış durumu bildirir.” cümlesi hangi terimle tamamlanır?",
+    "secenekler": [
+      "Kesin bilgi",
+      "Erişim farkı",
+      "Toplumsal etki",
+      "Belirsizlik"
+    ],
+    "dogru": 0,
+    "aciklama": "Kesin bilgi, gözlenmiş veya doğrulanmış durumu bildirir."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği konusunda şu özelliğe sahip kavram hangisidir: Geçmiş ve bugünkü özellikleri aynı ölçütle inceler.",
+    "secenekler": [
+      "Gerekçeli tahmin",
+      "Karşılaştırma",
+      "Belirsizlik",
+      "Erişim farkı"
+    ],
+    "dogru": 1,
+    "aciklama": "Karşılaştırma, geçmiş ve bugünkü özellikleri aynı ölçütle inceler."
+  },
+  {
+    "soru": "Aşağıdaki seçeneklerden hangisi şu açıklamaya karşılık gelir: Teknoloji değişiminin birey ve topluluklara sonucudur.",
+    "secenekler": [
+      "Gelişim örüntüsü",
+      "Toplumsal etki",
+      "Erişim farkı",
+      "Gerekçeli tahmin"
+    ],
+    "dogru": 1,
+    "aciklama": "Toplumsal etki, teknoloji değişiminin birey ve topluluklara sonucudur."
+  },
+  {
+    "soru": "Bir öğrenci kavramı “Öngörünün hangi koşullarda gerçekleşmeyebileceğini belirtir.” diye tanımlıyor. Hangi terimi anlatıyor?",
+    "secenekler": [
+      "Varsayım",
+      "Gelişim örüntüsü",
+      "Belirsizlik",
+      "Gerekçeli tahmin"
+    ],
+    "dogru": 2,
+    "aciklama": "Belirsizlik, öngörünün hangi koşullarda gerçekleşmeyebileceğini belirtir."
+  },
+  {
+    "soru": "Sözlükte “Herkesin teknolojiye aynı imkânla ulaşamamasıdır.” yazıyor. Bu tanımın karşılığı nedir?",
+    "secenekler": [
+      "Varsayım",
+      "Gelişim örüntüsü",
+      "Erişim farkı",
+      "Kesin bilgi"
+    ],
+    "dogru": 2,
+    "aciklama": "Erişim farkı, herkesin teknolojiye aynı imkânla ulaşamamasıdır."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği çalışma kartında Örüntü ve kanıta dayalı, sınırı belirtilmiş öngörüdür. bilgisi hangi başlığın altına yazılır?",
+    "secenekler": [
+      "Karşılaştırma",
+      "Varsayım",
+      "Kesin bilgi",
+      "Gerekçeli tahmin"
+    ],
+    "dogru": 3,
+    "aciklama": "Gerekçeli tahmin, örüntü ve kanıta dayalı, sınırı belirtilmiş öngörüdür."
+  },
+  {
+    "soru": "Öğretmen Birden çok dönemde tekrarlanan değişim eğilimini gösterir. ifadesini tahtaya yazdı. Hangi kavramı açıklıyor?",
+    "secenekler": [
+      "Karşılaştırma",
+      "Gelişim örüntüsü",
+      "Toplumsal etki",
+      "Kesin bilgi"
+    ],
+    "dogru": 1,
+    "aciklama": "Gelişim örüntüsü, birden çok dönemde tekrarlanan değişim eğilimini gösterir."
+  },
+  {
+    "soru": "Tanım-eşleştirme etkinliğinde “Eldeki kanıta dayanır ama kesin gelecek bilgisi değildir.” hangi seçenekle eşleşir?",
+    "secenekler": [
+      "Toplumsal etki",
+      "Belirsizlik",
+      "Varsayım",
+      "Karşılaştırma"
+    ],
+    "dogru": 2,
+    "aciklama": "Varsayım, eldeki kanıta dayanır ama kesin gelecek bilgisi değildir."
+  },
+  {
+    "soru": "Gözlenmiş veya doğrulanmış durumu bildirir. özelliğini taşıyan araç veya durum hangi kavramla adlandırılır?",
+    "secenekler": [
+      "Toplumsal etki",
+      "Erişim farkı",
+      "Kesin bilgi",
+      "Belirsizlik"
+    ],
+    "dogru": 2,
+    "aciklama": "Kesin bilgi, gözlenmiş veya doğrulanmış durumu bildirir."
+  },
+  {
+    "soru": "Kavram haritasında Geçmiş ve bugünkü özellikleri aynı ölçütle inceler. açıklaması hangi düğüme bağlanır?",
+    "secenekler": [
+      "Erişim farkı",
+      "Karşılaştırma",
+      "Gerekçeli tahmin",
+      "Belirsizlik"
+    ],
+    "dogru": 1,
+    "aciklama": "Karşılaştırma, geçmiş ve bugünkü özellikleri aynı ölçütle inceler."
+  },
+  {
+    "soru": "Bir bilgi kartı doğru biçimde Teknoloji değişiminin birey ve topluluklara sonucudur. diyorsa başlıkta ne yazmalıdır?",
+    "secenekler": [
+      "Erişim farkı",
+      "Toplumsal etki",
+      "Gelişim örüntüsü",
+      "Gerekçeli tahmin"
+    ],
+    "dogru": 1,
+    "aciklama": "Toplumsal etki, teknoloji değişiminin birey ve topluluklara sonucudur."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği ünitesinde Öngörünün hangi koşullarda gerçekleşmeyebileceğini belirtir. tanımı hangi terime aittir?",
+    "secenekler": [
+      "Gelişim örüntüsü",
+      "Gerekçeli tahmin",
+      "Belirsizlik",
+      "Varsayım"
+    ],
+    "dogru": 2,
+    "aciklama": "Belirsizlik, öngörünün hangi koşullarda gerçekleşmeyebileceğini belirtir."
+  },
+  {
+    "soru": "Hangi seçenek Herkesin teknolojiye aynı imkânla ulaşamamasıdır. açıklamasını en doğru biçimde adlandırır?",
+    "secenekler": [
+      "Kesin bilgi",
+      "Erişim farkı",
+      "Gelişim örüntüsü",
+      "Varsayım"
+    ],
+    "dogru": 1,
+    "aciklama": "Erişim farkı, herkesin teknolojiye aynı imkânla ulaşamamasıdır."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır Bu durumda hangi kavram olayın temel özelliğini açıklar?",
+    "secenekler": [
+      "Gelişim örüntüsü",
+      "Kesin bilgi",
+      "Toplumsal etki",
+      "Karşılaştırma"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır durumu vardır. Gelişim örüntüsü, çünkü birden çok dönemde tekrarlanan değişim eğilimini gösterir."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır İhtiyaca uygun kararda önce hangi özellik dikkate alınmalıdır?",
+    "secenekler": [
+      "Karşılaştırma",
+      "Varsayım",
+      "Toplumsal etki",
+      "Belirsizlik"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır durumu vardır. Varsayım, çünkü eldeki kanıta dayanır ama kesin gelecek bilgisi değildir."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Sesli arama bazı kullanıcıları desteklerken sessiz alan ihtiyacı doğurabilir Bu işi doğru tanımlayan kavram hangisidir?",
+    "secenekler": [
+      "Erişim farkı",
+      "Belirsizlik",
+      "Kesin bilgi",
+      "Toplumsal etki"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte sesli arama bazı kullanıcıları desteklerken sessiz alan ihtiyacı doğurabilir durumu vardır. Kesin bilgi, çünkü gözlenmiş veya doğrulanmış durumu bildirir."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır Öğrenci hangi ölçüte göre seçim yapmalıdır?",
+    "secenekler": [
+      "Erişim farkı",
+      "Belirsizlik",
+      "Gerekçeli tahmin",
+      "Karşılaştırma"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır durumu vardır. Karşılaştırma, çünkü geçmiş ve bugünkü özellikleri aynı ölçütle inceler."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır Hangi açıklama yapılan işlemi doğru yorumlar?",
+    "secenekler": [
+      "Gerekçeli tahmin",
+      "Gelişim örüntüsü",
+      "Toplumsal etki",
+      "Erişim farkı"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır durumu vardır. Toplumsal etki, çünkü teknoloji değişiminin birey ve topluluklara sonucudur."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Sesli arama bazı kullanıcıları desteklerken sessiz alan ihtiyacı doğurabilir Bu örnekte kullanılacak aracın hangi niteliği önemlidir?",
+    "secenekler": [
+      "Gerekçeli tahmin",
+      "Varsayım",
+      "Belirsizlik",
+      "Gelişim örüntüsü"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte sesli arama bazı kullanıcıları desteklerken sessiz alan ihtiyacı doğurabilir durumu vardır. Belirsizlik, çünkü öngörünün hangi koşullarda gerçekleşmeyebileceğini belirtir."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır Karar vermeden önce hangi bilgiyi karşılaştırmak gerekir?",
+    "secenekler": [
+      "Kesin bilgi",
+      "Erişim farkı",
+      "Varsayım",
+      "Gelişim örüntüsü"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır durumu vardır. Erişim farkı, çünkü herkesin teknolojiye aynı imkânla ulaşamamasıdır."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır Öğrenci hangi uygulamayla amaca daha güvenli ulaşır?",
+    "secenekler": [
+      "Kesin bilgi",
+      "Karşılaştırma",
+      "Gerekçeli tahmin",
+      "Varsayım"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır durumu vardır. Gerekçeli tahmin, çünkü örüntü ve kanıta dayalı, sınırı belirtilmiş öngörüdür."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır Kayıttaki hangi özellik doğru sınıflandırmayı sağlar?",
+    "secenekler": [
+      "Kesin bilgi",
+      "Gelişim örüntüsü",
+      "Toplumsal etki",
+      "Karşılaştırma"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır durumu vardır. Gelişim örüntüsü, çünkü birden çok dönemde tekrarlanan değişim eğilimini gösterir."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır Bu seçimi hangi tanımla gerekçelendirebiliriz?",
+    "secenekler": [
+      "Belirsizlik",
+      "Toplumsal etki",
+      "Varsayım",
+      "Karşılaştırma"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır durumu vardır. Varsayım, çünkü eldeki kanıta dayanır ama kesin gelecek bilgisi değildir."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Sesli arama bazı kullanıcıları desteklerken sessiz alan ihtiyacı doğurabilir İlk olarak hangi kavramı belirlemek gerekir?",
+    "secenekler": [
+      "Erişim farkı",
+      "Belirsizlik",
+      "Kesin bilgi",
+      "Toplumsal etki"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte sesli arama bazı kullanıcıları desteklerken sessiz alan ihtiyacı doğurabilir durumu vardır. Kesin bilgi, çünkü gözlenmiş veya doğrulanmış durumu bildirir."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır Sonucu doğru yorumlamak için hangi ölçüt kullanılır?",
+    "secenekler": [
+      "Gerekçeli tahmin",
+      "Karşılaştırma",
+      "Belirsizlik",
+      "Erişim farkı"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır durumu vardır. Karşılaştırma, çünkü geçmiş ve bugünkü özellikleri aynı ölçütle inceler."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır Hangi adım amaca uygunluğu artırır?",
+    "secenekler": [
+      "Toplumsal etki",
+      "Erişim farkı",
+      "Gelişim örüntüsü",
+      "Gerekçeli tahmin"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır durumu vardır. Toplumsal etki, çünkü teknoloji değişiminin birey ve topluluklara sonucudur."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Sesli arama bazı kullanıcıları desteklerken sessiz alan ihtiyacı doğurabilir Bu durumda hangi bilgi gereksizdir ve dışarıda bırakılmalıdır?",
+    "secenekler": [
+      "Gelişim örüntüsü",
+      "Belirsizlik",
+      "Varsayım",
+      "Gerekçeli tahmin"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte sesli arama bazı kullanıcıları desteklerken sessiz alan ihtiyacı doğurabilir durumu vardır. Belirsizlik, çünkü öngörünün hangi koşullarda gerçekleşmeyebileceğini belirtir."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır Hangi özellik seçimin doğru olduğunu gösterir?",
+    "secenekler": [
+      "Erişim farkı",
+      "Gelişim örüntüsü",
+      "Varsayım",
+      "Kesin bilgi"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır durumu vardır. Erişim farkı, çünkü herkesin teknolojiye aynı imkânla ulaşamamasıdır."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır Bir öğrenci “Kesin bilgi ve Gelişim örüntüsü aynı anlama gelir” diyor. Hangi değerlendirme doğrudur?",
+    "secenekler": [
+      "Karşılaştırma",
+      "Toplumsal etki",
+      "Gelişim örüntüsü",
+      "Kesin bilgi"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Gelişim örüntüsü birden çok dönemde tekrarlanan değişim eğilimini gösterir."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır Amaç korunurken belirtilen sınırlamayı da gözeten seçim hangisidir?",
+    "secenekler": [
+      "Karşılaştırma",
+      "Toplumsal etki",
+      "Belirsizlik",
+      "Varsayım"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Varsayım eldeki kanıta dayanır ama kesin gelecek bilgisi değildir."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Sesli arama bazı kullanıcıları desteklerken sessiz alan ihtiyacı doğurabilir Bir iddianın doğru olup olmadığını sınamak için hangi kavramı ayırt etmek gerekir?",
+    "secenekler": [
+      "Belirsizlik",
+      "Kesin bilgi",
+      "Toplumsal etki",
+      "Erişim farkı"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Kesin bilgi gözlenmiş veya doğrulanmış durumu bildirir."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır Hangi seçenek hem verilen amaca uyar hem de yanlış genellemeyi önler?",
+    "secenekler": [
+      "Erişim farkı",
+      "Karşılaştırma",
+      "Gerekçeli tahmin",
+      "Belirsizlik"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Karşılaştırma geçmiş ve bugünkü özellikleri aynı ölçütle inceler."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır Öğrencinin kararını gerekçelendirmesi için hangi bilgi belirleyicidir?",
+    "secenekler": [
+      "Erişim farkı",
+      "Gelişim örüntüsü",
+      "Toplumsal etki",
+      "Gerekçeli tahmin"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Toplumsal etki teknoloji değişiminin birey ve topluluklara sonucudur."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Sesli arama bazı kullanıcıları desteklerken sessiz alan ihtiyacı doğurabilir İki seçenekten hangisi tanıma uyar; diğerinin eksik yanı nedir?",
+    "secenekler": [
+      "Gelişim örüntüsü",
+      "Gerekçeli tahmin",
+      "Varsayım",
+      "Belirsizlik"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Belirsizlik öngörünün hangi koşullarda gerçekleşmeyebileceğini belirtir."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır Yanlış sonuca yol açabilecek varsayım hangisidir?",
+    "secenekler": [
+      "Erişim farkı",
+      "Kesin bilgi",
+      "Gelişim örüntüsü",
+      "Varsayım"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Erişim farkı herkesin teknolojiye aynı imkânla ulaşamamasıdır."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır Kanıt ile tahmini birbirinden ayıran yorum hangisidir?",
+    "secenekler": [
+      "Karşılaştırma",
+      "Kesin bilgi",
+      "Gerekçeli tahmin",
+      "Varsayım"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Gerekçeli tahmin örüntü ve kanıta dayalı, sınırı belirtilmiş öngörüdür."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır Hangi bilgi olmadan güvenilir karar verilemez?",
+    "secenekler": [
+      "Gelişim örüntüsü",
+      "Toplumsal etki",
+      "Kesin bilgi",
+      "Karşılaştırma"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Gelişim örüntüsü birden çok dönemde tekrarlanan değişim eğilimini gösterir."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır Bir sınıf arkadaşı farklı bir seçim öneriyor. Hangi ölçütle karşılaştırma yapmalısın?",
+    "secenekler": [
+      "Toplumsal etki",
+      "Belirsizlik",
+      "Karşılaştırma",
+      "Varsayım"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Varsayım eldeki kanıta dayanır ama kesin gelecek bilgisi değildir."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Sesli arama bazı kullanıcıları desteklerken sessiz alan ihtiyacı doğurabilir Kullanıcı güvenliğini koruyan çıkarım hangisidir?",
+    "secenekler": [
+      "Kesin bilgi",
+      "Erişim farkı",
+      "Toplumsal etki",
+      "Belirsizlik"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Kesin bilgi gözlenmiş veya doğrulanmış durumu bildirir."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır Hangi seçenek hem veriye hem kullanım amacına dayanır?",
+    "secenekler": [
+      "Karşılaştırma",
+      "Erişim farkı",
+      "Belirsizlik",
+      "Gerekçeli tahmin"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Karşılaştırma geçmiş ve bugünkü özellikleri aynı ölçütle inceler."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır Bir özelliği genellemeden önce hangi karşı örneği düşünmek gerekir?",
+    "secenekler": [
+      "Erişim farkı",
+      "Toplumsal etki",
+      "Gerekçeli tahmin",
+      "Gelişim örüntüsü"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Toplumsal etki teknoloji değişiminin birey ve topluluklara sonucudur."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Sesli arama bazı kullanıcıları desteklerken sessiz alan ihtiyacı doğurabilir Kararın sınırını doğru belirten değerlendirme hangisidir?",
+    "secenekler": [
+      "Belirsizlik",
+      "Varsayım",
+      "Gelişim örüntüsü",
+      "Gerekçeli tahmin"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Belirsizlik öngörünün hangi koşullarda gerçekleşmeyebileceğini belirtir."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği: Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır Hangi gerekçe, benzer görünen iki kavramı ayırır?",
+    "secenekler": [
+      "Kesin bilgi",
+      "Varsayım",
+      "Gelişim örüntüsü",
+      "Erişim farkı"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Erişim farkı herkesin teknolojiye aynı imkânla ulaşamamasıdır."
+  },
+  {
+    "soru": "Vaka (Bilişim Teknolojilerinin Geleceği): Kütüphane arama yöntemleri için üç dönemli zaman çizelgesi oluştur. Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır Gelişim örüntüsü ile ilgili hangi karar amaç ve sınırlılığı birlikte karşılar?",
+    "secenekler": [
+      "Karşılaştırma",
+      "Toplumsal etki",
+      "Gelişim örüntüsü",
+      "Kesin bilgi"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Gelişim örüntüsü uygundur; birden çok dönemde tekrarlanan değişim eğilimini gösterir."
+  },
+  {
+    "soru": "Bir ekip (Bilişim Teknolojilerinin Geleceği) kapsamında şu işi planlıyor: Gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır Öngörünün hangi şartlarda gerçekleşmeyebileceğini yaz. Ekip kararını hangi kavramla gerekçelendirmelidir?",
+    "secenekler": [
+      "Belirsizlik",
+      "Toplumsal etki",
+      "Varsayım",
+      "Karşılaştırma"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Varsayım uygundur; eldeki kanıta dayanır ama kesin gelecek bilgisi değildir."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği vaka çözümü: Sesli arama bazı kullanıcıları desteklerken sessiz alan ihtiyacı doğurabilir Ekip hem ihtiyacı hem güvenli kullanım koşulunu gözetiyor. Hangi kavram seçimi açıklar?",
+    "secenekler": [
+      "Belirsizlik",
+      "Toplumsal etki",
+      "Kesin bilgi",
+      "Erişim farkı"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Kesin bilgi uygundur; gözlenmiş veya doğrulanmış durumu bildirir."
+  },
+  {
+    "soru": "İki bilgi birlikte değerlendiriliyor: Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır Ayrıca Herkesin teknolojiye aynı imkânla ulaşamamasıdır. Bu durumda hangi kavram sorunun çözümüne en doğrudan katkı verir?",
+    "secenekler": [
+      "Karşılaştırma",
+      "Erişim farkı",
+      "Belirsizlik",
+      "Gerekçeli tahmin"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Karşılaştırma uygundur; geçmiş ve bugünkü özellikleri aynı ölçütle inceler."
+  },
+  {
+    "soru": "Senaryo (Bilişim Teknolojilerinin Geleceği): Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır. Gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır. Sesli arama bazı kullanıcıları desteklerken sessiz alan ihtiyacı doğurabilir. Ekip hangi ölçütü kullanırsa sonucu amaca uygun ve güvenli değerlendirebilir?",
+    "secenekler": [
+      "Gerekçeli tahmin",
+      "Gelişim örüntüsü",
+      "Erişim farkı",
+      "Toplumsal etki"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Toplumsal etki uygundur; teknoloji değişiminin birey ve topluluklara sonucudur."
+  },
+  {
+    "soru": "Bir grup Bilişim Teknolojilerinin Geleceği projesinde Sesli arama bazı kullanıcıları desteklerken sessiz alan ihtiyacı doğurabilir gözlemliyor. Başarı ölçütü ve sınırlılığı birlikte düşününce hangi kavram öne çıkar?",
+    "secenekler": [
+      "Gerekçeli tahmin",
+      "Belirsizlik",
+      "Gelişim örüntüsü",
+      "Varsayım"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Belirsizlik uygundur; öngörünün hangi koşullarda gerçekleşmeyebileceğini belirtir."
+  },
+  {
+    "soru": "Karar dosyası (Bilişim Teknolojilerinin Geleceği): Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır Öngörünün hangi şartlarda gerçekleşmeyebileceğini yaz. Hangi açıklama kanıta dayanır?",
+    "secenekler": [
+      "Gelişim örüntüsü",
+      "Kesin bilgi",
+      "Varsayım",
+      "Erişim farkı"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Erişim farkı uygundur; herkesin teknolojiye aynı imkânla ulaşamamasıdır."
+  },
+  {
+    "soru": "Vaka incelemesi (Bilişim Teknolojilerinin Geleceği): Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır. Gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır. Sesli arama bazı kullanıcıları desteklerken sessiz alan ihtiyacı doğurabilir. Ekipten ilk önce doğru sınıflandırmayı yapması isteniyor. Hangi kavramı seçmelidir?",
+    "secenekler": [
+      "Karşılaştırma",
+      "Kesin bilgi",
+      "Varsayım",
+      "Gerekçeli tahmin"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Gerekçeli tahmin uygundur; örüntü ve kanıta dayalı, sınırı belirtilmiş öngörüdür."
+  },
+  {
+    "soru": "Bilişim Teknolojilerinin Geleceği için hazırlanan ürün Okul kütüphanesinin geçmişte kâğıt defter, sonra bilgisayar tablosu, bugün çevrim içi katalog kullanmasını karşılaştır koşuluyla karşılaşıyor. Hangi ölçüt, işe yarar sonucu güvenli sınırda tutar?",
+    "secenekler": [
+      "Toplumsal etki",
+      "Karşılaştırma",
+      "Kesin bilgi",
+      "Gelişim örüntüsü"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Gelişim örüntüsü uygundur; birden çok dönemde tekrarlanan değişim eğilimini gösterir."
+  },
+  {
+    "soru": "Uygulama raporu (Bilişim Teknolojilerinin Geleceği): Gelecekte sesli aramanın eklenmesi olasıdır; bu, kesinleşmiş bir bilgi değil gerekçeli varsayımdır Sonuç beklenenden farklıysa hangi kavram sorunun kaynağını bulmaya yardım eder?",
+    "secenekler": [
+      "Belirsizlik",
+      "Karşılaştırma",
+      "Varsayım",
+      "Toplumsal etki"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Varsayım uygundur; eldeki kanıta dayanır ama kesin gelecek bilgisi değildir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

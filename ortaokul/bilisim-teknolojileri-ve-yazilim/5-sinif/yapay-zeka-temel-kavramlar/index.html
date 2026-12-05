@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yapay Zekâda Temel Kavram ve Özellikler – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Yapay zekâ belirli görevler yapar, birçok sistem örneklerden örüntü öğrenir ve yanlış sonuç verebilir.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>5. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/5-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/5-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/5-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/5-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/5-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/5-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">‹ 5. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">💻</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="5. Sınıf Bilişim Teknolojileri ve Yazılım">Yapay Zekâda Temel Kavram ve Özellikler</h1></div>
+      <p>Yapay zekâ belirli görevler yapar, birçok sistem örneklerden örüntü öğrenir ve yanlış sonuç verebilir.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>İnsanların öğrenme, düşünme, duygu ve karar verme yetenekleri doğal zekânın parçalarıdır. Yapay zekâ (YZ), bilgisayarlarda tanıma, tahmin, öneri veya içerik üretme gibi belirli görevleri yapabilen sistemleri anlatır. Duvardaki dijital zamanlayıcı her gün aynı saatte ötüyorsa sabit kurala uyuyor olabilir. Telefon, sesli bir cümleyi farklı kişiler için tanıyabiliyorsa örüntü öğrenen bir model kullanabilir. Her otomatik araç YZ değildir; bir uygulamanın ne yaptığı kadar nasıl yaptığı araştırılır.</p><p>Birçok YZ modeli örnek verilerde benzerlik ve farklar bulacak biçimde eğitilir. Bir kedi görselini tanıma modeline farklı renk, boyut ve duruşlarda kediler gösterilebilir. Sonra görmediği yeni resimlerle denenir. Model pitoresk bir kedi çizimini yanlış tanıyabilir. Bunun bir nedeni eğitim örneklerinde çizim olmamasıdır. Üretken araçlar da akıcı ama yanlış cevap verebilir. Çıktı bir tahmin veya öneridir; kaynağı, doğruluğu ve uygunluğu insan kontrol eder.</p><p>YZ bir günde ortaya çıkmadı. 1950’lerde bilgisayarların akıllı görevleri nasıl yapabileceği tartışılıyor ve alanın adı kullanılmaya başlıyordu. Sonraki dönemlerde veriyle öğrenme, daha güçlü bilgisayarlar ve üretken uygulamalar yaygınlaştı. Bir merak sorusu seç, iki güvenilir kaynak bul, tarih ve kanıtlarına bak, yazdığın sonucu yeni örneklerle sınamaya çalış. Gerçek fotoğraf, okul hesabı veya özel bilgileri deneme için kullanma.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Bir tanıma modelinin yolu. Örnekleri hazırla: Farklı yaprak biçimlerinin örneklerini seç. · Modeli eğit: Örneklerden benzerlik ve farklar bulur. · Yeni örneği dene: Daha önce kullanılmamış yaprak göster. · Sonucu değerlendir: Doğru ve hatalı tahminleri ayrı kaydet."><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Bir tanıma modelinin yolu</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Örnekleri hazırla</text><text x="29" y="83" fill="#193649" font-size="13">Farklı yaprak biçimlerinin örneklerini seç.</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Modeli eğit</text><text x="29" y="171" fill="#193649" font-size="13">Örneklerden benzerlik ve farklar bulur.</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Yeni örneği dene</text><text x="29" y="259" fill="#193649" font-size="13">Daha önce kullanılmamış yaprak göster.</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Sonucu değerlendir</text><text x="29" y="347" fill="#193649" font-size="13">Doğru ve hatalı tahminleri ayrı kaydet.</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Bir tanıma modelinin yolu. Örnekleri hazırla: Farklı yaprak biçimlerinin örneklerini seç. · Modeli eğit: Örneklerden benzerlik ve farklar bulur. · Yeni örneği dene: Daha önce kullanılmamış yaprak göster. · Sonucu değerlendir: Doğru ve hatalı tahminleri ayrı kaydet.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Doğal zekâ</th><td>İnsan ve diğer canlıların öğrenme, uyum ve karar yetenekleri</td></tr><tr><th scope='row'>Yapay zekâ</th><td>Tanıma, öneri veya üretim gibi görevler için oluşturulan sistemler</td></tr><tr><th scope='row'>Sabit kural</th><td>Aynı koşul gerçekleştiğinde aynı önceden yazılmış tepkiyi verme</td></tr><tr><th scope='row'>Örüntü</th><td>Örneklerde tekrar eden özellik veya ilişki</td></tr><tr><th scope='row'>Eğitim verisi</th><td>Modelin öğrenmesinde kullanılan örnekler</td></tr><tr><th scope='row'>Test örneği</th><td>Öğrenmede gösterilmeyen ve modeli değerlendirmeye yarayan örnek</td></tr><tr><th scope='row'>Model</th><td>Öğrenilen ilişkilerle yeni girdiye sonuç üreten yapı</td></tr><tr><th scope='row'>Girdi</th><td>Bir sisteme işlem için verilen bilgi</td></tr><tr><th scope='row'>Çıktı</th><td>Sistemin işlem sonunda verdiği cevap veya sonuç</td></tr><tr><th scope='row'>Tahmin hatası</th><td>Sistemin yeni örnekte yanlış sonuç üretmesi</td></tr><tr><th scope='row'>Veri çeşitliliği</th><td>Farklı örnek türlerini ve koşulları temsil etme</td></tr><tr><th scope='row'>Üretken yapay zekâ</th><td>Yazı, görsel veya ses gibi yeni içerik üretebilen sistem</td></tr><tr><th scope='row'>İnsan kontrolü</th><td>Bir aracın verdiği cevabı insanın doğruluk ve uygunluk bakımından incelemesi</td></tr><tr><th scope='row'>Sorgulama</th><td>Bir merak konusunu açık soru ve güvenilir kaynaklarla araştırma</td></tr><tr><th scope='row'>Tarihsel gelişim</th><td>Araç, yöntem ve aygıtların zaman içinde değişmesi</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Uygulama 1</h3><p>Bir fotoğraf modelinin adımlarını kâğıtta canlandır</p><ol><li>Üç örnek şekil çiz</li><li>Ortak özelliği bul</li><li>Yeni kartı bu özellikle değerlendir</li></ol><p><strong>Sonuç</strong> Örneklere göre kural kurmak öğrenme fikrini görünür kılar.</p><h3>Uygulama 2</h3><p>Sabit kural ile tahmini karşılaştır</p><ol><li>Alarm davranışını yaz</li><li>Görsel tanıma davranışını yaz</li><li>İki aracın girdi ve çıktısını karşılaştır</li></ol><p><strong>Sonuç</strong> Alarm saati kontrol eder. Model fotoğraftan sınıf önerir.</p><h3>Uygulama 3</h3><p>Doğruluk araştır</p><ol><li>YZ’ye verilmiş kurgusal bir şehir saati cevabını oku</li><li>Birincil kurum kaynağını seç</li><li>Tarihi ve sonucu karşılaştır</li></ol><p><strong>Sonuç</strong> Cümlenin akıcı olması doğru olduğu anlamına gelmez.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<h3>Problemi çöz</h3><p>Bir okul dizisi mantar mı yaprak mı diye kartları ayıracak.</p><ol><li>İki türün çeşitli kartlarını hazırla</li><li>Eğitim ve değerlendirme kartlarını ayır</li><li>Bir sınıflandırma kuralı kur</li><li>Yanmış veya gölgeli kartı dene</li></ol><details><summary>Örnek çözüm ve kontrol</summary><p>Görünüşe ilişkin iki ölçüt kullanılır; model yanlış yapınca nedenini kaydet ve yeni örnekle tekrar dene.</p><p>Örnek çeşitliliği, ayrı yeni örnek ve sonuç gerekçesi birer puan.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Bir yapay zekâ sorusunu araştırılabilir şekilde yaz.</p><details><summary>Örnek cevap ve ölçütler</summary><p>«Ses tanıma aracı sınıfta gürültü artınca aynı cümleyi doğru yazar mı?» Girdi aynı kalır, ses ortamı karşılaştırılır.</p><p>Soru, değişen koşul, neyin ölçüleceği.</p></details><p>Neden aynı fotoğraf hem eğitim hem son değerlendirme için seçilmemelidir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Önceden görülen karttan iyi sonuç gelmesi, modelin yeni kartlarda başarılı olduğunu göstermez.</p><p>Veri ayrımı ve gerekçe.</p></details><p>Doğal zekâ ile YZ’nin bir farkını örnekle.</p><details><summary>Örnek cevap ve ölçütler</summary><p>İnsan duyguları ve bağlamı yorumlayarak arkadaşına yardım eder. YZ belli görevler için veriyle işlem yapar ve sonucu denetlenir.</p><p>İki tarafı örnekle ayırma.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<p>Her otomatik aleti YZ sanma. Modelin çıktısını kanıt kabul etmeden önce uygun kaynakla kontrol et.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/bilisim-teknolojilerinin-siniflandirilmasi/">Bilişim Teknolojilerinin Sınıflandırılması</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/etkiler-ve-dijital-saglik/">Bilişim Teknolojilerinin Etkileri ve Dijital Sağlık</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/dijital-vatandaslik/">Dijital Vatandaşlık Uygulamaları</a></li><li aria-current="page">Yapay Zekâda Temel Kavram ve Özellikler</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/bilgisayar-sistemleri/">Bilgisayar Sistemlerinin Kullanımı</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/dosya-ve-klasor-yonetimi/">Dosya ve Klasör Yönetimi</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/bilisim-teknolojilerinin-hayatimizdaki-yeri-degerlendirme/">Bilişim Teknolojilerinin Hayatımızdaki Yeri · Tema Değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/674">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 15–27</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Yapay zekâ belirli görevler yapar, birçok sistem örneklerden örüntü öğrenir ve yanlış sonuç verebilir.</li>
+            <li>Her otomatik aleti YZ sanma. Modelin çıktısını kanıt kabul etmeden önce uygun kaynakla kontrol et.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "İnsan ve diğer canlıların öğrenme, uyum ve karar yetenekleri Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Sabit kural",
+      "Doğal zekâ",
+      "Eğitim verisi",
+      "Sorgulama"
+    ],
+    "dogru": 1,
+    "aciklama": "İnsan ve diğer canlıların öğrenme, uyum ve karar yetenekleri. İnsanın duygusal ve sosyal kararları yalnız bir model tahminine indirgenmez."
+  },
+  {
+    "soru": "Tanıma, öneri veya üretim gibi görevler için oluşturulan sistemler Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Eğitim verisi",
+      "Yapay zekâ",
+      "Test örneği",
+      "Model"
+    ],
+    "dogru": 1,
+    "aciklama": "Tanıma, öneri veya üretim gibi görevler için oluşturulan sistemler. Cihaz, bir akıllı görev için işitsel veriyi işliyor."
+  },
+  {
+    "soru": "Aynı koşul gerçekleştiğinde aynı önceden yazılmış tepkiyi verme Hangi terimle karşılanır?",
+    "secenekler": [
+      "Girdi",
+      "Test örneği",
+      "Sabit kural",
+      "Doğal zekâ"
+    ],
+    "dogru": 2,
+    "aciklama": "Aynı koşul gerçekleştiğinde aynı önceden yazılmış tepkiyi verme. Alarmın sabit bir takvime uyması örneklerden öğrenme gerektirmez."
+  },
+  {
+    "soru": "Örneklerde tekrar eden özellik veya ilişki Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Çıktı",
+      "Örüntü",
+      "Girdi",
+      "Model"
+    ],
+    "dogru": 1,
+    "aciklama": "Örneklerde tekrar eden özellik veya ilişki. Tekrarlanan özellik bir örüntüyü oluşturabilir."
+  },
+  {
+    "soru": "Modelin öğrenmesinde kullanılan örnekler Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Model",
+      "Eğitim verisi",
+      "Test örneği",
+      "Girdi"
+    ],
+    "dogru": 1,
+    "aciklama": "Modelin öğrenmesinde kullanılan örnekler. Öğrenme aşamasına verilen örnekler eğitim verisidir."
+  },
+  {
+    "soru": "Öğrenmede gösterilmeyen ve modeli değerlendirmeye yarayan örnek Hangi terimle karşılanır?",
+    "secenekler": [
+      "Test örneği",
+      "Tahmin hatası",
+      "Eğitim verisi",
+      "Model"
+    ],
+    "dogru": 0,
+    "aciklama": "Öğrenmede gösterilmeyen ve modeli değerlendirmeye yarayan örnek. Yeni örnek modelin ezberlemenin ötesine geçip geçmediğini inceletir."
+  },
+  {
+    "soru": "Öğrenilen ilişkilerle yeni girdiye sonuç üreten yapı Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Eğitim verisi",
+      "Üretken yapay zekâ",
+      "Model",
+      "Örüntü"
+    ],
+    "dogru": 2,
+    "aciklama": "Öğrenilen ilişkilerle yeni girdiye sonuç üreten yapı. Model önceki örneklerden edinilen ilişkileri uygular."
+  },
+  {
+    "soru": "Bir sisteme işlem için verilen bilgi Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Girdi",
+      "Veri çeşitliliği",
+      "Tahmin hatası",
+      "Örüntü"
+    ],
+    "dogru": 0,
+    "aciklama": "Bir sisteme işlem için verilen bilgi. Fotoğraf sisteme giren veridir."
+  },
+  {
+    "soru": "Sistemin işlem sonunda verdiği cevap veya sonuç Hangi terimle karşılanır?",
+    "secenekler": [
+      "Üretken yapay zekâ",
+      "Sorgulama",
+      "Çıktı",
+      "Girdi"
+    ],
+    "dogru": 2,
+    "aciklama": "Sistemin işlem sonunda verdiği cevap veya sonuç. Öneri sistemin ürettiği çıktıdır."
+  },
+  {
+    "soru": "Sistemin yeni örnekte yanlış sonuç üretmesi Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Tarihsel gelişim",
+      "Veri çeşitliliği",
+      "Tahmin hatası",
+      "Girdi"
+    ],
+    "dogru": 2,
+    "aciklama": "Sistemin yeni örnekte yanlış sonuç üretmesi. Verilen sonuç gerçek sınıfla uyuşmamıştır."
+  },
+  {
+    "soru": "Farklı örnek türlerini ve koşulları temsil etme Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Veri çeşitliliği",
+      "Üretken yapay zekâ",
+      "Doğal zekâ",
+      "Çıktı"
+    ],
+    "dogru": 0,
+    "aciklama": "Farklı örnek türlerini ve koşulları temsil etme. Farklı koşullar modelin daha geniş örnekler görmesini sağlar."
+  },
+  {
+    "soru": "Yazı, görsel veya ses gibi yeni içerik üretebilen sistem Hangi terimle karşılanır?",
+    "secenekler": [
+      "Üretken yapay zekâ",
+      "İnsan kontrolü",
+      "Tahmin hatası",
+      "Veri çeşitliliği"
+    ],
+    "dogru": 0,
+    "aciklama": "Yazı, görsel veya ses gibi yeni içerik üretebilen sistem. Araç örneği yalnız etiketlemek yerine yeni içerik üretir."
+  },
+  {
+    "soru": "Bir aracın verdiği cevabı insanın doğruluk ve uygunluk bakımından incelemesi Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Sorgulama",
+      "Sabit kural",
+      "Çıktı",
+      "İnsan kontrolü"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir aracın verdiği cevabı insanın doğruluk ve uygunluk bakımından incelemesi. Akıcı bir cevap doğru olmayabilir; asıl kaynakla denetlenir."
+  },
+  {
+    "soru": "Bir merak konusunu açık soru ve güvenilir kaynaklarla araştırma Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Doğal zekâ",
+      "Tahmin hatası",
+      "Örüntü",
+      "Sorgulama"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir merak konusunu açık soru ve güvenilir kaynaklarla araştırma. Merakı araştırılabilir soruya dönüştürüp kanıt buluyor."
+  },
+  {
+    "soru": "Araç, yöntem ve aygıtların zaman içinde değişmesi Hangi terimle karşılanır?",
+    "secenekler": [
+      "Tarihsel gelişim",
+      "Üretken yapay zekâ",
+      "Eğitim verisi",
+      "Örüntü"
+    ],
+    "dogru": 0,
+    "aciklama": "Araç, yöntem ve aygıtların zaman içinde değişmesi. YZ çalışmaları farklı tarihlerde gelişen yöntemleri kapsar."
+  },
+  {
+    "soru": "Bir öğrenci arkadaşının üzgün olduğunu fark edip ona nasıl yaklaşacağını düşünüyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Doğal zekâ",
+      "Eğitim verisi",
+      "Sorgulama",
+      "Sabit kural"
+    ],
+    "dogru": 0,
+    "aciklama": "İnsanın duygusal ve sosyal kararları yalnız bir model tahminine indirgenmez."
+  },
+  {
+    "soru": "Bir araç konuşmayı yazıya çevirmek için ses özelliklerinden yararlanıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Test örneği",
+      "Model",
+      "Yapay zekâ",
+      "Eğitim verisi"
+    ],
+    "dogru": 2,
+    "aciklama": "Cihaz, bir akıllı görev için işitsel veriyi işliyor."
+  },
+  {
+    "soru": "Bir alarm her okul günü saat sekizde çalıyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Girdi",
+      "Doğal zekâ",
+      "Sabit kural",
+      "Test örneği"
+    ],
+    "dogru": 2,
+    "aciklama": "Alarmın sabit bir takvime uyması örneklerden öğrenme gerektirmez."
+  },
+  {
+    "soru": "Öğrenci çizgili yaprak fotoğraflarında benzer damar biçimlerini buluyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Çıktı",
+      "Model",
+      "Girdi",
+      "Örüntü"
+    ],
+    "dogru": 3,
+    "aciklama": "Tekrarlanan özellik bir örüntüyü oluşturabilir."
+  },
+  {
+    "soru": "Bir hayvan modeli geliştirilirken çeşitli tavşan ve kuş resimleri gösteriliyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Eğitim verisi",
+      "Model",
+      "Girdi",
+      "Test örneği"
+    ],
+    "dogru": 0,
+    "aciklama": "Öğrenme aşamasına verilen örnekler eğitim verisidir."
+  },
+  {
+    "soru": "Ekip ayırdığı yeni kirpi fotoğrafıyla tahmini deniyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Model",
+      "Test örneği",
+      "Tahmin hatası",
+      "Eğitim verisi"
+    ],
+    "dogru": 1,
+    "aciklama": "Yeni örnek modelin ezberlemenin ötesine geçip geçmediğini inceletir."
+  },
+  {
+    "soru": "Hazırlanan sistem yeni resmi görünce hangi nesneye benzediğini söylüyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Üretken yapay zekâ",
+      "Eğitim verisi",
+      "Örüntü",
+      "Model"
+    ],
+    "dogru": 3,
+    "aciklama": "Model önceki örneklerden edinilen ilişkileri uygular."
+  },
+  {
+    "soru": "Sınıf yaprak fotoğrafını tanıma aracına veriyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Girdi",
+      "Veri çeşitliliği",
+      "Örüntü",
+      "Tahmin hatası"
+    ],
+    "dogru": 0,
+    "aciklama": "Fotoğraf sisteme giren veridir."
+  },
+  {
+    "soru": "Araç «Meşe yaprağı olabilir» metnini döndürüyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Sorgulama",
+      "Girdi",
+      "Çıktı",
+      "Üretken yapay zekâ"
+    ],
+    "dogru": 2,
+    "aciklama": "Öneri sistemin ürettiği çıktıdır."
+  },
+  {
+    "soru": "Model çizgili taşın resmini kedi diye işaretliyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Tarihsel gelişim",
+      "Veri çeşitliliği",
+      "Tahmin hatası",
+      "Girdi"
+    ],
+    "dogru": 2,
+    "aciklama": "Verilen sonuç gerçek sınıfla uyuşmamıştır."
+  },
+  {
+    "soru": "Gölge, güneş ve farklı açılardan yaprak fotoğrafları seçiliyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Doğal zekâ",
+      "Üretken yapay zekâ",
+      "Çıktı",
+      "Veri çeşitliliği"
+    ],
+    "dogru": 3,
+    "aciklama": "Farklı koşullar modelin daha geniş örnekler görmesini sağlar."
+  },
+  {
+    "soru": "Bir araç istenen konusu üzerinden yeni bir hikâye taslağı yazıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Veri çeşitliliği",
+      "Tahmin hatası",
+      "Üretken yapay zekâ",
+      "İnsan kontrolü"
+    ],
+    "dogru": 2,
+    "aciklama": "Araç örneği yalnız etiketlemek yerine yeni içerik üretir."
+  },
+  {
+    "soru": "Ece YZ’nin söylediği müze ziyaret saatini müzenin resmî duyurusuyla karşılaştırıyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "İnsan kontrolü",
+      "Sorgulama",
+      "Sabit kural",
+      "Çıktı"
+    ],
+    "dogru": 0,
+    "aciklama": "Akıcı bir cevap doğru olmayabilir; asıl kaynakla denetlenir."
+  },
+  {
+    "soru": "Ali «Öneri sistemi neden aynı tür kitapları gösteriyor?» diye sorup kaynak topluyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Doğal zekâ",
+      "Tahmin hatası",
+      "Örüntü",
+      "Sorgulama"
+    ],
+    "dogru": 3,
+    "aciklama": "Merakı araştırılabilir soruya dönüştürüp kanıt buluyor."
+  },
+  {
+    "soru": "Sergi erken bilgisayar tartışmalarından veriyle öğrenen yeni sistemlere geçişi çiziyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Eğitim verisi",
+      "Tarihsel gelişim",
+      "Üretken yapay zekâ",
+      "Örüntü"
+    ],
+    "dogru": 1,
+    "aciklama": "YZ çalışmaları farklı tarihlerde gelişen yöntemleri kapsar."
+  },
+  {
+    "soru": "Bir model yeşil ve kırmızı kâğıtları masaya göre ayırıyor. İki renk de aynı masaya konulunca karıştırıyor. Hangi açıklama incelemeye değer?",
+    "secenekler": [
+      "Model kâğıt yerine arka plana bakarak yanlış bir örüntü öğrenmiş olabilir",
+      "Sonuç güvenilir çünkü model daha önce çalıştı",
+      "Testi daha eski bir fotoğrafla yapmak hatayı kesin çözer",
+      "Aynı masa iki kâğıdı aynı renge çevirmiştir"
+    ],
+    "dogru": 0,
+    "aciklama": "Arka plan değişince başarının düşmesi, modelin hedef özellik yerine çevre ayrıntısına dayanmış olabileceğini düşündürür."
+  },
+  {
+    "soru": "Bir okul hesabı tüm talimatları her gün aynı saate gönderiyor; ikinci sistem farklı çalışma kayıtlarından kime hangi alıştırmanın uygun olabileceğini tahmin ediyor. Aradaki belirleyici fark nedir?",
+    "secenekler": [
+      "İlk sistemin çok kişiye ulaşması öğrenme yapmasını sağlar",
+      "İkisi de otomatik olduğundan aynı tür öğrenme yapar",
+      "İkinci sistem yalnız yazılı çıktı verdiği için öğrenmez",
+      "İkinci örnek veriden tahmin üretir, ilk örnek saat kuralına uyar"
+    ],
+    "dogru": 3,
+    "aciklama": "Otomatik çalışmak ile veriye dayanarak tahmin üretmek farklıdır."
+  },
+  {
+    "soru": "Bir kaynak «Araç her zaman doğru» diyor. Ayrı bir sınıf çalışmasında 10 yeni örneğin 2’si yanlış. En uygun yorum hangisi?",
+    "secenekler": [
+      "Sekiz doğru bütün diğer örneklerin doğru olacağını gösterir",
+      "Sonuçların yalnız eski eğitim örnekleriyle kontrolü yeterlidir",
+      "Bu denemedeki iki yanlış, «her zaman doğru» iddiasını çürütür",
+      "İki hata aracı her durumda yararsız yapar"
+    ],
+    "dogru": 2,
+    "aciklama": "Bir karşı örnek, mutlak doğruluk iddiasını çürütür. Bu sonuçtan her yerdeki hata oranı ayrıca çıkarılamaz."
+  },
+  {
+    "soru": "I. Öğrenci çizgili yaprak fotoğraflarında benzer damar biçimlerini buluyor.\nII. Araç «Meşe yaprağı olabilir» metnini döndürüyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Çıktı. II — Örüntü.",
+      "I — Örüntü. II — Çıktı.",
+      "I — Örüntü. II — Girdi.",
+      "I — Model. II — Çıktı."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Tekrarlanan özellik bir örüntüyü oluşturabilir. II. Öneri sistemin ürettiği çıktıdır."
+  },
+  {
+    "soru": "I. Bir hayvan modeli geliştirilirken çeşitli tavşan ve kuş resimleri gösteriliyor.\nII. Bir araç istenen konusu üzerinden yeni bir hikâye taslağı yazıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Test örneği. II — Üretken yapay zekâ.",
+      "I — Eğitim verisi. II — Girdi.",
+      "I — Eğitim verisi. II — Üretken yapay zekâ.",
+      "I — Model. II — Test örneği."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Öğrenme aşamasına verilen örnekler eğitim verisidir. II. Araç örneği yalnız etiketlemek yerine yeni içerik üretir."
+  },
+  {
+    "soru": "I. Ekip ayırdığı yeni kirpi fotoğrafıyla tahmini deniyor.\nII. Model çizgili taşın resmini kedi diye işaretliyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Test örneği. II — Tahmin hatası.",
+      "I — Tahmin hatası. II — Model.",
+      "I — Eğitim verisi. II — Tahmin hatası.",
+      "I — Test örneği. II — Sabit kural."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Yeni örnek modelin ezberlemenin ötesine geçip geçmediğini inceletir. II. Verilen sonuç gerçek sınıfla uyuşmamıştır."
+  },
+  {
+    "soru": "I. Hazırlanan sistem yeni resmi görünce hangi nesneye benzediğini söylüyor.\nII. Bir araç istenen konusu üzerinden yeni bir hikâye taslağı yazıyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Üretken yapay zekâ. II — Model.",
+      "I — Model. II — Üretken yapay zekâ.",
+      "I — Örüntü. II — Üretken yapay zekâ.",
+      "I — Model. II — Eğitim verisi."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Model önceki örneklerden edinilen ilişkileri uygular. II. Araç örneği yalnız etiketlemek yerine yeni içerik üretir."
+  },
+  {
+    "soru": "I. Sınıf yaprak fotoğrafını tanıma aracına veriyor.\nII. Sergi erken bilgisayar tartışmalarından veriyle öğrenen yeni sistemlere geçişi çiziyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Tahmin hatası. II — Veri çeşitliliği.",
+      "I — Veri çeşitliliği. II — Tarihsel gelişim.",
+      "I — Girdi. II — Örüntü.",
+      "I — Girdi. II — Tarihsel gelişim."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Fotoğraf sisteme giren veridir. II. YZ çalışmaları farklı tarihlerde gelişen yöntemleri kapsar."
+  },
+  {
+    "soru": "I. Araç «Meşe yaprağı olabilir» metnini döndürüyor.\nII. Ece YZ’nin söylediği müze ziyaret saatini müzenin resmî duyurusuyla karşılaştırıyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — İnsan kontrolü. II — Girdi.",
+      "I — Üretken yapay zekâ. II — İnsan kontrolü.",
+      "I — Çıktı. II — İnsan kontrolü.",
+      "I — Çıktı. II — Sorgulama."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Öneri sistemin ürettiği çıktıdır. II. Akıcı bir cevap doğru olmayabilir; asıl kaynakla denetlenir."
+  },
+  {
+    "soru": "I. Model çizgili taşın resmini kedi diye işaretliyor.\nII. Sergi erken bilgisayar tartışmalarından veriyle öğrenen yeni sistemlere geçişi çiziyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Tahmin hatası. II — Girdi.",
+      "I — Tahmin hatası. II — Tarihsel gelişim.",
+      "I — Veri çeşitliliği. II — Tarihsel gelişim.",
+      "I — Tarihsel gelişim. II — Tahmin hatası."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Verilen sonuç gerçek sınıfla uyuşmamıştır. II. YZ çalışmaları farklı tarihlerde gelişen yöntemleri kapsar."
+  },
+  {
+    "soru": "I. Gölge, güneş ve farklı açılardan yaprak fotoğrafları seçiliyor.\nII. Bir alarm her okul günü saat sekizde çalıyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Veri çeşitliliği. II — Çıktı.",
+      "I — Üretken yapay zekâ. II — Doğal zekâ.",
+      "I — Doğal zekâ. II — Sabit kural.",
+      "I — Veri çeşitliliği. II — Sabit kural."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Farklı koşullar modelin daha geniş örnekler görmesini sağlar. II. Alarmın sabit bir takvime uyması örneklerden öğrenme gerektirmez."
+  },
+  {
+    "soru": "I. Bir araç istenen konusu üzerinden yeni bir hikâye taslağı yazıyor.\nII. Bir öğrenci arkadaşının üzgün olduğunu fark edip ona nasıl yaklaşacağını düşünüyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Üretken yapay zekâ. II — Doğal zekâ.",
+      "I — Veri çeşitliliği. II — Doğal zekâ.",
+      "I — Üretken yapay zekâ. II — İnsan kontrolü.",
+      "I — Doğal zekâ. II — Tahmin hatası."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Araç örneği yalnız etiketlemek yerine yeni içerik üretir. II. İnsanın duygusal ve sosyal kararları yalnız bir model tahminine indirgenmez."
+  },
+  {
+    "soru": "I. Ece YZ’nin söylediği müze ziyaret saatini müzenin resmî duyurusuyla karşılaştırıyor.\nII. Bir alarm her okul günü saat sekizde çalıyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — İnsan kontrolü. II — Sorgulama.",
+      "I — İnsan kontrolü. II — Sabit kural.",
+      "I — Sabit kural. II — İnsan kontrolü.",
+      "I — Çıktı. II — Sabit kural."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Akıcı bir cevap doğru olmayabilir; asıl kaynakla denetlenir. II. Alarmın sabit bir takvime uyması örneklerden öğrenme gerektirmez."
+  },
+  {
+    "soru": "I. Ali «Öneri sistemi neden aynı tür kitapları gösteriyor?» diye sorup kaynak topluyor.\nII. Ekip ayırdığı yeni kirpi fotoğrafıyla tahmini deniyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Sorgulama. II — Test örneği.",
+      "I — Sorgulama. II — Örüntü.",
+      "I — Tahmin hatası. II — Doğal zekâ.",
+      "I — Doğal zekâ. II — Test örneği."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Merakı araştırılabilir soruya dönüştürüp kanıt buluyor. II. Yeni örnek modelin ezberlemenin ötesine geçip geçmediğini inceletir."
+  },
+  {
+    "soru": "I. Sergi erken bilgisayar tartışmalarından veriyle öğrenen yeni sistemlere geçişi çiziyor.\nII. Öğrenci çizgili yaprak fotoğraflarında benzer damar biçimlerini buluyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Eğitim verisi. II — Örüntü.",
+      "I — Tarihsel gelişim. II — Sorgulama.",
+      "I — Tarihsel gelişim. II — Örüntü.",
+      "I — Örüntü. II — Üretken yapay zekâ."
+    ],
+    "dogru": 2,
+    "aciklama": "I. YZ çalışmaları farklı tarihlerde gelişen yöntemleri kapsar. II. Tekrarlanan özellik bir örüntüyü oluşturabilir."
+  },
+  {
+    "soru": "Bir araç sabit saatte çalıyor. Diğeri yeni yapraklara benzerliklerine göre isim öneriyor.\nİlk araç hangi ilkeye uyabilir?",
+    "secenekler": [
+      "Eğitim verisi",
+      "Üretken yapay zekâ",
+      "Model",
+      "Sabit kural"
+    ],
+    "dogru": 3,
+    "aciklama": "Çalışması aynı saat koşuluna önceden bağlanmıştır."
+  },
+  {
+    "soru": "Bir araç sabit saatte çalıyor. Diğeri yeni yapraklara benzerliklerine göre isim öneriyor.\nİkinci aracın yaprak adı neyi oluşturur?",
+    "secenekler": [
+      "Eğitim verisi",
+      "Çıktı",
+      "Test örneği",
+      "Girdi"
+    ],
+    "dogru": 1,
+    "aciklama": "Gösterilen etiket sistemin ürettiği sonuçtur."
+  },
+  {
+    "soru": "Öğrenme kartlarının tamamı yeşil yaprak. Yeni kırmızı yaprak en çok yanlış işaretlenen örnek.\nHangi değişiklik daha gerekçeli?",
+    "secenekler": [
+      "Sabit kural",
+      "Çıktı",
+      "Veri çeşitliliği",
+      "Üretken yapay zekâ"
+    ],
+    "dogru": 2,
+    "aciklama": "Farklı yaprak renkleriyle örnek kümesini çeşitlendirmek bu eksikliği azaltmaya yardımcı olur."
+  },
+  {
+    "soru": "Öğrenme kartlarının tamamı yeşil yaprak. Yeni kırmızı yaprak en çok yanlış işaretlenen örnek.\nKırmızı yaprak başta ayrılıp, eğitimden sonra kullanılırsa ne olur?",
+    "secenekler": [
+      "Test örneği",
+      "Eğitim verisi",
+      "Sorgulama",
+      "Girdi"
+    ],
+    "dogru": 0,
+    "aciklama": "Öğrenmede görülmemiş örnek değerlendirme amacıyla kullanılır."
+  },
+  {
+    "soru": "Bir şiir aracı yeni bir dize yazıyor. Bir başka araç resmi etiketliyor.\nİlk araç hangi sınıftadır?",
+    "secenekler": [
+      "Sabit kural",
+      "Üretken yapay zekâ",
+      "Tarihsel gelişim",
+      "Test örneği"
+    ],
+    "dogru": 1,
+    "aciklama": "Yeni dize üreten araç içerik üretir."
+  },
+  {
+    "soru": "Bir şiir aracı yeni bir dize yazıyor. Bir başka araç resmi etiketliyor.\nİkinci aracın işlevi nedir?",
+    "secenekler": [
+      "Saat kuralı oluşturmak",
+      "Dijital kimliği değiştirmek",
+      "Yeni şiir yazmak",
+      "Görseli tanımak ve sınıflandırmak"
+    ],
+    "dogru": 3,
+    "aciklama": "İkinci sistem görüntüden sınıf tahmini yapmaktadır."
+  },
+  {
+    "soru": "Bir model çok emin görünen müze kapanış saati verdi. Bir tabela farklı saat yazıyor.\nNasıl ilerlemelisin?",
+    "secenekler": [
+      "En uzun cevabı seçmek",
+      "Sadece modelin ifadesine güvenmek",
+      "Arkadaşların tahminlerini birleştirmek",
+      "Güncel resmî duyuruya bakmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Birincil ve güncel kaynak saat bilgisini doğrulamak için daha uygundur."
+  },
+  {
+    "soru": "Bir model çok emin görünen müze kapanış saati verdi. Bir tabela farklı saat yazıyor.\nBu davranışın adı hangisidir?",
+    "secenekler": [
+      "Çıktı",
+      "İnsan kontrolü",
+      "Üretken yapay zekâ",
+      "Doğal zekâ"
+    ],
+    "dogru": 1,
+    "aciklama": "YZ sonucunu insan yeniden denetliyor."
+  },
+  {
+    "soru": "Bir pano erken YZ araştırmalarından günümüz araçlarına bir zaman çizgisi sunuyor. Bir öğrenci «YZ tek yılda ortaya çıktı» diye yorumluyor.\nPano hangi iddiayı destekler?",
+    "secenekler": [
+      "Tarihsel gelişim",
+      "Girdi",
+      "Örüntü",
+      "Veri çeşitliliği"
+    ],
+    "dogru": 0,
+    "aciklama": "Süreç farklı dönemlerde değişen çalışmalarla ilerler."
+  },
+  {
+    "soru": "Bir pano erken YZ araştırmalarından günümüz araçlarına bir zaman çizgisi sunuyor. Bir öğrenci «YZ tek yılda ortaya çıktı» diye yorumluyor.\nÖğrenci iddiasını nasıl sınamalıdır?",
+    "secenekler": [
+      "Tarihli güvenilir kaynakları karşılaştırarak",
+      "Tek reklamı ölçüt alarak",
+      "Sadece bugünkü uygulama adlarına bakarak",
+      "Aynı paylaşımı iki kez okuyarak"
+    ],
+    "dogru": 0,
+    "aciklama": "Farklı tarihlerdeki kurum veya araştırma kaynakları ilk ve sonraki gelişimleri ayırmayı sağlar."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

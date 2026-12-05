@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yapay Zekâda Güvenlik – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Yaşa uygun araç seç, gerekli olmayan veriyi çıkar, çıktı ve taklitleri bağımsız kaynaktan denetle, yardım kullanımını açıkla.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>5. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/5-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/5-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/5-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/5-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/5-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/5-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">‹ 5. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🤖</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="5. Sınıf Bilişim Teknolojileri ve Yazılım">Yapay Zekâda Güvenlik</h1></div>
+      <p>Yaşa uygun araç seç, gerekli olmayan veriyi çıkar, çıktı ve taklitleri bağımsız kaynaktan denetle, yardım kullanımını açıkla.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Yapay zekâ ile bir iş yapmadan önce üç şeyi sor: “Araç bu iş için uygun mu? Hangi bilgi gerekiyor? Sonucu kim denetleyecek?” Okulda öğretmenin ve ailenin uygun gördüğü, yaşına uygun aracı kullan. Girdiğine ad, adres, okul kimliği, gerçek yüz veya gerçek ses koyma. Bir arkadaşının çalışmasını da onaysız yükleme. Gerçek hayata benzeyen kurgusal verilerle çalışma yapılabilir. Türkiye’de kişisel verilerin korunmasına ilişkin dayanaklardan biri 6698 sayılı Kişisel Verilerin Korunması Kanunu’dur. Bir uygulamanın ne topladığını ve kimlerle paylaştığını anlamadığında güvenilir yetişkine sor.</p><p>Bir uygulama güvenli görünse de yanlış bilgi verebilir. Üretken sistemler olmayan bir kitap veya kaynak adı uydurabilir. Görsel ve sesler gerçekmiş gibi üretilebilir veya değiştirilebilir; bunlara yapay üretim veya sahte taklit örnekleri olarak yaklaş. Bir arkadaşın sesiyle geldiği görünen para ya da kod isteğini yanıtlama, bilinen kanaldan doğrula. Üretilmiş resmi gerçek fotoğrafmış gibi sunmak ya da izinsiz gerçek kişiyi taklit etmek haklara zarar verebilir.</p><p>Adalet, örneklerin farklı kişi ve durumları temsil etmesini gerektirir. Yalnız bir konuşma biçimini duyan sistem başka aksanlarda hatayı artırabilir. Bu farkı gözlemek için kurgusal ve uygun örnekleri ayrı değerlendir, bir insanın sonucu gözden geçirmesine yer ver. Mahremiyet için en az veriyi kullan; bütünlük için etiketleri ve sonucu denetle; kullanılabilirlik için erişilebilir ve güvenli yedek bulundur. Araç kullanımı okulda izinliyse hangi kısmında yardım aldığını açıklamak dürüstlüktür. Uzun süren uyarı ve ödül döngülerinin dikkat, uyku ve zaman üzerindeki etkisini fark edersen mola ver ve yetişkinle konuş.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="YZ kullanmadan önce ve sonra. Seç: Yaşa uygun ve okulun izin verdiği araç. · Korun: Özel veri yerine kurgusal örnek. · Denetle: Sonucu kaynaktan ve adaletle incele. · Açıkla: Yardımın nerede kullanıldığını belirt."><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">YZ kullanmadan önce ve sonra</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Seç</text><text x="29" y="83" fill="#193649" font-size="13">Yaşa uygun ve okulun izin verdiği araç.</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Korun</text><text x="29" y="171" fill="#193649" font-size="13">Özel veri yerine kurgusal örnek.</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Denetle</text><text x="29" y="259" fill="#193649" font-size="13">Sonucu kaynaktan ve adaletle incele.</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Açıkla</text><text x="29" y="347" fill="#193649" font-size="13">Yardımın nerede kullanıldığını belirt.</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>YZ kullanmadan önce ve sonra. Seç: Yaşa uygun ve okulun izin verdiği araç. · Korun: Özel veri yerine kurgusal örnek. · Denetle: Sonucu kaynaktan ve adaletle incele. · Açıkla: Yardımın nerede kullanıldığını belirt.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Kişisel veri minimizasyonu</th><td>İş için gerek olmayan kişisel bilgiyi modele vermeme</td></tr><tr><th scope='row'>Yaşa uygun araç</th><td>Yaş sınırı, içerik ve okul kuralları gözetilen uygulama</td></tr><tr><th scope='row'>Çıktı doğrulama</th><td>Modelden gelen bilgiyi güvenilir kaynakla karşılaştırma</td></tr><tr><th scope='row'>Uydurma çıktı</th><td>Modelin düzgün görünen fakat gerçekte olmayan bilgi üretmesi</td></tr><tr><th scope='row'>Yapay olarak değiştirilen medya</th><td>Gerçekmiş gibi görülebilen üretilmiş veya değiştirilmiş görüntü ve ses</td></tr><tr><th scope='row'>İzinli kullanım</th><td>Bir kişinin görüntüsünü veya eserini kullanırken hak ve şartları gözetme</td></tr><tr><th scope='row'>Telif ve kaynak</th><td>Eser sahibinin haklarını ve kullanılan kaynağı dikkate alma</td></tr><tr><th scope='row'>İnsan gözetimi</th><td>Araç hatası veya haksızlığına karşı kişinin sonucu değerlendirip karar vermesi</td></tr><tr><th scope='row'>Adalet ve temsil</th><td>Farklı kişiler ve koşullar için sonuçların nasıl değiştiğini gözetme</td></tr><tr><th scope='row'>Şeffaflık</th><td>YZ desteğinin nerede ve nasıl kullanıldığını belirtme</td></tr><tr><th scope='row'>YZ’de gizlilik</th><td>Modele verilen bilgiye kimlerin eriştiğini ve neyin tutulduğunu gözetme</td></tr><tr><th scope='row'>YZ’de bütünlük</th><td>Girdi, etiket veya çıktının izinsiz ve fark edilmeden değişmemesini gözetme</td></tr><tr><th scope='row'>YZ’de kullanılabilirlik</th><td>Yetkili kişinin bilgi ve işe gerektiğinde erişimini koruma</td></tr><tr><th scope='row'>Güvenli doğrulama yolu</th><td>Şüpheli ses veya videodaki numarayı kullanmadan bilinen kişiye ulaşma</td></tr><tr><th scope='row'>Dijital denge</th><td>Bir aracın uyarıları ve kullanımı diğer yaşam gereksinimlerini bozduğunda süreyi ayarlama</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Uygulama 1</h3><p>Kurgusal girdi oluştur</p><ol><li>Gerçek ad ve yüzü çıkar</li><li>Çizim veya takma ad oluştur</li><li>Aynı problemin çözülüp çözülmediğini kontrol et</li></ol><p><strong>Sonuç</strong> Uygulama amacı kimliksiz de karşılanabilir.</p><h3>Uygulama 2</h3><p>Bir çıktıyı doğrula</p><ol><li>Bir iddia seç</li><li>Güvenilir kaynak aç</li><li>Uyuşmayan bilgiyi işaretle</li></ol><p><strong>Sonuç</strong> Kaynağı bulunmayan iddia kesinmiş gibi kullanılmaz.</p><h3>Uygulama 3</h3><p>Şüpheli sese tepki hazırla</p><ol><li>Mesaja cevap verme</li><li>Bilinen yetişkin ve eski iletişim kanalını seç</li><li>Doğrulama kodu vermeyeceğini not et</li></ol><p><strong>Sonuç</strong> Ses benzerliği tek başına kimlik kanıtı değildir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<h3>Problemi çöz</h3><p>Kurgusal bir konuşma tanıma uygulamasını değerlendir.</p><ol><li>Girdi ve izni belirle</li><li>Kişisel ses yerine örnek kart kullan</li><li>Hataları ayrı gruplarda say</li><li>İnsan kontrolü ve güvenli yedek öner</li></ol><details><summary>Örnek çözüm ve kontrol</summary><p>Örnek tabloda gürültülü kart grubunda daha fazla hata görülüyorsa kanıt sınırı belirtilir.</p><p>Veri ve izin, adalet denetimi, somut önlem.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Bir resmin yapay olarak değiştirilmiş olmasına niçin dikkat edilir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Gerçek kişiyi söylendiği veya yapıldığı izlenimi verilen bir davranışla ilişkilendirebilir. Kaynağa bakar ve izinsiz yaymam.</p><p>Risk ve güvenli davranış.</p></details><p>YZ’den alınan bir saat bilgisini nasıl denetlersin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Kurumun güncel sayfasına gider, tarih ve saati karşılaştırırım; farklılık varsa resmî duyuruyu esas alırım.</p><p>Kaynak, güncellik ve karşılaştırma.</p></details><p>YZ yardımını açıklaman gereken bir okul örneği ver.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Sunum başlıklarını önermek için kullanmışsam bunu not eder ve metni kendim okuyup düzeltirim.</p><p>Açıklanan yardım ve insan denetimi.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<p>Akıcı cevabı kanıt, tanıdık sesi kimlik ve platforma yüklemeyi kendiliğinden izin sayma.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/yapay-zeka-kullanim-alanlari/">Yapay Zekâ Kullanım Alanları ve Alt Dalları</a></li><li aria-current="page">Yapay Zekâda Güvenlik</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/yapay-zeka-degerlendirme/">Yapay Zekâ · Tema Değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/678">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 53–58</a></li><li><a href="https://www.kvkk.gov.tr/Icerik/8580/yapay-zeka-araclari-kullanan-cocuklar-icin-ebeveynlere-yonelik-tavsiyeler">KVKK: Yapay zekâ araçları kullanan çocuklar için öneriler</a></li><li><a href="https://www.kvkk.gov.tr/SharedFolderServer/CMSFiles/MTY5MjNmNmIwZWY3YTE.pdf">KVKK: Üretken Yapay Zekâ ve Kişisel Verilerin Korunması Rehberi</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Yaşa uygun araç seç, gerekli olmayan veriyi çıkar, çıktı ve taklitleri bağımsız kaynaktan denetle, yardım kullanımını açıkla.</li>
+            <li>Akıcı cevabı kanıt, tanıdık sesi kimlik ve platforma yüklemeyi kendiliğinden izin sayma.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "İş için gerek olmayan kişisel bilgiyi modele vermeme Hangi kavramı tarif eder?",
+    "secenekler": [
+      "İzinli kullanım",
+      "Kişisel veri minimizasyonu",
+      "YZ’de bütünlük",
+      "Çıktı doğrulama"
+    ],
+    "dogru": 1,
+    "aciklama": "İş için gerek olmayan kişisel bilgiyi modele vermeme. Ödevi yapmak için kimliği tanıtacak veri gerekmiyor."
+  },
+  {
+    "soru": "Yaş sınırı, içerik ve okul kuralları gözetilen uygulama Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Yaşa uygun araç",
+      "Yapay olarak değiştirilen medya",
+      "Dijital denge",
+      "Telif ve kaynak"
+    ],
+    "dogru": 0,
+    "aciklama": "Yaş sınırı, içerik ve okul kuralları gözetilen uygulama. Araç seçimi, çocuğun yaşına uygunluk ve güvenli kullanımı kapsar."
+  },
+  {
+    "soru": "Modelden gelen bilgiyi güvenilir kaynakla karşılaştırma Hangi terimle karşılanır?",
+    "secenekler": [
+      "Çıktı doğrulama",
+      "İzinli kullanım",
+      "Güvenli doğrulama yolu",
+      "Dijital denge"
+    ],
+    "dogru": 0,
+    "aciklama": "Modelden gelen bilgiyi güvenilir kaynakla karşılaştırma. Modelin akıcı olması bilgiyi kanıtlamaz."
+  },
+  {
+    "soru": "Modelin düzgün görünen fakat gerçekte olmayan bilgi üretmesi Hangi kavramı tarif eder?",
+    "secenekler": [
+      "İzinli kullanım",
+      "Kişisel veri minimizasyonu",
+      "Yaşa uygun araç",
+      "Uydurma çıktı"
+    ],
+    "dogru": 3,
+    "aciklama": "Modelin düzgün görünen fakat gerçekte olmayan bilgi üretmesi. Sistem doğrulanmamış bir bilgiyi gerçekmiş gibi vermiştir."
+  },
+  {
+    "soru": "Gerçekmiş gibi görülebilen üretilmiş veya değiştirilmiş görüntü ve ses Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Telif ve kaynak",
+      "Yaşa uygun araç",
+      "Yapay olarak değiştirilen medya",
+      "Kişisel veri minimizasyonu"
+    ],
+    "dogru": 2,
+    "aciklama": "Gerçekmiş gibi görülebilen üretilmiş veya değiştirilmiş görüntü ve ses. Görüntünün doğal görünmesi kaydın gerçek olduğuna kanıt değildir."
+  },
+  {
+    "soru": "Bir kişinin görüntüsünü veya eserini kullanırken hak ve şartları gözetme Hangi terimle karşılanır?",
+    "secenekler": [
+      "Çıktı doğrulama",
+      "İzinli kullanım",
+      "Adalet ve temsil",
+      "Şeffaflık"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir kişinin görüntüsünü veya eserini kullanırken hak ve şartları gözetme. İzin, en baştaki veri yükleme işlemi için de önemlidir."
+  },
+  {
+    "soru": "Eser sahibinin haklarını ve kullanılan kaynağı dikkate alma Hangi kavramı tarif eder?",
+    "secenekler": [
+      "İnsan gözetimi",
+      "Adalet ve temsil",
+      "Telif ve kaynak",
+      "Uydurma çıktı"
+    ],
+    "dogru": 2,
+    "aciklama": "Eser sahibinin haklarını ve kullanılan kaynağı dikkate alma. Bir aracın çıktı üretmesi kaynak ve kullanım koşullarını önemsiz yapmaz."
+  },
+  {
+    "soru": "Araç hatası veya haksızlığına karşı kişinin sonucu değerlendirip karar vermesi Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "İnsan gözetimi",
+      "YZ’de gizlilik",
+      "YZ’de bütünlük",
+      "Adalet ve temsil"
+    ],
+    "dogru": 0,
+    "aciklama": "Araç hatası veya haksızlığına karşı kişinin sonucu değerlendirip karar vermesi. İnsan sorumluluğu, otomatik öneriden ayrı tutulur."
+  },
+  {
+    "soru": "Farklı kişiler ve koşullar için sonuçların nasıl değiştiğini gözetme Hangi terimle karşılanır?",
+    "secenekler": [
+      "YZ’de gizlilik",
+      "Güvenli doğrulama yolu",
+      "Adalet ve temsil",
+      "YZ’de bütünlük"
+    ],
+    "dogru": 2,
+    "aciklama": "Farklı kişiler ve koşullar için sonuçların nasıl değiştiğini gözetme. Dengesiz örnekler farklı gruplara farklı hata yansıtabilir."
+  },
+  {
+    "soru": "YZ desteğinin nerede ve nasıl kullanıldığını belirtme Hangi kavramı tarif eder?",
+    "secenekler": [
+      "YZ’de bütünlük",
+      "Şeffaflık",
+      "YZ’de kullanılabilirlik",
+      "YZ’de gizlilik"
+    ],
+    "dogru": 1,
+    "aciklama": "YZ desteğinin nerede ve nasıl kullanıldığını belirtme. Yardımın açıklanması ürünün nasıl oluştuğunu gösterir."
+  },
+  {
+    "soru": "Modele verilen bilgiye kimlerin eriştiğini ve neyin tutulduğunu gözetme Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Dijital denge",
+      "Telif ve kaynak",
+      "YZ’de gizlilik",
+      "YZ’de kullanılabilirlik"
+    ],
+    "dogru": 2,
+    "aciklama": "Modele verilen bilgiye kimlerin eriştiğini ve neyin tutulduğunu gözetme. Bilgiye erişimi sınırlandırmak gizliliği korur."
+  },
+  {
+    "soru": "Girdi, etiket veya çıktının izinsiz ve fark edilmeden değişmemesini gözetme Hangi terimle karşılanır?",
+    "secenekler": [
+      "YZ’de bütünlük",
+      "Yaşa uygun araç",
+      "Şeffaflık",
+      "Dijital denge"
+    ],
+    "dogru": 0,
+    "aciklama": "Girdi, etiket veya çıktının izinsiz ve fark edilmeden değişmemesini gözetme. Kayıtların izinsiz değişmemesi güvenilir sonuç için önemlidir."
+  },
+  {
+    "soru": "Yetkili kişinin bilgi ve işe gerektiğinde erişimini koruma Hangi kavramı tarif eder?",
+    "secenekler": [
+      "YZ’de gizlilik",
+      "YZ’de kullanılabilirlik",
+      "Kişisel veri minimizasyonu",
+      "Şeffaflık"
+    ],
+    "dogru": 1,
+    "aciklama": "Yetkili kişinin bilgi ve işe gerektiğinde erişimini koruma. Amaç kesinti olsa da izinli işin yürüyebilmesidir."
+  },
+  {
+    "soru": "Şüpheli ses veya videodaki numarayı kullanmadan bilinen kişiye ulaşma Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "YZ’de gizlilik",
+      "Kişisel veri minimizasyonu",
+      "Uydurma çıktı",
+      "Güvenli doğrulama yolu"
+    ],
+    "dogru": 3,
+    "aciklama": "Şüpheli ses veya videodaki numarayı kullanmadan bilinen kişiye ulaşma. Bağımsız ve bilinen kanal taklit isteğini denetler."
+  },
+  {
+    "soru": "Bir aracın uyarıları ve kullanımı diğer yaşam gereksinimlerini bozduğunda süreyi ayarlama Hangi terimle karşılanır?",
+    "secenekler": [
+      "YZ’de bütünlük",
+      "Yaşa uygun araç",
+      "YZ’de gizlilik",
+      "Dijital denge"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir aracın uyarıları ve kullanımı diğer yaşam gereksinimlerini bozduğunda süreyi ayarlama. Süre ve uyarı yönetimi dinlenme ve öğrenme için yer açar."
+  },
+  {
+    "soru": "Bir ödevde gerçek yüz yerine çizilmiş kurgusal karakter kullanılıyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Çıktı doğrulama",
+      "İzinli kullanım",
+      "Kişisel veri minimizasyonu",
+      "YZ’de bütünlük"
+    ],
+    "dogru": 2,
+    "aciklama": "Ödevi yapmak için kimliği tanıtacak veri gerekmiyor."
+  },
+  {
+    "soru": "Öğrenci bir araca girişten önce okul ve aile onayını kontrol ediyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Telif ve kaynak",
+      "Yaşa uygun araç",
+      "Yapay olarak değiştirilen medya",
+      "Dijital denge"
+    ],
+    "dogru": 1,
+    "aciklama": "Araç seçimi, çocuğun yaşına uygunluk ve güvenli kullanımı kapsar."
+  },
+  {
+    "soru": "Üretilen bir kitap adının gerçek olup olmadığını kütüphane kataloğunda arıyorsun. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Güvenli doğrulama yolu",
+      "Çıktı doğrulama",
+      "İzinli kullanım",
+      "Dijital denge"
+    ],
+    "dogru": 1,
+    "aciklama": "Modelin akıcı olması bilgiyi kanıtlamaz."
+  },
+  {
+    "soru": "Sohbet aracı kataloglarda bulunmayan bir kitap ve yayın yılı veriyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Kişisel veri minimizasyonu",
+      "Yaşa uygun araç",
+      "Uydurma çıktı",
+      "İzinli kullanım"
+    ],
+    "dogru": 2,
+    "aciklama": "Sistem doğrulanmamış bir bilgiyi gerçekmiş gibi vermiştir."
+  },
+  {
+    "soru": "Bir video okul müdürünü söylemediği bir şeyi söylüyor gibi gösteriyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Telif ve kaynak",
+      "Yaşa uygun araç",
+      "Kişisel veri minimizasyonu",
+      "Yapay olarak değiştirilen medya"
+    ],
+    "dogru": 3,
+    "aciklama": "Görüntünün doğal görünmesi kaydın gerçek olduğuna kanıt değildir."
+  },
+  {
+    "soru": "Öğrenci başka birinin resmini uygulamaya yüklemeyi düşünürken paylaşım koşulunu kontrol ediyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Çıktı doğrulama",
+      "Şeffaflık",
+      "Adalet ve temsil",
+      "İzinli kullanım"
+    ],
+    "dogru": 3,
+    "aciklama": "İzin, en baştaki veri yükleme işlemi için de önemlidir."
+  },
+  {
+    "soru": "Bir öğrenci aldığı görseli kendi çalışması gibi vermeden önce izin ve kaynağı kaydediyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "İnsan gözetimi",
+      "Telif ve kaynak",
+      "Adalet ve temsil",
+      "Uydurma çıktı"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir aracın çıktı üretmesi kaynak ve kullanım koşullarını önemsiz yapmaz."
+  },
+  {
+    "soru": "Bir sistem yanlış bir öğrenci kaydı önerince öğretmen sonucu bağımsız inceliyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "YZ’de bütünlük",
+      "İnsan gözetimi",
+      "Adalet ve temsil",
+      "YZ’de gizlilik"
+    ],
+    "dogru": 1,
+    "aciklama": "İnsan sorumluluğu, otomatik öneriden ayrı tutulur."
+  },
+  {
+    "soru": "Ses aracı bazı konuşma biçimlerinde daha sık yanlış yazıyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "YZ’de gizlilik",
+      "YZ’de bütünlük",
+      "Adalet ve temsil",
+      "Güvenli doğrulama yolu"
+    ],
+    "dogru": 2,
+    "aciklama": "Dengesiz örnekler farklı gruplara farklı hata yansıtabilir."
+  },
+  {
+    "soru": "Ödevde öğrenci yalnız konuları düzenlemek için araçtan destek aldığını yazıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Şeffaflık",
+      "YZ’de bütünlük",
+      "YZ’de kullanılabilirlik",
+      "YZ’de gizlilik"
+    ],
+    "dogru": 0,
+    "aciklama": "Yardımın açıklanması ürünün nasıl oluştuğunu gösterir."
+  },
+  {
+    "soru": "Sınıfa ait kayıt, herkese açık bir araca verilmek yerine yetkili ortamda tutuluyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "YZ’de gizlilik",
+      "Telif ve kaynak",
+      "YZ’de kullanılabilirlik",
+      "Dijital denge"
+    ],
+    "dogru": 0,
+    "aciklama": "Bilgiye erişimi sınırlandırmak gizliliği korur."
+  },
+  {
+    "soru": "Öğrenci bir projenin etiket listesinde beklenmedik oynamayı asıl kopyayla karşılaştırıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Dijital denge",
+      "YZ’de bütünlük",
+      "Yaşa uygun araç",
+      "Şeffaflık"
+    ],
+    "dogru": 1,
+    "aciklama": "Kayıtların izinsiz değişmemesi güvenilir sonuç için önemlidir."
+  },
+  {
+    "soru": "Çevrim içi uygulama açılmadığında kurgusal kartları yerel kopyadan kullanıyorsun. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Şeffaflık",
+      "Kişisel veri minimizasyonu",
+      "YZ’de gizlilik",
+      "YZ’de kullanılabilirlik"
+    ],
+    "dogru": 3,
+    "aciklama": "Amaç kesinti olsa da izinli işin yürüyebilmesidir."
+  },
+  {
+    "soru": "Tanıdık sese benzeyen istek mesajına cevap vermeden kişiyi eski numarasından arayacak bir yetişkine danışılıyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Kişisel veri minimizasyonu",
+      "Güvenli doğrulama yolu",
+      "YZ’de gizlilik",
+      "Uydurma çıktı"
+    ],
+    "dogru": 1,
+    "aciklama": "Bağımsız ve bilinen kanal taklit isteğini denetler."
+  },
+  {
+    "soru": "Öğrenci sohbet aracının bildirimleri yüzünden geç yattığını fark edip yetişkinle bir mola düzeni konuşuyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Dijital denge",
+      "Yaşa uygun araç",
+      "YZ’de gizlilik",
+      "YZ’de bütünlük"
+    ],
+    "dogru": 0,
+    "aciklama": "Süre ve uyarı yönetimi dinlenme ve öğrenme için yer açar."
+  },
+  {
+    "soru": "Bir okul programı, YZ aracının en sık doğru çalıştığı dört kullanıcıyı gösterip «herkese eşit çalışır» sonucunu çıkarıyor. Hangi kanıt daha iyi olur?",
+    "secenekler": [
+      "Farklı konuşma biçimlerinde yeni örnekler belirleyip hata oranını ayrı karşılaştırmak",
+      "Farklı kullanıcıların hatalarını isimleriyle okul duvarına asmak",
+      "Yalnız en iyi dört kaydı ikinci kez saymak",
+      "İlk dört kullanıcının başarı tablosunu renk değiştirmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Temsil ve adalet için çeşitli gruplarda ölçümler gerekir; kişisel verileri yaymak gerekli değildir."
+  },
+  {
+    "soru": "Bir öğrenci kendi yazdığı ödevi YZ ile düzenlemek istiyor ama dosyada arkadaşının adı ve fotoğrafı var. Nasıl ilerler?",
+    "secenekler": [
+      "Dosyayı küçültürsen fotoğraf onayı gerekli olmaz",
+      "Arkadaşının tam adını yazıp fotoğrafın paylaşım iznini varsay",
+      "Onaylı aracı kullanmadan önce gereksiz ad ve fotoğrafı çıkar, yapılan desteği açıkla",
+      "Metni hemen yükle, çıktı geldikten sonra adları kendi bilgisayarında sil"
+    ],
+    "dogru": 2,
+    "aciklama": "Gizliliği korumak için veri araca verilmeden azaltılır. Okul işi için alınan destek açıkça belirtilebilir."
+  },
+  {
+    "soru": "Bir öğrenci gerçekçi bir videoyu paylaşmak üzereyken okulun resmî duyurusu ile çeliştiğini fark ediyor. Hangi işlem hem doğruluk hem güvenlik açısından uygundur?",
+    "secenekler": [
+      "Videoyu bir gruba dağıtıp gruptakilerin oyunu doğruluk saymak",
+      "Çelişkiyi videonun açıklamasından silip paylaşmak",
+      "Videoyu yaymadan resmî kaynağı ve güvenilir yetişkini kullanarak doğrulamak",
+      "Yalnız ekranın kalitesine bakarak videoyu gerçek kabul etmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Üretilen medya görüntü kalitesiyle doğrulanmaz. Paylaşmadan durmak yanlış içeriğin ve olası zararın büyümesini önler."
+  },
+  {
+    "soru": "I. Sohbet aracı kataloglarda bulunmayan bir kitap ve yayın yılı veriyor.\nII. Ses aracı bazı konuşma biçimlerinde daha sık yanlış yazıyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Uydurma çıktı. II — Adalet ve temsil.",
+      "I — Uydurma çıktı. II — Yaşa uygun araç.",
+      "I — İzinli kullanım. II — Adalet ve temsil.",
+      "I — Adalet ve temsil. II — Uydurma çıktı."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Sistem doğrulanmamış bir bilgiyi gerçekmiş gibi vermiştir. II. Dengesiz örnekler farklı gruplara farklı hata yansıtabilir."
+  },
+  {
+    "soru": "I. Bir video okul müdürünü söylemediği bir şeyi söylüyor gibi gösteriyor.\nII. Öğrenci bir projenin etiket listesinde beklenmedik oynamayı asıl kopyayla karşılaştırıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Kişisel veri minimizasyonu. II — Yaşa uygun araç.",
+      "I — Yapay olarak değiştirilen medya. II — Telif ve kaynak.",
+      "I — Yaşa uygun araç. II — YZ’de bütünlük.",
+      "I — Yapay olarak değiştirilen medya. II — YZ’de bütünlük."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Görüntünün doğal görünmesi kaydın gerçek olduğuna kanıt değildir. II. Kayıtların izinsiz değişmemesi güvenilir sonuç için önemlidir."
+  },
+  {
+    "soru": "I. Öğrenci başka birinin resmini uygulamaya yüklemeyi düşünürken paylaşım koşulunu kontrol ediyor.\nII. Ödevde öğrenci yalnız konuları düzenlemek için araçtan destek aldığını yazıyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — İzinli kullanım. II — Şeffaflık.",
+      "I — Şeffaflık. II — Adalet ve temsil.",
+      "I — İzinli kullanım. II — Telif ve kaynak.",
+      "I — Çıktı doğrulama. II — Şeffaflık."
+    ],
+    "dogru": 0,
+    "aciklama": "I. İzin, en baştaki veri yükleme işlemi için de önemlidir. II. Yardımın açıklanması ürünün nasıl oluştuğunu gösterir."
+  },
+  {
+    "soru": "I. Bir öğrenci aldığı görseli kendi çalışması gibi vermeden önce izin ve kaynağı kaydediyor.\nII. Öğrenci bir projenin etiket listesinde beklenmedik oynamayı asıl kopyayla karşılaştırıyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — YZ’de bütünlük. II — Telif ve kaynak.",
+      "I — Telif ve kaynak. II — YZ’de bütünlük.",
+      "I — Adalet ve temsil. II — YZ’de bütünlük.",
+      "I — Telif ve kaynak. II — Uydurma çıktı."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Bir aracın çıktı üretmesi kaynak ve kullanım koşullarını önemsiz yapmaz. II. Kayıtların izinsiz değişmemesi güvenilir sonuç için önemlidir."
+  },
+  {
+    "soru": "I. Bir sistem yanlış bir öğrenci kaydı önerince öğretmen sonucu bağımsız inceliyor.\nII. Öğrenci sohbet aracının bildirimleri yüzünden geç yattığını fark edip yetişkinle bir mola düzeni konuşuyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — İnsan gözetimi. II — Dijital denge.",
+      "I — YZ’de bütünlük. II — YZ’de gizlilik.",
+      "I — İnsan gözetimi. II — Adalet ve temsil.",
+      "I — YZ’de gizlilik. II — Dijital denge."
+    ],
+    "dogru": 0,
+    "aciklama": "I. İnsan sorumluluğu, otomatik öneriden ayrı tutulur. II. Süre ve uyarı yönetimi dinlenme ve öğrenme için yer açar."
+  },
+  {
+    "soru": "I. Ses aracı bazı konuşma biçimlerinde daha sık yanlış yazıyor.\nII. Çevrim içi uygulama açılmadığında kurgusal kartları yerel kopyadan kullanıyorsun.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Güvenli doğrulama yolu. II — YZ’de kullanılabilirlik.",
+      "I — YZ’de kullanılabilirlik. II — YZ’de bütünlük.",
+      "I — Adalet ve temsil. II — YZ’de gizlilik.",
+      "I — Adalet ve temsil. II — YZ’de kullanılabilirlik."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Dengesiz örnekler farklı gruplara farklı hata yansıtabilir. II. Amaç kesinti olsa da izinli işin yürüyebilmesidir."
+  },
+  {
+    "soru": "I. Ödevde öğrenci yalnız konuları düzenlemek için araçtan destek aldığını yazıyor.\nII. Öğrenci sohbet aracının bildirimleri yüzünden geç yattığını fark edip yetişkinle bir mola düzeni konuşuyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — YZ’de kullanılabilirlik. II — Dijital denge.",
+      "I — Şeffaflık. II — YZ’de gizlilik.",
+      "I — Şeffaflık. II — Dijital denge.",
+      "I — Dijital denge. II — Şeffaflık."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Yardımın açıklanması ürünün nasıl oluştuğunu gösterir. II. Süre ve uyarı yönetimi dinlenme ve öğrenme için yer açar."
+  },
+  {
+    "soru": "I. Sınıfa ait kayıt, herkese açık bir araca verilmek yerine yetkili ortamda tutuluyor.\nII. Üretilen bir kitap adının gerçek olup olmadığını kütüphane kataloğunda arıyorsun.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — YZ’de gizlilik. II — Çıktı doğrulama.",
+      "I — YZ’de gizlilik. II — Dijital denge.",
+      "I — YZ’de kullanılabilirlik. II — Telif ve kaynak.",
+      "I — Telif ve kaynak. II — Çıktı doğrulama."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Bilgiye erişimi sınırlandırmak gizliliği korur. II. Modelin akıcı olması bilgiyi kanıtlamaz."
+  },
+  {
+    "soru": "I. Öğrenci bir projenin etiket listesinde beklenmedik oynamayı asıl kopyayla karşılaştırıyor.\nII. Bir ödevde gerçek yüz yerine çizilmiş kurgusal karakter kullanılıyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — YZ’de bütünlük. II — Yaşa uygun araç.",
+      "I — YZ’de bütünlük. II — Kişisel veri minimizasyonu.",
+      "I — Kişisel veri minimizasyonu. II — Şeffaflık.",
+      "I — Dijital denge. II — Kişisel veri minimizasyonu."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Kayıtların izinsiz değişmemesi güvenilir sonuç için önemlidir. II. Ödevi yapmak için kimliği tanıtacak veri gerekmiyor."
+  },
+  {
+    "soru": "I. Çevrim içi uygulama açılmadığında kurgusal kartları yerel kopyadan kullanıyorsun.\nII. Üretilen bir kitap adının gerçek olup olmadığını kütüphane kataloğunda arıyorsun.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — YZ’de kullanılabilirlik. II — Şeffaflık.",
+      "I — YZ’de gizlilik. II — Çıktı doğrulama.",
+      "I — Çıktı doğrulama. II — YZ’de kullanılabilirlik.",
+      "I — YZ’de kullanılabilirlik. II — Çıktı doğrulama."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Amaç kesinti olsa da izinli işin yürüyebilmesidir. II. Modelin akıcı olması bilgiyi kanıtlamaz."
+  },
+  {
+    "soru": "I. Tanıdık sese benzeyen istek mesajına cevap vermeden kişiyi eski numarasından arayacak bir yetişkine danışılıyor.\nII. Öğrenci başka birinin resmini uygulamaya yüklemeyi düşünürken paylaşım koşulunu kontrol ediyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Güvenli doğrulama yolu. II — İzinli kullanım.",
+      "I — Kişisel veri minimizasyonu. II — Uydurma çıktı.",
+      "I — Uydurma çıktı. II — İzinli kullanım.",
+      "I — Güvenli doğrulama yolu. II — YZ’de gizlilik."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Bağımsız ve bilinen kanal taklit isteğini denetler. II. İzin, en baştaki veri yükleme işlemi için de önemlidir."
+  },
+  {
+    "soru": "I. Öğrenci sohbet aracının bildirimleri yüzünden geç yattığını fark edip yetişkinle bir mola düzeni konuşuyor.\nII. Sohbet aracı kataloglarda bulunmayan bir kitap ve yayın yılı veriyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Uydurma çıktı. II — Yaşa uygun araç.",
+      "I — Dijital denge. II — YZ’de bütünlük.",
+      "I — YZ’de gizlilik. II — Uydurma çıktı.",
+      "I — Dijital denge. II — Uydurma çıktı."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Süre ve uyarı yönetimi dinlenme ve öğrenme için yer açar. II. Sistem doğrulanmamış bir bilgiyi gerçekmiş gibi vermiştir."
+  },
+  {
+    "soru": "Bir soru botu gerçekçi kitap adı ve sayfa veriyor. Katalogda kitap yok.\nHangi risk gözlenmiştir?",
+    "secenekler": [
+      "Uydurma çıktı",
+      "Yapay olarak değiştirilen medya",
+      "Telif ve kaynak",
+      "YZ’de bütünlük"
+    ],
+    "dogru": 0,
+    "aciklama": "Sistem var olmayan bir kaynağı gerçek görünümlü biçimde sunabilir."
+  },
+  {
+    "soru": "Bir soru botu gerçekçi kitap adı ve sayfa veriyor. Katalogda kitap yok.\nSonraki adım nedir?",
+    "secenekler": [
+      "Adalet ve temsil",
+      "Şeffaflık",
+      "Çıktı doğrulama",
+      "YZ’de kullanılabilirlik"
+    ],
+    "dogru": 2,
+    "aciklama": "Kullanılacak bilgi bağımsız bir kaynakla doğrulanmalıdır."
+  },
+  {
+    "soru": "Kurgusal video ödevi için model önce öğrenci yüzü istiyor. Ödevin amacı yağmur döngüsünü çizmek.\nEn güvenli veri seçimi hangisidir?",
+    "secenekler": [
+      "Videoyu herkese açık başlatmak",
+      "Yüz yerine kişisel olmayan çizim",
+      "Sınıfın tüm yüzlerini birden yüklemek",
+      "Yüzle birlikte okul adını eklemek"
+    ],
+    "dogru": 1,
+    "aciklama": "Proje amacı gerçek kişiye ait görüntü gerektirmiyor."
+  },
+  {
+    "soru": "Kurgusal video ödevi için model önce öğrenci yüzü istiyor. Ödevin amacı yağmur döngüsünü çizmek.\nSeçim hangi ilkedir?",
+    "secenekler": [
+      "Uydurma çıktı",
+      "YZ’de bütünlük",
+      "Adalet ve temsil",
+      "Kişisel veri minimizasyonu"
+    ],
+    "dogru": 3,
+    "aciklama": "Amacı karşılayan kurgusal veri, kişisel bilgiyi gereksiz paylaşmayı önler."
+  },
+  {
+    "soru": "Bir ses tanıma aracı bazı konuşmaları sürekli yanlış yazıyor. Bir ekip kullanımın tüm sınıfa eşit olduğunu iddia ediyor.\nİlk bulgu hangi ölçütü gündeme getirir?",
+    "secenekler": [
+      "Dijital denge",
+      "Telif ve kaynak",
+      "Şeffaflık",
+      "Adalet ve temsil"
+    ],
+    "dogru": 3,
+    "aciklama": "Gruplar arasında hata farkı varsa temsil ve adalet incelenebilir."
+  },
+  {
+    "soru": "Bir ses tanıma aracı bazı konuşmaları sürekli yanlış yazıyor. Bir ekip kullanımın tüm sınıfa eşit olduğunu iddia ediyor.\nİddia nasıl değerlendirilir?",
+    "secenekler": [
+      "Yalnız aracın reklamını okuyarak",
+      "Farklı örneklerde hata sayısını karşılaştırarak",
+      "En başarılı tek denemeyi seçerek",
+      "Toplam hatayı hangi gruba ait olduğunu gizleyerek"
+    ],
+    "dogru": 1,
+    "aciklama": "Grup ve koşul farkını görmek için sonuçlar ayrı karşılaştırılır."
+  },
+  {
+    "soru": "Bir ses kaydı öğretmene benziyor ve kod istiyor. Öğrenci mesajı daha önce kaydedilen resmî numarayla kontrol etmek istiyor.\nBu önlem neye örnektir?",
+    "secenekler": [
+      "Dijital denge",
+      "YZ’de bütünlük",
+      "Çıktı doğrulama",
+      "Güvenli doğrulama yolu"
+    ],
+    "dogru": 3,
+    "aciklama": "İstek, ses kaydından bağımsız bir kanaldan doğrulanır."
+  },
+  {
+    "soru": "Bir ses kaydı öğretmene benziyor ve kod istiyor. Öğrenci mesajı daha önce kaydedilen resmî numarayla kontrol etmek istiyor.\nSesin benzer olması niçin yeterli değildir?",
+    "secenekler": [
+      "Kod istemek sesi otomatik doğrular",
+      "Öğretmen sesi kesinlikle hep değişir",
+      "YZ ile ses taklit edilmiş olabilir",
+      "Benzer ses yalnız çevrim dışı oluşabilir"
+    ],
+    "dogru": 2,
+    "aciklama": "Yapay üretim veya değiştirme, sesin gerçekmiş gibi görünmesine yol açabilir."
+  },
+  {
+    "soru": "Bir ekip model desteğiyle başlık düşündü. Etiket listesinde izinsiz değişiklik fark etti.\nÖdevde desteği belirtmek neyi karşılar?",
+    "secenekler": [
+      "Şeffaflık",
+      "YZ’de gizlilik",
+      "Telif ve kaynak",
+      "Adalet ve temsil"
+    ],
+    "dogru": 0,
+    "aciklama": "Yardımın hangi aşamada kullanıldığını açıklamak şeffaflıktır."
+  },
+  {
+    "soru": "Bir ekip model desteğiyle başlık düşündü. Etiket listesinde izinsiz değişiklik fark etti.\nDeğiştirilen etiket hangi güvenlik yönünü etkiler?",
+    "secenekler": [
+      "YZ’de kullanılabilirlik",
+      "YZ’de bütünlük",
+      "Dijital denge",
+      "YZ’de gizlilik"
+    ],
+    "dogru": 1,
+    "aciklama": "Kayıtların izinsiz değişmesi bütünlük sorunudur."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

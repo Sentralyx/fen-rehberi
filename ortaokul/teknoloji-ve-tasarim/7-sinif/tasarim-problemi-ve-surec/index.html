@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tasarım Problemi ve Süreç Basamakları – 7. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Tasarım problemini değişken ve ölçütlerine ayır; problem tanımlama, araştırma, planlama, oluşturma ve değerlendirme işlerini sınıflandır.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>7. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/7-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/7-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/7-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/7-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/7-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/7-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">‹ 7. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🧭</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="7. Sınıf Teknoloji ve Tasarım">Tasarım Problemi ve Süreç Basamakları</h1></div>
+      <p>Tasarım problemini değişken ve ölçütlerine ayır; problem tanımlama, araştırma, planlama, oluşturma ve değerlendirme işlerini sınıflandır.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<h3>Problem nasıl yazılır?</h3>
+<p>İyi bir <strong>tasarım problemi</strong> kimin, nerede, ne zaman, hangi güçlüğü yaşadığını söyler ve içine hazır çözüm koymaz. &quot;Askılık yapmalıyız&quot; bir çözümdür; &quot;Yağmurlu günlerde ıslak montlar sınıf girişinde üst üste kalıyor ve kurumuyor&quot; bir problemdir.</p>
+<h3>Problemi parçalara ayırmak</h3>
+<p>Büyük sorunu küçük alt sorunlara böl: kaç mont, nereye asılacak, su nereye damlayacak, kim ulaşacak? <strong>Değişken</strong>, durumdan duruma değişebilen özelliktir (mont sayısı, boy, ıslaklık). <strong>Ölçüt</strong>, çözümün sağlaması gereken koşuldur (30 mont asılabilmeli). <strong>Sınırlılık</strong> ise değiştiremediğimiz koşuldur (duvar uzunluğu, bütçe, süre).</p>
+<h3>Beş basamak</h3>
+<ul>
+<li><strong>Problem tanımlama:</strong> İhtiyacı gözle, kullanıcıyı dinle, problemi yaz.</li>
+<li><strong>Araştırma:</strong> Var olan çözümleri, ölçüleri, malzemeleri incele.</li>
+<li><strong>Planlama:</strong> Fikir üret, eskiz çiz, birini ölçütlerle seç, iş ve malzeme listesi yap.</li>
+<li><strong>Oluşturma:</strong> Taslağı model ya da ürüne dönüştür.</li>
+<li><strong>Değerlendirme:</strong> Ölçütlerle dene, geri bildirim al, geliştir.</li>
+</ul>
+<h3>Doğrusal değil, döngülü</h3>
+<p>Değerlendirmede bulunan bir sorun seni araştırmaya ya da planlamaya geri götürebilir. Geri dönmek başarısızlık değil, sürecin parçasıdır.</p>
+<h3>Etiketleme</h3>
+<p>Yaptığın her işi bir basamakla etiketle ve <strong>süreç günlüğü</strong> tut: tarih, basamak, yaptığım, öğrendiğim, sıradaki iş.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-surec.svg" width="360" height="403" alt="Problem tanımlama, araştırma, planlama, oluşturma ve değerlendirme basamakları ile geri dönüş." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Tasarım süreci döngüsü <a href="/ortak/img/teknoloji/7/tt7-surec.svg">Görseli büyük aç</a></figcaption></figure><figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-askilik.svg" width="360" height="268" alt="200 santimetrelik duvarda 20 santimetre aralıklı on kancanın ölçülü çizimi." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Ölçülü askılık planı <a href="/ortak/img/teknoloji/7/tt7-askilik.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Evde şarj kablolarının dolaşması, &quot;kablo kutusu&quot; demeden önce incelenmesi gereken bir problemdir.</li><li>Ekmeğin dilimlenirken kayması; yüzey, el konumu ve güvenlik alt sorunlarına ayrılabilir.</li><li>Pazar alışverişinde poşetlerin parmak acıtması, ağırlık ve tutuş değişkenleriyle incelenir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Yapılan iş</th><th scope="col">Basamak etiketi</th></tr></thead><tbody><tr><th scope="row">Teneffüste kullanıcıları gözlemek ve güçlüğü yazmak</th><td>Problem tanımlama</td></tr><tr><th scope="row">Benzer ürünleri ve ölçüleri incelemek</th><td>Araştırma</td></tr><tr><th scope="row">Eskiz çizip malzeme listesi yapmak</th><td>Planlama</td></tr><tr><th scope="row">Parçaları kesip birleştirerek model yapmak</th><td>Oluşturma</td></tr><tr><th scope="row">Modeli ölçütlerle deneyip dönüt almak</th><td>Değerlendirme</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Problemi ayrıştırma</h3><p>«Sınıfta su mataraları sıralardan düşüyor.»</p><ol><li>Düşmenin ne zaman olduğunu gözle</li><li>Alt sorunları ayır: yer, taban, çarpma, erişim</li><li>Değişken ve sınırlılıkları yaz</li><li>Problemi çözümsüz tek cümleyle yeniden yaz</li></ol><p><strong>Sonuç:</strong> «Ders sırasında dar sıralarda matara için güvenli yer olmadığından mataralar düşüyor.»</p><h3>Süreç günlüğü</h3><p>Grup kablo karışıklığını çalışıyor.</p><ol><li>Her işi tarihle yaz</li><li>Yanına basamak etiketi koy</li><li>Kanıt ekle: not, ölçü ya da eskiz</li><li>Sıradaki işi belirle</li></ol><p><strong>Sonuç:</strong> Günlükte hangi kararın hangi bulgudan sonra verildiği izlenir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<h3>Karışık süreç kartları</h3><p><strong>Malzemeler:</strong> 15 iş kartı, beş basamak başlığı, kâğıt</p><ol><li>Kartları karıştır</li><li>Her kartı bir basamağa yerleştir</li><li>Tartışmalı kartları gerekçelendir</li><li>Gerçek bir sınıf problemi seçip kendi kartlarını yaz</li><li>Geri dönüş oklarını ekle</li></ol><p><strong>Güvenlik:</strong> Gözlem yaparken arkadaşlar izinsiz fotoğraflanmaz.</p><p><strong>Ölçüt:</strong> Kartlar gerekçeyle sınıflandırılmış mı; problem cümlesi çözüm içermiyor mu; en az bir geri dönüş gösterilmiş mi?</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<h3>Evde bir küçük güçlük</h3><p>Aileden birinin günlük küçük bir güçlüğünü izniyle gözle; problem cümlesi, alt sorunlar, değişkenler ve sınırlılıkları içeren tek sayfalık problem dosyası hazırla.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>«Okula bank koyalım.» cümlesini problem cümlesine dönüştür.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Öğle arasında bahçede bekleyen öğrenciler oturacak gölgeli yer bulamıyor.</p><p>Kullanıcı, yer/zaman ve güçlük olmalı; çözüm adı geçmemeli.</p></details><p>Bir değişken ve bir sınırlılığı ayakkabı rafı örneğinde göster.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Ayakkabı sayısı ve boyu değişkendir; kapı yanındaki 80 cm&#x27;lik boşluk sınırlılıktır.</p><p>İki kavram doğru ayrılmalı.</p></details><p>Değerlendirmeden araştırmaya geri dönmeyi gerektiren bir durum yaz.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Modelde kullanılan karton ıslanınca yumuşadı; suya dayanıklı malzemeleri yeniden araştırırım.</p><p>Bulgu ile geri dönülen basamak ilişkili olmalı.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Problem, yapmak istediğim ürünün adıdır. <strong>Doğrusu:</strong> Problem yaşanan güçlüktür; ürün olası çözümlerden biridir.</li><li><strong>Yanlış:</strong> Basamaklar bir kez sırayla yapılır, geri dönülmez. <strong>Doğrusu:</strong> Bulgular önceki basamağa dönmeyi gerektirebilir.</li><li><strong>Yanlış:</strong> Değişken ile sınırlılık aynıdır. <strong>Doğrusu:</strong> Değişken değişebilen özellik, sınırlılık uyulması gereken sabit koşuldur.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li aria-current="page">Tasarım Problemi ve Süreç Basamakları</li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/tasarim-gelistirme-olcutleri/">Tasarım Geliştirme Ölçütleri</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/tasarim-odakli-surec-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/202651415165252-teknotasardöp.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Problem cümlesi kullanıcıyı, bağlamı ve güçlüğü yazar; çözümü baştan dayatmaz.</li>
+            <li>Problem alt sorunlara, değişkenlere, ölçütlere ve sınırlılıklara ayrılır.</li>
+            <li>Basamaklar: problem tanımlama, araştırma, planlama, oluşturma, değerlendirme.</li>
+            <li>Süreç gerektiğinde geri dönüşlüdür ve günlükle izlenir.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Hangisi tasarım sürecinin ilk basamağıdır?",
+    "secenekler": [
+      "Oluşturma",
+      "Değerlendirme",
+      "Planlama",
+      "Problem tanımlama"
+    ],
+    "dogru": 3,
+    "aciklama": "Neyin çözüleceği belli olmadan diğer işler yönlendirilemez."
+  },
+  {
+    "soru": "Benzer ürünleri incelemek hangi basamaktadır?",
+    "secenekler": [
+      "Araştırma",
+      "Oluşturma",
+      "Değerlendirme",
+      "Problem tanımlama"
+    ],
+    "dogru": 0,
+    "aciklama": "Var olan çözümleri incelemek bilgi toplamadır."
+  },
+  {
+    "soru": "Eskiz çizip malzeme listesi çıkarmak hangi basamaktır?",
+    "secenekler": [
+      "Araştırma",
+      "Değerlendirme",
+      "Oluşturma",
+      "Planlama"
+    ],
+    "dogru": 3,
+    "aciklama": "Yapım öncesi karar ve hazırlık planlamadır."
+  },
+  {
+    "soru": "Parçaları birleştirerek model yapmak hangi basamaktır?",
+    "secenekler": [
+      "Oluşturma",
+      "Planlama",
+      "Araştırma",
+      "Problem tanımlama"
+    ],
+    "dogru": 0,
+    "aciklama": "Planın somut modele dönüşmesidir."
+  },
+  {
+    "soru": "Modeli ölçütlere göre denemek hangi basamaktır?",
+    "secenekler": [
+      "Değerlendirme",
+      "Oluşturma",
+      "Planlama",
+      "Araştırma"
+    ],
+    "dogru": 0,
+    "aciklama": "Değerlendirmede model ölçütlerle sınanıp eksikleri görülür."
+  },
+  {
+    "soru": "Hangisi bir problem cümlesidir?",
+    "secenekler": [
+      "Girişe halı alalım.",
+      "Hemen mavi ve desenli yeni bir paspas yapalım.",
+      "Yeni kapı tasarlayalım.",
+      "Yağışta girişteki zemin kaygan oluyor."
+    ],
+    "dogru": 3,
+    "aciklama": "İlk cümle güçlüğü ve koşulu anlatır; diğerleri hazır çözümdür."
+  },
+  {
+    "soru": "Durumdan duruma değişebilen özelliğe ne denir?",
+    "secenekler": [
+      "Etiket",
+      "Değişken",
+      "Sunum",
+      "Maket"
+    ],
+    "dogru": 1,
+    "aciklama": "Mont sayısı gibi özellikler değişkendir."
+  },
+  {
+    "soru": "Uyulması gereken bütçe nedir?",
+    "secenekler": [
+      "Fikir",
+      "Gözlem",
+      "Sınırlılık",
+      "Geri bildirim"
+    ],
+    "dogru": 2,
+    "aciklama": "Bütçe tasarım seçeneklerini kısıtlar."
+  },
+  {
+    "soru": "«30 mont asılabilmeli» ifadesi nedir?",
+    "secenekler": [
+      "Problem",
+      "Eskiz",
+      "Ölçüt",
+      "Gözlem"
+    ],
+    "dogru": 2,
+    "aciklama": "Çözümün sağlaması gereken koşuldur."
+  },
+  {
+    "soru": "Büyük sorunu küçük sorunlara bölmek neye yarar?",
+    "secenekler": [
+      "Süreci atlamaya",
+      "Ölçütü silmeye",
+      "Kullanıcıyı unutmaya",
+      "Her parçayı ayrı incelemeye"
+    ],
+    "dogru": 3,
+    "aciklama": "Küçük parçalar daha net araştırılır."
+  },
+  {
+    "soru": "Süreç günlüğünde hangisi bulunur?",
+    "secenekler": [
+      "Arkadaşın parolası",
+      "Yapılan işin basamağı",
+      "Ev adresi",
+      "Reklam bütçesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Günlük işleri basamaklarla izler."
+  },
+  {
+    "soru": "Kullanıcıları gözlemek en çok neyi sağlar?",
+    "secenekler": [
+      "İhtiyacı anlamayı",
+      "Ürünü satmayı",
+      "Boyayı kurutmayı",
+      "Sunumu bitirmeyi"
+    ],
+    "dogru": 0,
+    "aciklama": "Gözlem gerçek güçlüğü gösterir."
+  },
+  {
+    "soru": "Duvarın 120 cm olması raf için nedir?",
+    "secenekler": [
+      "Araştırma",
+      "Fikir",
+      "Sınırlılık",
+      "Değerlendirme"
+    ],
+    "dogru": 2,
+    "aciklama": "Rafın boyu bu ölçüyü aşamaz."
+  },
+  {
+    "soru": "Tasarım sürecinde geri dönmek nasıl değerlendirilir?",
+    "secenekler": [
+      "Her zaman başarısızlık",
+      "Sürecin doğal parçası",
+      "Yasak adım",
+      "Zaman dışı iş"
+    ],
+    "dogru": 1,
+    "aciklama": "Yeni bulgular önceki basamağı yeniden gerektirebilir."
+  },
+  {
+    "soru": "Fikir seçerken neye bakılır?",
+    "secenekler": [
+      "Alfabetik sıraya",
+      "Boya kokusuna",
+      "İlk söyleyene",
+      "Ölçütlere"
+    ],
+    "dogru": 3,
+    "aciklama": "Seçim önceden belirlenen koşullara göre yapılır."
+  },
+  {
+    "soru": "«Kütüphanede kitaplar geri rafa yanlış konuyor.» probleminde alt soru hangisidir?",
+    "secenekler": [
+      "Kütüphane boyası hangi marka?",
+      "Yeni logo ne renk olsun?",
+      "Okur raf kodunu nereden görüyor?",
+      "Kim en hızlı koşuyor?"
+    ],
+    "dogru": 2,
+    "aciklama": "Alt soru güçlüğün olası bir parçasını inceler."
+  },
+  {
+    "soru": "Bir grup hemen 3B model yapmaya başlıyor ama kimin kullanacağını bilmiyor. Hangi basamak eksik?",
+    "secenekler": [
+      "Oluşturma",
+      "Problem tanımlama",
+      "Sunum",
+      "Boyama"
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanıcı ve güçlük belirlenmemiş."
+  },
+  {
+    "soru": "Raf için «kitap boyu» nasıl sınıflandırılır?",
+    "secenekler": [
+      "Değerlendirme sonucu",
+      "Süreç basamağı",
+      "Ürün adı",
+      "Değişken"
+    ],
+    "dogru": 3,
+    "aciklama": "Kitap boyları farklılık gösterir."
+  },
+  {
+    "soru": "«Kutu 500 g'ı geçmemeli.» nasıl etiketlenir?",
+    "secenekler": [
+      "Gözlem notu",
+      "Fikir listesi",
+      "Ölçüt",
+      "Problem sahibi"
+    ],
+    "dogru": 2,
+    "aciklama": "Çözümün sağlayacağı ölçülebilir koşuldur."
+  },
+  {
+    "soru": "Eskiz seçmeden önce en az üç fikir yazmak hangi basamağı güçlendirir?",
+    "secenekler": [
+      "Problem tanımlama",
+      "Değerlendirme sonrası",
+      "Satış",
+      "Planlama"
+    ],
+    "dogru": 3,
+    "aciklama": "Seçenekler karşılaştırılarak plan yapılır."
+  },
+  {
+    "soru": "Denemede model devrildi; ekip taban ölçülerini yeniden inceliyor. Süreç nasıl işliyor?",
+    "secenekler": [
+      "Süreç sonlandırılıyor.",
+      "Değerlendirmeden araştırmaya dönülüyor.",
+      "Problem siliniyor.",
+      "Oluşturma basamağı yok sayılıp süreç baştan sona silinmiş oluyor."
+    ],
+    "dogru": 1,
+    "aciklama": "Bulgular yeni bilgi ihtiyacı doğurmuş."
+  },
+  {
+    "soru": "«Merdiven çıkarken küçükler tırabzana yetişemiyor.» cümlesinde kullanıcı kimdir?",
+    "secenekler": [
+      "Merdiven",
+      "Tırabzan",
+      "Bina",
+      "Küçük çocuklar"
+    ],
+    "dogru": 3,
+    "aciklama": "Tırabzana yetişemeyenler cümlede küçük çocuklar olarak belirtiliyor."
+  },
+  {
+    "soru": "Aynı cümlede hangi veri araştırılmalı?",
+    "secenekler": [
+      "Çocukların güvenle uzanabildiği yükseklik",
+      "Tırabzanın mağazalarda hangi renklerde satıldığı ve etiket fiyatı",
+      "Merdivenin adı",
+      "Okulun kuruluş yılı"
+    ],
+    "dogru": 0,
+    "aciklama": "Yükseklik erişim sorunuyla ilgilidir; ölçüm yetişkinle yapılır."
+  },
+  {
+    "soru": "Süreç günlüğünde «karton ıslandı» notu hangi karara kanıt olabilir?",
+    "secenekler": [
+      "Başlığı büyütmeye",
+      "Grubun adını değiştirmeye",
+      "Sunumu kısaltmaya",
+      "Malzemeyi yeniden değerlendirmeye"
+    ],
+    "dogru": 3,
+    "aciklama": "Bulgu malzeme uygunluğunu sorgulatır."
+  },
+  {
+    "soru": "Hangi sıralama mantıklıdır?",
+    "secenekler": [
+      "Yap, dene, gözle, planla, bitir",
+      "Gözle, araştır, planla, yap, dene",
+      "Sun, yap, planla, gözle, araştır",
+      "Dene, sun, araştır, yap, gözle"
+    ],
+    "dogru": 1,
+    "aciklama": "Temel akış ihtiyacı anlamaktan denemeye ilerler."
+  },
+  {
+    "soru": "«Daha güzel olsun» ölçütünü sınanabilir yapan hangisi?",
+    "secenekler": [
+      "«Düzen çok daha güzel, çok daha şık ve herkesin çok hoşuna giden bir hale gelsin.»",
+      "Tasarımcı beğensin.",
+      "Hedef 10 kullanıcıdan 7'si düzeni anlaşılır bulsun.",
+      "Yeni görünsün."
+    ],
+    "dogru": 2,
+    "aciklama": "Kullanıcı sayısı ve sınır belirtilmiştir."
+  },
+  {
+    "soru": "Problemi tanımlamadan çözüm seçmenin riski?",
+    "secenekler": [
+      "Ölçü birimini kaybetmek",
+      "Eskizi büyütmek",
+      "Boyayı azaltmak",
+      "Yanlış sorunu çözmek"
+    ],
+    "dogru": 3,
+    "aciklama": "İhtiyaç anlaşılmadan yapılan ürün asıl sorunu çözmeyebilir."
+  },
+  {
+    "soru": "Görüşme yaparken en iyi soru?",
+    "secenekler": [
+      "«Montunu asarken ne zorluk yaşıyorsun?»",
+      "«Benim askılığım harika, değil mi?»",
+      "«Kırmızı askılık istersin, değil mi?»",
+      "«Beğendiğini söyle.»"
+    ],
+    "dogru": 0,
+    "aciklama": "Açık ve yönlendirmeyen soru deneyimi ortaya çıkarır."
+  },
+  {
+    "soru": "Takımda «malzemeleri listele» görevi hangi etikete girer?",
+    "secenekler": [
+      "Değerlendirme",
+      "Problem tanımlama",
+      "Planlama",
+      "Satış"
+    ],
+    "dogru": 2,
+    "aciklama": "Malzeme listesi, yapıma geçmeden önceki hazırlık işidir."
+  },
+  {
+    "soru": "Hangi alt sorun güvenlikle ilgilidir?",
+    "secenekler": [
+      "Askılık adı ne olsun?",
+      "Kanca ucu göze çarpabilir mi?",
+      "Sunum kaç sayfa?",
+      "Hangi müzik çalsın?"
+    ],
+    "dogru": 1,
+    "aciklama": "Sivri uç yaralanma riski doğurur."
+  },
+  {
+    "soru": "Grup problemi «Akıllı çöp kutusu yok» diye yazdı. En iyi yeniden yazım?",
+    "secenekler": [
+      "«Bahçede kutu dolunca fark edilmiyor, atıklar taşıyor.»",
+      "«Bahçeye internete bağlanan, daha akıllı ve daha büyük bir kutu almak istiyoruz.»",
+      "«Sensörlü kapak yapmalıyız.»",
+      "«Okulumuz teknolojik değil.»"
+    ],
+    "dogru": 0,
+    "aciklama": "Taşma güçlüğünü anlatır ve tek bir teknolojiyi dayatmaz."
+  },
+  {
+    "soru": "Mont askılığında «mont sayısı», «duvar 2 m», «30 mont asılmalı» sırasıyla nedir?",
+    "secenekler": [
+      "Ölçüt, değişken, sınırlılık",
+      "Sınırlılık, ölçüt, değişken",
+      "Değişken, sınırlılık, ölçüt",
+      "Değişken, ölçüt, sınırlılık"
+    ],
+    "dogru": 2,
+    "aciklama": "Sayı değişir, duvar sabit koşul, 30 mont hedefidir."
+  },
+  {
+    "soru": "2 m duvarda kancalar arası 20 cm, iki uçta 10 cm boşluk. En çok kaç kanca?",
+    "secenekler": [
+      "9",
+      "10",
+      "11",
+      "20"
+    ],
+    "dogru": 1,
+    "aciklama": "İlk kanca 10 cm'de, son 190 cm'de: (180/20)+1=10."
+  },
+  {
+    "soru": "Aynı duvarda 30 mont isteniyor, tek sırada 10 kanca sığıyor. Hangi yeni alt problem doğar?",
+    "secenekler": [
+      "Erişilebilir ek sıra ya da farklı asma düzeni",
+      "Duvara sürülen yeni boyanın kuruma süresinin ve renginin belirlenmesi",
+      "Montların marka sıralaması",
+      "Kancaların adlandırılması"
+    ],
+    "dogru": 0,
+    "aciklama": "Ölçüt tek sırayla sağlanmıyor."
+  },
+  {
+    "soru": "Araştırmada yalnız internet görselleri toplanmış. En kritik eksik?",
+    "secenekler": [
+      "Aynı ürünlerin farklı sitelerden daha çok görselinin indirilip kaydedilmesi",
+      "Görsellerin çerçevesi",
+      "Gerçek kullanıcı gözlemi ve ölçüleri",
+      "Ekip adının listesi"
+    ],
+    "dogru": 2,
+    "aciklama": "Bağlama özgü ihtiyaç ve boyutlar bilinmiyor."
+  },
+  {
+    "soru": "Ekip A ölçüt belirlemeden üç fikir üretti ve en renkli olanı seçti. Sorun?",
+    "secenekler": [
+      "Fikir sayısı fazla oldu.",
+      "Seçim amaçla karşılaştırılmadı.",
+      "Renk kullanmak yasaktır.",
+      "Eskiz çizmek gereksizdi."
+    ],
+    "dogru": 1,
+    "aciklama": "Ölçüt olmadan seçim keyfî olur."
+  },
+  {
+    "soru": "Değerlendirmede iki kullanıcı kutuyu açamadı. En iyi sonraki işler sırası?",
+    "secenekler": [
+      "Sunumu hazırla, boya, bitir",
+      "Güçlüğü gözle, açma yerini yeniden planla, modeli dene",
+      "Ölçütü sil, ürünü teslim et",
+      "Gözlemi saklayıp yeni bir problem uydurmak, modeli denemeden bitmiş diye sunmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Bulgudan planlamaya dönülür ve yeniden denenir."
+  },
+  {
+    "soru": "«Araştırma» ve «değerlendirme» farkı en iyi hangisinde?",
+    "secenekler": [
+      "Biri çözüm öncesi/arası bilgi toplar, diğeri üretileni ölçütle sınar.",
+      "Biri hep okulda, diğeri evde yapılır.",
+      "Araştırma yalnız yazıyla yapılır, değerlendirme ise yalnız çizim kâğıdı üzerinde gerçekleşir",
+      "İkisi aynı işin iki adıdır."
+    ],
+    "dogru": 0,
+    "aciklama": "Araştırma çözüm için bilgi toplar; değerlendirme ortaya çıkanı sınar."
+  },
+  {
+    "soru": "Bir ekip problemi çok geniş yazdı: «Çevre kirliliği.» Daha yönetilebilir parça?",
+    "secenekler": [
+      "Kantin çıkışında kâğıt bardakların kutu dışında birikmesi",
+      "Dünyanın temizlenmesi",
+      "Yeryüzündeki bütün fabrikaların aynı gün içinde kalıcı olarak kapatılmasının sağlanması",
+      "Her canlının korunması"
+    ],
+    "dogru": 0,
+    "aciklama": "Yer ve atık türü belli, sınıfça incelenebilir."
+  },
+  {
+    "soru": "Planlamada iş bölümü yazmak hangi riski azaltır?",
+    "secenekler": [
+      "Karton kalınlığını",
+      "Duvar uzunluğunu",
+      "Kullanıcı sayısını",
+      "Bir işin unutulmasını"
+    ],
+    "dogru": 3,
+    "aciklama": "Görevler görünür olunca eksik azalır."
+  },
+  {
+    "soru": "Prototip için süre 2 ders. Hangi karar sınırlılığa uygun?",
+    "secenekler": [
+      "Bütün süsleri olan seri ürün",
+      "Yeni bir makine icadı",
+      "Tek temel işlevi sınayan basit model",
+      "On farklı tam boy ürün"
+    ],
+    "dogru": 2,
+    "aciklama": "Süre sınırında öncelikli işlev sınanır."
+  },
+  {
+    "soru": "Süreç günlüğünde hiç başarısız deneme yok, fakat model üç kez değişti. Sorun?",
+    "secenekler": [
+      "Model çok hızlı yapıldı.",
+      "Kararların nedeni izlenemiyor.",
+      "Günlük fazla uzun olur.",
+      "Değişiklik yapılmamış sayılır."
+    ],
+    "dogru": 1,
+    "aciklama": "Neden değiştiği kanıtla kayda alınmalı."
+  },
+  {
+    "soru": "Merdivene yeni tırabzan eklemek isteniyor. Sınıfın rolü?",
+    "secenekler": [
+      "Sınıfça metal parçayı kendileri kaynatıp merdivene izin almadan hemen monte etmek",
+      "Sorunu belgeleyip kartondan öneri sunmak, yapım kararını yetkili uzmana bırakmak",
+      "Merdivene vida açmak",
+      "Eski tırabzanı sökmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Yapısal güvenlik uzman işidir."
+  },
+  {
+    "soru": "Hangi değerlendirme planı problemle uyumludur? Problem: mataralar düşüyor.",
+    "secenekler": [
+      "Modelin rengine oy vermek",
+      "Çantalarda taşınan mataraların markalarını ve satın alma fiyatlarını listelemek",
+      "Aynı ders süresinde düşme sayısını model öncesi ve sonrası saymak",
+      "Sunum süresini ölçmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Ölçüm probleme doğrudan bağlıdır."
+  },
+  {
+    "soru": "«Çözümümüz Bluetooth olacak» diyen ekip için en yararlı soru?",
+    "secenekler": [
+      "«Kutunun hangi renkte olacağını ve üzerine hangi çıkartmayı koyacağınızı seçtiniz mi?»",
+      "Logo kaç yazı tipli olacak?",
+      "Adını kim koyacak?",
+      "Hangi kullanıcı güçlüğünü neden bu yolla çözeceksiniz?"
+    ],
+    "dogru": 3,
+    "aciklama": "Teknoloji seçimi probleme bağlanmalı."
+  },
+  {
+    "soru": "Okul girişinde bisikletler devriliyor. Gözlem: rüzgârlı günlerde ve küçük bisikletlerde daha sık. En doğru ilk problem cümlesi?",
+    "secenekler": [
+      "Girişe metal park yeri yaptıralım.",
+      "Rüzgârlı günlerde girişte küçük bisikletler sabit durmuyor ve geçişi kapatıyor.",
+      "Girişteki rüzgârı bütünüyle kesecek yüksek ve kalın bir beton duvarın yapılması gerekiyor.",
+      "Küçük bisikletler yasaklanmalı."
+    ],
+    "dogru": 1,
+    "aciklama": "Bulguları, yeri ve güçlüğü anlatır; çözümü dayatmaz."
+  },
+  {
+    "soru": "Kantinde kuyruk problemi için veriler: sıra teneffüsün ilk 5 dakikasında uzuyor; ödeme süresi en uzun adım. Nereye odaklanılır?",
+    "secenekler": [
+      "Kantin duvarının boyasına ve sırada bekleyenlerin üzerindeki kıyafet renklerine",
+      "Ödeme adımının süresini etkileyen alt sorunlara",
+      "Teneffüs zilinin sesine",
+      "Ürün posterinin boyutuna"
+    ],
+    "dogru": 1,
+    "aciklama": "Darboğaz veride ödeme adımıdır."
+  },
+  {
+    "soru": "Evde kablo karmaşası için üç alt sorun hangisinde tutarlı?",
+    "secenekler": [
+      "Kablo rengi, aile bireylerinin adları ve o günkü hava durumu",
+      "Televizyon markası, film adı, saat",
+      "Priz fiyatı, afiş, müzik",
+      "Kablo sayısı, ulaşma sıklığı, güvenli geçiş yeri"
+    ],
+    "dogru": 3,
+    "aciklama": "Alt sorunlar kullanım ve güvenlikle ilgilidir; elektriğe müdahale edilmez."
+  },
+  {
+    "soru": "Bir ekipten Can «Hemen yapalım», Naz «önce kimlerin kullandığını öğrenelim» diyor. Süre dar. Uygun uzlaşma?",
+    "secenekler": [
+      "Araştırmayı atlayıp tam ürün yapmak",
+      "Bütün süreyi uzun görüşmelere ayırıp hiç model yapmadan teslim tarihine ulaşmak",
+      "İki ayrı ürün yapıp birini gizlemek",
+      "Kısa bir gözlem ve iki görüşmeyle ihtiyacı netleştirip basit model yapmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Süre sınırına uygun küçük araştırma hatayı azaltır."
+  },
+  {
+    "soru": "Model testi: askılık 30 mont aldı, fakat alt sırada geçiş daraldı. Ölçütlerde geçiş yoktu. Ne yapılır?",
+    "secenekler": [
+      "Geçiş güvenliğini yeni zorunlu ölçüt ekleyip tasarımı gözden geçirmek",
+      "Ölçüt olmadığı için sorunu kapatmak",
+      "Mont sayısını 40'a çıkarmak",
+      "Alt sırayı daha belirgin bir renge boyayıp daralan geçişi ölçütlerde olmadığı için bırakmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Yeni bulunan güvenlik gereksinimi ölçütlere eklenmeli."
+  },
+  {
+    "soru": "Görüşmede kullanıcı «Yeni dolap istiyorum» diyor. Gerçek ihtiyacı bulmak için?",
+    "secenekler": [
+      "«Dolabın rengi mavi olsun mu?»",
+      "«Yeni dolap sizin için kesinlikle gerekli, siz de böyle düşünüyorsunuz, değil mi?»",
+      "«En son ne ararken zorlandın, anlatır mısın?»",
+      "«Hangi mağaza en ucuz?»"
+    ],
+    "dogru": 2,
+    "aciklama": "Yaşanan olay üzerinden güçlük açığa çıkar."
+  },
+  {
+    "soru": "Süreç günlüğünde «Basamak: oluşturma; kanıt: üç kullanıcının zorlandığı süreler» yazıyor. Daha doğru etiket?",
+    "secenekler": [
+      "Problem tanımlama",
+      "Planlama",
+      "Değerlendirme",
+      "Araştırma yok"
+    ],
+    "dogru": 2,
+    "aciklama": "Üretilen modelin kullanımını ölçmek değerlendirmedir."
+  },
+  {
+    "soru": "Bir sınıf köşesinde ayakkabılar karışıyor. Sınırlılık: duvara delik açılamıyor. Hangi fikir uygundur?",
+    "secenekler": [
+      "Delik açma sınırını yok sayıp duvara dübel ve vidayla yeni bir raf monte etmek",
+      "Yere sabit duran, etiketli karton ya da hazır modül modeli",
+      "Kapıya çivi",
+      "Tavandan zincir"
+    ],
+    "dogru": 1,
+    "aciklama": "Delik açmama koşuluna uyar; geçiş de kontrol edilmeli."
+  },
+  {
+    "soru": "Deneme: kutu dayanıklı, ama 8 yaşındaki kardeş taşıyamıyor. Sonraki araştırma?",
+    "secenekler": [
+      "Kullanıcının rahat taşıyabileceği boyut ve kütle",
+      "Kutunun marka rengi",
+      "Kutunun yapıldığı kartonu üreten fabrikanın adı ve kuruluş yılı",
+      "Kardeşin sevdiği film"
+    ],
+    "dogru": 0,
+    "aciklama": "Erişim/taşıma ölçütü veri gerektirir."
+  },
+  {
+    "soru": "Bir grup araştırmada ürün fotoğraflarını kopyalayıp «bizim fikir» diyor. Süreçte ne düzeltilir?",
+    "secenekler": [
+      "Kaynaklar belirtilir, güçlü-zayıf yönler incelenip özgün fikir geliştirilir.",
+      "Fotoğrafların kaynağı silinir, beğenilen çizim hiç değiştirilmeden ekip fikri diye kullanılır.",
+      "Araştırma basamağı atlanır.",
+      "Yalnız renk değiştirilir."
+    ],
+    "dogru": 0,
+    "aciklama": "Araştırma kopya değil analiz ve dürüstlük içindir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

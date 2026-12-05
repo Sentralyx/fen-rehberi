@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bilgisayar Sistemlerinin Kullanımı – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Bilgisayar giriş, işlem, çıkış ve saklama işlerini donanım ile yazılımın birlikte çalışmasıyla yapar.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>5. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/5-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/5-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/5-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/5-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/5-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/5-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">‹ 5. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">💻</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="5. Sınıf Bilişim Teknolojileri ve Yazılım">Bilgisayar Sistemlerinin Kullanımı</h1></div>
+      <p>Bilgisayar giriş, işlem, çıkış ve saklama işlerini donanım ile yazılımın birlikte çalışmasıyla yapar.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Bilgisayar, veriyi alan, işleyen, saklayabilen ve sonuç verebilen bir sistemdir. Dokunabildiğimiz fiziksel parçalar donanım; cihazın çalışmasını ve görevleri düzenleyen programlar yazılımdır. Klavye, fare, mikrofon ve kamera girdi sağlar. Ekran, yazıcı ve hoparlör sonuçları bize gösterir veya duyurur. Dokunmatik ekran hem görüntü verir hem dokunuş bilgisini alır. Bir parçayı tanımak için cihazın başında o anda ne yaptığına bak.</p><p>İşlemci programın komutlarını yürütür. RAM, çalışılan program ve bilgileri cihaz açıkken geçici olarak tutar. Kalıcı depolama, kaydedilen dosyaları kapatıp açınca da saklar. Klavyeden girdiğin yazı, kelime işlemci çalışırken bellekte olabilir. Dosyayı kalıcı depolamaya kaydetmek, kapanınca tekrar bulmayı sağlar. Donanım arızası ile bir programın yanlış ayarını ayırmak için basit ve güvenli kontroller yap. Kasayı açmak veya elektrik parçasına dokunmak gerekmez.</p><p>İşletim sistemi cihazla programlar arasındaki işleri düzenler; dosya yönetimi, kullanıcı erişimi ve donanımın kullanılmasına yardımcı olur. Çizim ve sunum programları belirli işlere dönük uygulamalardır. İnternet birçok uygulamada yararlıdır; her uygulamanın çalışması için şart olmayabilir. Bilgisayar, tablet ve telefon farklı biçimlerde benzer giriş–işlem–çıkış ilişkisini kurabilir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Bilgisayarda bilgi yolu. Girdi: Mikrofona kısa bir ses ver. · İşlem: Program ses bilgisini işler. · Çıktı: Hoparlör kaydı duyurur. · Saklama: Kaydettiğin dosyayı sonra aç."><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Bilgisayarda bilgi yolu</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Girdi</text><text x="29" y="83" fill="#193649" font-size="13">Mikrofona kısa bir ses ver.</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">İşlem</text><text x="29" y="171" fill="#193649" font-size="13">Program ses bilgisini işler.</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Çıktı</text><text x="29" y="259" fill="#193649" font-size="13">Hoparlör kaydı duyurur.</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Saklama</text><text x="29" y="347" fill="#193649" font-size="13">Kaydettiğin dosyayı sonra aç.</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Bilgisayarda bilgi yolu. Girdi: Mikrofona kısa bir ses ver. · İşlem: Program ses bilgisini işler. · Çıktı: Hoparlör kaydı duyurur. · Saklama: Kaydettiğin dosyayı sonra aç.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Donanım</th><td>Cihazın fiziksel parçalarının tümü</td></tr><tr><th scope='row'>Yazılım</th><td>Cihazın yapacağı işleri tanımlayan programlar</td></tr><tr><th scope='row'>Giriş birimi</th><td>Bilgisayara veri gönderen parça</td></tr><tr><th scope='row'>Çıkış birimi</th><td>İşlem sonucunu kullanıcıya ulaştıran parça</td></tr><tr><th scope='row'>Dokunmatik ekran</th><td>Görüntü verme ve dokunuş algılamayı birleştiren parça</td></tr><tr><th scope='row'>İşlemci</th><td>Program komutlarını yürüten donanım</td></tr><tr><th scope='row'>RAM</th><td>Çalışan program ve veriler için geçici bellek</td></tr><tr><th scope='row'>Kalıcı depolama</th><td>Kaydedilmiş bilgiyi cihaz kapalıyken de saklayan birim</td></tr><tr><th scope='row'>İşletim sistemi</th><td>Cihaz kaynaklarını, dosyaları ve uygulamaları düzenleyen temel yazılım</td></tr><tr><th scope='row'>Uygulama</th><td>Çizim veya metin gibi belirli işi yapan yazılım</td></tr><tr><th scope='row'>İşlem</th><td>Girdiye kural veya komut uygulama</td></tr><tr><th scope='row'>Veriyi kaydetme</th><td>Dosyayı daha sonra erişmek için kalıcı bir yere yazma</td></tr><tr><th scope='row'>Görüntü</th><td>Bir çıkış biriminin kullanıcının gözüne ilettiği sonuç</td></tr><tr><th scope='row'>Ses çıkışı</th><td>İşlenmiş ses bilgisinin hoparlör veya kulaklıktan duyulması</td></tr><tr><th scope='row'>Sorunu ayırma</th><td>Görülen sorun için donanım, ayar veya uygulamayı ayrı gözden geçirme</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Uygulama 1</h3><p>Sesi bilgisayara al ve duyur</p><ol><li>Mikrofonu tanı</li><li>Yerel ses kaydı aç</li><li>Çıkışı hoparlörden dinle</li></ol><p><strong>Sonuç</strong> Mikrofon girdi, hoparlör çıkış birimidir.</p><h3>Uygulama 2</h3><p>Bir metni sonra aç</p><ol><li>Bir sözcük yaz</li><li>Dosyayı kaydet</li><li>Uygulamayı kapatıp dosyadan aç</li></ol><p><strong>Sonuç</strong> Kalıcı kayıt, açık oturumu tekrar kullanmadan metne erişim sağlar.</p><h3>Uygulama 3</h3><p>Cihaz mı program mı?</p><ol><li>Klavye ve çizim uygulamasını yaz</li><li>Dokunulabileni işaretle</li><li>İkisinin görevini belirt</li></ol><p><strong>Sonuç</strong> Klavye donanım, çizim aracı yazılımdır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<h3>Problemi çöz</h3><p>Yazıcının çıktısı yoksa güvenli inceleme yap.</p><ol><li>İşin gerçekten yazdırılıp yazdırılmadığına bak</li><li>Doğru yazıcının seçimini kontrol et</li><li>Yetişkine belirtiyi ayrıntısıyla anlat</li></ol><details><summary>Örnek çözüm ve kontrol</summary><p>Örnek sorun: dosya doğru ama başka yazıcı seçilmiş. Cihaza fiziksel müdahale gerekmez.</p><p>Belirti, güvenli kontrol ve açıklama birer puan.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Tablet ekranı hem giriş hem çıkış olabilir mi?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Çizim görünürken görüntü çıkış, dokunma cihazca algılanırken giriş yapılır.</p><p>İki işlev ve örnekleri.</p></details><p>RAM ile depolama farkını açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>RAM açık programın verisini geçici tutar; kaydedilen dosya cihaz kapandıktan sonra kalıcı birimde kalır.</p><p>İki görev ve kapanma farkı.</p></details><p>Bir işletim sistemi göreviyle bir uygulama görevini ayır.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Ses ayarlarını düzenlemek işletim sistemi, metin belgesi yazmak kelime işlemci uygulamasıyla ilgilidir.</p><p>İki doğru örnek ve ayrımı.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<p>RAM’i kalıcı depolama sanma. Dokunmatik ekranın iki yönlü görevini ve yazılımın fiziksel bir parça olmadığını hatırla.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/bilisim-teknolojilerinin-siniflandirilmasi/">Bilişim Teknolojilerinin Sınıflandırılması</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/etkiler-ve-dijital-saglik/">Bilişim Teknolojilerinin Etkileri ve Dijital Sağlık</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/dijital-vatandaslik/">Dijital Vatandaşlık Uygulamaları</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/yapay-zeka-temel-kavramlar/">Yapay Zekâda Temel Kavram ve Özellikler</a></li><li aria-current="page">Bilgisayar Sistemlerinin Kullanımı</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/dosya-ve-klasor-yonetimi/">Dosya ve Klasör Yönetimi</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/bilisim-teknolojilerinin-hayatimizdaki-yeri-degerlendirme/">Bilişim Teknolojilerinin Hayatımızdaki Yeri · Tema Değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/674">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 15–27</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Bilgisayar giriş, işlem, çıkış ve saklama işlerini donanım ile yazılımın birlikte çalışmasıyla yapar.</li>
+            <li>RAM’i kalıcı depolama sanma. Dokunmatik ekranın iki yönlü görevini ve yazılımın fiziksel bir parça olmadığını hatırla.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Cihazın fiziksel parçalarının tümü Hangi kavramı tarif eder?",
+    "secenekler": [
+      "İşlemci",
+      "Veriyi kaydetme",
+      "Giriş birimi",
+      "Donanım"
+    ],
+    "dogru": 3,
+    "aciklama": "Cihazın fiziksel parçalarının tümü. Klavye ve ekran dokunulabilir fiziksel parçalardır."
+  },
+  {
+    "soru": "Cihazın yapacağı işleri tanımlayan programlar Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Sorunu ayırma",
+      "Yazılım",
+      "İşlemci",
+      "Giriş birimi"
+    ],
+    "dogru": 1,
+    "aciklama": "Cihazın yapacağı işleri tanımlayan programlar. Program komutlarıyla işi yürütür; fiziksel parça değildir."
+  },
+  {
+    "soru": "Bilgisayara veri gönderen parça Hangi terimle karşılanır?",
+    "secenekler": [
+      "İşlemci",
+      "Donanım",
+      "Dokunmatik ekran",
+      "Giriş birimi"
+    ],
+    "dogru": 3,
+    "aciklama": "Bilgisayara veri gönderen parça. Ses, mikrofondan sisteme girer."
+  },
+  {
+    "soru": "İşlem sonucunu kullanıcıya ulaştıran parça Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Çıkış birimi",
+      "İşlemci",
+      "Giriş birimi",
+      "Donanım"
+    ],
+    "dogru": 0,
+    "aciklama": "İşlem sonucunu kullanıcıya ulaştıran parça. Yazıcı sistemin ürettiği sonucu dışarı verir."
+  },
+  {
+    "soru": "Görüntü verme ve dokunuş algılamayı birleştiren parça Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Dokunmatik ekran",
+      "RAM",
+      "İşletim sistemi",
+      "Çıkış birimi"
+    ],
+    "dogru": 0,
+    "aciklama": "Görüntü verme ve dokunuş algılamayı birleştiren parça. Aynı parça iki yönde iş yapar."
+  },
+  {
+    "soru": "Program komutlarını yürüten donanım Hangi terimle karşılanır?",
+    "secenekler": [
+      "İşlem",
+      "İşlemci",
+      "Uygulama",
+      "Kalıcı depolama"
+    ],
+    "dogru": 1,
+    "aciklama": "Program komutlarını yürüten donanım. Komutları yerine getiren parça işlemcidir."
+  },
+  {
+    "soru": "Çalışan program ve veriler için geçici bellek Hangi kavramı tarif eder?",
+    "secenekler": [
+      "RAM",
+      "Dokunmatik ekran",
+      "İşlemci",
+      "İşletim sistemi"
+    ],
+    "dogru": 0,
+    "aciklama": "Çalışan program ve veriler için geçici bellek. Çalışan işlem, geçici bellekte yer kullanır."
+  },
+  {
+    "soru": "Kaydedilmiş bilgiyi cihaz kapalıyken de saklayan birim Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Uygulama",
+      "İşlem",
+      "Dokunmatik ekran",
+      "Kalıcı depolama"
+    ],
+    "dogru": 3,
+    "aciklama": "Kaydedilmiş bilgiyi cihaz kapalıyken de saklayan birim. Kaydedilen veri kalıcı birimde tutulmuştur."
+  },
+  {
+    "soru": "Cihaz kaynaklarını, dosyaları ve uygulamaları düzenleyen temel yazılım Hangi terimle karşılanır?",
+    "secenekler": [
+      "İşlem",
+      "Kalıcı depolama",
+      "Veriyi kaydetme",
+      "İşletim sistemi"
+    ],
+    "dogru": 3,
+    "aciklama": "Cihaz kaynaklarını, dosyaları ve uygulamaları düzenleyen temel yazılım. İşletim sistemi donanım ve uygulama arasında iş düzenler."
+  },
+  {
+    "soru": "Çizim veya metin gibi belirli işi yapan yazılım Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Uygulama",
+      "İşletim sistemi",
+      "Sorunu ayırma",
+      "Görüntü"
+    ],
+    "dogru": 0,
+    "aciklama": "Çizim veya metin gibi belirli işi yapan yazılım. Belirli görev için açılan program uygulamadır."
+  },
+  {
+    "soru": "Girdiye kural veya komut uygulama Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Görüntü",
+      "Uygulama",
+      "İşlem",
+      "İşletim sistemi"
+    ],
+    "dogru": 2,
+    "aciklama": "Girdiye kural veya komut uygulama. Toplama ve sonuç üretme işlem aşamasıdır."
+  },
+  {
+    "soru": "Dosyayı daha sonra erişmek için kalıcı bir yere yazma Hangi terimle karşılanır?",
+    "secenekler": [
+      "Donanım",
+      "İşlem",
+      "Görüntü",
+      "Veriyi kaydetme"
+    ],
+    "dogru": 3,
+    "aciklama": "Dosyayı daha sonra erişmek için kalıcı bir yere yazma. Kaydetmek açık programın ötesinde dosyayı saklar."
+  },
+  {
+    "soru": "Bir çıkış biriminin kullanıcının gözüne ilettiği sonuç Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Görüntü",
+      "İşlem",
+      "İşletim sistemi",
+      "Giriş birimi"
+    ],
+    "dogru": 0,
+    "aciklama": "Bir çıkış biriminin kullanıcının gözüne ilettiği sonuç. Bu örnekte gösterilen sonuç görsel çıktıdır."
+  },
+  {
+    "soru": "İşlenmiş ses bilgisinin hoparlör veya kulaklıktan duyulması Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "İşlem",
+      "Ses çıkışı",
+      "Donanım",
+      "Sorunu ayırma"
+    ],
+    "dogru": 1,
+    "aciklama": "İşlenmiş ses bilgisinin hoparlör veya kulaklıktan duyulması. Daha önceki girdi şimdi çıkış olarak duyulur."
+  },
+  {
+    "soru": "Görülen sorun için donanım, ayar veya uygulamayı ayrı gözden geçirme Hangi terimle karşılanır?",
+    "secenekler": [
+      "Çıkış birimi",
+      "Sorunu ayırma",
+      "Dokunmatik ekran",
+      "Veriyi kaydetme"
+    ],
+    "dogru": 1,
+    "aciklama": "Görülen sorun için donanım, ayar veya uygulamayı ayrı gözden geçirme. Güvenli ilk gözlem sorunun yerini daraltır."
+  },
+  {
+    "soru": "Öğrenci çıkarılabilir klavye ve ekranı gösteriyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "İşlemci",
+      "Veriyi kaydetme",
+      "Donanım",
+      "Giriş birimi"
+    ],
+    "dogru": 2,
+    "aciklama": "Klavye ve ekran dokunulabilir fiziksel parçalardır."
+  },
+  {
+    "soru": "Sınıf çizim yapmak için tablette bir program çalıştırıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "İşlemci",
+      "Sorunu ayırma",
+      "Giriş birimi",
+      "Yazılım"
+    ],
+    "dogru": 3,
+    "aciklama": "Program komutlarıyla işi yürütür; fiziksel parça değildir."
+  },
+  {
+    "soru": "Öğrenci dışarıdaki sesi mikrofondan kayda alıyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "İşlemci",
+      "Giriş birimi",
+      "Dokunmatik ekran",
+      "Donanım"
+    ],
+    "dogru": 1,
+    "aciklama": "Ses, mikrofondan sisteme girer."
+  },
+  {
+    "soru": "Öğrenci çizimini kâğıtta görmek için yazıcı kullanıyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Donanım",
+      "Çıkış birimi",
+      "Giriş birimi",
+      "İşlemci"
+    ],
+    "dogru": 1,
+    "aciklama": "Yazıcı sistemin ürettiği sonucu dışarı verir."
+  },
+  {
+    "soru": "Bir ekranda kitap kapağını görüp simgesine dokunarak açıyorsun. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "İşletim sistemi",
+      "Çıkış birimi",
+      "Dokunmatik ekran",
+      "RAM"
+    ],
+    "dogru": 2,
+    "aciklama": "Aynı parça iki yönde iş yapar."
+  },
+  {
+    "soru": "Hesap makinesi uygulamasının verilen sayılara toplama işlemi uygulaması için cihaz çalışıyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Uygulama",
+      "İşlemci",
+      "Kalıcı depolama",
+      "İşlem"
+    ],
+    "dogru": 1,
+    "aciklama": "Komutları yerine getiren parça işlemcidir."
+  },
+  {
+    "soru": "Kaydedilmemiş açık dosya uygulama kapatılmadan önce kullanılıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "İşletim sistemi",
+      "İşlemci",
+      "RAM",
+      "Dokunmatik ekran"
+    ],
+    "dogru": 2,
+    "aciklama": "Çalışan işlem, geçici bellekte yer kullanır."
+  },
+  {
+    "soru": "Bilgisayarı ertesi gün açınca dün kaydedilen dosya duruyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Dokunmatik ekran",
+      "Kalıcı depolama",
+      "İşlem",
+      "Uygulama"
+    ],
+    "dogru": 1,
+    "aciklama": "Kaydedilen veri kalıcı birimde tutulmuştur."
+  },
+  {
+    "soru": "Aynı ayar bölümünden fareyi, sesi ve dosyaları yönetiyorsun. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "İşletim sistemi",
+      "İşlem",
+      "Veriyi kaydetme",
+      "Kalıcı depolama"
+    ],
+    "dogru": 0,
+    "aciklama": "İşletim sistemi donanım ve uygulama arasında iş düzenler."
+  },
+  {
+    "soru": "Ekranda metnini yazmak için yalnız kelime işlemciyi açıyorsun. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "İşletim sistemi",
+      "Sorunu ayırma",
+      "Görüntü",
+      "Uygulama"
+    ],
+    "dogru": 3,
+    "aciklama": "Belirli görev için açılan program uygulamadır."
+  },
+  {
+    "soru": "Program iki sayının toplamını hesaplıyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Görüntü",
+      "Uygulama",
+      "İşlem",
+      "İşletim sistemi"
+    ],
+    "dogru": 2,
+    "aciklama": "Toplama ve sonuç üretme işlem aşamasıdır."
+  },
+  {
+    "soru": "Bir öğrenci dosyanın adını belirleyip doğru klasöre kaydediyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "İşlem",
+      "Veriyi kaydetme",
+      "Görüntü",
+      "Donanım"
+    ],
+    "dogru": 1,
+    "aciklama": "Kaydetmek açık programın ötesinde dosyayı saklar."
+  },
+  {
+    "soru": "Düzenlenen resim ekranda değişiklikten sonra görünür. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "İşlem",
+      "İşletim sistemi",
+      "Görüntü",
+      "Giriş birimi"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte gösterilen sonuç görsel çıktıdır."
+  },
+  {
+    "soru": "Kaydedilen öyküyü playback ile hoparlörden dinliyorsun. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "İşlem",
+      "Sorunu ayırma",
+      "Donanım",
+      "Ses çıkışı"
+    ],
+    "dogru": 3,
+    "aciklama": "Daha önceki girdi şimdi çıkış olarak duyulur."
+  },
+  {
+    "soru": "Fotoğraf açılırken ses gelmemesi yüzünden cihazın tümünü arızalı saymak yerine medya ayarını kontrol ediyorsun. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Çıkış birimi",
+      "Sorunu ayırma",
+      "Veriyi kaydetme",
+      "Dokunmatik ekran"
+    ],
+    "dogru": 1,
+    "aciklama": "Güvenli ilk gözlem sorunun yerini daraltır."
+  },
+  {
+    "soru": "Ekranda yazıyı görüyorsun ama klavye yeni harf eklemiyor. Hangi gözlem görüntü çıkışı ile giriş sorununu ayırır?",
+    "secenekler": [
+      "Ekran çalışıyorsa klavye de kesin sağlamdır",
+      "Her klavye sorunu kalıcı diskin dolu olmasıdır",
+      "Ekranın çalışması yazı girişinin çalıştığını kanıtlamaz",
+      "Yazının görünmesi yalnız ses çıkışı olduğunu gösterir"
+    ],
+    "dogru": 2,
+    "aciklama": "Aynı sistemde ekran çıkışı ve klavye girişi farklı birimlerdir."
+  },
+  {
+    "soru": "Bir çizim uygulaması kapanınca kaydedilmemiş boyamalar kayboldu, dosyanın eski sürümü açılabiliyor. Ne açıklayabilir?",
+    "secenekler": [
+      "İşlemci bütün turu bir klasöre kendiliğinden kopyaladı",
+      "Girdi birimi eski çizimi çevrim içi yükledi",
+      "Ekran boyamaları dışarı aktardı, eski çizim RAM’de kaldı",
+      "Yeni çalışma geçici kaldı, eski sürüm kalıcı olarak kaydedilmişti"
+    ],
+    "dogru": 3,
+    "aciklama": "Geçici çalışma ile kalıcı kayda yazılan eski dosya farklıdır."
+  },
+  {
+    "soru": "Cihaz sesi kaydedebiliyor ancak kulaklıktan duyamıyorsun. Hangi inceleme ilk adım için doğrudan uygundur?",
+    "secenekler": [
+      "Bütün eski kayıtların silinmesini bekle",
+      "Kayıt programını kaldırmadan önce konumu değiştir",
+      "Ses çıkışı olarak doğru kulaklığın seçilip seçilmediğini kontrol et",
+      "Mikrofonu çıkış birimi olarak yeniden adlandır"
+    ],
+    "dogru": 2,
+    "aciklama": "Başarılı kayıt, girdi tarafının çalıştığını düşündürür; duyulmayan sesi anlamak için çıkış seçimini incelemek uygundur."
+  },
+  {
+    "soru": "I. Öğrenci çizimini kâğıtta görmek için yazıcı kullanıyor.\nII. Aynı ayar bölümünden fareyi, sesi ve dosyaları yönetiyorsun.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Çıkış birimi. II — İşletim sistemi.",
+      "I — Çıkış birimi. II — İşlemci.",
+      "I — Giriş birimi. II — İşletim sistemi.",
+      "I — İşletim sistemi. II — Çıkış birimi."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Yazıcı sistemin ürettiği sonucu dışarı verir. II. İşletim sistemi donanım ve uygulama arasında iş düzenler."
+  },
+  {
+    "soru": "I. Bir ekranda kitap kapağını görüp simgesine dokunarak açıyorsun.\nII. Bir öğrenci dosyanın adını belirleyip doğru klasöre kaydediyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Dokunmatik ekran. II — Veriyi kaydetme.",
+      "I — Çıkış birimi. II — RAM.",
+      "I — RAM. II — Veriyi kaydetme.",
+      "I — Dokunmatik ekran. II — İşletim sistemi."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Aynı parça iki yönde iş yapar. II. Kaydetmek açık programın ötesinde dosyayı saklar."
+  },
+  {
+    "soru": "I. Hesap makinesi uygulamasının verilen sayılara toplama işlemi uygulaması için cihaz çalışıyor.\nII. Ekranda metnini yazmak için yalnız kelime işlemciyi açıyorsun.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Uygulama. II — Kalıcı depolama.",
+      "I — İşlemci. II — Yazılım.",
+      "I — İşlemci. II — Uygulama.",
+      "I — İşlem. II — Uygulama."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Komutları yerine getiren parça işlemcidir. II. Belirli görev için açılan program uygulamadır."
+  },
+  {
+    "soru": "I. Kaydedilmemiş açık dosya uygulama kapatılmadan önce kullanılıyor.\nII. Bir öğrenci dosyanın adını belirleyip doğru klasöre kaydediyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — RAM. II — Dokunmatik ekran.",
+      "I — Veriyi kaydetme. II — RAM.",
+      "I — İşlemci. II — Veriyi kaydetme.",
+      "I — RAM. II — Veriyi kaydetme."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Çalışan işlem, geçici bellekte yer kullanır. II. Kaydetmek açık programın ötesinde dosyayı saklar."
+  },
+  {
+    "soru": "I. Bilgisayarı ertesi gün açınca dün kaydedilen dosya duruyor.\nII. Fotoğraf açılırken ses gelmemesi yüzünden cihazın tümünü arızalı saymak yerine medya ayarını kontrol ediyorsun.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Kalıcı depolama. II — Sorunu ayırma.",
+      "I — İşlem. II — Sorunu ayırma.",
+      "I — Uygulama. II — İşlem.",
+      "I — Kalıcı depolama. II — Dokunmatik ekran."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Kaydedilen veri kalıcı birimde tutulmuştur. II. Güvenli ilk gözlem sorunun yerini daraltır."
+  },
+  {
+    "soru": "I. Aynı ayar bölümünden fareyi, sesi ve dosyaları yönetiyorsun.\nII. Düzenlenen resim ekranda değişiklikten sonra görünür.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — İşletim sistemi. II — Görüntü.",
+      "I — Görüntü. II — Kalıcı depolama.",
+      "I — İşletim sistemi. II — İşlem.",
+      "I — Veriyi kaydetme. II — Görüntü."
+    ],
+    "dogru": 0,
+    "aciklama": "I. İşletim sistemi donanım ve uygulama arasında iş düzenler. II. Bu örnekte gösterilen sonuç görsel çıktıdır."
+  },
+  {
+    "soru": "I. Ekranda metnini yazmak için yalnız kelime işlemciyi açıyorsun.\nII. Fotoğraf açılırken ses gelmemesi yüzünden cihazın tümünü arızalı saymak yerine medya ayarını kontrol ediyorsun.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Sorunu ayırma. II — Uygulama.",
+      "I — Uygulama. II — İşletim sistemi.",
+      "I — Görüntü. II — Sorunu ayırma.",
+      "I — Uygulama. II — Sorunu ayırma."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Belirli görev için açılan program uygulamadır. II. Güvenli ilk gözlem sorunun yerini daraltır."
+  },
+  {
+    "soru": "I. Program iki sayının toplamını hesaplıyor.\nII. Öğrenci dışarıdaki sesi mikrofondan kayda alıyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — İşlem. II — Görüntü.",
+      "I — Uygulama. II — İşletim sistemi.",
+      "I — İşletim sistemi. II — Giriş birimi.",
+      "I — İşlem. II — Giriş birimi."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Toplama ve sonuç üretme işlem aşamasıdır. II. Ses, mikrofondan sisteme girer."
+  },
+  {
+    "soru": "I. Bir öğrenci dosyanın adını belirleyip doğru klasöre kaydediyor.\nII. Öğrenci çıkarılabilir klavye ve ekranı gösteriyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Görüntü. II — Donanım.",
+      "I — Veriyi kaydetme. II — Donanım.",
+      "I — Veriyi kaydetme. II — İşletim sistemi.",
+      "I — Donanım. II — İşlem."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Kaydetmek açık programın ötesinde dosyayı saklar. II. Klavye ve ekran dokunulabilir fiziksel parçalardır."
+  },
+  {
+    "soru": "I. Düzenlenen resim ekranda değişiklikten sonra görünür.\nII. Öğrenci dışarıdaki sesi mikrofondan kayda alıyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Görüntü. II — Giriş birimi.",
+      "I — Görüntü. II — İşletim sistemi.",
+      "I — İşlem. II — Giriş birimi.",
+      "I — Giriş birimi. II — Görüntü."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Bu örnekte gösterilen sonuç görsel çıktıdır. II. Ses, mikrofondan sisteme girer."
+  },
+  {
+    "soru": "I. Kaydedilen öyküyü playback ile hoparlörden dinliyorsun.\nII. Hesap makinesi uygulamasının verilen sayılara toplama işlemi uygulaması için cihaz çalışıyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — İşlem. II — Donanım.",
+      "I — Ses çıkışı. II — İşlemci.",
+      "I — Ses çıkışı. II — Sorunu ayırma.",
+      "I — Donanım. II — İşlemci."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Daha önceki girdi şimdi çıkış olarak duyulur. II. Komutları yerine getiren parça işlemcidir."
+  },
+  {
+    "soru": "I. Fotoğraf açılırken ses gelmemesi yüzünden cihazın tümünü arızalı saymak yerine medya ayarını kontrol ediyorsun.\nII. Öğrenci çizimini kâğıtta görmek için yazıcı kullanıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Sorunu ayırma. II — Ses çıkışı.",
+      "I — Sorunu ayırma. II — Çıkış birimi.",
+      "I — Veriyi kaydetme. II — Çıkış birimi.",
+      "I — Çıkış birimi. II — Dokunmatik ekran."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Güvenli ilk gözlem sorunun yerini daraltır. II. Yazıcı sistemin ürettiği sonucu dışarı verir."
+  },
+  {
+    "soru": "Bir dokunmatik ekranda çizim görülüyor ve öğrenci parmağıyla çizgi ekliyor.\nBu parçayı hangi işlev açıklıyor?",
+    "secenekler": [
+      "Giriş birimi",
+      "Çıkış birimi",
+      "Dokunmatik ekran",
+      "İşletim sistemi"
+    ],
+    "dogru": 2,
+    "aciklama": "Hem görüntü çıkarıyor hem dokunuşu girdi olarak alıyor."
+  },
+  {
+    "soru": "Bir dokunmatik ekranda çizim görülüyor ve öğrenci parmağıyla çizgi ekliyor.\nÇizim programının kendi görevi hangi alandadır?",
+    "secenekler": [
+      "İşlemci",
+      "İşletim sistemi",
+      "Kalıcı depolama",
+      "Uygulama"
+    ],
+    "dogru": 3,
+    "aciklama": "Program çizim gibi belirli bir işi yapar."
+  },
+  {
+    "soru": "Öğrenci dosya kaydetmeden bilgisayarı kapattı. Arkadaşı kaydettiği dosyayı ertesi gün açtı.\nAçılan dosya nerede tutuldu?",
+    "secenekler": [
+      "Kalıcı depolama",
+      "İşlemci",
+      "RAM",
+      "İşletim sistemi"
+    ],
+    "dogru": 0,
+    "aciklama": "Kalıcı kayıt kapanmadan sonra yeniden kullanılabilir."
+  },
+  {
+    "soru": "Öğrenci dosya kaydetmeden bilgisayarı kapattı. Arkadaşı kaydettiği dosyayı ertesi gün açtı.\nKaydedilmemiş çalışmanın açıkken kullanabildiği bellek hangisidir?",
+    "secenekler": [
+      "Dokunmatik ekran",
+      "RAM",
+      "Kalıcı depolama",
+      "Yazılım"
+    ],
+    "dogru": 1,
+    "aciklama": "RAM çalışma anında veri tutar, kalıcı kayıt yerine geçmez."
+  },
+  {
+    "soru": "Mikrofona konuşuldu, sistem kaydı hazırladı, kulaklık sesi duyurdu.\nİlk araç hangi sınıftadır?",
+    "secenekler": [
+      "Giriş birimi",
+      "İşletim sistemi",
+      "Çıkış birimi",
+      "Dokunmatik ekran"
+    ],
+    "dogru": 0,
+    "aciklama": "Mikrofon sesi cihazın içine gönderir."
+  },
+  {
+    "soru": "Mikrofona konuşuldu, sistem kaydı hazırladı, kulaklık sesi duyurdu.\nSon araç hangi sonucu verir?",
+    "secenekler": [
+      "İşlem",
+      "Veriyi kaydetme",
+      "Ses çıkışı",
+      "Görüntü"
+    ],
+    "dogru": 2,
+    "aciklama": "Kulaklık işlenmiş ses bilgisini kullanıcıya ulaştırır."
+  },
+  {
+    "soru": "Ayar menüsünden yazıcıyı seçip metin uygulamasından bir sayfa yazdırıyorsun.\nAyarların genel yönetiminde hangi yazılım görevlidir?",
+    "secenekler": [
+      "Uygulama",
+      "İşlemci",
+      "Kalıcı depolama",
+      "İşletim sistemi"
+    ],
+    "dogru": 3,
+    "aciklama": "İşletim sistemi donanım ve uygulamanın kullanımını düzenler."
+  },
+  {
+    "soru": "Ayar menüsünden yazıcıyı seçip metin uygulamasından bir sayfa yazdırıyorsun.\nKâğıt sayfayı hangi parça oluşturur?",
+    "secenekler": [
+      "Çıkış donanımı olan yazıcı",
+      "Giriş donanımı olan klavye",
+      "Girdi algılayan mikrofon",
+      "Çalışma belleği olan RAM"
+    ],
+    "dogru": 0,
+    "aciklama": "Yazıcı belgeyi kâğıtta dışarı verir."
+  },
+  {
+    "soru": "Sınıfta çevrim dışı çizim programı açık ama ekran ses vermiyor. Görev sessiz bir afiş çizmek.\nÖncelikle hangi sonuca varılabilir?",
+    "secenekler": [
+      "Kalıcı kayıt mümkün değildir",
+      "Program kesinlikle internet ister",
+      "Görev için ses çıkışı şart değildir",
+      "Ekran görüntü veremeyecektir"
+    ],
+    "dogru": 2,
+    "aciklama": "Afiş çizmek görüntü ve düzenleme gerektirir, ses gerektiği söylenmiyor."
+  },
+  {
+    "soru": "Sınıfta çevrim dışı çizim programı açık ama ekran ses vermiyor. Görev sessiz bir afiş çizmek.\nBaşka görev için ses sorunu varsa önce ne yapılabilir?",
+    "secenekler": [
+      "Tüm belgeleri silmek",
+      "Bilgisayarı ıslak elle yeniden başlatmak",
+      "Ses ve çıkış ayarını yetişkinle kontrol etmek",
+      "Kasayı açıp işlemciyi sökmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Güvenli ayar denetimi, donanımın içini açmadan sorunu daraltır."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

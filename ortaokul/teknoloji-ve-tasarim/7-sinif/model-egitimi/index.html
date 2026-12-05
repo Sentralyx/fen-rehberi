@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yapay Zekâ Modeli İçin Veri Toplama ve Eğitme – 7. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Kişisel olmayan iki ya da daha çok görsel sınıf için veri topla, yaşa uygun araçla model eğit, test et ve sonuçları kaydet.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>7. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/7-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/7-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/7-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/7-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/7-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/7-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">‹ 7. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🤖</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="7. Sınıf Teknoloji ve Tasarım">Yapay Zekâ Modeli İçin Veri Toplama ve Eğitme</h1></div>
+      <p>Kişisel olmayan iki ya da daha çok görsel sınıf için veri topla, yaşa uygun araçla model eğit, test et ve sonuçları kaydet.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<h3>Süreç</h3>
+<p>Soru → sınıfları belirle → veri topla → etiketle → eğit → <strong>yeni</strong> görsellerle test → hata kaydı → veriyi iyileştir.</p>
+<h3>İyi veri</h3>
+<ul>
+<li>En az iki sınıf (örneğin silgi ve kalemtıraş)</li>
+<li>Her sınıfta dengeli sayıda örnek</li>
+<li>Farklı açı, ışık, arka plan, uzaklık</li>
+<li>Doğru etiket</li>
+<li><strong>Yüz, ad, adres, okul numarası yok</strong></li>
+</ul>
+<h3>Eğitim ve test ayrımı</h3>
+<p>Eğitimde kullanılan fotoğrafla test yapmak başarıyı olduğundan iyi gösterir. Test örnekleri ayrı tutulur.</p>
+<h3>Sonucu hesapla</h3>
+<p>Doğruluk = doğru tahmin / toplam test. Sınıf sınıf da bak: toplam iyi olsa bir sınıf kötü olabilir.</p>
+<h3>Araç</h3>
+<p>Öğretmenin seçtiği, yaşa uygun ve mümkünse veriyi cihazda işleyen aracı kullan; hesap açma gerekiyorsa yetişkin yapar.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-egitim.svg" width="360" height="387" alt="Sınıf belirlemeden hata incelemeye uzanan model eğitim basamakları." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Model eğitim akışı <a href="/ortak/img/teknoloji/7/tt7-egitim.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Geri dönüşüm görsellerini ayırma bir sınıflandırma örneğidir.</li><li>Meyve olgunluğu görsel veriyle tahmin edilebilir ama yanılabilir.</li><li>Aynı bardağın gölgede ve güneşte farklı görünmesi veri çeşitliliğini gerektirir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Veri sorunu</th><th scope="col">Olası sonuç</th></tr></thead><tbody><tr><th scope="row">Hep aynı arka plan</th><td>Model arka planı öğrenebilir</td></tr><tr><th scope="row">Sınıf sayıları dengesiz</th><td>Çoğunluğa eğilim</td></tr><tr><th scope="row">Yanlış etiket</th><td>Yanlış örüntü</td></tr><tr><th scope="row">Testte eğitim fotoğrafı</th><td>Şişirilmiş başarı</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Silgi-kalemtıraş modeli</h3><p>İki nesne sınıfı.</p><ol><li>Her sınıftan 30 eğitim, ayrı 10 test görseli planla</li><li>Farklı arka plan/ışık kullan</li><li>Etiket kontrolü</li><li>Eğit</li><li>Testte tahminleri tabloya yaz</li></ol><p><strong>Sonuç:</strong> 20 testin 17&#x27;si doğruysa %85; silgi 9/10, kalemtıraş 8/10 ayrıca yazılır.</p><h3>Hata inceleme</h3><p>Mavi silgi hep kalemtıraş sanılıyor.</p><ol><li>Yanlışları topla</li><li>Ortak özellik bul</li><li>Eğitimde mavi silgi var mı bak</li><li>Farklı mavi örnek ekle</li><li>Yeni testle ölç</li></ol><p><strong>Sonuç:</strong> Eksik çeşitlilik giderildikten sonra başarı ayrı testte yeniden ölçülür.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<h3>Nesne tanıyan model</h3><p><strong>Malzemeler:</strong> İki güvenli küçük nesne, kamera ya da çizim kartları, kayıt tablosu</p><ol><li>Soru ve sınıf yaz</li><li>Kişisiz görseller topla</li><li>Eğit</li><li>Ayrı testle dene</li><li>Hataları sınıflandır</li><li>İyileştir</li><li>Karşılaştır</li></ol><p><strong>Güvenlik:</strong> Yüz ve kişisel eşya kimliği çekilmez; araç ve hesap öğretmen denetiminde.</p><p><strong>Ölçüt:</strong> Veri çeşitli ve dengeli mi; test ayrı ve kayıtlı mı?</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<h3>Sınıflandırıcı dosyası</h3><p>İki geri dönüşüm simgesi ya da iki yaprak çizimi sınıfı için veri planı, test tablosu, hata analizi ve sınır beyanı hazırla.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Eğitim ve test görselleri neden ayrı olmalı?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Model daha önce gördüğünü hatırlayabilir; yeni örnekler genellemeyi ölçer.</p><p>Genelleme açıklanmalı.</p></details><p>Model hep beyaz fonda eğitildi. Ne beklersin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Fon değişince hata artabilir; çeşitli fonlarla veri ekler ve ayrı test ederim.</p><p>Neden-çözüm.</p></details><p>Gizliliğe uygun veri seti nasıl olur?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Yüz, ad, adres içermeyen izinli nesne ya da çizim görselleri; gereksiz meta veri yok.</p><p>En az iki önlem.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Çok benzer 100 fotoğraf yeterli çeşitliliktir. <strong>Doğrusu:</strong> Açı, ışık, fon, örnek farkı gerekir.</li><li><strong>Yanlış:</strong> Yüksek doğruluk her koşulda başarı demektir. <strong>Doğrusu:</strong> Test koşulu ve sınıf hataları bakılır.</li><li><strong>Yanlış:</strong> Eğitim görseliyle test güvenilirdir. <strong>Doğrusu:</strong> Yeni veri gerekir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/yz-ve-algoritma/">Yapay Zekâ, Algoritma ve Akıllı Ürünler</a></li><li aria-current="page">Yapay Zekâ Modeli İçin Veri Toplama ve Eğitme</li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/istem-muhendisligi/">İstem Mühendisliği ile Bilgi Toplama</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/kurumsal-kimlik/">Yapay Zekâ Araçlarıyla Kurumsal Kimlik Seti</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/yapay-zeka-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/202651415165252-teknotasardöp.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Sınıflar, çeşitli ve dengeli etiketli veri gerekir.</li>
+            <li>Eğitim ve test ayrı tutulur.</li>
+            <li>Doğruluk genel ve sınıf bazında kaydedilir.</li>
+            <li>Hata analizi, mahremiyet ve araç güvenliği zorunludur.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Modelin öğrenmesi için kullanılan örnek?",
+    "secenekler": [
+      "Afiş",
+      "Eğitim verisi",
+      "Parola",
+      "Fatura"
+    ],
+    "dogru": 1,
+    "aciklama": "Model ağırlıklarını bu örneklerden çıkardığı örüntülere göre ayarlar."
+  },
+  {
+    "soru": "Eğitilmiş modeli ölçen yeni örnekler?",
+    "secenekler": [
+      "Etiket kâğıdı yalnız",
+      "Logo",
+      "Test verisi",
+      "Menü"
+    ],
+    "dogru": 2,
+    "aciklama": "Modelin daha önce görmediği örnekler gerçek genelleme yeteneğini gösterir."
+  },
+  {
+    "soru": "Görsele sınıf adı verme?",
+    "secenekler": [
+      "Etiketleme",
+      "Boyama",
+      "Ölçekleme",
+      "Sıkıştırma"
+    ],
+    "dogru": 0,
+    "aciklama": "Etiket, modele o görselin hangi gruba ait olduğunu bildirir."
+  },
+  {
+    "soru": "En az kaç farklı sınıfla ayırma denemesi anlamlıdır?",
+    "secenekler": [
+      "0",
+      "Yalnız 1 kopya",
+      "2",
+      "100 zorunlu"
+    ],
+    "dogru": 2,
+    "aciklama": "Ayırt etme işi için en azından birbirinden farklı iki seçenek bulunmalıdır."
+  },
+  {
+    "soru": "Doğruluk hesabı?",
+    "secenekler": [
+      "Yanlış×renk",
+      "Toplam−süre",
+      "Doğru/toplam",
+      "Sınıf+ad"
+    ],
+    "dogru": 2,
+    "aciklama": "Doğru tahmin sayısı toplam deneme sayısına bölünür."
+  },
+  {
+    "soru": "Veri çeşitliliği örneği?",
+    "secenekler": [
+      "Aynı dosyayı kopyalama",
+      "Farklı ışık ve açı",
+      "Aynı fon tek",
+      "Yazı büyütme"
+    ],
+    "dogru": 1,
+    "aciklama": "Nesne farklı koşullarda gösterilince model tek bir görünüme takılmaz."
+  },
+  {
+    "soru": "Mahremiyet için görselde olmaması gereken?",
+    "secenekler": [
+      "Silgi",
+      "Yüz ve adres",
+      "Yaprak çizimi",
+      "Geometri şekli"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu bilgiler görseldeki kişiyi ya da yaşadığı yeri tanımlar."
+  },
+  {
+    "soru": "Dengeli veri?",
+    "secenekler": [
+      "Sınıflarda benzer örnek sayısı",
+      "Bütün fotoğrafların yalnızca tek bir sınıfta toplanmış olması",
+      "Etiket yok",
+      "Test eğitim"
+    ],
+    "dogru": 0,
+    "aciklama": "Sınıflar benzer sayıda olunca model çoğunluk sınıfına yaslanmaya daha az eğilir."
+  },
+  {
+    "soru": "Yanlış etiket ne yapar?",
+    "secenekler": [
+      "Garantili iyileştirir",
+      "Veriyi siler",
+      "Modeli yanlış yönlendirebilir",
+      "Testi gereksizleştirir"
+    ],
+    "dogru": 2,
+    "aciklama": "Model yanlış adı doğru sanıp benzer nesneleri de öyle sınıflar."
+  },
+  {
+    "soru": "Test tablosunda?",
+    "secenekler": [
+      "Aracı kullanan öğrencinin parolası ve giriş saati",
+      "Gerçek sınıf ve tahmin",
+      "Not",
+      "Ev"
+    ],
+    "dogru": 1,
+    "aciklama": "Gerçek ile tahmin yan yana yazılınca hangi örnekte yanıldığı görülür."
+  },
+  {
+    "soru": "Hata analizi?",
+    "secenekler": [
+      "Yanlışların ortak nedenini incelemek",
+      "Silmek",
+      "Yanlış çıkan örnekleri tablodan çıkarıp gizlemek",
+      "Alkış"
+    ],
+    "dogru": 0,
+    "aciklama": "Hataların ortak yanı bulunursa veride neyin eksik olduğu anlaşılır."
+  },
+  {
+    "soru": "Eğitimden sonra?",
+    "secenekler": [
+      "Hemen herkese satmak",
+      "Ayrı testle denemek",
+      "Veriyi unut",
+      "Etiketi sil"
+    ],
+    "dogru": 1,
+    "aciklama": "Başarı ancak eğitimde kullanılmamış örneklerle ölçülebilir."
+  },
+  {
+    "soru": "20 testte 15 doğru yüzde?",
+    "secenekler": [
+      "15",
+      "80",
+      "75",
+      "25"
+    ],
+    "dogru": 2,
+    "aciklama": "15 / 20 = 0,75 olduğundan doğruluk yüzde 75'tir."
+  },
+  {
+    "soru": "Hesap gerektiren araçta çocuk?",
+    "secenekler": [
+      "Sahte yaş",
+      "Giriş için sınıf arkadaşının parolasını ödünç alması",
+      "Paylaşımlı sır",
+      "Yetişkin/öğretmen yönlendirmesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Hesap açma koşullarını ve veri iznini yetişkin değerlendirmelidir."
+  },
+  {
+    "soru": "Eğitim amacı baştan nasıl?",
+    "secenekler": [
+      "Rastgele resim",
+      "Yalnız renk",
+      "Gizli kişi",
+      "Net soru ve sınıflar"
+    ],
+    "dogru": 3,
+    "aciklama": "Neyin neden ayrılacağı belli olunca toplanacak veri de belirlenir."
+  },
+  {
+    "soru": "30 testte 24 doğru.",
+    "secenekler": [
+      "%80",
+      "%24",
+      "%75",
+      "%6"
+    ],
+    "dogru": 0,
+    "aciklama": "24 / 30 = 0,80 eder."
+  },
+  {
+    "soru": "Silgi 18/20, kalemtıraş 10/20. En belirgin sorun?",
+    "secenekler": [
+      "Silgi",
+      "Eşit",
+      "Veri yok",
+      "Kalemtıraş sınıfı"
+    ],
+    "dogru": 3,
+    "aciklama": "Kalemtıraşta 20 örneğin yarısı yanlışken silgide yalnız ikisi yanlıştır."
+  },
+  {
+    "soru": "Aynı veri toplam doğruluk?",
+    "secenekler": [
+      "%90",
+      "%50",
+      "%28",
+      "%70"
+    ],
+    "dogru": 3,
+    "aciklama": "Toplam 28 doğru 40 denemeye bölününce 0,70 bulunur."
+  },
+  {
+    "soru": "Sınıf A 90, B 10 görsel.",
+    "secenekler": [
+      "Dengeli",
+      "Dengesiz",
+      "Test",
+      "Etiketsiz"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir sınıfta örnek ötekinin dokuz katıdır."
+  },
+  {
+    "soru": "Hep aynı masada A, aynı yerde B. Risk?",
+    "secenekler": [
+      "Nesne artar",
+      "Model masayı/ortamı öğrenebilir",
+      "Nesneler hep aynı yerde olduğu için sahada başarı kesinlikle yükselir",
+      "Veri yok"
+    ],
+    "dogru": 1,
+    "aciklama": "Yer ile sınıf birlikte değiştiğinden model nesne yerine zemini ipucu sanabilir."
+  },
+  {
+    "soru": "Test görseli eğitim kopyası.",
+    "secenekler": [
+      "Daha adil",
+      "Gerekli",
+      "Sızıntı; yeni görsel seç",
+      "Kopyanın etiketi büyük olasılıkla yanlıştır; adı değiştirilir"
+    ],
+    "dogru": 2,
+    "aciklama": "Modelin eğitimde gördüğü örnek, yeni durumlardaki başarısını ölçemez."
+  },
+  {
+    "soru": "Işık değişince hata.",
+    "secenekler": [
+      "Karanlıkta alınan test sonuçlarını tablodan çıkarıp başarıyı yeniden hesaplamak",
+      "Rengi tahmin",
+      "Sınıf birleştir",
+      "Farklı ışık verisi ekleyip yeni test"
+    ],
+    "dogru": 3,
+    "aciklama": "Eksik koşul eğitime eklenir ve etkisi ayrı örneklerle görülür."
+  },
+  {
+    "soru": "Veri setinde yüz fon var.",
+    "secenekler": [
+      "Kırpıp/yeniden güvenli çekim; izinsiz yükleme yapma",
+      "Yayınla",
+      "Fotoğraftaki kişiyi adıyla etiketleyip sınıf sayısını bir artırmak",
+      "Büyüt"
+    ],
+    "dogru": 0,
+    "aciklama": "Nesne sınıflamak için yüz gerekmez; izinsiz görüntü araca verilmemelidir."
+  },
+  {
+    "soru": "Sınıf adı «şey 1, şey 2».",
+    "secenekler": [
+      "Daha gizli",
+      "Açık ve tutarlı etiket kullan",
+      "Her eğitim turunda sınıf adlarını karıştırıp yeniden dağıtmak",
+      "Etiket sil"
+    ],
+    "dogru": 1,
+    "aciklama": "Anlamlı ve sabit adlar hem etiketlemeyi hem sonucu okumayı doğru kılar."
+  },
+  {
+    "soru": "Modelin güven puanı yüksek ama yanlış.",
+    "secenekler": [
+      "Güven doğruluk garantisi değil",
+      "Güven puanı yüksek olduğu için tahmin her zaman doğrudur",
+      "Veri sil",
+      "Pil"
+    ],
+    "dogru": 0,
+    "aciklama": "Puan modelin kendi eminliğini gösterir, gerçeği değil."
+  },
+  {
+    "soru": "Test sayısı 2 ve ikisi doğru.",
+    "secenekler": [
+      "%100 her koşul",
+      "Yeterli kesin",
+      "Eğitim yok",
+      "Kanıt çok sınırlı"
+    ],
+    "dogru": 3,
+    "aciklama": "İki deneme şansla da tutabileceği için geniş bir yargıya yetmez."
+  },
+  {
+    "soru": "Yanlışlar bulanık fotoğraflarda.",
+    "secenekler": [
+      "Tüm test yok",
+      "Bulanıklık koşulunu ayrı ele al",
+      "Bulanık görsellerin etiketlerini öteki sınıfla değiştirmek",
+      "Başarıyı 100"
+    ],
+    "dogru": 1,
+    "aciklama": "Sorun görüntü netliğinde yoğunlaştığı için o koşul ayrıca incelenmelidir."
+  },
+  {
+    "soru": "Yeni veri sonrası eski testle karşılaştır; ayrıca?",
+    "secenekler": [
+      "Daha önce görülmemiş ek test",
+      "Eğitim kopyası",
+      "Yanlışları sil",
+      "Yeni sonuçlar karışmasın diye test etiketlerini gizlemek"
+    ],
+    "dogru": 0,
+    "aciklama": "Eski sete göre ayarlama yapılmış olabilir; hiç görülmemiş örnek bunu sınar."
+  },
+  {
+    "soru": "Dengesiz setleri düzeltme?",
+    "secenekler": [
+      "Az sınıfa çeşitli doğru örnek eklemek",
+      "Çoğu yanlış etiket",
+      "Az örnekli sınıfın görsellerini testten de çıkarıp eşitlemek",
+      "Kopyayı yüzlerce"
+    ],
+    "dogru": 0,
+    "aciklama": "Eksik sınıf yeni ve farklı örneklerle güçlendirilince denge anlamlı olur."
+  },
+  {
+    "soru": "Veri toplarken telifli internet resmi.",
+    "secenekler": [
+      "Görselin köşesindeki filigranı kırpıp kendi çektiğin fotoğraf gibi yüklemek",
+      "Kullanım iznini kontrol et ya da kendin güvenli nesne çek",
+      "Kaynak sil",
+      "Satış"
+    ],
+    "dogru": 1,
+    "aciklama": "Başkasının görseli izne bağlıdır; kendi çekimin bu sorunu baştan çözer."
+  },
+  {
+    "soru": "Test: A 15 doğru/15, B 0/5. Genel doğruluk?",
+    "secenekler": [
+      "%75, fakat B tamamen başarısız",
+      "%100, çünkü A sınıfındaki bütün örnekler doğru",
+      "%50",
+      "%0"
+    ],
+    "dogru": 0,
+    "aciklama": "20 testin 15'i doğru olsa da B'nin hiçbiri tanınmamıştır."
+  },
+  {
+    "soru": "A 40 eğitim, B 40; ama A'nın 35'i aynı fotoğraf.",
+    "secenekler": [
+      "Mükemmel",
+      "B silinsin",
+      "A'daki aynı fotoğrafı daha da çoğaltıp B'den sayıca öne geçirmek gerekir",
+      "Sayısal denge çeşitlilik dengesi değildir"
+    ],
+    "dogru": 3,
+    "aciklama": "Aynı görselin tekrarları modele yeni görünüm öğretmez."
+  },
+  {
+    "soru": "Model beyaz bardakla çay bardağını renk üzerinden ayırıyor.",
+    "secenekler": [
+      "Beyazları sil",
+      "Testte yalnız beyaz bardakları kullanarak sonucun tutarlı çıkmasını sağlamak",
+      "Aynı renk farklı şekil örnekleriyle kısayolu sınamak",
+      "Etiket renk"
+    ],
+    "dogru": 2,
+    "aciklama": "Renk sabit tutulup biçim değişince modelin neye baktığı ortaya çıkar."
+  },
+  {
+    "soru": "Yeni veri sonrası eski test %80→%100 çünkü test görselleri eğitime eklendi.",
+    "secenekler": [
+      "Eski test artık bağımsız değil",
+      "Gerçek iyileşme kesin",
+      "Model kusursuz",
+      "Veri sızıntısı yok"
+    ],
+    "dogru": 0,
+    "aciklama": "Model sınandığı örnekleri öğrendiği için yükseliş genellemeyi kanıtlamaz."
+  },
+  {
+    "soru": "Doğruluk %92, 100 testte yanlış 8'in 7'si nadir sınıfta (10 örnek).",
+    "secenekler": [
+      "Her sınıfta da yüzde 92 doğru",
+      "%7",
+      "Nadir sınıfta yalnız %30 doğru",
+      "%80"
+    ],
+    "dogru": 2,
+    "aciklama": "Nadir sınıfın 10 örneğinden yalnız 3'ü tanınmıştır."
+  },
+  {
+    "soru": "Kamera yönü yatay veri, sahada dikey.",
+    "secenekler": [
+      "Kamera yanlış nesne",
+      "Test silin",
+      "Yön çeşitliliği eksik",
+      "Duygu"
+    ],
+    "dogru": 2,
+    "aciklama": "Model kameranın dikey tutulduğu görünümlerle hiç karşılaşmamıştır."
+  },
+  {
+    "soru": "İki öğrenci aynı yaprağı farklı etiket.",
+    "secenekler": [
+      "Rastgele",
+      "Anlaşmazlık bitsin diye o yaprağı iki sınıftan da süresiz silmek",
+      "Yazı tura",
+      "Sınıf tanımı ve uzman/kaynak kontrolü"
+    ],
+    "dogru": 3,
+    "aciklama": "Etiket tartışması sınıfın tanımı netleşip güvenilir bilgiye bakılarak çözülür."
+  },
+  {
+    "soru": "Test setini her kötü sonuçta seçerek değiştirmek.",
+    "secenekler": [
+      "Bilimsel",
+      "Seçici ölçüm; önceden ayrılmış set ve yeni set raporu",
+      "Kötü sonuçlu örnekler atılınca modelin gerçek doğruluğu da artmış olur",
+      "Koşul yok"
+    ],
+    "dogru": 1,
+    "aciklama": "Zor örnekleri sonradan elemek ölçümü olduğundan iyi gösterir."
+  },
+  {
+    "soru": "Model ev eşyalarını bulutta saklıyor; görseller adresli zarf içeriyor.",
+    "secenekler": [
+      "Yükleme öncesi veri çıkar, güvenli araç; izin",
+      "Zarfın üzerindeki adres okunuyorsa o görseli ayrı bir sınıf olarak yüklemek",
+      "Zarf büyüt",
+      "Herkese link"
+    ],
+    "dogru": 0,
+    "aciklama": "Kişisel bilgi araca ulaşmadan ayıklanırsa sızma olasılığı kalmaz."
+  },
+  {
+    "soru": "Kalem sınıfı yalnız yeni kalemler.",
+    "secenekler": [
+      "Aşınmış olanlar artık kalem sayılmaz; testte de kullanılmamalıdır",
+      "Etiket sil",
+      "Aşınmış/farklı kalem örnekleri ve test",
+      "Aynı kopya"
+    ],
+    "dogru": 2,
+    "aciklama": "Gerçek kullanımda görülecek eski kalemler eğitimde de temsil edilmelidir."
+  },
+  {
+    "soru": "100 testte doğru 60, rastgele iki dengeli sınıf.",
+    "secenekler": [
+      "%100",
+      "Yüzde 60 iki sınıfta da ancak rastgele tahmin demektir; veri silinip proje bitirilir",
+      "Sonuç yok",
+      "Rastgeleden biraz iyi olabilir; hata analizi ve yeterlik hedefi"
+    ],
+    "dogru": 3,
+    "aciklama": "Yazı tura yaklaşık 50 doğru verir; 60 sınırlı bir üstünlüktür."
+  },
+  {
+    "soru": "Arka plan çeşitli ama A hep yakın, B uzak.",
+    "secenekler": [
+      "Fon çözdü",
+      "Veri dengeli kesin",
+      "Uzaklık kısayolu",
+      "Nesne yok"
+    ],
+    "dogru": 2,
+    "aciklama": "Model nesneyi değil görüntüdeki büyüklüğünü ayırt edici sanabilir."
+  },
+  {
+    "soru": "Bir sınıfta etiket 10/50 hatalı.",
+    "secenekler": [
+      "%10",
+      "%20 etiket hatası düzeltilip yeniden eğit",
+      "Hepsi doğru",
+      "Etiketler kalıp sonuçlar iyi çıkana kadar test setini değiştirmek"
+    ],
+    "dogru": 1,
+    "aciklama": "10 / 50 yanlış etiket beşte birdir ve öğrenmeyi bozar."
+  },
+  {
+    "soru": "Model kullanılmayacak insan yüzünden duygu tahmini.",
+    "secenekler": [
+      "Etik ve geçerlilik riski; okul projesi için nesne sınıflamaya yönel",
+      "Daha çok örnek için sınıf arkadaşlarının yüz ifadelerini teneffüste kaydetmek",
+      "Gizli kamera",
+      "İnternet yüzü"
+    ],
+    "dogru": 0,
+    "aciklama": "Yüzden duygu çıkarımı güvenilir değildir ve hassas veri ister."
+  },
+  {
+    "soru": "Model gündüz çekilen görsellerde 28/30, akşam çekilenlerde 12/30 doğru. Genel başarı ve yorum?",
+    "secenekler": [
+      "Yaklaşık %93; akşam sonuçları ayrıca sayılmadığı için",
+      "Yaklaşık %40; yalnız kötü koşul gerçek başarıyı verir",
+      "Yaklaşık %67; tek yüzde akşamdaki zayıflığı gizliyor",
+      "Yaklaşık %67; iki koşulda başarı birbirine çok yakın"
+    ],
+    "dogru": 2,
+    "aciklama": "Toplam 40/60 eder; koşul bazında 28 ile 12 arasındaki uçurum ayrıca yazılmalı."
+  },
+  {
+    "soru": "Geri dönüşüm kartı sınıflayan model gerçek atıkta kullanılacak.",
+    "secenekler": [
+      "Başarılı kart denemesinin ardından modeli hemen gerçek atık makinesine bağlayıp insansız çalıştırmak",
+      "Cam kırığı elle",
+      "%100 de",
+      "Kart sonucu atık güvenliği için yeterli değil; kontrollü veri, insan yedeği ve yetkili"
+    ],
+    "dogru": 3,
+    "aciklama": "Düz kart üzerindeki sonuç kirli, kırık ve karışık gerçek atığı temsil etmez."
+  },
+  {
+    "soru": "Yaprak modeli iki türde sonbahar hatası.",
+    "secenekler": [
+      "Yaprak boya",
+      "Sonbahar sil",
+      "Mevsim çeşitli, doğru etiketli güvenli görseller ve ayrı sonbahar testi",
+      "Sonbaharda karışan iki türü tek sınıfta birleştirip hatayı tablodan kaldırmak, adını da değiştirmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Mevsimle değişen renk ve biçim eğitimde yer alınca ayrım yeniden ölçülebilir."
+  },
+  {
+    "soru": "Engelli kullanıcı için nesne tanıma: kötü ışık.",
+    "secenekler": [
+      "Gerçek kullanım koşullarını izinli kişisiz veriyle test ve emin değil seçeneği",
+      "Yalnız aydınlık stüdyoda deneyip aynı başarının kullanıcının evinde de geçerli olacağını duyurmak",
+      "Kullanıcı yok",
+      "Hata gizle"
+    ],
+    "dogru": 0,
+    "aciklama": "Kullanıcı hatayı göremeyebileceği için zor ışık ve belirsizlik bildirimi sınanır."
+  },
+  {
+    "soru": "Sınıf yarışmasında başarı yüksek diye testte eğitim resimleri.",
+    "secenekler": [
+      "İlk ilan edilen kazananı koruyup yeni testi yalnız merak edenlerle yapmak",
+      "Etiketle",
+      "Resim büyüt",
+      "Yarış sonuçlarını ayrı saklanan testle yeniden ölç"
+    ],
+    "dogru": 3,
+    "aciklama": "Eğitim görseliyle yarışmak ezberi ödüllendirir; adil ölçüm yeni örnek ister."
+  },
+  {
+    "soru": "Okul eşyası modeli kişisel ad etiketini okuyor.",
+    "secenekler": [
+      "Ad etiketini modelin ayırt edeceği sınıf adı olarak eğitime eklemek",
+      "Paylaş",
+      "Yüz ekle",
+      "Adsız örnek ve kırpma; modelin amacı nesne"
+    ],
+    "dogru": 3,
+    "aciklama": "Eşyayı tanımak için sahibinin adı gerekmez ve kaydedilmemelidir."
+  },
+  {
+    "soru": "Model laboratuvarda 18/20, bahçede 9/20.",
+    "secenekler": [
+      "Ortalama %100",
+      "%90→%45; ışık/fon koşullarında hata inceleme",
+      "Bahçe denemeleri dış ortam olduğu için rapordan tamamen çıkarılır",
+      "%9→%18"
+    ],
+    "dogru": 1,
+    "aciklama": "18 / 20 yüzde 90, 9 / 20 yüzde 45 eder; fark koşula bağlıdır."
+  },
+  {
+    "soru": "Veri toplama ekibinin biri başka grubun fotoğraflarını almış.",
+    "secenekler": [
+      "İzin ve kaynak yoksa kullanma; kendi veri planına dön",
+      "Fotoğrafların üzerindeki grup adını silip kendi veri klasörüne ekleyerek devam etmek",
+      "Gizli ekle",
+      "Aynı kopya"
+    ],
+    "dogru": 0,
+    "aciklama": "Emek ve izin başkasınındır; gizlemek kullanım hakkı vermez."
+  },
+  {
+    "soru": "Mavi geri dönüşüm kutusu etiketi hep mavi.",
+    "secenekler": [
+      "Kutunun rengi sabit olduğu için her mavi nesneyi geri dönüşüm saymak yeterlidir",
+      "Test mavi",
+      "Etiket sil",
+      "Farklı renk/biçim ve simge testiyle renk bağımlılığını kontrol"
+    ],
+    "dogru": 3,
+    "aciklama": "Tek renk modele kolay bir kısayol sunar; renk değişince ne olduğu görülmelidir."
+  },
+  {
+    "soru": "İlkokula araç demosu; arada yanlış.",
+    "secenekler": [
+      "Hataları kes",
+      "Olasılıklı sonuç ve insan kontrolünü örnekle açıkla",
+      "Kesin zekâ de",
+      "Gösteriyi ilginç kılmak için izleyen bir çocuğun fotoğrafını eğitime eklemek"
+    ],
+    "dogru": 1,
+    "aciklama": "Küçükler hatanın olağan olduğunu ve denetim gerektiğini somut örnekle kavrar."
+  },
+  {
+    "soru": "Hedef ayırma %90, genel %91 fakat B sınıfı %70.",
+    "secenekler": [
+      "Genel sonuç hedefi geçtiğine göre B için başka işlem gerekmez",
+      "Her sınıf hedefi tanımlıysa B iyileştirilmeli",
+      "B sil",
+      "70'i 91 yaz"
+    ],
+    "dogru": 1,
+    "aciklama": "B yüzde 70 ile sınıf bazındaki yüzde 90 hedefinin altındadır."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

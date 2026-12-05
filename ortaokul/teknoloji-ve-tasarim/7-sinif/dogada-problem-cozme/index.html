@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doğadan Problem Çözümü Öğrenmek – 7. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Günlük bir problemi işleve çevir, doğada benzer işi yapan yapıları gözle ve analiz ederek tasarım fikri üret.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>7. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/7-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/7-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/7-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/7-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/7-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/7-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">‹ 7. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🌿</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="7. Sınıf Teknoloji ve Tasarım">Doğadan Problem Çözümü Öğrenmek</h1></div>
+      <p>Günlük bir problemi işleve çevir, doğada benzer işi yapan yapıları gözle ve analiz ederek tasarım fikri üret.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<h3>Üç kavramı ayır</h3>
+<ul>
+<li><strong>Biyotaklit (biyomimikri):</strong> doğadaki bir <strong>işleyiş ya da stratejiden</strong> öğrenip probleme çözüm üretmek</li>
+<li><strong>Biyomorfizm:</strong> canlı <strong>biçimlerine benzeyen</strong> tasarım; işleyiş taklit edilmeyebilir</li>
+<li><strong>Biyofili:</strong> insanın doğayla bağ kurma eğilimi; mekâna bitki, doğal ışık, manzara katan tasarımlar bununla ilişkilidir</li>
+</ul>
+<h3>Bilinen örnekler</h3>
+<ul>
+<li><strong>Pıtrak → cırt cırt bant:</strong> İsviçreli mühendis George de Mestral, pıtrağın kancalı dikenlerinin liflere tutunmasından esinlendi.</li>
+<li><strong>Yalıçapkını gagası → hızlı tren burnu:</strong> Japonya'da bir Şinkansen modelinin burnu tünel çıkışındaki gürültüyü azaltmak için bu biçimden yararlanılarak geliştirildi.</li>
+<li><strong>Termit yuvası → doğal havalandırma:</strong> Zimbabve'deki Eastgate binasının tasarımında esin kaynağı oldu.</li>
+<li><strong>Nilüfer (lotus) yaprağı → kolay temizlenen yüzey:</strong> çok küçük pürüzler suyun damla hâlinde akmasını ve kiri taşımasını kolaylaştırır.</li>
+</ul>
+<h3>İşlev sorusu</h3>
+<p>«Neye benzesin?» yerine «<strong>Ne yapması gerekiyor?</strong>» diye sor: tutunmak, suyu uzaklaştırmak, serinletmek, az malzemeyle taşımak, katlanmak.</p>
+<h3>Analiz zinciri</h3>
+<p>Problem → işlev → doğada bu işi yapan örnek → nasıl yapıyor? → ilke → tasarım fikri → sınırlar.</p>
+<h3>Güvenilir bilgi</h3>
+<p>Doğadaki işleyişi tahminle yazma; en az iki güvenilir kaynaktan kontrol et. Esin, çalışacağının kanıtı değildir: fikir ayrıca denenir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-kanca-ilmek.svg" width="360" height="310" alt="Kancalı ve ilmekli şeritlerin büyütülmüş şeması." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Kanca ve ilmek ilkesi <a href="/ortak/img/teknoloji/7/tt7-kanca-ilmek.svg">Görseli büyük aç</a></figcaption></figure><figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-analiz.svg" width="360" height="358" alt="Problem, işlev, doğa örneği, ilke, fikir ve sınama basamakları." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Problemden fikre analiz zinciri <a href="/ortak/img/teknoloji/7/tt7-analiz.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Katlanan şemsiyeyi düşünürken böceklerin kanat katlaması incelenebilir.</li><li>Hafif ama dayanıklı kutu için petek yapısı fikir verir.</li><li>Yağmur suyunu uzaklaştıran yüzey için damla ucu olan yapraklar gözlenebilir.</li><li>Evde saksı bitkisi ve gün ışığı biyofilik bir seçimdir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">İşlev</th><th scope="col">Doğadan inceleme örneği</th></tr></thead><tbody><tr><th scope="row">Tutunmak</th><td>Pıtrak dikeni, geko ayağı</td></tr><tr><th scope="row">Suyu akıtmak</th><td>Nilüfer yaprağı, sivri yaprak ucu</td></tr><tr><th scope="row">Az malzemeyle taşımak</th><td>Bal peteği, kemik içi yapı</td></tr><tr><th scope="row">Havalandırmak</th><td>Termit yuvası</td></tr><tr><th scope="row">Dar yerde açılıp kapanmak</th><td>Yaprak tomurcuğu, uğur böceği kanadı</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>İşlevden örneğe</h3><p>Ders notları panodan sürekli düşüyor.</p><ol><li>İşlevi yaz: sökülebilir tutunma</li><li>Pıtrak ve geko örneklerini araştır</li><li>Nasıl tutunduklarını karşılaştır</li><li>Bir ilke seç</li><li>Güvenli bir tutturucu taslağı çiz</li><li>Sınırı yaz</li></ol><p><strong>Sonuç:</strong> Kanca-ilmek ilkesi kumaş panoya uygulanabilir; düz cam yüzeyde aynı ilke çalışmaz.</p><h3>Biyomorfizm mi biyotaklit mi?</h3><p>İki lamba fikri karşılaştırılıyor: biri çiçeğe benziyor, diğeri ışığa göre açılıp kapanan çiçekten ilke alıyor.</p><ol><li>Her fikirde doğadan alınan şeyi yaz</li><li>Biçim mi işleyiş mi olduğunu belirle</li><li>Sınıflandır</li><li>Gerekçele</li></ol><p><strong>Sonuç:</strong> İlk lamba biyomorfik biçimdir; ikincisi işleyiş ilkesi kullandığı için biyotaklit yaklaşımıdır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<h3>İşlev kartı eşleştirme</h3><p><strong>Malzemeler:</strong> İşlev kartları, doğa örneği görselleri, kaynak kitaplar</p><ol><li>Bir günlük sorun yaz</li><li>İşleve çevir</li><li>İki doğa örneği bul</li><li>Nasıl çalıştıklarını iki kaynaktan kontrol et</li><li>İlke çiz</li><li>Fikir üret</li><li>Sınır belirt</li></ol><p><strong>Güvenlik:</strong> İnternet araştırması öğretmen gözetiminde; canlı toplanmaz.</p><p><strong>Ölçüt:</strong> İşlev, ilke ve fikir arasında bağ açık mı; kaynaklar yazılmış mı?</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<h3>Doğadan çözüm kataloğu</h3><p>Sınıf ya da evde gördüğün üç sorunu işleve çevir; her biri için doğa örneği, çalışma ilkesi, eskiz ve sınır içeren bir sayfa hazırla.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Çiçek biçimli bir koltuk neden tek başına biyotaklit sayılmayabilir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Yalnız görünüşü benzetiyorsa biyomorfiktir; doğanın bir işleyişinden çözüm öğrenmiyorsa biyotaklit koşulu eksiktir.</p><p>Biçim ve işleyiş ayrımı olmalı.</p></details><p>«Suyu uzaklaştırmak» işlevi için analiz zinciri kur.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Problem: kapı önünde su birikmesi; işlev: suyu yönlendirmek; örnek: damla uçlu yaprak; ilke: eğim ve uç; fikir: uçlu sundurma kenarı; sınır: yağış miktarı denenmeli.</p><p>Zincirin basamakları tutarlı olmalı.</p></details><p>Doğadan esinlenen fikrin çalışacağını nasıl gösterirsin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Güvenli bir model yapıp ölçütle dener, sonucu ve modelin sınırını kaydederim.</p><p>Deneme ve ölçüt bulunmalı.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Doğaya benzeyen her ürün biyotaklittir. <strong>Doğrusu:</strong> İşleyiş ya da stratejiden öğrenme gerekir.</li><li><strong>Yanlış:</strong> Doğada çalışan yöntem üründe de kesin çalışır. <strong>Doğrusu:</strong> Ölçek, malzeme ve koşul farklıdır; deneme gerekir.</li><li><strong>Yanlış:</strong> Önce hayvan seçip sonra ona problem uydurmak yeterlidir. <strong>Doğrusu:</strong> Gerçek problem ve işlev açıkça tanımlanmalıdır.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/dogayi-gozlemlemek/">Doğayı Sanatsal Gözle İncelemek</a></li><li aria-current="page">Doğadan Problem Çözümü Öğrenmek</li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/biyotaklit-urun/">Biyotaklit Yaklaşımıyla Ürün Geliştirme</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/dogadan-tasarima-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/202651415165252-teknotasardöp.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Biyotaklit işleyişi, biyomorfizm biçimi, biyofili doğayla bağı vurgular.</li>
+            <li>Problem önce işleve çevrilir.</li>
+            <li>Örneğin nasıl çalıştığı güvenilir kaynaktan öğrenilir.</li>
+            <li>Esin kanıt değildir; fikir denenir ve sınırı yazılır.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Doğadaki işleyişten öğrenip çözüm üretmeye ne denir?",
+    "secenekler": [
+      "Biyotaklit",
+      "Tipografi",
+      "Valör",
+      "Lojistik"
+    ],
+    "dogru": 0,
+    "aciklama": "Strateji ya da ilke doğadan öğrenilir."
+  },
+  {
+    "soru": "Canlı biçimlerine benzeyen tasarım yaklaşımı?",
+    "secenekler": [
+      "Biyoenerji",
+      "Antropometri",
+      "Biyomorfizm",
+      "Perspektif"
+    ],
+    "dogru": 2,
+    "aciklama": "Biyomorfizm, ürünün görünüşünde canlı biçimlerini anımsatır."
+  },
+  {
+    "soru": "İnsanın doğayla bağ kurma eğilimi?",
+    "secenekler": [
+      "Biyopsi",
+      "Topografya",
+      "Biyofili",
+      "Akustik"
+    ],
+    "dogru": 2,
+    "aciklama": "Biyofilik mekân bu bağı destekler."
+  },
+  {
+    "soru": "Cırt cırt bandın bilinen esin kaynağı?",
+    "secenekler": [
+      "Pıtrak dikenleri",
+      "Arı iğnesi",
+      "Balık solungacı",
+      "Mantar sporu"
+    ],
+    "dogru": 0,
+    "aciklama": "Kancalı dikenler liflere tutunur."
+  },
+  {
+    "soru": "Bal peteğinden en çok hangi fikir alınır?",
+    "secenekler": [
+      "Ses kaydetme",
+      "Renk değiştirme",
+      "Az malzemeyle düzenli, dayanımlı yapı",
+      "Elektrik enerjisini uzun süre depolama"
+    ],
+    "dogru": 2,
+    "aciklama": "Peteğin yan yana hücreleri az malzemeyle düzenli ve dayanıklı bir yapı kurar."
+  },
+  {
+    "soru": "Termit yuvası hangi tasarım konusunda incelenmiştir?",
+    "secenekler": [
+      "Yazı tipi",
+      "Doğal havalandırma",
+      "Fren sistemi",
+      "Veri saklama"
+    ],
+    "dogru": 1,
+    "aciklama": "Kanallar hava hareketine yardım eder."
+  },
+  {
+    "soru": "Nilüfer yaprağının dikkat çeken özelliği?",
+    "secenekler": [
+      "Geceleri kendiliğinden belirgin ışık saçması",
+      "Mıknatıs gibi çekmesi",
+      "Sesle açılması",
+      "Suyun damlalar hâlinde akıp gitmesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Küçük yüzey pürüzleri etkilidir."
+  },
+  {
+    "soru": "Problem çözerken doğaya sorulacak iyi soru?",
+    "secenekler": [
+      "En renkli canlı hangisi?",
+      "En büyük hayvan kaç kilo?",
+      "Hangi canlı daha sevimli?",
+      "Bu işi doğada kim, nasıl yapıyor?"
+    ],
+    "dogru": 3,
+    "aciklama": "İşlev odaklı soru ilke buldurur."
+  },
+  {
+    "soru": "«Suyu uzak tutmak» neyi ifade eder?",
+    "secenekler": [
+      "Marka",
+      "Fiyat",
+      "İşlev",
+      "Slogan"
+    ],
+    "dogru": 2,
+    "aciklama": "Ürünün yapması gereken iştir."
+  },
+  {
+    "soru": "Doğa örneğiyle ilgili bilgi nasıl doğrulanır?",
+    "secenekler": [
+      "Birden çok güvenilir kaynağa bakılarak",
+      "En çok beğenilen videoya göre",
+      "Tahminle",
+      "Kapak resmiyle"
+    ],
+    "dogru": 0,
+    "aciklama": "Bağımsız kaynaklar aynı bilgiyi veriyorsa güven artar."
+  },
+  {
+    "soru": "Mekâna doğal ışık ve bitki eklemek hangi yaklaşımla ilişkilidir?",
+    "secenekler": [
+      "Kriptografi",
+      "Biyofilik tasarım",
+      "Ergonomik kalıp",
+      "Seri üretim"
+    ],
+    "dogru": 1,
+    "aciklama": "Biyofilik yaklaşım, insanın doğayla bağını mekânda güçlendirmeyi amaçlar."
+  },
+  {
+    "soru": "Yalıçapkını gagasından yararlanılan tasarım?",
+    "secenekler": [
+      "Hızlı tren burnu",
+      "Okul sırası",
+      "Kalem kutusu",
+      "Takvim yaprağı"
+    ],
+    "dogru": 0,
+    "aciklama": "Biçim hava hareketine uyum fikri vermiştir."
+  },
+  {
+    "soru": "Esinlenilen fikir ürüne dönüşünce ne yapılmalı?",
+    "secenekler": [
+      "Doğru kabul edilmeli",
+      "Saklanmalı",
+      "Yalnız boyanmalı",
+      "Denenmeli"
+    ],
+    "dogru": 3,
+    "aciklama": "Çalışma ancak sınamayla görülür."
+  },
+  {
+    "soru": "Geko hangi işlev için incelenir?",
+    "secenekler": [
+      "Yağ depolama",
+      "Yüzeye tutunma",
+      "Ses üretme",
+      "Işık yayma"
+    ],
+    "dogru": 1,
+    "aciklama": "Ayak yapısı düz yüzeylerde tutunmayı sağlar."
+  },
+  {
+    "soru": "Analiz zincirinde problemden hemen sonra?",
+    "secenekler": [
+      "Satışa çıkarmak",
+      "Logo çizmek",
+      "Fiyat yazmak",
+      "İşlevi belirlemek"
+    ],
+    "dogru": 3,
+    "aciklama": "İşlev uygun örnek aramayı yönlendirir."
+  },
+  {
+    "soru": "Yaprak desenli baskılı perde yalnız süs amaçlı. Hangi sınıfa yakındır?",
+    "secenekler": [
+      "İşleyiş taklidi",
+      "Doğal havalandırma",
+      "Enerji dönüşümü",
+      "Doğadan biçim/görsel esin"
+    ],
+    "dogru": 3,
+    "aciklama": "Yaprağın işi değil görünüşü alınmıştır."
+  },
+  {
+    "soru": "Güneşi izleyen bitki davranışından panel yönlendirme fikri alınıyor. Alınan şey?",
+    "secenekler": [
+      "Yaprak rengi",
+      "Yönelme stratejisi",
+      "Bitki adı",
+      "Toprak kokusu"
+    ],
+    "dogru": 1,
+    "aciklama": "Davranıştan işlev ilkesi öğrenilir."
+  },
+  {
+    "soru": "«Alışveriş torbasının sapı elimi kesiyor.» İşlev cümlesi?",
+    "secenekler": [
+      "Yükü ele daha geniş alandan dağıtmak",
+      "Torbayı daha parlak yapmak",
+      "Mağaza adını büyütmek",
+      "Torbaya koku vermek"
+    ],
+    "dogru": 0,
+    "aciklama": "Temas alanı genişleyince aynı yük elin tek çizgisine binmez."
+  },
+  {
+    "soru": "Pıtrak ilkesini cam yüzeye uygulamak neden zorlaşır?",
+    "secenekler": [
+      "Kancaların tutunacağı ilmek ya da lif yoktur",
+      "Cam cansız bir malzeme olduğu için hiçbir ilke ona uygulanamaz",
+      "Pıtrak yeşildir",
+      "Bant yazı gösterir"
+    ],
+    "dogru": 0,
+    "aciklama": "İlkenin çalışma koşulu eksiktir."
+  },
+  {
+    "soru": "Damla uçlu yapraktan sundurma fikri. İlk deneme?",
+    "secenekler": [
+      "Modeli rengine göre oylamak",
+      "Karton denemesine gerek görmeden öğrencilerin sundurmayı doğrudan gerçek çatıya monte etmesi",
+      "Eğimli ve uçlu karton-plastik modelde suyun akışını gözlemek",
+      "Yaprağın fiyatını araştırmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Güvenli model ilkeyi sınar."
+  },
+  {
+    "soru": "Petek dolgulu karton ve boş karton karşılaştırılıyor. Adil koşul?",
+    "secenekler": [
+      "Aynı boyut ve aynı yük artışı kullanmak",
+      "Petekliye daha az yük koymak",
+      "Boş kartonu ıslatmak",
+      "Sonucu tek bakışla tahmin etmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Boyut ve yük aynı kalınca fark yalnız dolgudan okunur."
+  },
+  {
+    "soru": "Uğur böceği kanadından hangi probleme fikir aranabilir?",
+    "secenekler": [
+      "Saklanan suyun tadını ve kokusunu iyileştirme",
+      "Kalem rengini koruma",
+      "Küçük yere katlanıp açılan yapı",
+      "Sesin kaydını tutma"
+    ],
+    "dogru": 2,
+    "aciklama": "Kanat dar alana katlanır."
+  },
+  {
+    "soru": "Kemik iç yapısından alınabilecek ilke?",
+    "secenekler": [
+      "Her bölgeyi eşit kalınlıkta ve tümüyle dolu yapıp ağırlığı artırma",
+      "Dış yüzeyi parlatma",
+      "Parçayı tek renk üretme",
+      "Yük yönünde malzeme, gereksiz yerde boşluk"
+    ],
+    "dogru": 3,
+    "aciklama": "Dayanım ve hafiflik birlikte aranır."
+  },
+  {
+    "soru": "Öğrenci «köpek balığı derisi pürüzsüzdür, ondan kaygan yüzey yapacağım» diyor. Ne yapmalı?",
+    "secenekler": [
+      "Deri yapısını güvenilir kaynaktan kontrol etmeli",
+      "Beklemeden fikri daha hızlı çizip hemen ürün adını koymalı",
+      "Rengini maviye boyamalı",
+      "Kaynağı silmeli"
+    ],
+    "dogru": 0,
+    "aciklama": "Deride küçük dişsi pullar ve oluklar bulunur; varsayım yanıltır."
+  },
+  {
+    "soru": "Biyofilik sınıf köşesi önerisinde dikkat edilecek koşul?",
+    "secenekler": [
+      "Yaprağın en büyük olması",
+      "Saksının en ağır olması",
+      "Bitkinin zehirli olmaması, alerji ve bakım",
+      "Yapraklar daha dramatik görünsün diye pencerelerin tümüyle kapatılması"
+    ],
+    "dogru": 2,
+    "aciklama": "Güvenlik ve bakım gerekir."
+  },
+  {
+    "soru": "Bir fikir doğaya benziyor ama sorunu çözmüyor. Değerlendirme?",
+    "secenekler": [
+      "Benzerlik yeterlidir",
+      "Daha ayrıntılı boyanmalı",
+      "Adı değiştirilmeli",
+      "İşlev bağı yeniden kurulmalı"
+    ],
+    "dogru": 3,
+    "aciklama": "Biyotaklitte doğadan alınan ilke sorunu çözmeye yaramalıdır."
+  },
+  {
+    "soru": "Termit yuvası esinli maket havalandırma fikrinde neyi gösterir?",
+    "secenekler": [
+      "Gerçek bina sıcaklığını kesin olarak",
+      "Yapının deprem güvenliğini",
+      "Termitlerin sayısını",
+      "Hava giriş ve çıkış açıklıklarının düzenini"
+    ],
+    "dogru": 3,
+    "aciklama": "Küçük model yalnız yerleşim fikri verir."
+  },
+  {
+    "soru": "İki esin örneğinden birini seçerken uygun ölçüt?",
+    "secenekler": [
+      "Canlının ünlü olması",
+      "Gerekli işleve ve kullanım koşuluna uygunluk",
+      "İnternetten indirilen görselin dosya boyutu ve çözünürlüğü",
+      "Adının kısa olması"
+    ],
+    "dogru": 1,
+    "aciklama": "Esin, görünüşe göre değil işe ve koşula yararına göre seçilir."
+  },
+  {
+    "soru": "Biyotaklit çalışmasında «sınır» bölümüne ne yazılır?",
+    "secenekler": [
+      "Yalnız ürünün güçlü yanları ve izleyicinin en çok beğeneceği özellikler",
+      "Fikrin çalışmayabileceği koşullar ve denenmemiş noktalar",
+      "Grup üyelerinin lakapları",
+      "Kapağın rengi"
+    ],
+    "dogru": 1,
+    "aciklama": "Dürüst sınır sonraki denemeyi belirler."
+  },
+  {
+    "soru": "Soğukta toplu duran canlıları gözleyen grup hangi tasarım sorusuna bağlanabilir?",
+    "secenekler": [
+      "Gelen beyaz ışığı farklı renklerine ayırmak",
+      "Sesi uzağa taşımak",
+      "Suyu tuzdan arıtmak",
+      "Isı kaybını yüzeyi azaltarak düşürmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir araya gelmek açık yüzeyi azaltır."
+  },
+  {
+    "soru": "Su şişesi tutacağı için geko ayağı fikri seçilmiş; sınıfta o malzeme üretilemiyor. En uygun yaklaşım?",
+    "secenekler": [
+      "İnternette görülen karışımları rastgele deneyip geko ayağı yapıştırıcısını sınıfta üretmeye çalışmak",
+      "İlkeyi not edip ulaşılabilir malzemeyle sürtünme artıran alternatifleri denemek",
+      "Denemeden başarılı olduğunu yazmak",
+      "Sorunu geko resmine dönüştürmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Fikir koşula uyarlanır ve sınanır."
+  },
+  {
+    "soru": "Hızlı tren örneğini anlatan öğrenci «kuşa benzediği için hızlı gidiyor» diyor. Daha doğru açıklama?",
+    "secenekler": [
+      "Burun biçimi hava basıncı ve gürültü sorununu azaltacak şekilde tasarlandı",
+      "Kuş adı trene motor gücü kazandırdı",
+      "Her sivri burun, biçimi ve hızı ne olursa olsun bindiği aracı kesin olarak sessizleştirir",
+      "Renk benzerliği direnci kaldırdı"
+    ],
+    "dogru": 0,
+    "aciklama": "İlke biçimin hava ile ilişkisidir."
+  },
+  {
+    "soru": "Nilüfer esinli masa örtüsü modeli suyu damlatıyor ama sabunlu su yayılıyor. Rapor?",
+    "secenekler": [
+      "Sabunlu deney sonuçtan çıkarılmalı",
+      "İlke sade suda gözlendi; sabunlu sıvıda başarısız olduğu yazılmalı",
+      "Bütün sıvıları ittiği söylenmeli",
+      "Modelin adı «sabuna dayanıklı örtü» diye değiştirilip sabunlu su sonucu rapordan çıkarılmalı"
+    ],
+    "dogru": 1,
+    "aciklama": "Sınanan sıvı ve başarısız olduğu koşul açıkça belirtilir."
+  },
+  {
+    "soru": "Üç karton köprü: düz levha, kat kat oluklu, petek dolgulu. Petekli en çok yük taşıdı ama en çok malzeme harcadı. Adil karşılaştırma?",
+    "secenekler": [
+      "Taşınan yükü kullanılan kütleye bölerek de değerlendirmek",
+      "Malzeme miktarını hiç anmadan yalnız en yüksek yükü taşıyan köprüyü kazanan olarak bildirmek",
+      "Malzeme miktarını gizlemek",
+      "Petekliyi baştan kazanan saymak"
+    ],
+    "dogru": 0,
+    "aciklama": "Verimlilik iki veriyi birlikte ister."
+  },
+  {
+    "soru": "Grup önce «ahtapot robotu» yapmak istiyor, sorun belirlememiş. En iyi yönlendirme?",
+    "secenekler": [
+      "Robotun rengini seçmek",
+      "Gerçek bir kullanıcı sorunu ve işlev yazıp ahtapotun buna uyup uymadığını incelemek",
+      "Sekiz kol için malzeme almak",
+      "Önce robotu yapıp bitirdikten sonra ona uyacak bir sorun uydurarak sunuma eklemek"
+    ],
+    "dogru": 1,
+    "aciklama": "Biyotaklit bir ihtiyaçla başlar; canlı sonra bu işe göre seçilir."
+  },
+  {
+    "soru": "Pıtrak ilkesiyle yapılan bağlantı 20 açma-kapamada zayıfladı. Hangi sonraki adım analizdir?",
+    "secenekler": [
+      "Deneme sayısını raporda 5 yazmak",
+      "Aynı bağlantıyı yeniden boyamak",
+      "Bağlantı yirmi denemede zayıfladığı için pıtraktan alınan ilkenin tümüyle yanlış olduğunu ilan etmek",
+      "Kanca ve ilmeklerin nasıl aşındığını inceleyip malzeme değişkeni sınamak"
+    ],
+    "dogru": 3,
+    "aciklama": "Aşınan parçayı incelemek ve tek malzemeyi değiştirmek nedeni ortaya çıkarır."
+  },
+  {
+    "soru": "Termit yuvası esinli bina tanıtımında «klimaya hiç gerek yok her yerde» deniyor. Eleştiri?",
+    "secenekler": [
+      "Termitler bina yapamaz",
+      "Binalarda havalandırma tasarımın konusu olmadığı için termit yuvası hiç örnek alınamaz",
+      "Klima ve hava aynı şeydir",
+      "İklim ve yapı koşulları farklıdır; sonuç genellenemez"
+    ],
+    "dogru": 3,
+    "aciklama": "Bağlama bağlı başarı her yere taşınamaz."
+  },
+  {
+    "soru": "Dört fikir: kuş tüyü baskılı mont, tüy gibi hava tutan katmanlı mont, kuş figürlü düğme, kuş adlı mont. İşlev taklidi hangisi?",
+    "secenekler": [
+      "Katmanlarda hava tutan mont",
+      "Tüy baskılı mont",
+      "Kuş figürlü düğme",
+      "Kuş adlı mont"
+    ],
+    "dogru": 0,
+    "aciklama": "Hava tutma işleyişini alan yalnız bu monttur; ötekiler görünüş ya da addır."
+  },
+  {
+    "soru": "Araştırmada bir blog «geko vantuzla tutunur» diyor, bilim kaynağı çok küçük tüysü yapılardan söz ediyor. Uygun davranış?",
+    "secenekler": [
+      "İki açıklamayı birleştirip kaynaklarda olmayan yeni bir tutunma nedeni uydurarak sunmak",
+      "Kaynak niteliğini karşılaştırıp güvenilir açıklamayı kullanmak ve çelişkiyi not etmek",
+      "Kısa olanı seçmek",
+      "Kaynak yazmadan vantuz çizmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Kaynağın niteliği tartılır ve uyuşmazlık saklanmaz."
+  },
+  {
+    "soru": "Yaprak tomurcuğu katlaması esinli harita açılınca kolay, kapanınca karışıyor. Ölçülecek veri?",
+    "secenekler": [
+      "Haritanın renk adedi",
+      "Yaprağın boyu",
+      "Farklı kullanıcıların kapatma süresi ve hata sayısı",
+      "Tasarımcının haritayı ne kadar beğendiği ve kendisinin kaç saniyede kapattığı"
+    ],
+    "dogru": 2,
+    "aciklama": "Sorun kullanılabilirlik verisiyle izlenir."
+  },
+  {
+    "soru": "Çiçek biçimli güneş şemsiyesi rüzgârda ters dönüyor. Biyotaklit yönünden yeni inceleme?",
+    "secenekler": [
+      "Daha çok taç yaprak çizmek",
+      "Daha canlı görünsün diye çiçek yapraklarının rengini koyulaştırıp parlaklığını artırmayı araştırmak",
+      "Şemsiyeye bitki adı vermek",
+      "Rüzgârda eğilip yaprağını toplayan bitkilerin davranışını araştırmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Yeni işlev rüzgâr yükünü azaltmaktır."
+  },
+  {
+    "soru": "Öğrenci arı kovanından örnek almak istiyor. Güvenli araştırma yolu?",
+    "secenekler": [
+      "Kovan kapağını açıp bakmak",
+      "Fotoğraf, belgesel ve uzman anlatımı kullanmak",
+      "Daha yakından inceleyebilmek için birkaç arıyı kavanoza koyup sınıfa getirmek",
+      "Petekten parça koparmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Arı sokması ve canlıya zarar önlenir."
+  },
+  {
+    "soru": "Maket suyu akıtıyor fakat 1:20 ölçekli. «Gerçek çatıda da aynı» iddiası?",
+    "secenekler": [
+      "Maket küçükse sonuç kesindir",
+      "Su her ölçekte aynı davrandığından gerçek çatı için başka bir teste ve hesaba gerek yoktur",
+      "Ölçek ve yağış farkı nedeniyle ek test ve uzman hesabı gerekir",
+      "Maket boyanırsa kanıt sayılır"
+    ],
+    "dogru": 2,
+    "aciklama": "Küçük model doğrudan genellenemez."
+  },
+  {
+    "soru": "Biyofilik ofis planında dev iç bahçe var ama ışık ve su bakımı düşünülmemiş. İlk eksik analiz?",
+    "secenekler": [
+      "Bahçenin adı",
+      "Saksıların üzerindeki desenlerin hangi yöne bakacağı ve renk sıralaması",
+      "Açılış konuşması",
+      "Bitkilerin ışık, nem, bakım ve güvenlik koşulları"
+    ],
+    "dogru": 3,
+    "aciklama": "Canlı öğeler koşul ister."
+  },
+  {
+    "soru": "İki grup aynı işlev için farklı canlı seçiyor. Karar nasıl verilmeli?",
+    "secenekler": [
+      "Daha egzotik canlıyı seçerek",
+      "İlkelerin koşula uygunluğunu aynı ölçütlerle modelde deneyerek",
+      "Zaman kaybetmemek için fikrini ilk söyleyen grubu hiç deneme yapmadan kazanan saymak",
+      "Canlı boyuna göre"
+    ],
+    "dogru": 1,
+    "aciklama": "Ölçütlü sınama kararı destekler."
+  },
+  {
+    "soru": "Durakta yağmur suyu bankın üstüne akıyor. Grup damla uçlu yaprağı inceliyor. En tutarlı fikir ve sınama?",
+    "secenekler": [
+      "Bankı yaprak yeşiline boyayıp beğeni sormak",
+      "Durağa yaprak çıkartması yapıştırmak",
+      "Suyu arkaya yönlendiren eğimli uçlu saçak modeli yapıp akış yönünü ve sıçramayı gözlemek",
+      "Modelle uğraşmadan öğrencilerin gerçek durağın çatısını kesip yaprak ucu biçiminde yeniden eğmesi"
+    ],
+    "dogru": 2,
+    "aciklama": "İlke, güvenli model ve ölçüt bağlıdır."
+  },
+  {
+    "soru": "Sınıf öğleden sonra çok ısınıyor. Burak termit yuvasını örnek veriyor. Hangi rapor sorumlu?",
+    "secenekler": [
+      "Termit yuvası serin olduğuna göre sınıf duvarına gelişigüzel delikler açılırsa ortamın kesin serinleyeceğini yazan rapor",
+      "Termit yuvası resmi asılırsa havalanır",
+      "Açıklık düzeni fikri modelde dumansız hafif kâğıt şeritle incelenebilir; gerçek yapı değişikliği uzman ister",
+      "Pencereler sökülürse sorun çözülür"
+    ],
+    "dogru": 2,
+    "aciklama": "Güvenlik ve model sınırı belirtilir."
+  },
+  {
+    "soru": "Yaşlı bir komşu kavanoz kapağını açamıyor. Doğadan ilke aranacak. En iyi başlangıç?",
+    "secenekler": [
+      "Kavanoza hayvan figürü çizmek",
+      "İşlevi «kaymadan kavramayı artırmak» diye yazıp tutunan canlı yüzeylerini araştırmak",
+      "Kapak daha rahat dönsün diye kavanozun ağzını ve kapağın kenarını yağlayıp daha kaygan yapmak",
+      "Komşuya sormadan ürün seçmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanıcı sorunu işleve çevrilir."
+  },
+  {
+    "soru": "Okul çantası ağır; grup kaplumbağa kabuğunu seçiyor çünkü sırtta duruyor. Eleştiri?",
+    "secenekler": [
+      "Biçim benzerliği yükü dağıtma mekanizmasını göstermiyor; yük taşıma ilkeleri analiz edilmeli",
+      "Kaplumbağa küçük bir canlı olduğu için ondan büyüklüğü farklı hiçbir ürün için fikir alınamaz",
+      "Kabuk yalnız yeşil çanta yapar",
+      "Çanta sorunu tasarım konusu değildir"
+    ],
+    "dogru": 0,
+    "aciklama": "Esin işlevsel gerekçe ister."
+  },
+  {
+    "soru": "Sergide cırt cırt öyküsü anlatılacak. Hangi dizi doğru ilişkiyi kurar?",
+    "secenekler": [
+      "Satış → reklam → gözlem → pıtrak",
+      "Pıtrak resmine bakarak boyama → ürün adı bulma → patent başvurusu → en son çözülecek sorunu arama",
+      "Ürün → rastgele canlı seçimi → slogan",
+      "Doğada gözlem → kanca-ilmek ilişkisinin incelenmesi → malzemeye uyarlama → deneme ve geliştirme"
+    ],
+    "dogru": 3,
+    "aciklama": "Süreç gözlemden uyarlamaya ilerler."
+  },
+  {
+    "soru": "Bahçe sulama kabı hızla boşalıyor. Kökü, kaktüs gövdesini ve ördek tüyünü düşünen grup hangi soruyla eleme yapar?",
+    "secenekler": [
+      "Hangi canlının fotoğrafı daha net çıkıyor ve posterde daha güzel duruyor?",
+      "Hangisinin adı daha kolay?",
+      "Hangi ilke suyu depolayıp yavaş vermeye yardımcı oluyor?",
+      "Hangisi daha büyük canlıya ait?"
+    ],
+    "dogru": 2,
+    "aciklama": "Eleme gereken işleve göre yapılır."
+  },
+  {
+    "soru": "Nehir kenarı gözleminde bir ekip kunduz barajından fikir almak istiyor. Güvenli ve etik plan?",
+    "secenekler": [
+      "Dayanımı anlamak için barajdan birkaç dal çekip yapının ne zaman çöktüğünü yerinde denemek",
+      "Uzak güvenli noktadan ya da güvenilir görsellerden inceleyip yapıya dokunmamak",
+      "Su içine girip ölçüm yapmak",
+      "Hayvanı yemle yaklaştırmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Canlı yaşamı ve öğrenci güvenliği korunur."
+  },
+  {
+    "soru": "Petek esinli raf modeli yatayda sağlam, yan itince eğiliyor. Veriye dayalı revizyon?",
+    "secenekler": [
+      "Yatay test sonucunu yeterli saymak",
+      "Altıgenleri daha parlak boyamak",
+      "Yan yüklerde hücre bağlantısı ve arka destek seçeneklerini aynı itme testiyle karşılaştırmak",
+      "Eğilme görünmesin diye rafı yalnız yatay yükle denemek ve fotoğrafı eğriliği saklayan açıdan çekmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Gözlenen zayıflık hedef alınır."
+  },
+  {
+    "soru": "Bir şirket plastik yapraklarla kaplı duvarı «doğadan öğrenen çevreci biyotaklit» diye sunuyor. Sorgulanacak nokta?",
+    "secenekler": [
+      "Hangi doğal işleyişin alındığı ve çevresel yararın hangi veriyle gösterildiği",
+      "Duvardaki plastik yaprakların kaç ton yeşil kullanılarak üretildiği ve kaç tanesinin parlak olduğu",
+      "Duvarın reklam fontu",
+      "Şirket adının uzunluğu"
+    ],
+    "dogru": 0,
+    "aciklama": "İddia ilke ve kanıt gerektirir."
+  },
+  {
+    "soru": "Hastane bekleme alanında kaygıyı azaltmak için doğa teması isteniyor. Dengeli öneri?",
+    "secenekler": [
+      "Her koltuğa topraklı saksı koymak",
+      "Temayı güçlendirmek için bütün pencereleri gün ışığını kesen büyük orman posterleriyle tümüyle kapatmak",
+      "Gün ışığı ve manzaraya yer verip hijyen ile alerji nedeniyle uygun doğa görsellerini değerlendirmek",
+      "Kuş besleyip içeride dolaştırmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Biyofili kullanıcı güvenliğiyle uyumlanır."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

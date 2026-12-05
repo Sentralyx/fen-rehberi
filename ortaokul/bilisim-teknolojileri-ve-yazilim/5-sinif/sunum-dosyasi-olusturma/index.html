@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunum Dosyası Oluşturma – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Bir sunum dosyası amaç, açık slayt akışı, doğru veri ve prova gerektirir.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>5. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/5-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/5-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/5-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/5-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/5-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/5-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">‹ 5. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🎨</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="5. Sınıf Bilişim Teknolojileri ve Yazılım">Sunum Dosyası Oluşturma</h1></div>
+      <p>Bir sunum dosyası amaç, açık slayt akışı, doğru veri ve prova gerektirir.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Sunum dosyası dinleyiciyi bir başlangıçtan sonuca taşır. Okul kütüphanesini tanıtmak isteyen ekip önce “Sunumu izleyince biri hangi bilgiyi ve davranışı hatırlasın?” sorusunu yanıtlar. İlk slayt konu ve amacı verir. Gelişme bölümünde her sayfada bir ana düşünce ve onu destekleyen kısa örnek bulunur. Son slayt ana mesajı ve sonraki adımı hatırlatabilir. Kaynak gösterilen bir kapanış sayfası kullanılan bilginin nereden geldiğini açıklar.</p><p>Bir slayta kalabalık metni taşımak yerine kısa satır, konuya uygun görsel ve gerekirse veri tablosu seç. Grafik kullanırsan başlık, eksen ve birimler anlaşılır olmalıdır. 10 ve 12 kitap gibi yakın iki değeri büyütülmüş yanıltıcı bir gösterimle uzaklaştırma. Önemli farkları yazıyla da belirt. Görselleri yalnızca izinli kullan ve altyazıya yer ver. Animasyon veya geçiş sunumun dinleyicinin düşünmesini engelleyecek kadar çalışmamalı; hareketleri azaltılmış bir okuma kopyası hazırlamak yararlı olabilir.</p><p>Prova sırasında süreyi ölç. Her sayfada amaç gerçekleşiyor mu, metin okunuyor mu, sayı kaynakla uyuşuyor mu? Geri bildirime göre gereksiz sayfayı çıkar veya bir slayta iki konu yığılmışsa ayır. Düzenlenebilir proje ile paylaşım kopyasını sakla. Başka cihazda açıklama yapman gerekiyorsa yerel kopyayı ve gerekiyorsa sabit görünümlü yedeği kontrol et.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Sunum dosyası hazırla. Hedef: Dinleyici neye karar verecek? · Akış: Giriş, açıklama ve sonuç kur. · Prova: Okunurluk, veri ve süreyi gözle. · Teslim: Düzenlenebilir ve erişilebilir kopya."><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Sunum dosyası hazırla</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Hedef</text><text x="29" y="83" fill="#193649" font-size="13">Dinleyici neye karar verecek?</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Akış</text><text x="29" y="171" fill="#193649" font-size="13">Giriş, açıklama ve sonuç kur.</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Prova</text><text x="29" y="259" fill="#193649" font-size="13">Okunurluk, veri ve süreyi gözle.</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Teslim</text><text x="29" y="347" fill="#193649" font-size="13">Düzenlenebilir ve erişilebilir kopya.</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Sunum dosyası hazırla. Hedef: Dinleyici neye karar verecek? · Akış: Giriş, açıklama ve sonuç kur. · Prova: Okunurluk, veri ve süreyi gözle. · Teslim: Düzenlenebilir ve erişilebilir kopya.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Sunum amacı</th><td>Dinleyicinin anlayacağı veya yapacağı ana hedef</td></tr><tr><th scope='row'>Giriş slaytı</th><td>Konu ve amacı ilk kez sunan slayt</td></tr><tr><th scope='row'>Gelişme slaytı</th><td>Bir ana düşünceyi örnek veya veriyle açıklayan sayfa</td></tr><tr><th scope='row'>Sonuç slaytı</th><td>Ana bilgiyi toplayıp sonraki adımı hatırlatma</td></tr><tr><th scope='row'>Tek ana fikir</th><td>Her slaytın bir konuyu belirgin biçimde öne alması</td></tr><tr><th scope='row'>Veri etiketi</th><td>Tablo veya grafikte sayıların adını ve birimini gösterme</td></tr><tr><th scope='row'>Dürüst grafik ölçeği</th><td>Veri farkını olduğundan çok veya az göstermeyecek ölçekte sunma</td></tr><tr><th scope='row'>Kaynak slaytı</th><td>Kullanılan bilgiler ve görsellerin geldiği yerleri gösteren sayfa</td></tr><tr><th scope='row'>Görsel açıklaması</th><td>Resim veya grafikle ilgili asıl mesajı yazıyla da verme</td></tr><tr><th scope='row'>Prova</th><td>Gösterimi gerçek sırayla süre ve erişilebilirlik açısından deneme</td></tr><tr><th scope='row'>Süreyi yönetme</th><td>Konuşma ve içerik miktarını ayrılan zamana uydurma</td></tr><tr><th scope='row'>Akran değerlendirmesi</th><td>Dinleyicinin gözlemini ölçütler üzerinden alarak düzeltme</td></tr><tr><th scope='row'>Güncel sürüm</th><td>En son doğrulanmış düzenlemeleri taşıyan dosya</td></tr><tr><th scope='row'>Düzenlenebilir sunum</th><td>Slayt öğelerinin daha sonra değiştirilebildiği kaynak dosya</td></tr><tr><th scope='row'>Okuma kopyası</th><td>Sunum gerçekleştirilmeden de temel içeriğe erişilebilen sürüm</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Uygulama 1</h3><p>Üç slayt oluştur</p><ol><li>Konu ve amacı yaz</li><li>Tek örnekle açıkla</li><li>Bir sonuç öner</li></ol><p><strong>Sonuç</strong> Giriş, gelişme ve sonuç ayrılır.</p><h3>Uygulama 2</h3><p>Veriye başlık ekle</p><ol><li>İki örnek sayıyı yerleştir</li><li>Birim ve dönemi yaz</li><li>Farkın ölçekle abartılmadığını incele</li></ol><p><strong>Sonuç</strong> Okur sayıları doğru bağlamda karşılaştırır.</p><h3>Uygulama 3</h3><p>Sunumu prova et</p><ol><li>Süreyi ölç</li><li>Arka sıradan birine soru sor</li><li>Kısa ve okunur olmayan kısmı değiştir</li></ol><p><strong>Sonuç</strong> Süre ve okunurluk birlikte değerlendirilir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<h3>Problemi çöz</h3><p>Okul kantininde israfı azaltan bir sunum hazırla.</p><ol><li>Sorunu ve hedefi yaz</li><li>Üç slayt planla</li><li>Kurgusal sayıları etiketle</li><li>Prova ve okuma kopyası hazırla</li></ol><details><summary>Örnek çözüm ve kontrol</summary><p>Örnek: «Üç günde 4, 6, 5 parça atık». Kişi adı gereksizdir, çözüm önerisi son sayfada görünür.</p><p>Hedef, doğru veri etiketi ve prova.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Bir grafiğin yanıltıcı olmaması için iki ölçüt yaz.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Eksen aralıkları anlaşılır ve eşit olmalı, sayıların birimi ve kaynağı belirtilmeli. Çubuklarda başlangıç sıfır değilse fark abartılabilir.</p><p>Ölçek, birim ve kaynak.</p></details><p>Sunumun ilk ve son sayfalarına farklı görev ver.</p><details><summary>Örnek cevap ve ölçütler</summary><p>İlk sayfa konu ile amaç, son sayfa ana düşünce ve izleyicinin sonraki adımını hatırlatır.</p><p>İki farklı görev.</p></details><p>Geri bildirim «süre doldu ama çözüm görünmedi» olursa ne değiştirirsin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>İlgisiz sayfaları azaltırım, çözümü daha erken gösteririm ve süreyi yeniden ölçerim.</p><p>Somut değişiklik ve yeniden prova.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<p>Raporu slayta kopyalama. Başka cihaz için yalnız internet bağlantısına veya tek dosya biçimine bel bağlama.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/gorsel-duzenlemeye-giris/">Görsel Düzenleme Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/gorsel-icin-kurgu/">Görsel Tasarıma Yönelik Kurgu Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/gorsel-urun-gelistirme/">Görsel Ürün Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/kelime-islemciye-giris/">Kelime İşlemci Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/kelime-islemci-dosyasi/">Kelime İşlemci Dosyası Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/sunum-programlarina-giris/">Sunum Programlarına Giriş</a></li><li aria-current="page">Sunum Dosyası Oluşturma</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/dijital-urun-tasarimi-ve-gelistirme-degerlendirme/">Dijital Ürün Tasarımı ve Geliştirme · Tema Değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/675">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 28–40</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Bir sunum dosyası amaç, açık slayt akışı, doğru veri ve prova gerektirir.</li>
+            <li>Raporu slayta kopyalama. Başka cihaz için yalnız internet bağlantısına veya tek dosya biçimine bel bağlama.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Dinleyicinin anlayacağı veya yapacağı ana hedef Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Sunum amacı",
+      "Akran değerlendirmesi",
+      "Gelişme slaytı",
+      "Güncel sürüm"
+    ],
+    "dogru": 0,
+    "aciklama": "Dinleyicinin anlayacağı veya yapacağı ana hedef. Amaç sunuma hangi içerik ve eylemin gireceğini belirler."
+  },
+  {
+    "soru": "Konu ve amacı ilk kez sunan slayt Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Veri etiketi",
+      "Giriş slaytı",
+      "Sunum amacı",
+      "Okuma kopyası"
+    ],
+    "dogru": 1,
+    "aciklama": "Konu ve amacı ilk kez sunan slayt. İlk sayfa dinleyiciyi konuya hazırlar."
+  },
+  {
+    "soru": "Bir ana düşünceyi örnek veya veriyle açıklayan sayfa Hangi terimle karşılanır?",
+    "secenekler": [
+      "Tek ana fikir",
+      "Düzenlenebilir sunum",
+      "Dürüst grafik ölçeği",
+      "Gelişme slaytı"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir ana düşünceyi örnek veya veriyle açıklayan sayfa. Ana bölümde her sayfa bir açıklamaya odaklanır."
+  },
+  {
+    "soru": "Ana bilgiyi toplayıp sonraki adımı hatırlatma Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Kaynak slaytı",
+      "Sonuç slaytı",
+      "Dürüst grafik ölçeği",
+      "Sunum amacı"
+    ],
+    "dogru": 1,
+    "aciklama": "Ana bilgiyi toplayıp sonraki adımı hatırlatma. Sonuç, dinleyicinin hatırlayacağı bilgiyi toplar."
+  },
+  {
+    "soru": "Her slaytın bir konuyu belirgin biçimde öne alması Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Gelişme slaytı",
+      "Tek ana fikir",
+      "Veri etiketi",
+      "Dürüst grafik ölçeği"
+    ],
+    "dogru": 1,
+    "aciklama": "Her slaytın bir konuyu belirgin biçimde öne alması. İki konu ayrıldığında izleyicinin izlemesi kolaylaşır."
+  },
+  {
+    "soru": "Tablo veya grafikte sayıların adını ve birimini gösterme Hangi terimle karşılanır?",
+    "secenekler": [
+      "Kaynak slaytı",
+      "Giriş slaytı",
+      "Gelişme slaytı",
+      "Veri etiketi"
+    ],
+    "dogru": 3,
+    "aciklama": "Tablo veya grafikte sayıların adını ve birimini gösterme. Okur sayıların neyi ölçtüğünü öğrenir."
+  },
+  {
+    "soru": "Veri farkını olduğundan çok veya az göstermeyecek ölçekte sunma Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Sonuç slaytı",
+      "Akran değerlendirmesi",
+      "Kaynak slaytı",
+      "Dürüst grafik ölçeği"
+    ],
+    "dogru": 3,
+    "aciklama": "Veri farkını olduğundan çok veya az göstermeyecek ölçekte sunma. Ölçek, izleyicinin görsel farkı doğru anlamasını sağlar."
+  },
+  {
+    "soru": "Kullanılan bilgiler ve görsellerin geldiği yerleri gösteren sayfa Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Prova",
+      "Sonuç slaytı",
+      "Kaynak slaytı",
+      "Güncel sürüm"
+    ],
+    "dogru": 2,
+    "aciklama": "Kullanılan bilgiler ve görsellerin geldiği yerleri gösteren sayfa. Dinleyici kanıtı veya görseli yeniden bulabilir."
+  },
+  {
+    "soru": "Resim veya grafikle ilgili asıl mesajı yazıyla da verme Hangi terimle karşılanır?",
+    "secenekler": [
+      "Süreyi yönetme",
+      "Düzenlenebilir sunum",
+      "Görsel açıklaması",
+      "Güncel sürüm"
+    ],
+    "dogru": 2,
+    "aciklama": "Resim veya grafikle ilgili asıl mesajı yazıyla da verme. Metin grafik okumasını destekler ve anlamı görünür kılar."
+  },
+  {
+    "soru": "Gösterimi gerçek sırayla süre ve erişilebilirlik açısından deneme Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Prova",
+      "Kaynak slaytı",
+      "Okuma kopyası",
+      "Dürüst grafik ölçeği"
+    ],
+    "dogru": 0,
+    "aciklama": "Gösterimi gerçek sırayla süre ve erişilebilirlik açısından deneme. Prova süre ve gösterim koşullarını inceletir."
+  },
+  {
+    "soru": "Konuşma ve içerik miktarını ayrılan zamana uydurma Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Süreyi yönetme",
+      "Prova",
+      "Görsel açıklaması",
+      "Sunum amacı"
+    ],
+    "dogru": 0,
+    "aciklama": "Konuşma ve içerik miktarını ayrılan zamana uydurma. İlgisiz içeriği azaltmak süre ve odağı korur."
+  },
+  {
+    "soru": "Dinleyicinin gözlemini ölçütler üzerinden alarak düzeltme Hangi terimle karşılanır?",
+    "secenekler": [
+      "Giriş slaytı",
+      "Akran değerlendirmesi",
+      "Prova",
+      "Görsel açıklaması"
+    ],
+    "dogru": 1,
+    "aciklama": "Dinleyicinin gözlemini ölçütler üzerinden alarak düzeltme. Geri bildirim, sunumdaki bilgi boşluğunu ortaya çıkarır."
+  },
+  {
+    "soru": "En son doğrulanmış düzenlemeleri taşıyan dosya Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Akran değerlendirmesi",
+      "Güncel sürüm",
+      "Giriş slaytı",
+      "Prova"
+    ],
+    "dogru": 1,
+    "aciklama": "En son doğrulanmış düzenlemeleri taşıyan dosya. Sürüm adı yanlış dosyanın kullanılmasını önlemeye yardımcı olur."
+  },
+  {
+    "soru": "Slayt öğelerinin daha sonra değiştirilebildiği kaynak dosya Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Sonuç slaytı",
+      "Süreyi yönetme",
+      "Düzenlenebilir sunum",
+      "Gelişme slaytı"
+    ],
+    "dogru": 2,
+    "aciklama": "Slayt öğelerinin daha sonra değiştirilebildiği kaynak dosya. Kaynak sunum içeriğin düzenlenmesini sağlar."
+  },
+  {
+    "soru": "Sunum gerçekleştirilmeden de temel içeriğe erişilebilen sürüm Hangi terimle karşılanır?",
+    "secenekler": [
+      "Akran değerlendirmesi",
+      "Okuma kopyası",
+      "Tek ana fikir",
+      "Süreyi yönetme"
+    ],
+    "dogru": 1,
+    "aciklama": "Sunum gerçekleştirilmeden de temel içeriğe erişilebilen sürüm. Sabit içerik, gösterim olmadan inceleme imkânı sağlar."
+  },
+  {
+    "soru": "Ekip izleyicilerin kütüphaneden nasıl ödünç alacağını öğrenmesini istiyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Güncel sürüm",
+      "Gelişme slaytı",
+      "Sunum amacı",
+      "Akran değerlendirmesi"
+    ],
+    "dogru": 2,
+    "aciklama": "Amaç sunuma hangi içerik ve eylemin gireceğini belirler."
+  },
+  {
+    "soru": "Sunum açılınca «Kütüphaneyi Kullanmak» ve hedef görülüyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Sunum amacı",
+      "Giriş slaytı",
+      "Okuma kopyası",
+      "Veri etiketi"
+    ],
+    "dogru": 1,
+    "aciklama": "İlk sayfa dinleyiciyi konuya hazırlar."
+  },
+  {
+    "soru": "Bir slayt yalnızca kitap ödünç alma adımlarını gösteriyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Düzenlenebilir sunum",
+      "Dürüst grafik ölçeği",
+      "Tek ana fikir",
+      "Gelişme slaytı"
+    ],
+    "dogru": 3,
+    "aciklama": "Ana bölümde her sayfa bir açıklamaya odaklanır."
+  },
+  {
+    "soru": "Son sayfada üç kural kısa biçimde yeniden belirtiliyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Kaynak slaytı",
+      "Dürüst grafik ölçeği",
+      "Sunum amacı",
+      "Sonuç slaytı"
+    ],
+    "dogru": 3,
+    "aciklama": "Sonuç, dinleyicinin hatırlayacağı bilgiyi toplar."
+  },
+  {
+    "soru": "Bir öğrenci tarihçe ve başvuru adımlarını iki ayrı sayfaya bölüyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Gelişme slaytı",
+      "Veri etiketi",
+      "Tek ana fikir",
+      "Dürüst grafik ölçeği"
+    ],
+    "dogru": 2,
+    "aciklama": "İki konu ayrıldığında izleyicinin izlemesi kolaylaşır."
+  },
+  {
+    "soru": "Sütun grafiğinde «Ödünç alınan kitap adedi» yazıyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Veri etiketi",
+      "Giriş slaytı",
+      "Kaynak slaytı",
+      "Gelişme slaytı"
+    ],
+    "dogru": 0,
+    "aciklama": "Okur sayıların neyi ölçtüğünü öğrenir."
+  },
+  {
+    "soru": "İki sütunun tabanı ve aralıkları adil biçimde kuruluyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Akran değerlendirmesi",
+      "Dürüst grafik ölçeği",
+      "Sonuç slaytı",
+      "Kaynak slaytı"
+    ],
+    "dogru": 1,
+    "aciklama": "Ölçek, izleyicinin görsel farkı doğru anlamasını sağlar."
+  },
+  {
+    "soru": "Kapanışta okulun kitap listesinin adı ve tarihi yazılıyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Güncel sürüm",
+      "Sonuç slaytı",
+      "Kaynak slaytı",
+      "Prova"
+    ],
+    "dogru": 2,
+    "aciklama": "Dinleyici kanıtı veya görseli yeniden bulabilir."
+  },
+  {
+    "soru": "Grafik altında «En çok salı günü ödünç alındı» yazısı yer alıyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Güncel sürüm",
+      "Süreyi yönetme",
+      "Görsel açıklaması",
+      "Düzenlenebilir sunum"
+    ],
+    "dogru": 2,
+    "aciklama": "Metin grafik okumasını destekler ve anlamı görünür kılar."
+  },
+  {
+    "soru": "Ekip konuşmayı baştan sona anlatıp arka sıradan okuyabiliyor mu diye bakıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Kaynak slaytı",
+      "Dürüst grafik ölçeği",
+      "Okuma kopyası",
+      "Prova"
+    ],
+    "dogru": 3,
+    "aciklama": "Prova süre ve gösterim koşullarını inceletir."
+  },
+  {
+    "soru": "Ekip üç dakikalık sınır için konu dışı iki örneği kaldırıyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Görsel açıklaması",
+      "Sunum amacı",
+      "Prova",
+      "Süreyi yönetme"
+    ],
+    "dogru": 3,
+    "aciklama": "İlgisiz içeriği azaltmak süre ve odağı korur."
+  },
+  {
+    "soru": "İzleyen kişi «Veri hangi aya ait?» diye sorunca ekip tarihi ekliyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Akran değerlendirmesi",
+      "Prova",
+      "Giriş slaytı",
+      "Görsel açıklaması"
+    ],
+    "dogru": 0,
+    "aciklama": "Geri bildirim, sunumdaki bilgi boşluğunu ortaya çıkarır."
+  },
+  {
+    "soru": "Etkinlik saati güncellendikten sonra yeni sürüm bir tarih etiketiyle saklanıyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Akran değerlendirmesi",
+      "Giriş slaytı",
+      "Güncel sürüm",
+      "Prova"
+    ],
+    "dogru": 2,
+    "aciklama": "Sürüm adı yanlış dosyanın kullanılmasını önlemeye yardımcı olur."
+  },
+  {
+    "soru": "Ekip yeni ay tablosunu eklemek için asıl dosyayı tekrar açıyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Sonuç slaytı",
+      "Gelişme slaytı",
+      "Süreyi yönetme",
+      "Düzenlenebilir sunum"
+    ],
+    "dogru": 3,
+    "aciklama": "Kaynak sunum içeriğin düzenlenmesini sağlar."
+  },
+  {
+    "soru": "Öğrenci hareket olmadan başlık ve grafikleri okuyabileceği bir PDF alıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Süreyi yönetme",
+      "Akran değerlendirmesi",
+      "Tek ana fikir",
+      "Okuma kopyası"
+    ],
+    "dogru": 3,
+    "aciklama": "Sabit içerik, gösterim olmadan inceleme imkânı sağlar."
+  },
+  {
+    "soru": "Sunumun hedefi «öğrenciler kitap nasıl ödünç alacağını öğrensin». Açılışta kütüphane geçmişi, çıkışta ilk adım yok. Hangi plan uygun?",
+    "secenekler": [
+      "Girişte hedefi koy, gelişmede adımları göster, sonda ilk eylemi hatırlat",
+      "Geçmişi daha ayrıntılı yazıp ödünç alma yolunu sona gizle",
+      "Her slaytta hedef yerine aynı fotoğrafı kullan",
+      "Kapanışta kayıt sırasını anlatmadan yalnız teşekkür et"
+    ],
+    "dogru": 0,
+    "aciklama": "Plan son davranışla tutarlı giriş, gelişme ve sonuç kurar."
+  },
+  {
+    "soru": "Grafikte sınıf A 8, sınıf B 9 kitap almış. Sütunlar 7’den başlayınca büyük fark varmış gibi görünüyor. Nasıl düzeltilir?",
+    "secenekler": [
+      "Ölçeği uygun tabanda açıkça göster ve gerçek değerleri etiketle",
+      "Sütunları isim vermeden sıralayıp farkı büyüt",
+      "Yüksek değerli sütunu kırmızıya çevirip tabanı koru",
+      "İki sayıya daha büyük yazı ekleyip ölçeği gizle"
+    ],
+    "dogru": 0,
+    "aciklama": "Uygun taban ve doğrudan değer etiketi okurun farkı doğru anlamasına yardım eder."
+  },
+  {
+    "soru": "Sunum kâğıt üzerinde 4 dakika, provada 6 dakika sürüyor. Dinleyici sonucu ancak son saniyede duyuyor. Ne yapılmalı?",
+    "secenekler": [
+      "Tüm cümleleri daha küçük yazarak aynı metni okumak",
+      "Sayfa geçişlerini uzatıp prova ölçümünü dışarıda bırakmak",
+      "Sonuç slaydını çıkarıp aynı uzunlukta konuşmak",
+      "İlgisiz ayrıntıları azaltıp ana sonucu daha erken görünür kılmak ve yeniden prova etmek"
+    ],
+    "dogru": 3,
+    "aciklama": "İçeriği ve sırayı yeniden düzenlemek neden olan süreyi ve sonuç görünürlüğünü iyileştirir."
+  },
+  {
+    "soru": "I. Son sayfada üç kural kısa biçimde yeniden belirtiliyor.\nII. Grafik altında «En çok salı günü ödünç alındı» yazısı yer alıyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Dürüst grafik ölçeği. II — Görsel açıklaması.",
+      "I — Sonuç slaytı. II — Görsel açıklaması.",
+      "I — Görsel açıklaması. II — Sonuç slaytı.",
+      "I — Sonuç slaytı. II — Sunum amacı."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Sonuç, dinleyicinin hatırlayacağı bilgiyi toplar. II. Metin grafik okumasını destekler ve anlamı görünür kılar."
+  },
+  {
+    "soru": "I. Bir öğrenci tarihçe ve başvuru adımlarını iki ayrı sayfaya bölüyor.\nII. İzleyen kişi «Veri hangi aya ait?» diye sorunca ekip tarihi ekliyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Tek ana fikir. II — Akran değerlendirmesi.",
+      "I — Dürüst grafik ölçeği. II — Gelişme slaytı.",
+      "I — Gelişme slaytı. II — Akran değerlendirmesi.",
+      "I — Tek ana fikir. II — Veri etiketi."
+    ],
+    "dogru": 0,
+    "aciklama": "I. İki konu ayrıldığında izleyicinin izlemesi kolaylaşır. II. Geri bildirim, sunumdaki bilgi boşluğunu ortaya çıkarır."
+  },
+  {
+    "soru": "I. Sütun grafiğinde «Ödünç alınan kitap adedi» yazıyor.\nII. Ekip konuşmayı baştan sona anlatıp arka sıradan okuyabiliyor mu diye bakıyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Veri etiketi. II — Prova.",
+      "I — Prova. II — Kaynak slaytı.",
+      "I — Veri etiketi. II — Gelişme slaytı.",
+      "I — Giriş slaytı. II — Prova."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Okur sayıların neyi ölçtüğünü öğrenir. II. Prova süre ve gösterim koşullarını inceletir."
+  },
+  {
+    "soru": "I. İki sütunun tabanı ve aralıkları adil biçimde kuruluyor.\nII. İzleyen kişi «Veri hangi aya ait?» diye sorunca ekip tarihi ekliyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Sonuç slaytı. II — Akran değerlendirmesi.",
+      "I — Akran değerlendirmesi. II — Dürüst grafik ölçeği.",
+      "I — Dürüst grafik ölçeği. II — Kaynak slaytı.",
+      "I — Dürüst grafik ölçeği. II — Akran değerlendirmesi."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Ölçek, izleyicinin görsel farkı doğru anlamasını sağlar. II. Geri bildirim, sunumdaki bilgi boşluğunu ortaya çıkarır."
+  },
+  {
+    "soru": "I. Kapanışta okulun kitap listesinin adı ve tarihi yazılıyor.\nII. Öğrenci hareket olmadan başlık ve grafikleri okuyabileceği bir PDF alıyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Kaynak slaytı. II — Güncel sürüm.",
+      "I — Prova. II — Okuma kopyası.",
+      "I — Sonuç slaytı. II — Prova.",
+      "I — Kaynak slaytı. II — Okuma kopyası."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Dinleyici kanıtı veya görseli yeniden bulabilir. II. Sabit içerik, gösterim olmadan inceleme imkânı sağlar."
+  },
+  {
+    "soru": "I. Grafik altında «En çok salı günü ödünç alındı» yazısı yer alıyor.\nII. Etkinlik saati güncellendikten sonra yeni sürüm bir tarih etiketiyle saklanıyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Güncel sürüm. II — Süreyi yönetme.",
+      "I — Görsel açıklaması. II — Akran değerlendirmesi.",
+      "I — Görsel açıklaması. II — Güncel sürüm.",
+      "I — Düzenlenebilir sunum. II — Güncel sürüm."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Metin grafik okumasını destekler ve anlamı görünür kılar. II. Sürüm adı yanlış dosyanın kullanılmasını önlemeye yardımcı olur."
+  },
+  {
+    "soru": "I. Ekip konuşmayı baştan sona anlatıp arka sıradan okuyabiliyor mu diye bakıyor.\nII. Öğrenci hareket olmadan başlık ve grafikleri okuyabileceği bir PDF alıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Prova. II — Dürüst grafik ölçeği.",
+      "I — Okuma kopyası. II — Prova.",
+      "I — Prova. II — Okuma kopyası.",
+      "I — Kaynak slaytı. II — Okuma kopyası."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Prova süre ve gösterim koşullarını inceletir. II. Sabit içerik, gösterim olmadan inceleme imkânı sağlar."
+  },
+  {
+    "soru": "I. Ekip üç dakikalık sınır için konu dışı iki örneği kaldırıyor.\nII. Bir slayt yalnızca kitap ödünç alma adımlarını gösteriyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Görsel açıklaması. II — Gelişme slaytı.",
+      "I — Prova. II — Görsel açıklaması.",
+      "I — Süreyi yönetme. II — Sunum amacı.",
+      "I — Süreyi yönetme. II — Gelişme slaytı."
+    ],
+    "dogru": 3,
+    "aciklama": "I. İlgisiz içeriği azaltmak süre ve odağı korur. II. Ana bölümde her sayfa bir açıklamaya odaklanır."
+  },
+  {
+    "soru": "I. İzleyen kişi «Veri hangi aya ait?» diye sorunca ekip tarihi ekliyor.\nII. Ekip izleyicilerin kütüphaneden nasıl ödünç alacağını öğrenmesini istiyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Giriş slaytı. II — Sunum amacı.",
+      "I — Akran değerlendirmesi. II — Görsel açıklaması.",
+      "I — Akran değerlendirmesi. II — Sunum amacı.",
+      "I — Sunum amacı. II — Prova."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Geri bildirim, sunumdaki bilgi boşluğunu ortaya çıkarır. II. Amaç sunuma hangi içerik ve eylemin gireceğini belirler."
+  },
+  {
+    "soru": "I. Etkinlik saati güncellendikten sonra yeni sürüm bir tarih etiketiyle saklanıyor.\nII. Bir slayt yalnızca kitap ödünç alma adımlarını gösteriyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Akran değerlendirmesi. II — Gelişme slaytı.",
+      "I — Güncel sürüm. II — Gelişme slaytı.",
+      "I — Gelişme slaytı. II — Güncel sürüm.",
+      "I — Güncel sürüm. II — Giriş slaytı."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Sürüm adı yanlış dosyanın kullanılmasını önlemeye yardımcı olur. II. Ana bölümde her sayfa bir açıklamaya odaklanır."
+  },
+  {
+    "soru": "I. Ekip yeni ay tablosunu eklemek için asıl dosyayı tekrar açıyor.\nII. Sütun grafiğinde «Ödünç alınan kitap adedi» yazıyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Sonuç slaytı. II — Süreyi yönetme.",
+      "I — Düzenlenebilir sunum. II — Veri etiketi.",
+      "I — Düzenlenebilir sunum. II — Gelişme slaytı.",
+      "I — Süreyi yönetme. II — Veri etiketi."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Kaynak sunum içeriğin düzenlenmesini sağlar. II. Okur sayıların neyi ölçtüğünü öğrenir."
+  },
+  {
+    "soru": "I. Öğrenci hareket olmadan başlık ve grafikleri okuyabileceği bir PDF alıyor.\nII. Son sayfada üç kural kısa biçimde yeniden belirtiliyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Okuma kopyası. II — Sonuç slaytı.",
+      "I — Okuma kopyası. II — Süreyi yönetme.",
+      "I — Tek ana fikir. II — Sonuç slaytı.",
+      "I — Sonuç slaytı. II — Akran değerlendirmesi."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Sabit içerik, gösterim olmadan inceleme imkânı sağlar. II. Sonuç, dinleyicinin hatırlayacağı bilgiyi toplar."
+  },
+  {
+    "soru": "Bir slaytta hem kütüphane tarihi hem ödünç alma adımları, başka slaytta sadece kaynaklar var.\nİlk slayt için en etkili değişiklik?",
+    "secenekler": [
+      "Tarihçeyi ve adımları ayrı sayfalara ayırmak",
+      "Kaynak slaytını kaldırmak",
+      "Her iki metni aynı animasyonla büyütmek",
+      "İki konuyu aynı başlığa gizlemek"
+    ],
+    "dogru": 0,
+    "aciklama": "Farklı ana düşünceleri ayırmak her sayfanın odağını belirginleştirir."
+  },
+  {
+    "soru": "Bir slaytta hem kütüphane tarihi hem ödünç alma adımları, başka slaytta sadece kaynaklar var.\nİkinci sayfanın işlevi nedir?",
+    "secenekler": [
+      "Sonuç slaytı",
+      "Veri etiketi",
+      "Kaynak slaytı",
+      "Sunum amacı"
+    ],
+    "dogru": 2,
+    "aciklama": "Kaynaklar bilgi ve görsellerin geldiği yeri gösterir."
+  },
+  {
+    "soru": "Bir grafikte 10 ve 12 sayılarını gösteren sütunlar çok farklı boyda. Eksen 9’dan başlıyor ve «adet» yazmıyor.\nSayıların neyi ölçtüğünü göstermek için ne eklenmeli?",
+    "secenekler": [
+      "Kaynak slaytı",
+      "Görsel açıklaması",
+      "Veri etiketi",
+      "Dürüst grafik ölçeği"
+    ],
+    "dogru": 2,
+    "aciklama": "Ölçülen şeyi ve birimi veri etiketi açıklar."
+  },
+  {
+    "soru": "Bir grafikte 10 ve 12 sayılarını gösteren sütunlar çok farklı boyda. Eksen 9’dan başlıyor ve «adet» yazmıyor.\nGörsel büyütme sorununu hangi ilke ele alır?",
+    "secenekler": [
+      "Dürüst grafik ölçeği",
+      "Akran değerlendirmesi",
+      "Veri etiketi",
+      "Görsel açıklaması"
+    ],
+    "dogru": 0,
+    "aciklama": "Kesik ölçek farkı olduğundan büyük gösterebilir."
+  },
+  {
+    "soru": "Bir öğrenci sunumu prova ederken sürenin beş dakika yerine yedi dakika olduğunu görüyor. Arkadaşı bir yazının okunmadığını söylüyor.\nİlk sorun için hangi adım uygundur?",
+    "secenekler": [
+      "Bütün yazıları küçültüp aynı metni okumak",
+      "Hızlı geçiş ekleyip süreyi yeniden ölçmemek",
+      "Konu dışı slaytı çıkarıp yeniden süre tutmak",
+      "Kaynak slaydını gizleyip metni uzatmak"
+    ],
+    "dogru": 2,
+    "aciklama": "İlgisiz içeriği çıkarmak süreyi azaltır ve tekrar ölçüm sonuç verir."
+  },
+  {
+    "soru": "Bir öğrenci sunumu prova ederken sürenin beş dakika yerine yedi dakika olduğunu görüyor. Arkadaşı bir yazının okunmadığını söylüyor.\nİkinci bulgunun kaynağı hangisidir?",
+    "secenekler": [
+      "Prova",
+      "Süreyi yönetme",
+      "Güncel sürüm",
+      "Akran değerlendirmesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Dinleyici okunurlukla ilgili somut geri bildirim vermiştir."
+  },
+  {
+    "soru": "Etkinliğin tarihi değişebilir; hareketli slaytları okumadan incelemek isteyenler de var.\nTarihi düzenlemek için hangi kopya gerekir?",
+    "secenekler": [
+      "Güncel sürüm",
+      "Düzenlenebilir sunum",
+      "Okuma kopyası",
+      "Görsel açıklaması"
+    ],
+    "dogru": 1,
+    "aciklama": "Öğe değişiklikleri kaynak sunumda yapılır."
+  },
+  {
+    "soru": "Etkinliğin tarihi değişebilir; hareketli slaytları okumadan incelemek isteyenler de var.\nBağımsız okuma için hangi kopya uygundur?",
+    "secenekler": [
+      "Okuma kopyası",
+      "Gelişme slaytı",
+      "Düzenlenebilir sunum",
+      "Veri etiketi"
+    ],
+    "dogru": 0,
+    "aciklama": "Sabit akışa sahip okuma kopyası gösterime bağlı kalmadan kullanılabilir."
+  },
+  {
+    "soru": "Bir öğrenci ilk sayfaya beş ayrıntı ve dipnot koymuş, son sayfada ise konu başlığını yazmış.\nİlk sayfada neyi öne çıkarmak uygundur?",
+    "secenekler": [
+      "Akran değerlendirmesi",
+      "Veri etiketi",
+      "Giriş slaytı",
+      "Kaynak slaytı"
+    ],
+    "dogru": 2,
+    "aciklama": "Giriş dinleyiciye önce konu ve hedefi gösterir."
+  },
+  {
+    "soru": "Bir öğrenci ilk sayfaya beş ayrıntı ve dipnot koymuş, son sayfada ise konu başlığını yazmış.\nKapanışın en iyi işi hangisidir?",
+    "secenekler": [
+      "Tek ana fikir",
+      "Kaynak slaytı",
+      "Giriş slaytı",
+      "Sonuç slaytı"
+    ],
+    "dogru": 3,
+    "aciklama": "Son sayfa temel mesajı ve yapılacak sonraki adımı toplar."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

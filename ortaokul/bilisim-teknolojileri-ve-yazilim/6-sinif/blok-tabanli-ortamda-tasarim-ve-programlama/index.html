@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blok Tabanlı Ortamda Tasarım ve Programlama – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Yazılım geliştirme yalnız blokları dizmek değildir: problemi tanımlama, gereksinim belirleme, planlama, tasarlama, oluşturma, sınama ve iyileştirme…">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/6-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">‹ 6. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🧩</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="6. Sınıf Bilişim Teknolojileri ve Yazılım">Blok Tabanlı Ortamda Tasarım ve Programlama</h1></div>
+      <p>Yazılım geliştirme yalnız blokları dizmek değildir: problemi tanımlama, gereksinim belirleme, planlama, tasarlama, oluşturma, sınama ve iyileştirme adımları vardır.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Yazılım geliştirme yalnız blokları dizmek değildir: problemi tanımlama, gereksinim belirleme, planlama, tasarlama, oluşturma, sınama ve iyileştirme adımları vardır. Kullanıcının ne yapacağını ve programın hangi sonucu vereceğini önceden yazarız. Akış şeması veya kısa algoritma, blokları seçmeden önce sıra ve kararları görmemizi sağlar. Programı normal, sınır ve beklenmeyen girişlerle deneriz. Hata bulunca tek seferde birçok bloğu değiştirmek yerine bir olası nedeni sınarız. Son değerlendirmede işlev, anlaşılabilirlik, erişilebilirlik ve kullanıcı geri bildirimi dikkate alınır.</p><p>Günlük yaşam: Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir. Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 431" width="360" height="431" style="max-width:100%;height:auto" role="img" aria-label="Blok Tabanlı Ortamda Tasarım ve Programlama. Amaç: Gereksinim · Bilgi/araç: Algoritma · Uygulama: Akış şeması · Kontrol: Prototip"><rect width="360" height="431" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Blok Tabanlı Ortamda Tasarım ve</text><text x="16" y="49" fill="#123250" font-size="17" font-weight="700">Programlama</text><rect x="16" y="62" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="83" fill="#19586e" font-size="15" font-weight="700">Amaç</text><text x="29" y="103" fill="#193649" font-size="13">Gereksinim</text><path d="M180 132v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="150" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="171" fill="#504273" font-size="15" font-weight="700">Bilgi/araç</text><text x="29" y="191" fill="#193649" font-size="13">Algoritma</text><path d="M180 220v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="238" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="259" fill="#19586e" font-size="15" font-weight="700">Uygulama</text><text x="29" y="279" fill="#193649" font-size="13">Akış şeması</text><path d="M180 308v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="326" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="347" fill="#504273" font-size="15" font-weight="700">Kontrol</text><text x="29" y="367" fill="#193649" font-size="13">Prototip</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Blok Tabanlı Ortamda Tasarım ve Programlama. Amaç: Gereksinim · Bilgi/araç: Algoritma · Uygulama: Akış şeması · Kontrol: Prototip</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Gereksinim</th><td>Programın kullanıcı için yapması gereken işi belirtir.</td></tr><tr><th scope='row'>Algoritma</th><td>Çözüm için açık ve sıralı adımlar bütünüdür.</td></tr><tr><th scope='row'>Akış şeması</th><td>Algoritma adımlarını standart şekillerle gösterir.</td></tr><tr><th scope='row'>Prototip</th><td>Fikrin ilk çalışır veya gösterilebilir sürümüdür.</td></tr><tr><th scope='row'>Normal test</th><td>Beklenen sıradan girişte davranışı kontrol eder.</td></tr><tr><th scope='row'>Sınır testi</th><td>En düşük/yüksek veya özel durumlarda davranışı dener.</td></tr><tr><th scope='row'>Hata ayıklama</th><td>Hatanın kaynağını bulup düzeltme sürecidir.</td></tr><tr><th scope='row'>Geri bildirim</th><td>Kullanıcı gözlemine göre ürünü iyileştirme bilgisidir.</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Örnek 1</h3><p>Kullanıcı ihtiyacını girdi-işlem-çıktı biçiminde yaz.</p><p>Bu adımın gerekçesi: Programın kullanıcı için yapması gereken işi belirtir.</p><h3>Örnek 2</h3><p>Akış ve gerekli blokları kâğıtta tasarla; görevleri sırala.</p><p>Bu adımın gerekçesi: Çözüm için açık ve sıralı adımlar bütünüdür.</p><h3>Örnek 3</h3><p>Blokları kurup her işlevi ayrı ayrı çalıştır.</p><p>Bu adımın gerekçesi: Algoritma adımlarını standart şekillerle gösterir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<p>Bir karakterin engelden kaçtığı mini oyun için akış şeması çiz.</p><details><summary>Örnek çözüm ve kontrol</summary><p>Girdi: yön tuşu; karar: engel var mı; çıktı: puan veya durma.</p><p>Bir sınır durumu seç, sonuçla karşılaştır ve hata ayıklama adımı yaz.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Planlama adımı sonradan yapılacak işi nasıl kolaylaştırır?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Kullanıcı ihtiyacını girdi-işlem-çıktı biçiminde yaz. Örneğin Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir. Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Normal ve sınır durumlarına iki test örneği ver.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Algoritma kavramı burada önemlidir; Çözüm için açık ve sıralı adımlar bütünüdür.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Hata ayıklamada bir seferde tek değişiklik yapmanın yararını açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Önce kullanıcı ihtiyacını girdi-işlem-çıktı biçiminde yaz. Ardından blokları kurup her işlevi ayrı ayrı çalıştır. Bu sıra amaca uygun sonucu kontrol etmeyi sağlar.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li>Plan ve test adımlarını atlayıp bütün blokları birden değiştirmek.</li><li>Sadece normal girişle deneyip sınır durumunu denememek.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/blok-tabanli-programlama-ortamina-giris/">Blok Tabanlı Programlama Ortamına Giriş</a></li><li aria-current="page">Blok Tabanlı Ortamda Tasarım ve Programlama</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/yapay-zeka-destekli-urun-gelistirme-ve-sunum/">Yapay Zekâ Destekli Ürün Geliştirme ve Sunum</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/yazilim-tasarimi-ve-programlama-degerlendirmesi/">Tema değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/688">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 107–113</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Yazılım geliştirme yalnız blokları dizmek değildir: problemi tanımlama, gereksinim belirleme, planlama, tasarlama, oluşturma, sınama ve iyileştirme adımları vardır.</li>
+            <li>Uygulama sırası: Kullanıcı ihtiyacını girdi-işlem-çıktı biçiminde yaz. Akış ve gerekli blokları kâğıtta tasarla; görevleri sırala.</li>
+            <li>Sık yapılan hata: Plan ve test adımlarını atlayıp bütün blokları birden değiştirmek.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "“Programın kullanıcı için yapması gereken işi belirtir.” tanımı hangi kavramı anlatır?",
+    "secenekler": [
+      "Normal test",
+      "Prototip",
+      "Akış şeması",
+      "Gereksinim"
+    ],
+    "dogru": 3,
+    "aciklama": "Gereksinim, programın kullanıcı için yapması gereken işi belirtir."
+  },
+  {
+    "soru": "Bir kavram kartında şu açıklama yazıyor: Çözüm için açık ve sıralı adımlar bütünüdür. Kartın başlığı hangisi olmalıdır?",
+    "secenekler": [
+      "Algoritma",
+      "Sınır testi",
+      "Prototip",
+      "Normal test"
+    ],
+    "dogru": 0,
+    "aciklama": "Algoritma, çözüm için açık ve sıralı adımlar bütünüdür."
+  },
+  {
+    "soru": "Ders notundaki “Algoritma adımlarını standart şekillerle gösterir.” cümlesi hangi terimle tamamlanır?",
+    "secenekler": [
+      "Hata ayıklama",
+      "Normal test",
+      "Akış şeması",
+      "Sınır testi"
+    ],
+    "dogru": 2,
+    "aciklama": "Akış şeması, algoritma adımlarını standart şekillerle gösterir."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama konusunda şu özelliğe sahip kavram hangisidir: Fikrin ilk çalışır veya gösterilebilir sürümüdür.",
+    "secenekler": [
+      "Sınır testi",
+      "Geri bildirim",
+      "Hata ayıklama",
+      "Prototip"
+    ],
+    "dogru": 3,
+    "aciklama": "Prototip, fikrin ilk çalışır veya gösterilebilir sürümüdür."
+  },
+  {
+    "soru": "Aşağıdaki seçeneklerden hangisi şu açıklamaya karşılık gelir: Beklenen sıradan girişte davranışı kontrol eder.",
+    "secenekler": [
+      "Gereksinim",
+      "Hata ayıklama",
+      "Normal test",
+      "Geri bildirim"
+    ],
+    "dogru": 2,
+    "aciklama": "Normal test, beklenen sıradan girişte davranışı kontrol eder."
+  },
+  {
+    "soru": "Bir öğrenci kavramı “En düşük/yüksek veya özel durumlarda davranışı dener.” diye tanımlıyor. Hangi terimi anlatıyor?",
+    "secenekler": [
+      "Algoritma",
+      "Gereksinim",
+      "Sınır testi",
+      "Geri bildirim"
+    ],
+    "dogru": 2,
+    "aciklama": "Sınır testi, en düşük/yüksek veya özel durumlarda davranışı dener."
+  },
+  {
+    "soru": "Sözlükte “Hatanın kaynağını bulup düzeltme sürecidir.” yazıyor. Bu tanımın karşılığı nedir?",
+    "secenekler": [
+      "Algoritma",
+      "Hata ayıklama",
+      "Gereksinim",
+      "Akış şeması"
+    ],
+    "dogru": 1,
+    "aciklama": "Hata ayıklama, hatanın kaynağını bulup düzeltme sürecidir."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama çalışma kartında Kullanıcı gözlemine göre ürünü iyileştirme bilgisidir. bilgisi hangi başlığın altına yazılır?",
+    "secenekler": [
+      "Akış şeması",
+      "Geri bildirim",
+      "Algoritma",
+      "Prototip"
+    ],
+    "dogru": 1,
+    "aciklama": "Geri bildirim, kullanıcı gözlemine göre ürünü iyileştirme bilgisidir."
+  },
+  {
+    "soru": "Öğretmen Programın kullanıcı için yapması gereken işi belirtir. ifadesini tahtaya yazdı. Hangi kavramı açıklıyor?",
+    "secenekler": [
+      "Normal test",
+      "Gereksinim",
+      "Prototip",
+      "Akış şeması"
+    ],
+    "dogru": 1,
+    "aciklama": "Gereksinim, programın kullanıcı için yapması gereken işi belirtir."
+  },
+  {
+    "soru": "Tanım-eşleştirme etkinliğinde “Çözüm için açık ve sıralı adımlar bütünüdür.” hangi seçenekle eşleşir?",
+    "secenekler": [
+      "Prototip",
+      "Sınır testi",
+      "Algoritma",
+      "Normal test"
+    ],
+    "dogru": 2,
+    "aciklama": "Algoritma, çözüm için açık ve sıralı adımlar bütünüdür."
+  },
+  {
+    "soru": "Algoritma adımlarını standart şekillerle gösterir. özelliğini taşıyan araç veya durum hangi kavramla adlandırılır?",
+    "secenekler": [
+      "Sınır testi",
+      "Hata ayıklama",
+      "Normal test",
+      "Akış şeması"
+    ],
+    "dogru": 3,
+    "aciklama": "Akış şeması, algoritma adımlarını standart şekillerle gösterir."
+  },
+  {
+    "soru": "Kavram haritasında Fikrin ilk çalışır veya gösterilebilir sürümüdür. açıklaması hangi düğüme bağlanır?",
+    "secenekler": [
+      "Sınır testi",
+      "Prototip",
+      "Hata ayıklama",
+      "Geri bildirim"
+    ],
+    "dogru": 1,
+    "aciklama": "Prototip, fikrin ilk çalışır veya gösterilebilir sürümüdür."
+  },
+  {
+    "soru": "Bir bilgi kartı doğru biçimde Beklenen sıradan girişte davranışı kontrol eder. diyorsa başlıkta ne yazmalıdır?",
+    "secenekler": [
+      "Gereksinim",
+      "Geri bildirim",
+      "Normal test",
+      "Hata ayıklama"
+    ],
+    "dogru": 2,
+    "aciklama": "Normal test, beklenen sıradan girişte davranışı kontrol eder."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama ünitesinde En düşük/yüksek veya özel durumlarda davranışı dener. tanımı hangi terime aittir?",
+    "secenekler": [
+      "Gereksinim",
+      "Geri bildirim",
+      "Algoritma",
+      "Sınır testi"
+    ],
+    "dogru": 3,
+    "aciklama": "Sınır testi, en düşük/yüksek veya özel durumlarda davranışı dener."
+  },
+  {
+    "soru": "Hangi seçenek Hatanın kaynağını bulup düzeltme sürecidir. açıklamasını en doğru biçimde adlandırır?",
+    "secenekler": [
+      "Akış şeması",
+      "Gereksinim",
+      "Hata ayıklama",
+      "Algoritma"
+    ],
+    "dogru": 2,
+    "aciklama": "Hata ayıklama, hatanın kaynağını bulup düzeltme sürecidir."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Bu durumda hangi kavram olayın temel özelliğini açıklar?",
+    "secenekler": [
+      "Akış şeması",
+      "Normal test",
+      "Prototip",
+      "Gereksinim"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir durumu vardır. Gereksinim, çünkü programın kullanıcı için yapması gereken işi belirtir."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir İhtiyaca uygun kararda önce hangi özellik dikkate alınmalıdır?",
+    "secenekler": [
+      "Normal test",
+      "Prototip",
+      "Sınır testi",
+      "Algoritma"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir durumu vardır. Algoritma, çünkü çözüm için açık ve sıralı adımlar bütünüdür."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Bu işi doğru tanımlayan kavram hangisidir?",
+    "secenekler": [
+      "Sınır testi",
+      "Hata ayıklama",
+      "Normal test",
+      "Akış şeması"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir durumu vardır. Akış şeması, çünkü algoritma adımlarını standart şekillerle gösterir."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Öğrenci hangi ölçüte göre seçim yapmalıdır?",
+    "secenekler": [
+      "Sınır testi",
+      "Prototip",
+      "Geri bildirim",
+      "Hata ayıklama"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir durumu vardır. Prototip, çünkü fikrin ilk çalışır veya gösterilebilir sürümüdür."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Hangi açıklama yapılan işlemi doğru yorumlar?",
+    "secenekler": [
+      "Normal test",
+      "Hata ayıklama",
+      "Gereksinim",
+      "Geri bildirim"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir durumu vardır. Normal test, çünkü beklenen sıradan girişte davranışı kontrol eder."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Bu örnekte kullanılacak aracın hangi niteliği önemlidir?",
+    "secenekler": [
+      "Geri bildirim",
+      "Gereksinim",
+      "Algoritma",
+      "Sınır testi"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir durumu vardır. Sınır testi, çünkü en düşük/yüksek veya özel durumlarda davranışı dener."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Karar vermeden önce hangi bilgiyi karşılaştırmak gerekir?",
+    "secenekler": [
+      "Hata ayıklama",
+      "Gereksinim",
+      "Akış şeması",
+      "Algoritma"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir durumu vardır. Hata ayıklama, çünkü hatanın kaynağını bulup düzeltme sürecidir."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Öğrenci hangi uygulamayla amaca daha güvenli ulaşır?",
+    "secenekler": [
+      "Akış şeması",
+      "Algoritma",
+      "Geri bildirim",
+      "Prototip"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir durumu vardır. Geri bildirim, çünkü kullanıcı gözlemine göre ürünü iyileştirme bilgisidir."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Kayıttaki hangi özellik doğru sınıflandırmayı sağlar?",
+    "secenekler": [
+      "Gereksinim",
+      "Akış şeması",
+      "Prototip",
+      "Normal test"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir durumu vardır. Gereksinim, çünkü programın kullanıcı için yapması gereken işi belirtir."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Bu seçimi hangi tanımla gerekçelendirebiliriz?",
+    "secenekler": [
+      "Algoritma",
+      "Prototip",
+      "Sınır testi",
+      "Normal test"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir durumu vardır. Algoritma, çünkü çözüm için açık ve sıralı adımlar bütünüdür."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir İlk olarak hangi kavramı belirlemek gerekir?",
+    "secenekler": [
+      "Sınır testi",
+      "Akış şeması",
+      "Normal test",
+      "Hata ayıklama"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir durumu vardır. Akış şeması, çünkü algoritma adımlarını standart şekillerle gösterir."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Sonucu doğru yorumlamak için hangi ölçüt kullanılır?",
+    "secenekler": [
+      "Hata ayıklama",
+      "Sınır testi",
+      "Geri bildirim",
+      "Prototip"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir durumu vardır. Prototip, çünkü fikrin ilk çalışır veya gösterilebilir sürümüdür."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Hangi adım amaca uygunluğu artırır?",
+    "secenekler": [
+      "Hata ayıklama",
+      "Gereksinim",
+      "Normal test",
+      "Geri bildirim"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir durumu vardır. Normal test, çünkü beklenen sıradan girişte davranışı kontrol eder."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Bu durumda hangi bilgi gereksizdir ve dışarıda bırakılmalıdır?",
+    "secenekler": [
+      "Gereksinim",
+      "Sınır testi",
+      "Geri bildirim",
+      "Algoritma"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir durumu vardır. Sınır testi, çünkü en düşük/yüksek veya özel durumlarda davranışı dener."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Hangi özellik seçimin doğru olduğunu gösterir?",
+    "secenekler": [
+      "Akış şeması",
+      "Gereksinim",
+      "Algoritma",
+      "Hata ayıklama"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir durumu vardır. Hata ayıklama, çünkü hatanın kaynağını bulup düzeltme sürecidir."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir Bir öğrenci “Akış şeması ve Gereksinim aynı anlama gelir” diyor. Hangi değerlendirme doğrudur?",
+    "secenekler": [
+      "Normal test",
+      "Gereksinim",
+      "Akış şeması",
+      "Prototip"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Gereksinim programın kullanıcı için yapması gereken işi belirtir."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir Amaç korunurken belirtilen sınırlamayı da gözeten seçim hangisidir?",
+    "secenekler": [
+      "Algoritma",
+      "Sınır testi",
+      "Prototip",
+      "Normal test"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Algoritma çözüm için açık ve sıralı adımlar bütünüdür."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir Bir iddianın doğru olup olmadığını sınamak için hangi kavramı ayırt etmek gerekir?",
+    "secenekler": [
+      "Normal test",
+      "Sınır testi",
+      "Akış şeması",
+      "Hata ayıklama"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Akış şeması algoritma adımlarını standart şekillerle gösterir."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir Hangi seçenek hem verilen amaca uyar hem de yanlış genellemeyi önler?",
+    "secenekler": [
+      "Sınır testi",
+      "Geri bildirim",
+      "Prototip",
+      "Hata ayıklama"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Prototip fikrin ilk çalışır veya gösterilebilir sürümüdür."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir Öğrencinin kararını gerekçelendirmesi için hangi bilgi belirleyicidir?",
+    "secenekler": [
+      "Geri bildirim",
+      "Normal test",
+      "Gereksinim",
+      "Hata ayıklama"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Normal test beklenen sıradan girişte davranışı kontrol eder."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir İki seçenekten hangisi tanıma uyar; diğerinin eksik yanı nedir?",
+    "secenekler": [
+      "Gereksinim",
+      "Algoritma",
+      "Geri bildirim",
+      "Sınır testi"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Sınır testi en düşük/yüksek veya özel durumlarda davranışı dener."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir Yanlış sonuca yol açabilecek varsayım hangisidir?",
+    "secenekler": [
+      "Gereksinim",
+      "Algoritma",
+      "Akış şeması",
+      "Hata ayıklama"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Hata ayıklama hatanın kaynağını bulup düzeltme sürecidir."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir Kanıt ile tahmini birbirinden ayıran yorum hangisidir?",
+    "secenekler": [
+      "Prototip",
+      "Algoritma",
+      "Akış şeması",
+      "Geri bildirim"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Geri bildirim kullanıcı gözlemine göre ürünü iyileştirme bilgisidir."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir Hangi bilgi olmadan güvenilir karar verilemez?",
+    "secenekler": [
+      "Akış şeması",
+      "Normal test",
+      "Prototip",
+      "Gereksinim"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Gereksinim programın kullanıcı için yapması gereken işi belirtir."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir Bir sınıf arkadaşı farklı bir seçim öneriyor. Hangi ölçütle karşılaştırma yapmalısın?",
+    "secenekler": [
+      "Algoritma",
+      "Prototip",
+      "Normal test",
+      "Sınır testi"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Algoritma çözüm için açık ve sıralı adımlar bütünüdür."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir Kullanıcı güvenliğini koruyan çıkarım hangisidir?",
+    "secenekler": [
+      "Akış şeması",
+      "Normal test",
+      "Hata ayıklama",
+      "Sınır testi"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Akış şeması algoritma adımlarını standart şekillerle gösterir."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir Hangi seçenek hem veriye hem kullanım amacına dayanır?",
+    "secenekler": [
+      "Hata ayıklama",
+      "Geri bildirim",
+      "Prototip",
+      "Sınır testi"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Prototip fikrin ilk çalışır veya gösterilebilir sürümüdür."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir Bir özelliği genellemeden önce hangi karşı örneği düşünmek gerekir?",
+    "secenekler": [
+      "Gereksinim",
+      "Normal test",
+      "Geri bildirim",
+      "Hata ayıklama"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Normal test beklenen sıradan girişte davranışı kontrol eder."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir Kararın sınırını doğru belirten değerlendirme hangisidir?",
+    "secenekler": [
+      "Geri bildirim",
+      "Sınır testi",
+      "Algoritma",
+      "Gereksinim"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Sınır testi en düşük/yüksek veya özel durumlarda davranışı dener."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama: Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir Hangi gerekçe, benzer görünen iki kavramı ayırır?",
+    "secenekler": [
+      "Algoritma",
+      "Gereksinim",
+      "Hata ayıklama",
+      "Akış şeması"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Hata ayıklama hatanın kaynağını bulup düzeltme sürecidir."
+  },
+  {
+    "soru": "Vaka (Blok Tabanlı Ortamda Tasarım ve Programlama): Bir karakterin engelden kaçtığı mini oyun için akış şeması çiz. Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Gereksinim ile ilgili hangi karar amaç ve sınırlılığı birlikte karşılar?",
+    "secenekler": [
+      "Akış şeması",
+      "Prototip",
+      "Gereksinim",
+      "Normal test"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Gereksinim uygundur; programın kullanıcı için yapması gereken işi belirtir."
+  },
+  {
+    "soru": "Bir ekip (Blok Tabanlı Ortamda Tasarım ve Programlama) kapsamında şu işi planlıyor: Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Bir sınır durumu seç, sonuçla karşılaştır ve hata ayıklama adımı yaz. Ekip kararını hangi kavramla gerekçelendirmelidir?",
+    "secenekler": [
+      "Sınır testi",
+      "Algoritma",
+      "Normal test",
+      "Prototip"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Algoritma uygundur; çözüm için açık ve sıralı adımlar bütünüdür."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama vaka çözümü: Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Ekip hem ihtiyacı hem güvenli kullanım koşulunu gözetiyor. Hangi kavram seçimi açıklar?",
+    "secenekler": [
+      "Sınır testi",
+      "Hata ayıklama",
+      "Akış şeması",
+      "Normal test"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Akış şeması uygundur; algoritma adımlarını standart şekillerle gösterir."
+  },
+  {
+    "soru": "İki bilgi birlikte değerlendiriliyor: Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Ayrıca Hatanın kaynağını bulup düzeltme sürecidir. Bu durumda hangi kavram sorunun çözümüne en doğrudan katkı verir?",
+    "secenekler": [
+      "Sınır testi",
+      "Hata ayıklama",
+      "Geri bildirim",
+      "Prototip"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Prototip uygundur; fikrin ilk çalışır veya gösterilebilir sürümüdür."
+  },
+  {
+    "soru": "Senaryo (Blok Tabanlı Ortamda Tasarım ve Programlama): Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir. Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir. Ekip hangi ölçütü kullanırsa sonucu amaca uygun ve güvenli değerlendirebilir?",
+    "secenekler": [
+      "Geri bildirim",
+      "Normal test",
+      "Hata ayıklama",
+      "Gereksinim"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Normal test uygundur; beklenen sıradan girişte davranışı kontrol eder."
+  },
+  {
+    "soru": "Bir grup Blok Tabanlı Ortamda Tasarım ve Programlama projesinde Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir gözlemliyor. Başarı ölçütü ve sınırlılığı birlikte düşününce hangi kavram öne çıkar?",
+    "secenekler": [
+      "Algoritma",
+      "Sınır testi",
+      "Geri bildirim",
+      "Gereksinim"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Sınır testi uygundur; en düşük/yüksek veya özel durumlarda davranışı dener."
+  },
+  {
+    "soru": "Karar dosyası (Blok Tabanlı Ortamda Tasarım ve Programlama): Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Bir sınır durumu seç, sonuçla karşılaştır ve hata ayıklama adımı yaz. Hangi açıklama kanıta dayanır?",
+    "secenekler": [
+      "Akış şeması",
+      "Algoritma",
+      "Hata ayıklama",
+      "Gereksinim"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Hata ayıklama uygundur; hatanın kaynağını bulup düzeltme sürecidir."
+  },
+  {
+    "soru": "Vaka incelemesi (Blok Tabanlı Ortamda Tasarım ve Programlama): Okulda su içme hatırlatıcısı tasarlarken kullanıcı saat aralığı seçer, program belirlenen zamanda bildirim verir. Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir. Ekipten ilk önce doğru sınıflandırmayı yapması isteniyor. Hangi kavramı seçmelidir?",
+    "secenekler": [
+      "Algoritma",
+      "Geri bildirim",
+      "Prototip",
+      "Akış şeması"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Geri bildirim uygundur; kullanıcı gözlemine göre ürünü iyileştirme bilgisidir."
+  },
+  {
+    "soru": "Blok Tabanlı Ortamda Tasarım ve Programlama için hazırlanan ürün Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir koşuluyla karşılaşıyor. Hangi ölçüt, işe yarar sonucu güvenli sınırda tutar?",
+    "secenekler": [
+      "Normal test",
+      "Gereksinim",
+      "Akış şeması",
+      "Prototip"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Gereksinim uygundur; programın kullanıcı için yapması gereken işi belirtir."
+  },
+  {
+    "soru": "Uygulama raporu (Blok Tabanlı Ortamda Tasarım ve Programlama): Sessiz ders saatinde bildirim vermemesi koşulu planlanır; farklı saatlerle test edilip geri bildirimle düzeltilir Sonuç beklenenden farklıysa hangi kavram sorunun kaynağını bulmaya yardım eder?",
+    "secenekler": [
+      "Sınır testi",
+      "Prototip",
+      "Normal test",
+      "Algoritma"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Algoritma uygundur; çözüm için açık ve sıralı adımlar bütünüdür."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

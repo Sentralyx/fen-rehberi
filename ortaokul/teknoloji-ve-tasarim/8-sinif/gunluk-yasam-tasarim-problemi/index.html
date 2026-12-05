@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Günlük Yaşamda Tasarım Problemi Çözme – 8. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Günlük yaşam problemini yapılandırır, veriye dayalı tahmin üretir, fikirler arasında akıl yürütür ve sonucu değerlendirir.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>8. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/8-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/8-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/turkce/8-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/8-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/8-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a href="/ortaokul/inkilap-tarihi/8-sinif/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>İnkılap</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">‹ 8. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🛠️</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Günlük Yaşamda Tasarım Problemi Çözme</h1></div>
+      <p>Günlük yaşam problemini yapılandırır, veriye dayalı tahmin üretir, fikirler arasında akıl yürütür ve sonucu değerlendirir.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Tasarım problemi çoğu zaman küçük bir günlük güçlükle başlar: sırada çanta düşmesi, kitap sayfasının kapanması veya duyurunun fark edilmemesi. Problemi doğru yapılandırmak için kullanıcı, kullanım anı, mevcut durum, istenen sonuç ve sınırlar ayrı yazılır. “Daha iyi olsun” çözüm ölçütü değildir; hangi davranışın değişmesi gerektiğini belirtmek gerekir.</p>
+<p>Empati, kullanıcı adına karar vermek değil, onun deneyimini dikkatle anlamaya çalışmaktır. Gözlem ve kısa görüşme varsayımları sınar. Bu verilere dayanarak “kaymaz yüzey çantanın düşmesini azaltabilir” gibi tahmin kurulur. Tahmin kesin sonuç değil, sınanacak beklentidir. Fikirler farklılık, uygulanabilirlik, güvenlik, maliyet ve çevresel etki açısından tartışılır.</p>
+<p>Karar verirken her seçeneğin hangi kanıta dayandığı açıklanır. Prototip veya çizimle fikir görünür hale getirilir; deneme sonrasında güçlü ve zayıf yönler kaydedilir. Kullanıcıya yarar sağlamayan çözüm, tasarımcıya güzel görünse bile yeniden ele alınır. Sorunun çözülüp çözülmediğine ölçüt üzerinden karar verilir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/8/8-7-1.svg" width="760" height="330" alt="Kullanıcıyı anlama, problem çerçevesi, tahmin, seçenek, gerekçe ve değerlendirme döngüsü." loading="lazy" style="min-width:600px;display:block;max-width:none;width:100%;height:auto;margin:auto"></div><figcaption>Empati ve kanıttan çözüm kararına <a href="/ortak/img/teknoloji/8/8-7-1.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Çantanın sıradan düşmesi gözlenip askı yeri için ihtiyaç yazılabilir.</li><li>Okulda kaybolan eşya sayısı düzenleyici etiket fikrini test etmeye yardım eder.</li><li>Bir öğrencinin sorunu tüm sınıfta aynı yaşanmayabilir; örneklem genişletilir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Aşama</th><th scope="col">Örnek kayıt</th></tr></thead><tbody><tr><th scope="row">Kullanıcı/durum</th><td>Sırada oturan öğrenci</td></tr><tr><th scope="row">Problem</th><td>Çanta yere düşüyor</td></tr><tr><th scope="row">Tahmin</th><td>Askı düşmeyi azaltabilir</td></tr><tr><th scope="row">Ölçüt</th><td>Bir ders boyunca düşme sayısı</td></tr><tr><th scope="row">Değerlendirme</th><td>Önce/sonra gözlemi</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Sıra altındaki çanta sorunu</h3><p>Çantalar geçiş alanına taşıyor ve bazen yere düşüyor.</p><ol><li>Kullanıcıları ve çantanın hangi anda düştüğünü gözle.</li><li>Problemi neden varsayımı eklemeden bir cümleyle tanımla.</li><li>Askı, kaymaz taban ve duvar askısı gibi seçenekler üret.</li><li>Güvenlik, geçiş alanı ve maliyet ölçütleriyle fikirleri değerlendir.</li><li>Bir prototip fikrini sınayıp düşme ve geçiş genişliğini yeniden gözle.</li></ol><p><strong>Sonuç:</strong> Çözüm kullanıcı ve ölçütle ilişkilendirilir; ilk tahmin test bulgusuna göre gözden geçirilebilir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<p>Okulda gözlediğiniz bir küçük problemi “kullanıcı-ne zaman-güçlük-istenen durum” biçiminde yeniden yazın; sonra iki tahmin önerin.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<p>Gözleme dayalı çözüm dosyası: problem haritası, görüşme/gözlem kaydı, alternatif fikir matrisi, prototip ve değerlendirme.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Tasarım probleminde tahmin ile sonuç arasındaki fark nedir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Tahmin, bir tasarım değişikliğinin ne sağlayacağını test öncesinde öngörür. Sonuç ise denemede toplanan veridir. Sonuç tahmini destekleyebilir veya yeni fikir için değiştirebilir.</p><p>Tahmini test öncesi beklenti, sonucu gözlem sonrası kanıt olarak ayırır.</p></details><p>Aşağıdaki okul durumu için hangi ek bilgi ilk kararını değiştirebilir: Islak şemsiye sınıf zeminini kayganlaştırıyor.? Açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Önce bu durumu yaşayan farklı kullanıcıların deneyimini ve kullanım koşullarını gözlerim. Önerdiğim değişikliği küçük prototipte dener, birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak. ölçütüne göre kaydederim. Yeni veri tahminimi desteklemiyorsa çözümü yeniden düzenlerim.</p><p>Kullanıcı kanıtı, ölçüt ve revizyon bağlantısı kurulur.</p></details><p>Şu ikinci durumda tasarım kararını nasıl sınarsın: Karton atıklar farklı kutulara karışıyor.? Bir ölçüt ve beklenen gözlemi yaz.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Ölçülebilir bir ölçüt seçer ve deneme koşulunu sabit tutarım. Örneğin tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.; sonra gözlemi, yorumdan ayrı kaydeder ve örneklemin sınırını belirtirim.</p><p>Uygulanabilir ölçüt, gözlem ve yorum ayrımı belirtilir.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> İlk görülen çözüm problemin kendisidir. <strong>Doğrusu:</strong> Önce kullanıcının güçlüğü tanımlanır.</li><li><strong>Yanlış:</strong> Tahmin doğrulanmak zorundadır. <strong>Doğrusu:</strong> Tahmin yanlış çıkarsa yeni öğrenme sağlar.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li aria-current="page">Günlük Yaşamda Tasarım Problemi Çözme</li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/tasarimi-prototipe-donusturme/">Tasarımı Ürüne Dönüştürme</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/ozgun-urunumu-tasarliyorum-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/teknoloji-tasarim-dersi/unite/1452">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Kullanıcı ve durumu gözlemle; problemi ölçülebilir yaz.</li>
+            <li>Tahmini denemeyle sınanacak beklenti olarak kur.</li>
+            <li>Alternatifleri gerekçeyle karşılaştır ve sonucu ölçütle değerlendir.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Kolay başlangıç kartında gözlem: Sıra altındaki çanta geçişi kapatıyor. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Tahmin tutmadı diye deneme verisini silmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Problem tanımı çözümden önce gelir; ölçüt, tasarımın işe yarayıp yaramadığını değerlendirmeye yardım eder. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.”. Sıra altındaki çanta geçişi kapatıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Kolay başlangıç kartında gözlem: Ödev teslim tarihi öğrencilerce unutuluyor. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Farklı seçenekleri kanıt ve kısıtlarla karşılaştırmak acele kararı azaltır. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.”. Ödev teslim tarihi öğrencilerce unutuluyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Kolay başlangıç kartında gözlem: Kulüp malzemesi dolapta bulunamıyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Tahmin tutmadı diye deneme verisini silmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Tahmin test öncesi beklentidir; ölçüm ise gerçek deneme sonucudur. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.”. Kulüp malzemesi dolapta bulunamıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Kolay başlangıç kartında gözlem: Duyuru koridor kalabalığında fark edilmiyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak."
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanıcı dönütü sorunun yanlış çerçevelendiğini gösterebilir; tasarım süreci yinelemelidir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.”. Duyuru koridor kalabalığında fark edilmiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Kolay başlangıç kartında gözlem: Islak şemsiye sınıf zeminini kayganlaştırıyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Problem tanımı çözümden önce gelir; ölçüt, tasarımın işe yarayıp yaramadığını değerlendirmeye yardım eder. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.”. Islak şemsiye sınıf zeminini kayganlaştırıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Kolay başlangıç kartında gözlem: Beslenme kabı çantada sızdırıyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Farklı seçenekleri kanıt ve kısıtlarla karşılaştırmak acele kararı azaltır. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.”. Beslenme kabı çantada sızdırıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Kolay başlangıç kartında gözlem: Atölyede cetvel yanlış yere konuyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak."
+    ],
+    "dogru": 2,
+    "aciklama": "Tahmin test öncesi beklentidir; ölçüm ise gerçek deneme sonucudur. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.”. Atölyede cetvel yanlış yere konuyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Kolay başlangıç kartında gözlem: Kitap okurken sayfa kapanıyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Kullanıcı dönütü sorunun yanlış çerçevelendiğini gösterebilir; tasarım süreci yinelemelidir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.”. Kitap okurken sayfa kapanıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Kolay başlangıç kartında gözlem: Okul bahçesinde sulama sonrası su birikiyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak."
+    ],
+    "dogru": 1,
+    "aciklama": "Problem tanımı çözümden önce gelir; ölçüt, tasarımın işe yarayıp yaramadığını değerlendirmeye yardım eder. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.”. Okul bahçesinde sulama sonrası su birikiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Kolay başlangıç kartında gözlem: Sergi ziyaretçisi ürün sırasını anlamıyor. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Farklı seçenekleri kanıt ve kısıtlarla karşılaştırmak acele kararı azaltır. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.”. Sergi ziyaretçisi ürün sırasını anlamıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Kolay başlangıç kartında gözlem: Karton atıklar farklı kutulara karışıyor. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Tahmin test öncesi beklentidir; ölçüm ise gerçek deneme sonucudur. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.”. Karton atıklar farklı kutulara karışıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Kolay başlangıç kartında gözlem: Yağmurluk askısı küçük çocuk için yüksek. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanıcı dönütü sorunun yanlış çerçevelendiğini gösterebilir; tasarım süreci yinelemelidir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.”. Yağmurluk askısı küçük çocuk için yüksek. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Kolay başlangıç kartında gözlem: Bir kullanıcı fikrin kendisine uymadığını söylüyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Tahmin tutmadı diye deneme verisini silmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Problem tanımı çözümden önce gelir; ölçüt, tasarımın işe yarayıp yaramadığını değerlendirmeye yardım eder. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.”. Bir kullanıcı fikrin kendisine uymadığını söylüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Kolay başlangıç kartında gözlem: Prototip denemesinde beklenen sonuç görülmüyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Farklı seçenekleri kanıt ve kısıtlarla karşılaştırmak acele kararı azaltır. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.”. Prototip denemesinde beklenen sonuç görülmüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Kolay başlangıç kartında gözlem: Sıra altındaki çanta geçişi kapatıyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Tahmin test öncesi beklentidir; ölçüm ise gerçek deneme sonucudur. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.”. Sıra altındaki çanta geçişi kapatıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Orta düzey karşılaştırma durumunda: Ödev teslim tarihi öğrencilerce unutuluyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Kullanıcı dönütü sorunun yanlış çerçevelendiğini gösterebilir; tasarım süreci yinelemelidir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.”. Ödev teslim tarihi öğrencilerce unutuluyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Orta düzey karşılaştırma durumunda: Kulüp malzemesi dolapta bulunamıyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Problem tanımı çözümden önce gelir; ölçüt, tasarımın işe yarayıp yaramadığını değerlendirmeye yardım eder. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.”. Kulüp malzemesi dolapta bulunamıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Orta düzey karşılaştırma durumunda: Duyuru koridor kalabalığında fark edilmiyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Farklı seçenekleri kanıt ve kısıtlarla karşılaştırmak acele kararı azaltır. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.”. Duyuru koridor kalabalığında fark edilmiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Orta düzey karşılaştırma durumunda: Islak şemsiye sınıf zeminini kayganlaştırıyor. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Tahmin test öncesi beklentidir; ölçüm ise gerçek deneme sonucudur. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.”. Islak şemsiye sınıf zeminini kayganlaştırıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Orta düzey karşılaştırma durumunda: Beslenme kabı çantada sızdırıyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Tahmin tutmadı diye deneme verisini silmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanıcı dönütü sorunun yanlış çerçevelendiğini gösterebilir; tasarım süreci yinelemelidir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.”. Beslenme kabı çantada sızdırıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Orta düzey karşılaştırma durumunda: Atölyede cetvel yanlış yere konuyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Problem tanımı çözümden önce gelir; ölçüt, tasarımın işe yarayıp yaramadığını değerlendirmeye yardım eder. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.”. Atölyede cetvel yanlış yere konuyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Orta düzey karşılaştırma durumunda: Kitap okurken sayfa kapanıyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Farklı seçenekleri kanıt ve kısıtlarla karşılaştırmak acele kararı azaltır. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.”. Kitap okurken sayfa kapanıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Orta düzey karşılaştırma durumunda: Sergi ziyaretçisi ürün sırasını anlamıyor. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.",
+      "Tahmin tutmadı diye deneme verisini silmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Tahmin test öncesi beklentidir; ölçüm ise gerçek deneme sonucudur. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.”. Sergi ziyaretçisi ürün sırasını anlamıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Orta düzey karşılaştırma durumunda: Karton atıklar farklı kutulara karışıyor. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Kullanıcı dönütü sorunun yanlış çerçevelendiğini gösterebilir; tasarım süreci yinelemelidir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.”. Karton atıklar farklı kutulara karışıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Orta düzey karşılaştırma durumunda: Spor topu sınıf rafından düşüyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Problem tanımı çözümden önce gelir; ölçüt, tasarımın işe yarayıp yaramadığını değerlendirmeye yardım eder. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.”. Spor topu sınıf rafından düşüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Orta düzey karşılaştırma durumunda: Yağmurluk askısı küçük çocuk için yüksek. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Farklı seçenekleri kanıt ve kısıtlarla karşılaştırmak acele kararı azaltır. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.”. Yağmurluk askısı küçük çocuk için yüksek. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Orta düzey karşılaştırma durumunda: Bir kullanıcı fikrin kendisine uymadığını söylüyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.",
+      "Tahmin tutmadı diye deneme verisini silmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Tahmin test öncesi beklentidir; ölçüm ise gerçek deneme sonucudur. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.”. Bir kullanıcı fikrin kendisine uymadığını söylüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Orta düzey karşılaştırma durumunda: Prototip denemesinde beklenen sonuç görülmüyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Kullanıcı dönütü sorunun yanlış çerçevelendiğini gösterebilir; tasarım süreci yinelemelidir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.”. Prototip denemesinde beklenen sonuç görülmüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Orta düzey karşılaştırma durumunda: Sıra altındaki çanta geçişi kapatıyor. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak."
+    ],
+    "dogru": 2,
+    "aciklama": "Problem tanımı çözümden önce gelir; ölçüt, tasarımın işe yarayıp yaramadığını değerlendirmeye yardım eder. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.”. Sıra altındaki çanta geçişi kapatıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Orta düzey karşılaştırma durumunda: Ödev teslim tarihi öğrencilerce unutuluyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Farklı seçenekleri kanıt ve kısıtlarla karşılaştırmak acele kararı azaltır. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.”. Ödev teslim tarihi öğrencilerce unutuluyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Zor düzeyde birden çok kısıt varken: Kulüp malzemesi dolapta bulunamıyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Tahmin test öncesi beklentidir; ölçüm ise gerçek deneme sonucudur. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.”. Kulüp malzemesi dolapta bulunamıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Zor düzeyde birden çok kısıt varken: Duyuru koridor kalabalığında fark edilmiyor. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Kullanıcı dönütü sorunun yanlış çerçevelendiğini gösterebilir; tasarım süreci yinelemelidir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.”. Duyuru koridor kalabalığında fark edilmiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Zor düzeyde birden çok kısıt varken: Islak şemsiye sınıf zeminini kayganlaştırıyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.",
+      "Tahmin tutmadı diye deneme verisini silmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Problem tanımı çözümden önce gelir; ölçüt, tasarımın işe yarayıp yaramadığını değerlendirmeye yardım eder. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.”. Islak şemsiye sınıf zeminini kayganlaştırıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Zor düzeyde birden çok kısıt varken: Atölyede cetvel yanlış yere konuyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Farklı seçenekleri kanıt ve kısıtlarla karşılaştırmak acele kararı azaltır. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.”. Atölyede cetvel yanlış yere konuyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Zor düzeyde birden çok kısıt varken: Kitap okurken sayfa kapanıyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Tahmin tutmadı diye deneme verisini silmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Tahmin test öncesi beklentidir; ölçüm ise gerçek deneme sonucudur. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.”. Kitap okurken sayfa kapanıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Zor düzeyde birden çok kısıt varken: Okul bahçesinde sulama sonrası su birikiyor. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak."
+    ],
+    "dogru": 2,
+    "aciklama": "Kullanıcı dönütü sorunun yanlış çerçevelendiğini gösterebilir; tasarım süreci yinelemelidir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.”. Okul bahçesinde sulama sonrası su birikiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Zor düzeyde birden çok kısıt varken: Sergi ziyaretçisi ürün sırasını anlamıyor. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Problem tanımı çözümden önce gelir; ölçüt, tasarımın işe yarayıp yaramadığını değerlendirmeye yardım eder. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.”. Sergi ziyaretçisi ürün sırasını anlamıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Zor düzeyde birden çok kısıt varken: Karton atıklar farklı kutulara karışıyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Farklı seçenekleri kanıt ve kısıtlarla karşılaştırmak acele kararı azaltır. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.”. Karton atıklar farklı kutulara karışıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Zor düzeyde birden çok kısıt varken: Spor topu sınıf rafından düşüyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Tahmin test öncesi beklentidir; ölçüm ise gerçek deneme sonucudur. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.”. Spor topu sınıf rafından düşüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Zor düzeyde birden çok kısıt varken: Yağmurluk askısı küçük çocuk için yüksek. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Kullanıcı dönütü sorunun yanlış çerçevelendiğini gösterebilir; tasarım süreci yinelemelidir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.”. Yağmurluk askısı küçük çocuk için yüksek. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Zor düzeyde birden çok kısıt varken: Bir kullanıcı fikrin kendisine uymadığını söylüyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak."
+    ],
+    "dogru": 2,
+    "aciklama": "Problem tanımı çözümden önce gelir; ölçüt, tasarımın işe yarayıp yaramadığını değerlendirmeye yardım eder. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.”. Bir kullanıcı fikrin kendisine uymadığını söylüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Zor düzeyde birden çok kısıt varken: Prototip denemesinde beklenen sonuç görülmüyor. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Tahmin tutmadı diye deneme verisini silmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Farklı seçenekleri kanıt ve kısıtlarla karşılaştırmak acele kararı azaltır. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.”. Prototip denemesinde beklenen sonuç görülmüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Zor düzeyde birden çok kısıt varken: Sıra altındaki çanta geçişi kapatıyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak."
+    ],
+    "dogru": 1,
+    "aciklama": "Tahmin test öncesi beklentidir; ölçüm ise gerçek deneme sonucudur. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.”. Sıra altındaki çanta geçişi kapatıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Zor düzeyde birden çok kısıt varken: Ödev teslim tarihi öğrencilerce unutuluyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Kullanıcı dönütü sorunun yanlış çerçevelendiğini gösterebilir; tasarım süreci yinelemelidir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.”. Ödev teslim tarihi öğrencilerce unutuluyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Zor düzeyde birden çok kısıt varken: Duyuru koridor kalabalığında fark edilmiyor. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.",
+      "Tahmin tutmadı diye deneme verisini silmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Problem tanımı çözümden önce gelir; ölçüt, tasarımın işe yarayıp yaramadığını değerlendirmeye yardım eder. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.”. Duyuru koridor kalabalığında fark edilmiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Islak şemsiye sınıf zeminini kayganlaştırıyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Farklı seçenekleri kanıt ve kısıtlarla karşılaştırmak acele kararı azaltır. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.”. Islak şemsiye sınıf zeminini kayganlaştırıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Beslenme kabı çantada sızdırıyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Tahmin test öncesi beklentidir; ölçüm ise gerçek deneme sonucudur. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.”. Beslenme kabı çantada sızdırıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Atölyede cetvel yanlış yere konuyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanıcı dönütü sorunun yanlış çerçevelendiğini gösterebilir; tasarım süreci yinelemelidir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.”. Atölyede cetvel yanlış yere konuyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Kitap okurken sayfa kapanıyor. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Problem tanımı çözümden önce gelir; ölçüt, tasarımın işe yarayıp yaramadığını değerlendirmeye yardım eder. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.”. Kitap okurken sayfa kapanıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Okul bahçesinde sulama sonrası su birikiyor. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Farklı seçenekleri kanıt ve kısıtlarla karşılaştırmak acele kararı azaltır. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.”. Okul bahçesinde sulama sonrası su birikiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Sergi ziyaretçisi ürün sırasını anlamıyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Tahmin test öncesi beklentidir; ölçüm ise gerçek deneme sonucudur. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.”. Sergi ziyaretçisi ürün sırasını anlamıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Karton atıklar farklı kutulara karışıyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Tahmin tutmadı diye deneme verisini silmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanıcı dönütü sorunun yanlış çerçevelendiğini gösterebilir; tasarım süreci yinelemelidir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Kullanıcı durumunu gözleyip sorunu ve başarı ölçütünü açıkça yazmak.”. Karton atıklar farklı kutulara karışıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Spor topu sınıf rafından düşüyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Tahmin tutmadı diye deneme verisini silmek.",
+      "Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Problem tanımı çözümden önce gelir; ölçüt, tasarımın işe yarayıp yaramadığını değerlendirmeye yardım eder. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Birden fazla çözüm önerisini güvenlik ve kullanıcı kanıtıyla kıyaslamak.”. Spor topu sınıf rafından düşüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Yağmurluk askısı küçük çocuk için yüksek. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.",
+      "Kendi beğenisini tüm kullanıcıların ihtiyacı kabul etmek.",
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Farklı seçenekleri kanıt ve kısıtlarla karşılaştırmak acele kararı azaltır. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Tahmini deneme öncesi kurup sonucu ölçüm sonrası değerlendirmek.”. Yağmurluk askısı küçük çocuk için yüksek. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Günlük Yaşamda Tasarım Problemi Çözme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Bir kullanıcı fikrin kendisine uymadığını söylüyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Çözümü problem cümlesine koyup araştırmayı gereksiz saymak.",
+      "Ürünün güzel görünmesini problem çözümünün tek ölçütü yapmak.",
+      "Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.",
+      "Tahmin tutmadı diye deneme verisini silmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Tahmin test öncesi beklentidir; ölçüm ise gerçek deneme sonucudur. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Kullanıcı geri bildirimiyle ilk varsayımı gerektiğinde değiştirmek.”. Bir kullanıcı fikrin kendisine uymadığını söylüyor. bilgisi bu gerekçeyi sınar."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

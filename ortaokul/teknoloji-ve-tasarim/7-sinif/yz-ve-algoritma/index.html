@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yapay Zekâ, Algoritma ve Akıllı Ürünler – 7. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Yapay zekâ kavramını, algoritma mantığını, akıllı ürünleri ve yapay zekânın yarar ile sakıncalarını sorgula.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>7. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/7-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/7-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/7-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/7-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/7-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/7-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">‹ 7. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🤖</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="7. Sınıf Teknoloji ve Tasarım">Yapay Zekâ, Algoritma ve Akıllı Ürünler</h1></div>
+      <p>Yapay zekâ kavramını, algoritma mantığını, akıllı ürünleri ve yapay zekânın yarar ile sakıncalarını sorgula.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<h3>Yapay zekâ</h3>
+<p><strong>Yapay zekâ (YZ)</strong>, bilgisayar sistemlerinin tanıma, tahmin etme, öneri verme, metin ya da görsel üretme gibi genellikle insan zekâsıyla ilişkilendirilen işleri yapmasını sağlayan yöntemlerin genel adıdır. YZ insan gibi hissetmez; verideki örüntülerden sonuç üretir.</p>
+<h3>Algoritma</h3>
+<p><strong>Algoritma</strong>, bir işi yapmak için izlenen açık ve sıralı adımlardır. Klasik programda kuralları insan yazar. <strong>Makine öğrenmesinde</strong> model, örnek veriden örüntü öğrenir.</p>
+<h3>Akıllı ürün</h3>
+<p>Algılayan (sensör), karar veren (yazılım) ve eyleyen (motor, ışık, bildirim) ürünler «akıllı» diye anılır. Her akıllı ürün YZ kullanmaz: ışık sensörlü lamba basit bir kuralla da çalışabilir.</p>
+<h3>Yararlar</h3>
+<p>Hızlı sınıflandırma, erişilebilirlik (sesi yazıya çevirme), tekrarlı işleri azaltma, fikir üretmeye yardım.</p>
+<h3>Sakıncalar</h3>
+<p>Yanlış ya da uydurma bilgi, <strong>yanlılık</strong> (eksik veriden kaynaklı adaletsiz sonuç), kişisel veri riski, aşırı bağımlılık, emek ve telif sorunları, enerji tüketimi.</p>
+<h3>İnsan sorumluluğu</h3>
+<p>Sonucu kontrol eden, kullanıp kullanmamaya karar veren ve sorumluluk alan insandır. Araçları yaş koşullarına uygun, öğretmen ve aile izniyle kullan.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-akilli.svg" width="360" height="294" alt="Algılama, karar ve eylem basamakları." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Akıllı ürünün işleyişi <a href="/ortak/img/teknoloji/7/tt7-akilli.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Telefonun fotoğrafları «kedi, deniz» diye gruplaması sınıflandırmadır.</li><li>Harita uygulamasının trafik tahmini veriye dayanır.</li><li>Termostat belirli sıcaklıkta ısıtmayı kapatıyorsa basit kural işler.</li><li>Konuşmayı altyazıya çeviren araç erişimi kolaylaştırır.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Örnek</th><th scope="col">Çalışma biçimi</th></tr></thead><tbody><tr><th scope="row">Süreli lamba</th><td>Sabit kural: 1 dakika sonra söner</td></tr><tr><th scope="row">Spam ayıklayıcı</th><td>Örnek e-postalardan öğrenen model olabilir</td></tr><tr><th scope="row">Ses asistanı</th><td>Konuşma tanıma modeli kullanır</td></tr><tr><th scope="row">Hesap makinesi</th><td>Tanımlı işlem adımları</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Algoritma yazma</h3><p>Robot arkadaşa sandviç yerine kitap rafa koyma anlatılacak.</p><ol><li>Hedefi yaz</li><li>Adımları sıraya koy</li><li>Koşul ekle: raf doluysa</li><li>Arkadaşa uygulat</li><li>Belirsiz adımı düzelt</li></ol><p><strong>Sonuç:</strong> «Kitabı al, sırtındaki harfe bak, aynı harfli rafı bul; doluysa görevliye ver» gibi açık adımlar.</p><h3>Akıllı mı, YZ mi?</h3><p>Otomatik kapı ve yüz gruplayan albüm karşılaştırılacak.</p><ol><li>Girdi sensörünü yaz</li><li>Karar kuralını tahmin et</li><li>Öğrenen veri gerekiyor mu sor</li><li>Kaynaktan doğrula</li></ol><p><strong>Sonuç:</strong> Kapı hareket sensörü ve kuralla çalışabilir; albüm gruplaması genellikle öğrenilmiş modele dayanır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<h3>İnsan algoritması</h3><p><strong>Malzemeler:</strong> Adım kartları, zemin ızgarası (kâğıt)</p><ol><li>Bir «robot» öğrenci seç</li><li>Komutları kartlarla diz</li><li>Yalnız yazılanı uygulat</li><li>Hatalı adımı bul</li><li>Koşullu adım ekle</li></ol><p><strong>Güvenlik:</strong> Gözler kapatılmaz; yürüme alanı boş tutulur.</p><p><strong>Ölçüt:</strong> Adımlar açık, sıralı ve koşul içeriyor mu?</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<h3>YZ günlüğü</h3><p>Bir gün boyunca karşılaştığın üç akıllı ürünü, girdi-karar-çıktı ve olası risk tablosuyla yaz; kişisel veri kaydetme.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Her akıllı ürün YZ kullanır mı? Açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Hayır; bazıları yalnız sabit kuralla çalışır, YZ veriden örüntü öğrenen modeller içerir.</p><p>Örnekli ayrım.</p></details><p>YZ&#x27;nin bir yararını ve bir sakıncasını aynı örnekte yaz.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Altyazı aracı erişimi artırır ama kelimeyi yanlış çevirebilir.</p><p>Aynı araç.</p></details><p>YZ sonucundan neden insan sorumludur?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Model hata yapabilir ve niyet taşımaz; kontrol ve kullanım kararını insan verir.</p><p>Sorumluluk gerekçesi.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> YZ insan gibi düşünür ve hisseder. <strong>Doğrusu:</strong> Sistem örüntü işler; duygu taşıdığı varsayılmaz.</li><li><strong>Yanlış:</strong> YZ cevabı doğrudur. <strong>Doğrusu:</strong> Yanlış ya da uydurma olabilir, kontrol edilir.</li><li><strong>Yanlış:</strong> Sensörlü her ürün YZ&#x27;dir. <strong>Doğrusu:</strong> Basit kural da yeterli olabilir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li aria-current="page">Yapay Zekâ, Algoritma ve Akıllı Ürünler</li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/model-egitimi/">Yapay Zekâ Modeli İçin Veri Toplama ve Eğitme</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/istem-muhendisligi/">İstem Mühendisliği ile Bilgi Toplama</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/kurumsal-kimlik/">Yapay Zekâ Araçlarıyla Kurumsal Kimlik Seti</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/yapay-zeka-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/202651415165252-teknotasardöp.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>YZ veriden örüntü kullanarak tanıma, tahmin, üretme gibi işler yapar.</li>
+            <li>Algoritma sıralı adımlardır; makine öğrenmesi örneklerden öğrenir.</li>
+            <li>Her akıllı ürün YZ değildir.</li>
+            <li>Yarar ile yanlılık, yanlış bilgi, veri riski birlikte değerlendirilir.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Bir işi yapmak için sıralı açık adımlar?",
+    "secenekler": [
+      "Logo",
+      "Algoritma",
+      "Prototip",
+      "Pixel"
+    ],
+    "dogru": 1,
+    "aciklama": "Algoritma, hedefe hangi işlemle hangi sırada gidileceğini belirsizlik bırakmadan yazar."
+  },
+  {
+    "soru": "Örnek veriden örüntü öğrenen yaklaşım?",
+    "secenekler": [
+      "Elle boyama",
+      "Ölçekli çizim",
+      "Basılı afiş",
+      "Makine öğrenmesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Kuralı tek tek yazmak yerine model, verilen örneklerdeki ortak izleri çıkarır."
+  },
+  {
+    "soru": "Ortamı algılayan parça?",
+    "secenekler": [
+      "Gövde",
+      "Etiket",
+      "Kapak",
+      "Sensör"
+    ],
+    "dogru": 3,
+    "aciklama": "Sensör ışık ya da hareket gibi bir büyüklüğü sistemin okuyacağı veriye çevirir."
+  },
+  {
+    "soru": "YZ kısaltmasındaki Y?",
+    "secenekler": [
+      "Yazılı",
+      "Yapay",
+      "Yeni",
+      "Yerel"
+    ],
+    "dogru": 1,
+    "aciklama": "Buradaki Y, zekânın canlıdan değil insan yapımı bir sistemden geldiğini anlatır."
+  },
+  {
+    "soru": "YZ'nin sakıncalarından biri?",
+    "secenekler": [
+      "Yanlış bilgi üretmesi",
+      "Her zaman susması",
+      "Hiç elektrik istememesi",
+      "Veri kullanmaması"
+    ],
+    "dogru": 0,
+    "aciklama": "Model inandırıcı görünen ama gerçeğe uymayan cümleler kurabilir."
+  },
+  {
+    "soru": "Erişilebilirlik yararı örneği?",
+    "secenekler": [
+      "Ekranı karartma",
+      "Sesi kapatma",
+      "Yazıyı küçültme",
+      "Konuşmayı yazıya çevirme"
+    ],
+    "dogru": 3,
+    "aciklama": "İşitme güçlüğü yaşayan biri konuşulanı ekrandan okuyarak takip edebilir."
+  },
+  {
+    "soru": "Eksik veriden doğan adaletsiz sonuç?",
+    "secenekler": [
+      "Yankı",
+      "Yanlılık",
+      "Ölçek",
+      "Perspektif"
+    ],
+    "dogru": 1,
+    "aciklama": "Veride bazı gruplar az ya da yanlış temsil edilirse sonuçlar onların aleyhine kayar."
+  },
+  {
+    "soru": "Süreyle sönen lamba neyle çalışabilir?",
+    "secenekler": [
+      "Yalnız sohbet modeliyle",
+      "Duyguyla",
+      "Sabit kuralla",
+      "Rastgele"
+    ],
+    "dogru": 2,
+    "aciklama": "Belirli süre sonunda sönme, öğrenme gerektirmeyen tek bir zaman koşuludur."
+  },
+  {
+    "soru": "Sonucu kontrol etmesi gereken?",
+    "secenekler": [
+      "Hiç kimse",
+      "Ekran",
+      "Pil",
+      "İnsan"
+    ],
+    "dogru": 3,
+    "aciklama": "Araç niyet taşımaz; çıktıyı denetleyip kullanmaya karar veren kişi sorumludur."
+  },
+  {
+    "soru": "Kişisel veri örneği?",
+    "secenekler": [
+      "Gökyüzü rengi",
+      "Sayı doğrusu",
+      "Daire",
+      "Ev adresi"
+    ],
+    "dogru": 3,
+    "aciklama": "Adres doğrudan belirli bir kişinin nerede bulunduğunu açığa çıkarır."
+  },
+  {
+    "soru": "YZ aracını kullanırken yaş kuralı?",
+    "secenekler": [
+      "Önemsiz",
+      "Sınır varsa daha büyük yaşta görünmek için doğum yılı değiştirilir",
+      "Aracın koşulları ve yetişkin izni gözetilir",
+      "Arkadaş hesabı"
+    ],
+    "dogru": 2,
+    "aciklama": "Her aracın yaş koşulu vardır ve çocuk kullanımı yetişkin onayına bağlıdır."
+  },
+  {
+    "soru": "Girdi nedir?",
+    "secenekler": [
+      "Ürün kutusu",
+      "Satış",
+      "Ses düzeyi yalnız",
+      "Sisteme verilen bilgi"
+    ],
+    "dogru": 3,
+    "aciklama": "Girdi, işlem başlamadan önce sisteme ulaşan komut, görsel ya da ölçümdür."
+  },
+  {
+    "soru": "Çıktı nedir?",
+    "secenekler": [
+      "Pil",
+      "Kablo",
+      "Sistemin ürettiği sonuç",
+      "Sistemi çalıştırmak için kullanıcının yazdığı parola"
+    ],
+    "dogru": 2,
+    "aciklama": "Çıktı, girdinin işlenmesinden sonra ekrana ya da cihaza yansıyan karşılıktır."
+  },
+  {
+    "soru": "Akıllı ürünün eylem örneği?",
+    "secenekler": [
+      "Hiçbir şey yapmamak",
+      "Kutu boyanmak",
+      "Bildirim göndermek",
+      "Paket olmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Bildirim, algılanan duruma karşılık ürünün dış dünyaya yaptığı bir harekettir."
+  },
+  {
+    "soru": "YZ'nin ürettiği metinde uydurma bilgiye dikkat için?",
+    "secenekler": [
+      "Daha hızlı kopyalama",
+      "Büyük yazı",
+      "Tek okuma",
+      "Kaynakla kontrol"
+    ],
+    "dogru": 3,
+    "aciklama": "İddiayı bağımsız bir kaynakta aramak uydurma bilgiyi ortaya çıkarır."
+  },
+  {
+    "soru": "Hangisi algoritma için daha açık?",
+    "secenekler": [
+      "Oraya git",
+      "İyi yap",
+      "3 adım ileri, sağa dön, kapıyı çal",
+      "Odanın öbür tarafındaki kapıya doğru biraz ilerleyip oraya var"
+    ],
+    "dogru": 2,
+    "aciklama": "İlk seçenekte adım sayısı, yön ve eylem belli olduğu için herkes aynı şeyi uygular."
+  },
+  {
+    "soru": "Otomatik bahçe lambası karanlıkta yanıyor. Girdi?",
+    "secenekler": [
+      "Lambanın rengi",
+      "Fiyat",
+      "Işık sensörü verisi",
+      "Marka"
+    ],
+    "dogru": 2,
+    "aciklama": "Lambanın karar verebilmesi için önce ortamın ne kadar karanlık olduğunu okuması gerekir."
+  },
+  {
+    "soru": "Aynı lambada çıktı?",
+    "secenekler": [
+      "Güneşin batması",
+      "Pil markası",
+      "Kablo boyu",
+      "Işığın yanması"
+    ],
+    "dogru": 3,
+    "aciklama": "Karanlık algılandıktan sonra gözlenen eylem lambanın ışık vermesidir."
+  },
+  {
+    "soru": "Fotoğraf uygulaması kediyi köpek diyor. Neden olabilir?",
+    "secenekler": [
+      "Kedi köpek oldu",
+      "Ekran kesin bozuk",
+      "Algoritmanın o gün hayvanlara karşı farklı bir duygu taşıması",
+      "Eğitim verisi yetersiz/benzer örnekler"
+    ],
+    "dogru": 3,
+    "aciklama": "Model benzer görünümlü yeterince örnek görmemişse iki hayvanı karıştırabilir."
+  },
+  {
+    "soru": "YZ ile ödev yazıp kendi gibi teslim etmek?",
+    "secenekler": [
+      "Metni araç yazdığı için kimseye söylemeden teslim etmek her derste serbesttir",
+      "Akademik dürüstlük sorunu; kural ve açıklama gerekir",
+      "Kaynak silinmeli",
+      "Daha uzun olmalı"
+    ],
+    "dogru": 1,
+    "aciklama": "Başkasının ya da aracın ürettiğini kendi emeği gibi göstermek yanıltıcıdır."
+  },
+  {
+    "soru": "Ses asistanı yanlış anlıyor, şiveli konuşanda daha çok. Risk?",
+    "secenekler": [
+      "Veri temsilinde yanlılık",
+      "Mikrofon rengi",
+      "Süre fazlası",
+      "Algoritma yok"
+    ],
+    "dogru": 0,
+    "aciklama": "Belirli konuşma biçimleri eğitim verisinde az kaldığında o kullanıcılar daha çok hata yaşar."
+  },
+  {
+    "soru": "Akıllı saat adım sayıyor. Ölçen?",
+    "secenekler": [
+      "Ekran",
+      "Kayış",
+      "Saat markası",
+      "Hareket sensörü"
+    ],
+    "dogru": 3,
+    "aciklama": "Adım, bileğin hareket değişimini ölçen sensörün verisinden çıkarılır."
+  },
+  {
+    "soru": "YZ görsel üreticiden logo; telif konusu?",
+    "secenekler": [
+      "Kullanım koşulları ve benzerlik kontrol edilmeli",
+      "Her görsel serbest",
+      "Araç ürettiyse mevcut bir markaya benzese bile logo olarak kullanılabilir",
+      "Kaynak yasak"
+    ],
+    "dogru": 0,
+    "aciklama": "Üretilen görsel başkasının işaretine benzeyebilir ve kullanım hakkı araca göre değişir."
+  },
+  {
+    "soru": "Hangi görev klasik kuralla basitçe yapılır?",
+    "secenekler": [
+      "Her hayvan fotoğrafını tür türü ayırma",
+      "Saat 20'de alarm",
+      "El yazısı tanıma",
+      "Doğal konuşma çevirisi"
+    ],
+    "dogru": 1,
+    "aciklama": "Saat bilgisi kesin olduğu için örneklerden öğrenmeye gerek kalmadan tek kural yeter."
+  },
+  {
+    "soru": "Öneri sistemi sürekli aynı tür video gösteriyor. Etki?",
+    "secenekler": [
+      "Bilgiyi zorunlu artırır",
+      "Hiç etki yok",
+      "Çeşitliliği azaltabilir",
+      "İnterneti kapatır"
+    ],
+    "dogru": 2,
+    "aciklama": "Hep benzer içerik gelince kullanıcı farklı konularla karşılaşmayabilir."
+  },
+  {
+    "soru": "Veri toplama açısından en az gerekli ilke?",
+    "secenekler": [
+      "Her şeyi sakla",
+      "İşlev için gerekli veriyi toplamak",
+      "Arkadaş rehberini al",
+      "İleride lazım olabilir diye kullanıcının konumunu sürekli paylaşıma açmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Toplanmayan veri sızamaz; yalnız işin gerektirdiği kadarı alınmalıdır."
+  },
+  {
+    "soru": "YZ ve enerji?",
+    "secenekler": [
+      "Büyük modelleri çalıştırmak enerji tüketebilir",
+      "Yazılım olduğu için model çalıştırmak hiçbir enerji harcamaz",
+      "Pili doldurur",
+      "Güneş üretir"
+    ],
+    "dogru": 0,
+    "aciklama": "Modeller sunucularda yoğun hesap yapar ve bu hesap elektrik ister."
+  },
+  {
+    "soru": "Çeviri aracı resmî belgeyi çevirdi. Güvenli kullanım?",
+    "secenekler": [
+      "Direkt imzalamak",
+      "Yetkin kişiye kontrol ettirmek",
+      "Kaynağı silmek",
+      "Çevrilen metnin yazı rengini değiştirip hemen imzalatmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Resmî belgede tek sözcük hatası hak kaybı doğurabileceği için uzman gözü gerekir."
+  },
+  {
+    "soru": "Doğru ifade?",
+    "secenekler": [
+      "YZ hiç hata yapmaz",
+      "Her bilgi günceldir",
+      "Duyguları kesindir",
+      "YZ hata yapabilir"
+    ],
+    "dogru": 3,
+    "aciklama": "Örüntüye dayalı tahmin her durumda tutmaz."
+  },
+  {
+    "soru": "Sensör+kural+motor örneği?",
+    "secenekler": [
+      "Ahşap masa",
+      "Katlandığı yerden yolu elle okunan basılı kâğıt harita",
+      "Hareket algılayınca açılan kapı",
+      "Cam bardak"
+    ],
+    "dogru": 2,
+    "aciklama": "Kapı hareketi algılar, kurala göre karar verir ve motorla açılır."
+  },
+  {
+    "soru": "Okul kapısında yüz tanıma önerisi. İlk sorgu?",
+    "secenekler": [
+      "Kamera rengi",
+      "Zorunlu mu, veri güvenliği, izin ve daha az müdahaleli seçenek var mı?",
+      "Ekran boyu",
+      "Seçilecek kameranın markasını okuldaki öğrencilerin ne kadar beğendiği ve ekranın kaç inç olduğu"
+    ],
+    "dogru": 1,
+    "aciklama": "Yüz verisi hassastır; önce gereklilik ve daha az veri isteyen yollar tartılır."
+  },
+  {
+    "soru": "Model yalnız açık havada çekilmiş yaprak fotoğrafıyla eğitildi; sınıfta başarısız.",
+    "secenekler": [
+      "Yaprak türü değişti",
+      "YZ yasak",
+      "Veri koşulları temsil etmiyor",
+      "Sınıf fazla büyük"
+    ],
+    "dogru": 2,
+    "aciklama": "Açık hava örnekleri sınıf ışığını ve arka planını temsil etmediği için model şaşırır."
+  },
+  {
+    "soru": "YZ aracı kaynak adı veriyor ama bulunamıyor.",
+    "secenekler": [
+      "Uydurma olabilir; kaynağı doğrulamadan kullanma",
+      "Resmî görünürse kabul",
+      "Sayfa numarası ekle",
+      "Aynı soruyu birkaç kez daha sorarak kaynağın kendiliğinden doğrulanmasını beklemek"
+    ],
+    "dogru": 0,
+    "aciklama": "Bulunamayan kaynak uydurulmuş olabilir; doğrulanmayan bilgi aktarılmaz."
+  },
+  {
+    "soru": "Akıllı sulama yalnız saatle çalışıyor, yağmurda da sular.",
+    "secenekler": [
+      "Saati hızlandır",
+      "Nem/yağış koşulu eklemek veya insan kontrolü",
+      "Yağmurlu günlerde de toprağa su yetişsin diye daha büyük bir pompa takmak",
+      "Veriyi sil"
+    ],
+    "dogru": 1,
+    "aciklama": "Sorun suyun miktarı değil, yağışı hesaba katmayan karar kuralıdır."
+  },
+  {
+    "soru": "«%95 doğru» spam filtresi 200 mesajın 10'unda yanlış. Yanlışların türü neden önemli?",
+    "secenekler": [
+      "On yanlışın hepsi sayıca birer hata olduğu için sonuçları da kullanıcıya aynı olur",
+      "Önemli mesajı silmek ile spamı kaçırmak farklı risk",
+      "%95 yanlışsız",
+      "Doğruluk yeter"
+    ],
+    "dogru": 1,
+    "aciklama": "Aynı sayıdaki hata, hangi yöne yapıldığına göre çok farklı zarar verir."
+  },
+  {
+    "soru": "200 örneğin %85'i doğru. Yanlış sayısı?",
+    "secenekler": [
+      "170",
+      "15",
+      "30",
+      "115"
+    ],
+    "dogru": 2,
+    "aciklama": "Yanlış oranı yüzde 15'tir ve 200 × 0,15 = 30 eder."
+  },
+  {
+    "soru": "YZ sınav değerlendirmesi öneriliyor. İnsan rolü?",
+    "secenekler": [
+      "Öğretmen ölçütü, itiraz ve karar sorumluluğu",
+      "Sonuç tartışılmaz",
+      "Notu gizle",
+      "Aracın eksik temsil ettiği yazım biçimlerini hesaba katmadan notu aynen vermek"
+    ],
+    "dogru": 0,
+    "aciklama": "Not öğrenciyi etkiler; ölçütü koyan ve itirazı dinleyen insan olmalıdır."
+  },
+  {
+    "soru": "Akıllı oyuncak sürekli ses kaydediyor, işlevi renk değiştirme.",
+    "secenekler": [
+      "Renk değiştirebilmesi için evde konuşulan her şeyi sürekli saklaması gerekir",
+      "Daha çok kayıt iyi",
+      "Gereksiz veri toplama; kapatılmalı/incelenmeli",
+      "İzin yoksa da"
+    ],
+    "dogru": 2,
+    "aciklama": "Renk işlevi sürekli ses kaydı gerektirmez, bu yüzden toplama orantısızdır."
+  },
+  {
+    "soru": "Model az bulunan bir sınıfı hep çoğunluğa atıyor.",
+    "secenekler": [
+      "Sınıf dengesizliği ve hata ayrımı incelenmeli",
+      "Toplam doğruluk yüksek çıkıyorsa az sınıftaki yanlışlar önemsiz sayılmalıdır",
+      "Az sınıf silinmeli",
+      "Test azaltılmalı"
+    ],
+    "dogru": 0,
+    "aciklama": "Çoğunluk sınıfı toplam başarıyı yükseltirken azınlıktaki hataları gizler."
+  },
+  {
+    "soru": "YZ yazdığı tarih iki ders kitabıyla çelişiyor.",
+    "secenekler": [
+      "YZ daha yeni sanmak",
+      "Ortalama tarih",
+      "Araçtaki tarih ile kitaplardaki tarihi birleştirip ortalama bir yıl yazmak",
+      "Ders kitabı/resmî kaynakları karşılaştırıp düzeltmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Çelişkide iddia yetkili kaynaklardan denetlenir, tarihler uzlaştırılmaz."
+  },
+  {
+    "soru": "Otomatik fren modeli oyuncakta çalıştı; gerçek araç güvenli mi?",
+    "secenekler": [
+      "Hayır; kapsam, sensör ve güvenlik testleri çok farklı",
+      "Evet; oyuncakta ve gerçek araçta aynı yazılım kullanılırsa sonuç değişmez",
+      "Evet küçükse",
+      "Test gerekmez"
+    ],
+    "dogru": 0,
+    "aciklama": "Hız, kütle, hava koşulu ve insan riski küçük modelde sınanmamıştır."
+  },
+  {
+    "soru": "Yaşlıya ilaç öneren sohbet aracı.",
+    "secenekler": [
+      "Doz uygula",
+      "Daha çok sor yeter",
+      "Sağlık kararı için hekim/eczacı; araç sınırı",
+      "Daha doğru öneri alabilmek için ilaç listesini herkese açık bir sohbette paylaşmak"
+    ],
+    "dogru": 2,
+    "aciklama": "İlaç ve doz kararı kişinin sağlık geçmişini bilen yetkiliye aittir."
+  },
+  {
+    "soru": "Algoritmada «oda sıcaksa fan aç» ama sıcak tanımı yok.",
+    "secenekler": [
+      "Komutun başına ve sonuna sistemden ricada bulunan nazik sözler eklenmeli",
+      "Fan rengi",
+      "Tekrar sil",
+      "Eşik ve ölçüm koşulu belirtilmeli"
+    ],
+    "dogru": 3,
+    "aciklama": "«Sıcak» ölçülebilir bir değere bağlanmazsa fanın ne zaman açılacağı bilinemez."
+  },
+  {
+    "soru": "Bir platform veri siler diyor, ayar bulunamıyor.",
+    "secenekler": [
+      "İddiayı koşullarda doğrula, gerekmeden veri yükleme",
+      "Şirket sileceğini söylediği için ayarı aramadan her belgeyi güvenle yüklemek",
+      "Parola paylaş",
+      "Sahte hesap"
+    ],
+    "dogru": 0,
+    "aciklama": "Doğrulanamayan söz güvence sayılmaz; yüklenmeyen veri risk taşımaz."
+  },
+  {
+    "soru": "YZ öneriyle herkes aynı ürünü tasarladı. Yaratıcılık?",
+    "secenekler": [
+      "Herkesin aynı ürüne ulaşması önerinin doğru olduğunu gösterdiği için korunmalı",
+      "Öneriyi gizle",
+      "Kendi gözlem ve kullanıcı verisinden farklı eskiz üret",
+      "Kullanıcıyı atla"
+    ],
+    "dogru": 2,
+    "aciklama": "Kendi kullanıcısından gelen veri, ortak öneriden ayrılan fikirler doğurur."
+  },
+  {
+    "soru": "Kütüphane kitap öneri sistemi hep popüleri çıkarıyor. Adil çözüm?",
+    "secenekler": [
+      "İlgi seçimi, çeşitlilik ve kullanıcıya açıklanabilir kapatma seçeneği",
+      "Popülerliği artır",
+      "Az okunanı sil",
+      "Daha iyi öneri için okurların ad ve adreslerini haber vermeden toplayıp eşleştirmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Kullanıcı neyin neden önerildiğini bilir ve çeşitliliği kendi yönetebilirse sistem daha adil olur."
+  },
+  {
+    "soru": "Okul servisinde gecikme tahmini. Veri etik planı?",
+    "secenekler": [
+      "Servise binen her öğrencinin yüzünü kaydedip gecikme tahminiyle birlikte süresiz saklamak",
+      "Rota ve saat gibi gerekli anonim veri, güvenli saklama ve veli bilgisi",
+      "Ev içi sesler",
+      "Herkese konum"
+    ],
+    "dogru": 1,
+    "aciklama": "Gecikme için kimlik gerekmez; az ve korunan veri aynı işi görür."
+  },
+  {
+    "soru": "Akıllı çöp kutusu cam ile plastiği karıştırıyor.",
+    "secenekler": [
+      "Kutuyu kapat",
+      "Başarıyı 100 yaz",
+      "Karışan parçaları öğrencilerin kutudan çıplak elle toplayıp yeniden denemesini istemek, kırık cam olsa da",
+      "Farklı ışık/kir koşullarında etiketli güvenli görsellerle hataları analiz, elle ayrım yedeği"
+    ],
+    "dogru": 3,
+    "aciklama": "Hatanın koşulu bulunmalı, bu sırada ayrım insan eliyle ve güvenli biçimde sürmelidir."
+  },
+  {
+    "soru": "Görme engelli kullanıcı için nesne okuyucu yanlışta güvenli davranmalı.",
+    "secenekler": [
+      "Kullanıcı tereddüt etmesin diye araç her tahmini aynı kesinlikte ve duraksamadan söylemeli",
+      "Emin değil uyarısı ve tehlikeli kararda insan/alternatif doğrulama",
+      "Sesi kapat",
+      "Veri sakla herkes"
+    ],
+    "dogru": 1,
+    "aciklama": "Göremeyen kullanıcı hatayı fark edemeyebilir; belirsizlik açıkça bildirilmelidir."
+  },
+  {
+    "soru": "Sınıf «YZ yasak ya da sınırsız» diye ikiye bölündü. Uzlaşı?",
+    "secenekler": [
+      "Sayıca fazla olan grubun dediğini kural yapıp gerekçe ve istisnaları tartışmayı bırakmak",
+      "Her iş yasak",
+      "Amaca göre açıklanan, kontrol edilen, mahremiyetli ve öğretmen kurallı kullanım",
+      "Her veri serbest"
+    ],
+    "dogru": 2,
+    "aciklama": "Koşullu kurallar iki tarafın hem yarar hem risk kaygısını karşılar."
+  },
+  {
+    "soru": "Evde çocuk, sahte bir tanıdık sesinden para isteyen kayıt duydu.",
+    "secenekler": [
+      "Kod gönder",
+      "Ses tanıdığa çok benziyorsa acele edip istenen parayı gönderdikten sonra aileye anlatmak",
+      "Hemen güvenilir yetişkine söyle ve bilinen numaradan doğrula; para gönderme",
+      "Yayınla"
+    ],
+    "dogru": 2,
+    "aciklama": "Ses taklit edilebilir; doğrulama bilinen ayrı bir kanaldan yapılır."
+  },
+  {
+    "soru": "Akıllı pencere dumanı «açma» sanıyor.",
+    "secenekler": [
+      "Yangın güvenliği insan ve onaylı sistemlere; okul modeli yalnız zararsız simülasyon",
+      "Duman yapıp test",
+      "Alarmı kapat",
+      "Okul modelini gerçek sınıfa takıp dumanı algılama işini yalnız bu modele güvenerek bırakmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Can güvenliği kararı sınanmamış bir öğrenci modeline devredilemez."
+  },
+  {
+    "soru": "Öğrenci YZ ile arkadaşının komik sahte görselini üretmek istiyor.",
+    "secenekler": [
+      "Görselin altına küçük bir «şaka» notu ekleyip yalnız sınıf grubunda paylaşmayı yeterli sayar",
+      "İzinsiz ve zarar verici üretim yapmaz, uydurma olduğu da kişiyi koruyan davranış değildir",
+      "Gizli grup",
+      "Adını sil"
+    ],
+    "dogru": 1,
+    "aciklama": "İzinsiz sahte görsel kişiye zarar verir; not eklemek rızanın yerini tutmaz."
+  },
+  {
+    "soru": "Ürün reklamı «YZ ile her hastalığı bilir».",
+    "secenekler": [
+      "Kanıtsız sağlık iddiasını sorgula ve yetkili kaynağa başvur",
+      "Reklamdaki iddiaya güvenip ürünü satın almak ve tüm sağlık kayıtlarını içine yüklemek",
+      "Veri yükle",
+      "Paylaş"
+    ],
+    "dogru": 0,
+    "aciklama": "Hiçbir araç için bu kapsamda iddia kanıtsız kabul edilemez."
+  },
+  {
+    "soru": "Bahçe robotu kedileri algılamıyor.",
+    "secenekler": [
+      "Durdurma mesafesi, farklı koşul testi ve insan gözetimi; yaşayan canlıyla riskli test yapma",
+      "Gerçek bir kediyi robotun önüne koyup algılayıncaya kadar hızı aşamalı olarak artırarak denemek",
+      "Hızı artır",
+      "Veriyi yok say"
+    ],
+    "dogru": 0,
+    "aciklama": "Canlı riske atılmadan model nesneyle ve gözetim altında sınanır."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

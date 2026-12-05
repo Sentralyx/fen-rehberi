@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veri Analizi ve Görselleştirme – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Analiz, araştırma sorusuna göre veriyi karşılaştırma veya özetlemedir.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/6-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">‹ 6. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🎨</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="6. Sınıf Bilişim Teknolojileri ve Yazılım">Veri Analizi ve Görselleştirme</h1></div>
+      <p>Analiz, araştırma sorusuna göre veriyi karşılaştırma veya özetlemedir.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Analiz, araştırma sorusuna göre veriyi karşılaştırma veya özetlemedir. Toplamı bulmak için toplama, tipik değeri görmek için ortalama, en sık görüleni bulmak için tepe değer kullanılabilir. Grafik, verideki farkı görmeyi kolaylaştırır; kategorileri karşılaştırmada sütun, zaman içindeki değişimde çizgi grafiği uygun olabilir. Başlık, eksen adı ve birim bulunmalıdır. Dikey ekseni sıfırdan başlatmamak farkı olduğundan büyük gösterebilir. Grafik tek başına neden-sonuç kanıtlamaz; sonuç yalnız toplanan verinin sınırlarında yorumlanır.</p><p>Günlük yaşam: Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir. Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Veri Analizi ve Görselleştirme. Amaç: Toplam · Bilgi/araç: Ortalama · Uygulama: Tepe değer · Kontrol: Sütun grafiği"><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Veri Analizi ve Görselleştirme</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Amaç</text><text x="29" y="83" fill="#193649" font-size="13">Toplam</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Bilgi/araç</text><text x="29" y="171" fill="#193649" font-size="13">Ortalama</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Uygulama</text><text x="29" y="259" fill="#193649" font-size="13">Tepe değer</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Kontrol</text><text x="29" y="347" fill="#193649" font-size="13">Sütun grafiği</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Veri Analizi ve Görselleştirme. Amaç: Toplam · Bilgi/araç: Ortalama · Uygulama: Tepe değer · Kontrol: Sütun grafiği</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Toplam</th><td>Değerleri bir araya getirerek genel miktarı verir.</td></tr><tr><th scope='row'>Ortalama</th><td>Değerlerin toplamının kayıt sayısına bölünmesidir.</td></tr><tr><th scope='row'>Tepe değer</th><td>Bir veri kümesinde en sık görülen değerdir.</td></tr><tr><th scope='row'>Sütun grafiği</th><td>Kategoriler arasındaki miktarları karşılaştırır.</td></tr><tr><th scope='row'>Çizgi grafiği</th><td>Zaman içindeki değişimi göstermeye uygundur.</td></tr><tr><th scope='row'>Eksen etiketi</th><td>Grafikte ölçülen özelliği ve birimi bildirir.</td></tr><tr><th scope='row'>Ölçek</th><td>Grafikte değer aralıklarının nasıl gösterildiğini belirtir.</td></tr><tr><th scope='row'>Nedensellik</th><td>İki değişimin birlikte görülmesinden tek başına kanıtlanamaz.</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Örnek 1</h3><p>Araştırma sorusuna uygun karşılaştırmayı seç.</p><p>Bu adımın gerekçesi: Değerleri bir araya getirerek genel miktarı verir.</p><h3>Örnek 2</h3><p>Verileri birim ve kategori bakımından kontrol et.</p><p>Bu adımın gerekçesi: Değerlerin toplamının kayıt sayısına bölünmesidir.</p><h3>Örnek 3</h3><p>Uygun grafik türünü seç; başlık ve eksenleri adlandır.</p><p>Bu adımın gerekçesi: Bir veri kümesinde en sık görülen değerdir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<p>Üç haftalık atık kâğıt verisini çizgi grafiğine aktar.</p><details><summary>Örnek çözüm ve kontrol</summary><p>Haftalar yatay eksende, kilogram dikey eksende olsun.</p><p>Artış gözlenir; neden hakkında karar vermek için ek kanıt gerektiğini not et.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Bir tablo sorusuna uygun grafik türünü gerekçesiyle seç.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Araştırma sorusuna uygun karşılaştırmayı seç. Örneğin Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir. Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Bir grafiğin yanıltıcı olabileceği iki özelliği belirt.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Ortalama kavramı burada önemlidir; Değerlerin toplamının kayıt sayısına bölünmesidir.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Veri artışı ile artışın nedenini ayıran örnek ver.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Önce araştırma sorusuna uygun karşılaştırmayı seç. Ardından uygun grafik türünü seç; başlık ve eksenleri adlandır. Bu sıra amaca uygun sonucu kontrol etmeyi sağlar.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li>Grafikten tek başına neden-sonuç çıkarmak.</li><li>Başlıksız grafik veya uygun olmayan ölçek kullanmak.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/tablolama-programlarina-giris/">Tablolama Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/gercek-yasam-problemleri-ile-tablolama/">Gerçek Yaşam Problemleri ile Tablolama</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/veri-toplama-ve-duzenleme/">Veri Toplama ve Düzenleme</a></li><li aria-current="page">Veri Analizi ve Görselleştirme</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-duzenleme-programlarina-giris/">Ses Düzenleme Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-dosyasi-icin-kurgu-olusturma/">Ses Dosyası İçin Kurgu Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-dosyasi-gelistirme/">Ses Dosyası Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-duzenleme-programlarina-giris/">Video Düzenleme Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-dosyasi-icin-kurgu-olusturma/">Video Dosyası İçin Kurgu Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-dosyasi-gelistirme/">Video Dosyası Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/dijital-urun-tasarimi-ve-gelistirme-degerlendirmesi/">Tema değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/683">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 72–85</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Analiz, araştırma sorusuna göre veriyi karşılaştırma veya özetlemedir.</li>
+            <li>Uygulama sırası: Araştırma sorusuna uygun karşılaştırmayı seç. Verileri birim ve kategori bakımından kontrol et.</li>
+            <li>Sık yapılan hata: Grafikten tek başına neden-sonuç çıkarmak.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "“Değerleri bir araya getirerek genel miktarı verir.” tanımı hangi kavramı anlatır?",
+    "secenekler": [
+      "Çizgi grafiği",
+      "Toplam",
+      "Tepe değer",
+      "Sütun grafiği"
+    ],
+    "dogru": 1,
+    "aciklama": "Toplam, değerleri bir araya getirerek genel miktarı verir."
+  },
+  {
+    "soru": "Bir kavram kartında şu açıklama yazıyor: Değerlerin toplamının kayıt sayısına bölünmesidir. Kartın başlığı hangisi olmalıdır?",
+    "secenekler": [
+      "Çizgi grafiği",
+      "Eksen etiketi",
+      "Sütun grafiği",
+      "Ortalama"
+    ],
+    "dogru": 3,
+    "aciklama": "Ortalama, değerlerin toplamının kayıt sayısına bölünmesidir."
+  },
+  {
+    "soru": "Ders notundaki “Bir veri kümesinde en sık görülen değerdir.” cümlesi hangi terimle tamamlanır?",
+    "secenekler": [
+      "Tepe değer",
+      "Çizgi grafiği",
+      "Eksen etiketi",
+      "Ölçek"
+    ],
+    "dogru": 0,
+    "aciklama": "Tepe değer, bir veri kümesinde en sık görülen değerdir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme konusunda şu özelliğe sahip kavram hangisidir: Kategoriler arasındaki miktarları karşılaştırır.",
+    "secenekler": [
+      "Sütun grafiği",
+      "Nedensellik",
+      "Ölçek",
+      "Eksen etiketi"
+    ],
+    "dogru": 0,
+    "aciklama": "Sütun grafiği, kategoriler arasındaki miktarları karşılaştırır."
+  },
+  {
+    "soru": "Aşağıdaki seçeneklerden hangisi şu açıklamaya karşılık gelir: Zaman içindeki değişimi göstermeye uygundur.",
+    "secenekler": [
+      "Nedensellik",
+      "Çizgi grafiği",
+      "Ölçek",
+      "Toplam"
+    ],
+    "dogru": 1,
+    "aciklama": "Çizgi grafiği, zaman içindeki değişimi göstermeye uygundur."
+  },
+  {
+    "soru": "Bir öğrenci kavramı “Grafikte ölçülen özelliği ve birimi bildirir.” diye tanımlıyor. Hangi terimi anlatıyor?",
+    "secenekler": [
+      "Ortalama",
+      "Nedensellik",
+      "Toplam",
+      "Eksen etiketi"
+    ],
+    "dogru": 3,
+    "aciklama": "Eksen etiketi, grafikte ölçülen özelliği ve birimi bildirir."
+  },
+  {
+    "soru": "Sözlükte “Grafikte değer aralıklarının nasıl gösterildiğini belirtir.” yazıyor. Bu tanımın karşılığı nedir?",
+    "secenekler": [
+      "Ortalama",
+      "Toplam",
+      "Ölçek",
+      "Tepe değer"
+    ],
+    "dogru": 2,
+    "aciklama": "Ölçek, grafikte değer aralıklarının nasıl gösterildiğini belirtir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme çalışma kartında İki değişimin birlikte görülmesinden tek başına kanıtlanamaz. bilgisi hangi başlığın altına yazılır?",
+    "secenekler": [
+      "Sütun grafiği",
+      "Tepe değer",
+      "Ortalama",
+      "Nedensellik"
+    ],
+    "dogru": 3,
+    "aciklama": "Nedensellik, i̇ki değişimin birlikte görülmesinden tek başına kanıtlanamaz."
+  },
+  {
+    "soru": "Öğretmen Değerleri bir araya getirerek genel miktarı verir. ifadesini tahtaya yazdı. Hangi kavramı açıklıyor?",
+    "secenekler": [
+      "Sütun grafiği",
+      "Tepe değer",
+      "Toplam",
+      "Çizgi grafiği"
+    ],
+    "dogru": 2,
+    "aciklama": "Toplam, değerleri bir araya getirerek genel miktarı verir."
+  },
+  {
+    "soru": "Tanım-eşleştirme etkinliğinde “Değerlerin toplamının kayıt sayısına bölünmesidir.” hangi seçenekle eşleşir?",
+    "secenekler": [
+      "Çizgi grafiği",
+      "Eksen etiketi",
+      "Sütun grafiği",
+      "Ortalama"
+    ],
+    "dogru": 3,
+    "aciklama": "Ortalama, değerlerin toplamının kayıt sayısına bölünmesidir."
+  },
+  {
+    "soru": "Bir veri kümesinde en sık görülen değerdir. özelliğini taşıyan araç veya durum hangi kavramla adlandırılır?",
+    "secenekler": [
+      "Çizgi grafiği",
+      "Eksen etiketi",
+      "Tepe değer",
+      "Ölçek"
+    ],
+    "dogru": 2,
+    "aciklama": "Tepe değer, bir veri kümesinde en sık görülen değerdir."
+  },
+  {
+    "soru": "Kavram haritasında Kategoriler arasındaki miktarları karşılaştırır. açıklaması hangi düğüme bağlanır?",
+    "secenekler": [
+      "Sütun grafiği",
+      "Nedensellik",
+      "Eksen etiketi",
+      "Ölçek"
+    ],
+    "dogru": 0,
+    "aciklama": "Sütun grafiği, kategoriler arasındaki miktarları karşılaştırır."
+  },
+  {
+    "soru": "Bir bilgi kartı doğru biçimde Zaman içindeki değişimi göstermeye uygundur. diyorsa başlıkta ne yazmalıdır?",
+    "secenekler": [
+      "Ölçek",
+      "Çizgi grafiği",
+      "Nedensellik",
+      "Toplam"
+    ],
+    "dogru": 1,
+    "aciklama": "Çizgi grafiği, zaman içindeki değişimi göstermeye uygundur."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme ünitesinde Grafikte ölçülen özelliği ve birimi bildirir. tanımı hangi terime aittir?",
+    "secenekler": [
+      "Eksen etiketi",
+      "Ortalama",
+      "Toplam",
+      "Nedensellik"
+    ],
+    "dogru": 0,
+    "aciklama": "Eksen etiketi, grafikte ölçülen özelliği ve birimi bildirir."
+  },
+  {
+    "soru": "Hangi seçenek Grafikte değer aralıklarının nasıl gösterildiğini belirtir. açıklamasını en doğru biçimde adlandırır?",
+    "secenekler": [
+      "Tepe değer",
+      "Toplam",
+      "Ölçek",
+      "Ortalama"
+    ],
+    "dogru": 2,
+    "aciklama": "Ölçek, grafikte değer aralıklarının nasıl gösterildiğini belirtir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Bu durumda hangi kavram olayın temel özelliğini açıklar?",
+    "secenekler": [
+      "Çizgi grafiği",
+      "Toplam",
+      "Sütun grafiği",
+      "Tepe değer"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir durumu vardır. Toplam, çünkü değerleri bir araya getirerek genel miktarı verir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir İhtiyaca uygun kararda önce hangi özellik dikkate alınmalıdır?",
+    "secenekler": [
+      "Ortalama",
+      "Çizgi grafiği",
+      "Eksen etiketi",
+      "Sütun grafiği"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir durumu vardır. Ortalama, çünkü değerlerin toplamının kayıt sayısına bölünmesidir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Bu işi doğru tanımlayan kavram hangisidir?",
+    "secenekler": [
+      "Çizgi grafiği",
+      "Eksen etiketi",
+      "Ölçek",
+      "Tepe değer"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir durumu vardır. Tepe değer, çünkü bir veri kümesinde en sık görülen değerdir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Öğrenci hangi ölçüte göre seçim yapmalıdır?",
+    "secenekler": [
+      "Ölçek",
+      "Eksen etiketi",
+      "Sütun grafiği",
+      "Nedensellik"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir durumu vardır. Sütun grafiği, çünkü kategoriler arasındaki miktarları karşılaştırır."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Hangi açıklama yapılan işlemi doğru yorumlar?",
+    "secenekler": [
+      "Toplam",
+      "Nedensellik",
+      "Çizgi grafiği",
+      "Ölçek"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir durumu vardır. Çizgi grafiği, çünkü zaman içindeki değişimi göstermeye uygundur."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Bu örnekte kullanılacak aracın hangi niteliği önemlidir?",
+    "secenekler": [
+      "Toplam",
+      "Nedensellik",
+      "Eksen etiketi",
+      "Ortalama"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir durumu vardır. Eksen etiketi, çünkü grafikte ölçülen özelliği ve birimi bildirir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Karar vermeden önce hangi bilgiyi karşılaştırmak gerekir?",
+    "secenekler": [
+      "Toplam",
+      "Ortalama",
+      "Tepe değer",
+      "Ölçek"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir durumu vardır. Ölçek, çünkü grafikte değer aralıklarının nasıl gösterildiğini belirtir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Öğrenci hangi uygulamayla amaca daha güvenli ulaşır?",
+    "secenekler": [
+      "Nedensellik",
+      "Tepe değer",
+      "Ortalama",
+      "Sütun grafiği"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir durumu vardır. Nedensellik, çünkü i̇ki değişimin birlikte görülmesinden tek başına kanıtlanamaz."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Kayıttaki hangi özellik doğru sınıflandırmayı sağlar?",
+    "secenekler": [
+      "Tepe değer",
+      "Sütun grafiği",
+      "Toplam",
+      "Çizgi grafiği"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir durumu vardır. Toplam, çünkü değerleri bir araya getirerek genel miktarı verir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Bu seçimi hangi tanımla gerekçelendirebiliriz?",
+    "secenekler": [
+      "Çizgi grafiği",
+      "Eksen etiketi",
+      "Sütun grafiği",
+      "Ortalama"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir durumu vardır. Ortalama, çünkü değerlerin toplamının kayıt sayısına bölünmesidir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir İlk olarak hangi kavramı belirlemek gerekir?",
+    "secenekler": [
+      "Eksen etiketi",
+      "Tepe değer",
+      "Çizgi grafiği",
+      "Ölçek"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir durumu vardır. Tepe değer, çünkü bir veri kümesinde en sık görülen değerdir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Sonucu doğru yorumlamak için hangi ölçüt kullanılır?",
+    "secenekler": [
+      "Nedensellik",
+      "Ölçek",
+      "Sütun grafiği",
+      "Eksen etiketi"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir durumu vardır. Sütun grafiği, çünkü kategoriler arasındaki miktarları karşılaştırır."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Hangi adım amaca uygunluğu artırır?",
+    "secenekler": [
+      "Ölçek",
+      "Toplam",
+      "Nedensellik",
+      "Çizgi grafiği"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir durumu vardır. Çizgi grafiği, çünkü zaman içindeki değişimi göstermeye uygundur."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Bu durumda hangi bilgi gereksizdir ve dışarıda bırakılmalıdır?",
+    "secenekler": [
+      "Nedensellik",
+      "Toplam",
+      "Eksen etiketi",
+      "Ortalama"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir durumu vardır. Eksen etiketi, çünkü grafikte ölçülen özelliği ve birimi bildirir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Hangi özellik seçimin doğru olduğunu gösterir?",
+    "secenekler": [
+      "Tepe değer",
+      "Ölçek",
+      "Ortalama",
+      "Toplam"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir durumu vardır. Ölçek, çünkü grafikte değer aralıklarının nasıl gösterildiğini belirtir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir Bir öğrenci “Tepe değer ve Toplam aynı anlama gelir” diyor. Hangi değerlendirme doğrudur?",
+    "secenekler": [
+      "Tepe değer",
+      "Çizgi grafiği",
+      "Toplam",
+      "Sütun grafiği"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Toplam değerleri bir araya getirerek genel miktarı verir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir Amaç korunurken belirtilen sınırlamayı da gözeten seçim hangisidir?",
+    "secenekler": [
+      "Sütun grafiği",
+      "Çizgi grafiği",
+      "Ortalama",
+      "Eksen etiketi"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Ortalama değerlerin toplamının kayıt sayısına bölünmesidir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir Bir iddianın doğru olup olmadığını sınamak için hangi kavramı ayırt etmek gerekir?",
+    "secenekler": [
+      "Çizgi grafiği",
+      "Ölçek",
+      "Tepe değer",
+      "Eksen etiketi"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Tepe değer bir veri kümesinde en sık görülen değerdir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir Hangi seçenek hem verilen amaca uyar hem de yanlış genellemeyi önler?",
+    "secenekler": [
+      "Nedensellik",
+      "Ölçek",
+      "Eksen etiketi",
+      "Sütun grafiği"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Sütun grafiği kategoriler arasındaki miktarları karşılaştırır."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir Öğrencinin kararını gerekçelendirmesi için hangi bilgi belirleyicidir?",
+    "secenekler": [
+      "Nedensellik",
+      "Ölçek",
+      "Çizgi grafiği",
+      "Toplam"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Çizgi grafiği zaman içindeki değişimi göstermeye uygundur."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir İki seçenekten hangisi tanıma uyar; diğerinin eksik yanı nedir?",
+    "secenekler": [
+      "Toplam",
+      "Ortalama",
+      "Nedensellik",
+      "Eksen etiketi"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Eksen etiketi grafikte ölçülen özelliği ve birimi bildirir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir Yanlış sonuca yol açabilecek varsayım hangisidir?",
+    "secenekler": [
+      "Ölçek",
+      "Tepe değer",
+      "Toplam",
+      "Ortalama"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Ölçek grafikte değer aralıklarının nasıl gösterildiğini belirtir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir Kanıt ile tahmini birbirinden ayıran yorum hangisidir?",
+    "secenekler": [
+      "Ortalama",
+      "Sütun grafiği",
+      "Nedensellik",
+      "Tepe değer"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Nedensellik i̇ki değişimin birlikte görülmesinden tek başına kanıtlanamaz."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir Hangi bilgi olmadan güvenilir karar verilemez?",
+    "secenekler": [
+      "Çizgi grafiği",
+      "Tepe değer",
+      "Toplam",
+      "Sütun grafiği"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Toplam değerleri bir araya getirerek genel miktarı verir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir Bir sınıf arkadaşı farklı bir seçim öneriyor. Hangi ölçütle karşılaştırma yapmalısın?",
+    "secenekler": [
+      "Eksen etiketi",
+      "Sütun grafiği",
+      "Çizgi grafiği",
+      "Ortalama"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Ortalama değerlerin toplamının kayıt sayısına bölünmesidir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir Kullanıcı güvenliğini koruyan çıkarım hangisidir?",
+    "secenekler": [
+      "Eksen etiketi",
+      "Tepe değer",
+      "Çizgi grafiği",
+      "Ölçek"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Tepe değer bir veri kümesinde en sık görülen değerdir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir Hangi seçenek hem veriye hem kullanım amacına dayanır?",
+    "secenekler": [
+      "Ölçek",
+      "Nedensellik",
+      "Sütun grafiği",
+      "Eksen etiketi"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Sütun grafiği kategoriler arasındaki miktarları karşılaştırır."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir Bir özelliği genellemeden önce hangi karşı örneği düşünmek gerekir?",
+    "secenekler": [
+      "Nedensellik",
+      "Çizgi grafiği",
+      "Toplam",
+      "Ölçek"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Çizgi grafiği zaman içindeki değişimi göstermeye uygundur."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir Kararın sınırını doğru belirten değerlendirme hangisidir?",
+    "secenekler": [
+      "Ortalama",
+      "Eksen etiketi",
+      "Toplam",
+      "Nedensellik"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Eksen etiketi grafikte ölçülen özelliği ve birimi bildirir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme: Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir Hangi gerekçe, benzer görünen iki kavramı ayırır?",
+    "secenekler": [
+      "Ölçek",
+      "Toplam",
+      "Ortalama",
+      "Tepe değer"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Ölçek grafikte değer aralıklarının nasıl gösterildiğini belirtir."
+  },
+  {
+    "soru": "Vaka (Veri Analizi ve Görselleştirme): Üç haftalık atık kâğıt verisini çizgi grafiğine aktar. Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Toplam ile ilgili hangi karar amaç ve sınırlılığı birlikte karşılar?",
+    "secenekler": [
+      "Tepe değer",
+      "Sütun grafiği",
+      "Toplam",
+      "Çizgi grafiği"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Toplam uygundur; değerleri bir araya getirerek genel miktarı verir."
+  },
+  {
+    "soru": "Bir ekip (Veri Analizi ve Görselleştirme) kapsamında şu işi planlıyor: Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Artış gözlenir; neden hakkında karar vermek için ek kanıt gerektiğini not et. Ekip kararını hangi kavramla gerekçelendirmelidir?",
+    "secenekler": [
+      "Ortalama",
+      "Eksen etiketi",
+      "Sütun grafiği",
+      "Çizgi grafiği"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Ortalama uygundur; değerlerin toplamının kayıt sayısına bölünmesidir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme vaka çözümü: Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Ekip hem ihtiyacı hem güvenli kullanım koşulunu gözetiyor. Hangi kavram seçimi açıklar?",
+    "secenekler": [
+      "Tepe değer",
+      "Çizgi grafiği",
+      "Eksen etiketi",
+      "Ölçek"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Tepe değer uygundur; bir veri kümesinde en sık görülen değerdir."
+  },
+  {
+    "soru": "İki bilgi birlikte değerlendiriliyor: Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Ayrıca Grafikte değer aralıklarının nasıl gösterildiğini belirtir. Bu durumda hangi kavram sorunun çözümüne en doğrudan katkı verir?",
+    "secenekler": [
+      "Nedensellik",
+      "Ölçek",
+      "Eksen etiketi",
+      "Sütun grafiği"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Sütun grafiği uygundur; kategoriler arasındaki miktarları karşılaştırır."
+  },
+  {
+    "soru": "Senaryo (Veri Analizi ve Görselleştirme): Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir. Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir. Ekip hangi ölçütü kullanırsa sonucu amaca uygun ve güvenli değerlendirebilir?",
+    "secenekler": [
+      "Toplam",
+      "Nedensellik",
+      "Ölçek",
+      "Çizgi grafiği"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Çizgi grafiği uygundur; zaman içindeki değişimi göstermeye uygundur."
+  },
+  {
+    "soru": "Bir grup Veri Analizi ve Görselleştirme projesinde Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir gözlemliyor. Başarı ölçütü ve sınırlılığı birlikte düşününce hangi kavram öne çıkar?",
+    "secenekler": [
+      "Toplam",
+      "Nedensellik",
+      "Eksen etiketi",
+      "Ortalama"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Eksen etiketi uygundur; grafikte ölçülen özelliği ve birimi bildirir."
+  },
+  {
+    "soru": "Karar dosyası (Veri Analizi ve Görselleştirme): Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Artış gözlenir; neden hakkında karar vermek için ek kanıt gerektiğini not et. Hangi açıklama kanıta dayanır?",
+    "secenekler": [
+      "Ortalama",
+      "Toplam",
+      "Tepe değer",
+      "Ölçek"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Ölçek uygundur; grafikte değer aralıklarının nasıl gösterildiğini belirtir."
+  },
+  {
+    "soru": "Vaka incelemesi (Veri Analizi ve Görselleştirme): Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir. Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir. Ekipten ilk önce doğru sınıflandırmayı yapması isteniyor. Hangi kavramı seçmelidir?",
+    "secenekler": [
+      "Tepe değer",
+      "Ortalama",
+      "Sütun grafiği",
+      "Nedensellik"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Nedensellik uygundur; i̇ki değişimin birlikte görülmesinden tek başına kanıtlanamaz."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme için hazırlanan ürün Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir koşuluyla karşılaşıyor. Hangi ölçüt, işe yarar sonucu güvenli sınırda tutar?",
+    "secenekler": [
+      "Çizgi grafiği",
+      "Sütun grafiği",
+      "Toplam",
+      "Tepe değer"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Toplam uygundur; değerleri bir araya getirerek genel miktarı verir."
+  },
+  {
+    "soru": "Uygulama raporu (Veri Analizi ve Görselleştirme): Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir Sonuç beklenenden farklıysa hangi kavram sorunun kaynağını bulmaya yardım eder?",
+    "secenekler": [
+      "Ortalama",
+      "Eksen etiketi",
+      "Çizgi grafiği",
+      "Sütun grafiği"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Ortalama uygundur; değerlerin toplamının kayıt sayısına bölünmesidir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

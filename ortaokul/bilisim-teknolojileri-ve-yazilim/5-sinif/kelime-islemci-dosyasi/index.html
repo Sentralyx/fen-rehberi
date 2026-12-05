@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelime İşlemci Dosyası Geliştirme – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Belgeyi amaç ve okuyucuya göre planla; başlık, veri, kaynak ve çıktı kontrollerini ayrı yap.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>5. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/5-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/5-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/5-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/5-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/5-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/5-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">‹ 5. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🎨</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="5. Sınıf Bilişim Teknolojileri ve Yazılım">Kelime İşlemci Dosyası Geliştirme</h1></div>
+      <p>Belgeyi amaç ve okuyucuya göre planla; başlık, veri, kaynak ve çıktı kontrollerini ayrı yap.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Bir kelime işlemci belgesinde önce belge türüne ve okuyucuya karar ver. Örneğin kütüphane raporunda başlık, kısa amaç, bulgular tablosu ve sonuç iyi bir sıra kurar. Duyuruda tarih, yer ve yapılacak işlem erken görülmelidir. Dergide birden fazla bölüm ve açıklama olabilir. Gereken bilgi ve sayfa yapısı değiştiği için her ürün aynı düzenle yazılmaz.</p><p>Başlık stillerini kullan ve her paragrafta bir düşünceyi geliştir. Satır ve paragraf aralığını uygun araçla ayarla. Bir tabloda başlık satırı neyin ölçüldüğünü açıklar. Resim metne katkı veriyorsa kısa açıklama veya alternatif metin ekle. Bir belgenin çizelgesine öğrenci adı yerine gerektiği kadarıyla sınıf toplamı koymak, görüntülemek için gereksiz kişisel veriyi azaltır. Kaynakların adını ve hangi görsel veya bilgiyle ilişkili olduklarını belirt.</p><p>Belgeyi ilk sürüm olarak kaydet, içerik doğruluğu ve yazımını kontrol et. Baskı önizleme ile tablonun sayfa sınırını aşıp aşmadığına bak. Bir arkadaşın, verilen göreve göre aradığı bilgiyi doğru ve hızla bulabiliyor mu? Editöre sonradan değişiklik hakkı gerekiyorsa düzenlenebilir dosya; yalnız görüntülemek veya yazdırmak için PDF gibi sabit düzenli bir çıktı uygun olabilir. PDF çıktısını ve proje dosyasını ayrı adlandır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Belge üretim yolu. Amaç: Duyuru, rapor veya dergi mi? · Yapı: Başlıklar ve bölümler hazırla. · Kontrol: İçerik, tablo, sayfa ve kaynak. · Teslim: Düzenlenebilir ve paylaşım sürümü."><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Belge üretim yolu</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Amaç</text><text x="29" y="83" fill="#193649" font-size="13">Duyuru, rapor veya dergi mi?</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Yapı</text><text x="29" y="171" fill="#193649" font-size="13">Başlıklar ve bölümler hazırla.</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Kontrol</text><text x="29" y="259" fill="#193649" font-size="13">İçerik, tablo, sayfa ve kaynak.</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Teslim</text><text x="29" y="347" fill="#193649" font-size="13">Düzenlenebilir ve paylaşım sürümü.</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Belge üretim yolu. Amaç: Duyuru, rapor veya dergi mi? · Yapı: Başlıklar ve bölümler hazırla. · Kontrol: İçerik, tablo, sayfa ve kaynak. · Teslim: Düzenlenebilir ve paylaşım sürümü.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Belge amacı</th><td>Okuyucuya sunulacak görev ve mesaj</td></tr><tr><th scope='row'>Rapor yapısı</th><td>Amaç, bulgu ve sonucu düzenli bölüm sırasına koyma</td></tr><tr><th scope='row'>Duyuru yapısı</th><td>Yer ve zaman gibi eyleme dönük bilgileri öne çıkarma</td></tr><tr><th scope='row'>Yapısal başlık</th><td>Belge bölümlerini bir stil hiyerarşisiyle tanımlayan öğe</td></tr><tr><th scope='row'>Paragraf</th><td>Birbiriyle ilgili cümleleri ortak düşünce etrafında toplama</td></tr><tr><th scope='row'>Tablo başlığı</th><td>Sütunda veya satırda hangi bilginin olduğunu açıklama</td></tr><tr><th scope='row'>Görsel altyazısı</th><td>Belge içindeki resmin neyi gösterdiğini açıklayan kısa metin</td></tr><tr><th scope='row'>Alternatif metin</th><td>Görsel ekrandan algılanamadığında temel anlamını aktaran açıklama</td></tr><tr><th scope='row'>Veriyi azaltma</th><td>Belgeye amaç için gerekli en az bilgiyi koyma</td></tr><tr><th scope='row'>Kaynakça</th><td>Bilgilerin ve kullanılan dış materyallerin geldiği yerleri gösterme</td></tr><tr><th scope='row'>Baskı önizleme</th><td>Belgeyi yazıcıya göndermeden kâğıda yerleşimini görme</td></tr><tr><th scope='row'>Son okuma</th><td>Gönderim öncesi bilgi, yazım ve anlamı inceleme</td></tr><tr><th scope='row'>Düzenlenebilir belge</th><td>Metni ve öğeleri daha sonra değiştirmeye uygun çalışma dosyası</td></tr><tr><th scope='row'>PDF çıktısı</th><td>Düzenin paylaşım ve baskıda korunmasına yardım eden dosya kopyası</td></tr><tr><th scope='row'>Geri bildirimle düzeltme</th><td>Okurun bulduğu hataya göre belgeyi iyileştirme</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Uygulama 1</h3><p>Kitap raporu yaz</p><ol><li>Başlık seç</li><li>Amaç ve iki sayı ekle</li><li>Sonuç cümlesi yaz</li></ol><p><strong>Sonuç</strong> Veri ve sonuç ayrı görünür.</p><h3>Uygulama 2</h3><p>Bir görsele açıklama ekle</p><ol><li>Görselin amacını belirle</li><li>Kısa açıklama yaz</li><li>Ekrandan görülemediğinde anlamı aktaran metni kur</li></ol><p><strong>Sonuç</strong> Önemli bilgi görüntüyle sınırlı kalmaz.</p><h3>Uygulama 3</h3><p>Son sürümü paylaş</p><ol><li>Düzenlenebilir dosyayı kaydet</li><li>PDF kopyası çıkar</li><li>PDF’yi yeniden aç ve sayfayı incele</li></ol><p><strong>Sonuç</strong> Her iki dosya kendi amacında kullanılabilir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<h3>Problemi çöz</h3><p>Sınıfın eşyalarını sayan bir rapor oluştur.</p><ol><li>3 türü listele</li><li>Tür ve adet için tablo kur</li><li>Açıklama yaz</li><li>Bir akrana en yüksek satırı buldur</li></ol><details><summary>Örnek çözüm ve kontrol</summary><p>Örnek: Kalem 9, kitap 12, silgi 6. Sonuç: En çok kitap var.</p><p>Tablo başlığı, doğru sonuç, okur kontrolü.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Bu raporun gereksiz kişisel bilgilerini azalt.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Ad ve öğrenci numarası gerekmezse çıkarırım; sınıf toplamını bırakırım.</p><p>Gereksiz veri, amaç ve güvenli kalan veri.</p></details><p>Yanlış tarih bildirimiyle taşan tabloyu hangi iki kontrolde bulursun?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Son okumada tarihi resmî kaynakla kontrol ederim. Baskı önizlemede tablo taşmasını görürüm.</p><p>İki doğru kontrol.</p></details><p>Düzenlenebilir belge ve PDF’yi kime niçin verirsin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Güncelleyecek ekip kaynağı alır. Okuyacak veya yazdıracak kişiye son PDF verilebilir.</p><p>Kitle ile biçim ilişkisi.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<p>Bir sayfanın programda güzel görünmesi doğru bilgi ve düzgün baskı anlamına gelmez.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/gorsel-duzenlemeye-giris/">Görsel Düzenleme Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/gorsel-icin-kurgu/">Görsel Tasarıma Yönelik Kurgu Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/gorsel-urun-gelistirme/">Görsel Ürün Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/kelime-islemciye-giris/">Kelime İşlemci Programlarına Giriş</a></li><li aria-current="page">Kelime İşlemci Dosyası Geliştirme</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/sunum-programlarina-giris/">Sunum Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/sunum-dosyasi-olusturma/">Sunum Dosyası Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/dijital-urun-tasarimi-ve-gelistirme-degerlendirme/">Dijital Ürün Tasarımı ve Geliştirme · Tema Değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/675">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 28–40</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Belgeyi amaç ve okuyucuya göre planla; başlık, veri, kaynak ve çıktı kontrollerini ayrı yap.</li>
+            <li>Bir sayfanın programda güzel görünmesi doğru bilgi ve düzgün baskı anlamına gelmez.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Okuyucuya sunulacak görev ve mesaj Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Belge amacı",
+      "Rapor yapısı",
+      "Düzenlenebilir belge",
+      "Son okuma"
+    ],
+    "dogru": 0,
+    "aciklama": "Okuyucuya sunulacak görev ve mesaj. Amaç belgenin hangi bilgiyi öne alacağını belirler."
+  },
+  {
+    "soru": "Amaç, bulgu ve sonucu düzenli bölüm sırasına koyma Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Duyuru yapısı",
+      "Rapor yapısı",
+      "Paragraf",
+      "Tablo başlığı"
+    ],
+    "dogru": 1,
+    "aciklama": "Amaç, bulgu ve sonucu düzenli bölüm sırasına koyma. Rapor gözlem ile sonucu ayırarak okunur kılar."
+  },
+  {
+    "soru": "Yer ve zaman gibi eyleme dönük bilgileri öne çıkarma Hangi terimle karşılanır?",
+    "secenekler": [
+      "PDF çıktısı",
+      "Paragraf",
+      "Tablo başlığı",
+      "Duyuru yapısı"
+    ],
+    "dogru": 3,
+    "aciklama": "Yer ve zaman gibi eyleme dönük bilgileri öne çıkarma. Okuyucu duyuruyu görünce ne zaman, nerede olacağını anlamalıdır."
+  },
+  {
+    "soru": "Belge bölümlerini bir stil hiyerarşisiyle tanımlayan öğe Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Yapısal başlık",
+      "Paragraf",
+      "Geri bildirimle düzeltme",
+      "Duyuru yapısı"
+    ],
+    "dogru": 0,
+    "aciklama": "Belge bölümlerini bir stil hiyerarşisiyle tanımlayan öğe. Başlık düzeyleri metinde bağ kurmayı kolaylaştırır."
+  },
+  {
+    "soru": "Birbiriyle ilgili cümleleri ortak düşünce etrafında toplama Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Tablo başlığı",
+      "Yapısal başlık",
+      "Duyuru yapısı",
+      "Paragraf"
+    ],
+    "dogru": 3,
+    "aciklama": "Birbiriyle ilgili cümleleri ortak düşünce etrafında toplama. Her düşünceye ayrı paragraf okunurluğu artırır."
+  },
+  {
+    "soru": "Sütunda veya satırda hangi bilginin olduğunu açıklama Hangi terimle karşılanır?",
+    "secenekler": [
+      "Tablo başlığı",
+      "Kaynakça",
+      "Paragraf",
+      "Duyuru yapısı"
+    ],
+    "dogru": 0,
+    "aciklama": "Sütunda veya satırda hangi bilginin olduğunu açıklama. Başlık bir değerin neyi ölçtüğünü belirtir."
+  },
+  {
+    "soru": "Belge içindeki resmin neyi gösterdiğini açıklayan kısa metin Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Baskı önizleme",
+      "Veriyi azaltma",
+      "Görsel altyazısı",
+      "Kaynakça"
+    ],
+    "dogru": 2,
+    "aciklama": "Belge içindeki resmin neyi gösterdiğini açıklayan kısa metin. Altyazı görseli belgeyle ilişkilendirir."
+  },
+  {
+    "soru": "Görsel ekrandan algılanamadığında temel anlamını aktaran açıklama Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Baskı önizleme",
+      "Tablo başlığı",
+      "Yapısal başlık",
+      "Alternatif metin"
+    ],
+    "dogru": 3,
+    "aciklama": "Görsel ekrandan algılanamadığında temel anlamını aktaran açıklama. Görsele erişemeyen kişi temel bilgiyi alabilir."
+  },
+  {
+    "soru": "Belgeye amaç için gerekli en az bilgiyi koyma Hangi terimle karşılanır?",
+    "secenekler": [
+      "Veriyi azaltma",
+      "Son okuma",
+      "PDF çıktısı",
+      "Görsel altyazısı"
+    ],
+    "dogru": 0,
+    "aciklama": "Belgeye amaç için gerekli en az bilgiyi koyma. Toplam yeterliyse kişisel liste gerekmez."
+  },
+  {
+    "soru": "Bilgilerin ve kullanılan dış materyallerin geldiği yerleri gösterme Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Düzenlenebilir belge",
+      "Kaynakça",
+      "PDF çıktısı",
+      "Geri bildirimle düzeltme"
+    ],
+    "dogru": 1,
+    "aciklama": "Bilgilerin ve kullanılan dış materyallerin geldiği yerleri gösterme. Okur bilginin kaynağını yeniden bulabilir."
+  },
+  {
+    "soru": "Belgeyi yazıcıya göndermeden kâğıda yerleşimini görme Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Baskı önizleme",
+      "Geri bildirimle düzeltme",
+      "Veriyi azaltma",
+      "Düzenlenebilir belge"
+    ],
+    "dogru": 0,
+    "aciklama": "Belgeyi yazıcıya göndermeden kâğıda yerleşimini görme. Yazdırmadan önce yerleşim kontrol edilir."
+  },
+  {
+    "soru": "Gönderim öncesi bilgi, yazım ve anlamı inceleme Hangi terimle karşılanır?",
+    "secenekler": [
+      "Alternatif metin",
+      "Kaynakça",
+      "Son okuma",
+      "PDF çıktısı"
+    ],
+    "dogru": 2,
+    "aciklama": "Gönderim öncesi bilgi, yazım ve anlamı inceleme. Doğru yazılan bir kelime bile yanlış gün bildirebilir; anlam kontrol edilir."
+  },
+  {
+    "soru": "Metni ve öğeleri daha sonra değiştirmeye uygun çalışma dosyası Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Baskı önizleme",
+      "Duyuru yapısı",
+      "Düzenlenebilir belge",
+      "Rapor yapısı"
+    ],
+    "dogru": 2,
+    "aciklama": "Metni ve öğeleri daha sonra değiştirmeye uygun çalışma dosyası. Asıl belge düzenleme için gereklidir."
+  },
+  {
+    "soru": "Düzenin paylaşım ve baskıda korunmasına yardım eden dosya kopyası Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "PDF çıktısı",
+      "Yapısal başlık",
+      "Rapor yapısı",
+      "Belge amacı"
+    ],
+    "dogru": 0,
+    "aciklama": "Düzenin paylaşım ve baskıda korunmasına yardım eden dosya kopyası. PDF sabit yerleşimli sunuma uygundur; düzenleme için kaynak belge ayrı tutulabilir."
+  },
+  {
+    "soru": "Okurun bulduğu hataya göre belgeyi iyileştirme Hangi terimle karşılanır?",
+    "secenekler": [
+      "Duyuru yapısı",
+      "Belge amacı",
+      "Rapor yapısı",
+      "Geri bildirimle düzeltme"
+    ],
+    "dogru": 3,
+    "aciklama": "Okurun bulduğu hataya göre belgeyi iyileştirme. Somut okur davranışı düzeltme kararını belirler."
+  },
+  {
+    "soru": "Sınıf bir bilgilendirme kağıdında toplantı saatini duyurmak istiyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Düzenlenebilir belge",
+      "Rapor yapısı",
+      "Son okuma",
+      "Belge amacı"
+    ],
+    "dogru": 3,
+    "aciklama": "Amaç belgenin hangi bilgiyi öne alacağını belirler."
+  },
+  {
+    "soru": "Kitap sayımı için girişin ardından sayılar ve çıkarım yazılıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Tablo başlığı",
+      "Rapor yapısı",
+      "Duyuru yapısı",
+      "Paragraf"
+    ],
+    "dogru": 1,
+    "aciklama": "Rapor gözlem ile sonucu ayırarak okunur kılar."
+  },
+  {
+    "soru": "Öğrenci toplantı için tarih ve konumu üst bölümde veriyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Duyuru yapısı",
+      "PDF çıktısı",
+      "Paragraf",
+      "Tablo başlığı"
+    ],
+    "dogru": 0,
+    "aciklama": "Okuyucu duyuruyu görünce ne zaman, nerede olacağını anlamalıdır."
+  },
+  {
+    "soru": "Ana bölüm «Sonuç», alt bölüm «Öneri» olarak farklı düzeydedir. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Duyuru yapısı",
+      "Geri bildirimle düzeltme",
+      "Paragraf",
+      "Yapısal başlık"
+    ],
+    "dogru": 3,
+    "aciklama": "Başlık düzeyleri metinde bağ kurmayı kolaylaştırır."
+  },
+  {
+    "soru": "Etkinliğe hazırlık ve etkinliğin sonucu ayrı metin bölümlerine yazılıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Tablo başlığı",
+      "Duyuru yapısı",
+      "Yapısal başlık",
+      "Paragraf"
+    ],
+    "dogru": 3,
+    "aciklama": "Her düşünceye ayrı paragraf okunurluğu artırır."
+  },
+  {
+    "soru": "Tabloda sayılar «kitap adedi» ve «ziyaretçi» başlıkları altında. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Kaynakça",
+      "Paragraf",
+      "Tablo başlığı",
+      "Duyuru yapısı"
+    ],
+    "dogru": 2,
+    "aciklama": "Başlık bir değerin neyi ölçtüğünü belirtir."
+  },
+  {
+    "soru": "Bir fotoğrafın altında «Okul kütüphanesi kitap düzeni» açıklaması var. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Veriyi azaltma",
+      "Görsel altyazısı",
+      "Kaynakça",
+      "Baskı önizleme"
+    ],
+    "dogru": 1,
+    "aciklama": "Altyazı görseli belgeyle ilişkilendirir."
+  },
+  {
+    "soru": "Bir şemanın içerdiği bilgi ekran okuyucu için kısa metin olarak hazırlanıyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Yapısal başlık",
+      "Baskı önizleme",
+      "Alternatif metin",
+      "Tablo başlığı"
+    ],
+    "dogru": 2,
+    "aciklama": "Görsele erişemeyen kişi temel bilgiyi alabilir."
+  },
+  {
+    "soru": "Yarışma raporu tam adlar yerine yalnız sınıflara göre toplam verir. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Son okuma",
+      "Veriyi azaltma",
+      "Görsel altyazısı",
+      "PDF çıktısı"
+    ],
+    "dogru": 1,
+    "aciklama": "Toplam yeterliyse kişisel liste gerekmez."
+  },
+  {
+    "soru": "Rapor sonunda sayıların hangi okul duyurusuna dayandığı yazılıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Kaynakça",
+      "PDF çıktısı",
+      "Geri bildirimle düzeltme",
+      "Düzenlenebilir belge"
+    ],
+    "dogru": 0,
+    "aciklama": "Okur bilginin kaynağını yeniden bulabilir."
+  },
+  {
+    "soru": "Öğrenci satırın yanlışlıkla ikinci sayfaya geçtiğini ekranda fark ediyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Veriyi azaltma",
+      "Baskı önizleme",
+      "Düzenlenebilir belge",
+      "Geri bildirimle düzeltme"
+    ],
+    "dogru": 1,
+    "aciklama": "Yazdırmadan önce yerleşim kontrol edilir."
+  },
+  {
+    "soru": "Öğrenci «Salı 14.00» yazısını okul duyurusuyla karşılaştırıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "PDF çıktısı",
+      "Kaynakça",
+      "Son okuma",
+      "Alternatif metin"
+    ],
+    "dogru": 2,
+    "aciklama": "Doğru yazılan bir kelime bile yanlış gün bildirebilir; anlam kontrol edilir."
+  },
+  {
+    "soru": "Başka bir öğrenci gelecek ay tablonun satırına yeni veri ekleyecek. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Duyuru yapısı",
+      "Düzenlenebilir belge",
+      "Baskı önizleme",
+      "Rapor yapısı"
+    ],
+    "dogru": 1,
+    "aciklama": "Asıl belge düzenleme için gereklidir."
+  },
+  {
+    "soru": "Son sayfa yalnız okunmak üzere okul grubu tarafından açılıyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "PDF çıktısı",
+      "Rapor yapısı",
+      "Belge amacı",
+      "Yapısal başlık"
+    ],
+    "dogru": 0,
+    "aciklama": "PDF sabit yerleşimli sunuma uygundur; düzenleme için kaynak belge ayrı tutulabilir."
+  },
+  {
+    "soru": "Arkadaşın yer bilgisini bulamıyor, öğrenci onu başlığın altına alıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Geri bildirimle düzeltme",
+      "Belge amacı",
+      "Rapor yapısı",
+      "Duyuru yapısı"
+    ],
+    "dogru": 0,
+    "aciklama": "Somut okur davranışı düzeltme kararını belirler."
+  },
+  {
+    "soru": "Dört sınıfın kitap toplamı isteniyor. Belgeye öğrencilerin tam ad ve kaç kitap okuduğu ayrı ayrı yazılmış. Ne değiştirilmelidir?",
+    "secenekler": [
+      "Tabloyu fotoğrafa dönüştürüp aynı adları saklamak",
+      "Sınıf toplamlarını çıkarıp adları büyütmek",
+      "Öğrenci ayrıntılarını çıkarıp sınıf başına kitap toplamını tabloya koymak",
+      "Adları yalnız belgenin dosya adına taşımak"
+    ],
+    "dogru": 2,
+    "aciklama": "Belgenin amacı sınıf toplamlarını karşılaştırmaktır, kişisel ayrıntılar buna gerekmez."
+  },
+  {
+    "soru": "Afiş duyurusu ve rapor aynı etkinliği ele alıyor. Yer-tarih önde, geri dönüşüm sayısı ve yöntem ayrıntısı raporda olacak. Bu farklılığın gerekçesi nedir?",
+    "secenekler": [
+      "Raporun başlığı olmaz ama afişin mutlaka tablo içermesi gerekir",
+      "İki belge de aynı yapı ve okur ihtiyacına sahiptir",
+      "Duyuru yalnız raporun aynısı küçültüldüğünde anlaşılır",
+      "Duyuru eylem için gerekli bilgiyi, rapor bulgu ve yöntemi öne çıkarır"
+    ],
+    "dogru": 3,
+    "aciklama": "Belge amacı, bilginin seçimini ve sıralanmasını değiştirir."
+  },
+  {
+    "soru": "Belgenin başlığı ekranda düzgün, PDF çıktısında tablo son satırda kesilmiş. Asıl dosya duruyor. Hangi sıra uygundur?",
+    "secenekler": [
+      "PDF’yi silip düzenlenebilir belgenin tamamını alıntıla",
+      "Ana belgede sayfa düzenini düzelt, yeniden dışa aktar ve PDF’yi gözden geçir",
+      "Tabloyu kesilmeye devam edecek şekilde yeniden büyüt",
+      "Dosyanın adını değiştirip aynı PDF’yi tekrar gönder"
+    ],
+    "dogru": 1,
+    "aciklama": "Yerleşim sorunu kaynak belgede düzeltilir; kullanıcıya giden çıktı yeniden incelenir."
+  },
+  {
+    "soru": "I. Ana bölüm «Sonuç», alt bölüm «Öneri» olarak farklı düzeydedir.\nII. Yarışma raporu tam adlar yerine yalnız sınıflara göre toplam verir.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Veriyi azaltma. II — Yapısal başlık.",
+      "I — Paragraf. II — Veriyi azaltma.",
+      "I — Yapısal başlık. II — Veriyi azaltma.",
+      "I — Yapısal başlık. II — Duyuru yapısı."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Başlık düzeyleri metinde bağ kurmayı kolaylaştırır. II. Toplam yeterliyse kişisel liste gerekmez."
+  },
+  {
+    "soru": "I. Etkinliğe hazırlık ve etkinliğin sonucu ayrı metin bölümlerine yazılıyor.\nII. Öğrenci «Salı 14.00» yazısını okul duyurusuyla karşılaştırıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Duyuru yapısı. II — Yapısal başlık.",
+      "I — Paragraf. II — Son okuma.",
+      "I — Paragraf. II — Tablo başlığı.",
+      "I — Yapısal başlık. II — Son okuma."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Her düşünceye ayrı paragraf okunurluğu artırır. II. Doğru yazılan bir kelime bile yanlış gün bildirebilir; anlam kontrol edilir."
+  },
+  {
+    "soru": "I. Tabloda sayılar «kitap adedi» ve «ziyaretçi» başlıkları altında.\nII. Rapor sonunda sayıların hangi okul duyurusuna dayandığı yazılıyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Paragraf. II — Kaynakça.",
+      "I — Tablo başlığı. II — Veriyi azaltma.",
+      "I — Tablo başlığı. II — Kaynakça.",
+      "I — Kaynakça. II — Duyuru yapısı."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Başlık bir değerin neyi ölçtüğünü belirtir. II. Okur bilginin kaynağını yeniden bulabilir."
+  },
+  {
+    "soru": "I. Bir fotoğrafın altında «Okul kütüphanesi kitap düzeni» açıklaması var.\nII. Öğrenci «Salı 14.00» yazısını okul duyurusuyla karşılaştırıyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Veriyi azaltma. II — Son okuma.",
+      "I — Son okuma. II — Görsel altyazısı.",
+      "I — Görsel altyazısı. II — Kaynakça.",
+      "I — Görsel altyazısı. II — Son okuma."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Altyazı görseli belgeyle ilişkilendirir. II. Doğru yazılan bir kelime bile yanlış gün bildirebilir; anlam kontrol edilir."
+  },
+  {
+    "soru": "I. Bir şemanın içerdiği bilgi ekran okuyucu için kısa metin olarak hazırlanıyor.\nII. Arkadaşın yer bilgisini bulamıyor, öğrenci onu başlığın altına alıyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Alternatif metin. II — Geri bildirimle düzeltme.",
+      "I — Alternatif metin. II — Baskı önizleme.",
+      "I — Tablo başlığı. II — Yapısal başlık.",
+      "I — Yapısal başlık. II — Geri bildirimle düzeltme."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Görsele erişemeyen kişi temel bilgiyi alabilir. II. Somut okur davranışı düzeltme kararını belirler."
+  },
+  {
+    "soru": "I. Yarışma raporu tam adlar yerine yalnız sınıflara göre toplam verir.\nII. Başka bir öğrenci gelecek ay tablonun satırına yeni veri ekleyecek.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Veriyi azaltma. II — PDF çıktısı.",
+      "I — Veriyi azaltma. II — Düzenlenebilir belge.",
+      "I — Düzenlenebilir belge. II — Görsel altyazısı.",
+      "I — Son okuma. II — Düzenlenebilir belge."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Toplam yeterliyse kişisel liste gerekmez. II. Asıl belge düzenleme için gereklidir."
+  },
+  {
+    "soru": "I. Rapor sonunda sayıların hangi okul duyurusuna dayandığı yazılıyor.\nII. Arkadaşın yer bilgisini bulamıyor, öğrenci onu başlığın altına alıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Geri bildirimle düzeltme. II — Kaynakça.",
+      "I — Kaynakça. II — Geri bildirimle düzeltme.",
+      "I — Kaynakça. II — PDF çıktısı.",
+      "I — Düzenlenebilir belge. II — Geri bildirimle düzeltme."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Okur bilginin kaynağını yeniden bulabilir. II. Somut okur davranışı düzeltme kararını belirler."
+  },
+  {
+    "soru": "I. Öğrenci satırın yanlışlıkla ikinci sayfaya geçtiğini ekranda fark ediyor.\nII. Öğrenci toplantı için tarih ve konumu üst bölümde veriyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Baskı önizleme. II — Duyuru yapısı.",
+      "I — Geri bildirimle düzeltme. II — Duyuru yapısı.",
+      "I — Veriyi azaltma. II — Geri bildirimle düzeltme.",
+      "I — Baskı önizleme. II — Düzenlenebilir belge."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Yazdırmadan önce yerleşim kontrol edilir. II. Okuyucu duyuruyu görünce ne zaman, nerede olacağını anlamalıdır."
+  },
+  {
+    "soru": "I. Öğrenci «Salı 14.00» yazısını okul duyurusuyla karşılaştırıyor.\nII. Sınıf bir bilgilendirme kağıdında toplantı saatini duyurmak istiyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Belge amacı. II — PDF çıktısı.",
+      "I — Kaynakça. II — Belge amacı.",
+      "I — Son okuma. II — Alternatif metin.",
+      "I — Son okuma. II — Belge amacı."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Doğru yazılan bir kelime bile yanlış gün bildirebilir; anlam kontrol edilir. II. Amaç belgenin hangi bilgiyi öne alacağını belirler."
+  },
+  {
+    "soru": "I. Başka bir öğrenci gelecek ay tablonun satırına yeni veri ekleyecek.\nII. Öğrenci toplantı için tarih ve konumu üst bölümde veriyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Düzenlenebilir belge. II — Baskı önizleme.",
+      "I — Duyuru yapısı. II — Düzenlenebilir belge.",
+      "I — Düzenlenebilir belge. II — Duyuru yapısı.",
+      "I — Rapor yapısı. II — Duyuru yapısı."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Asıl belge düzenleme için gereklidir. II. Okuyucu duyuruyu görünce ne zaman, nerede olacağını anlamalıdır."
+  },
+  {
+    "soru": "I. Son sayfa yalnız okunmak üzere okul grubu tarafından açılıyor.\nII. Tabloda sayılar «kitap adedi» ve «ziyaretçi» başlıkları altında.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — PDF çıktısı. II — Tablo başlığı.",
+      "I — Rapor yapısı. II — Tablo başlığı.",
+      "I — Yapısal başlık. II — Rapor yapısı.",
+      "I — PDF çıktısı. II — Belge amacı."
+    ],
+    "dogru": 0,
+    "aciklama": "I. PDF sabit yerleşimli sunuma uygundur; düzenleme için kaynak belge ayrı tutulabilir. II. Başlık bir değerin neyi ölçtüğünü belirtir."
+  },
+  {
+    "soru": "I. Arkadaşın yer bilgisini bulamıyor, öğrenci onu başlığın altına alıyor.\nII. Ana bölüm «Sonuç», alt bölüm «Öneri» olarak farklı düzeydedir.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Geri bildirimle düzeltme. II — Rapor yapısı.",
+      "I — Geri bildirimle düzeltme. II — Yapısal başlık.",
+      "I — Yapısal başlık. II — Duyuru yapısı.",
+      "I — Belge amacı. II — Yapısal başlık."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Somut okur davranışı düzeltme kararını belirler. II. Başlık düzeyleri metinde bağ kurmayı kolaylaştırır."
+  },
+  {
+    "soru": "Sınıf raporunda 12 ve 18 yazan sütunlar var fakat anlamları belirtilmemiş.\nHangi öğe eklenmeli?",
+    "secenekler": [
+      "Kaynakça",
+      "Tablo başlığı",
+      "Paragraf",
+      "Görsel altyazısı"
+    ],
+    "dogru": 1,
+    "aciklama": "Sütun başlığı sayının neyi anlattığını gösterir."
+  },
+  {
+    "soru": "Sınıf raporunda 12 ve 18 yazan sütunlar var fakat anlamları belirtilmemiş.\nBelgede sonuçla ölçümü ayırmak için hangi yapı uygundur?",
+    "secenekler": [
+      "Baskı önizleme",
+      "Veriyi azaltma",
+      "Duyuru yapısı",
+      "Rapor yapısı"
+    ],
+    "dogru": 3,
+    "aciklama": "Rapor yapısı bulgu ve çıkarımı ayrı tutar."
+  },
+  {
+    "soru": "Bir bültende resim görünebiliyor, ekran okuyucuda içeriği anlaşılmıyor.\nHangi ekleme bu gruba doğrudan yardım eder?",
+    "secenekler": [
+      "Alternatif metin",
+      "Baskı önizleme",
+      "PDF çıktısı",
+      "Görsel altyazısı"
+    ],
+    "dogru": 0,
+    "aciklama": "Alternatif metin görsel bilgiyi sesli okuma yoluyla aktarır."
+  },
+  {
+    "soru": "Bir bültende resim görünebiliyor, ekran okuyucuda içeriği anlaşılmıyor.\nBelgede resmin yanında görünen açıklama hangi öğe olur?",
+    "secenekler": [
+      "Alternatif metin",
+      "Tablo başlığı",
+      "Paragraf",
+      "Görsel altyazısı"
+    ],
+    "dogru": 3,
+    "aciklama": "Görsel altyazısı resimle metin arasında görünür bağ kurar."
+  },
+  {
+    "soru": "Uygun yazılmış «Salı 15.00» resmî duyuruda «Çarşamba 15.00» olmalı.\nHangi kontrol bu hatayı doğrudan bulur?",
+    "secenekler": [
+      "Alternatif metin",
+      "Son okuma",
+      "Veriyi azaltma",
+      "Baskı önizleme"
+    ],
+    "dogru": 1,
+    "aciklama": "Doğruluk yazımdan ayrıdır ve kaynakla son okumada incelenir."
+  },
+  {
+    "soru": "Uygun yazılmış «Salı 15.00» resmî duyuruda «Çarşamba 15.00» olmalı.\nYalnız gösterilecek son belgeyi hangi biçimle paylaşabilirsin?",
+    "secenekler": [
+      "Alternatif metin",
+      "Rapor yapısı",
+      "Düzenlenebilir belge",
+      "PDF çıktısı"
+    ],
+    "dogru": 3,
+    "aciklama": "PDF yerleşimin korunmasına yardımcı olan son kopyadır."
+  },
+  {
+    "soru": "Arkadaşın tabloyu gelecek ay güncelleyecek. Bugünkü belge yazdırılacak.\nArkadaşa ne saklanmalı?",
+    "secenekler": [
+      "Baskı önizleme",
+      "Görsel altyazısı",
+      "PDF çıktısı",
+      "Düzenlenebilir belge"
+    ],
+    "dogru": 3,
+    "aciklama": "Düzenlenebilir belgeye yeni satır eklenebilir."
+  },
+  {
+    "soru": "Arkadaşın tabloyu gelecek ay güncelleyecek. Bugünkü belge yazdırılacak.\nBaskıdan önce hangi aşama uygulanmalı?",
+    "secenekler": [
+      "Görsel altyazısı",
+      "Alternatif metin",
+      "Baskı önizleme",
+      "Kaynakça"
+    ],
+    "dogru": 2,
+    "aciklama": "Önizleme tablonun kâğıda taşıp taşmadığını gösterir."
+  },
+  {
+    "soru": "Bir rapor için öğrencilerin gerçek adları ile toplam kitap sayısı var. Okurun yalnız toplamı bilmesi gerek.\nHangi ilke uygulanmalı?",
+    "secenekler": [
+      "Geri bildirimle düzeltme",
+      "Veriyi azaltma",
+      "Kaynakça",
+      "Düzenlenebilir belge"
+    ],
+    "dogru": 1,
+    "aciklama": "Adlar gerekli olmadığından belgeye yalnız toplam konabilir."
+  },
+  {
+    "soru": "Bir rapor için öğrencilerin gerçek adları ile toplam kitap sayısı var. Okurun yalnız toplamı bilmesi gerek.\nSayı dış kaynaktan geldiyse hangi öğe eklenir?",
+    "secenekler": [
+      "Kaynakça",
+      "Veriyi azaltma",
+      "Yapısal başlık",
+      "Geri bildirimle düzeltme"
+    ],
+    "dogru": 0,
+    "aciklama": "Kaynakça verinin nereden geldiğini açıklar."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

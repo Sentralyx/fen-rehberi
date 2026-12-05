@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mimari Tasarımı Çoklu Ortamla Sunma – 7. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Konut tasarımını plan, görünüş, maket fotoğrafı ve kısa anlatımla sun; sunumu planla, tasarla, uygula ve değerlendir.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>7. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/7-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/7-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/7-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/7-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/7-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/7-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">‹ 7. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🏗️</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="7. Sınıf Teknoloji ve Tasarım">Mimari Tasarımı Çoklu Ortamla Sunma</h1></div>
+      <p>Konut tasarımını plan, görünüş, maket fotoğrafı ve kısa anlatımla sun; sunumu planla, tasarla, uygula ve değerlendir.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<h3>Mimari anlatımın parçaları</h3>
+<ul>
+<li><strong>Vaziyet/yer krokisi:</strong> yapının arsa, yön, yol ve çevreyle ilişkisi</li>
+<li><strong>Kat planı:</strong> odalar, kapılar, pencereler, ölçek</li>
+<li><strong>Görünüş:</strong> cepheden bakış</li>
+<li><strong>3B görsel ya da maket fotoğrafı:</strong> hacim</li>
+<li><strong>Karar şeması:</strong> güneş, rüzgâr, dolaşım okları</li>
+</ul>
+<h3>Planla</h3>
+<p>Dinleyici kim: aile, öğretmen, mahalle? Ana mesaj: &quot;Bu ev bu yerde bu kişiler için neden uygun?&quot; Akış: yer ve kullanıcı → ihtiyaç → eskiz → plan → maket → kararlar ve sınırlar.</p>
+<h3>Tasarla</h3>
+<p>Planı okunur büyüklükte koy, kuzey oku ve ölçek ekle, lejantla simgeleri açıkla, aynı renkleri aynı anlamda kullan. Maket fotoğrafında sade arka plan ve yeterli ışık kullan.</p>
+<h3>Uygula</h3>
+<p>Anlatırken parmakla ya da imleçle yürüyüş yolu göster. Süreyi tut. Bilmediğin teknik konuda &quot;uzman incelemesi gerekir&quot; de.</p>
+<h3>Değerlendir</h3>
+<p>Planlama, tasarım, uygulama için ayrı ölçüt; akran dönütü; tek önemli revizyon. Gerçek ev adresi, aile fotoğrafı paylaşma.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-sunum.svg" width="360" height="358" alt="Yer ve kullanıcıdan karar ve sınırlara uzanan sunum sırası." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Mimari sunum akışı <a href="/ortak/img/teknoloji/7/tt7-sunum.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Mahalle parkı yenilenirken planın panoda gösterilmesi herkesin görüş vermesine yardım eder.</li><li>Ev yerleşimi anlatılırken oklarla gün içi yürüyüş yolu göstermek anlaşılır.</li><li>Maket yanındaki kuzey oku güneş kararını açıklar.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Görsel</th><th scope="col">Cevapladığı soru</th></tr></thead><tbody><tr><th scope="row">Yer krokisi</th><td>Yapı çevresiyle nasıl ilişki kuruyor?</td></tr><tr><th scope="row">Kat planı</th><td>Odalar ve geçişler nerede?</td></tr><tr><th scope="row">Cephe görünüşü</th><td>Dıştan nasıl görünür?</td></tr><tr><th scope="row">Maket fotoğrafı</th><td>Hacim ve kütle nasıl?</td></tr><tr><th scope="row">Karar oku</th><td>Güneş, rüzgâr ve hareket nereden?</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Beş slaytlık mimari sunu</h3><p>Yağışlı yer konutu anlatılacak.</p><ol><li>Yer-kullanıcı slaytı</li><li>İhtiyaç ve iklim kanıtı</li><li>Ölçekli plan ve lejant</li><li>Maket üzerinde saçak ve drenaj oku</li><li>Sonuç, sınır, kaynak</li></ol><p><strong>Sonuç:</strong> Her slayt bir soruya yanıt verir, kararlar görsel üstünde görülür.</p><h3>Plan okunurluk revizyonu</h3><p>Ekranda plan yazıları küçük.</p><ol><li>Gerçek salon uzaklığında dene</li><li>Gereksiz mobilya ayrıntısını azalt</li><li>Oda adlarını büyüt</li><li>Lejantı köşeye al</li><li>Yeniden okut</li></ol><p><strong>Sonuç:</strong> İzleyici girişten mutfağa yolu artık gösterebiliyorsa revizyon amaca ulaşmıştır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<h3>Evini yürüyerek anlat</h3><p><strong>Malzemeler:</strong> Plan, maket, sunum aracı, kronometre</p><ol><li>Dinleyici kartı seç</li><li>Akışı beş kareye böl</li><li>Görsellere ölçek ve yön ekle</li><li>Yürüyüş rotasını anlat</li><li>İki akran formu doldur</li><li>Revizyon yap</li></ol><p><strong>Güvenlik:</strong> Gerçek adres ve aile fotoğrafı kullanılmaz; kablolar geçişten uzak tutulur.</p><p><strong>Ölçüt:</strong> Yer, kullanıcı, plan ve karar bağı açık mı; süre tutuyor mu?</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<h3>İki dakikalık ev turu</h3><p>Maket üzerinde kayıtlı sesli ya da altyazılı kısa tur hazırla; girişten yaşam alanına erişim ve iklim kararlarını anlat.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Kat planında lejant neden gereklidir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Kapı, pencere, mobilya veya hava akışı simgelerinin anlamını izleyiciye açıklar.</p><p>Simge-anlam ilişkisi belirtilmeli.</p></details><p>Evinin iklim kararını sunumda nasıl kanıtlarsın?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Kaynaklı iklim verisini, ilgili plan/maket okuyla karar ve sınırıyla gösteririm.</p><p>Veri-karar bağı olmalı.</p></details><p>Dinleyici aile ise ve öğretmense sunumda ne değişebilir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Aileye günlük kullanım ve rahatlık, öğretmene süreç ölçütü ve ölçek ayrıntısı daha vurgulu olabilir.</p><p>İçerik doğruluğu korunup vurgu uyarlanmalı.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Maket fotoğrafı planın yerini tutar. <strong>Doğrusu:</strong> Plan iç yerleşimi ve ölçüyü ayrıca gösterir.</li><li><strong>Yanlış:</strong> Daha çok görsel daha iyi sunumdur. <strong>Doğrusu:</strong> Her görsel bir soruya yanıt vermelidir.</li><li><strong>Yanlış:</strong> Gerçek adresim sunuyu inandırıcı yapar. <strong>Doğrusu:</strong> Kişisel konum paylaşılmaz.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/mekansal-analoji/">Mekân ve Mekânsal Analoji</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/islev-ve-yapi-farki/">İşlev ve Mimari Yapı Farklılıkları</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/hayalimdeki-konut/">Farklı Coğrafyaya Uygun Konut Tasarlama</a></li><li aria-current="page">Mimari Tasarımı Çoklu Ortamla Sunma</li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/mimari-tasarim-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/202651415165252-teknotasardöp.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Yer krokisi, plan, görünüş, maket ve karar şeması farklı soruları yanıtlar.</li>
+            <li>Hedef kitle ve ana mesaj akışı belirler.</li>
+            <li>Kuzey oku, ölçek, lejant ve okunurluk önemlidir.</li>
+            <li>Plan-tasarım-uygulama ayrı değerlendirilir; mahremiyet korunur.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Yapının arsa ve çevresiyle ilişkisini gösteren?",
+    "secenekler": [
+      "Detay logo",
+      "Yer krokisi",
+      "Ses kaydı",
+      "Renk kartı"
+    ],
+    "dogru": 1,
+    "aciklama": "Yer krokisi çevreyi gösterir."
+  },
+  {
+    "soru": "Odaların yerleşimi?",
+    "secenekler": [
+      "Cephe",
+      "Sloğan",
+      "Kat planı",
+      "Grafik"
+    ],
+    "dogru": 2,
+    "aciklama": "Kat planı, odaların ve kapıların yukarıdan kesit görünüşüyle yerleşimini verir."
+  },
+  {
+    "soru": "Dıştan cepheye bakış?",
+    "secenekler": [
+      "Plan",
+      "Lejant",
+      "Kroki",
+      "Görünüş"
+    ],
+    "dogru": 3,
+    "aciklama": "Görünüş, yapının bir yüzünün karşıdan bakıldığındaki çizimidir."
+  },
+  {
+    "soru": "Simge açıklama kutusu?",
+    "secenekler": [
+      "Ölçek",
+      "Hiyerarşi",
+      "Lejant",
+      "Sürüm"
+    ],
+    "dogru": 2,
+    "aciklama": "Lejant, çizimdeki simge ve renklerin ne anlama geldiğini açıklar."
+  },
+  {
+    "soru": "Yön bilgisi için?",
+    "secenekler": [
+      "Kuzey oku",
+      "Dalga çizgi",
+      "Başlık",
+      "Süre"
+    ],
+    "dogru": 0,
+    "aciklama": "Kuzey oku yön verir."
+  },
+  {
+    "soru": "Planda 1:50 ne?",
+    "secenekler": [
+      "Slayt sayısı",
+      "Tarih",
+      "Renk",
+      "Ölçek"
+    ],
+    "dogru": 3,
+    "aciklama": "Ölçek boyut ilişkisini verir."
+  },
+  {
+    "soru": "Hacmi gösteren fiziksel küçük model?",
+    "secenekler": [
+      "Lejant",
+      "Tablo",
+      "Kaynak",
+      "Maket"
+    ],
+    "dogru": 3,
+    "aciklama": "Maket, tasarımın küçültülmüş üç boyutlu halidir."
+  },
+  {
+    "soru": "Sunumun ana sorusu?",
+    "secenekler": [
+      "Evde kullanılan en pahalı boya hangisi?",
+      "Neden bu kullanıcı ve yere uygun?",
+      "Kim hızlı?",
+      "Kaç emoji?"
+    ],
+    "dogru": 1,
+    "aciklama": "Sunum, kararların kullanıcıya ve yere neden uyduğunu anlatır."
+  },
+  {
+    "soru": "Gerçek ev adresi sunuda?",
+    "secenekler": [
+      "Mutlaka büyük yazılır.",
+      "Planın ölçeği.",
+      "Kaynak yerine.",
+      "Gereksiz ve paylaşılmaz."
+    ],
+    "dogru": 3,
+    "aciklama": "Adres kişilerin yerini belli eder, tasarım gerekçesine katkı sağlamaz."
+  },
+  {
+    "soru": "Prova neyi gösterir?",
+    "secenekler": [
+      "Süre ve anlaşılırlık sorununu",
+      "Gerçek yapı dayanımını",
+      "Deprem güvenliğini",
+      "Arsa tapusunu"
+    ],
+    "dogru": 0,
+    "aciklama": "Prova, anlatımın süreye sığıp sığmadığını ve nerede takıldığını gösterir."
+  },
+  {
+    "soru": "Renk her sunuda aynı anlamda olursa?",
+    "secenekler": [
+      "Karışıklık",
+      "Okuma tutarlılığı",
+      "Ölçek kaybı",
+      "Süre artışı"
+    ],
+    "dogru": 1,
+    "aciklama": "Aynı renk aynı anlamı taşırsa izleyici paftaları karıştırmadan okur."
+  },
+  {
+    "soru": "Güneş yönü nasıl gösterilir?",
+    "secenekler": [
+      "Ok ve yön notuyla",
+      "Adresle",
+      "Yalnız müzikle",
+      "Fontla"
+    ],
+    "dogru": 0,
+    "aciklama": "Ok ve yön yazısı güneşin hangi taraftan geldiğini açıkça gösterir."
+  },
+  {
+    "soru": "Maket fotoğrafında arka plan?",
+    "secenekler": [
+      "Kalabalık",
+      "Kişisel eşya",
+      "Hareketli",
+      "Sade"
+    ],
+    "dogru": 3,
+    "aciklama": "Sade arka plan dikkati maketin kendisinde ve ayrıntılarında tutar."
+  },
+  {
+    "soru": "Değerlendirme alanlarından biri?",
+    "secenekler": [
+      "Antropometri testi yalnız",
+      "Fatura",
+      "Mağaza",
+      "Uygulama"
+    ],
+    "dogru": 3,
+    "aciklama": "Değerlendirmede fikrin plana ve makete nasıl uygulandığı da incelenir."
+  },
+  {
+    "soru": "Bilinmeyen yapısal konuda dürüst ifade?",
+    "secenekler": [
+      "Kesin sağlamdır.",
+      "Uzman incelemesi gerekir.",
+      "Maket kanıttır.",
+      "Herkes bilir."
+    ],
+    "dogru": 1,
+    "aciklama": "Yapının dayanıklılığı gibi bilinmeyen konular mühendislik incelemesiyle yanıtlanır."
+  },
+  {
+    "soru": "Beş dakikalık sunuda kullanıcı+yer 1, plan 2, model 1 dakika. Kalan?",
+    "secenekler": [
+      "2 dakika",
+      "4 dakika",
+      "0 dakika",
+      "1 dakika"
+    ],
+    "dogru": 3,
+    "aciklama": "5 − (1 + 2 + 1) = 1 dakika kalır."
+  },
+  {
+    "soru": "1:50 planı sunuda ekrana büyütünce?",
+    "secenekler": [
+      "1:50 yazısı ekranda her cm için kesin",
+      "Ölçek çubuğu da eklemek yararlı",
+      "Plan 3B olur",
+      "Kuzey kaybolmaz gerek yok"
+    ],
+    "dogru": 1,
+    "aciklama": "Ekran büyütmesi yazılı ölçeği değiştirir."
+  },
+  {
+    "soru": "Okunmayan oda etiketleri?",
+    "secenekler": [
+      "Odayı silmek",
+      "Yazıları değiştirmeden her odaya farklı ve daha parlak bir renk eklemek",
+      "Punto/karşıtlığı artırıp uzaktan sınamak",
+      "Yazıyı döndürmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Büyük punto ve açık-koyu karşıtlığı, etiketin uzaktan okunmasını sağlar."
+  },
+  {
+    "soru": "Plandaki mavi hem pencere hem su. Sorun?",
+    "secenekler": [
+      "Mavi güzel.",
+      "Ölçek bozulur.",
+      "Lejant anlamı karışır; ayrı kod.",
+      "Mavi iki yerde kullanıldığı için izleyicinin maketi de ayrıca yaptırması gerekmez"
+    ],
+    "dogru": 2,
+    "aciklama": "Aynı rengin iki anlamı olunca pencere ile su karışır."
+  },
+  {
+    "soru": "İzleyici girişten tuvalete yolu bulamıyor. Ekle?",
+    "secenekler": [
+      "Plana yol işareti koymadan yapının dört yönden daha fazla cephe resmi eklemek",
+      "Müzik",
+      "Kapağa foto",
+      "Dolaşım oku ve açık kapı yerleşimi"
+    ],
+    "dogru": 3,
+    "aciklama": "Oklar ve kapılar, izleyicinin yolu planda adım adım izlemesine yarar."
+  },
+  {
+    "soru": "Sunum öğeleri sıra: A plan, B yer, C kullanıcı, D karar. Mantıklı?",
+    "secenekler": [
+      "D-A-C-B",
+      "A-D-B-C",
+      "C-D-A-B",
+      "B-C-A-D"
+    ],
+    "dogru": 3,
+    "aciklama": "Bağlam önce, planı kararlar izler."
+  },
+  {
+    "soru": "Maket fotoğrafı koyu. Güvenli çözüm?",
+    "secenekler": [
+      "Gün ışığına benzer yeterli ışıkta tekrar çekmek",
+      "Sıcak bir masa lambasını kartona iyice değdirip uzun süre açık bırakarak çekmek",
+      "Fotoğrafı yok saymak",
+      "Kişileri flaşlamak"
+    ],
+    "dogru": 0,
+    "aciklama": "Yeterli ve ısınmayan ışık, ayrıntıyı güvenle görünür kılar."
+  },
+  {
+    "soru": "Konuşma 20 saniye uzun, ses net. İyileştirme?",
+    "secenekler": [
+      "Hızlanıp yutmak",
+      "Planı çıkarmak",
+      "Tekrar cümleleri azaltmak",
+      "Altyazı kaldırmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Yinelenen cümleler çıkınca ses netliği korunarak süre kısalır."
+  },
+  {
+    "soru": "Cephe görünüşü mutfağın iç yerini gösterir mi?",
+    "secenekler": [
+      "Çoğunlukla hayır; plan gerekir.",
+      "Kesin evet.",
+      "Evet; cephe ölçekli çizilmişse mutfağın içerideki yeri de her zaman tam olarak okunur",
+      "Maket yok."
+    ],
+    "dogru": 0,
+    "aciklama": "Dış görünüş iç planı vermez."
+  },
+  {
+    "soru": "Ziyaretçi renk karışımını ayırt edemiyor.",
+    "secenekler": [
+      "Daha benzer renk",
+      "Renk yanında desen/etiket",
+      "Lejantı sil",
+      "Küçült"
+    ],
+    "dogru": 1,
+    "aciklama": "Desen ve yazı, renge bakmadan da alanların ayrılmasını sağlar."
+  },
+  {
+    "soru": "Kaynaklı iklim grafiği ne için?",
+    "secenekler": [
+      "Duvar rengini beğenmek",
+      "Kapağı süslemek",
+      "Saçak/gölge kararını desteklemek",
+      "Aile adını göstermek"
+    ],
+    "dogru": 2,
+    "aciklama": "Grafik, saçak ve gölge kararının hangi veriye dayandığını gösterir."
+  },
+  {
+    "soru": "Maket çevresinde yol yok. Hangi bilgi eksik?",
+    "secenekler": [
+      "Giriş ve yer ilişkisi",
+      "İç mobilya malzemesi",
+      "Ölçek fiyatı",
+      "Konuşmacı adı"
+    ],
+    "dogru": 0,
+    "aciklama": "Çevrede yol olmayınca eve nereden gelinip girildiği anlaşılmaz."
+  },
+  {
+    "soru": "Sunum hedefi komşular. Anlaşılır dil?",
+    "secenekler": [
+      "Konuyu bilen görünsün diye terimleri açıklamadan çok sayıda kısaltma yığmak",
+      "Teknik terimi örnekle açıklamak",
+      "Planı gizlemek",
+      "Hızlı okumak"
+    ],
+    "dogru": 1,
+    "aciklama": "Terim bir örnekle açıklanınca plan bilmeyen komşu da fikri izler."
+  },
+  {
+    "soru": "Kuzey oku iki görselde farklı yön, görseller döndürülmemiş.",
+    "secenekler": [
+      "Yön kontrol edilip tutarlı hâle getirilir.",
+      "Görseller ayrı sayfada olduğu için iki farklı kuzey yönü de doğru sayılır",
+      "Ok silinir.",
+      "Plan büyütülür."
+    ],
+    "dogru": 0,
+    "aciklama": "Hata yön kararını yanıltır."
+  },
+  {
+    "soru": "Akran formu için ölçülebilir soru?",
+    "secenekler": [
+      "«Muhteşem mi?»",
+      "«Girişten odaya rotayı planda gösterebildin mi?»",
+      "«Beni sevdin mi?»",
+      "«Hazırladığım paftanın rengi ve yazı tipi sence de güzel olmuş mu?»"
+    ],
+    "dogru": 1,
+    "aciklama": "Rotanın gösterilip gösterilemediği gözlenebilir; beğeni sorusu bunu ölçmez."
+  },
+  {
+    "soru": "Sunum yalnız dış render; erişim iddiası var. Kanıt?",
+    "secenekler": [
+      "Dış görüntüyü ekranda daha da büyütüp erişimin iyi olduğunu sözle birkaç kez vurgulamak",
+      "Rampa sözcüğü",
+      "Kapı rengi",
+      "Eşiksiz rota, ölçülü plan ve dönüş alanını göstermek"
+    ],
+    "dogru": 3,
+    "aciklama": "İddia plan verisi ister."
+  },
+  {
+    "soru": "Güneş oku sabah doğudan; plan doğu yönünde pencere yok ama «sabah ışığı» deniyor.",
+    "secenekler": [
+      "İddia ile plan çelişiyor.",
+      "Ok sanatsal.",
+      "Ses eklemek çözer.",
+      "Ölçek 1:100 olmalı."
+    ],
+    "dogru": 0,
+    "aciklama": "Doğuda açıklık çizilmemişse sabah güneşinin içeri girdiği söylenemez."
+  },
+  {
+    "soru": "Sunumda gerçek komşu bahçesi fotoğrafında çocuklar var.",
+    "secenekler": [
+      "Fotoğraftaki çocukların yüzlerini büyütüp sunumu daha sıcak ve gerçekçi göstermek",
+      "Adları eklemek",
+      "Kullanmayıp kimliksiz kendi çizim/izinli yapı görseli",
+      "Gizlice çekmek"
+    ],
+    "dogru": 2,
+    "aciklama": "İzinsiz çocuk görüntüsü kullanılmaz; kendi çizimin aynı bilgiyi taşır."
+  },
+  {
+    "soru": "İklim verisi 20 yıl ortalama; tek aşırı yağış raporu. Sunumda?",
+    "secenekler": [
+      "Çarpıcı olsun diye tek aşırı yağışı yörede her gün yaşanan durum gibi anlatmak",
+      "Ortalamayı silmek",
+      "Ortalama ve aşırı olay bilgisini kaynak/tarihle ayrı belirtmek",
+      "Veriyi uydurmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Tek olay genel iklimi temsil etmez ama yok da sayılmaz."
+  },
+  {
+    "soru": "İki sunum: A çok ayrıntı, kimse ana karar hatırlamıyor; B üç karar gösteriyor.",
+    "secenekler": [
+      "A uzun diye iyi.",
+      "B ana mesaj için daha etkili olabilir; gerekli teknik eklenebilir.",
+      "A daha çok ayrıntı içerdiği için B'nin gösterdiği üç karar ayrıca kanıt gerektirmez",
+      "Efekt belirler."
+    ],
+    "dogru": 1,
+    "aciklama": "Sunumun başarısı izleyicinin ana kararları anlayıp hatırlamasıyla ölçülür."
+  },
+  {
+    "soru": "Maket fotoğrafı perspektifle küçük kapıyı büyük gösteriyor.",
+    "secenekler": [
+      "Ölçekli plan/ön görünüş ve ölçü ile desteklemek",
+      "Perspektifli fotoğrafı cetvelle ölçüp kapının gerçek boyunu doğrudan oradan almak",
+      "Kapıyı silmek",
+      "Lens adı"
+    ],
+    "dogru": 0,
+    "aciklama": "Perspektif boyutu yanıltır; ölçülü çizim gerçek oranı gösterir."
+  },
+  {
+    "soru": "Dinleyici «deprem güvenli mi?» soruyor.",
+    "secenekler": [
+      "Evet çünkü simetrik.",
+      "Evet; karton maket elle sallanınca dağılmadığı için yapı depremde de güvenlidir",
+      "Bu maketle bilinmez; mühendislik tasarımı gerekir.",
+      "Renk güvenli."
+    ],
+    "dogru": 2,
+    "aciklama": "Deprem davranışı karton maketten anlaşılmaz, mühendislik hesabı ister."
+  },
+  {
+    "soru": "Sunumda panel enerji ihtiyacını karşılar deniyor, hesap yok.",
+    "secenekler": [
+      "Hesap yerine büyük bir güneş paneli resmi koyup ihtiyacın karşılandığını kesin söylemek",
+      "İddiayı fikir olarak sunup güneşlenme/tüketim verisi gerektiğini belirtmek",
+      "Kesinleştirmek",
+      "Kaynak silmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Hesap yapılmadan enerji karşılanır demek kanıtsız bir iddia olur."
+  },
+  {
+    "soru": "Altyazı plan etiketlerini kapatıyor.",
+    "secenekler": [
+      "Etiketler görünsün diye altyazıyı tamamen kaldırıp yerine hiçbir seçenek koymamak",
+      "Düzeni güvenli boşlukla ayırıp tekrar oynatmak",
+      "Planı küçült",
+      "Hızlandır"
+    ],
+    "dogru": 1,
+    "aciklama": "Yazılar ayrı yere alınınca hem plan etiketi hem altyazı okunur."
+  },
+  {
+    "soru": "Planın eski sürümü, makette yeni kapı.",
+    "secenekler": [
+      "İki sürümü de ayrı birer gerçek sayıp aradaki farktan izleyiciye hiç söz etmemek",
+      "Maketi sakla",
+      "Aynı sürümle tutarlı hâle getirmek ve değişikliği belirtmek",
+      "Kapıdan bahsetme"
+    ],
+    "dogru": 2,
+    "aciklama": "Plan ile maket aynı sürümü gösterirse izleyici çelişkiye düşmez."
+  },
+  {
+    "soru": "Akran, en çok maketi beğendi ama yer kararını anlamadı.",
+    "secenekler": [
+      "Karar oklarını maket/yer görseline bağlayıp sınamak",
+      "En çok beğenilen maket olduğu için yer kararının anlaşılmamasını önemsememek",
+      "Maketi sil",
+      "Slayt artır rastgele"
+    ],
+    "dogru": 0,
+    "aciklama": "Beğeni, yer kararının anlaşıldığını göstermez; bağ görünür kurulmalıdır."
+  },
+  {
+    "soru": "Gösterimde sadece öğretmenin okuyabildiği küçük ölçek var.",
+    "secenekler": [
+      "Ölçeği okuyamayan arka sıradakilerin sunum süresince salondan çıkmasını istemek",
+      "Ölçeği sil",
+      "Salon arkasından görünür ölçek çubuğu ve yazı",
+      "Rengi parlat"
+    ],
+    "dogru": 2,
+    "aciklama": "Ölçek, en arkadaki izleyici okuyabiliyorsa işini yapar."
+  },
+  {
+    "soru": "Sunumda başka mimarın fotoğrafı esin kaynağı.",
+    "secenekler": [
+      "Kaynak ve kullanım koşulunu belirtip kendi tasarım kararını ayır",
+      "Fotoğraf yalnız esin kaynağı olduğu için sahibini yazmadan kendi çizimi gibi göstermek",
+      "Filigran sil",
+      "Birebir kopyala"
+    ],
+    "dogru": 0,
+    "aciklama": "Esin kaynağı belirtilince başkasının emeği ile kendi kararın ayrılır."
+  },
+  {
+    "soru": "Güneş analizi simülasyonu giriş verisi bilinmiyor.",
+    "secenekler": [
+      "Kesin sıcaklık de",
+      "Sonucu daha inandırıcı olsun diye gölge renklerini daha gerçekçi tonlarla boyamak",
+      "Plansız satış",
+      "Sonucu doğrulanmamış temsil diye sunup girdi ve kaynağı kontrol"
+    ],
+    "dogru": 3,
+    "aciklama": "Girdisi bilinmeyen bir simülasyonun sonucu denetlenmeden kanıt sayılmaz."
+  },
+  {
+    "soru": "Süre dolduğunda erişim bölümü atlanıyor.",
+    "secenekler": [
+      "Sona bırakmaya devam",
+      "Hızlı mırıldan",
+      "Ana akışta önceye alıp prova",
+      "Çıkar"
+    ],
+    "dogru": 2,
+    "aciklama": "Erişim önemliyse sona bırakılmaz; yeni sıra süre tutularak denenir."
+  },
+  {
+    "soru": "Ela aileye çöl evi sunacak: gölge avlu, kalın duvar, eşiksiz rota. Üç slayt var. En güçlü yapı?",
+    "secenekler": [
+      "Yer/aile ihtiyacı; planda erişim; maket üzerinde gölge-duvar kararları ve sınır",
+      "Kapak; teşekkür; reklam",
+      "Yalnız üç render",
+      "Slayt sayısını artırıp kaynağı olmayan sıcaklık rakamlarıyla evin kesin serin olacağını söylemek"
+    ],
+    "dogru": 0,
+    "aciklama": "Mesaj üç slayta ilişkili sığar."
+  },
+  {
+    "soru": "Mahalle toplantısında kütüphane ek odası önerisi. Bazıları plan okuyamıyor.",
+    "secenekler": [
+      "Plan okumayı öğrenmeleri gerektiğini söyleyip yalnız planı büyütüp anlatmadan geçmek",
+      "Teknik kod ekle",
+      "Sade yürüyüş görseli ve adlandırılmış maketi planla eşlemek",
+      "Soru kapat"
+    ],
+    "dogru": 2,
+    "aciklama": "Plan okuyamayan komşu, yürüyüş görseliyle maketteki yeri eşleştirebilir."
+  },
+  {
+    "soru": "Kayıtta çocuk sesi arka planda duyuluyor, izin yok.",
+    "secenekler": [
+      "Sesi yükseltmek",
+      "Kişisiz yeni ses kaydı yapmak",
+      "Adını altyazıya yazmak",
+      "Yayımlamak"
+    ],
+    "dogru": 1,
+    "aciklama": "İzinsiz ses de kişisel veridir; temiz kayıt sorunu ortadan kaldırır."
+  },
+  {
+    "soru": "Sunum öncesi projeksiyon planın solunu kesiyor.",
+    "secenekler": [
+      "Süre kaybetmemek için kesilen sol bölümü hiç anlatmadan sunuma aynen devam etmek",
+      "Güvenli kenarlı PDF/ölçek yedeği açıp salonda sınama",
+      "Fontu küçült",
+      "Dosyayı sil"
+    ],
+    "dogru": 1,
+    "aciklama": "Yedek dosya salonda denenince planın sol bölümü kaybolmaz."
+  },
+  {
+    "soru": "İzleyici güney-kuzey yanlış anlıyor.",
+    "secenekler": [
+      "Karışıklık bitsin diye kuzey ve güney yazılarını bütün çizimlerden tümüyle kaldırmak",
+      "Müzik",
+      "Daha koyu duvar",
+      "Kuzey oku, güneş yolu ve ilgili pencereyi aynı karede göstermek"
+    ],
+    "dogru": 3,
+    "aciklama": "Yön, güneş ve pencere birlikte görülünce ilişki karışmaz."
+  },
+  {
+    "soru": "Kıyı evinde korozyon fikri var, malzeme testi yok.",
+    "secenekler": [
+      "Seçtiği malzemenin kıyıda test gerektirmeden yüz yıl boyunca paslanmayacağını kesin söylemek",
+      "Test uydur",
+      "Bilgiyi sakla",
+      "Araştırılan seçenek ve sınır olarak anlatmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Test yapılmadığı için malzeme yalnız araştırılan bir seçenek olarak anılır."
+  },
+  {
+    "soru": "Grup üç kişi: biri hiç konuşamıyor, ama plan çizdi. Kapsayıcı sunum?",
+    "secenekler": [
+      "Grubundan çıkar",
+      "Görevleri tercihle paylaşıp plan açıklaması, kayıt ya da gösterme rolü",
+      "Eşit olsun diye konuşmak istemeyen arkadaşa en uzun bölümü zorla ezberletip söyletmek",
+      "Katkıyı gizle"
+    ],
+    "dogru": 1,
+    "aciklama": "Her üye kendine uygun rolle katkısını gösterir ve kimse zorlanmaz."
+  },
+  {
+    "soru": "Maket turunda ışık gölge deneyi canlı. Güvenlik?",
+    "secenekler": [
+      "Soğuk LED fenerle kâğıttan uzak, yetişkin gözetimi",
+      "Açık alev",
+      "Halojeni değdir",
+      "Daha gerçek gölge için prizdeki sıcak lambayı söküp açık kabloyla maketin içine tutmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Isınmayan LED ışık kâğıdı tutuşturmadan gölge göstermeye yeter."
+  },
+  {
+    "soru": "Sunum sonrası kullanıcı mutfak rotasını anlamadı. Veriye dayalı revizyon?",
+    "secenekler": [
+      "Daha fazla cephe",
+      "Rotayı değiştirmeden yalnız mutfak yazısını daha büyük ve kalın hale getirmek",
+      "Plana kesintisiz rota ve kapı açılışlarını ekleyip aynı soruyu sormak",
+      "Dinleyiciyi suçlamak"
+    ],
+    "dogru": 2,
+    "aciklama": "Aynı soru yinelenince rotanın artık anlaşılıp anlaşılmadığı görülür."
+  },
+  {
+    "soru": "Dönüşüm projesinde eski ve yeni planlar karışıyor.",
+    "secenekler": [
+      "Eski ve yeni planı ölçeklerini eşitlemeden üst üste ve renksiz biçimde basmak",
+      "Yan yana aynı ölçek-yön, tarih/sürüm ve farkları lejantla vurgulamak",
+      "Eskiyi sil",
+      "Farklı ölçek"
+    ],
+    "dogru": 1,
+    "aciklama": "Ortak ölçek ve lejant, neyin ne zaman değiştiğini ayırt ettirir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

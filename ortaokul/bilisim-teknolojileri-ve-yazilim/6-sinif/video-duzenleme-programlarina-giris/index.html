@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Düzenleme Programlarına Giriş – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Video düzenleme programı, görüntü ve sesi zaman çizelgesinde sıralayarak bir dosya oluşturmaya yarar.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/6-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">‹ 6. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🎨</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="6. Sınıf Bilişim Teknolojileri ve Yazılım">Video Düzenleme Programlarına Giriş</h1></div>
+      <p>Video düzenleme programı, görüntü ve sesi zaman çizelgesinde sıralayarak bir dosya oluşturmaya yarar.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Video düzenleme programı, görüntü ve sesi zaman çizelgesinde sıralayarak bir dosya oluşturmaya yarar. Klipler kesilebilir, taşınabilir, başlık ve altyazı eklenebilir; ön izleme, dışa aktarmadan önce sonucu görmeyi sağlar. Program seçerken cihazın depolama ve işlem gücü, dosya biçimleri, çevrim dışı kullanım, erişilebilirlik ve lisans koşulları dikkate alınır. Yüksek çözünürlüklü video daha çok yer kaplayabilir. Kaydedilen kişinin izni, paylaşım hedefi ve çekimde görünen özel bilgiler de düzenleme kadar önemlidir.</p><p>Günlük yaşam: Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir. Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Video Düzenleme Programlarına Giriş. Amaç: Klip · Bilgi/araç: Zaman çizelgesi · Uygulama: Ön izleme · Kontrol: Altyazı"><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Video Düzenleme Programlarına Giriş</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Amaç</text><text x="29" y="83" fill="#193649" font-size="13">Klip</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Bilgi/araç</text><text x="29" y="171" fill="#193649" font-size="13">Zaman çizelgesi</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Uygulama</text><text x="29" y="259" fill="#193649" font-size="13">Ön izleme</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Kontrol</text><text x="29" y="347" fill="#193649" font-size="13">Altyazı</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Video Düzenleme Programlarına Giriş. Amaç: Klip · Bilgi/araç: Zaman çizelgesi · Uygulama: Ön izleme · Kontrol: Altyazı</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Klip</th><td>Videodaki bir görüntü veya ses parçasıdır.</td></tr><tr><th scope='row'>Zaman çizelgesi</th><td>Klipleri zamana göre sıralayıp düzenleme alanıdır.</td></tr><tr><th scope='row'>Ön izleme</th><td>Dışa aktarmadan önce düzenlenmiş videoyu gösterir.</td></tr><tr><th scope='row'>Altyazı</th><td>Konuşmayı yazılı sunarak erişimi destekler.</td></tr><tr><th scope='row'>Dışa aktarma</th><td>Videoyu hedef biçim ve ayarlarda dosyaya dönüştürür.</td></tr><tr><th scope='row'>Çözünürlük</th><td>Görüntünün ayrıntı düzeyini etkiler.</td></tr><tr><th scope='row'>Dosya uyumluluğu</th><td>Kaynakların programda açılıp çalışmasını sağlar.</td></tr><tr><th scope='row'>Görüntü izni</th><td>Kişi tanınabilir biçimde yer alıyorsa paylaşım öncesi gerekir.</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Örnek 1</h3><p>Ürünün kim için ve nerede izleneceğini belirle.</p><p>Bu adımın gerekçesi: Videodaki bir görüntü veya ses parçasıdır.</p><h3>Örnek 2</h3><p>Cihaz ve çıktı biçimine uygun program seç.</p><p>Bu adımın gerekçesi: Klipleri zamana göre sıralayıp düzenleme alanıdır.</p><h3>Örnek 3</h3><p>Klipleri içe aktar; zaman çizelgesinde sırala ve ön izleme yap.</p><p>Bu adımın gerekçesi: Dışa aktarmadan önce düzenlenmiş videoyu gösterir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<p>Üç kliple bitki gelişimini anlatan kısa video taslağı yap.</p><details><summary>Örnek çözüm ve kontrol</summary><p>Zaman çizelgesinde başlangıç-gelişme-sonuç sırasını kur.</p><p>Ön izlemede ses-görüntü uyumunu kontrol et; paylaşım iznini yaz.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Video düzenleme programı seçerken dosya uyumluluğu neden önemlidir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Ürünün kim için ve nerede izleneceğini belirle. Örneğin Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir. Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Ön izleme ile dışa aktarma arasındaki farkı açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Zaman çizelgesi kavramı burada önemlidir; Klipleri zamana göre sıralayıp düzenleme alanıdır.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Bir okul videosunda mahremiyet için hangi düzenlemeleri yaparsın?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Önce ürünün kim için ve nerede izleneceğini belirle. Ardından klipleri içe aktar; zaman çizelgesinde sırala ve ön izleme yap. Bu sıra amaca uygun sonucu kontrol etmeyi sağlar.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li>Ön izlemeyi dışa aktarılmış son video sanmak.</li><li>Çözünürlük ve depolama ihtiyacını göz ardı etmek.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/tablolama-programlarina-giris/">Tablolama Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/gercek-yasam-problemleri-ile-tablolama/">Gerçek Yaşam Problemleri ile Tablolama</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/veri-toplama-ve-duzenleme/">Veri Toplama ve Düzenleme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/veri-analizi-ve-gorsellestirme/">Veri Analizi ve Görselleştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-duzenleme-programlarina-giris/">Ses Düzenleme Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-dosyasi-icin-kurgu-olusturma/">Ses Dosyası İçin Kurgu Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-dosyasi-gelistirme/">Ses Dosyası Geliştirme</a></li><li aria-current="page">Video Düzenleme Programlarına Giriş</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-dosyasi-icin-kurgu-olusturma/">Video Dosyası İçin Kurgu Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-dosyasi-gelistirme/">Video Dosyası Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/dijital-urun-tasarimi-ve-gelistirme-degerlendirmesi/">Tema değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/683">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 72–85</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Video düzenleme programı, görüntü ve sesi zaman çizelgesinde sıralayarak bir dosya oluşturmaya yarar.</li>
+            <li>Uygulama sırası: Ürünün kim için ve nerede izleneceğini belirle. Cihaz ve çıktı biçimine uygun program seç.</li>
+            <li>Sık yapılan hata: Ön izlemeyi dışa aktarılmış son video sanmak.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "“Videodaki bir görüntü veya ses parçasıdır.” tanımı hangi kavramı anlatır?",
+    "secenekler": [
+      "Klip",
+      "Dışa aktarma",
+      "Altyazı",
+      "Ön izleme"
+    ],
+    "dogru": 0,
+    "aciklama": "Klip, videodaki bir görüntü veya ses parçasıdır."
+  },
+  {
+    "soru": "Bir kavram kartında şu açıklama yazıyor: Klipleri zamana göre sıralayıp düzenleme alanıdır. Kartın başlığı hangisi olmalıdır?",
+    "secenekler": [
+      "Dışa aktarma",
+      "Çözünürlük",
+      "Altyazı",
+      "Zaman çizelgesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Zaman çizelgesi, klipleri zamana göre sıralayıp düzenleme alanıdır."
+  },
+  {
+    "soru": "Ders notundaki “Dışa aktarmadan önce düzenlenmiş videoyu gösterir.” cümlesi hangi terimle tamamlanır?",
+    "secenekler": [
+      "Çözünürlük",
+      "Ön izleme",
+      "Dışa aktarma",
+      "Dosya uyumluluğu"
+    ],
+    "dogru": 1,
+    "aciklama": "Ön izleme, dışa aktarmadan önce düzenlenmiş videoyu gösterir."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş konusunda şu özelliğe sahip kavram hangisidir: Konuşmayı yazılı sunarak erişimi destekler.",
+    "secenekler": [
+      "Dosya uyumluluğu",
+      "Altyazı",
+      "Görüntü izni",
+      "Çözünürlük"
+    ],
+    "dogru": 1,
+    "aciklama": "Altyazı, konuşmayı yazılı sunarak erişimi destekler."
+  },
+  {
+    "soru": "Aşağıdaki seçeneklerden hangisi şu açıklamaya karşılık gelir: Videoyu hedef biçim ve ayarlarda dosyaya dönüştürür.",
+    "secenekler": [
+      "Dışa aktarma",
+      "Dosya uyumluluğu",
+      "Klip",
+      "Görüntü izni"
+    ],
+    "dogru": 0,
+    "aciklama": "Dışa aktarma, videoyu hedef biçim ve ayarlarda dosyaya dönüştürür."
+  },
+  {
+    "soru": "Bir öğrenci kavramı “Görüntünün ayrıntı düzeyini etkiler.” diye tanımlıyor. Hangi terimi anlatıyor?",
+    "secenekler": [
+      "Zaman çizelgesi",
+      "Görüntü izni",
+      "Çözünürlük",
+      "Klip"
+    ],
+    "dogru": 2,
+    "aciklama": "Çözünürlük, görüntünün ayrıntı düzeyini etkiler."
+  },
+  {
+    "soru": "Sözlükte “Kaynakların programda açılıp çalışmasını sağlar.” yazıyor. Bu tanımın karşılığı nedir?",
+    "secenekler": [
+      "Zaman çizelgesi",
+      "Ön izleme",
+      "Klip",
+      "Dosya uyumluluğu"
+    ],
+    "dogru": 3,
+    "aciklama": "Dosya uyumluluğu, kaynakların programda açılıp çalışmasını sağlar."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş çalışma kartında Kişi tanınabilir biçimde yer alıyorsa paylaşım öncesi gerekir. bilgisi hangi başlığın altına yazılır?",
+    "secenekler": [
+      "Zaman çizelgesi",
+      "Görüntü izni",
+      "Altyazı",
+      "Ön izleme"
+    ],
+    "dogru": 1,
+    "aciklama": "Görüntü izni, kişi tanınabilir biçimde yer alıyorsa paylaşım öncesi gerekir."
+  },
+  {
+    "soru": "Öğretmen Videodaki bir görüntü veya ses parçasıdır. ifadesini tahtaya yazdı. Hangi kavramı açıklıyor?",
+    "secenekler": [
+      "Dışa aktarma",
+      "Altyazı",
+      "Ön izleme",
+      "Klip"
+    ],
+    "dogru": 3,
+    "aciklama": "Klip, videodaki bir görüntü veya ses parçasıdır."
+  },
+  {
+    "soru": "Tanım-eşleştirme etkinliğinde “Klipleri zamana göre sıralayıp düzenleme alanıdır.” hangi seçenekle eşleşir?",
+    "secenekler": [
+      "Çözünürlük",
+      "Dışa aktarma",
+      "Zaman çizelgesi",
+      "Altyazı"
+    ],
+    "dogru": 2,
+    "aciklama": "Zaman çizelgesi, klipleri zamana göre sıralayıp düzenleme alanıdır."
+  },
+  {
+    "soru": "Dışa aktarmadan önce düzenlenmiş videoyu gösterir. özelliğini taşıyan araç veya durum hangi kavramla adlandırılır?",
+    "secenekler": [
+      "Çözünürlük",
+      "Dosya uyumluluğu",
+      "Ön izleme",
+      "Dışa aktarma"
+    ],
+    "dogru": 2,
+    "aciklama": "Ön izleme, dışa aktarmadan önce düzenlenmiş videoyu gösterir."
+  },
+  {
+    "soru": "Kavram haritasında Konuşmayı yazılı sunarak erişimi destekler. açıklaması hangi düğüme bağlanır?",
+    "secenekler": [
+      "Çözünürlük",
+      "Altyazı",
+      "Görüntü izni",
+      "Dosya uyumluluğu"
+    ],
+    "dogru": 1,
+    "aciklama": "Altyazı, konuşmayı yazılı sunarak erişimi destekler."
+  },
+  {
+    "soru": "Bir bilgi kartı doğru biçimde Videoyu hedef biçim ve ayarlarda dosyaya dönüştürür. diyorsa başlıkta ne yazmalıdır?",
+    "secenekler": [
+      "Dışa aktarma",
+      "Klip",
+      "Görüntü izni",
+      "Dosya uyumluluğu"
+    ],
+    "dogru": 0,
+    "aciklama": "Dışa aktarma, videoyu hedef biçim ve ayarlarda dosyaya dönüştürür."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş ünitesinde Görüntünün ayrıntı düzeyini etkiler. tanımı hangi terime aittir?",
+    "secenekler": [
+      "Çözünürlük",
+      "Klip",
+      "Görüntü izni",
+      "Zaman çizelgesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Çözünürlük, görüntünün ayrıntı düzeyini etkiler."
+  },
+  {
+    "soru": "Hangi seçenek Kaynakların programda açılıp çalışmasını sağlar. açıklamasını en doğru biçimde adlandırır?",
+    "secenekler": [
+      "Klip",
+      "Zaman çizelgesi",
+      "Ön izleme",
+      "Dosya uyumluluğu"
+    ],
+    "dogru": 3,
+    "aciklama": "Dosya uyumluluğu, kaynakların programda açılıp çalışmasını sağlar."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Bu durumda hangi kavram olayın temel özelliğini açıklar?",
+    "secenekler": [
+      "Altyazı",
+      "Ön izleme",
+      "Dışa aktarma",
+      "Klip"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır durumu vardır. Klip, çünkü videodaki bir görüntü veya ses parçasıdır."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır İhtiyaca uygun kararda önce hangi özellik dikkate alınmalıdır?",
+    "secenekler": [
+      "Dışa aktarma",
+      "Altyazı",
+      "Çözünürlük",
+      "Zaman çizelgesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır durumu vardır. Zaman çizelgesi, çünkü klipleri zamana göre sıralayıp düzenleme alanıdır."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Bu işi doğru tanımlayan kavram hangisidir?",
+    "secenekler": [
+      "Ön izleme",
+      "Dosya uyumluluğu",
+      "Dışa aktarma",
+      "Çözünürlük"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır durumu vardır. Ön izleme, çünkü dışa aktarmadan önce düzenlenmiş videoyu gösterir."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Öğrenci hangi ölçüte göre seçim yapmalıdır?",
+    "secenekler": [
+      "Görüntü izni",
+      "Çözünürlük",
+      "Altyazı",
+      "Dosya uyumluluğu"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır durumu vardır. Altyazı, çünkü konuşmayı yazılı sunarak erişimi destekler."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Hangi açıklama yapılan işlemi doğru yorumlar?",
+    "secenekler": [
+      "Dosya uyumluluğu",
+      "Klip",
+      "Dışa aktarma",
+      "Görüntü izni"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır durumu vardır. Dışa aktarma, çünkü videoyu hedef biçim ve ayarlarda dosyaya dönüştürür."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Bu örnekte kullanılacak aracın hangi niteliği önemlidir?",
+    "secenekler": [
+      "Klip",
+      "Çözünürlük",
+      "Zaman çizelgesi",
+      "Görüntü izni"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır durumu vardır. Çözünürlük, çünkü görüntünün ayrıntı düzeyini etkiler."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Karar vermeden önce hangi bilgiyi karşılaştırmak gerekir?",
+    "secenekler": [
+      "Ön izleme",
+      "Dosya uyumluluğu",
+      "Klip",
+      "Zaman çizelgesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır durumu vardır. Dosya uyumluluğu, çünkü kaynakların programda açılıp çalışmasını sağlar."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Öğrenci hangi uygulamayla amaca daha güvenli ulaşır?",
+    "secenekler": [
+      "Görüntü izni",
+      "Ön izleme",
+      "Altyazı",
+      "Zaman çizelgesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır durumu vardır. Görüntü izni, çünkü kişi tanınabilir biçimde yer alıyorsa paylaşım öncesi gerekir."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Kayıttaki hangi özellik doğru sınıflandırmayı sağlar?",
+    "secenekler": [
+      "Klip",
+      "Dışa aktarma",
+      "Ön izleme",
+      "Altyazı"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır durumu vardır. Klip, çünkü videodaki bir görüntü veya ses parçasıdır."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Bu seçimi hangi tanımla gerekçelendirebiliriz?",
+    "secenekler": [
+      "Dışa aktarma",
+      "Altyazı",
+      "Zaman çizelgesi",
+      "Çözünürlük"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır durumu vardır. Zaman çizelgesi, çünkü klipleri zamana göre sıralayıp düzenleme alanıdır."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır İlk olarak hangi kavramı belirlemek gerekir?",
+    "secenekler": [
+      "Dosya uyumluluğu",
+      "Dışa aktarma",
+      "Çözünürlük",
+      "Ön izleme"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır durumu vardır. Ön izleme, çünkü dışa aktarmadan önce düzenlenmiş videoyu gösterir."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Sonucu doğru yorumlamak için hangi ölçüt kullanılır?",
+    "secenekler": [
+      "Görüntü izni",
+      "Dosya uyumluluğu",
+      "Çözünürlük",
+      "Altyazı"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır durumu vardır. Altyazı, çünkü konuşmayı yazılı sunarak erişimi destekler."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Hangi adım amaca uygunluğu artırır?",
+    "secenekler": [
+      "Klip",
+      "Görüntü izni",
+      "Dosya uyumluluğu",
+      "Dışa aktarma"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır durumu vardır. Dışa aktarma, çünkü videoyu hedef biçim ve ayarlarda dosyaya dönüştürür."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Bu durumda hangi bilgi gereksizdir ve dışarıda bırakılmalıdır?",
+    "secenekler": [
+      "Klip",
+      "Görüntü izni",
+      "Zaman çizelgesi",
+      "Çözünürlük"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır durumu vardır. Çözünürlük, çünkü görüntünün ayrıntı düzeyini etkiler."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Hangi özellik seçimin doğru olduğunu gösterir?",
+    "secenekler": [
+      "Zaman çizelgesi",
+      "Ön izleme",
+      "Klip",
+      "Dosya uyumluluğu"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır durumu vardır. Dosya uyumluluğu, çünkü kaynakların programda açılıp çalışmasını sağlar."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir Bir öğrenci “Ön izleme ve Klip aynı anlama gelir” diyor. Hangi değerlendirme doğrudur?",
+    "secenekler": [
+      "Dışa aktarma",
+      "Klip",
+      "Altyazı",
+      "Ön izleme"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Klip videodaki bir görüntü veya ses parçasıdır."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir Amaç korunurken belirtilen sınırlamayı da gözeten seçim hangisidir?",
+    "secenekler": [
+      "Dışa aktarma",
+      "Zaman çizelgesi",
+      "Altyazı",
+      "Çözünürlük"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Zaman çizelgesi klipleri zamana göre sıralayıp düzenleme alanıdır."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir Bir iddianın doğru olup olmadığını sınamak için hangi kavramı ayırt etmek gerekir?",
+    "secenekler": [
+      "Dışa aktarma",
+      "Çözünürlük",
+      "Dosya uyumluluğu",
+      "Ön izleme"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Ön izleme dışa aktarmadan önce düzenlenmiş videoyu gösterir."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir Hangi seçenek hem verilen amaca uyar hem de yanlış genellemeyi önler?",
+    "secenekler": [
+      "Çözünürlük",
+      "Dosya uyumluluğu",
+      "Altyazı",
+      "Görüntü izni"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Altyazı konuşmayı yazılı sunarak erişimi destekler."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir Öğrencinin kararını gerekçelendirmesi için hangi bilgi belirleyicidir?",
+    "secenekler": [
+      "Görüntü izni",
+      "Klip",
+      "Dışa aktarma",
+      "Dosya uyumluluğu"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Dışa aktarma videoyu hedef biçim ve ayarlarda dosyaya dönüştürür."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir İki seçenekten hangisi tanıma uyar; diğerinin eksik yanı nedir?",
+    "secenekler": [
+      "Çözünürlük",
+      "Görüntü izni",
+      "Klip",
+      "Zaman çizelgesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Çözünürlük görüntünün ayrıntı düzeyini etkiler."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir Yanlış sonuca yol açabilecek varsayım hangisidir?",
+    "secenekler": [
+      "Ön izleme",
+      "Klip",
+      "Dosya uyumluluğu",
+      "Zaman çizelgesi"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Dosya uyumluluğu kaynakların programda açılıp çalışmasını sağlar."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir Kanıt ile tahmini birbirinden ayıran yorum hangisidir?",
+    "secenekler": [
+      "Altyazı",
+      "Ön izleme",
+      "Zaman çizelgesi",
+      "Görüntü izni"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Görüntü izni kişi tanınabilir biçimde yer alıyorsa paylaşım öncesi gerekir."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir Hangi bilgi olmadan güvenilir karar verilemez?",
+    "secenekler": [
+      "Altyazı",
+      "Klip",
+      "Ön izleme",
+      "Dışa aktarma"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Klip videodaki bir görüntü veya ses parçasıdır."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir Bir sınıf arkadaşı farklı bir seçim öneriyor. Hangi ölçütle karşılaştırma yapmalısın?",
+    "secenekler": [
+      "Dışa aktarma",
+      "Çözünürlük",
+      "Altyazı",
+      "Zaman çizelgesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Zaman çizelgesi klipleri zamana göre sıralayıp düzenleme alanıdır."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir Kullanıcı güvenliğini koruyan çıkarım hangisidir?",
+    "secenekler": [
+      "Çözünürlük",
+      "Dosya uyumluluğu",
+      "Ön izleme",
+      "Dışa aktarma"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Ön izleme dışa aktarmadan önce düzenlenmiş videoyu gösterir."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir Hangi seçenek hem veriye hem kullanım amacına dayanır?",
+    "secenekler": [
+      "Altyazı",
+      "Çözünürlük",
+      "Dosya uyumluluğu",
+      "Görüntü izni"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Altyazı konuşmayı yazılı sunarak erişimi destekler."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir Bir özelliği genellemeden önce hangi karşı örneği düşünmek gerekir?",
+    "secenekler": [
+      "Dışa aktarma",
+      "Dosya uyumluluğu",
+      "Görüntü izni",
+      "Klip"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Dışa aktarma videoyu hedef biçim ve ayarlarda dosyaya dönüştürür."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir Kararın sınırını doğru belirten değerlendirme hangisidir?",
+    "secenekler": [
+      "Klip",
+      "Çözünürlük",
+      "Zaman çizelgesi",
+      "Görüntü izni"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Çözünürlük görüntünün ayrıntı düzeyini etkiler."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş: Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir Hangi gerekçe, benzer görünen iki kavramı ayırır?",
+    "secenekler": [
+      "Zaman çizelgesi",
+      "Ön izleme",
+      "Dosya uyumluluğu",
+      "Klip"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Dosya uyumluluğu kaynakların programda açılıp çalışmasını sağlar."
+  },
+  {
+    "soru": "Vaka (Video Düzenleme Programlarına Giriş): Üç kliple bitki gelişimini anlatan kısa video taslağı yap. Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Klip ile ilgili hangi karar amaç ve sınırlılığı birlikte karşılar?",
+    "secenekler": [
+      "Ön izleme",
+      "Klip",
+      "Altyazı",
+      "Dışa aktarma"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Klip uygundur; videodaki bir görüntü veya ses parçasıdır."
+  },
+  {
+    "soru": "Bir ekip (Video Düzenleme Programlarına Giriş) kapsamında şu işi planlıyor: Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Ön izlemede ses-görüntü uyumunu kontrol et; paylaşım iznini yaz. Ekip kararını hangi kavramla gerekçelendirmelidir?",
+    "secenekler": [
+      "Çözünürlük",
+      "Zaman çizelgesi",
+      "Altyazı",
+      "Dışa aktarma"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Zaman çizelgesi uygundur; klipleri zamana göre sıralayıp düzenleme alanıdır."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş vaka çözümü: Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Ekip hem ihtiyacı hem güvenli kullanım koşulunu gözetiyor. Hangi kavram seçimi açıklar?",
+    "secenekler": [
+      "Çözünürlük",
+      "Ön izleme",
+      "Dışa aktarma",
+      "Dosya uyumluluğu"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Ön izleme uygundur; dışa aktarmadan önce düzenlenmiş videoyu gösterir."
+  },
+  {
+    "soru": "İki bilgi birlikte değerlendiriliyor: Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Ayrıca Kaynakların programda açılıp çalışmasını sağlar. Bu durumda hangi kavram sorunun çözümüne en doğrudan katkı verir?",
+    "secenekler": [
+      "Görüntü izni",
+      "Çözünürlük",
+      "Altyazı",
+      "Dosya uyumluluğu"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Altyazı uygundur; konuşmayı yazılı sunarak erişimi destekler."
+  },
+  {
+    "soru": "Senaryo (Video Düzenleme Programlarına Giriş): Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir. Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır. Ekip hangi ölçütü kullanırsa sonucu amaca uygun ve güvenli değerlendirebilir?",
+    "secenekler": [
+      "Klip",
+      "Görüntü izni",
+      "Dışa aktarma",
+      "Dosya uyumluluğu"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Dışa aktarma uygundur; videoyu hedef biçim ve ayarlarda dosyaya dönüştürür."
+  },
+  {
+    "soru": "Bir grup Video Düzenleme Programlarına Giriş projesinde Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır gözlemliyor. Başarı ölçütü ve sınırlılığı birlikte düşününce hangi kavram öne çıkar?",
+    "secenekler": [
+      "Çözünürlük",
+      "Klip",
+      "Görüntü izni",
+      "Zaman çizelgesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Çözünürlük uygundur; görüntünün ayrıntı düzeyini etkiler."
+  },
+  {
+    "soru": "Karar dosyası (Video Düzenleme Programlarına Giriş): Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Ön izlemede ses-görüntü uyumunu kontrol et; paylaşım iznini yaz. Hangi açıklama kanıta dayanır?",
+    "secenekler": [
+      "Ön izleme",
+      "Zaman çizelgesi",
+      "Klip",
+      "Dosya uyumluluğu"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Dosya uyumluluğu uygundur; kaynakların programda açılıp çalışmasını sağlar."
+  },
+  {
+    "soru": "Vaka incelemesi (Video Düzenleme Programlarına Giriş): Fen projesi için üç kısa klibi sıraya dizip başlık ekleyen öğrenci, montajı telefon veya bilgisayarda yapabilir. Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır. Ekipten ilk önce doğru sınıflandırmayı yapması isteniyor. Hangi kavramı seçmelidir?",
+    "secenekler": [
+      "Altyazı",
+      "Görüntü izni",
+      "Zaman çizelgesi",
+      "Ön izleme"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Görüntü izni uygundur; kişi tanınabilir biçimde yer alıyorsa paylaşım öncesi gerekir."
+  },
+  {
+    "soru": "Video Düzenleme Programlarına Giriş için hazırlanan ürün Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır koşuluyla karşılaşıyor. Hangi ölçüt, işe yarar sonucu güvenli sınırda tutar?",
+    "secenekler": [
+      "Dışa aktarma",
+      "Ön izleme",
+      "Altyazı",
+      "Klip"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Klip uygundur; videodaki bir görüntü veya ses parçasıdır."
+  },
+  {
+    "soru": "Uygulama raporu (Video Düzenleme Programlarına Giriş): Sınıf arkadaşlarının yüzleri görünüyorsa paylaşmadan önce izin alınır ve gereksiz yüzler kadrajdan çıkarılır Sonuç beklenenden farklıysa hangi kavram sorunun kaynağını bulmaya yardım eder?",
+    "secenekler": [
+      "Çözünürlük",
+      "Altyazı",
+      "Zaman çizelgesi",
+      "Dışa aktarma"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Zaman çizelgesi uygundur; klipleri zamana göre sıralayıp düzenleme alanıdır."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

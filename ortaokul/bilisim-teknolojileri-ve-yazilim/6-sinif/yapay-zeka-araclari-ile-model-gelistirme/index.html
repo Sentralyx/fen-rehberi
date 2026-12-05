@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yapay Zekâ Araçları ile Model Geliştirme – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Model, gerçek bir durumu temsil ederek bir probleme çözüm arar.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/6-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">‹ 6. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🤖</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="6. Sınıf Bilişim Teknolojileri ve Yazılım">Yapay Zekâ Araçları ile Model Geliştirme</h1></div>
+      <p>Model, gerçek bir durumu temsil ederek bir probleme çözüm arar.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Model, gerçek bir durumu temsil ederek bir probleme çözüm arar. Yapay zekâ modeli örneklerden ilişki öğrenebilir; sınıflama ya da öneri üretebilir. Önce sorun ve kullanıcı belirlenir, sonra uygun veri, model aracı ve başarı ölçütü seçilir. Model örneklerle eğitilir ve farklı sınama verisiyle denenir. Yanlış sınıflamaların hangi grupta toplandığı incelenir; veri dengesizliği, eksik özellik veya belirsiz etiket sorun yaratabilir. Modelin başarısı yalnız tek bir doğru tahminle ölçülmez. Sonuçların sınırı ve insan denetiminin gerektiği durum açıklanır.</p><p>Günlük yaşam: Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır. Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Yapay Zekâ Araçları ile Model Geliştirme. Amaç: Problem · Bilgi/araç: Sınıflama · Uygulama: Model · Kontrol: Eğitim aşaması"><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Yapay Zekâ Araçları ile Model Geliştirme</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Amaç</text><text x="29" y="83" fill="#193649" font-size="13">Problem</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Bilgi/araç</text><text x="29" y="171" fill="#193649" font-size="13">Sınıflama</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Uygulama</text><text x="29" y="259" fill="#193649" font-size="13">Model</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Kontrol</text><text x="29" y="347" fill="#193649" font-size="13">Eğitim aşaması</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Yapay Zekâ Araçları ile Model Geliştirme. Amaç: Problem · Bilgi/araç: Sınıflama · Uygulama: Model · Kontrol: Eğitim aşaması</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Problem</th><td>Modelin çözmeye yardım edeceği gerçek yaşam ihtiyacıdır.</td></tr><tr><th scope='row'>Sınıflama</th><td>Bir örneği önceden belirlenmiş gruplardan birine atamaktır.</td></tr><tr><th scope='row'>Model</th><td>Veri örüntülerine göre çıktı üreten sistemdir.</td></tr><tr><th scope='row'>Eğitim aşaması</th><td>Modelin örneklerden ilişki öğrenmesini sağlar.</td></tr><tr><th scope='row'>Test aşaması</th><td>Modeli ayrı örneklerle sınar.</td></tr><tr><th scope='row'>Hata analizi</th><td>Yanlış tahminlerin türünü ve nedenini araştırır.</td></tr><tr><th scope='row'>Dengeli veri</th><td>Her sınıfı yeterince ve çeşitli biçimde temsil eder.</td></tr><tr><th scope='row'>Başarı ölçütü</th><td>Model çıktısının ne kadar işe yaradığını ölçer.</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Örnek 1</h3><p>Günlük yaşam problemine ve kullanıcıya karar ver.</p><p>Bu adımın gerekçesi: Modelin çözmeye yardım edeceği gerçek yaşam ihtiyacıdır.</p><h3>Örnek 2</h3><p>Veri sınıflarını, örnekleri ve ölçütü planla.</p><p>Bu adımın gerekçesi: Bir örneği önceden belirlenmiş gruplardan birine atamaktır.</p><h3>Örnek 3</h3><p>Modeli eğit; daha önce ayrılmış örneklerle dene.</p><p>Bu adımın gerekçesi: Veri örüntülerine göre çıktı üreten sistemdir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<p>Kâğıt/plastik/metal sınıflaması için kâğıt örnek seti oluştur.</p><details><summary>Örnek çözüm ve kontrol</summary><p>Eğitim ve test kartlarını ayır; tahminleri sonuç tablosuna kaydet.</p><p>Yanlış sınıflanan kartın olası nedenini belirle ve tek bir iyileştirme öner.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Model ile veri arasındaki ilişkiyi örnekle açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Günlük yaşam problemine ve kullanıcıya karar ver. Örneğin Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır. Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Bir modelin adil ve güvenilir olup olmadığını nasıl incelersin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Sınıflama kavramı burada önemlidir; Bir örneği önceden belirlenmiş gruplardan birine atamaktır.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Model doğru sonuç vermediğinde hangi adımlarla düzeltirsin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Önce günlük yaşam problemine ve kullanıcıya karar ver. Ardından modeli eğit; daha önce ayrılmış örneklerle dene. Bu sıra amaca uygun sonucu kontrol etmeyi sağlar.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li>Modeli yalnız eğitimde kullandığı örneklerle başarılı saymak.</li><li>Veri dengesizliğinin tahminleri etkileyebileceğini göz ardı etmek.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/yapay-zekada-verinin-rolu/">Yapay Zekâda Verinin Rolü</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/yapay-zeka-araclari/">Yapay Zekâ Araçları</a></li><li aria-current="page">Yapay Zekâ Araçları ile Model Geliştirme</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/yapay-zeka-degerlendirmesi/">Tema değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/687">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 100–106</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Model, gerçek bir durumu temsil ederek bir probleme çözüm arar.</li>
+            <li>Uygulama sırası: Günlük yaşam problemine ve kullanıcıya karar ver. Veri sınıflarını, örnekleri ve ölçütü planla.</li>
+            <li>Sık yapılan hata: Modeli yalnız eğitimde kullandığı örneklerle başarılı saymak.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "“Modelin çözmeye yardım edeceği gerçek yaşam ihtiyacıdır.” tanımı hangi kavramı anlatır?",
+    "secenekler": [
+      "Problem",
+      "Eğitim aşaması",
+      "Test aşaması",
+      "Model"
+    ],
+    "dogru": 0,
+    "aciklama": "Problem, modelin çözmeye yardım edeceği gerçek yaşam ihtiyacıdır."
+  },
+  {
+    "soru": "Bir kavram kartında şu açıklama yazıyor: Bir örneği önceden belirlenmiş gruplardan birine atamaktır. Kartın başlığı hangisi olmalıdır?",
+    "secenekler": [
+      "Test aşaması",
+      "Hata analizi",
+      "Eğitim aşaması",
+      "Sınıflama"
+    ],
+    "dogru": 3,
+    "aciklama": "Sınıflama, bir örneği önceden belirlenmiş gruplardan birine atamaktır."
+  },
+  {
+    "soru": "Ders notundaki “Veri örüntülerine göre çıktı üreten sistemdir.” cümlesi hangi terimle tamamlanır?",
+    "secenekler": [
+      "Model",
+      "Dengeli veri",
+      "Test aşaması",
+      "Hata analizi"
+    ],
+    "dogru": 0,
+    "aciklama": "Model, veri örüntülerine göre çıktı üreten sistemdir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme konusunda şu özelliğe sahip kavram hangisidir: Modelin örneklerden ilişki öğrenmesini sağlar.",
+    "secenekler": [
+      "Başarı ölçütü",
+      "Hata analizi",
+      "Eğitim aşaması",
+      "Dengeli veri"
+    ],
+    "dogru": 2,
+    "aciklama": "Eğitim aşaması, modelin örneklerden ilişki öğrenmesini sağlar."
+  },
+  {
+    "soru": "Aşağıdaki seçeneklerden hangisi şu açıklamaya karşılık gelir: Modeli ayrı örneklerle sınar.",
+    "secenekler": [
+      "Başarı ölçütü",
+      "Test aşaması",
+      "Dengeli veri",
+      "Problem"
+    ],
+    "dogru": 1,
+    "aciklama": "Test aşaması, modeli ayrı örneklerle sınar."
+  },
+  {
+    "soru": "Bir öğrenci kavramı “Yanlış tahminlerin türünü ve nedenini araştırır.” diye tanımlıyor. Hangi terimi anlatıyor?",
+    "secenekler": [
+      "Sınıflama",
+      "Problem",
+      "Başarı ölçütü",
+      "Hata analizi"
+    ],
+    "dogru": 3,
+    "aciklama": "Hata analizi, yanlış tahminlerin türünü ve nedenini araştırır."
+  },
+  {
+    "soru": "Sözlükte “Her sınıfı yeterince ve çeşitli biçimde temsil eder.” yazıyor. Bu tanımın karşılığı nedir?",
+    "secenekler": [
+      "Model",
+      "Sınıflama",
+      "Problem",
+      "Dengeli veri"
+    ],
+    "dogru": 3,
+    "aciklama": "Dengeli veri, her sınıfı yeterince ve çeşitli biçimde temsil eder."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme çalışma kartında Model çıktısının ne kadar işe yaradığını ölçer. bilgisi hangi başlığın altına yazılır?",
+    "secenekler": [
+      "Eğitim aşaması",
+      "Model",
+      "Başarı ölçütü",
+      "Sınıflama"
+    ],
+    "dogru": 2,
+    "aciklama": "Başarı ölçütü, model çıktısının ne kadar işe yaradığını ölçer."
+  },
+  {
+    "soru": "Öğretmen Modelin çözmeye yardım edeceği gerçek yaşam ihtiyacıdır. ifadesini tahtaya yazdı. Hangi kavramı açıklıyor?",
+    "secenekler": [
+      "Test aşaması",
+      "Problem",
+      "Model",
+      "Eğitim aşaması"
+    ],
+    "dogru": 1,
+    "aciklama": "Problem, modelin çözmeye yardım edeceği gerçek yaşam ihtiyacıdır."
+  },
+  {
+    "soru": "Tanım-eşleştirme etkinliğinde “Bir örneği önceden belirlenmiş gruplardan birine atamaktır.” hangi seçenekle eşleşir?",
+    "secenekler": [
+      "Sınıflama",
+      "Hata analizi",
+      "Eğitim aşaması",
+      "Test aşaması"
+    ],
+    "dogru": 0,
+    "aciklama": "Sınıflama, bir örneği önceden belirlenmiş gruplardan birine atamaktır."
+  },
+  {
+    "soru": "Veri örüntülerine göre çıktı üreten sistemdir. özelliğini taşıyan araç veya durum hangi kavramla adlandırılır?",
+    "secenekler": [
+      "Model",
+      "Dengeli veri",
+      "Test aşaması",
+      "Hata analizi"
+    ],
+    "dogru": 0,
+    "aciklama": "Model, veri örüntülerine göre çıktı üreten sistemdir."
+  },
+  {
+    "soru": "Kavram haritasında Modelin örneklerden ilişki öğrenmesini sağlar. açıklaması hangi düğüme bağlanır?",
+    "secenekler": [
+      "Eğitim aşaması",
+      "Dengeli veri",
+      "Hata analizi",
+      "Başarı ölçütü"
+    ],
+    "dogru": 0,
+    "aciklama": "Eğitim aşaması, modelin örneklerden ilişki öğrenmesini sağlar."
+  },
+  {
+    "soru": "Bir bilgi kartı doğru biçimde Modeli ayrı örneklerle sınar. diyorsa başlıkta ne yazmalıdır?",
+    "secenekler": [
+      "Problem",
+      "Dengeli veri",
+      "Başarı ölçütü",
+      "Test aşaması"
+    ],
+    "dogru": 3,
+    "aciklama": "Test aşaması, modeli ayrı örneklerle sınar."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme ünitesinde Yanlış tahminlerin türünü ve nedenini araştırır. tanımı hangi terime aittir?",
+    "secenekler": [
+      "Başarı ölçütü",
+      "Sınıflama",
+      "Problem",
+      "Hata analizi"
+    ],
+    "dogru": 3,
+    "aciklama": "Hata analizi, yanlış tahminlerin türünü ve nedenini araştırır."
+  },
+  {
+    "soru": "Hangi seçenek Her sınıfı yeterince ve çeşitli biçimde temsil eder. açıklamasını en doğru biçimde adlandırır?",
+    "secenekler": [
+      "Model",
+      "Dengeli veri",
+      "Problem",
+      "Sınıflama"
+    ],
+    "dogru": 1,
+    "aciklama": "Dengeli veri, her sınıfı yeterince ve çeşitli biçimde temsil eder."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Bu durumda hangi kavram olayın temel özelliğini açıklar?",
+    "secenekler": [
+      "Test aşaması",
+      "Model",
+      "Problem",
+      "Eğitim aşaması"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır durumu vardır. Problem, çünkü modelin çözmeye yardım edeceği gerçek yaşam ihtiyacıdır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır İhtiyaca uygun kararda önce hangi özellik dikkate alınmalıdır?",
+    "secenekler": [
+      "Hata analizi",
+      "Test aşaması",
+      "Sınıflama",
+      "Eğitim aşaması"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır durumu vardır. Sınıflama, çünkü bir örneği önceden belirlenmiş gruplardan birine atamaktır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Bu işi doğru tanımlayan kavram hangisidir?",
+    "secenekler": [
+      "Test aşaması",
+      "Dengeli veri",
+      "Hata analizi",
+      "Model"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır durumu vardır. Model, çünkü veri örüntülerine göre çıktı üreten sistemdir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Öğrenci hangi ölçüte göre seçim yapmalıdır?",
+    "secenekler": [
+      "Hata analizi",
+      "Dengeli veri",
+      "Başarı ölçütü",
+      "Eğitim aşaması"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır durumu vardır. Eğitim aşaması, çünkü modelin örneklerden ilişki öğrenmesini sağlar."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Hangi açıklama yapılan işlemi doğru yorumlar?",
+    "secenekler": [
+      "Başarı ölçütü",
+      "Dengeli veri",
+      "Problem",
+      "Test aşaması"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır durumu vardır. Test aşaması, çünkü modeli ayrı örneklerle sınar."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Bu örnekte kullanılacak aracın hangi niteliği önemlidir?",
+    "secenekler": [
+      "Başarı ölçütü",
+      "Hata analizi",
+      "Sınıflama",
+      "Problem"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır durumu vardır. Hata analizi, çünkü yanlış tahminlerin türünü ve nedenini araştırır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Karar vermeden önce hangi bilgiyi karşılaştırmak gerekir?",
+    "secenekler": [
+      "Dengeli veri",
+      "Model",
+      "Sınıflama",
+      "Problem"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır durumu vardır. Dengeli veri, çünkü her sınıfı yeterince ve çeşitli biçimde temsil eder."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Öğrenci hangi uygulamayla amaca daha güvenli ulaşır?",
+    "secenekler": [
+      "Sınıflama",
+      "Eğitim aşaması",
+      "Model",
+      "Başarı ölçütü"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır durumu vardır. Başarı ölçütü, çünkü model çıktısının ne kadar işe yaradığını ölçer."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Kayıttaki hangi özellik doğru sınıflandırmayı sağlar?",
+    "secenekler": [
+      "Test aşaması",
+      "Eğitim aşaması",
+      "Model",
+      "Problem"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır durumu vardır. Problem, çünkü modelin çözmeye yardım edeceği gerçek yaşam ihtiyacıdır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Bu seçimi hangi tanımla gerekçelendirebiliriz?",
+    "secenekler": [
+      "Hata analizi",
+      "Sınıflama",
+      "Eğitim aşaması",
+      "Test aşaması"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır durumu vardır. Sınıflama, çünkü bir örneği önceden belirlenmiş gruplardan birine atamaktır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır İlk olarak hangi kavramı belirlemek gerekir?",
+    "secenekler": [
+      "Test aşaması",
+      "Hata analizi",
+      "Model",
+      "Dengeli veri"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır durumu vardır. Model, çünkü veri örüntülerine göre çıktı üreten sistemdir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Sonucu doğru yorumlamak için hangi ölçüt kullanılır?",
+    "secenekler": [
+      "Başarı ölçütü",
+      "Dengeli veri",
+      "Eğitim aşaması",
+      "Hata analizi"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır durumu vardır. Eğitim aşaması, çünkü modelin örneklerden ilişki öğrenmesini sağlar."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Hangi adım amaca uygunluğu artırır?",
+    "secenekler": [
+      "Problem",
+      "Test aşaması",
+      "Dengeli veri",
+      "Başarı ölçütü"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır durumu vardır. Test aşaması, çünkü modeli ayrı örneklerle sınar."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Bu durumda hangi bilgi gereksizdir ve dışarıda bırakılmalıdır?",
+    "secenekler": [
+      "Hata analizi",
+      "Problem",
+      "Sınıflama",
+      "Başarı ölçütü"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır durumu vardır. Hata analizi, çünkü yanlış tahminlerin türünü ve nedenini araştırır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Hangi özellik seçimin doğru olduğunu gösterir?",
+    "secenekler": [
+      "Sınıflama",
+      "Problem",
+      "Model",
+      "Dengeli veri"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır durumu vardır. Dengeli veri, çünkü her sınıfı yeterince ve çeşitli biçimde temsil eder."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır Bir öğrenci “Model ve Problem aynı anlama gelir” diyor. Hangi değerlendirme doğrudur?",
+    "secenekler": [
+      "Problem",
+      "Eğitim aşaması",
+      "Model",
+      "Test aşaması"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Problem modelin çözmeye yardım edeceği gerçek yaşam ihtiyacıdır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır Amaç korunurken belirtilen sınırlamayı da gözeten seçim hangisidir?",
+    "secenekler": [
+      "Hata analizi",
+      "Sınıflama",
+      "Test aşaması",
+      "Eğitim aşaması"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Sınıflama bir örneği önceden belirlenmiş gruplardan birine atamaktır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır Bir iddianın doğru olup olmadığını sınamak için hangi kavramı ayırt etmek gerekir?",
+    "secenekler": [
+      "Test aşaması",
+      "Dengeli veri",
+      "Hata analizi",
+      "Model"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Model veri örüntülerine göre çıktı üreten sistemdir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır Hangi seçenek hem verilen amaca uyar hem de yanlış genellemeyi önler?",
+    "secenekler": [
+      "Başarı ölçütü",
+      "Eğitim aşaması",
+      "Dengeli veri",
+      "Hata analizi"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Eğitim aşaması modelin örneklerden ilişki öğrenmesini sağlar."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır Öğrencinin kararını gerekçelendirmesi için hangi bilgi belirleyicidir?",
+    "secenekler": [
+      "Başarı ölçütü",
+      "Dengeli veri",
+      "Test aşaması",
+      "Problem"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Test aşaması modeli ayrı örneklerle sınar."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır İki seçenekten hangisi tanıma uyar; diğerinin eksik yanı nedir?",
+    "secenekler": [
+      "Başarı ölçütü",
+      "Problem",
+      "Sınıflama",
+      "Hata analizi"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Hata analizi yanlış tahminlerin türünü ve nedenini araştırır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır Yanlış sonuca yol açabilecek varsayım hangisidir?",
+    "secenekler": [
+      "Problem",
+      "Sınıflama",
+      "Model",
+      "Dengeli veri"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Dengeli veri her sınıfı yeterince ve çeşitli biçimde temsil eder."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır Kanıt ile tahmini birbirinden ayıran yorum hangisidir?",
+    "secenekler": [
+      "Başarı ölçütü",
+      "Sınıflama",
+      "Eğitim aşaması",
+      "Model"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Başarı ölçütü model çıktısının ne kadar işe yaradığını ölçer."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır Hangi bilgi olmadan güvenilir karar verilemez?",
+    "secenekler": [
+      "Model",
+      "Test aşaması",
+      "Problem",
+      "Eğitim aşaması"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Problem modelin çözmeye yardım edeceği gerçek yaşam ihtiyacıdır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır Bir sınıf arkadaşı farklı bir seçim öneriyor. Hangi ölçütle karşılaştırma yapmalısın?",
+    "secenekler": [
+      "Hata analizi",
+      "Sınıflama",
+      "Test aşaması",
+      "Eğitim aşaması"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Sınıflama bir örneği önceden belirlenmiş gruplardan birine atamaktır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır Kullanıcı güvenliğini koruyan çıkarım hangisidir?",
+    "secenekler": [
+      "Test aşaması",
+      "Hata analizi",
+      "Dengeli veri",
+      "Model"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Model veri örüntülerine göre çıktı üreten sistemdir."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır Hangi seçenek hem veriye hem kullanım amacına dayanır?",
+    "secenekler": [
+      "Dengeli veri",
+      "Hata analizi",
+      "Başarı ölçütü",
+      "Eğitim aşaması"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Eğitim aşaması modelin örneklerden ilişki öğrenmesini sağlar."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır Bir özelliği genellemeden önce hangi karşı örneği düşünmek gerekir?",
+    "secenekler": [
+      "Test aşaması",
+      "Dengeli veri",
+      "Başarı ölçütü",
+      "Problem"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Test aşaması modeli ayrı örneklerle sınar."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır Kararın sınırını doğru belirten değerlendirme hangisidir?",
+    "secenekler": [
+      "Hata analizi",
+      "Sınıflama",
+      "Başarı ölçütü",
+      "Problem"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Hata analizi yanlış tahminlerin türünü ve nedenini araştırır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme: Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır Hangi gerekçe, benzer görünen iki kavramı ayırır?",
+    "secenekler": [
+      "Sınıflama",
+      "Model",
+      "Dengeli veri",
+      "Problem"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Dengeli veri her sınıfı yeterince ve çeşitli biçimde temsil eder."
+  },
+  {
+    "soru": "Vaka (Yapay Zekâ Araçları ile Model Geliştirme): Kâğıt/plastik/metal sınıflaması için kâğıt örnek seti oluştur. Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Problem ile ilgili hangi karar amaç ve sınırlılığı birlikte karşılar?",
+    "secenekler": [
+      "Problem",
+      "Test aşaması",
+      "Eğitim aşaması",
+      "Model"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Problem uygundur; modelin çözmeye yardım edeceği gerçek yaşam ihtiyacıdır."
+  },
+  {
+    "soru": "Bir ekip (Yapay Zekâ Araçları ile Model Geliştirme) kapsamında şu işi planlıyor: Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Yanlış sınıflanan kartın olası nedenini belirle ve tek bir iyileştirme öner. Ekip kararını hangi kavramla gerekçelendirmelidir?",
+    "secenekler": [
+      "Hata analizi",
+      "Test aşaması",
+      "Sınıflama",
+      "Eğitim aşaması"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Sınıflama uygundur; bir örneği önceden belirlenmiş gruplardan birine atamaktır."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme vaka çözümü: Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Ekip hem ihtiyacı hem güvenli kullanım koşulunu gözetiyor. Hangi kavram seçimi açıklar?",
+    "secenekler": [
+      "Dengeli veri",
+      "Hata analizi",
+      "Model",
+      "Test aşaması"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Model uygundur; veri örüntülerine göre çıktı üreten sistemdir."
+  },
+  {
+    "soru": "İki bilgi birlikte değerlendiriliyor: Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Ayrıca Her sınıfı yeterince ve çeşitli biçimde temsil eder. Bu durumda hangi kavram sorunun çözümüne en doğrudan katkı verir?",
+    "secenekler": [
+      "Dengeli veri",
+      "Başarı ölçütü",
+      "Hata analizi",
+      "Eğitim aşaması"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Eğitim aşaması uygundur; modelin örneklerden ilişki öğrenmesini sağlar."
+  },
+  {
+    "soru": "Senaryo (Yapay Zekâ Araçları ile Model Geliştirme): Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır. Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır. Ekip hangi ölçütü kullanırsa sonucu amaca uygun ve güvenli değerlendirebilir?",
+    "secenekler": [
+      "Test aşaması",
+      "Problem",
+      "Dengeli veri",
+      "Başarı ölçütü"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Test aşaması uygundur; modeli ayrı örneklerle sınar."
+  },
+  {
+    "soru": "Bir grup Yapay Zekâ Araçları ile Model Geliştirme projesinde Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır gözlemliyor. Başarı ölçütü ve sınırlılığı birlikte düşününce hangi kavram öne çıkar?",
+    "secenekler": [
+      "Sınıflama",
+      "Hata analizi",
+      "Başarı ölçütü",
+      "Problem"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Hata analizi uygundur; yanlış tahminlerin türünü ve nedenini araştırır."
+  },
+  {
+    "soru": "Karar dosyası (Yapay Zekâ Araçları ile Model Geliştirme): Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Yanlış sınıflanan kartın olası nedenini belirle ve tek bir iyileştirme öner. Hangi açıklama kanıta dayanır?",
+    "secenekler": [
+      "Problem",
+      "Dengeli veri",
+      "Sınıflama",
+      "Model"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Dengeli veri uygundur; her sınıfı yeterince ve çeşitli biçimde temsil eder."
+  },
+  {
+    "soru": "Vaka incelemesi (Yapay Zekâ Araçları ile Model Geliştirme): Okul atık kutusu için görsel sınıflama modeli tasarlanırken kâğıt, plastik ve metal örnekleri ayrılır. Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır. Ekipten ilk önce doğru sınıflandırmayı yapması isteniyor. Hangi kavramı seçmelidir?",
+    "secenekler": [
+      "Sınıflama",
+      "Başarı ölçütü",
+      "Model",
+      "Eğitim aşaması"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Başarı ölçütü uygundur; model çıktısının ne kadar işe yaradığını ölçer."
+  },
+  {
+    "soru": "Yapay Zekâ Araçları ile Model Geliştirme için hazırlanan ürün Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır koşuluyla karşılaşıyor. Hangi ölçüt, işe yarar sonucu güvenli sınırda tutar?",
+    "secenekler": [
+      "Eğitim aşaması",
+      "Test aşaması",
+      "Problem",
+      "Model"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Problem uygundur; modelin çözmeye yardım edeceği gerçek yaşam ihtiyacıdır."
+  },
+  {
+    "soru": "Uygulama raporu (Yapay Zekâ Araçları ile Model Geliştirme): Yalnız temiz ve düzgün nesnelerle eğitim yapılırsa buruşturulmuş atığı tanımayabilir; yeni örnekle test edip veri çeşitliliği artırılır Sonuç beklenenden farklıysa hangi kavram sorunun kaynağını bulmaya yardım eder?",
+    "secenekler": [
+      "Hata analizi",
+      "Sınıflama",
+      "Eğitim aşaması",
+      "Test aşaması"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Sınıflama uygundur; bir örneği önceden belirlenmiş gruplardan birine atamaktır."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

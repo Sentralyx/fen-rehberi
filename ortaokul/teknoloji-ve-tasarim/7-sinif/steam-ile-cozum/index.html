@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STEAM Yaklaşımıyla Problem Çözme – 7. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Gerçek bir problemi yapılandır, bilgiyi özetle, veriye dayalı tahmin ve akıl yürütmeyle çöz, süreci yansıt.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>7. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/7-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/7-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/7-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/7-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/7-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/7-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">‹ 7. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🔬</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="7. Sınıf Teknoloji ve Tasarım">STEAM Yaklaşımıyla Problem Çözme</h1></div>
+      <p>Gerçek bir problemi yapılandır, bilgiyi özetle, veriye dayalı tahmin ve akıl yürütmeyle çöz, süreci yansıt.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<h3>1. Problemi yapılandır</h3>
+<p>Kim, nerede, hangi durum? Hedef ne? Sınırlar: süre, malzeme, güvenlik, bütçe.</p>
+<h3>2. Bilgiyi özetle</h3>
+<p>Gözlem, ölçüm, kaynak → kısa bilgi kartları. Bilinen / bilinmeyen / varsayım ayrılır.</p>
+<h3>3. Veriye dayalı tahmin</h3>
+<p>«Çünkü verimiz ... gösteriyor, ... yaparsak ... bekliyoruz.»</p>
+<h3>4. Akıl yürüt ve dene</h3>
+<p>Neden-sonuç, ödünleşim, tek değişkenli test.</p>
+<h3>5. Yansıt</h3>
+<p>Tahmin tuttu mu? Hangi alan bilgisi kararı değiştirdi? Ekipte ne işe yaradı, ne aksadı?</p>
+<h3>Sürdürülebilirlik proje önerisi</h3>
+<p>Performans görevinde problem, hedef kitle, STEAM katkıları, plan, tahmini etki, ölçme yöntemi, riskler ve kaynaklar yazılır. İnovasyon: yeni ya da iyileştirilmiş ve işe yarayan çözüm.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-dongu.svg" width="360" height="387" alt="Yapılandırma, özetleme, tahmin, deneme ve yansıtma." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>STEAM problem çözme döngüsü <a href="/ortak/img/teknoloji/7/tt7-dongu.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Musluk damlıyorsa su miktarı ölçülüp onarım yetişkine bildirilir.</li><li>Sınıf kâğıt israfı sayılıp çift yüz kullanım denenebilir.</li><li>Bahçe gölgesi saatlere göre gözlenerek bank yeri önerilir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Basamak</th><th scope="col">Kanıt</th></tr></thead><tbody><tr><th scope="row">Yapılandırma</th><td>Problem cümlesi, sınır listesi</td></tr><tr><th scope="row">Özetleme</th><td>Bilgi kartı, bilinmeyenler</td></tr><tr><th scope="row">Tahmin</th><td>«Veri → beklenti» cümlesi</td></tr><tr><th scope="row">Deneme</th><td>Ölçüm tablosu</td></tr><tr><th scope="row">Yansıtma</th><td>Ne değişti, neden?</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Damlayan musluk tahmini</h3><p>Bir dakikada 20 mL su kapta birikiyor.</p><ol><li>Güvenli ölçüm yap</li><li>1 saatte tahmin et: 20×60=1200 mL</li><li>Günlük: 28,8 L</li><li>Varsayımı yaz</li><li>Onarımı yetişkine bildir</li></ol><p><strong>Sonuç:</strong> Sabit damlama varsayımıyla günde yaklaşık 28,8 L; onarım sonrası yeniden ölçülür.</p><h3>Sürdürülebilirlik önerisi</h3><p>Sınıfta tek yüz çıktı.</p><ol><li>Bir hafta sayfa say</li><li>Neden kartı</li><li>Çift yüz ve dijital seçenek planla</li><li>Tahmin yaz</li><li>İkinci hafta say</li><li>Yansıt</li></ol><p><strong>Sonuç:</strong> 80 sayfadan 50&#x27;ye inerse %37,5 azalma; ders sayısı farkı not edilir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<h3>STEAM problem masası</h3><p><strong>Malzemeler:</strong> Problem kartı, kareli kâğıt, atık temiz malzeme, kronometre</p><ol><li>Problemi yapılandır</li><li>Bilinen/bilinmeyen kartı</li><li>Alan katkıları</li><li>Tahmin</li><li>Güvenli prototip testi</li><li>Yansıtma kartı</li></ol><p><strong>Güvenlik:</strong> Elektrik, ateş ve kimyasal kullanılmaz; kesim yetişkinde.</p><p><strong>Ölçüt:</strong> Tahmin veriye bağlı mı; yansıtma somut mu?</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<h3>Sürdürülebilir okul önerisi</h3><p>Okulda ölçülebilir bir kaynak israfı ya da konfor sorununu seç; STEAM yaklaşımıyla proje önerisi, tahmini etki ve izleme planı hazırla.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>«Veriye dayalı tahmin» cümlesi yaz.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Üç gündür öğle 13&#x27;te bankın güneşte kaldığını ölçtük; gölgeyi doğuya taşırsak o saatte oturma yerinin gölgelenmesini bekliyoruz.</p><p>Veri ve beklenti bağlanmalı.</p></details><p>Tahminin tutmadı. Yansıtmada ne yazarsın?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Beklenen ve gözlenen farkı, olası neden, varsayım ve sonraki değişikliği yazarım.</p><p>Dürüst analiz.</p></details><p>Bir sürdürülebilirlik projesinde etkiyi nasıl ölçersin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Aynı süre ve koşulda öncesi-sonrası kullanım sayımı ve sınırlar.</p><p>Karşılaştırma.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Tahmin sonucu garantiler. <strong>Doğrusu:</strong> Test edilip belirsizliği yazılır.</li><li><strong>Yanlış:</strong> İnovasyon yalnız ilginç fikirdir. <strong>Doğrusu:</strong> İhtiyaca işe yarayan iyileştirme ve deneme gerekir.</li><li><strong>Yanlış:</strong> Yansıtma «iyiydi» demektir. <strong>Doğrusu:</strong> Kanıt, güçlü yan, sorun ve sonraki adım içerir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/steam-disiplinleri/">STEAM Disiplinleri ve Alt Alanları</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/disiplinler-arasi-iliski/">Disiplinler Arası İlişkiyi Gözlemlemek</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/proje-turleri/">Proje Türlerini Karşılaştırmak</a></li><li aria-current="page">STEAM Yaklaşımıyla Problem Çözme</li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/steam-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/202651415165252-teknotasardöp.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Problem yapılandırılır; bilinen ve varsayım ayrılır.</li>
+            <li>Tahmin veriye dayanır ve sınanır.</li>
+            <li>Alanlar ortak karara katkı verir.</li>
+            <li>Yansıtma sonuç, belirsizlik ve ekip sürecini değerlendirir.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Kim-nerede-hedef-sınır belirlemek?",
+    "secenekler": [
+      "Sunumu süslemek",
+      "Satış",
+      "Problemi yapılandırmak",
+      "Ezber"
+    ],
+    "dogru": 2,
+    "aciklama": "Sorun, kimin nerede neyi başarmak istediği ve sınırlarıyla netleşir."
+  },
+  {
+    "soru": "Bilgiyi kısa ve doğru toparlamak?",
+    "secenekler": [
+      "Özetlemek",
+      "Uydurmak",
+      "Kopyalamak",
+      "Silmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Özet, toplanan bilginin özünü anlamını bozmadan kısaltır."
+  },
+  {
+    "soru": "Veriye dayanan beklenti?",
+    "secenekler": [
+      "Slogan",
+      "Mühür",
+      "Tahmin",
+      "Kural"
+    ],
+    "dogru": 2,
+    "aciklama": "Eldeki bulgudan sonuca ilişkin öngörü tahmindir."
+  },
+  {
+    "soru": "Süreçten sonra neyi öğrendiğini düşünmek?",
+    "secenekler": [
+      "Yarış",
+      "Reklam",
+      "Yansıtma",
+      "Dağıtım"
+    ],
+    "dogru": 2,
+    "aciklama": "Yansıtma yapılanı, öğrenileni ve değiştirilecek olanı tartar."
+  },
+  {
+    "soru": "Henüz kanıtlanmamış kabul?",
+    "secenekler": [
+      "Varsayım",
+      "Ölçüm",
+      "Kayıt",
+      "Sonuç"
+    ],
+    "dogru": 0,
+    "aciklama": "Doğru olduğu henüz gösterilmeyen kabul varsayımdır ve işaretlenir."
+  },
+  {
+    "soru": "Yeni ya da geliştirilmiş işe yarar çözüm?",
+    "secenekler": [
+      "Tekrar",
+      "Kopya",
+      "Süs",
+      "İnovasyon"
+    ],
+    "dogru": 3,
+    "aciklama": "İnovasyon yenilik kadar işe yararlığın gösterilmesini de ister."
+  },
+  {
+    "soru": "Çözümde güvenlik, süre, malzeme?",
+    "secenekler": [
+      "Sınırlar",
+      "Tebrikler",
+      "Alanlar",
+      "Notlar"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu koşullar çözümün içinde kalması gereken çerçeveyi çizer."
+  },
+  {
+    "soru": "Öncesi-sonrası ölçüm neden?",
+    "secenekler": [
+      "Rengi seçmek",
+      "Ekip adı",
+      "Slayt sayısı",
+      "Etkiyi karşılaştırmak"
+    ],
+    "dogru": 3,
+    "aciklama": "İki ölçüm arasındaki fark değişikliğin ne yaptığını gösterir."
+  },
+  {
+    "soru": "Prototipin amacı?",
+    "secenekler": [
+      "Nihai satış",
+      "Başarısız yanları kimsenin görmemesini sağlamak",
+      "Fikri küçük ölçekte denemek",
+      "Süre yok"
+    ],
+    "dogru": 2,
+    "aciklama": "Küçük örnek, büyük kaynak harcanmadan sorunları ortaya çıkarır."
+  },
+  {
+    "soru": "Ödünleşim ne demek?",
+    "secenekler": [
+      "Bir yarar için başka ölçütte kayıp tartmak",
+      "Yapılan hatayı kayıttan tümüyle silmek",
+      "Ödül",
+      "Sunum"
+    ],
+    "dogru": 0,
+    "aciklama": "Bir özelliği artırırken ötekinden vazgeçmek gerekebilir."
+  },
+  {
+    "soru": "STEAM problem çözmede veri kimden gelir?",
+    "secenekler": [
+      "Gözlem, ölçüm ve güvenilir kaynaktan",
+      "Rastgele",
+      "Yalnız ürünü satan firmanın reklam metninden",
+      "Hayalden"
+    ],
+    "dogru": 0,
+    "aciklama": "Çözüm, yolu ve zamanı belli bilgiye dayanmalıdır."
+  },
+  {
+    "soru": "Sürdürülebilirlik neyi gözetir?",
+    "secenekler": [
+      "Yalnız bugün",
+      "Yalnız tasarlayan kişinin süs beğenisini",
+      "Atığı artırmak",
+      "Bugünkü ve gelecek ihtiyaçları"
+    ],
+    "dogru": 3,
+    "aciklama": "Kaynaklar gelecekteki insanlara da yetecek biçimde kullanılmalıdır."
+  },
+  {
+    "soru": "Ekipte roller niçin paylaşılır?",
+    "secenekler": [
+      "Bir üyenin fikir söylemesini engellemek",
+      "Veri saklamak",
+      "İş ve sorumluluğu düzenlemek",
+      "Süre uzatmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Kimin neyden sorumlu olduğu bilinince işler aksamaz."
+  },
+  {
+    "soru": "Test hatası olunca?",
+    "secenekler": [
+      "Kaydedip incelemek",
+      "Silmek",
+      "Yalan başarı",
+      "Kimseyi suçlamak"
+    ],
+    "dogru": 0,
+    "aciklama": "Hata kaydı neyin neden aksadığını bulmak için veri sağlar."
+  },
+  {
+    "soru": "Proje önerisinde hedef kitle?",
+    "secenekler": [
+      "Slayt rengi",
+      "Raporda kullanılan kaynakların sıra numarası",
+      "Çözümden etkilenen kullanıcılar",
+      "Pil"
+    ],
+    "dogru": 2,
+    "aciklama": "Çözüm onu kullanacak ya da etkilenecek insanlara göre kurulur."
+  },
+  {
+    "soru": "Damlama 15 mL/dk; saat?",
+    "secenekler": [
+      "900 mL",
+      "75 mL",
+      "15 L",
+      "1500 mL"
+    ],
+    "dogru": 0,
+    "aciklama": "15 mL × 60 dakika = 900 mL."
+  },
+  {
+    "soru": "80'den 50 sayfa; azalma?",
+    "secenekler": [
+      "%30",
+      "%37,5",
+      "%62,5",
+      "%50"
+    ],
+    "dogru": 1,
+    "aciklama": "Azalan 30 sayfa, başlangıçtaki 80'in yüzde 37,5'idir."
+  },
+  {
+    "soru": "Bilinen/varsayım ayrımı: «Bank öğle güneşte (ölçtük), yazın da öyle olur (düşünüyoruz).»",
+    "secenekler": [
+      "İkisi ölçüm",
+      "İki cümle de ölçülmediği için ikisi varsayımdır",
+      "İlki bilinen, ikincisi varsayım",
+      "İlki hayal"
+    ],
+    "dogru": 2,
+    "aciklama": "İlk bilgi ölçüme dayanır, yaz için söylenen henüz sınanmamıştır."
+  },
+  {
+    "soru": "Hangi tahmin iyi kurulmuş?",
+    "secenekler": [
+      "Çıktı sayımı azalacak, çünkü pilotta çift yüz 40→24 yaprak yaptı",
+      "Kesin dünya kurtulur",
+      "Güzel olur",
+      "Nedenini yazmaya gerek yok; bu yıl herhalde biraz daha az çıktı alınır"
+    ],
+    "dogru": 0,
+    "aciklama": "Beklenti, pilotta ölçülen düşüşe açıkça bağlanmıştır."
+  },
+  {
+    "soru": "Gölge prototipinde güneş açısı değiştirildi; sonuç ölçülür. Alanlar?",
+    "secenekler": [
+      "Sanat tek",
+      "Yalnız tarih ve beden eğitimi",
+      "Fen-matematik-mühendislik",
+      "Hukuk"
+    ],
+    "dogru": 2,
+    "aciklama": "Güneş açısı bilim, ölçüm matematik, gölge yapısı mühendisliktir."
+  },
+  {
+    "soru": "Proje bütçesi sınır; önce?",
+    "secenekler": [
+      "Zorunlu işlev ve güvenliği koruyup alternatif malzeme",
+      "Güvenliği kes",
+      "Veriyi uydur",
+      "Önce kullanıcıyı sürecin dışında bırakıp ucuza bitirmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Para kısıtı vazgeçilmez koşulları ortadan kaldırmaz."
+  },
+  {
+    "soru": "Problem «okul kötü». Yapılandır?",
+    "secenekler": [
+      "Teneffüste koridor A'da bekleme 5 dk, azaltmak istiyoruz",
+      "Okulumuzun herkes için çok daha iyi ve güzel bir yer olmasını istiyoruz",
+      "Herkes mutlu",
+      "Süsle"
+    ],
+    "dogru": 0,
+    "aciklama": "Yer, süre ve hedef belli olunca ilerleme ölçülebilir."
+  },
+  {
+    "soru": "Yansıtma sorusu iyi olan?",
+    "secenekler": [
+      "Harika mıyız?",
+      "Kim suçlu?",
+      "Hangi veri tasarımımızı değiştirdi?",
+      "Kullandığımız renk sence de güzel olmadı mı?"
+    ],
+    "dogru": 2,
+    "aciklama": "Soru bulguyla karar arasındaki bağı düşündürür."
+  },
+  {
+    "soru": "Aynı süre karşılaştırma neden?",
+    "secenekler": [
+      "Slayt kısalır",
+      "Sonuç garanti",
+      "Böylece kaynak göstermeye gerek kalmaz",
+      "Kullanım farkını daha adil görmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Biri bir gün, öteki bir hafta sürerse toplamlar karşılaştırılamaz."
+  },
+  {
+    "soru": "İnovasyon olduğunu savunmak için?",
+    "secenekler": [
+      "Yeni ad",
+      "Mevcut sorun ve iyileştirmenin test kanıtı",
+      "Ürüne daha önce kullanılmamış bir renk verilmesi",
+      "Reklam"
+    ],
+    "dogru": 1,
+    "aciklama": "Yeni görünmek yetmez; hangi sorunu ne kadar iyileştirdiği gösterilir."
+  },
+  {
+    "soru": "Çöp ayrıştırma 20/50 doğru önce, 36/45 sonra. Oranlar?",
+    "secenekler": [
+      "%40→%80",
+      "%20→%36",
+      "%70→%81",
+      "%40→%72"
+    ],
+    "dogru": 0,
+    "aciklama": "20 / 50 yüzde 40, 36 / 45 yüzde 80 eder."
+  },
+  {
+    "soru": "Prototip testinde ekip anlaşmadı.",
+    "secenekler": [
+      "Grupta sesi en yüksek çıkanın dediğini uygulamak",
+      "İkisini gizli",
+      "Çalışmayı bırak",
+      "Ölçütlü sonuçları birlikte inceleyip yeni testle karar"
+    ],
+    "dogru": 3,
+    "aciklama": "Ortak ölçüt tartışmayı kişilerden bulgulara taşır."
+  },
+  {
+    "soru": "Su tasarrufu hesabı için ölçüm birimi?",
+    "secenekler": [
+      "Metrekare",
+      "Saatlik font",
+      "Beğeni",
+      "Litre"
+    ],
+    "dogru": 3,
+    "aciklama": "Su miktarı hacim olarak litreyle ölçülür."
+  },
+  {
+    "soru": "Sosyal etkide kullanıcı görüşü niçin?",
+    "secenekler": [
+      "Teknik testleri gereksiz hâle getirmek için",
+      "Çözümün ihtiyaç ve uygunluğunu anlamak",
+      "Veri uydurmak",
+      "Süslemek"
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanacak kişinin deneyimi ölçülerin göstermediği sorunları bildirir."
+  },
+  {
+    "soru": "Bir değişken adil testte?",
+    "secenekler": [
+      "Her malzeme",
+      "Her koşul",
+      "Süre rastgele",
+      "Yalnız sınanan değişken"
+    ],
+    "dogru": 3,
+    "aciklama": "Öteki koşullar sabit kalırsa sonuçtaki fark o değişkene bağlanabilir."
+  },
+  {
+    "soru": "Damlama günde 24 saat, 12 mL/dk. Günlük?",
+    "secenekler": [
+      "288 mL",
+      "1,728 L",
+      "172,8 L",
+      "17,28 L"
+    ],
+    "dogru": 3,
+    "aciklama": "12 mL × 1440 dakika = 17 280 mL, yani 17,28 L."
+  },
+  {
+    "soru": "Öncesi 1 haftada 200 poşet, sonrası 2 haftada 240. Haftalık değişim?",
+    "secenekler": [
+      "%20 artış",
+      "%20 azalma",
+      "%40 azalma",
+      "%60 azalma"
+    ],
+    "dogru": 2,
+    "aciklama": "Sonraki haftalık sayı 120'dir; 200'den 80 düşüş yüzde 40 eder."
+  },
+  {
+    "soru": "Güneşli hafta öncesi, yağmurlu sonrası bank kullanımı düştü.",
+    "secenekler": [
+      "Yağmur sayılmaz; kullanım düştüğüne göre bank tasarımı kesin olarak kötüdür",
+      "Hava etkisiz",
+      "Hava karışan etken; benzer koşul ya da kayıt gerekir",
+      "Bank sayısı arttı"
+    ],
+    "dogru": 2,
+    "aciklama": "Hava değiştiği için düşüşün tasarımdan geldiği ayrılamaz."
+  },
+  {
+    "soru": "Çözüm A: tasarruf 10 L, bakım zor; B: 8 L, kolay. Okulda bakım kritik.",
+    "secenekler": [
+      "Ölçütleri ağırlıklı tartıp B'yi gerekçelendirebilirsin; veri sınırı yaz",
+      "A her zaman",
+      "B'nin tasarrufunu da 10 L yazıp tartışmayı bitirmek ve bakım farkını rapora hiç almamak",
+      "Bakımı sil"
+    ],
+    "dogru": 0,
+    "aciklama": "Az tasarruf, sürdürülebilir bakımla dengelenebilir; karar gerekçesiyle yazılır."
+  },
+  {
+    "soru": "Tahmin 30% azalma, gözlem 5%. Yansıtma?",
+    "secenekler": [
+      "30 diye düzelt",
+      "Projeyi inkâr",
+      "Kullanıcıların yanlış davrandığını yazıp tahmini geriye dönük olarak yüzde beşe çekmek",
+      "Beklenti-veri farkını, varsayımları ve yeni sınamayı yaz"
+    ],
+    "dogru": 3,
+    "aciklama": "Beklenti tutmadığında nedeni aramak sonraki denemeyi güçlendirir."
+  },
+  {
+    "soru": "Prototip güvenli ama sadece sağ elini kullananlar rahat.",
+    "secenekler": [
+      "Sol elini kullananlardan ürünü sağ elle tutmayı öğrenmelerini istemek",
+      "Farklı kullanıcılarla sol el/iki yön tasarım ve test",
+      "Fotoğraf çevir",
+      "Veriyi gizle"
+    ],
+    "dogru": 1,
+    "aciklama": "Güvenlik tek başına yetmez; ürün farklı kullanıcılara da uymalıdır."
+  },
+  {
+    "soru": "İki alternatif aynı su tasarrufu; biri tek kullanımlık parça.",
+    "secenekler": [
+      "Su tasarrufları aynı olduğu için iki seçenek her bakımdan eşit sayılır",
+      "Pahalıyı",
+      "Renkliyi",
+      "Yaşam döngüsü atık ve bakım ölçütü ekle"
+    ],
+    "dogru": 3,
+    "aciklama": "Atılan parça zamanla atık ve maliyet doğurur."
+  },
+  {
+    "soru": "Bilgi kartında kaynak sayısı 3 ama hepsi aynı şirket.",
+    "secenekler": [
+      "Bağımsız kaynakla doğrula",
+      "Üç yeterli",
+      "Bilgiyi üretici verdiği için üç sayfayı bağımsız üç kanıt saymak",
+      "Tek özetle"
+    ],
+    "dogru": 0,
+    "aciklama": "Tek çıkar sahibinden gelen yayınlar birbirini doğrulamış sayılmaz."
+  },
+  {
+    "soru": "Su toplayan kapak modeli sınıfta 10 denemenin 8'inde, rüzgârlı balkonda 3'ünde çalıştı. Ekip ne yapmalı?",
+    "secenekler": [
+      "Yalnız sınıf sonucunu rapora yazmalı",
+      "Koşul farkını inceleyip tasarımı sahaya göre yinelemeli",
+      "Balkon denemelerini sayımdan çıkarmalı",
+      "İki sonucu toplayıp kapağın her yerde yüzde 55 başarılı olduğunu duyurmalı"
+    ],
+    "dogru": 1,
+    "aciklama": "Balkondaki rüzgâr yeni bir koşuldur; fark incelenip tasarım düzeltilir."
+  },
+  {
+    "soru": "Ekip yalnız tahmin yazdı; test yok. Performans?",
+    "secenekler": [
+      "Tahmin yeter",
+      "Eksik testi daha süslü bir sunuyla kapatmak",
+      "Veriyle sınama ve sonuç eksik",
+      "Alan adları yeter"
+    ],
+    "dogru": 2,
+    "aciklama": "Tahminin tutup tutmadığı denenmeden süreç tamamlanmaz."
+  },
+  {
+    "soru": "10 kullanıcıdan 9'u memnun, ancak su tüketimi artmış. Hedef tasarruf.",
+    "secenekler": [
+      "Kullanıcıların çoğu memnun olduğu için proje amacına ulaşmış sayılır",
+      "Memnuniyet hedefi karşılamaz; tüketim sorunu çözülmeli",
+      "Veriyi sil",
+      "9/10 tasarruf"
+    ],
+    "dogru": 1,
+    "aciklama": "Hedef tasarruftu ve ölçülen tüketim ters yönde değişti."
+  },
+  {
+    "soru": "Mevcut ölçüm hatası ±2 L, önce 20 sonra 19 L.",
+    "secenekler": [
+      "Sonraki sayı küçük olduğuna göre bir litrelik tasarruf kesindir",
+      "Artış",
+      "Hata yok",
+      "Fark belirsizlik içinde; daha çok/iyi ölçüm"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir litrelik fark ölçüm hatasından küçüktür."
+  },
+  {
+    "soru": "Ekipte tek kişi bütün veriyi tutuyor, devamsız.",
+    "secenekler": [
+      "Veri uydur",
+      "Ortak güvenli kayıt ve görev yedeği",
+      "O gün sil",
+      "Arkadaş dönene kadar bütün çalışmayı süresiz bekletmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Kayıt ve görev tek kişiye bağlı olunca devamsızlık işi durdurur."
+  },
+  {
+    "soru": "Çözümün maliyeti düşük ama ses çıkarıyor; derslikte.",
+    "secenekler": [
+      "Maliyet tek",
+      "Sesten rahatsız olmamak için o saatteki dersleri başka yere taşımak",
+      "Gürültü sınırı ve alternatif mekanizma test",
+      "Sesi sakla"
+    ],
+    "dogru": 2,
+    "aciklama": "Ucuz olması dersi bozan bir çözümü uygun kılmaz."
+  },
+  {
+    "soru": "Bir saatlik damlama ölçümünden yıllık kesin rakam?",
+    "secenekler": [
+      "Kesin değişmez",
+      "Sabit akış varsayımı belirtilir; koşul değişebilir",
+      "Ölçüm bir saat sürdüğü için yıl hakkında hiçbir tahmin hesaplanamaz",
+      "24 saat yeter"
+    ],
+    "dogru": 1,
+    "aciklama": "Uzun döneme taşınan hesap, akışın değişmediği kabulüne dayanır."
+  },
+  {
+    "soru": "Okul öğle yemeği artığı artıyor. İlk STEAM yapılandırma?",
+    "secenekler": [
+      "Artık bırakan öğrencilerin yemeklerini sonuna kadar bitirmeden yemekhaneden çıkmasına izin vermemek",
+      "Çöpü elle karıştırmak",
+      "Gün-menü bazında hijyenik tartım, neden anketi, porsiyon fikri ve güvenlik sorumlusu",
+      "Tek günlük suçlama"
+    ],
+    "dogru": 2,
+    "aciklama": "Neden ve miktar bilinmeden çözüm seçilemez; tartım hijyen gözetilerek yapılır."
+  },
+  {
+    "soru": "Yağmur suyu sulama maketi taşıyor.",
+    "secenekler": [
+      "Deliği kapat",
+      "Giriş/çıkış debisini ölçüp taşma kanalı ve haznenin boyutunu revize et",
+      "Boya ekle",
+      "Taşma anı görünmeyecek bir açıdan fotoğraf çekip maketin sorunsuz çalıştığını göstermek"
+    ],
+    "dogru": 1,
+    "aciklama": "Taşma, gelen suyla boşalan ve biriken miktarın uyuşmadığını gösterir."
+  },
+  {
+    "soru": "Sınıf sıcaklığı için perde projesi ışığı da azaltıyor.",
+    "secenekler": [
+      "Oda tamamen kararınca sıcaklık düştüğü için ışık sorununu başarı sayıp raporu kapatmak",
+      "Işık ölçütü yok",
+      "Camı kapat",
+      "Sıcaklık ve çalışma ışığını birlikte ölçüp ayarlanabilir seçenek"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir sorunu çözerken ötekini yaratmamak için iki değer birlikte izlenir."
+  },
+  {
+    "soru": "Kâğıt israfı projesi dijitalde bazı öğrencilerin cihazı yok.",
+    "secenekler": [
+      "Çözümün tutarlı olması için cihazı olmayan ailelerden hemen tablet satın almalarını istemek",
+      "Çift yüz/ortak çıktı gibi cihaz gerektirmeyen seçenek ve erişimi planla",
+      "Onları ölçmeden",
+      "Dijitali tek çözüm"
+    ],
+    "dogru": 1,
+    "aciklama": "Sürdürülebilir çözüm bir grubu dışarıda bırakmamalıdır."
+  },
+  {
+    "soru": "Bahçede güneşli sulama hayali; pompa gerçek verisi yok.",
+    "secenekler": [
+      "Kesin çalışır",
+      "Pompayı verisiz seçip öğrencilerin bahçede şebeke elektriğine bağlayarak denemesini sağlamak",
+      "Eskiz ve debi ölçüm planı; satın alma/kurulum uzman incelemesi",
+      "Sayı uydur"
+    ],
+    "dogru": 2,
+    "aciklama": "Su ihtiyacı ölçülmeden pompa seçilemez; elektrikli kurulum uzman işidir."
+  },
+  {
+    "soru": "Gölgelik projesi rüzgârda sallanıyor.",
+    "secenekler": [
+      "Dayanımı görmek için sallanan gölgeliğin altına bir grup öğrenciyi oturtup beklemek",
+      "Test durdur, yük/ankraj için uzman; model üzerinde fikir",
+      "Daha büyük kumaş",
+      "Videoyu kes"
+    ],
+    "dogru": 1,
+    "aciklama": "Devrilme riski varken insanla deneme yapılmaz."
+  },
+  {
+    "soru": "Atık pil kutusu: kapak çocuk açabiliyor.",
+    "secenekler": [
+      "İçinde ne olduğunu anlamak için küçük öğrencilere pilleri tek tek elle saydırmak",
+      "Güvenli kapalı erişim ve yetkili toplama kurallarıyla yeniden tasarım",
+      "Kapak açık",
+      "Pil boyat"
+    ],
+    "dogru": 1,
+    "aciklama": "Pil sızıntı ve yutma riski taşır; erişim tasarımla sınırlanır."
+  },
+  {
+    "soru": "Kütüphane ses projesi sonrasında şikâyet azaldı, ziyaretçi de azaldı.",
+    "secenekler": [
+      "Başarı kesin",
+      "Ziyaretçi sayısındaki azalmayı rapordan çıkarıp yalnız şikâyet grafiğini göstermek",
+      "Ses sıfır",
+      "Kişi başı/benzer saatlerle karşılaştır; sebep belirsiz"
+    ],
+    "dogru": 3,
+    "aciklama": "Daha az kişi olduğu için de şikâyet azalmış olabilir."
+  },
+  {
+    "soru": "Eda yansıtmada «çok iyiydi» yazdı. Geliştir?",
+    "secenekler": [
+      "Aynı cümlenin sonuna daha çok ünlem ve olumlu sözcük ekleyip bırakmak",
+      "İsimleri suçla",
+      "Veri sil",
+      "Hangi tahmin, veri, ekip davranışı ve sonraki adım olduğunu yaz"
+    ],
+    "dogru": 3,
+    "aciklama": "Somut dört başlık deneyimin bir sonraki işe aktarılmasını sağlar."
+  },
+  {
+    "soru": "Sürdürülebilirlik önerisinde etki iddiası %100 atık yok.",
+    "secenekler": [
+      "Rakamı büyüt",
+      "Ölçülen kapsam ve olası artığı yaz; gerçekçi hedef",
+      "Hedefi tutturmak için kalan atıkları sayım yapılmayan başka bir çöp kutusuna taşımak",
+      "Test yapma"
+    ],
+    "dogru": 1,
+    "aciklama": "Kapsamı ve kalanı belli iddia hem denetlenebilir hem inandırıcıdır."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

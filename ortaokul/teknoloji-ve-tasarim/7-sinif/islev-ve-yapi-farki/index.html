@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İşlev ve Mimari Yapı Farklılıkları – 7. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Yapıların kullanım amacının biçim, ölçü, ışık, akustik ve dolaşımda hangi farklara yol açtığını gözlemle ve karşılaştır.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>7. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/7-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/7-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/7-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/7-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/7-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/7-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">‹ 7. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🏗️</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="7. Sınıf Teknoloji ve Tasarım">İşlev ve Mimari Yapı Farklılıkları</h1></div>
+      <p>Yapıların kullanım amacının biçim, ölçü, ışık, akustik ve dolaşımda hangi farklara yol açtığını gözlemle ve karşılaştır.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<h3>Biçim neden farklı?</h3>
+<p>Her yapının üstlendiği <strong>işlev</strong> farklıdır; işlev yerleşim, ölçü, açıklık, ışık, ses ve donanım kararlarını etkiler.</p>
+<h3>Örneklerle karşılaştır</h3>
+<ul>
+<li><strong>Konut:</strong> uyuma, yemek, dinlenme; özel ve ortak alan ayrımı.</li>
+<li><strong>Okul:</strong> sınıf, koridor, bahçe; çok kişinin güvenle hareketi.</li>
+<li><strong>Hastane:</strong> hijyen, sedye geçişi, bekleme ve tedavi alanları.</li>
+<li><strong>Sinema:</strong> ekranın görülmesi için karanlık, eğimli oturma, ses kontrolü.</li>
+<li><strong>Tiyatro ve konser salonu:</strong> sesin ve görüşün ulaşması.</li>
+<li><strong>Müze:</strong> sergi akışı, eserleri koruyan ışık.</li>
+<li><strong>Spor salonu:</strong> geniş ve yüksek açıklık, darbeye uygun zemin.</li>
+<li><strong>Cami:</strong> saf düzenine uygun geniş ibadet alanı ve yön (kıble).</li>
+</ul>
+<h3>Tarihî örnekler</h3>
+<p><strong>Kervansaray</strong> yolcu ve yük hayvanlarının konakladığı, genellikle avlulu ve korunaklı yapıdır. <strong>Kümbet</strong> anıt mezar yapısıdır. <strong>Saray</strong> yönetim ve konut işlevlerini birleştirebilir.</p>
+<h3>Kırsal ve kentsel</h3>
+<p>Kırsal yapılarda tarım, hayvancılık ve yerel malzeme; kentte yoğunluk, çok katlılık ve toplu ulaşım ilişkisi öne çıkabilir. Genelleme yaparken örneği somut incele.</p>
+<h3>Karşılaştırma yöntemi</h3>
+<p>İşlev → kullanıcı → gerekli etkinlik → mekân kararı → yapıdaki görünür fark zincirini kur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-islev.svg" width="360" height="202" alt="Sinema, spor salonu, hastane ve müzede işlevin yarattığı özellikler." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>İşlevden yapı farkına <a href="/ortak/img/teknoloji/7/tt7-islev.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Sinemada pencere azlığı perdeyi görmeye yardım eder.</li><li>Okul koridorlarının geniş olması teneffüste yoğun geçişi karşılar.</li><li>Mutfakta silinebilir yüzey temizlikle ilgilidir.</li><li>Spor salonunun yüksek tavanı top oyunları için alan sağlar.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Yapı</th><th scope="col">İşlevden doğan özellik</th></tr></thead><tbody><tr><th scope="row">Sinema</th><td>Karanlık, eğimli koltuk, yalıtımlı duvar</td></tr><tr><th scope="row">Spor salonu</th><td>Büyük kolonsuz oyun alanı, yüksek tavan</td></tr><tr><th scope="row">Hastane</th><td>Geniş geçiş, kolay temizlenen yüzey</td></tr><tr><th scope="row">Kervansaray</th><td>Avlu, korunaklı dış duvar, hayvan ve yük yeri</td></tr><tr><th scope="row">Müze</th><td>Yönlendiren sergi yolu, kontrollü ışık</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>İşlev zinciri</h3><p>Sinema salonu inceleniyor.</p><ol><li>İşlevi yaz: film izlemek</li><li>Kullanıcı ihtiyacını yaz: görmek ve duymak</li><li>Kararı bul: eğim ve karartma</li><li>Yapıdaki görünür farkı krokide göster</li></ol><p><strong>Sonuç:</strong> Arka sıralar yüksek olunca öndekilerin başı görüşü daha az keser.</p><h3>İki yapıyı karşılaştırma</h3><p>Konut mutfağı ve okul yemekhanesi.</p><ol><li>Kişi sayısı ve süreyi karşılaştır</li><li>Hazırlama, bekleme, yeme alanlarını listele</li><li>Dolaşım farkını çiz</li><li>Sonucu işlevle gerekçele</li></ol><p><strong>Sonuç:</strong> Yemekhanede kuyruk ve çok masa gerekir; mutfakta hazırlama alanı küçük gruba göre düzenlenir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<h3>Yapı dedektifi</h3><p><strong>Malzemeler:</strong> İki yapı görseli ya da izinli okul gözlemi, karşılaştırma tablosu</p><ol><li>Yapıların işlevini belirle</li><li>Işık, ses, ölçü, dolaşım farklarını işaretle</li><li>Her fark için işlev gerekçesi öner</li><li>Gerekçeyi güvenilir kaynakla kontrol et</li><li>Sınıfta paylaş</li></ol><p><strong>Güvenlik:</strong> Gerçek yapılarda yalnız izinli alanlar gözlenir; insanlar fotoğraflanmaz.</p><p><strong>Ölçüt:</strong> En az dört fark işlevle bağlanmış mı; tahmin ile bilgi ayrılmış mı?</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<h3>Dönüşen yapı</h3><p>Kullanılmayan hayali bir depo için kütüphaneye dönüştürme krokisi hazırla; işlev değişince hangi yapı kararlarının neden değiştiğini tabloyla göster.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Hastane ile müzenin koridor tasarımı neden farklı olabilir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Hastanede sedye ve acil geçiş için genişlik ve hijyen; müzede sergilere bakarken durma ve yönlendirme önemlidir.</p><p>Her yapıda işlevden karara bağ kurulmalı.</p></details><p>Konser salonunda ses neden tasarım konusudur?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Dinleyicilerin müziği dengeli duyması için yankı ve ses dağılımı kontrol edilmelidir.</p><p>İşlev ile akustik ilişkisi olmalı.</p></details><p>Eski bir kervansarayın avlusu hangi ihtiyaçlara cevap vermiş olabilir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Korunaklı konaklama, yük ve hayvan düzeni, odalara erişim; yorum kaynakla desteklenmelidir.</p><p>Tahmin dili ve işlev ilişkisi olmalı.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Bütün binalar aynı planla iyi çalışır. <strong>Doğrusu:</strong> Farklı etkinlik farklı mekân ister.</li><li><strong>Yanlış:</strong> Farklılık yalnız süsten kaynaklanır. <strong>Doğrusu:</strong> İşlev, iklim, kullanıcı ve yapım yöntemi de etkiler.</li><li><strong>Yanlış:</strong> Tarihî yapının kullanımını görünüşten kesin bilirim. <strong>Doğrusu:</strong> Kaynak ve kanıt gerekir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/mekansal-analoji/">Mekân ve Mekânsal Analoji</a></li><li aria-current="page">İşlev ve Mimari Yapı Farklılıkları</li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/hayalimdeki-konut/">Farklı Coğrafyaya Uygun Konut Tasarlama</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/mimari-sunum/">Mimari Tasarımı Çoklu Ortamla Sunma</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/mimari-tasarim-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/202651415165252-teknotasardöp.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>İşlev, yerleşim, ölçü, ışık, ses ve dolaşım kararlarını etkiler.</li>
+            <li>Aynı ölçütlerle yapılar karşılaştırılır.</li>
+            <li>Tarihî yapıların işlevi kaynaklarla yorumlanır.</li>
+            <li>İşlev → ihtiyaç → karar → yapı farkı zinciri kurulur.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Yapının ne amaçla kullanıldığı?",
+    "secenekler": [
+      "Doku",
+      "Valör",
+      "İşlev",
+      "Ölçek"
+    ],
+    "dogru": 2,
+    "aciklama": "İşlev, yapının hangi iş için kullanıldığını anlatır."
+  },
+  {
+    "soru": "Film izlemek için yapıda hangisi istenir?",
+    "secenekler": [
+      "Büyük sera camı",
+      "Karartma",
+      "Su havuzu",
+      "Açık mutfak"
+    ],
+    "dogru": 1,
+    "aciklama": "Perde görünürlüğü için ışık kontrol edilir."
+  },
+  {
+    "soru": "Spor salonunda öne çıkan?",
+    "secenekler": [
+      "Küçük odalar",
+      "Geniş yüksek oyun alanı",
+      "Dar koridor ağı",
+      "Loş vitrin"
+    ],
+    "dogru": 1,
+    "aciklama": "Hareket ve top için hacim gerekir."
+  },
+  {
+    "soru": "Hastanede sedye için?",
+    "secenekler": [
+      "Basamaklı koridor",
+      "Dar kapı",
+      "Geniş geçiş",
+      "Halı yığını"
+    ],
+    "dogru": 2,
+    "aciklama": "Sedye hareket alanı ister."
+  },
+  {
+    "soru": "Yolcuların konakladığı tarihî yapı?",
+    "secenekler": [
+      "Kervansaray",
+      "Kümbet",
+      "Köprü",
+      "Çeşme"
+    ],
+    "dogru": 0,
+    "aciklama": "Kervansaraylar yol üstünde yolcuların ve hayvanların konakladığı yapılardır."
+  },
+  {
+    "soru": "Anıt mezar yapısı?",
+    "secenekler": [
+      "Kervansaray",
+      "Kümbet",
+      "Arasta",
+      "Hamam"
+    ],
+    "dogru": 1,
+    "aciklama": "Kümbet, bir kişinin anısına yapılan üstü örtülü anıt mezardır."
+  },
+  {
+    "soru": "Müzede eserleri korumak için?",
+    "secenekler": [
+      "Sürekli doğrudan güneş",
+      "Nem artırma",
+      "Dumanlı hava",
+      "Kontrollü ışık"
+    ],
+    "dogru": 3,
+    "aciklama": "Işık bazı eserlere zarar verir."
+  },
+  {
+    "soru": "Tiyatroda oyuncu sesinin ulaşması?",
+    "secenekler": [
+      "Topografya",
+      "Tipografi",
+      "Akustik",
+      "Lojistik"
+    ],
+    "dogru": 2,
+    "aciklama": "Sesin salonda nasıl yayılıp duyulduğunu akustik inceler."
+  },
+  {
+    "soru": "Okul bahçesinin bir işlevi?",
+    "secenekler": [
+      "Teneffüs ve oyun",
+      "Ameliyat",
+      "Film kaydı saklama",
+      "Yük deposu"
+    ],
+    "dogru": 0,
+    "aciklama": "Bahçe açık etkinlik alanıdır."
+  },
+  {
+    "soru": "Konutta özel alan örneği?",
+    "secenekler": [
+      "Apartman girişi",
+      "Sokak",
+      "Otopark yolu",
+      "Yatak odası"
+    ],
+    "dogru": 3,
+    "aciklama": "Yatak odası kişinin dinlendiği ve mahremiyet aradığı yerdir."
+  },
+  {
+    "soru": "Mutfakta kolay silinen yüzey neden?",
+    "secenekler": [
+      "Yankı",
+      "Temizlik",
+      "Manzara",
+      "Yön"
+    ],
+    "dogru": 1,
+    "aciklama": "Yiyecek hazırlığı hijyen ister."
+  },
+  {
+    "soru": "Camide yön kararında önemli?",
+    "secenekler": [
+      "Kıble",
+      "Deniz tarafı zorunlu",
+      "Güney manzara",
+      "Otopark"
+    ],
+    "dogru": 0,
+    "aciklama": "İbadet yönü yerleşimi etkiler."
+  },
+  {
+    "soru": "Sinemada eğimli oturma neye yarar?",
+    "secenekler": [
+      "Havayı ısıtmaya",
+      "Görüşün kesilmemesine",
+      "Sesin kaybolmasına",
+      "Işığı artırmaya"
+    ],
+    "dogru": 1,
+    "aciklama": "Arka sıra daha yüksekten görür."
+  },
+  {
+    "soru": "Kent yapılarında yoğunluk neyi artırabilir?",
+    "secenekler": [
+      "Tek odalı zorunluluk",
+      "Hayvan barınağı",
+      "Tarla",
+      "Çok katlılık"
+    ],
+    "dogru": 3,
+    "aciklama": "Sınırlı arsa katlı yapıyı destekler."
+  },
+  {
+    "soru": "Kırsal evde ambar ne işlevlidir?",
+    "secenekler": [
+      "Sinema",
+      "Ürün saklama",
+      "Ameliyat",
+      "Sergi"
+    ],
+    "dogru": 1,
+    "aciklama": "Ambar, hasat edilen ürünün kuru ve korunaklı saklandığı bölümdür."
+  },
+  {
+    "soru": "Konser salonu çok yankılı. En ilgili inceleme?",
+    "secenekler": [
+      "Kapı rengi",
+      "Bahçe çiti",
+      "Yüzey ve salon akustiği",
+      "Koltuk numarası"
+    ],
+    "dogru": 2,
+    "aciklama": "Yankı, sert yüzeylerden dönen sesle ilgili olduğu için salon akustiği incelenir."
+  },
+  {
+    "soru": "Okul koridorunda teneffüs tıkanması. Yapı farkı ihtiyacı?",
+    "secenekler": [
+      "Duvarlar daha az dikkat çeksin diye koridorun ışığını iyice loşlaştırmak",
+      "Genişlik ve çıkış dağılımı",
+      "Daha çok pano",
+      "Dar kapı"
+    ],
+    "dogru": 1,
+    "aciklama": "Yoğun akış alan ister."
+  },
+  {
+    "soru": "Hastanede halı yerine silinebilir zemin nedeni?",
+    "secenekler": [
+      "Odadaki yankıyı iyice artırıp konuşmaların uzaktan duyulmasını sağlamak",
+      "Manzara",
+      "Ucuz süs",
+      "Temizlik ve tekerlek hareketi"
+    ],
+    "dogru": 3,
+    "aciklama": "Hijyen ve sedye geçişi."
+  },
+  {
+    "soru": "Müzede tek yönlü akış neye yarar?",
+    "secenekler": [
+      "Sergi sırasını takip ve yoğunluk düzeni",
+      "Sergilenen eserlerin ağırlığını azaltıp duvardan daha kolay indirilmesini sağlamak",
+      "Işık üretir",
+      "Ses yok eder"
+    ],
+    "dogru": 0,
+    "aciklama": "Tek yön, ziyaretçinin sırayı izlemesini ve karşılıklı sıkışmanın azalmasını sağlar."
+  },
+  {
+    "soru": "Spor salonunda ortaya kolon konursa?",
+    "secenekler": [
+      "Top daha iyi görünür.",
+      "Akustik düzelir.",
+      "Oyun ve güvenlik etkilenir.",
+      "Alan artar."
+    ],
+    "dogru": 2,
+    "aciklama": "Açık oyun alanı gerekir."
+  },
+  {
+    "soru": "Kervansaray kalın dış duvar tahmini nedeni?",
+    "secenekler": [
+      "Korunma ve iklim; kaynakla doğrulanmalı",
+      "Film karartması",
+      "Ameliyathanelerde aranan hijyeni sağlayıp mikropları dışarıda tutmak",
+      "Raf süsü"
+    ],
+    "dogru": 0,
+    "aciklama": "Kalın duvar korunma ve sıcaklık dengesiyle ilgili olabilir; kaynak gerekir."
+  },
+  {
+    "soru": "Kütüphanede okuma alanını girişten ayırmak?",
+    "secenekler": [
+      "Gürültü ve geçişi azaltır.",
+      "Kitabı küçültür.",
+      "Işığı keser.",
+      "Rafı kaldırır."
+    ],
+    "dogru": 0,
+    "aciklama": "Okuyanlar, girip çıkanların sesinden ve hareketinden daha az etkilenir."
+  },
+  {
+    "soru": "Evde mutfak ve banyo ıslak hacim. Yapı kararı?",
+    "secenekler": [
+      "Ahşap ham zemin",
+      "Halı",
+      "Suya uygun yüzey",
+      "Kâğıt duvar"
+    ],
+    "dogru": 2,
+    "aciklama": "Islak hacimde yüzey suyu içine çekmemeli ve kolay temizlenmelidir."
+  },
+  {
+    "soru": "Sinema ile konferans salonu farkı?",
+    "secenekler": [
+      "Sinemada ses gerekmez.",
+      "İkisinde de izleyici perdeye baktığı için salonun her iki kullanımda da tamamen karanlık olması gerekir",
+      "İkisi oturma istemez.",
+      "Konferansta not ve konuşmacı aydınlatması gerekebilir."
+    ],
+    "dogru": 3,
+    "aciklama": "Etkinlik ışık gereğini değiştirir."
+  },
+  {
+    "soru": "Yemekhane 120 kişi, kişi başı 1,2 m² masa alanı. Masa alanı?",
+    "secenekler": [
+      "100 m²",
+      "121,2 m²",
+      "144 m²",
+      "240 m²"
+    ],
+    "dogru": 2,
+    "aciklama": "120 kişi × 1,2 m² = 144 m² eder."
+  },
+  {
+    "soru": "Salonun 8 sırası, her sırada 12 koltuk. Kapasite?",
+    "secenekler": [
+      "20",
+      "80",
+      "108",
+      "96"
+    ],
+    "dogru": 3,
+    "aciklama": "8 sıra × 12 koltuk = 96 kişilik yer vardır."
+  },
+  {
+    "soru": "Kümbet ile ev karşılaştırmasında temel fark?",
+    "secenekler": [
+      "Anma/mezar işlevi ile barınma",
+      "İkisi de film gösterimi için yapıldığından aralarında işlev farkı yoktur",
+      "Kümbet hastane",
+      "Ev anıt mezar"
+    ],
+    "dogru": 0,
+    "aciklama": "Kümbet anma için anıt mezar, ev ise günlük yaşam yeridir."
+  },
+  {
+    "soru": "Pazar yeri için üstü örtülü, kenarları açık yapı gerekçesi?",
+    "secenekler": [
+      "Film gösterilebilsin diye gün ışığını bütünüyle kesip karanlık sağlamak",
+      "Gölge-yağış koruması ve hava akışı",
+      "Ameliyat",
+      "Özel uyku"
+    ],
+    "dogru": 1,
+    "aciklama": "Üst örtü güneşi ve yağışı keser, açık kenarlar havayı dolaştırır."
+  },
+  {
+    "soru": "Yurtta ortak çalışma odası ile yatak odası farkı?",
+    "secenekler": [
+      "Aynı olmalı",
+      "Yatak odasında masa bulundurmanın her koşulda yasak, çalışma odasında zorunlu olması",
+      "Çalışma karanlık",
+      "Çalışmada aydınlık ve ortak masa, yatakta sessizlik/mahremiyet"
+    ],
+    "dogru": 3,
+    "aciklama": "İki odada yapılan iş farklı olduğu için ışık ve ses ihtiyacı da değişir."
+  },
+  {
+    "soru": "Bir yapının işlevi için en güvenilir kanıt?",
+    "secenekler": [
+      "Dış rengi",
+      "Tahmin",
+      "Kayıt, uzman kaynak ve yapı gözlemi birlikte",
+      "Sosyal medyada en çok beğenilen ve filtreyle renklendirilmiş tek bir fotoğraf"
+    ],
+    "dogru": 2,
+    "aciklama": "Birbirini destekleyen kaynak ve gözlem tek bir görüntüden daha güvenilirdir."
+  },
+  {
+    "soru": "Okul spor salonu tören için de kullanılacak. Çatışan ihtiyaç?",
+    "secenekler": [
+      "Renk ve ad",
+      "Törende kullanılacak sandalyelerin markası ile oyun sırasında giyilen forma renginin uyuşmaması",
+      "Duyuru fontu",
+      "Oyunda darbe güvenliği; törende ses anlaşılırlığı ve oturma"
+    ],
+    "dogru": 3,
+    "aciklama": "Çok işlev farklı koşul ister."
+  },
+  {
+    "soru": "Müzeye büyük cam cephe isteniyor; tekstil eser var. Karar?",
+    "secenekler": [
+      "Eserleri cama dayamak",
+      "Cephenin tamamını rengârenk boyayıp eserlerin ışıktan etkilenmesini başka önlem almadan çözülmüş saymak",
+      "Işık etkisini yok saymak",
+      "Doğal ışığı eserlerden kontrollü ayırmak, uzman koşullarını almak"
+    ],
+    "dogru": 3,
+    "aciklama": "Koruma işlevi estetikten önce."
+  },
+  {
+    "soru": "Hastane bekleme alanı sedye yolunun içinde. Sonuç?",
+    "secenekler": [
+      "İşlev akışları ayrılmalı.",
+      "Daha fazla koltuk koy.",
+      "Sedye durdurulmalı.",
+      "Işık azaltılmalı."
+    ],
+    "dogru": 0,
+    "aciklama": "Sedye yolu bekleyenlerden ayrılmazsa acil taşıma gecikir ve çarpma riski doğar."
+  },
+  {
+    "soru": "Kafe sessiz çalışma ve canlı müzik istiyor. Mekânsal çözüm?",
+    "secenekler": [
+      "Zaman ya da akustik ayrılmış bölgeler denemek",
+      "İki etkinliği de aynı anda tek bir açık salonda yapıp sessiz çalışanların alışmasını beklemek",
+      "Masaları hoparlöre",
+      "İşlevi silmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Saat ya da bölme ile ayrılınca sessizlik ve müzik birbirini bozmaz."
+  },
+  {
+    "soru": "120 kişilik salonda iki çıkış; biri sahne arkasında kapalı. Değerlendirme?",
+    "secenekler": [
+      "Sahne arkasındaki kapı kapalı olsa da çizimde göründüğü için iki çıkışlı sayılıp plan yeterli bulunur",
+      "Kapasite artar",
+      "İşaret yeter",
+      "Kullanılabilir acil çıkış yetkililerce sağlanmadan plan yetersiz"
+    ],
+    "dogru": 3,
+    "aciklama": "Güvenlik gerçek erişim ister."
+  },
+  {
+    "soru": "Eski evin kütüphaneye dönüşümünde raf yükü bilinmiyor. İlk?",
+    "secenekler": [
+      "Rafları odaya doldur",
+      "Duvar boya",
+      "Evdeki kitapların sayısı az görünüyorsa inceleme gerekmeden rafların her yere güvenle konacağını söylemek",
+      "Taşıyıcılık için uzman değerlendirmesi"
+    ],
+    "dogru": 3,
+    "aciklama": "İşlev değişimi yük değiştirir."
+  },
+  {
+    "soru": "Okul laboratuvarı ile sınıf aynı planla yapılacak. Eksik?",
+    "secenekler": [
+      "Havalandırma, lavabo, güvenli çalışma ve kaçış gereksinimleri",
+      "Daha çok afiş",
+      "Perde rengi",
+      "İki odadaki sandalyelerin numaralandırma biçimi ve sıraların hangi renge boyanacağının belirtilmemesi"
+    ],
+    "dogru": 0,
+    "aciklama": "İşlev güvenlik donanımı ister."
+  },
+  {
+    "soru": "Sinemada engelli koltukları yalnız ön köşede, merdivenle ulaşılıyor. Analiz?",
+    "secenekler": [
+      "Engelli koltuğu sayıca bulunduğu için ulaşım yoluna bakmadan salon yeterli kabul edilmelidir",
+      "Merdiven akustiktir",
+      "Karanlık erişim sağlar",
+      "Erişilebilir yol ve görüş seçenekleri eksik"
+    ],
+    "dogru": 3,
+    "aciklama": "Merdivenle ulaşılan koltuk kullanılamaz ve tek yerde olması seçim bırakmaz."
+  },
+  {
+    "soru": "İki okul: kırsalda 40, kentte 1200 öğrenci. Dolaşım için?",
+    "secenekler": [
+      "Aynı kapı yeter.",
+      "Yoğunluk ve zamanlamaya göre giriş/koridor kapasitesi ayrı planlanır.",
+      "Kırsaldaki okul küçük olduğu için orada ikinci bir çıkışa ya da geçiş planına hiç gerek yoktur",
+      "Kentte sınıf olmaz."
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanıcı sayısı yapı ölçüsünü etkiler."
+  },
+  {
+    "soru": "Yapıda yuvarlak form estetik, fakat sinema perdesine yan koltuklar bozuk görüyor. Karar?",
+    "secenekler": [
+      "Estetik formu korumak için görüş şikâyetlerini kayıttan silip koltukları olduğu yerde bırakmak",
+      "Perde küçültülür",
+      "Görüş testine göre yerleşimi değiştirmek",
+      "Işık açılır"
+    ],
+    "dogru": 2,
+    "aciklama": "Sinemanın işlevi izlemek olduğundan yan koltukların görüşü sınanıp düzeltilir."
+  },
+  {
+    "soru": "Cami ve konferans salonunda ikisi de büyük oda. Neden aynı yerleşim yeterli değil?",
+    "secenekler": [
+      "Biri mekân değil.",
+      "Saf-yön ihtiyacı ile koltuk-sahne görüşü farklıdır.",
+      "İki yapıda da sese ihtiyaç olmadığı için yerleşimi yalnız duvar süslemeleri belirler ve aynı plan yeter",
+      "Aynı renk gerekir."
+    ],
+    "dogru": 1,
+    "aciklama": "İşlev ritüeli ve görüşü etkiler."
+  },
+  {
+    "soru": "Kütüphane içine yemek alanı eklenecek. Yapı etkisi?",
+    "secenekler": [
+      "Yemek alanı eklenince raflar zamanla yiyecek dolabına dönüşeceği için kitapların tümü atılmalıdır",
+      "Işık yok olur",
+      "Koku, gürültü, temizlik için ayrım ve havalandırma",
+      "Giriş kaldırılır"
+    ],
+    "dogru": 2,
+    "aciklama": "Yeni işlev yeni gereksinim."
+  },
+  {
+    "soru": "Dağ evinde dik çatı gözlenmiş; neden hemen kar için mi?",
+    "secenekler": [
+      "Her dik çatı süs.",
+      "Yağış/kar etkisi olabilir; yerel iklim ve kaynakla doğrulanır.",
+      "Dik çatı hep sıcak.",
+      "Dik çatının hiçbir işlevi yoktur; her yörede yalnız süs olsun diye aynı eğimle yapılmıştır"
+    ],
+    "dogru": 1,
+    "aciklama": "Kar bir açıklama olabilir ama iklim verisi görülmeden kesinleşmez."
+  },
+  {
+    "soru": "Spor salonu camı yansıma yaratıyor, oyuncu topu kaybediyor. İyileştirme?",
+    "secenekler": [
+      "Tüm camı kırmak",
+      "Topu küçültmek",
+      "Işık yönü ve kontrollü gölgeleme seçeneklerini sınamak",
+      "Topun daha iyi görülmesi için yönüne bakmadan salona rastgele çok sayıda güçlü lamba eklemek"
+    ],
+    "dogru": 2,
+    "aciklama": "Görsel konfor işlevi etkiler."
+  },
+  {
+    "soru": "Acil servis girişine dekoratif basamak eklenmek isteniyor. Yargı?",
+    "secenekler": [
+      "Estetikse uygun.",
+      "Renkli basamak yeter.",
+      "Erişim ve sedye akışını engeller; kullanılmamalı.",
+      "Basamağın yanına büyük bir merdiven işareti koymak sorunu çözeceği için eklenebilir"
+    ],
+    "dogru": 2,
+    "aciklama": "Acil girişte her saniye önemlidir; basamak sedye ve tekerlekli sandalyeyi durdurur."
+  },
+  {
+    "soru": "Mahalle merkezi gündüz çocuk kulübü, akşam toplantı. Mobilya planı?",
+    "secenekler": [
+      "Ağır sabit tek U",
+      "Güvenli taşınabilir/istiflenebilir ve iki düzeni destekleyen, geçişi açık sistem",
+      "Yer açmak kolay olsun diye keskin köşeli, ağır katlanır masaları geçişin üzerine yığıp akşam yeniden açmak",
+      "Her akşam duvar yıkma"
+    ],
+    "dogru": 1,
+    "aciklama": "Çok işlev dönüşüm ister."
+  },
+  {
+    "soru": "Okul müzik odası sınıf yanında; dersler rahatsız. En iyi inceleme?",
+    "secenekler": [
+      "Bulunan süngerleri malzemesine ve yangın durumuna bakmadan duvara rastgele yapıştırıp sorunu bitmiş saymak",
+      "Dersleri iptal",
+      "Ses yolunu ve kullanım saatini ölçüp yalıtım/yerleşim uzmanlığıyla seçenek geliştirmek",
+      "Renk değiştir"
+    ],
+    "dogru": 2,
+    "aciklama": "Akustik veri ve güvenlik gerek."
+  },
+  {
+    "soru": "Köyde ürün kurutma ve toplantı için sundurma. Veri?",
+    "secenekler": [
+      "Güneş, hava, yağış, kişi sayısı ve temizlik",
+      "Yalnız internetten bulunan eski bir fotoğraftaki direk sayısı ve ahşabın renk tonu",
+      "Boya markası",
+      "Ad listesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Güneş, yağış, kişi sayısı ve temizlik iki kullanımı da doğrudan etkiler."
+  },
+  {
+    "soru": "Müzede grup 30 kişi küçük vitrin önünde tıkanıyor. Revizyon?",
+    "secenekler": [
+      "Vitrini yükseğe asmak",
+      "Vitrini olduğu yerde bırakıp görevlinin ziyaretçileri hiç durmadan daha hızlı yürütmesini istemek",
+      "Bekleme/izleme alanını genişletip akışı ayırmak",
+      "Yolu daraltmak"
+    ],
+    "dogru": 2,
+    "aciklama": "İzleme işlevi alan ister."
+  },
+  {
+    "soru": "Evde çalışma köşesi mutfakta: ışık iyi, buhar var. Karar?",
+    "secenekler": [
+      "Buhar kısa sürdüğü için dizüstü bilgisayarı ocağın hemen yanına koyup uzatma kablosunu lavabonun üstünden geçirmek",
+      "Buharı önemsememek",
+      "Su/ısıdan uzak, havalandırmalı başka köşe ya da koruyucu mesafe incelemek",
+      "Işığı kapatmak"
+    ],
+    "dogru": 2,
+    "aciklama": "İki işlev güvenlik çatışması."
+  },
+  {
+    "soru": "Kervansaray fotoğrafında avlu ve revak var. Rapor dili?",
+    "secenekler": [
+      "«Konaklama düzenine hizmet etmiş olabilir; kaynak şu bilgiyi destekliyor.»",
+      "«Fotoğraftaki her kemerin altında kesinlikle hayvanlar kalmıştır; başka kaynak aramaya gerek yoktur.»",
+      "«Kesinlikle sinemaydı.»",
+      "«Bilgi gerekmez.»"
+    ],
+    "dogru": 0,
+    "aciklama": "Olasılık dili ve kaynak, görüntüden çıkarılanı kanıtlanandan ayırır."
+  },
+  {
+    "soru": "Yaşlı bakım merkezinde tuvalet koridorun sonunda ve loş. İşlevsel öncelik?",
+    "secenekler": [
+      "Koridorun sonundaki tuvaletin kapısını daha güzel ve renkli bir kapıyla değiştirmek",
+      "Yakın, iyi aydınlık, tutunma ve erişim; uzman tasarımı",
+      "Küçük işaret",
+      "Uzun halı"
+    ],
+    "dogru": 1,
+    "aciklama": "Yaşlı kullanıcı için mesafe, görme ve tutunma düşme riskini belirler."
+  },
+  {
+    "soru": "Okul kütüphanesi sınav zamanı sessiz, proje zamanı grup. Plan?",
+    "secenekler": [
+      "Bölme ya da esnek zonlarla iki etkinliği sınamak",
+      "Hep sessizlik",
+      "Hep grup",
+      "Sınav zamanı sorun çıkmasın diye bütün rafları ve grup masalarını kütüphaneden kalıcı olarak kaldırmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Bölgeler denenince sessiz çalışma ile grup işi birbirini engellemeden yürür."
+  },
+  {
+    "soru": "Pazarda araç boşaltma ile yaya alışveriş çakışıyor. Yapı fikri?",
+    "secenekler": [
+      "Zaman/mekânı ayrılmış servis girişi",
+      "Araçları yaya yoluna",
+      "Tezgâhı çıkışa",
+      "Araç ve yayaları aynı yolda tutup yalnız uyarı levhasının ışığını daha parlak yapmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Servis girişi ayrılırsa boşaltma sırasında araç yayaların arasına girmez."
+  },
+  {
+    "soru": "Bir apartman girişi güvenli ama tekerlekli sandalyeye basamaklı. Dönüşüm sunumu?",
+    "secenekler": [
+      "Basamağa halı",
+      "Öğrencilerin hafta sonu kendi bulduğu harçla eğim hesabı yapmadan basamakların üzerine rampa dökmesini önermek",
+      "Kapıyı boyamak",
+      "Rampa/asansör gereksinimini yetkili projeyle, eğim ve alanı belirterek önermek"
+    ],
+    "dogru": 3,
+    "aciklama": "Erişim işlevi uzman işi."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

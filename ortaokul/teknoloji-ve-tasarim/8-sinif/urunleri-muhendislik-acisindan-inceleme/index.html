@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ürünleri Mühendislik Açısından İnceleme – 8. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Günlük ürünlerdeki fiziksel ilkeleri ölçütlerle gözler, uygun veri toplar ve bulguları sınıflandırır.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>8. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/8-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/8-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/turkce/8-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/8-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/8-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a href="/ortaokul/inkilap-tarihi/8-sinif/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>İnkılap</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">‹ 8. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">⚙️</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Ürünleri Mühendislik Açısından İnceleme</h1></div>
+      <p>Günlük ürünlerdeki fiziksel ilkeleri ölçütlerle gözler, uygun veri toplar ve bulguları sınıflandırır.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Günlük ürünleri mühendislik açısından incelemek, “nasıl çalışıyor?” sorusunu gözlenebilir alt sorulara bölmektir. Bir kapının menteşesi dönme hareketi sağlar; bir bisiklet freni sürtünme kuvvetinden yararlanır; bir termos ısı alışverişini azaltan yalıtım kullanır. Bu ilkeler ürünün tek açıklaması değildir; tasarım kararları malzeme, üretim, güvenlik ve kullanıcıyla da ilişkilidir.</p>
+<p>Ölçüt, incelemenin neyi karşılaştıracağını söyler. Örneğin oyuncak arabanın düz zeminde aldığı mesafe, belirli bir eğimdeki süre veya tekerlerin sürtünme farkı ölçülebilir. Cetvel, kronometre ve gözlem çizelgesi kullanılır; aynı başlangıç noktası, zemin ve araç kütlesi gibi koşullar mümkün olduğunca sabit tutulur. Öğrenciler tehlikeli hız, yüksek gerilim veya ağır yük denemeleri yapmaz; öğretmen güvenlik sınırını belirler.</p>
+<p>Veri önce kaydedilir, sonra sınıflandırılır. Ölçüm ile yorum ayrılır: “3. denemede araç 42 cm ilerledi” veridir; “daha iyi tasarımdır” ise karşılaştırma ölçütü ve tekrarlar olmadan yargıdır. Belirsizlik ve ölçüm hatası da rapora yazılır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/8/8-5-2.svg" width="760" height="330" alt="Ürün, fizik ilkesi, ölçüt, veri toplama ve sınıflandırılmış sonuç akışı." loading="lazy" style="min-width:600px;display:block;max-width:none;width:100%;height:auto;margin:auto"></div><figcaption>Gözlem sorusundan mühendislik kaydına <a href="/ortak/img/teknoloji/8/8-5-2.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Topun farklı yüzeyde durma mesafesi sürtünmeyle ilişkili gözlem verir.</li><li>Kâğıt pervane hava akışında döner; hız karşılaştırmasında başlangıç koşulu sabit tutulur.</li><li>Kavanoz kapağının biçimi dönme hareketinde kavramayı etkiler.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Kayıt türü</th><th scope="col">Örnek</th><th scope="col">Dikkat</th></tr></thead><tbody><tr><th scope="row">Ölçüm</th><td>Süre/mesafe</td><td>Birim yaz</td></tr><tr><th scope="row">Koşul</th><td>Zemin/eğim</td><td>Aynı tut</td></tr><tr><th scope="row">Tekrar</th><td>Üç deneme</td><td>Değişkenliği gör</td></tr><tr><th scope="row">Yorum</th><td>Neden farklı?</td><td>Kanıtla ilişkilendir</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Oyuncak arabanın tekerlerini karşılaştırma</h3><p>İki teker malzemesi aynı rampada farklı mesafe oluşturuyor.</p><ol><li>Soruyu ve güvenli ölçüm aralığını belirle.</li><li>Rampa yüksekliği, araç ve başlangıç çizgisini sabitle.</li><li>Her tekerle üç kez deneme yap; mesafeyi santimetreyle yaz.</li><li>Sonuçları tabloya aktar; en büyük/en küçük farkı hesapla.</li><li>Teker malzemesi dışında değişen etken olup olmadığını tartış.</li></ol><p><strong>Sonuç:</strong> Ölçümler teker yüzeyi ile hareket arasında olası ilişkiyi gösterir; tek deney kesin neden kanıtı değildir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<p>Sınıfta bir mekanik ürünü seçin; hangi fizik ilkesinin rol oynadığını söyleyen bir tahmin ve bunu sınayacak güvenli ölçüm planı hazırlayın.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<p>Sürtünme araştırması: farklı yüzeylerde güvenli küçük bir cismin hareketini aynı koşullarda ölçün, tablo ve sınırlılık notuyla sunun.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Bir ölçümü tekrarlamak mühendislik incelemesine nasıl katkı sağlar?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Tekrarlar rastlantısal farkları görmeye ve sonucun tutarlı olup olmadığını incelemeye yardım eder. Koşullar değişmişse tekrarlar karşılaştırmayı düzeltmez; değişkenleri de kaydetmek gerekir.</p><p>Tekrar ve kontrollü koşulun rolünü belirtir.</p></details><p>Aşağıdaki okul durumu için hangi ek bilgi ilk kararını değiştirebilir: Pervane hızı farklı pil seviyesinde karşılaştırılmış.? Açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Önce bu durumu yaşayan farklı kullanıcıların deneyimini ve kullanım koşullarını gözlerim. Önerdiğim değişikliği küçük prototipte dener, ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek. ölçütüne göre kaydederim. Yeni veri tahminimi desteklemiyorsa çözümü yeniden düzenlerim.</p><p>Kullanıcı kanıtı, ölçüt ve revizyon bağlantısı kurulur.</p></details><p>Şu ikinci durumda tasarım kararını nasıl sınarsın: Yüksek ağırlık güvenli olmayan rafa konuyor.? Bir ölçüt ve beklenen gözlemi yaz.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Ölçülebilir bir ölçüt seçer ve deneme koşulunu sabit tutarım. Örneğin beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.; sonra gözlemi, yorumdan ayrı kaydeder ve örneklemin sınırını belirtirim.</p><p>Uygulanabilir ölçüt, gözlem ve yorum ayrımı belirtilir.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Birim olmadan sayı mühendislik verisidir. <strong>Doğrusu:</strong> Ölçüm birimi ve koşuluyla anlam kazanır.</li><li><strong>Yanlış:</strong> Tek deneme kesin sonucu verir. <strong>Doğrusu:</strong> Tekrar ve değişken kontrolü gerekir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/muhendislik-ve-tasarim-iliskisi/">Mühendislik ve Tasarım İlişkisi</a></li><li aria-current="page">Ürünleri Mühendislik Açısından İnceleme</li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/muhendislikte-sinirlar-ve-olcutler/">Tasarım Sürecinde Sınırlılıklar</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/muhendislik-tasarim-urunu/">Mühendislik Tasarımını Ürüne Dönüştürme</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/muhendislik-ve-tasarim-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/teknoloji-tasarim-dersi/unite/1450">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Fizik ilkesini ürünün çalışmasıyla ilişkilendir.</li>
+            <li>Koşul ve ölçüt belirle, uygun araçla güvenli veri topla.</li>
+            <li>Ölçüm, yorum ve belirsizliği ayrı kaydet.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Kolay başlangıç kartında gözlem: İki rampada oyuncak arabanın mesafesi ölçülüyor. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Aynı koşul ve ölçü birimi karşılaştırmayı anlamlı kılar; değişken koşullar farkın nedenini belirsizleştirir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.”. İki rampada oyuncak arabanın mesafesi ölçülüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Kolay başlangıç kartında gözlem: Kronometreyle süre yazılmış fakat başlangıç çizgisi değişmiş. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Ham kayıt ile çıkarım ayrı tutulursa sonuçların dayanağı görünür olur. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.”. Kronometreyle süre yazılmış fakat başlangıç çizgisi değişmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Kolay başlangıç kartında gözlem: Cetvel ölçümünde santimetre birimi yazılmamış. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Beklenmeyen veri hata, değişken veya gerçek bir etki gösterebilir; tekrar ve kontrol gerekir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.”. Cetvel ölçümünde santimetre birimi yazılmamış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Kolay başlangıç kartında gözlem: Bir cismin hareketi üç kez tekrarlanmış. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak."
+    ],
+    "dogru": 2,
+    "aciklama": "Öğrenme amacı tehlikeli uygulamayı gerektirmez; güvenli düzenekle ilke incelenebilir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.”. Bir cismin hareketi üç kez tekrarlanmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Kolay başlangıç kartında gözlem: Pervane hızı farklı pil seviyesinde karşılaştırılmış. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Aynı koşul ve ölçü birimi karşılaştırmayı anlamlı kılar; değişken koşullar farkın nedenini belirsizleştirir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.”. Pervane hızı farklı pil seviyesinde karşılaştırılmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Kolay başlangıç kartında gözlem: Farklı zeminler aynı araçla deneniyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Ham kayıt ile çıkarım ayrı tutulursa sonuçların dayanağı görünür olur. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.”. Farklı zeminler aynı araçla deneniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Kolay başlangıç kartında gözlem: Bir ölçüm sonucu beklenenden çok farklı çıkıyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak."
+    ],
+    "dogru": 0,
+    "aciklama": "Beklenmeyen veri hata, değişken veya gerçek bir etki gösterebilir; tekrar ve kontrol gerekir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.”. Bir ölçüm sonucu beklenenden çok farklı çıkıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Kolay başlangıç kartında gözlem: Gözlem çizelgesinde yalnız “hızlı” yazıyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Öğrenme amacı tehlikeli uygulamayı gerektirmez; güvenli düzenekle ilke incelenebilir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.”. Gözlem çizelgesinde yalnız “hızlı” yazıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Kolay başlangıç kartında gözlem: Menteşenin dönme hareketi gözleniyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Aynı koşul ve ölçü birimi karşılaştırmayı anlamlı kılar; değişken koşullar farkın nedenini belirsizleştirir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.”. Menteşenin dönme hareketi gözleniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Kolay başlangıç kartında gözlem: Termosun ısı koruması inceleniyor. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Ham kayıt ile çıkarım ayrı tutulursa sonuçların dayanağı görünür olur. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.”. Termosun ısı koruması inceleniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Kolay başlangıç kartında gözlem: Yüksek ağırlık güvenli olmayan rafa konuyor. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak."
+    ],
+    "dogru": 1,
+    "aciklama": "Beklenmeyen veri hata, değişken veya gerçek bir etki gösterebilir; tekrar ve kontrol gerekir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.”. Yüksek ağırlık güvenli olmayan rafa konuyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Kolay başlangıç kartında gözlem: Araç kütlesi iki denemede değişmiş. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Öğrenme amacı tehlikeli uygulamayı gerektirmez; güvenli düzenekle ilke incelenebilir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.”. Araç kütlesi iki denemede değişmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Kolay başlangıç kartında gözlem: Ölçüm sonuçları ortalama almadan yorumlanmış. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Aynı koşul ve ölçü birimi karşılaştırmayı anlamlı kılar; değişken koşullar farkın nedenini belirsizleştirir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.”. Ölçüm sonuçları ortalama almadan yorumlanmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Kolay başlangıç kartında gözlem: Ölçüm yapan öğrenci test koşulunu rapora eklememiş. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Ham kayıt ile çıkarım ayrı tutulursa sonuçların dayanağı görünür olur. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.”. Ölçüm yapan öğrenci test koşulunu rapora eklememiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Kolay başlangıç kartında gözlem: İki rampada oyuncak arabanın mesafesi ölçülüyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Beklenmeyen veri hata, değişken veya gerçek bir etki gösterebilir; tekrar ve kontrol gerekir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.”. İki rampada oyuncak arabanın mesafesi ölçülüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Orta düzey karşılaştırma durumunda: Kronometreyle süre yazılmış fakat başlangıç çizgisi değişmiş. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Öğrenme amacı tehlikeli uygulamayı gerektirmez; güvenli düzenekle ilke incelenebilir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.”. Kronometreyle süre yazılmış fakat başlangıç çizgisi değişmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Orta düzey karşılaştırma durumunda: Cetvel ölçümünde santimetre birimi yazılmamış. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak."
+    ],
+    "dogru": 2,
+    "aciklama": "Aynı koşul ve ölçü birimi karşılaştırmayı anlamlı kılar; değişken koşullar farkın nedenini belirsizleştirir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.”. Cetvel ölçümünde santimetre birimi yazılmamış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Orta düzey karşılaştırma durumunda: Bir cismin hareketi üç kez tekrarlanmış. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Ham kayıt ile çıkarım ayrı tutulursa sonuçların dayanağı görünür olur. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.”. Bir cismin hareketi üç kez tekrarlanmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Orta düzey karşılaştırma durumunda: Pervane hızı farklı pil seviyesinde karşılaştırılmış. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Beklenmeyen veri hata, değişken veya gerçek bir etki gösterebilir; tekrar ve kontrol gerekir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.”. Pervane hızı farklı pil seviyesinde karşılaştırılmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Orta düzey karşılaştırma durumunda: Farklı zeminler aynı araçla deneniyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Öğrenme amacı tehlikeli uygulamayı gerektirmez; güvenli düzenekle ilke incelenebilir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.”. Farklı zeminler aynı araçla deneniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Orta düzey karşılaştırma durumunda: Bir ölçüm sonucu beklenenden çok farklı çıkıyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Aynı koşul ve ölçü birimi karşılaştırmayı anlamlı kılar; değişken koşullar farkın nedenini belirsizleştirir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.”. Bir ölçüm sonucu beklenenden çok farklı çıkıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Orta düzey karşılaştırma durumunda: Gözlem çizelgesinde yalnız “hızlı” yazıyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Ham kayıt ile çıkarım ayrı tutulursa sonuçların dayanağı görünür olur. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.”. Gözlem çizelgesinde yalnız “hızlı” yazıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Orta düzey karşılaştırma durumunda: Termosun ısı koruması inceleniyor. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Beklenmeyen veri hata, değişken veya gerçek bir etki gösterebilir; tekrar ve kontrol gerekir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.”. Termosun ısı koruması inceleniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Orta düzey karşılaştırma durumunda: Yüksek ağırlık güvenli olmayan rafa konuyor. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Öğrenme amacı tehlikeli uygulamayı gerektirmez; güvenli düzenekle ilke incelenebilir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.”. Yüksek ağırlık güvenli olmayan rafa konuyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Orta düzey karşılaştırma durumunda: Sürtünme tahmini ölçüm sonucu sanılıyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Aynı koşul ve ölçü birimi karşılaştırmayı anlamlı kılar; değişken koşullar farkın nedenini belirsizleştirir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.”. Sürtünme tahmini ölçüm sonucu sanılıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Orta düzey karşılaştırma durumunda: Araç kütlesi iki denemede değişmiş. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak."
+    ],
+    "dogru": 1,
+    "aciklama": "Ham kayıt ile çıkarım ayrı tutulursa sonuçların dayanağı görünür olur. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.”. Araç kütlesi iki denemede değişmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Orta düzey karşılaştırma durumunda: Ölçüm sonuçları ortalama almadan yorumlanmış. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Beklenmeyen veri hata, değişken veya gerçek bir etki gösterebilir; tekrar ve kontrol gerekir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.”. Ölçüm sonuçları ortalama almadan yorumlanmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Orta düzey karşılaştırma durumunda: Ölçüm yapan öğrenci test koşulunu rapora eklememiş. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Öğrenme amacı tehlikeli uygulamayı gerektirmez; güvenli düzenekle ilke incelenebilir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.”. Ölçüm yapan öğrenci test koşulunu rapora eklememiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Orta düzey karşılaştırma durumunda: İki rampada oyuncak arabanın mesafesi ölçülüyor. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Aynı koşul ve ölçü birimi karşılaştırmayı anlamlı kılar; değişken koşullar farkın nedenini belirsizleştirir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.”. İki rampada oyuncak arabanın mesafesi ölçülüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Orta düzey karşılaştırma durumunda: Kronometreyle süre yazılmış fakat başlangıç çizgisi değişmiş. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Ham kayıt ile çıkarım ayrı tutulursa sonuçların dayanağı görünür olur. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.”. Kronometreyle süre yazılmış fakat başlangıç çizgisi değişmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Zor düzeyde birden çok kısıt varken: Cetvel ölçümünde santimetre birimi yazılmamış. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Beklenmeyen veri hata, değişken veya gerçek bir etki gösterebilir; tekrar ve kontrol gerekir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.”. Cetvel ölçümünde santimetre birimi yazılmamış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Zor düzeyde birden çok kısıt varken: Bir cismin hareketi üç kez tekrarlanmış. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Öğrenme amacı tehlikeli uygulamayı gerektirmez; güvenli düzenekle ilke incelenebilir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.”. Bir cismin hareketi üç kez tekrarlanmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Zor düzeyde birden çok kısıt varken: Pervane hızı farklı pil seviyesinde karşılaştırılmış. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Aynı koşul ve ölçü birimi karşılaştırmayı anlamlı kılar; değişken koşullar farkın nedenini belirsizleştirir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.”. Pervane hızı farklı pil seviyesinde karşılaştırılmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Zor düzeyde birden çok kısıt varken: Bir ölçüm sonucu beklenenden çok farklı çıkıyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Ham kayıt ile çıkarım ayrı tutulursa sonuçların dayanağı görünür olur. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.”. Bir ölçüm sonucu beklenenden çok farklı çıkıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Zor düzeyde birden çok kısıt varken: Gözlem çizelgesinde yalnız “hızlı” yazıyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Beklenmeyen veri hata, değişken veya gerçek bir etki gösterebilir; tekrar ve kontrol gerekir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.”. Gözlem çizelgesinde yalnız “hızlı” yazıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Zor düzeyde birden çok kısıt varken: Menteşenin dönme hareketi gözleniyor. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak."
+    ],
+    "dogru": 1,
+    "aciklama": "Öğrenme amacı tehlikeli uygulamayı gerektirmez; güvenli düzenekle ilke incelenebilir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.”. Menteşenin dönme hareketi gözleniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Zor düzeyde birden çok kısıt varken: Termosun ısı koruması inceleniyor. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Aynı koşul ve ölçü birimi karşılaştırmayı anlamlı kılar; değişken koşullar farkın nedenini belirsizleştirir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.”. Termosun ısı koruması inceleniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Zor düzeyde birden çok kısıt varken: Yüksek ağırlık güvenli olmayan rafa konuyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Ham kayıt ile çıkarım ayrı tutulursa sonuçların dayanağı görünür olur. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.”. Yüksek ağırlık güvenli olmayan rafa konuyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Zor düzeyde birden çok kısıt varken: Sürtünme tahmini ölçüm sonucu sanılıyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak."
+    ],
+    "dogru": 1,
+    "aciklama": "Beklenmeyen veri hata, değişken veya gerçek bir etki gösterebilir; tekrar ve kontrol gerekir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.”. Sürtünme tahmini ölçüm sonucu sanılıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Zor düzeyde birden çok kısıt varken: Araç kütlesi iki denemede değişmiş. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Öğrenme amacı tehlikeli uygulamayı gerektirmez; güvenli düzenekle ilke incelenebilir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.”. Araç kütlesi iki denemede değişmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Zor düzeyde birden çok kısıt varken: Ölçüm sonuçları ortalama almadan yorumlanmış. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak."
+    ],
+    "dogru": 2,
+    "aciklama": "Aynı koşul ve ölçü birimi karşılaştırmayı anlamlı kılar; değişken koşullar farkın nedenini belirsizleştirir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.”. Ölçüm sonuçları ortalama almadan yorumlanmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Zor düzeyde birden çok kısıt varken: Ölçüm yapan öğrenci test koşulunu rapora eklememiş. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Ham kayıt ile çıkarım ayrı tutulursa sonuçların dayanağı görünür olur. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.”. Ölçüm yapan öğrenci test koşulunu rapora eklememiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Zor düzeyde birden çok kısıt varken: İki rampada oyuncak arabanın mesafesi ölçülüyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Beklenmeyen veri hata, değişken veya gerçek bir etki gösterebilir; tekrar ve kontrol gerekir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.”. İki rampada oyuncak arabanın mesafesi ölçülüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Zor düzeyde birden çok kısıt varken: Kronometreyle süre yazılmış fakat başlangıç çizgisi değişmiş. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Öğrenme amacı tehlikeli uygulamayı gerektirmez; güvenli düzenekle ilke incelenebilir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.”. Kronometreyle süre yazılmış fakat başlangıç çizgisi değişmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Zor düzeyde birden çok kısıt varken: Bir cismin hareketi üç kez tekrarlanmış. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Aynı koşul ve ölçü birimi karşılaştırmayı anlamlı kılar; değişken koşullar farkın nedenini belirsizleştirir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.”. Bir cismin hareketi üç kez tekrarlanmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Pervane hızı farklı pil seviyesinde karşılaştırılmış. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Ham kayıt ile çıkarım ayrı tutulursa sonuçların dayanağı görünür olur. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.”. Pervane hızı farklı pil seviyesinde karşılaştırılmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Farklı zeminler aynı araçla deneniyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Beklenmeyen veri hata, değişken veya gerçek bir etki gösterebilir; tekrar ve kontrol gerekir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.”. Farklı zeminler aynı araçla deneniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Bir ölçüm sonucu beklenenden çok farklı çıkıyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Öğrenme amacı tehlikeli uygulamayı gerektirmez; güvenli düzenekle ilke incelenebilir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.”. Bir ölçüm sonucu beklenenden çok farklı çıkıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Gözlem çizelgesinde yalnız “hızlı” yazıyor. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak."
+    ],
+    "dogru": 0,
+    "aciklama": "Aynı koşul ve ölçü birimi karşılaştırmayı anlamlı kılar; değişken koşullar farkın nedenini belirsizleştirir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.”. Gözlem çizelgesinde yalnız “hızlı” yazıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Menteşenin dönme hareketi gözleniyor. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Ham kayıt ile çıkarım ayrı tutulursa sonuçların dayanağı görünür olur. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.”. Menteşenin dönme hareketi gözleniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Termosun ısı koruması inceleniyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak."
+    ],
+    "dogru": 0,
+    "aciklama": "Beklenmeyen veri hata, değişken veya gerçek bir etki gösterebilir; tekrar ve kontrol gerekir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.”. Termosun ısı koruması inceleniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Yüksek ağırlık güvenli olmayan rafa konuyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Öğrenme amacı tehlikeli uygulamayı gerektirmez; güvenli düzenekle ilke incelenebilir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Ölçüt, birim ve koşulları sabitleyip tekrarlı güvenli ölçüm yapmak.”. Yüksek ağırlık güvenli olmayan rafa konuyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Sürtünme tahmini ölçüm sonucu sanılıyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.",
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Aynı koşul ve ölçü birimi karşılaştırmayı anlamlı kılar; değişken koşullar farkın nedenini belirsizleştirir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Ham ölçümle yorumu ayırarak bulguyu tabloya kaydetmek.”. Sürtünme tahmini ölçüm sonucu sanılıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Araç kütlesi iki denemede değişmiş. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Nitel izlenimi ölçülmüş nicel veri gibi yazmak.",
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Ham kayıt ile çıkarım ayrı tutulursa sonuçların dayanağı görünür olur. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Beklenmeyen farkta değişken ve ölçüm hatasını kontrol etmek.”. Araç kütlesi iki denemede değişmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Ürünleri Mühendislik Açısından İnceleme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Ölçüm sonuçları ortalama almadan yorumlanmış. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Koşulları belirtmeden sonuçları doğrudan kıyaslamak.",
+      "Güvenlik sınırını aşan yük ve hızla deneme yapmak.",
+      "Yalnız ilk denemeye göre fiziksel nedeni kesin ilan etmek.",
+      "İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Beklenmeyen veri hata, değişken veya gerçek bir etki gösterebilir; tekrar ve kontrol gerekir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “İncelemeyi tehlike oluşturmayan sınıf koşullarında yürütmek.”. Ölçüm sonuçları ortalama almadan yorumlanmış. bilgisi bu gerekçeyi sınar."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

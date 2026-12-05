@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yapay Zekâ Kullanım Alanları ve Alt Dalları – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Yapay zekâ uygulamalarını görev, girdi, model ve çıktı üzerinden ayırt et.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>5. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/5-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/5-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/5-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/5-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/5-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/5-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">‹ 5. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🤖</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="5. Sınıf Bilişim Teknolojileri ve Yazılım">Yapay Zekâ Kullanım Alanları ve Alt Dalları</h1></div>
+      <p>Yapay zekâ uygulamalarını görev, girdi, model ve çıktı üzerinden ayırt et.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Yapay zekâ bir uygulamanın göreviyle anlaşılır. Telefon kamerası fotoğraftaki nesneleri tanıyabilir, metin aracı bir cümleyi başka dile çevirebilir, kütüphane sistemi benzer kitaplar önerebilir. Tarlada sensörlerden gelen veriler sulama zamanını tahmin etmeye yardımcı olabilir. Sağlık alanında bir görüntüyü uzmanın incelemesine sunan sistemler de vardır. Karar ve sorumluluk insanlarda kalır. YZ sonuçlarını kendi başına sağlık önerisi veya kesin karar olarak kullanma.</p><p>Makine öğrenmesi, örnek veriden bir örüntü veya tahmin kuralı öğrenen yöntemleri kapsar. Derin öğrenme bunun bazı sistemlerde kullanılan bir türüdür. Bilgisayarlı görü görüntü ve videodan bilgi çıkarmaya, doğal dil işleme insan dilindeki yazı ve konuşma ile çalışmaya odaklanır. Konuşma tanıma sesi yazıya çevirebilir. Robotik, fiziksel hareket ve algıyla ilgilenir; robot sabit komutla da çalışabilir. Üretken yapay zekâ yeni yazı, görsel ya da ses üretmeye yönelik sistemlerdir. Bir üründe birden çok yöntem bulunabilir.</p><p>Girdi, model ve çıktı arasındaki yolu bir yaprak tanıma örneğinde izle. Kamera fotoğrafı alır (girdi), bir model resimdeki örüntüleri işler, tür önerisi üretir (çıktı). Fotoğraflar yanlış etiketlendiyse modelin sınavı bozulabilir. Gözlem yaparken eğitim örneklerini ve yeni sınama örneklerini ayır. Başarıyı örneğin kaç doğru sınıflandırma yapıldığına bakarak, hata türü ve kullanılan koşullarla birlikte yorumla.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="YZ uygulaması nasıl çalışır?. Girdi: Sistem fotoğraf veya metin alır. · Model: Öğrenilen örüntülerle veriyi işler. · Çıktı: Etiket, tahmin veya içerik döndürür. · Değerlendirme: Sonucu yeni örnekler ve kanıtla incele."><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">YZ uygulaması nasıl çalışır?</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Girdi</text><text x="29" y="83" fill="#193649" font-size="13">Sistem fotoğraf veya metin alır.</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Model</text><text x="29" y="171" fill="#193649" font-size="13">Öğrenilen örüntülerle veriyi işler.</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Çıktı</text><text x="29" y="259" fill="#193649" font-size="13">Etiket, tahmin veya içerik döndürür.</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Değerlendirme</text><text x="29" y="347" fill="#193649" font-size="13">Sonucu yeni örnekler ve kanıtla incele.</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>YZ uygulaması nasıl çalışır?. Girdi: Sistem fotoğraf veya metin alır. · Model: Öğrenilen örüntülerle veriyi işler. · Çıktı: Etiket, tahmin veya içerik döndürür. · Değerlendirme: Sonucu yeni örnekler ve kanıtla incele.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Makine öğrenmesi</th><td>Sistemin örneklerden örüntü ve tahmin ilişkisi öğrenmesi</td></tr><tr><th scope='row'>Derin öğrenme</th><td>Çok katmanlı ağlar kullanan bir makine öğrenmesi ailesi</td></tr><tr><th scope='row'>Bilgisayarlı görü</th><td>Görüntü ve videodan bilgi çıkarma alanı</td></tr><tr><th scope='row'>Doğal dil işleme</th><td>Yazı ve konuşmadaki insan diliyle çalışma alanı</td></tr><tr><th scope='row'>Konuşma tanıma</th><td>İnsan sesini sözcük veya yazı biçiminde çözme</td></tr><tr><th scope='row'>İçerik üretimi</th><td>Önceki örüntülere dayanarak yeni metin, görsel veya ses oluşturma</td></tr><tr><th scope='row'>Robotik</th><td>Algı ve harekete sahip fiziksel aygıtlarla çalışma</td></tr><tr><th scope='row'>Öneri sistemi</th><td>Önceki seçim ve ilgiye göre yeni ürün veya içerik önerebilme</td></tr><tr><th scope='row'>Girdi</th><td>Uygulamanın işlemek için aldığı bilgi</td></tr><tr><th scope='row'>Etiket</th><td>Bir örneğin neyi temsil ettiğini gösteren açıklama</td></tr><tr><th scope='row'>Tahmin</th><td>Modelin yeni örnek hakkında ürettiği olası sonuç</td></tr><tr><th scope='row'>Değerlendirme verisi</th><td>Model eğitildikten sonra başarısına bakmak için ayrılan örnekler</td></tr><tr><th scope='row'>Veri kalitesi</th><td>Örneğin doğru etiket, uygunluk ve çeşitlilik taşıması</td></tr><tr><th scope='row'>İnsan denetimi</th><td>Öneriyi bir insanın inceleyip bağlama göre karar vermesi</td></tr><tr><th scope='row'>Kullanım alanı</th><td>Teknolojinin hangi işi ve sektörü desteklediği</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Uygulama 1</h3><p>Üç uygulamayı ayır</p><ol><li>Çeviri, resim tanıma ve öykü yazmayı yaz</li><li>Her birinin girdisini seç</li><li>Çıktı türünü işaretle</li></ol><p><strong>Sonuç</strong> Dil, görüntü tanıma ve içerik üretimi farklı sonuçlar verir.</p><h3>Uygulama 2</h3><p>Yaprak kartı etiketle</p><ol><li>İki yaprak çiz</li><li>Türleri kurgusal adla etiketle</li><li>Üçüncü kartı ayırıp ölçütü dene</li></ol><p><strong>Sonuç</strong> Üçüncü kart modeli değerlendirmek için yeni olmalıdır.</p><h3>Uygulama 3</h3><p>Öneri listesini kontrol et</p><ol><li>Sevdiğin kurgusal kitap türünü yaz</li><li>Gelen listeyi gözden geçir</li><li>Bir seçimi neden onaylamadığını açıkla</li></ol><p><strong>Sonuç</strong> İnsan kararı otomatik önerinin yerine geçmez.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<h3>Problemi çöz</h3><p>Bir okuldaki kitap öneri aracını kâğıtla canlandır.</p><ol><li>Üç örnek tercih kartı yap</li><li>Bir kural türet</li><li>Yeni öğrencinin kurgusal kartına öneri üret</li><li>Hata koşulunu yaz</li></ol><details><summary>Örnek çözüm ve kontrol</summary><p>Doğa ve çizim kitabı seven örneğe ilgili kitap önerilebilir, bu seçim kesin tercih değildir.</p><p>Girdi, yöntem ve değerlendirme.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Makine öğrenmesi ile derin öğrenme ilişkisini açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Derin öğrenme, çok katmanlı ağ kullanan makine öğrenmesi türüdür. Her öğrenen sistem derin öğrenme kullanmaz.</p><p>Alt dal ilişkisi ve sınır.</p></details><p>Bir robota sahip olmak neden otomatik olarak YZ kullanmak demek değildir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Robot önceden yazılmış bir hareket dizisini tekrar edebilir. Öğrenme veya yeni girdiye tahmin, ayrıca incelenir.</p><p>Sabit komut ve öğrenme farkı.</p></details><p>Bir sınıflandırma sonucunu daha güvenilir incelemek için ne yaparsın?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Eğitimde görülmemiş farklı örnekleri kullanırım, doğru ve yanlışları sayarım ve hata koşullarını yazarım.</p><p>Yeni örnek, kayıt ve koşul.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<p>Robotu sırf hareket ettiği için öğrenen araç sanma. Eğitim ve değerlendirme örneklerini karıştırma.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li aria-current="page">Yapay Zekâ Kullanım Alanları ve Alt Dalları</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/yapay-zekada-guvenlik/">Yapay Zekâda Güvenlik</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/yapay-zeka-degerlendirme/">Yapay Zekâ · Tema Değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/678">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 53–58</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Yapay zekâ uygulamalarını görev, girdi, model ve çıktı üzerinden ayırt et.</li>
+            <li>Robotu sırf hareket ettiği için öğrenen araç sanma. Eğitim ve değerlendirme örneklerini karıştırma.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Sistemin örneklerden örüntü ve tahmin ilişkisi öğrenmesi Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Makine öğrenmesi",
+      "Bilgisayarlı görü",
+      "Veri kalitesi",
+      "İçerik üretimi"
+    ],
+    "dogru": 0,
+    "aciklama": "Sistemin örneklerden örüntü ve tahmin ilişkisi öğrenmesi. Model, örneklerden ilişki çıkarmaktadır."
+  },
+  {
+    "soru": "Çok katmanlı ağlar kullanan bir makine öğrenmesi ailesi Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Derin öğrenme",
+      "Kullanım alanı",
+      "Robotik",
+      "Konuşma tanıma"
+    ],
+    "dogru": 0,
+    "aciklama": "Çok katmanlı ağlar kullanan bir makine öğrenmesi ailesi. Derin öğrenme makine öğrenmesinin alt türlerinden biridir."
+  },
+  {
+    "soru": "Görüntü ve videodan bilgi çıkarma alanı Hangi terimle karşılanır?",
+    "secenekler": [
+      "Robotik",
+      "Öneri sistemi",
+      "İnsan denetimi",
+      "Bilgisayarlı görü"
+    ],
+    "dogru": 3,
+    "aciklama": "Görüntü ve videodan bilgi çıkarma alanı. Görüntüden nesne bilgisi çıkarılmıştır."
+  },
+  {
+    "soru": "Yazı ve konuşmadaki insan diliyle çalışma alanı Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Doğal dil işleme",
+      "Konuşma tanıma",
+      "Derin öğrenme",
+      "Bilgisayarlı görü"
+    ],
+    "dogru": 0,
+    "aciklama": "Yazı ve konuşmadaki insan diliyle çalışma alanı. Çeviri dil verisini girdi ve çıktı alır."
+  },
+  {
+    "soru": "İnsan sesini sözcük veya yazı biçiminde çözme Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Bilgisayarlı görü",
+      "Konuşma tanıma",
+      "İçerik üretimi",
+      "Robotik"
+    ],
+    "dogru": 1,
+    "aciklama": "İnsan sesini sözcük veya yazı biçiminde çözme. Ses bilgisi yazılı sözcüklere dönüştürülür."
+  },
+  {
+    "soru": "Önceki örüntülere dayanarak yeni metin, görsel veya ses oluşturma Hangi terimle karşılanır?",
+    "secenekler": [
+      "Konuşma tanıma",
+      "Girdi",
+      "İçerik üretimi",
+      "Doğal dil işleme"
+    ],
+    "dogru": 2,
+    "aciklama": "Önceki örüntülere dayanarak yeni metin, görsel veya ses oluşturma. Araç sınıf etiketi yerine yeni bir metin üretiyor."
+  },
+  {
+    "soru": "Algı ve harekete sahip fiziksel aygıtlarla çalışma Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Etiket",
+      "Değerlendirme verisi",
+      "İçerik üretimi",
+      "Robotik"
+    ],
+    "dogru": 3,
+    "aciklama": "Algı ve harekete sahip fiziksel aygıtlarla çalışma. Robotun fiziksel hareketi ve algısı inceleniyor; her robot öğrenen model kullanmayabilir."
+  },
+  {
+    "soru": "Önceki seçim ve ilgiye göre yeni ürün veya içerik önerebilme Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Öneri sistemi",
+      "Tahmin",
+      "Etiket",
+      "Değerlendirme verisi"
+    ],
+    "dogru": 0,
+    "aciklama": "Önceki seçim ve ilgiye göre yeni ürün veya içerik önerebilme. Sonuç öğrenci adına karar değil, olası öneridir."
+  },
+  {
+    "soru": "Uygulamanın işlemek için aldığı bilgi Hangi terimle karşılanır?",
+    "secenekler": [
+      "Robotik",
+      "İçerik üretimi",
+      "Konuşma tanıma",
+      "Girdi"
+    ],
+    "dogru": 3,
+    "aciklama": "Uygulamanın işlemek için aldığı bilgi. Fotoğraf işlemden önce alınan veridir."
+  },
+  {
+    "soru": "Bir örneğin neyi temsil ettiğini gösteren açıklama Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Etiket",
+      "Kullanım alanı",
+      "Tahmin",
+      "Değerlendirme verisi"
+    ],
+    "dogru": 0,
+    "aciklama": "Bir örneğin neyi temsil ettiğini gösteren açıklama. Etiket modelin hangi örneği neyle eşleştireceğini açıklar."
+  },
+  {
+    "soru": "Modelin yeni örnek hakkında ürettiği olası sonuç Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Makine öğrenmesi",
+      "Etiket",
+      "Değerlendirme verisi",
+      "Tahmin"
+    ],
+    "dogru": 3,
+    "aciklama": "Modelin yeni örnek hakkında ürettiği olası sonuç. Bu sonuç kanıt değil, sınıf için tahmindir."
+  },
+  {
+    "soru": "Model eğitildikten sonra başarısına bakmak için ayrılan örnekler Hangi terimle karşılanır?",
+    "secenekler": [
+      "Makine öğrenmesi",
+      "Derin öğrenme",
+      "Tahmin",
+      "Değerlendirme verisi"
+    ],
+    "dogru": 3,
+    "aciklama": "Model eğitildikten sonra başarısına bakmak için ayrılan örnekler. Ayrı veri modelin yeni örneklerdeki davranışını gösterir."
+  },
+  {
+    "soru": "Örneğin doğru etiket, uygunluk ve çeşitlilik taşıması Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Makine öğrenmesi",
+      "Bilgisayarlı görü",
+      "Veri kalitesi",
+      "Etiket"
+    ],
+    "dogru": 2,
+    "aciklama": "Örneğin doğru etiket, uygunluk ve çeşitlilik taşıması. Öğrenme sonuçları verilen verinin niteliğinden etkilenir."
+  },
+  {
+    "soru": "Öneriyi bir insanın inceleyip bağlama göre karar vermesi Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Veri kalitesi",
+      "İnsan denetimi",
+      "Bilgisayarlı görü",
+      "Makine öğrenmesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Öneriyi bir insanın inceleyip bağlama göre karar vermesi. Sistem çıktısı insan değerlendirmesini ortadan kaldırmaz."
+  },
+  {
+    "soru": "Teknolojinin hangi işi ve sektörü desteklediği Hangi terimle karşılanır?",
+    "secenekler": [
+      "Makine öğrenmesi",
+      "Veri kalitesi",
+      "Kullanım alanı",
+      "Derin öğrenme"
+    ],
+    "dogru": 2,
+    "aciklama": "Teknolojinin hangi işi ve sektörü desteklediği. Yöntem benzer olsa da kullanım hedefi ve ortamı farklıdır."
+  },
+  {
+    "soru": "Bir araç önceki kitap seçimlerine göre yeni öneriler üretmeyi öğreniyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Makine öğrenmesi",
+      "İçerik üretimi",
+      "Veri kalitesi",
+      "Bilgisayarlı görü"
+    ],
+    "dogru": 0,
+    "aciklama": "Model, örneklerden ilişki çıkarmaktadır."
+  },
+  {
+    "soru": "Araştırma notunda katmanlı modelin ses ve görüntüyü tanımada kullanıldığı açıklanıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Kullanım alanı",
+      "Konuşma tanıma",
+      "Robotik",
+      "Derin öğrenme"
+    ],
+    "dogru": 3,
+    "aciklama": "Derin öğrenme makine öğrenmesinin alt türlerinden biridir."
+  },
+  {
+    "soru": "Program sınıftaki kurgusal resimde bir geri dönüşüm kutusunu işaretliyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "İnsan denetimi",
+      "Öneri sistemi",
+      "Bilgisayarlı görü",
+      "Robotik"
+    ],
+    "dogru": 2,
+    "aciklama": "Görüntüden nesne bilgisi çıkarılmıştır."
+  },
+  {
+    "soru": "Uygulama bir paragrafı farklı dile çeviriyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Derin öğrenme",
+      "Konuşma tanıma",
+      "Doğal dil işleme",
+      "Bilgisayarlı görü"
+    ],
+    "dogru": 2,
+    "aciklama": "Çeviri dil verisini girdi ve çıktı alır."
+  },
+  {
+    "soru": "Mikrofona okunan cümle ekranda yazılı hâle geliyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Robotik",
+      "Konuşma tanıma",
+      "İçerik üretimi",
+      "Bilgisayarlı görü"
+    ],
+    "dogru": 1,
+    "aciklama": "Ses bilgisi yazılı sözcüklere dönüştürülür."
+  },
+  {
+    "soru": "Bir araç kurgusal bir orman için farklı betimlemeler yazıyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Konuşma tanıma",
+      "Doğal dil işleme",
+      "İçerik üretimi",
+      "Girdi"
+    ],
+    "dogru": 2,
+    "aciklama": "Araç sınıf etiketi yerine yeni bir metin üretiyor."
+  },
+  {
+    "soru": "Bir robot sensörü yakındaki nesneyi algılayıp yön değiştiriyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "İçerik üretimi",
+      "Robotik",
+      "Etiket",
+      "Değerlendirme verisi"
+    ],
+    "dogru": 1,
+    "aciklama": "Robotun fiziksel hareketi ve algısı inceleniyor; her robot öğrenen model kullanmayabilir."
+  },
+  {
+    "soru": "Kütüphane aracı sevilen konulara benzer üç kitap listeliyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Etiket",
+      "Öneri sistemi",
+      "Değerlendirme verisi",
+      "Tahmin"
+    ],
+    "dogru": 1,
+    "aciklama": "Sonuç öğrenci adına karar değil, olası öneridir."
+  },
+  {
+    "soru": "Modelin önüne yeni bir yaprak fotoğrafı veriliyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "İçerik üretimi",
+      "Robotik",
+      "Konuşma tanıma",
+      "Girdi"
+    ],
+    "dogru": 3,
+    "aciklama": "Fotoğraf işlemden önce alınan veridir."
+  },
+  {
+    "soru": "Eğitim kartlarına «gölge», «güneş» veya «bilinmiyor» adları yazılıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Kullanım alanı",
+      "Değerlendirme verisi",
+      "Etiket",
+      "Tahmin"
+    ],
+    "dogru": 2,
+    "aciklama": "Etiket modelin hangi örneği neyle eşleştireceğini açıklar."
+  },
+  {
+    "soru": "Daha önce görmediği çizim için araç «meşe» öneriyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Değerlendirme verisi",
+      "Tahmin",
+      "Etiket",
+      "Makine öğrenmesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu sonuç kanıt değil, sınıf için tahmindir."
+  },
+  {
+    "soru": "Projede daha önce gösterilmeyen kartlardan ayrı paket oluşturuluyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Makine öğrenmesi",
+      "Tahmin",
+      "Değerlendirme verisi",
+      "Derin öğrenme"
+    ],
+    "dogru": 2,
+    "aciklama": "Ayrı veri modelin yeni örneklerdeki davranışını gösterir."
+  },
+  {
+    "soru": "Bir model için yanlış adlandırılmış yaprak kartları düzeltiliyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Bilgisayarlı görü",
+      "Makine öğrenmesi",
+      "Veri kalitesi",
+      "Etiket"
+    ],
+    "dogru": 2,
+    "aciklama": "Öğrenme sonuçları verilen verinin niteliğinden etkilenir."
+  },
+  {
+    "soru": "Bir görevli otomatik sınıflandırma sonucundaki belirsiz görüntüleri yeniden inceliyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Makine öğrenmesi",
+      "İnsan denetimi",
+      "Veri kalitesi",
+      "Bilgisayarlı görü"
+    ],
+    "dogru": 1,
+    "aciklama": "Sistem çıktısı insan değerlendirmesini ortadan kaldırmaz."
+  },
+  {
+    "soru": "Aynı görsel tanıma yöntemi tarımda yaprak, ulaşımda yol işareti için kullanılıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Makine öğrenmesi",
+      "Kullanım alanı",
+      "Derin öğrenme",
+      "Veri kalitesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Yöntem benzer olsa da kullanım hedefi ve ortamı farklıdır."
+  },
+  {
+    "soru": "Bir görüntü modeli yuvarlak taşa «portakal» diyor. Eğitimde her yuvarlak örnek meyve olarak etiketlenmiş. Hangi değişiklik ayrımı güçlendirebilir?",
+    "secenekler": [
+      "Değerlendirmeyi yalnız eski eğitim resimleriyle yapmak",
+      "Var olan portakal görsellerini aynı açıyla tekrar etmek",
+      "Taş görüntüsüne gerçek olmayan bir portakal etiketi koymak",
+      "Farklı açılardan hem yuvarlak meyveler hem yuvarlak meyve olmayan örnekler eklemek"
+    ],
+    "dogru": 3,
+    "aciklama": "Ayırıcı özellik için iki taraftan da benzer biçimli örnekler gerekir. Yoksa model yanlış ipucuna dayanabilir."
+  },
+  {
+    "soru": "Bir araç sesli cümleden yazı çıkarıyor, sonra yazıyı Fransızcaya çeviriyor. Bu iki adım nasıl açıklanır?",
+    "secenekler": [
+      "Önce robotik hareket, sonra bilgisayarlı görü kullanılır",
+      "Ses, yalnız bir vektör çizimi biçiminde dönüştürülür",
+      "İki adımın da tek görevi fotoğraf sınıflandırmaktır",
+      "Önce konuşma tanıma, sonra doğal dilde çeviri yürütülür"
+    ],
+    "dogru": 3,
+    "aciklama": "Birinci işlem ses ile sözcükleri ilişkilendirir, ikinci işlem yazıyı bir dilden ötekine çevirir."
+  },
+  {
+    "soru": "Aynı görüntü tanıma yöntemi tarlada yaprak hasarını, fabrikada kırık parçayı işaretliyor. Hangi çıkarım daha uygun?",
+    "secenekler": [
+      "Aynı yöntem kullanılması iki ürünün aynı hataları yapacağını kanıtlar",
+      "Her iki uygulama da zorunlu olarak insan adına son kararı verir",
+      "Alt alan benzer, görev ve veri bağlamı farklıdır",
+      "Yöntem aynıysa iki ortamın örnekleri eşdeğerdir"
+    ],
+    "dogru": 2,
+    "aciklama": "İkisi görüntüden çıkarım yapabilir. Hangi nesne, ortam ve veri kullanıldığı görevlerinin farklı olduğu anlamına gelir."
+  },
+  {
+    "soru": "I. Uygulama bir paragrafı farklı dile çeviriyor.\nII. Modelin önüne yeni bir yaprak fotoğrafı veriliyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Bilgisayarlı görü. II — Girdi.",
+      "I — Girdi. II — Doğal dil işleme.",
+      "I — Doğal dil işleme. II — Konuşma tanıma.",
+      "I — Doğal dil işleme. II — Girdi."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Çeviri dil verisini girdi ve çıktı alır. II. Fotoğraf işlemden önce alınan veridir."
+  },
+  {
+    "soru": "I. Mikrofona okunan cümle ekranda yazılı hâle geliyor.\nII. Projede daha önce gösterilmeyen kartlardan ayrı paket oluşturuluyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Konuşma tanıma. II — Değerlendirme verisi.",
+      "I — Konuşma tanıma. II — Robotik.",
+      "I — Bilgisayarlı görü. II — Değerlendirme verisi.",
+      "I — İçerik üretimi. II — Bilgisayarlı görü."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Ses bilgisi yazılı sözcüklere dönüştürülür. II. Ayrı veri modelin yeni örneklerdeki davranışını gösterir."
+  },
+  {
+    "soru": "I. Bir araç kurgusal bir orman için farklı betimlemeler yazıyor.\nII. Eğitim kartlarına «gölge», «güneş» veya «bilinmiyor» adları yazılıyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Etiket. II — Konuşma tanıma.",
+      "I — İçerik üretimi. II — Etiket.",
+      "I — Girdi. II — Etiket.",
+      "I — İçerik üretimi. II — Doğal dil işleme."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Araç sınıf etiketi yerine yeni bir metin üretiyor. II. Etiket modelin hangi örneği neyle eşleştireceğini açıklar."
+  },
+  {
+    "soru": "I. Bir robot sensörü yakındaki nesneyi algılayıp yön değiştiriyor.\nII. Projede daha önce gösterilmeyen kartlardan ayrı paket oluşturuluyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Etiket. II — Değerlendirme verisi.",
+      "I — Değerlendirme verisi. II — Robotik.",
+      "I — Robotik. II — İçerik üretimi.",
+      "I — Robotik. II — Değerlendirme verisi."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Robotun fiziksel hareketi ve algısı inceleniyor; her robot öğrenen model kullanmayabilir. II. Ayrı veri modelin yeni örneklerdeki davranışını gösterir."
+  },
+  {
+    "soru": "I. Kütüphane aracı sevilen konulara benzer üç kitap listeliyor.\nII. Aynı görsel tanıma yöntemi tarımda yaprak, ulaşımda yol işareti için kullanılıyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Tahmin. II — Kullanım alanı.",
+      "I — Öneri sistemi. II — Kullanım alanı.",
+      "I — Öneri sistemi. II — Değerlendirme verisi.",
+      "I — Etiket. II — Tahmin."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Sonuç öğrenci adına karar değil, olası öneridir. II. Yöntem benzer olsa da kullanım hedefi ve ortamı farklıdır."
+  },
+  {
+    "soru": "I. Modelin önüne yeni bir yaprak fotoğrafı veriliyor.\nII. Bir model için yanlış adlandırılmış yaprak kartları düzeltiliyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Girdi. II — Robotik.",
+      "I — Konuşma tanıma. II — Veri kalitesi.",
+      "I — Girdi. II — Veri kalitesi.",
+      "I — Veri kalitesi. II — İçerik üretimi."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Fotoğraf işlemden önce alınan veridir. II. Öğrenme sonuçları verilen verinin niteliğinden etkilenir."
+  },
+  {
+    "soru": "I. Eğitim kartlarına «gölge», «güneş» veya «bilinmiyor» adları yazılıyor.\nII. Aynı görsel tanıma yöntemi tarımda yaprak, ulaşımda yol işareti için kullanılıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Etiket. II — Kullanım alanı.",
+      "I — Kullanım alanı. II — Etiket.",
+      "I — Tahmin. II — Kullanım alanı.",
+      "I — Etiket. II — Değerlendirme verisi."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Etiket modelin hangi örneği neyle eşleştireceğini açıklar. II. Yöntem benzer olsa da kullanım hedefi ve ortamı farklıdır."
+  },
+  {
+    "soru": "I. Daha önce görmediği çizim için araç «meşe» öneriyor.\nII. Program sınıftaki kurgusal resimde bir geri dönüşüm kutusunu işaretliyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Tahmin. II — Değerlendirme verisi.",
+      "I — Makine öğrenmesi. II — Bilgisayarlı görü.",
+      "I — Tahmin. II — Bilgisayarlı görü.",
+      "I — Etiket. II — Makine öğrenmesi."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Bu sonuç kanıt değil, sınıf için tahmindir. II. Görüntüden nesne bilgisi çıkarılmıştır."
+  },
+  {
+    "soru": "I. Projede daha önce gösterilmeyen kartlardan ayrı paket oluşturuluyor.\nII. Bir araç önceki kitap seçimlerine göre yeni öneriler üretmeyi öğreniyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Makine öğrenmesi. II — Derin öğrenme.",
+      "I — Değerlendirme verisi. II — Veri kalitesi.",
+      "I — Tahmin. II — Makine öğrenmesi.",
+      "I — Değerlendirme verisi. II — Makine öğrenmesi."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Ayrı veri modelin yeni örneklerdeki davranışını gösterir. II. Model, örneklerden ilişki çıkarmaktadır."
+  },
+  {
+    "soru": "I. Bir model için yanlış adlandırılmış yaprak kartları düzeltiliyor.\nII. Program sınıftaki kurgusal resimde bir geri dönüşüm kutusunu işaretliyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Bilgisayarlı görü. II — Veri kalitesi.",
+      "I — Veri kalitesi. II — Bilgisayarlı görü.",
+      "I — Makine öğrenmesi. II — Bilgisayarlı görü.",
+      "I — Veri kalitesi. II — Etiket."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Öğrenme sonuçları verilen verinin niteliğinden etkilenir. II. Görüntüden nesne bilgisi çıkarılmıştır."
+  },
+  {
+    "soru": "I. Bir görevli otomatik sınıflandırma sonucundaki belirsiz görüntüleri yeniden inceliyor.\nII. Bir araç kurgusal bir orman için farklı betimlemeler yazıyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — İnsan denetimi. II — İçerik üretimi.",
+      "I — Makine öğrenmesi. II — İçerik üretimi.",
+      "I — Veri kalitesi. II — Makine öğrenmesi.",
+      "I — İnsan denetimi. II — Bilgisayarlı görü."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Sistem çıktısı insan değerlendirmesini ortadan kaldırmaz. II. Araç sınıf etiketi yerine yeni bir metin üretiyor."
+  },
+  {
+    "soru": "I. Aynı görsel tanıma yöntemi tarımda yaprak, ulaşımda yol işareti için kullanılıyor.\nII. Uygulama bir paragrafı farklı dile çeviriyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Doğal dil işleme. II — Derin öğrenme.",
+      "I — Kullanım alanı. II — Makine öğrenmesi.",
+      "I — Kullanım alanı. II — Doğal dil işleme.",
+      "I — Veri kalitesi. II — Doğal dil işleme."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Yöntem benzer olsa da kullanım hedefi ve ortamı farklıdır. II. Çeviri dil verisini girdi ve çıktı alır."
+  },
+  {
+    "soru": "A araç metni başka dile çeviriyor. B araç sesli cümleyi yazıya çeviriyor.\nA hangi alt alana örnektir?",
+    "secenekler": [
+      "Doğal dil işleme",
+      "İçerik üretimi",
+      "Robotik",
+      "Bilgisayarlı görü"
+    ],
+    "dogru": 0,
+    "aciklama": "Çeviri doğal dilde iki farklı dil arasında çalışma gerektirir."
+  },
+  {
+    "soru": "A araç metni başka dile çeviriyor. B araç sesli cümleyi yazıya çeviriyor.\nB’nin öne çıkan görevi nedir?",
+    "secenekler": [
+      "Bilgisayarlı görü",
+      "Doğal dil işleme",
+      "Öneri sistemi",
+      "Konuşma tanıma"
+    ],
+    "dogru": 3,
+    "aciklama": "B konuşma sinyalini metne dönüştürür."
+  },
+  {
+    "soru": "Bir okul modeli önce yaprak fotoğrafı alıyor, sonra «çam olabilir» diyor.\nFotoğraf hangi aşamadır?",
+    "secenekler": [
+      "Girdi",
+      "Değerlendirme verisi",
+      "Tahmin",
+      "Etiket"
+    ],
+    "dogru": 0,
+    "aciklama": "Fotoğraf sisteme girdi olarak verilir."
+  },
+  {
+    "soru": "Bir okul modeli önce yaprak fotoğrafı alıyor, sonra «çam olabilir» diyor.\n«Çam olabilir» ifadesi hangi sonuç türüdür?",
+    "secenekler": [
+      "Değerlendirme verisi",
+      "İnsan denetimi",
+      "Girdi",
+      "Tahmin"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu bir tür önerisidir ve yanlış çıkabilir."
+  },
+  {
+    "soru": "İki sistem: biri yeni öykü yazıyor, diğeri eldeki fotoğrafın türünü ayırıyor.\nİlk sistemin ayırt edici görevi hangisidir?",
+    "secenekler": [
+      "Bilgisayarlı görü",
+      "Robotik",
+      "Öneri sistemi",
+      "İçerik üretimi"
+    ],
+    "dogru": 3,
+    "aciklama": "Sistem yeni metin üretiyor."
+  },
+  {
+    "soru": "İki sistem: biri yeni öykü yazıyor, diğeri eldeki fotoğrafın türünü ayırıyor.\nİkincinin temel alanı nedir?",
+    "secenekler": [
+      "İçerik üretimi",
+      "Robotik",
+      "Bilgisayarlı görü",
+      "Konuşma tanıma"
+    ],
+    "dogru": 2,
+    "aciklama": "İkincisi görüntüden tür bilgisi çıkarıyor."
+  },
+  {
+    "soru": "Tarlada bir yaprak modeli kullanılıyor. Veri kartlarının bazılarına yanlış tür adı yazılmış.\nNeyi düzeltmek önce gelir?",
+    "secenekler": [
+      "Öneri sistemi",
+      "Tahmin",
+      "Veri kalitesi",
+      "Girdi"
+    ],
+    "dogru": 2,
+    "aciklama": "Yanlış etiket modelin öğrenme girdisinin niteliğini bozar."
+  },
+  {
+    "soru": "Tarlada bir yaprak modeli kullanılıyor. Veri kartlarının bazılarına yanlış tür adı yazılmış.\nYeni hata ölçümü için hangi örnek gerekir?",
+    "secenekler": [
+      "İçerik üretimi",
+      "Değerlendirme verisi",
+      "Etiket",
+      "Veri kalitesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Eğitimden ayrı örneklerle yeni duruma uyum görülür."
+  },
+  {
+    "soru": "Bir robot her tıklamada aynı yolu izliyor. Bir öneri aracı önceki seçimlere göre değişen liste veriyor.\nRobotun hangi özelliği tek başına YZ kanıtı sayılmaz?",
+    "secenekler": [
+      "Farklı veriye göre tahmin üretmesi",
+      "Önceden yazılmış sabit hareketi",
+      "Sınıflandırmayı örneklerle öğrenmesi",
+      "Yeni örnekten düzen çıkarması"
+    ],
+    "dogru": 1,
+    "aciklama": "Sabit komut, öğrenen model gerektirmeyebilir."
+  },
+  {
+    "soru": "Bir robot her tıklamada aynı yolu izliyor. Bir öneri aracı önceki seçimlere göre değişen liste veriyor.\nİkinci aracın işlevi nedir?",
+    "secenekler": [
+      "Öneri sistemi",
+      "İçerik üretimi",
+      "Konuşma tanıma",
+      "Robotik"
+    ],
+    "dogru": 0,
+    "aciklama": "Önceki seçim bilgisiyle yeni içerik öneriliyor."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mühendislik Tasarımını Ürüne Dönüştürme – 8. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Mühendislik ve tasarım ölçütlerini kullanarak taslak hazırlar, güvenli prototip üretir ve değerlendirir.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>8. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/8-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/8-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/turkce/8-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/8-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/8-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a href="/ortaokul/inkilap-tarihi/8-sinif/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>İnkılap</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">‹ 8. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">⚙️</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Mühendislik Tasarımını Ürüne Dönüştürme</h1></div>
+      <p>Mühendislik ve tasarım ölçütlerini kullanarak taslak hazırlar, güvenli prototip üretir ve değerlendirir.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Mühendislik tasarım süreci tek yönlü bir tarif değildir; deneme bulgusu önceki kararlara geri dönmeyi gerektirebilir. Problem tanımı, araştırma, ölçüt ve sınırlılıkları belirleme, fikir üretme, seçim, taslak, prototip, test ve iyileştirme adımları birbirine bağlıdır.</p>
+<p>Taslakta ürünün görünüşü kadar ölçü, bağlantı, hareket ve malzeme de gösterilir. Prototip, soruyu sınamak için yapılır; her parçayı son ürüne benzetmek zorunda değildir. Örneğin köprü maketinde bağlantı türü test edilecekse yalnız bağlantı bölümü ayrıntılı hazırlanabilir. Denemede değiştirilen tek bir özellik, sonucun hangi karardan etkilendiğini anlamayı kolaylaştırır.</p>
+<p>Üretimde kesici ve sıcak araçlar öğretmen gözetimiyle kullanılır; uygun koruyucu malzeme, çalışma alanı ve temizlik gerekir. Prototipin taşıma veya elektrik güvenliği sınıf düzeyinin ötesindeyse tehlikeli deneme yapılmaz. Test sonucu, hata ve sonraki düzenleme ürün dosyasına eklenir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/8/8-5-4.svg" width="760" height="330" alt="Problem, araştırma, seçenek, taslak, prototip, sınama ve iyileştirme halkası." loading="lazy" style="min-width:600px;display:block;max-width:none;width:100%;height:auto;margin:auto"></div><figcaption>Mühendislik tasarım döngüsü <a href="/ortak/img/teknoloji/8/8-5-4.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Kâğıt helikopter kanat uzunluğu değiştirilerek düşme süresi karşılaştırılır.</li><li>Masa telefonu standında açı ve devrilme testi yapılır.</li><li>Su taşımayan oluk maketi eğim ve sızıntı ölçütleriyle iyileştirilir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Adım</th><th scope="col">Üretim kaydı</th></tr></thead><tbody><tr><th scope="row">Problem/ölçüt</th><td>Kullanıcı, başarı, sınır</td></tr><tr><th scope="row">Taslak</th><td>Ölçü ve işlev açıklaması</td></tr><tr><th scope="row">Prototip</th><td>Sınanacak özellik</td></tr><tr><th scope="row">Test</th><td>Koşul ve sonuç</td></tr><tr><th scope="row">Revizyon</th><td>Kanıta dayalı değişiklik</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Masa telefonu standı</h3><p>Telefonun farklı açılarda düşmeden durması, az malzemeyle sağlanmalı.</p><ol><li>Telefon boyutunu ve kullanım açısı gereksinimini ölç.</li><li>Üç ayak biçimi eskizle; malzeme ve güvenlik sınırını yaz.</li><li>Karton prototipte aynı telefon ağırlığını temsil eden güvenli test yükü kullan.</li><li>Her açıda devrilme ve kaymayı ölç; sonuçları not et.</li><li>Daha iyi sonucu veren biçimi yeniden çiz ve ikinci sürümle kıyasla.</li></ol><p><strong>Sonuç:</strong> Prototip sürümleri arasındaki kayıt, tasarım değişikliğinin etkisini açıklamayı sağlar.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<p>Kâğıt üzerinde bir üretim akış şeması kurun; her aşamada hangi kararı ve kanıtı kaydedeceğinizi ekleyin.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<p>Bir masa üstü ürün prototipi yapın; taslak, malzeme listesi, güvenli iş planı, iki test kaydı ve revizyon notu sunun.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Bir prototip neden son ürünün küçültülmüş kopyası olmak zorunda değildir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Prototip belirli bir tasarım sorusunu sınamak için hazırlanır. Yalnız tutuşu denenecekse kavrama parçası yeterli olabilir; gereksiz ayrıntı zaman ve malzeme tüketir.</p><p>Prototip amacının öğrenme/sınama olduğunu açıklar.</p></details><p>Aşağıdaki okul durumu için hangi ek bilgi ilk kararını değiştirebilir: Test koşulları iki prototipte farklı.? Açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Önce bu durumu yaşayan farklı kullanıcıların deneyimini ve kullanım koşullarını gözlerim. Önerdiğim değişikliği küçük prototipte dener, i̇ki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak. ölçütüne göre kaydederim. Yeni veri tahminimi desteklemiyorsa çözümü yeniden düzenlerim.</p><p>Kullanıcı kanıtı, ölçüt ve revizyon bağlantısı kurulur.</p></details><p>Şu ikinci durumda tasarım kararını nasıl sınarsın: Bir testte birden çok değişken aynı anda değişmiş.? Bir ölçüt ve beklenen gözlemi yaz.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Ölçülebilir bir ölçüt seçer ve deneme koşulunu sabit tutarım. Örneğin üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.; sonra gözlemi, yorumdan ayrı kaydeder ve örneklemin sınırını belirtirim.</p><p>Uygulanabilir ölçüt, gözlem ve yorum ayrımı belirtilir.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Prototip son ürüne tamamen benzemeli. <strong>Doğrusu:</strong> Sınanacak özelliği gösterecek kadar geliştirilir.</li><li><strong>Yanlış:</strong> Deneme sonucu kaydedilmeden tasarım düzeltilebilir. <strong>Doğrusu:</strong> Kayıt değişikliğin nedenini görünür kılar.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/muhendislik-ve-tasarim-iliskisi/">Mühendislik ve Tasarım İlişkisi</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/urunleri-muhendislik-acisindan-inceleme/">Ürünleri Mühendislik Açısından İnceleme</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/muhendislikte-sinirlar-ve-olcutler/">Tasarım Sürecinde Sınırlılıklar</a></li><li aria-current="page">Mühendislik Tasarımını Ürüne Dönüştürme</li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/muhendislik-ve-tasarim-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/teknoloji-tasarim-dersi/unite/1450">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Tasarım süreci geri beslemeli ve ölçüt odaklıdır.</li>
+            <li>Prototip belirli varsayımı sınar.</li>
+            <li>Güvenli üretim, test kaydı ve revizyon ürün dosyasına eklenir.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Kolay başlangıç kartında gözlem: Telefon standı farklı açıda devriliyor. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Prototip bir soruyu sınar; amaç net olunca zaman ve malzeme doğru özelliğe ayrılır. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.”. Telefon standı farklı açıda devriliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Kolay başlangıç kartında gözlem: Kâğıt helikopterin kanat uzunluğu değiştiriliyor. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Koşullar ve ölçüler karşılaştırılabilir değilse farkın nedeni tasarım değişikliği olmayabilir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.”. Kâğıt helikopterin kanat uzunluğu değiştiriliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Kolay başlangıç kartında gözlem: Köprü maketinde bağlantı gevşiyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Güvenli üretim planı kesik, yanık ve dağınıklık riskini azaltır; sınıf etkinliğinde gözetim şarttır. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.”. Köprü maketinde bağlantı gevşiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Kolay başlangıç kartında gözlem: Üretim adımı malzeme kesmeden başlıyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek."
+    ],
+    "dogru": 1,
+    "aciklama": "Başarısızlık kaydı tasarım öğrenmesinin parçasıdır ve sonraki kararın gerekçesini sağlar. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.”. Üretim adımı malzeme kesmeden başlıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Kolay başlangıç kartında gözlem: Test koşulları iki prototipte farklı. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak."
+    ],
+    "dogru": 1,
+    "aciklama": "Prototip bir soruyu sınar; amaç net olunca zaman ve malzeme doğru özelliğe ayrılır. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.”. Test koşulları iki prototipte farklı. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Kolay başlangıç kartında gözlem: Sıcak silikon öğrenci gözetimsiz kullanılıyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Koşullar ve ölçüler karşılaştırılabilir değilse farkın nedeni tasarım değişikliği olmayabilir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.”. Sıcak silikon öğrenci gözetimsiz kullanılıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Kolay başlangıç kartında gözlem: Prototipte hangi varsayımın sınandığı belli değil. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Güvenli üretim planı kesik, yanık ve dağınıklık riskini azaltır; sınıf etkinliğinde gözetim şarttır. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.”. Prototipte hangi varsayımın sınandığı belli değil. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Kolay başlangıç kartında gözlem: İkinci sürüm ilkinden ölçülmeden daha iyi ilan ediliyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Başarısızlık kaydı tasarım öğrenmesinin parçasıdır ve sonraki kararın gerekçesini sağlar. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.”. İkinci sürüm ilkinden ölçülmeden daha iyi ilan ediliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Kolay başlangıç kartında gözlem: Maket gerçek yükten çok az yük taşıyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek."
+    ],
+    "dogru": 1,
+    "aciklama": "Prototip bir soruyu sınar; amaç net olunca zaman ve malzeme doğru özelliğe ayrılır. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.”. Maket gerçek yükten çok az yük taşıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Kolay başlangıç kartında gözlem: İş akışında kullanıcı ölçüsü atlanmış. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Koşullar ve ölçüler karşılaştırılabilir değilse farkın nedeni tasarım değişikliği olmayabilir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.”. İş akışında kullanıcı ölçüsü atlanmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Kolay başlangıç kartında gözlem: Bir testte birden çok değişken aynı anda değişmiş. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek."
+    ],
+    "dogru": 2,
+    "aciklama": "Güvenli üretim planı kesik, yanık ve dağınıklık riskini azaltır; sınıf etkinliğinde gözetim şarttır. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.”. Bir testte birden çok değişken aynı anda değişmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Kolay başlangıç kartında gözlem: Ürün dosyasında başarısız deneme silinmiş. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Başarısızlık kaydı tasarım öğrenmesinin parçasıdır ve sonraki kararın gerekçesini sağlar. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.”. Ürün dosyasında başarısız deneme silinmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Kolay başlangıç kartında gözlem: Prototip aşamasında maliyet ve atık kaydediliyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Prototip bir soruyu sınar; amaç net olunca zaman ve malzeme doğru özelliğe ayrılır. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.”. Prototip aşamasında maliyet ve atık kaydediliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Kolay başlangıç kartında gözlem: Son ürün güvenliği ayrıca incelenmeden sergileniyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Koşullar ve ölçüler karşılaştırılabilir değilse farkın nedeni tasarım değişikliği olmayabilir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.”. Son ürün güvenliği ayrıca incelenmeden sergileniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Kolay başlangıç kartında gözlem: Telefon standı farklı açıda devriliyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Güvenli üretim planı kesik, yanık ve dağınıklık riskini azaltır; sınıf etkinliğinde gözetim şarttır. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.”. Telefon standı farklı açıda devriliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Orta düzey karşılaştırma durumunda: Kâğıt helikopterin kanat uzunluğu değiştiriliyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Başarısızlık kaydı tasarım öğrenmesinin parçasıdır ve sonraki kararın gerekçesini sağlar. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.”. Kâğıt helikopterin kanat uzunluğu değiştiriliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Orta düzey karşılaştırma durumunda: Köprü maketinde bağlantı gevşiyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek."
+    ],
+    "dogru": 2,
+    "aciklama": "Prototip bir soruyu sınar; amaç net olunca zaman ve malzeme doğru özelliğe ayrılır. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.”. Köprü maketinde bağlantı gevşiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Orta düzey karşılaştırma durumunda: Üretim adımı malzeme kesmeden başlıyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak."
+    ],
+    "dogru": 2,
+    "aciklama": "Koşullar ve ölçüler karşılaştırılabilir değilse farkın nedeni tasarım değişikliği olmayabilir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.”. Üretim adımı malzeme kesmeden başlıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Orta düzey karşılaştırma durumunda: Test koşulları iki prototipte farklı. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek."
+    ],
+    "dogru": 0,
+    "aciklama": "Güvenli üretim planı kesik, yanık ve dağınıklık riskini azaltır; sınıf etkinliğinde gözetim şarttır. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.”. Test koşulları iki prototipte farklı. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Orta düzey karşılaştırma durumunda: Sıcak silikon öğrenci gözetimsiz kullanılıyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Başarısızlık kaydı tasarım öğrenmesinin parçasıdır ve sonraki kararın gerekçesini sağlar. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.”. Sıcak silikon öğrenci gözetimsiz kullanılıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Orta düzey karşılaştırma durumunda: Prototipte hangi varsayımın sınandığı belli değil. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Prototip bir soruyu sınar; amaç net olunca zaman ve malzeme doğru özelliğe ayrılır. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.”. Prototipte hangi varsayımın sınandığı belli değil. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Orta düzey karşılaştırma durumunda: İkinci sürüm ilkinden ölçülmeden daha iyi ilan ediliyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Koşullar ve ölçüler karşılaştırılabilir değilse farkın nedeni tasarım değişikliği olmayabilir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.”. İkinci sürüm ilkinden ölçülmeden daha iyi ilan ediliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Orta düzey karşılaştırma durumunda: İş akışında kullanıcı ölçüsü atlanmış. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Güvenli üretim planı kesik, yanık ve dağınıklık riskini azaltır; sınıf etkinliğinde gözetim şarttır. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.”. İş akışında kullanıcı ölçüsü atlanmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Orta düzey karşılaştırma durumunda: Bir testte birden çok değişken aynı anda değişmiş. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Başarısızlık kaydı tasarım öğrenmesinin parçasıdır ve sonraki kararın gerekçesini sağlar. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.”. Bir testte birden çok değişken aynı anda değişmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Orta düzey karşılaştırma durumunda: Kesici alet çalışma alanında açık bırakılmış. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Prototip bir soruyu sınar; amaç net olunca zaman ve malzeme doğru özelliğe ayrılır. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.”. Kesici alet çalışma alanında açık bırakılmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Orta düzey karşılaştırma durumunda: Ürün dosyasında başarısız deneme silinmiş. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Koşullar ve ölçüler karşılaştırılabilir değilse farkın nedeni tasarım değişikliği olmayabilir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.”. Ürün dosyasında başarısız deneme silinmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Orta düzey karşılaştırma durumunda: Prototip aşamasında maliyet ve atık kaydediliyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Güvenli üretim planı kesik, yanık ve dağınıklık riskini azaltır; sınıf etkinliğinde gözetim şarttır. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.”. Prototip aşamasında maliyet ve atık kaydediliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Orta düzey karşılaştırma durumunda: Son ürün güvenliği ayrıca incelenmeden sergileniyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Başarısızlık kaydı tasarım öğrenmesinin parçasıdır ve sonraki kararın gerekçesini sağlar. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.”. Son ürün güvenliği ayrıca incelenmeden sergileniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Orta düzey karşılaştırma durumunda: Telefon standı farklı açıda devriliyor. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek."
+    ],
+    "dogru": 1,
+    "aciklama": "Prototip bir soruyu sınar; amaç net olunca zaman ve malzeme doğru özelliğe ayrılır. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.”. Telefon standı farklı açıda devriliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Orta düzey karşılaştırma durumunda: Kâğıt helikopterin kanat uzunluğu değiştiriliyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Koşullar ve ölçüler karşılaştırılabilir değilse farkın nedeni tasarım değişikliği olmayabilir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.”. Kâğıt helikopterin kanat uzunluğu değiştiriliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Zor düzeyde birden çok kısıt varken: Köprü maketinde bağlantı gevşiyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Güvenli üretim planı kesik, yanık ve dağınıklık riskini azaltır; sınıf etkinliğinde gözetim şarttır. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.”. Köprü maketinde bağlantı gevşiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Zor düzeyde birden çok kısıt varken: Üretim adımı malzeme kesmeden başlıyor. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Başarısızlık kaydı tasarım öğrenmesinin parçasıdır ve sonraki kararın gerekçesini sağlar. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.”. Üretim adımı malzeme kesmeden başlıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Zor düzeyde birden çok kısıt varken: Test koşulları iki prototipte farklı. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Prototip bir soruyu sınar; amaç net olunca zaman ve malzeme doğru özelliğe ayrılır. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.”. Test koşulları iki prototipte farklı. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Zor düzeyde birden çok kısıt varken: Prototipte hangi varsayımın sınandığı belli değil. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Koşullar ve ölçüler karşılaştırılabilir değilse farkın nedeni tasarım değişikliği olmayabilir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.”. Prototipte hangi varsayımın sınandığı belli değil. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Zor düzeyde birden çok kısıt varken: İkinci sürüm ilkinden ölçülmeden daha iyi ilan ediliyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Güvenli üretim planı kesik, yanık ve dağınıklık riskini azaltır; sınıf etkinliğinde gözetim şarttır. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.”. İkinci sürüm ilkinden ölçülmeden daha iyi ilan ediliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Zor düzeyde birden çok kısıt varken: Maket gerçek yükten çok az yük taşıyor. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek."
+    ],
+    "dogru": 2,
+    "aciklama": "Başarısızlık kaydı tasarım öğrenmesinin parçasıdır ve sonraki kararın gerekçesini sağlar. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.”. Maket gerçek yükten çok az yük taşıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Zor düzeyde birden çok kısıt varken: İş akışında kullanıcı ölçüsü atlanmış. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Prototip bir soruyu sınar; amaç net olunca zaman ve malzeme doğru özelliğe ayrılır. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.”. İş akışında kullanıcı ölçüsü atlanmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Zor düzeyde birden çok kısıt varken: Bir testte birden çok değişken aynı anda değişmiş. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Koşullar ve ölçüler karşılaştırılabilir değilse farkın nedeni tasarım değişikliği olmayabilir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.”. Bir testte birden çok değişken aynı anda değişmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Zor düzeyde birden çok kısıt varken: Kesici alet çalışma alanında açık bırakılmış. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek."
+    ],
+    "dogru": 0,
+    "aciklama": "Güvenli üretim planı kesik, yanık ve dağınıklık riskini azaltır; sınıf etkinliğinde gözetim şarttır. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.”. Kesici alet çalışma alanında açık bırakılmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Zor düzeyde birden çok kısıt varken: Ürün dosyasında başarısız deneme silinmiş. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Başarısızlık kaydı tasarım öğrenmesinin parçasıdır ve sonraki kararın gerekçesini sağlar. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.”. Ürün dosyasında başarısız deneme silinmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Zor düzeyde birden çok kısıt varken: Prototip aşamasında maliyet ve atık kaydediliyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek."
+    ],
+    "dogru": 2,
+    "aciklama": "Prototip bir soruyu sınar; amaç net olunca zaman ve malzeme doğru özelliğe ayrılır. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.”. Prototip aşamasında maliyet ve atık kaydediliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Zor düzeyde birden çok kısıt varken: Son ürün güvenliği ayrıca incelenmeden sergileniyor. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Koşullar ve ölçüler karşılaştırılabilir değilse farkın nedeni tasarım değişikliği olmayabilir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.”. Son ürün güvenliği ayrıca incelenmeden sergileniyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Zor düzeyde birden çok kısıt varken: Telefon standı farklı açıda devriliyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek."
+    ],
+    "dogru": 0,
+    "aciklama": "Güvenli üretim planı kesik, yanık ve dağınıklık riskini azaltır; sınıf etkinliğinde gözetim şarttır. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.”. Telefon standı farklı açıda devriliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Zor düzeyde birden çok kısıt varken: Kâğıt helikopterin kanat uzunluğu değiştiriliyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak."
+    ],
+    "dogru": 1,
+    "aciklama": "Başarısızlık kaydı tasarım öğrenmesinin parçasıdır ve sonraki kararın gerekçesini sağlar. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.”. Kâğıt helikopterin kanat uzunluğu değiştiriliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Zor düzeyde birden çok kısıt varken: Üretim adımı malzeme kesmeden başlıyor. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Prototip bir soruyu sınar; amaç net olunca zaman ve malzeme doğru özelliğe ayrılır. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.”. Üretim adımı malzeme kesmeden başlıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Test koşulları iki prototipte farklı. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek."
+    ],
+    "dogru": 0,
+    "aciklama": "Koşullar ve ölçüler karşılaştırılabilir değilse farkın nedeni tasarım değişikliği olmayabilir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.”. Test koşulları iki prototipte farklı. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Sıcak silikon öğrenci gözetimsiz kullanılıyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Güvenli üretim planı kesik, yanık ve dağınıklık riskini azaltır; sınıf etkinliğinde gözetim şarttır. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.”. Sıcak silikon öğrenci gözetimsiz kullanılıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Prototipte hangi varsayımın sınandığı belli değil. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Başarısızlık kaydı tasarım öğrenmesinin parçasıdır ve sonraki kararın gerekçesini sağlar. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.”. Prototipte hangi varsayımın sınandığı belli değil. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: İkinci sürüm ilkinden ölçülmeden daha iyi ilan ediliyor. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek."
+    ],
+    "dogru": 1,
+    "aciklama": "Prototip bir soruyu sınar; amaç net olunca zaman ve malzeme doğru özelliğe ayrılır. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.”. İkinci sürüm ilkinden ölçülmeden daha iyi ilan ediliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Maket gerçek yükten çok az yük taşıyor. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak."
+    ],
+    "dogru": 1,
+    "aciklama": "Koşullar ve ölçüler karşılaştırılabilir değilse farkın nedeni tasarım değişikliği olmayabilir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.”. Maket gerçek yükten çok az yük taşıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: İş akışında kullanıcı ölçüsü atlanmış. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak."
+    ],
+    "dogru": 3,
+    "aciklama": "Güvenli üretim planı kesik, yanık ve dağınıklık riskini azaltır; sınıf etkinliğinde gözetim şarttır. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.”. İş akışında kullanıcı ölçüsü atlanmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Bir testte birden çok değişken aynı anda değişmiş. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Başarısızlık kaydı tasarım öğrenmesinin parçasıdır ve sonraki kararın gerekçesini sağlar. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Sınanacak varsayımı seçip prototip ve testi bu soruya göre tasarlamak.”. Bir testte birden çok değişken aynı anda değişmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Kesici alet çalışma alanında açık bırakılmış. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek.",
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek."
+    ],
+    "dogru": 1,
+    "aciklama": "Prototip bir soruyu sınar; amaç net olunca zaman ve malzeme doğru özelliğe ayrılır. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “İki sürümün koşul ve ölçülerini kaydedip kanıta göre karşılaştırmak.”. Kesici alet çalışma alanında açık bırakılmış. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Ürün dosyasında başarısız deneme silinmiş. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Farklı koşuldaki sonuçları doğrudan kıyaslayıp üstünlük ilan etmek.",
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak."
+    ],
+    "dogru": 2,
+    "aciklama": "Koşullar ve ölçüler karşılaştırılabilir değilse farkın nedeni tasarım değişikliği olmayabilir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Üretim öncesi araç-gereç ve güvenli çalışma adımlarını planlamak.”. Ürün dosyasında başarısız deneme silinmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Mühendislik Tasarımını Ürüne Dönüştürme — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Prototip aşamasında maliyet ve atık kaydediliyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Prototipi süsleyip test edilecek özellikten bağımsız ayrıntı eklemek.",
+      "Çalışan maketi güvenlik ve dayanıklılık incelemesi yapılmış nihai ürün saymak.",
+      "Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.",
+      "Kayıtları yalnız başarılı sonuçlar görünsün diye silmek."
+    ],
+    "dogru": 2,
+    "aciklama": "Güvenli üretim planı kesik, yanık ve dağınıklık riskini azaltır; sınıf etkinliğinde gözetim şarttır. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Başarısız denemeyi saklayıp tasarım revizyonunun gerekçesini açıklamak.”. Prototip aşamasında maliyet ve atık kaydediliyor. bilgisi bu gerekçeyi sınar."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

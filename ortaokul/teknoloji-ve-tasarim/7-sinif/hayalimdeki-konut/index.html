@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farklı Coğrafyaya Uygun Konut Tasarlama – 7. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="İklim, topografya, yön ve ihtiyaçlara uygun konut taslağı oluştur; ölçekli plan ve maketle ürüne dönüştür.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>7. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/7-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/7-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/7-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/7-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/7-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/7-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">‹ 7. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🏗️</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="7. Sınıf Teknoloji ve Tasarım">Farklı Coğrafyaya Uygun Konut Tasarlama</h1></div>
+      <p>İklim, topografya, yön ve ihtiyaçlara uygun konut taslağı oluştur; ölçekli plan ve maketle ürüne dönüştür.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<h3>Yer ve kişi</h3>
+<p>Konut tasarımı iki soruyla başlar: <strong>Nerede?</strong> ve <strong>Kim yaşayacak?</strong> İklim, <strong>topografya</strong> (arazinin eğim ve yer biçimi), yön, rüzgâr, manzara, gürültü; kişi sayısı, alışkanlıklar ve erişim ihtiyacı kararları etkiler.</p>
+<h3>İklime uyum fikirleri</h3>
+<ul>
+<li><strong>Sıcak-kuru:</strong> kalın duvar, küçük açıklık, gölgeli avlu sıcaklık dalgalanmasını azaltabilir (Harran, Mardin örnekleri incelenebilir).</li>
+<li><strong>Soğuk:</strong> yalıtım, ısı kaybını azaltan toplu biçim, güneşten yararlanma.</li>
+<li><strong>Yağışlı:</strong> eğimli çatı, geniş saçak, zeminden yükseltme.</li>
+<li><strong>Sıcak-nemli:</strong> gölge ve çapraz havalandırma.
+Bunlar tek reçete değildir; yerel veri ve uzman bilgisi gerekir.</li>
+</ul>
+<h3>Yerel örnekler</h3>
+<p>Safranbolu evleri, Beypazarı evleri, Kapadokya kaya oyma yaşam yerleri, Harran kümbet damlı evleri, Eğin (Kemaliye) ahşap işçiliği, iglolar ve pagodalar yaşam biçimi ve yer ilişkisini düşündürür.</p>
+<h3>Plan ve ölçek</h3>
+<p>Kuş bakışı <strong>kat planında</strong> duvar, kapı, pencere ve mobilya gösterilir. 1:50 ölçekte 1 cm = 50 cm. Kapı açılışı yayla, kuzey yönü okla işaretlenir.</p>
+<h3>Antropometri ve erişim</h3>
+<p>Geçiş, tezgâh, raf ve rampa ölçüleri kullanıcının bedenine uymalıdır. Basamaksız giriş ve geniş kapı birçok kişiyi kolaylaştırır.</p>
+<h3>Ürüne dönüştürme</h3>
+<p>Eskiz → ölçekli plan → karton maket. Maket bıçağı yetişkine bırakılır. Maket gerçek yapı güvenliğini göstermez.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-kat-plani.svg" width="360" height="402" alt="Yatak odası, çalışma odası, yaşam alanı, kapı açılışları, pencereler ve kuzey oku bulunan plan." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Ölçülü kat planı <a href="/ortak/img/teknoloji/7/tt7-kat-plani.svg">Görseli büyük aç</a></figcaption></figure><figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-iklim.svg" width="360" height="261" alt="Sıcak kuru ve ılıman yağışlı yerler için yaklaşımlar." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>İklime göre tasarım fikirleri <a href="/ortak/img/teknoloji/7/tt7-iklim.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Güneş gören pencere kışın odayı ısıtmaya katkı sağlayabilir; yazın gölgelik gerekir.</li><li>Eğimli arsada evi basamaklandırmak toprak kazısını azaltabilir.</li><li>Yaşlı aile bireyi için tek katlı, eşiksiz banyo girişi kolaylık sağlar.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Koşul</th><th scope="col">Tasarım sorusu</th></tr></thead><tbody><tr><th scope="row">Sıcak-kuru</th><td>Gölge ve ısı depolayan yüzey nasıl sağlanır?</td></tr><tr><th scope="row">Yağışlı</th><td>Su çatıdan ve girişten nasıl uzaklaşır?</td></tr><tr><th scope="row">Soğuk</th><td>Isı kaybı nereden olur?</td></tr><tr><th scope="row">Eğimli arazi</th><td>Kata erişim ve su akışı nasıl çözülür?</td></tr><tr><th scope="row">Gürültülü yol</th><td>Yatak odası hangi cepheye alınır?</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>1:50 plan</h3><p>Çalışma odası 3,5 m × 3 m olacak.</p><ol><li>Ölçüleri cm&#x27;ye çevir</li><li>50&#x27;ye böl</li><li>7 cm × 6 cm dikdörtgen çiz</li><li>90 cm kapı için 1,8 cm aç</li><li>Pencereyi ve masayı yerleştir</li><li>Kuzey okunu ekle</li></ol><p><strong>Sonuç:</strong> Plan 1:50 ölçekte odanın yerleşimini doğru oranla gösterir.</p><h3>İklime göre karar</h3><p>Yağışlı ve eğimli kıyı için küçük ev.</p><ol><li>Veri ve kullanıcıyı yaz</li><li>Su akış yönünü krokide göster</li><li>Geniş saçak ve yükseltilmiş giriş eskizle</li><li>Rampa uzunluğunu ve alanı düşün</li><li>Maketle anlat</li></ol><p><strong>Sonuç:</strong> Eskiz suyu yapıdan uzaklaştırma fikri sunar; taşıyıcı ve zemin uzman incelemesi ister.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<h3>Seçtiğim yerde evim</h3><p><strong>Malzemeler:</strong> İklim kartı, kareli kâğıt, cetvel, atık temiz karton, kâğıt yapıştırıcısı</p><ol><li>Yer ve kullanıcı kartı çek</li><li>İhtiyaç listesi yap</li><li>İki eskiz çiz</li><li>1:50 plan oluştur</li><li>Basit maket yap</li><li>İklim kararlarını oklarla anlat</li></ol><p><strong>Güvenlik:</strong> Maket bıçağı yalnız öğretmen; sıcak silikon yerine kâğıt yapıştırıcısı ya da bant.</p><p><strong>Ölçüt:</strong> Plan ölçekli mi; en az üç karar yer/kullanıcı ile gerekçeli mi?</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<h3>Aynı aile, iki iklim</h3><p>Aynı hayali ailenin evini çöl ve yağışlı orman koşulları için iki küçük eskizle uyarlayıp farkları tabloyla açıkla.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Gürültülü yola bakan arsada yatak odasını nereye koyarsın? Neden?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Yola uzak cepheye koyar, aradaki depo/banyo gibi alanı tampon yaparım; pencere ve havalandırmayı da düşünürüm.</p><p>Yerleşim ile gürültü ilişkisi ve ek ihtiyaç olmalı.</p></details><p>Eğimli arazide tek kat ile kademeli ev arasında ne sorarsın?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Erişim, kazı, su akışı, manzara ve maliyet koşullarını sorar, uzman verisi isterim.</p><p>En az üç koşul olmalı.</p></details><p>Planın 1:50 ölçekli olduğunu nasıl kontrol edersin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Bilinen 3 m duvarın çizimde 6 cm olup olmadığını cetvelle ölçerim.</p><p>Hesap örneği doğru olmalı.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Aynı ev her iklimde eşit rahattır. <strong>Doğrusu:</strong> İklim ve yer koşulu tasarımı değiştirir.</li><li><strong>Yanlış:</strong> 1:50 ölçekte 1 cm 50 m&#x27;dir. <strong>Doğrusu:</strong> 1 cm 50 cm&#x27;dir.</li><li><strong>Yanlış:</strong> Güzel maket sağlam yapı demektir. <strong>Doğrusu:</strong> Gerçek yapı mühendislik ve izin gerektirir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/mekansal-analoji/">Mekân ve Mekânsal Analoji</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/islev-ve-yapi-farki/">İşlev ve Mimari Yapı Farklılıkları</a></li><li aria-current="page">Farklı Coğrafyaya Uygun Konut Tasarlama</li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/mimari-sunum/">Mimari Tasarımı Çoklu Ortamla Sunma</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/mimari-tasarim-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/202651415165252-teknotasardöp.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Yer, iklim, topografya, yön, ses, manzara ve kullanıcı birlikte incelenir.</li>
+            <li>İklim stratejileri yerel veriyle uyarlanır.</li>
+            <li>Ölçekli plan antropometri ve erişimi gösterir.</li>
+            <li>Maket fikri gösterir; gerçek güvenliği kanıtlamaz.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Arazinin eğim ve biçim özelliği?",
+    "secenekler": [
+      "Tipografi",
+      "Antropometri",
+      "Valör",
+      "Topografya"
+    ],
+    "dogru": 3,
+    "aciklama": "Topografya yer şekillerini anlatır."
+  },
+  {
+    "soru": "Konut tasarımında ilk sorulardan biri?",
+    "secenekler": [
+      "Boya markası?",
+      "Kim yaşayacak?",
+      "Satış günü?",
+      "Logo?"
+    ],
+    "dogru": 1,
+    "aciklama": "Odaların sayısı ve düzeni evde yaşayacak kişilerin ihtiyacına göre belirlenir."
+  },
+  {
+    "soru": "Kuş bakışı oda yerleşimi?",
+    "secenekler": [
+      "Cephe fotoğrafı",
+      "Kat planı",
+      "Logo",
+      "Grafik"
+    ],
+    "dogru": 1,
+    "aciklama": "Plan üstten kesit görünümüdür."
+  },
+  {
+    "soru": "1:50'de 1 cm gerçekte?",
+    "secenekler": [
+      "50 cm",
+      "5 cm",
+      "5 m",
+      "50 m"
+    ],
+    "dogru": 0,
+    "aciklama": "1:50 ölçekte çizimdeki her 1 cm gerçekte 50 cm'dir."
+  },
+  {
+    "soru": "Yağışlı yerde uygun fikir?",
+    "secenekler": [
+      "Düz çanak çatı",
+      "Saçaksız giriş",
+      "Zemin altı kapı",
+      "Eğimli çatı ve saçak"
+    ],
+    "dogru": 3,
+    "aciklama": "Eğim yağmur suyunu akıtır, saçak duvarı ve girişi ıslanmaktan korur."
+  },
+  {
+    "soru": "Sıcak-kuru yerde gölge sağlayan?",
+    "secenekler": [
+      "Avlu ve küçük açıklık düzeni",
+      "Geniş korunmasız cam",
+      "Koyu açık zemin",
+      "Rüzgâr kapama"
+    ],
+    "dogru": 0,
+    "aciklama": "Gölgeli avlu ve küçük açıklıklar güneşin içeri taşıdığı ısıyı azaltır."
+  },
+  {
+    "soru": "Soğukta ısı kaybını azaltan?",
+    "secenekler": [
+      "Açık kapı",
+      "Yalıtım",
+      "İnce tek cam",
+      "Çok girinti"
+    ],
+    "dogru": 1,
+    "aciklama": "Yalıtım ısı geçişini azaltır."
+  },
+  {
+    "soru": "Nemli sıcakta yararlı?",
+    "secenekler": [
+      "Kapalı penceresiz oda",
+      "Kalın halı",
+      "Ek ısıtıcı",
+      "Çapraz havalandırma"
+    ],
+    "dogru": 3,
+    "aciklama": "Hava akışı konfor sağlar."
+  },
+  {
+    "soru": "Kuzey oku neyi gösterir?",
+    "secenekler": [
+      "Kapı boyunu",
+      "Fiyatı",
+      "Malzemeyi",
+      "Yönü"
+    ],
+    "dogru": 3,
+    "aciklama": "Kuzey oku, plandaki cephelerin hangi yöne baktığını okutur."
+  },
+  {
+    "soru": "Eşiksiz giriş kime kolaylık sağlar?",
+    "secenekler": [
+      "Merdiven çıkarken hızlanmak isteyen koşuculara",
+      "Tekerlekli sandalye ve bebek arabası kullananlara",
+      "Kedilere yalnız",
+      "Kimseye"
+    ],
+    "dogru": 1,
+    "aciklama": "Eşik kalkınca tekerlekler takılmadan içeri girer."
+  },
+  {
+    "soru": "Antropometri konut planında neyi destekler?",
+    "secenekler": [
+      "Renk adını",
+      "Beden ölçüsüne uygun boyutu",
+      "Evin hangi gazetede haber olacağını",
+      "Tarihi"
+    ],
+    "dogru": 1,
+    "aciklama": "Beden ve erişim ölçüleri kapı, tezgâh ve geçiş boyutunu belirlemeye yarar."
+  },
+  {
+    "soru": "Maket bıçağını kim kullanır?",
+    "secenekler": [
+      "Küçük öğrenci",
+      "İlk gelen",
+      "Herkes",
+      "Yetişkin"
+    ],
+    "dogru": 3,
+    "aciklama": "Maket bıçağı keskin olduğundan kesimi yetişkin yapar."
+  },
+  {
+    "soru": "Gürültü kaynağı plana nasıl yazılır?",
+    "secenekler": [
+      "Silinerek",
+      "Renk adıyla yalnız",
+      "Tahmin saklanarak",
+      "Yönü işaretlenerek"
+    ],
+    "dogru": 3,
+    "aciklama": "Kaynak yönü yerleşim kararına yardımcı."
+  },
+  {
+    "soru": "Kapadokya'da kaya oyma yaşam yerleri neye örnek?",
+    "secenekler": [
+      "Yer ve malzeme ilişkisine",
+      "Sinema akustiğine",
+      "Logo tasarımına",
+      "Dijital ölçek"
+    ],
+    "dogru": 0,
+    "aciklama": "Kolay işlenen kayaç kullanımı dikkate değerdir."
+  },
+  {
+    "soru": "Eskizden sonra ölçekli ne yapılır?",
+    "secenekler": [
+      "Satış",
+      "Tören",
+      "Yıkım",
+      "Plan"
+    ],
+    "dogru": 3,
+    "aciklama": "Eskizdeki fikir, belirli bir oranla ölçülü plana dönüştürülür."
+  },
+  {
+    "soru": "Gerçek duvar 4 m, 1:50 planda?",
+    "secenekler": [
+      "8 cm",
+      "4 cm",
+      "2 cm",
+      "20 cm"
+    ],
+    "dogru": 0,
+    "aciklama": "400 cm / 50 = 8 cm çizilir."
+  },
+  {
+    "soru": "Planda 5 cm, 1:100 ölçekte gerçek?",
+    "secenekler": [
+      "5 m",
+      "50 cm",
+      "100 m",
+      "20 m"
+    ],
+    "dogru": 0,
+    "aciklama": "5 cm × 100 = 500 cm, yani 5 m eder."
+  },
+  {
+    "soru": "Oda 4×3 m. Alan?",
+    "secenekler": [
+      "7 m²",
+      "14 m²",
+      "12 m²",
+      "1,2 m²"
+    ],
+    "dogru": 2,
+    "aciklama": "4 m × 3 m = 12 m² bulunur."
+  },
+  {
+    "soru": "90 cm kapı 1:50 planda?",
+    "secenekler": [
+      "0,9 cm",
+      "4,5 cm",
+      "1,8 cm",
+      "18 cm"
+    ],
+    "dogru": 2,
+    "aciklama": "90 cm / 50 = 1,8 cm eder."
+  },
+  {
+    "soru": "Çöl evinde büyük batı camı için ilk soru?",
+    "secenekler": [
+      "Pencere camının hangi markadan alınacağı ve çerçevenin hangi renge boyanacağı sorusu",
+      "Perde adı ne?",
+      "Koltuk sayısı?",
+      "Öğleden sonra gölge ve ısı nasıl kontrol edilecek?"
+    ],
+    "dogru": 3,
+    "aciklama": "Batı güneşi ısınma yapabilir."
+  },
+  {
+    "soru": "Kışın güney cephede güneş kazanımı Kuzey Yarımküre'de ne sağlar?",
+    "secenekler": [
+      "Cephe bütün gün gölgede kalıp odaların serin ve karanlık olması",
+      "Gün ışığı ve ısı katkısı",
+      "Yağış",
+      "Ses"
+    ],
+    "dogru": 1,
+    "aciklama": "Güney cephesi daha fazla güneş alır."
+  },
+  {
+    "soru": "Sel riski bilinen vadide konut sınıf projesinde?",
+    "secenekler": [
+      "Dere yatağına kurmak",
+      "Riski süslemek",
+      "Yer seçimi ve riski yetkili verilerle sorgulamak",
+      "Dere yatağındaki eve yalnız daha büyük pencereler çizip manzarayı artırmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Riskli yerde ilk karar konumdur ve yetkili veriye dayanmalıdır."
+  },
+  {
+    "soru": "Dağlık eğimde erişim için?",
+    "secenekler": [
+      "Yalnız manzara",
+      "Yol, basamak, rampa ve güvenliği plana almak",
+      "Kapıyı havaya",
+      "Arazi eğimini yok sayıp planı düz bir zeminmiş gibi çizmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Eğimli yerde eve güvenle ulaşmanın yolu baştan planlanır."
+  },
+  {
+    "soru": "Yaşlı birey için banyo?",
+    "secenekler": [
+      "Girişi yüksek kenarlı bir küvet ve parlak, kaygan bir zemin",
+      "Dar kapı",
+      "Loş ışık",
+      "Eşiksiz, kaymayı azaltan yüzey ve tutunma yeri"
+    ],
+    "dogru": 3,
+    "aciklama": "Eşiksiz ve tutunmalı düzen düşme riskini azaltır."
+  },
+  {
+    "soru": "Gürültülü caddeye ilk tampon?",
+    "secenekler": [
+      "Yatak odalarının pencerelerini cadde tarafında olabildiğince büyütme seçeneği",
+      "Giriş/servis alanını o cepheye yerleştirme seçeneği",
+      "Duvarsız balkon",
+      "Müzik ekleme"
+    ],
+    "dogru": 1,
+    "aciklama": "Giriş ve servis bölümleri, dinlenme odaları ile gürültü arasında tampon olur."
+  },
+  {
+    "soru": "İkiz kardeşler için çalışma ihtiyacı?",
+    "secenekler": [
+      "Tek dar sandalye",
+      "İki ayrı ölçülü yer ve ışık",
+      "Dolap kaldırma",
+      "Pencereyi kapatma"
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanıcı sayısı alanı belirler."
+  },
+  {
+    "soru": "Harran evlerinin kubbemsi damlarını incelemek hangi ilişkiyi sorgular?",
+    "secenekler": [
+      "Bir bilgisayar programının kod satırları ile ev numarası arasındaki ilişkiyi",
+      "Gıda satışı",
+      "İklim, yerel malzeme ve yapım geleneği",
+      "Logo"
+    ],
+    "dogru": 2,
+    "aciklama": "Kubbemsi dam, sıcak iklim ve eldeki malzemeyle birlikte okunur."
+  },
+  {
+    "soru": "Maket 1:50, ev boyu 10 m. Maket boyu?",
+    "secenekler": [
+      "10 cm",
+      "50 cm",
+      "2 cm",
+      "20 cm"
+    ],
+    "dogru": 3,
+    "aciklama": "1000 cm / 50 = 20 cm olur."
+  },
+  {
+    "soru": "Çapraz havalandırma için pencereler?",
+    "secenekler": [
+      "Aynı duvarda üst üste dizilmiş ve hiç açılmayan iki sabit pencere",
+      "Kapalı",
+      "Dolap arkasında",
+      "Uygun karşı/farklı cephelerde hava yolu oluşturacak"
+    ],
+    "dogru": 3,
+    "aciklama": "Hava bir açıklıktan girip ötekinden çıkabilirse oda havalanır."
+  },
+  {
+    "soru": "Kullanıcı tarım yapıyorsa plan?",
+    "secenekler": [
+      "Sinema perdesi zorunlu",
+      "Ofis arşivi",
+      "Alet ve ürün saklama alanı",
+      "Müze vitrini"
+    ],
+    "dogru": 2,
+    "aciklama": "Yaşam biçimi işlev ekler."
+  },
+  {
+    "soru": "5 m × 4 m oda 1:50 planda. Çizim alanı?",
+    "secenekler": [
+      "80 cm²",
+      "20 cm²",
+      "400 cm²",
+      "10 cm²"
+    ],
+    "dogru": 0,
+    "aciklama": "Plan boyutları 10 cm ve 8 cm olur; 10 × 8 = 80 cm²."
+  },
+  {
+    "soru": "Rampa 40 cm yükselecek, eğim 1:12 hedef. Yatay uzunluk?",
+    "secenekler": [
+      "52 cm",
+      "120 cm",
+      "480 cm",
+      "3,3 cm"
+    ],
+    "dogru": 2,
+    "aciklama": "40×12=480; gerçek uygulama kurallara tabidir."
+  },
+  {
+    "soru": "Plan alanı kullanılabilir 3 m, rampa 4,8 m istiyor. Karar?",
+    "secenekler": [
+      "Yerleşimi dönüşlü uygun uzman çözümle yeniden planlamak ya da giriş kotunu değiştirmek",
+      "Eğimi dikleştirmek",
+      "Ölçüyü 3 yazmak",
+      "Rampa uzun geldiği için tümüyle kaldırıp girişe daha dik ve dar bir merdiven koymak ve konuyu kapatmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Erişim koşulu yerleşimi etkiler."
+  },
+  {
+    "soru": "Sıcak-kuru yerde kalın taş duvar; yağışlı yerde aynı küçük dren yok. Sorun?",
+    "secenekler": [
+      "Taş her yörede nemlendiği için hiçbir iklimde yapı malzemesi olarak kullanılmamalıdır",
+      "İklim ve su koşulu yeniden değerlendirilmeli.",
+      "Dren renkle olur.",
+      "Aynı veri yeter."
+    ],
+    "dogru": 1,
+    "aciklama": "Yağışlı yerde suyun uzaklaştırılması ayrı bir gerekliliktir."
+  },
+  {
+    "soru": "Büyük manzara camı kuzeyde, ev soğuk yerde. En dengeli?",
+    "secenekler": [
+      "Camı ölçmeden büyütmek",
+      "Manzara yararı ile ısı kaybını yalıtımlı pencere/boyut seçenekleriyle karşılaştırmak",
+      "Manzarayı mutlak silmek",
+      "Pencereye kalın bir perde asılacağı için cam boyutunu ve ısı yalıtımını hiç düşünmeden en büyük camı seçmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Cam büyüdükçe manzara artar ama ısı kaybı da seçeneklerle tartılmalıdır."
+  },
+  {
+    "soru": "Ailede tekerlekli sandalye kullanan var; iki kat planı merdivenle. En az gereken?",
+    "secenekler": [
+      "Merdiveni halılamak",
+      "Yatak odası ve tuvaleti üst katta bırakıp kullanıcının her seferinde yakınları tarafından taşınmasını planlamak",
+      "Taşınmayı varsaymak",
+      "Temel yaşam alanlarını giriş katında erişilebilir planlamak ya da uygun dikey erişim"
+    ],
+    "dogru": 3,
+    "aciklama": "Günlük yaşam alanlarına kendi başına ulaşmak temel gereksinimdir."
+  },
+  {
+    "soru": "Plan 1:50 yazılmış ama 6 m duvar 15 cm çizilmiş. Hata?",
+    "secenekler": [
+      "6 cm olmalıydı.",
+      "15 doğru.",
+      "12 cm olmalıydı; ölçek tutarsız.",
+      "30 cm olmalıydı; duvar gerçekten daha kısa çizilmiş."
+    ],
+    "dogru": 2,
+    "aciklama": "600 cm / 50 = 12 cm eder."
+  },
+  {
+    "soru": "Gölge için ağaç ekleniyor; kökler temele yakın. Yaklaşım?",
+    "secenekler": [
+      "Temele yapıştırmak",
+      "Konum ve tür için uzman bilgisi, güvenli mesafe",
+      "Kökler çizimde sorun gibi görünmesin diye silip ağacı temelin hemen dibine göstermek",
+      "Her ağaç zararsız"
+    ],
+    "dogru": 1,
+    "aciklama": "Doğal öğe yapı etkileyebilir."
+  },
+  {
+    "soru": "Maket kar yüküne dayanıyor diye dağ evi güvenli denebilir mi?",
+    "secenekler": [
+      "Evet.",
+      "Hayır, malzeme ve ölçek farklı; mühendislik gerekir.",
+      "Evet; karton maket güçlüyse gerçek evin her karda dayanacağı da kanıtlanmış olur",
+      "Renk beyazsa evet."
+    ],
+    "dogru": 1,
+    "aciklama": "Model sonucu doğrudan ölçeklenmez."
+  },
+  {
+    "soru": "Rüzgârlı kıyıda hafif gölgelik. En kritik ek veri?",
+    "secenekler": [
+      "Gölge rengi",
+      "Gölgeliğin altına konacak sandalyelerin hangi markadan alınacağı bilgisi",
+      "Rüzgâr yükü ve güvenli bağlantı tasarımı",
+      "Maket adı"
+    ],
+    "dogru": 2,
+    "aciklama": "Kıyı rüzgârı hafif yapıyı kaldırabileceği için bağlantı belirleyicidir."
+  },
+  {
+    "soru": "İki plan: A geniş koridor 8 m², B kısa koridor 4 m² ama kapılar çakışıyor. Karar?",
+    "secenekler": [
+      "Kapı açılış ve erişimi düzeltip alan verimliliğini birlikte tartmak",
+      "B alan az diye",
+      "A planı koridoru geniş olduğu için kapı yerlerine hiç bakmadan doğrudan seçilmelidir",
+      "Kapıları çizmemek"
+    ],
+    "dogru": 0,
+    "aciklama": "Alan tasarrufu, kapılar birbirine çarpıyorsa tek başına yeterli değildir."
+  },
+  {
+    "soru": "İglo örneğinden sıcak yerde ev dersi?",
+    "secenekler": [
+      "Buz kullanmak",
+      "Buz evi ısıyı tuttuğuna göre sıcak yerdeki evi de aynı biçimde ve hiç penceresiz yapmak",
+      "Biçimi kopyalamak yerine ısı koruma bağlamını anlayıp kendi koşulunu incelemek",
+      "Her yerde kubbe"
+    ],
+    "dogru": 2,
+    "aciklama": "Örnekten alınacak şey biçim değil, koşula göre ısı denetimi düşüncesidir."
+  },
+  {
+    "soru": "Suyun yamaçtan eve aktığı kroki. İlk fikir?",
+    "secenekler": [
+      "Yağış yolunu yapıdan uzaklaştıracak yerleşim ve drenajı uzmanla incelemek",
+      "Su kendiliğinden yok olacağı için evin girişini yamacın suyu topladığı en alçak noktaya koymak",
+      "Çatıyı boyamak",
+      "Pencereyi büyütmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Suyun yolu yapıdan çevrilmezse temel ve giriş zarar görür."
+  },
+  {
+    "soru": "Kışın güneş iyi, yazın aşırı sıcak. Tasarım?",
+    "secenekler": [
+      "Camı kalıcı boyama",
+      "Yazın ısınmayı bitirmek için güneye bakan bütün pencereleri duvarla kalıcı olarak kapatmak",
+      "Isıtıcı ekleme",
+      "Güneş açısına göre gölgeleme ve açılabilir havalandırma"
+    ],
+    "dogru": 3,
+    "aciklama": "Gölgeleme yaz güneşini keserken kış ışığından yararlanmayı sürdürebilir."
+  },
+  {
+    "soru": "Aile gece vardiyasında uyuyor, çocuk gündüz müzik çalışıyor. Plan?",
+    "secenekler": [
+      "Gece uyuyanın yatağını piyanonun hemen yanına koyup herkesin zamanla alışacağını varsaymak",
+      "Kapıyı kaldır",
+      "Alanları uzaklaştırıp ses tamponu ve kullanım saati düşünmek",
+      "Gürültüyü yok say"
+    ],
+    "dogru": 2,
+    "aciklama": "Yaşam biçimi akustik ihtiyaç."
+  },
+  {
+    "soru": "Kıyıda Naz'ın evi: tuzlu rüzgâr, yazın nem, yaşlı büyükanne. Eskizde basamaklı giriş, metal ham korkuluk. Revizyon?",
+    "secenekler": [
+      "Basamağı süsle",
+      "Tuzlu rüzgârı kesmek için bütün pencereleri açılmaz yapıp basamakları ve ham metal korkuluğu aynen bırakmak",
+      "Eşiksiz erişim, hava akışı, korozyona uygun malzeme araştırması",
+      "Korkuluğu kaldır"
+    ],
+    "dogru": 2,
+    "aciklama": "Büyükanne için eşik kalkar, nem için hava akışı, tuz için malzeme araştırılır."
+  },
+  {
+    "soru": "Yaylada kış karı ve odunlu yaşam. Ahmet cam terası büyük yaptı. Eksik?",
+    "secenekler": [
+      "Isı kaybı, kar yükü, güvenli depo ve uzman yapı verisi",
+      "Cam rengi",
+      "Terasta serilecek halının deseni ile oturma takımının cam yüzeyle renk uyumunun belirtilmemesi",
+      "Ev adı"
+    ],
+    "dogru": 0,
+    "aciklama": "Geniş cam ısı kaybettirir, çatı kar taşır ve odun güvenli yer ister."
+  },
+  {
+    "soru": "Küçük arsa: 6×8 m. İki oda, mutfak, banyo istiyor; plan alanları 52 m². Karar?",
+    "secenekler": [
+      "Sığar.",
+      "Çizim ölçeği küçültülürse arsanın gerçek alanı artacağı için program hiç değiştirilmeden uygulanabilir",
+      "İç alan 48 m² olduğundan program ya da kat düzeni revize edilir.",
+      "Banyo kaldır sorulmadan."
+    ],
+    "dogru": 2,
+    "aciklama": "6×8=48; ölçek gerçek alanı değiştirmez."
+  },
+  {
+    "soru": "Sıcak yerde iki tasarım: A avlu gölgeli, B geniş batı camı. Maket lambasıyla gölge deneniyor. Doğru sınır?",
+    "secenekler": [
+      "Gerçek derece kesin.",
+      "Lamba gökyüzü aynısı.",
+      "Her denemede lambanın yeri serbestçe değiştirilir ve gölgesi güzel çıkan maket gerçekte daha serin ilan edilir",
+      "Güneş yönü sabit tutulur; maket yalnız gölge karşılaştırır, gerçek sıcaklığı kanıtlamaz."
+    ],
+    "dogru": 3,
+    "aciklama": "Güneş yönü sabit kalırsa gölge farkı karşılaştırılır; maket sıcaklığı ölçmez."
+  },
+  {
+    "soru": "Kullanıcı çiftçi; çamurlu ayakkabıyla giriş, yağışlı yer. Mekân?",
+    "secenekler": [
+      "Girişte örtülü temizlik/ayakkabı alanı ve suya uygun zemin",
+      "Dışarıdan gelen çamurlu ayakkabıyla doğrudan yatak odasına açılan halı kaplı bir giriş",
+      "Halı koridor",
+      "Dar eşik"
+    ],
+    "dogru": 0,
+    "aciklama": "Örtülü ara alan çamur ve ıslaklığı yaşama odalarına girmeden tutar."
+  },
+  {
+    "soru": "Aile iki kuşak: gece uyku saatleri farklı. Planı sınamak için?",
+    "secenekler": [
+      "Günlük hareket ve ses yollarını farklı saat senaryosunda çizmek",
+      "Aile bireylerinin hangi mobilya rengini sevdiğini sorup en çok oy alan rengi bütün evde kullanmak",
+      "Maket kâğıdı",
+      "Kapı numarası"
+    ],
+    "dogru": 0,
+    "aciklama": "Saatlere göre senaryo, kimin yolu ve sesinin kimi uyandırdığını gösterir."
+  },
+  {
+    "soru": "Safranbolu evinden esinlenen kentsel apartman. Güvenli özgün aktarım?",
+    "secenekler": [
+      "Safranbolu evinin cumbasını ölçüsünü, taşıyıcısını ve kurallarını incelemeden apartman cephesine birebir eklemek",
+      "Taşıyıcıyı yok saymak",
+      "Pencere ritmi ya da cumba düşüncesini bağlam ve mevzuatla yeniden yorumlamak",
+      "Kaynağı silmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Yapı güvenliği ve özgünlük."
+  },
+  {
+    "soru": "Evinde güneş paneli çizen öğrenci gölge yapan ağacı gözden kaçırdı. Revizyon?",
+    "secenekler": [
+      "Ağaç rengi",
+      "Panelin gün boyu gölge durumunu planlayıp uzman ölçümüne bırakmak",
+      "Gölge sorunu görünmesin diye makette paneli büyütüp ağacı çizimde olduğundan küçük göstermek",
+      "Gölge yok saymak"
+    ],
+    "dogru": 1,
+    "aciklama": "Enerji fikri yer koşuluna bağlı."
+  },
+  {
+    "soru": "Tek odalı afet sonrası geçici barınak fikri. Öncelik?",
+    "secenekler": [
+      "Güvenlik, mahremiyet, havalandırma, erişim ve hızlı kurulum ihtiyacını yetkililerle",
+      "Süs",
+      "Lüks vitrin",
+      "Barınak dayanıklı görünsün diye içine büyük ve gösterişli bir merdiven yapıp pencere koymamak"
+    ],
+    "dogru": 0,
+    "aciklama": "Geçici barınakta insanların güvenliği ve temel ihtiyaçları önce gelir."
+  },
+  {
+    "soru": "Plan sunumunda iklim «güzel» yazıyor. Güçlü kanıt?",
+    "secenekler": [
+      "Güneş emojisi",
+      "Hayal",
+      "Aynı yöreye yapılan bir yaz tatilinde çekilmiş güzel bir manzara fotoğrafını sunuma eklemek",
+      "Sıcaklık, yağış, rüzgâr kaynakları ve her karar bağlantısı"
+    ],
+    "dogru": 3,
+    "aciklama": "Veri ile karar arasındaki bağlantı «güzel» yargısını denetlenebilir yapar."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

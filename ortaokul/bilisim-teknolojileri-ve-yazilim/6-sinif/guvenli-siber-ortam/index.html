@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Güvenli Siber Ortam – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Bilgi güvenliğinde gizlilik bilgiyi yalnız yetkili kişilerin görmesini; bütünlük bilginin izinsiz değişmemesini; erişilebilirlik gerektiğinde…">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/6-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">‹ 6. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🛡️</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="6. Sınıf Bilişim Teknolojileri ve Yazılım">Güvenli Siber Ortam</h1></div>
+      <p>Bilgi güvenliğinde gizlilik bilgiyi yalnız yetkili kişilerin görmesini; bütünlük bilginin izinsiz değişmemesini; erişilebilirlik gerektiğinde kullanılabilmesini anlatır.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Bilgi güvenliğinde gizlilik bilgiyi yalnız yetkili kişilerin görmesini; bütünlük bilginin izinsiz değişmemesini; erişilebilirlik gerektiğinde kullanılabilmesini anlatır. Güçlü ve her hesapta farklı parola, iki aşamalı doğrulama, güncel yazılım ve ekran kilidi riski azaltır. Tanımadığımız bağlantıdaki acele ettiren mesajlar kimlik avı olabilir; bağlantı yerine kurumun resmî adresi elle açılır. Ortak cihazdan çıkış yapılır. Güvenlik olayı yaşanırsa parolayı güvenli cihazda değiştirip yetişkin ve ilgili platform desteği alınır.</p><p>Günlük yaşam: “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız. Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Güvenli Siber Ortam. Amaç: Gizlilik · Bilgi/araç: Bütünlük · Uygulama: Erişilebilirlik · Kontrol: Kimlik avı"><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Güvenli Siber Ortam</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Amaç</text><text x="29" y="83" fill="#193649" font-size="13">Gizlilik</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Bilgi/araç</text><text x="29" y="171" fill="#193649" font-size="13">Bütünlük</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Uygulama</text><text x="29" y="259" fill="#193649" font-size="13">Erişilebilirlik</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Kontrol</text><text x="29" y="347" fill="#193649" font-size="13">Kimlik avı</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Güvenli Siber Ortam. Amaç: Gizlilik · Bilgi/araç: Bütünlük · Uygulama: Erişilebilirlik · Kontrol: Kimlik avı</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Gizlilik</th><td>Bilginin yetkili olmayan kişilere açılmamasıdır.</td></tr><tr><th scope='row'>Bütünlük</th><td>Bilginin izinsiz veya fark edilmeden değiştirilmemesidir.</td></tr><tr><th scope='row'>Erişilebilirlik</th><td>Yetkili kullanıcının gerektiğinde bilgiye ulaşabilmesidir.</td></tr><tr><th scope='row'>Kimlik avı</th><td>Kullanıcıyı kandırıp parola veya bilgi almaya çalışan iletidir.</td></tr><tr><th scope='row'>Güçlü parola</th><td>Uzun, tahmin edilmesi zor ve hesaplar arasında benzersiz paroladır.</td></tr><tr><th scope='row'>İki aşamalı doğrulama</th><td>Parolaya ek ikinci kanıtla hesabı korur.</td></tr><tr><th scope='row'>Güncelleme</th><td>Bilinen güvenlik açıklarını gidermeye yardım eder.</td></tr><tr><th scope='row'>Resmî kanal</th><td>İletiyi bağlantıya tıklamadan doğrulamak için kurumun kendi uygulamasıdır.</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Örnek 1</h3><p>Mesajın gönderen, bağlantı ve aciliyet dilini incele.</p><p>Bu adımın gerekçesi: Bilginin yetkili olmayan kişilere açılmamasıdır.</p><h3>Örnek 2</h3><p>Şüphede bağlantıyı açma; resmî kanala ayrı eriş.</p><p>Bu adımın gerekçesi: Bilginin izinsiz veya fark edilmeden değiştirilmemesidir.</p><h3>Örnek 3</h3><p>Parola ve doğrulama ayarlarını güvenli biçimde güçlendir.</p><p>Bu adımın gerekçesi: Yetkili kullanıcının gerektiğinde bilgiye ulaşabilmesidir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<p>Sahte hesap uyarısı senaryosunda bağlantıyı açmadan doğrulama yolunu belirle.</p><details><summary>Örnek çözüm ve kontrol</summary><p>Gizlilik, bütünlük, erişilebilirlikten etkilenen yönü eşleştir.</p><p>Oturumu kapat, parolayı değiştir ve destek iste.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Kimlik avı olabilecek bir iletinin işaretlerini say.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Mesajın gönderen, bağlantı ve aciliyet dilini incele. Örneğin “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız. Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Bilgi güvenliğinin üç temel bileşenini günlük örnekle açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Bütünlük kavramı burada önemlidir; Bilginin izinsiz veya fark edilmeden değiştirilmemesidir.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Bir güvenlik olayından sonra atacağın adımları sırala.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Önce mesajın gönderen, bağlantı ve aciliyet dilini incele. Ardından parola ve doğrulama ayarlarını güvenli biçimde güçlendir. Bu sıra amaca uygun sonucu kontrol etmeyi sağlar.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li>Acil uyarı içeren her mesaja bağlantıdan yanıt vermek.</li><li>Aynı parolayı farklı hesaplarda kullanmak.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/bilisim-etigi-ve-guvenlik-onlemleri/">Bilişim Etiği ve Güvenlik Önlemleri</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/telif-hakki/">Telif Hakkı</a></li><li aria-current="page">Güvenli Siber Ortam</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/lisans-turleri/">Lisans Türleri</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/bilisim-etigi-ve-siber-guvenlik-degerlendirmesi/">Tema değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/685">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 93–99</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Bilgi güvenliğinde gizlilik bilgiyi yalnız yetkili kişilerin görmesini; bütünlük bilginin izinsiz değişmemesini; erişilebilirlik gerektiğinde kullanılabilmesini anlatır.</li>
+            <li>Uygulama sırası: Mesajın gönderen, bağlantı ve aciliyet dilini incele. Şüphede bağlantıyı açma; resmî kanala ayrı eriş.</li>
+            <li>Sık yapılan hata: Acil uyarı içeren her mesaja bağlantıdan yanıt vermek.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "“Bilginin yetkili olmayan kişilere açılmamasıdır.” tanımı hangi kavramı anlatır?",
+    "secenekler": [
+      "Erişilebilirlik",
+      "Kimlik avı",
+      "Gizlilik",
+      "Güçlü parola"
+    ],
+    "dogru": 2,
+    "aciklama": "Gizlilik, bilginin yetkili olmayan kişilere açılmamasıdır."
+  },
+  {
+    "soru": "Bir kavram kartında şu açıklama yazıyor: Bilginin izinsiz veya fark edilmeden değiştirilmemesidir. Kartın başlığı hangisi olmalıdır?",
+    "secenekler": [
+      "Kimlik avı",
+      "Güçlü parola",
+      "İki aşamalı doğrulama",
+      "Bütünlük"
+    ],
+    "dogru": 3,
+    "aciklama": "Bütünlük, bilginin izinsiz veya fark edilmeden değiştirilmemesidir."
+  },
+  {
+    "soru": "Ders notundaki “Yetkili kullanıcının gerektiğinde bilgiye ulaşabilmesidir.” cümlesi hangi terimle tamamlanır?",
+    "secenekler": [
+      "İki aşamalı doğrulama",
+      "Erişilebilirlik",
+      "Güçlü parola",
+      "Güncelleme"
+    ],
+    "dogru": 1,
+    "aciklama": "Erişilebilirlik, yetkili kullanıcının gerektiğinde bilgiye ulaşabilmesidir."
+  },
+  {
+    "soru": "Güvenli Siber Ortam konusunda şu özelliğe sahip kavram hangisidir: Kullanıcıyı kandırıp parola veya bilgi almaya çalışan iletidir.",
+    "secenekler": [
+      "Resmî kanal",
+      "İki aşamalı doğrulama",
+      "Güncelleme",
+      "Kimlik avı"
+    ],
+    "dogru": 3,
+    "aciklama": "Kimlik avı, kullanıcıyı kandırıp parola veya bilgi almaya çalışan iletidir."
+  },
+  {
+    "soru": "Aşağıdaki seçeneklerden hangisi şu açıklamaya karşılık gelir: Uzun, tahmin edilmesi zor ve hesaplar arasında benzersiz paroladır.",
+    "secenekler": [
+      "Resmî kanal",
+      "Gizlilik",
+      "Güncelleme",
+      "Güçlü parola"
+    ],
+    "dogru": 3,
+    "aciklama": "Güçlü parola, uzun, tahmin edilmesi zor ve hesaplar arasında benzersiz paroladır."
+  },
+  {
+    "soru": "Bir öğrenci kavramı “Parolaya ek ikinci kanıtla hesabı korur.” diye tanımlıyor. Hangi terimi anlatıyor?",
+    "secenekler": [
+      "Bütünlük",
+      "İki aşamalı doğrulama",
+      "Gizlilik",
+      "Resmî kanal"
+    ],
+    "dogru": 1,
+    "aciklama": "İki aşamalı doğrulama, parolaya ek ikinci kanıtla hesabı korur."
+  },
+  {
+    "soru": "Sözlükte “Bilinen güvenlik açıklarını gidermeye yardım eder.” yazıyor. Bu tanımın karşılığı nedir?",
+    "secenekler": [
+      "Gizlilik",
+      "Güncelleme",
+      "Bütünlük",
+      "Erişilebilirlik"
+    ],
+    "dogru": 1,
+    "aciklama": "Güncelleme, bilinen güvenlik açıklarını gidermeye yardım eder."
+  },
+  {
+    "soru": "Güvenli Siber Ortam çalışma kartında İletiyi bağlantıya tıklamadan doğrulamak için kurumun kendi uygulamasıdır. bilgisi hangi başlığın altına yazılır?",
+    "secenekler": [
+      "Kimlik avı",
+      "Resmî kanal",
+      "Bütünlük",
+      "Erişilebilirlik"
+    ],
+    "dogru": 1,
+    "aciklama": "Resmî kanal, i̇letiyi bağlantıya tıklamadan doğrulamak için kurumun kendi uygulamasıdır."
+  },
+  {
+    "soru": "Öğretmen Bilginin yetkili olmayan kişilere açılmamasıdır. ifadesini tahtaya yazdı. Hangi kavramı açıklıyor?",
+    "secenekler": [
+      "Gizlilik",
+      "Erişilebilirlik",
+      "Güçlü parola",
+      "Kimlik avı"
+    ],
+    "dogru": 0,
+    "aciklama": "Gizlilik, bilginin yetkili olmayan kişilere açılmamasıdır."
+  },
+  {
+    "soru": "Tanım-eşleştirme etkinliğinde “Bilginin izinsiz veya fark edilmeden değiştirilmemesidir.” hangi seçenekle eşleşir?",
+    "secenekler": [
+      "Güçlü parola",
+      "Bütünlük",
+      "Kimlik avı",
+      "İki aşamalı doğrulama"
+    ],
+    "dogru": 1,
+    "aciklama": "Bütünlük, bilginin izinsiz veya fark edilmeden değiştirilmemesidir."
+  },
+  {
+    "soru": "Yetkili kullanıcının gerektiğinde bilgiye ulaşabilmesidir. özelliğini taşıyan araç veya durum hangi kavramla adlandırılır?",
+    "secenekler": [
+      "İki aşamalı doğrulama",
+      "Güncelleme",
+      "Erişilebilirlik",
+      "Güçlü parola"
+    ],
+    "dogru": 2,
+    "aciklama": "Erişilebilirlik, yetkili kullanıcının gerektiğinde bilgiye ulaşabilmesidir."
+  },
+  {
+    "soru": "Kavram haritasında Kullanıcıyı kandırıp parola veya bilgi almaya çalışan iletidir. açıklaması hangi düğüme bağlanır?",
+    "secenekler": [
+      "İki aşamalı doğrulama",
+      "Resmî kanal",
+      "Güncelleme",
+      "Kimlik avı"
+    ],
+    "dogru": 3,
+    "aciklama": "Kimlik avı, kullanıcıyı kandırıp parola veya bilgi almaya çalışan iletidir."
+  },
+  {
+    "soru": "Bir bilgi kartı doğru biçimde Uzun, tahmin edilmesi zor ve hesaplar arasında benzersiz paroladır. diyorsa başlıkta ne yazmalıdır?",
+    "secenekler": [
+      "Güçlü parola",
+      "Resmî kanal",
+      "Gizlilik",
+      "Güncelleme"
+    ],
+    "dogru": 0,
+    "aciklama": "Güçlü parola, uzun, tahmin edilmesi zor ve hesaplar arasında benzersiz paroladır."
+  },
+  {
+    "soru": "Güvenli Siber Ortam ünitesinde Parolaya ek ikinci kanıtla hesabı korur. tanımı hangi terime aittir?",
+    "secenekler": [
+      "Gizlilik",
+      "Resmî kanal",
+      "Bütünlük",
+      "İki aşamalı doğrulama"
+    ],
+    "dogru": 3,
+    "aciklama": "İki aşamalı doğrulama, parolaya ek ikinci kanıtla hesabı korur."
+  },
+  {
+    "soru": "Hangi seçenek Bilinen güvenlik açıklarını gidermeye yardım eder. açıklamasını en doğru biçimde adlandırır?",
+    "secenekler": [
+      "Bütünlük",
+      "Erişilebilirlik",
+      "Güncelleme",
+      "Gizlilik"
+    ],
+    "dogru": 2,
+    "aciklama": "Güncelleme, bilinen güvenlik açıklarını gidermeye yardım eder."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Bu durumda hangi kavram olayın temel özelliğini açıklar?",
+    "secenekler": [
+      "Güçlü parola",
+      "Erişilebilirlik",
+      "Gizlilik",
+      "Kimlik avı"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz durumu vardır. Gizlilik, çünkü bilginin yetkili olmayan kişilere açılmamasıdır."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz İhtiyaca uygun kararda önce hangi özellik dikkate alınmalıdır?",
+    "secenekler": [
+      "İki aşamalı doğrulama",
+      "Güçlü parola",
+      "Kimlik avı",
+      "Bütünlük"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz durumu vardır. Bütünlük, çünkü bilginin izinsiz veya fark edilmeden değiştirilmemesidir."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Bu işi doğru tanımlayan kavram hangisidir?",
+    "secenekler": [
+      "İki aşamalı doğrulama",
+      "Güçlü parola",
+      "Erişilebilirlik",
+      "Güncelleme"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz durumu vardır. Erişilebilirlik, çünkü yetkili kullanıcının gerektiğinde bilgiye ulaşabilmesidir."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Öğrenci hangi ölçüte göre seçim yapmalıdır?",
+    "secenekler": [
+      "Resmî kanal",
+      "İki aşamalı doğrulama",
+      "Güncelleme",
+      "Kimlik avı"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz durumu vardır. Kimlik avı, çünkü kullanıcıyı kandırıp parola veya bilgi almaya çalışan iletidir."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Hangi açıklama yapılan işlemi doğru yorumlar?",
+    "secenekler": [
+      "Resmî kanal",
+      "Güçlü parola",
+      "Güncelleme",
+      "Gizlilik"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz durumu vardır. Güçlü parola, çünkü uzun, tahmin edilmesi zor ve hesaplar arasında benzersiz paroladır."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Bu örnekte kullanılacak aracın hangi niteliği önemlidir?",
+    "secenekler": [
+      "Bütünlük",
+      "Resmî kanal",
+      "Gizlilik",
+      "İki aşamalı doğrulama"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz durumu vardır. İki aşamalı doğrulama, çünkü parolaya ek ikinci kanıtla hesabı korur."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Karar vermeden önce hangi bilgiyi karşılaştırmak gerekir?",
+    "secenekler": [
+      "Güncelleme",
+      "Erişilebilirlik",
+      "Gizlilik",
+      "Bütünlük"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz durumu vardır. Güncelleme, çünkü bilinen güvenlik açıklarını gidermeye yardım eder."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Öğrenci hangi uygulamayla amaca daha güvenli ulaşır?",
+    "secenekler": [
+      "Erişilebilirlik",
+      "Kimlik avı",
+      "Bütünlük",
+      "Resmî kanal"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz durumu vardır. Resmî kanal, çünkü i̇letiyi bağlantıya tıklamadan doğrulamak için kurumun kendi uygulamasıdır."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Kayıttaki hangi özellik doğru sınıflandırmayı sağlar?",
+    "secenekler": [
+      "Güçlü parola",
+      "Kimlik avı",
+      "Gizlilik",
+      "Erişilebilirlik"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz durumu vardır. Gizlilik, çünkü bilginin yetkili olmayan kişilere açılmamasıdır."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Bu seçimi hangi tanımla gerekçelendirebiliriz?",
+    "secenekler": [
+      "Güçlü parola",
+      "İki aşamalı doğrulama",
+      "Bütünlük",
+      "Kimlik avı"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz durumu vardır. Bütünlük, çünkü bilginin izinsiz veya fark edilmeden değiştirilmemesidir."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz İlk olarak hangi kavramı belirlemek gerekir?",
+    "secenekler": [
+      "Erişilebilirlik",
+      "İki aşamalı doğrulama",
+      "Güncelleme",
+      "Güçlü parola"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz durumu vardır. Erişilebilirlik, çünkü yetkili kullanıcının gerektiğinde bilgiye ulaşabilmesidir."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Sonucu doğru yorumlamak için hangi ölçüt kullanılır?",
+    "secenekler": [
+      "Güncelleme",
+      "Kimlik avı",
+      "İki aşamalı doğrulama",
+      "Resmî kanal"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz durumu vardır. Kimlik avı, çünkü kullanıcıyı kandırıp parola veya bilgi almaya çalışan iletidir."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Hangi adım amaca uygunluğu artırır?",
+    "secenekler": [
+      "Güncelleme",
+      "Güçlü parola",
+      "Resmî kanal",
+      "Gizlilik"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz durumu vardır. Güçlü parola, çünkü uzun, tahmin edilmesi zor ve hesaplar arasında benzersiz paroladır."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Bu durumda hangi bilgi gereksizdir ve dışarıda bırakılmalıdır?",
+    "secenekler": [
+      "İki aşamalı doğrulama",
+      "Bütünlük",
+      "Resmî kanal",
+      "Gizlilik"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz durumu vardır. İki aşamalı doğrulama, çünkü parolaya ek ikinci kanıtla hesabı korur."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Hangi özellik seçimin doğru olduğunu gösterir?",
+    "secenekler": [
+      "Bütünlük",
+      "Gizlilik",
+      "Erişilebilirlik",
+      "Güncelleme"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz durumu vardır. Güncelleme, çünkü bilinen güvenlik açıklarını gidermeye yardım eder."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız Bir öğrenci “Erişilebilirlik ve Gizlilik aynı anlama gelir” diyor. Hangi değerlendirme doğrudur?",
+    "secenekler": [
+      "Güçlü parola",
+      "Gizlilik",
+      "Kimlik avı",
+      "Erişilebilirlik"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Gizlilik bilginin yetkili olmayan kişilere açılmamasıdır."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız Amaç korunurken belirtilen sınırlamayı da gözeten seçim hangisidir?",
+    "secenekler": [
+      "Kimlik avı",
+      "Bütünlük",
+      "İki aşamalı doğrulama",
+      "Güçlü parola"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Bütünlük bilginin izinsiz veya fark edilmeden değiştirilmemesidir."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız Bir iddianın doğru olup olmadığını sınamak için hangi kavramı ayırt etmek gerekir?",
+    "secenekler": [
+      "Güçlü parola",
+      "Güncelleme",
+      "Erişilebilirlik",
+      "İki aşamalı doğrulama"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Erişilebilirlik yetkili kullanıcının gerektiğinde bilgiye ulaşabilmesidir."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız Hangi seçenek hem verilen amaca uyar hem de yanlış genellemeyi önler?",
+    "secenekler": [
+      "Resmî kanal",
+      "İki aşamalı doğrulama",
+      "Kimlik avı",
+      "Güncelleme"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Kimlik avı kullanıcıyı kandırıp parola veya bilgi almaya çalışan iletidir."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız Öğrencinin kararını gerekçelendirmesi için hangi bilgi belirleyicidir?",
+    "secenekler": [
+      "Gizlilik",
+      "Güçlü parola",
+      "Resmî kanal",
+      "Güncelleme"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Güçlü parola uzun, tahmin edilmesi zor ve hesaplar arasında benzersiz paroladır."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız İki seçenekten hangisi tanıma uyar; diğerinin eksik yanı nedir?",
+    "secenekler": [
+      "Resmî kanal",
+      "Bütünlük",
+      "İki aşamalı doğrulama",
+      "Gizlilik"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: İki aşamalı doğrulama parolaya ek ikinci kanıtla hesabı korur."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız Yanlış sonuca yol açabilecek varsayım hangisidir?",
+    "secenekler": [
+      "Erişilebilirlik",
+      "Gizlilik",
+      "Güncelleme",
+      "Bütünlük"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Güncelleme bilinen güvenlik açıklarını gidermeye yardım eder."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız Kanıt ile tahmini birbirinden ayıran yorum hangisidir?",
+    "secenekler": [
+      "Kimlik avı",
+      "Bütünlük",
+      "Erişilebilirlik",
+      "Resmî kanal"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Resmî kanal i̇letiyi bağlantıya tıklamadan doğrulamak için kurumun kendi uygulamasıdır."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız Hangi bilgi olmadan güvenilir karar verilemez?",
+    "secenekler": [
+      "Erişilebilirlik",
+      "Gizlilik",
+      "Güçlü parola",
+      "Kimlik avı"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Gizlilik bilginin yetkili olmayan kişilere açılmamasıdır."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız Bir sınıf arkadaşı farklı bir seçim öneriyor. Hangi ölçütle karşılaştırma yapmalısın?",
+    "secenekler": [
+      "Güçlü parola",
+      "Bütünlük",
+      "İki aşamalı doğrulama",
+      "Kimlik avı"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Bütünlük bilginin izinsiz veya fark edilmeden değiştirilmemesidir."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız Kullanıcı güvenliğini koruyan çıkarım hangisidir?",
+    "secenekler": [
+      "İki aşamalı doğrulama",
+      "Erişilebilirlik",
+      "Güçlü parola",
+      "Güncelleme"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Erişilebilirlik yetkili kullanıcının gerektiğinde bilgiye ulaşabilmesidir."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız Hangi seçenek hem veriye hem kullanım amacına dayanır?",
+    "secenekler": [
+      "Kimlik avı",
+      "Resmî kanal",
+      "İki aşamalı doğrulama",
+      "Güncelleme"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Kimlik avı kullanıcıyı kandırıp parola veya bilgi almaya çalışan iletidir."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız Bir özelliği genellemeden önce hangi karşı örneği düşünmek gerekir?",
+    "secenekler": [
+      "Resmî kanal",
+      "Gizlilik",
+      "Güncelleme",
+      "Güçlü parola"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Güçlü parola uzun, tahmin edilmesi zor ve hesaplar arasında benzersiz paroladır."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız Kararın sınırını doğru belirten değerlendirme hangisidir?",
+    "secenekler": [
+      "İki aşamalı doğrulama",
+      "Bütünlük",
+      "Gizlilik",
+      "Resmî kanal"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: İki aşamalı doğrulama parolaya ek ikinci kanıtla hesabı korur."
+  },
+  {
+    "soru": "Güvenli Siber Ortam: “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız Hangi gerekçe, benzer görünen iki kavramı ayırır?",
+    "secenekler": [
+      "Erişilebilirlik",
+      "Gizlilik",
+      "Bütünlük",
+      "Güncelleme"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Güncelleme bilinen güvenlik açıklarını gidermeye yardım eder."
+  },
+  {
+    "soru": "Vaka (Güvenli Siber Ortam): Sahte hesap uyarısı senaryosunda bağlantıyı açmadan doğrulama yolunu belirle. Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Gizlilik ile ilgili hangi karar amaç ve sınırlılığı birlikte karşılar?",
+    "secenekler": [
+      "Güçlü parola",
+      "Kimlik avı",
+      "Erişilebilirlik",
+      "Gizlilik"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Gizlilik uygundur; bilginin yetkili olmayan kişilere açılmamasıdır."
+  },
+  {
+    "soru": "Bir ekip (Güvenli Siber Ortam) kapsamında şu işi planlıyor: Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Oturumu kapat, parolayı değiştir ve destek iste. Ekip kararını hangi kavramla gerekçelendirmelidir?",
+    "secenekler": [
+      "Bütünlük",
+      "Güçlü parola",
+      "Kimlik avı",
+      "İki aşamalı doğrulama"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Bütünlük uygundur; bilginin izinsiz veya fark edilmeden değiştirilmemesidir."
+  },
+  {
+    "soru": "Güvenli Siber Ortam vaka çözümü: Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Ekip hem ihtiyacı hem güvenli kullanım koşulunu gözetiyor. Hangi kavram seçimi açıklar?",
+    "secenekler": [
+      "Erişilebilirlik",
+      "Güncelleme",
+      "İki aşamalı doğrulama",
+      "Güçlü parola"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Erişilebilirlik uygundur; yetkili kullanıcının gerektiğinde bilgiye ulaşabilmesidir."
+  },
+  {
+    "soru": "İki bilgi birlikte değerlendiriliyor: Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Ayrıca Bilinen güvenlik açıklarını gidermeye yardım eder. Bu durumda hangi kavram sorunun çözümüne en doğrudan katkı verir?",
+    "secenekler": [
+      "Kimlik avı",
+      "Resmî kanal",
+      "Güncelleme",
+      "İki aşamalı doğrulama"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Kimlik avı uygundur; kullanıcıyı kandırıp parola veya bilgi almaya çalışan iletidir."
+  },
+  {
+    "soru": "Senaryo (Güvenli Siber Ortam): “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız. Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz. Ekip hangi ölçütü kullanırsa sonucu amaca uygun ve güvenli değerlendirebilir?",
+    "secenekler": [
+      "Resmî kanal",
+      "Güçlü parola",
+      "Güncelleme",
+      "Gizlilik"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Güçlü parola uygundur; uzun, tahmin edilmesi zor ve hesaplar arasında benzersiz paroladır."
+  },
+  {
+    "soru": "Bir grup Güvenli Siber Ortam projesinde Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz gözlemliyor. Başarı ölçütü ve sınırlılığı birlikte düşününce hangi kavram öne çıkar?",
+    "secenekler": [
+      "Gizlilik",
+      "Bütünlük",
+      "İki aşamalı doğrulama",
+      "Resmî kanal"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında İki aşamalı doğrulama uygundur; parolaya ek ikinci kanıtla hesabı korur."
+  },
+  {
+    "soru": "Karar dosyası (Güvenli Siber Ortam): Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Oturumu kapat, parolayı değiştir ve destek iste. Hangi açıklama kanıta dayanır?",
+    "secenekler": [
+      "Bütünlük",
+      "Gizlilik",
+      "Erişilebilirlik",
+      "Güncelleme"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Güncelleme uygundur; bilinen güvenlik açıklarını gidermeye yardım eder."
+  },
+  {
+    "soru": "Vaka incelemesi (Güvenli Siber Ortam): “Hesabınız kapanacak, hemen tıklayın” mesajındaki gönderen adresi ve bağlantı şüpheliyse tıklamayız. Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz. Ekipten ilk önce doğru sınıflandırmayı yapması isteniyor. Hangi kavramı seçmelidir?",
+    "secenekler": [
+      "Erişilebilirlik",
+      "Kimlik avı",
+      "Bütünlük",
+      "Resmî kanal"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Resmî kanal uygundur; i̇letiyi bağlantıya tıklamadan doğrulamak için kurumun kendi uygulamasıdır."
+  },
+  {
+    "soru": "Güvenli Siber Ortam için hazırlanan ürün Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz koşuluyla karşılaşıyor. Hangi ölçüt, işe yarar sonucu güvenli sınırda tutar?",
+    "secenekler": [
+      "Kimlik avı",
+      "Gizlilik",
+      "Erişilebilirlik",
+      "Güçlü parola"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Gizlilik uygundur; bilginin yetkili olmayan kişilere açılmamasıdır."
+  },
+  {
+    "soru": "Uygulama raporu (Güvenli Siber Ortam): Resmî uygulamayı kendimiz açıp bildirimi oradan kontrol eder, mesajı güvenilir yetişkine gösteririz Sonuç beklenenden farklıysa hangi kavram sorunun kaynağını bulmaya yardım eder?",
+    "secenekler": [
+      "Güçlü parola",
+      "Kimlik avı",
+      "Bütünlük",
+      "İki aşamalı doğrulama"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Bütünlük uygundur; bilginin izinsiz veya fark edilmeden değiştirilmemesidir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sayfa Tasarımı (Mizanpaj) Oluşturma – 8. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Yayın grafiği için taslak oluşturur, düzeni geliştirerek basılı veya dijital ürüne dönüştürür.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>8. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/8-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/8-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/turkce/8-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/8-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/8-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a href="/ortaokul/inkilap-tarihi/8-sinif/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>İnkılap</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">‹ 8. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🖼️</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Sayfa Tasarımı (Mizanpaj) Oluşturma</h1></div>
+      <p>Yayın grafiği için taslak oluşturur, düzeni geliştirerek basılı veya dijital ürüne dönüştürür.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Bir sayfa tasarlamak içerik seçimiyle başlar. Okur, sayfanın amacı ve okunacağı ortam belirlenir: broşür elde mi tutulacak, dijital ekranda mı kaydırılacak? İçerik önem sırasına konur, başlık ve bölümler belirlenir, sonra basit bir ızgara veya sütun düzeniyle taslak çizilir.</p>
+<p>Tasarımcı metin, görsel ve boşluğu birlikte düzenler. Satır uzunluğu, punto, kontrast, kenar boşluğu ve görsel alt yazısı okuyucunun bilgiyi rahat izlemesine yardım eder. Başlık ile bölüm metni tutarlı biçimde ayrılır. Görseller anlam katmalı; izin ve kaynak bilgisi kayıtlı olmalıdır. Taslak, son ürün değildir: önce düşük ayrıntılı yerleşim denenir, sonra içerik ve görsel dil netleştirilir.</p>
+<p>Ürüne dönüştürürken baskı payı, sayfa boyutu, ekran ölçeği ve dosya biçimi kontrol edilir. Küçük ekranda okunmayan metin, kesilen kenar veya eksik kaynak kullanıcı deneyimini bozar. Başka bir kişiye kısa süre gösterip ana mesajı bulup bulamadığını sormak mizanpajı sınamanın pratik yoludur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/8/8-3-3.svg" width="760" height="330" alt="İçerik sıralama, ızgara kurma, tipografi-görsel yerleştirme, prova ve son ürün." loading="lazy" style="min-width:600px;display:block;max-width:none;width:100%;height:auto;margin:auto"></div><figcaption>Sayfa taslağından son ürüne <a href="/ortak/img/teknoloji/8/8-3-3.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Sınıf etkinliği için A4 broşürde tarih ve yer kolay bulunmalıdır.</li><li>Dijital hikâye sayfasında başlıklar kaydırırken bölüm yapısını korur.</li><li>Kitapçık baskısında kenar payı yazının kesilmesini önler.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Adım</th><th scope="col">Ürün kararı</th></tr></thead><tbody><tr><th scope="row">İçerik planı</th><td>Amaç, okur, metin uzunluğu</td></tr><tr><th scope="row">Izgara/eskiz</th><td>Sütun, hizalama, boşluk</td></tr><tr><th scope="row">Görsel dil</th><td>Tipografi, kontrast, simge</td></tr><tr><th scope="row">Prova</th><td>Boyut, taşma, okunma</td></tr><tr><th scope="row">Son ürün</th><td>Kaynak ve kullanım kontrolü</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Bilim şenliği programı</h3><p>Aileler etkinlik saati ve atölye yerini hızlı bulmalı.</p><ol><li>Okur ve temel soruları belirle: ne zaman, nerede, kim için?</li><li>Bilgiyi önceliklendir; başlık, program ve yönlendirme blokları oluştur.</li><li>Sayfa ızgarası çiz; her bloğa uygun metin ve görsel alanı ayır.</li><li>Dijital ve baskı boyutunda okunaklılık ile kenar taşmasını dene.</li><li>Bir kullanıcıya beş saniye göster; saat ve yeri bulma süresine göre düzenle.</li></ol><p><strong>Sonuç:</strong> Son broşürde ana bilgiler görünür; tasarım kararı okurun bulma hızına dayalıdır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<p>Bir sayfa için iki mizanpaj taslağı üretin; 5 saniye testinde arkadaşların bulduğu bilgileri karşılaştırın.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<p>Öğrenci kulübü için iki yüzlü broşür veya dijital tek sayfa hazırla; kaynak, erişilebilirlik ve baskı/ekran kontrol listesi ekle.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Mizanpaj taslağını ürüne çevirmeden önce neden prova yapılır?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Prova; metnin okunup okunmadığını, görselin doğru açıklamayla eşleştiğini, kenardan taşma ve ekran ölçeği sorunlarını gösterir. Bu sorunlar son üründen önce düşük maliyetle düzeltilebilir.</p><p>Gerçek kullanım ve erken düzeltme gerekçelerini belirtir.</p></details><p>Aşağıdaki okul durumu için hangi ek bilgi ilk kararını değiştirebilir: Metnin puntoları küçük.? Açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Önce bu durumu yaşayan farklı kullanıcıların deneyimini ve kullanım koşullarını gözlerim. Önerdiğim değişikliği küçük prototipte dener, ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek. ölçütüne göre kaydederim. Yeni veri tahminimi desteklemiyorsa çözümü yeniden düzenlerim.</p><p>Kullanıcı kanıtı, ölçüt ve revizyon bağlantısı kurulur.</p></details><p>Şu ikinci durumda tasarım kararını nasıl sınarsın: Slogan tasarımın tüm alanını kaplıyor.? Bir ölçüt ve beklenen gözlemi yaz.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Ölçülebilir bir ölçüt seçer ve deneme koşulunu sabit tutarım. Örneğin kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.; sonra gözlemi, yorumdan ayrı kaydeder ve örneklemin sınırını belirtirim.</p><p>Uygulanabilir ölçüt, gözlem ve yorum ayrımı belirtilir.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Tüm metni sayfaya sığdırmak yeterlidir. <strong>Doğrusu:</strong> Okuma sırası, punto ve boşluk da anlaşılabilirliği belirler.</li><li><strong>Yanlış:</strong> Ekran görüntüsünü baskı için de denetlemiş saymak. <strong>Doğrusu:</strong> Baskı boyutunda ayrı prova gerekir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/gorsel-iletisim-tasarimi/">Görsel İletişim Tasarımı</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/yayin-grafigini-cozumleme/">Yayın Grafiğini Çözümleme</a></li><li aria-current="page">Sayfa Tasarımı (Mizanpaj) Oluşturma</li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/gorsel-iletisim-tasarimi-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/teknoloji-tasarim-dersi/unite/1448">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Okuru ve amacı belirle, içeriği önem sırasına koy.</li>
+            <li>Izgara, tipografi, boşluk ve görselleri birlikte düzenle.</li>
+            <li>Baskı/dijital provada okunabilirlik ve taşmayı denetle.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Kolay başlangıç kartında gözlem: Afişin en önemli saati görünmüyor. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak."
+    ],
+    "dogru": 2,
+    "aciklama": "Mizanpajın amacı bilgiyi düzenlemektir; metni küçültmek bulmayı ve okumayı zorlaştırır. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.”. Afişin en önemli saati görünmüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Kolay başlangıç kartında gözlem: Dijital broşür telefonda yatay kaydırma istiyor. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Prova kullanım ortamındaki gerçek sorunları gösterir; ekran ve baskı farklı koşullar sunar. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.”. Dijital broşür telefonda yatay kaydırma istiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Kolay başlangıç kartında gözlem: Baskıda kenardaki başlık kesiliyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek."
+    ],
+    "dogru": 3,
+    "aciklama": "Kullanıcı testi, tasarımcının tahmininden daha doğrudan bulma güçlüğü kanıtı verir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.”. Baskıda kenardaki başlık kesiliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Kolay başlangıç kartında gözlem: Görselin çözünürlüğü büyütülünce bulanıklaşıyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Kaynak ve alt yazı içeriğin güvenilirliği ve erişimi için son üründe de görünmelidir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.”. Görselin çözünürlüğü büyütülünce bulanıklaşıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Kolay başlangıç kartında gözlem: Metnin puntoları küçük. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Mizanpajın amacı bilgiyi düzenlemektir; metni küçültmek bulmayı ve okumayı zorlaştırır. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.”. Metnin puntoları küçük. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Kolay başlangıç kartında gözlem: İki sütun arasında boşluk yok. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek."
+    ],
+    "dogru": 3,
+    "aciklama": "Prova kullanım ortamındaki gerçek sorunları gösterir; ekran ve baskı farklı koşullar sunar. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.”. İki sütun arasında boşluk yok. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Kolay başlangıç kartında gözlem: Sayfada ana mesajı bulmak için uzun süre gerekiyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanıcı testi, tasarımcının tahmininden daha doğrudan bulma güçlüğü kanıtı verir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.”. Sayfada ana mesajı bulmak için uzun süre gerekiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Kolay başlangıç kartında gözlem: Renkli zemin toner baskısında okunurluğu düşürüyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Kaynak ve alt yazı içeriğin güvenilirliği ve erişimi için son üründe de görünmelidir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.”. Renkli zemin toner baskısında okunurluğu düşürüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Kolay başlangıç kartında gözlem: Görsel açıklaması taslakta unutulmuş. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Mizanpajın amacı bilgiyi düzenlemektir; metni küçültmek bulmayı ve okumayı zorlaştırır. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.”. Görsel açıklaması taslakta unutulmuş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Kolay başlangıç kartında gözlem: Başlıklar sayfadan sayfaya değişiyor. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak."
+    ],
+    "dogru": 2,
+    "aciklama": "Prova kullanım ortamındaki gerçek sorunları gösterir; ekran ve baskı farklı koşullar sunar. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.”. Başlıklar sayfadan sayfaya değişiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Kolay başlangıç kartında gözlem: Slogan tasarımın tüm alanını kaplıyor. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Kullanıcı testi, tasarımcının tahmininden daha doğrudan bulma güçlüğü kanıtı verir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.”. Slogan tasarımın tüm alanını kaplıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Kolay başlangıç kartında gözlem: Kaynak bilgisi son üründe silinmiş. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Kaynak ve alt yazı içeriğin güvenilirliği ve erişimi için son üründe de görünmelidir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.”. Kaynak bilgisi son üründe silinmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Kolay başlangıç kartında gözlem: Okur etkinlik yerini yanlış anlıyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Mizanpajın amacı bilgiyi düzenlemektir; metni küçültmek bulmayı ve okumayı zorlaştırır. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.”. Okur etkinlik yerini yanlış anlıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Kolay başlangıç kartında gözlem: Sayfa boyutu içerik hazırlandıktan sonra değiştirilmiş. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Prova kullanım ortamındaki gerçek sorunları gösterir; ekran ve baskı farklı koşullar sunar. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.”. Sayfa boyutu içerik hazırlandıktan sonra değiştirilmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Kolay başlangıç kartında gözlem: Afişin en önemli saati görünmüyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Kullanıcı testi, tasarımcının tahmininden daha doğrudan bulma güçlüğü kanıtı verir. Bu basit tanıma sorusunda temel kavramı benzer görünen terimlerden ayırmak gerekir. Bu senaryoda doğru seçenek: “İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.”. Afişin en önemli saati görünmüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Orta düzey karşılaştırma durumunda: Dijital broşür telefonda yatay kaydırma istiyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Kaynak ve alt yazı içeriğin güvenilirliği ve erişimi için son üründe de görünmelidir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.”. Dijital broşür telefonda yatay kaydırma istiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Orta düzey karşılaştırma durumunda: Baskıda kenardaki başlık kesiliyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Mizanpajın amacı bilgiyi düzenlemektir; metni küçültmek bulmayı ve okumayı zorlaştırır. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.”. Baskıda kenardaki başlık kesiliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Orta düzey karşılaştırma durumunda: Görselin çözünürlüğü büyütülünce bulanıklaşıyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Prova kullanım ortamındaki gerçek sorunları gösterir; ekran ve baskı farklı koşullar sunar. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.”. Görselin çözünürlüğü büyütülünce bulanıklaşıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Orta düzey karşılaştırma durumunda: Metnin puntoları küçük. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanıcı testi, tasarımcının tahmininden daha doğrudan bulma güçlüğü kanıtı verir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.”. Metnin puntoları küçük. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Orta düzey karşılaştırma durumunda: İki sütun arasında boşluk yok. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak."
+    ],
+    "dogru": 1,
+    "aciklama": "Kaynak ve alt yazı içeriğin güvenilirliği ve erişimi için son üründe de görünmelidir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.”. İki sütun arasında boşluk yok. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Orta düzey karşılaştırma durumunda: Sayfada ana mesajı bulmak için uzun süre gerekiyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Mizanpajın amacı bilgiyi düzenlemektir; metni küçültmek bulmayı ve okumayı zorlaştırır. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.”. Sayfada ana mesajı bulmak için uzun süre gerekiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Orta düzey karşılaştırma durumunda: Renkli zemin toner baskısında okunurluğu düşürüyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Prova kullanım ortamındaki gerçek sorunları gösterir; ekran ve baskı farklı koşullar sunar. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.”. Renkli zemin toner baskısında okunurluğu düşürüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Orta düzey karşılaştırma durumunda: Başlıklar sayfadan sayfaya değişiyor. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Kullanıcı testi, tasarımcının tahmininden daha doğrudan bulma güçlüğü kanıtı verir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.”. Başlıklar sayfadan sayfaya değişiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Orta düzey karşılaştırma durumunda: Slogan tasarımın tüm alanını kaplıyor. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Kaynak ve alt yazı içeriğin güvenilirliği ve erişimi için son üründe de görünmelidir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.”. Slogan tasarımın tüm alanını kaplıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Orta düzey karşılaştırma durumunda: Dijital bağlantı kâğıt broşürde kullanılıyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Mizanpajın amacı bilgiyi düzenlemektir; metni küçültmek bulmayı ve okumayı zorlaştırır. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.”. Dijital bağlantı kâğıt broşürde kullanılıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Orta düzey karşılaştırma durumunda: Kaynak bilgisi son üründe silinmiş. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Prova kullanım ortamındaki gerçek sorunları gösterir; ekran ve baskı farklı koşullar sunar. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.”. Kaynak bilgisi son üründe silinmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Orta düzey karşılaştırma durumunda: Okur etkinlik yerini yanlış anlıyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Kullanıcı testi, tasarımcının tahmininden daha doğrudan bulma güçlüğü kanıtı verir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.”. Okur etkinlik yerini yanlış anlıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Orta düzey karşılaştırma durumunda: Sayfa boyutu içerik hazırlandıktan sonra değiştirilmiş. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Kaynak ve alt yazı içeriğin güvenilirliği ve erişimi için son üründe de görünmelidir. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.”. Sayfa boyutu içerik hazırlandıktan sonra değiştirilmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Orta düzey karşılaştırma durumunda: Afişin en önemli saati görünmüyor. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Mizanpajın amacı bilgiyi düzenlemektir; metni küçültmek bulmayı ve okumayı zorlaştırır. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.”. Afişin en önemli saati görünmüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Orta düzey karşılaştırma durumunda: Dijital broşür telefonda yatay kaydırma istiyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Prova kullanım ortamındaki gerçek sorunları gösterir; ekran ve baskı farklı koşullar sunar. Burada kullanıcı ve kullanım koşuluna uyan çözüm, seçenekler arasındaki farkı belirler. Bu senaryoda doğru seçenek: “Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.”. Dijital broşür telefonda yatay kaydırma istiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Zor düzeyde birden çok kısıt varken: Baskıda kenardaki başlık kesiliyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Kullanıcı testi, tasarımcının tahmininden daha doğrudan bulma güçlüğü kanıtı verir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.”. Baskıda kenardaki başlık kesiliyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Zor düzeyde birden çok kısıt varken: Görselin çözünürlüğü büyütülünce bulanıklaşıyor. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Kaynak ve alt yazı içeriğin güvenilirliği ve erişimi için son üründe de görünmelidir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.”. Görselin çözünürlüğü büyütülünce bulanıklaşıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Zor düzeyde birden çok kısıt varken: Metnin puntoları küçük. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak."
+    ],
+    "dogru": 1,
+    "aciklama": "Mizanpajın amacı bilgiyi düzenlemektir; metni küçültmek bulmayı ve okumayı zorlaştırır. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.”. Metnin puntoları küçük. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Zor düzeyde birden çok kısıt varken: Sayfada ana mesajı bulmak için uzun süre gerekiyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Prova kullanım ortamındaki gerçek sorunları gösterir; ekran ve baskı farklı koşullar sunar. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.”. Sayfada ana mesajı bulmak için uzun süre gerekiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Zor düzeyde birden çok kısıt varken: Renkli zemin toner baskısında okunurluğu düşürüyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak."
+    ],
+    "dogru": 2,
+    "aciklama": "Kullanıcı testi, tasarımcının tahmininden daha doğrudan bulma güçlüğü kanıtı verir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.”. Renkli zemin toner baskısında okunurluğu düşürüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Zor düzeyde birden çok kısıt varken: Görsel açıklaması taslakta unutulmuş. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak."
+    ],
+    "dogru": 3,
+    "aciklama": "Kaynak ve alt yazı içeriğin güvenilirliği ve erişimi için son üründe de görünmelidir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.”. Görsel açıklaması taslakta unutulmuş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Zor düzeyde birden çok kısıt varken: Başlıklar sayfadan sayfaya değişiyor. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Mizanpajın amacı bilgiyi düzenlemektir; metni küçültmek bulmayı ve okumayı zorlaştırır. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.”. Başlıklar sayfadan sayfaya değişiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Zor düzeyde birden çok kısıt varken: Slogan tasarımın tüm alanını kaplıyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek."
+    ],
+    "dogru": 3,
+    "aciklama": "Prova kullanım ortamındaki gerçek sorunları gösterir; ekran ve baskı farklı koşullar sunar. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.”. Slogan tasarımın tüm alanını kaplıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Zor düzeyde birden çok kısıt varken: Dijital bağlantı kâğıt broşürde kullanılıyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak."
+    ],
+    "dogru": 3,
+    "aciklama": "Kullanıcı testi, tasarımcının tahmininden daha doğrudan bulma güçlüğü kanıtı verir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.”. Dijital bağlantı kâğıt broşürde kullanılıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Zor düzeyde birden çok kısıt varken: Kaynak bilgisi son üründe silinmiş. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Kaynak ve alt yazı içeriğin güvenilirliği ve erişimi için son üründe de görünmelidir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.”. Kaynak bilgisi son üründe silinmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Zor düzeyde birden çok kısıt varken: Okur etkinlik yerini yanlış anlıyor. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek."
+    ],
+    "dogru": 3,
+    "aciklama": "Mizanpajın amacı bilgiyi düzenlemektir; metni küçültmek bulmayı ve okumayı zorlaştırır. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.”. Okur etkinlik yerini yanlış anlıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Zor düzeyde birden çok kısıt varken: Sayfa boyutu içerik hazırlandıktan sonra değiştirilmiş. İki yaklaşım arasındaki temel fark hangisidir?",
+    "secenekler": [
+      "Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak."
+    ],
+    "dogru": 0,
+    "aciklama": "Prova kullanım ortamındaki gerçek sorunları gösterir; ekran ve baskı farklı koşullar sunar. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.”. Sayfa boyutu içerik hazırlandıktan sonra değiştirilmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Zor düzeyde birden çok kısıt varken: Afişin en önemli saati görünmüyor. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Kullanıcı testi, tasarımcının tahmininden daha doğrudan bulma güçlüğü kanıtı verir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.”. Afişin en önemli saati görünmüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Zor düzeyde birden çok kısıt varken: Dijital broşür telefonda yatay kaydırma istiyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak."
+    ],
+    "dogru": 1,
+    "aciklama": "Kaynak ve alt yazı içeriğin güvenilirliği ve erişimi için son üründe de görünmelidir. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.”. Dijital broşür telefonda yatay kaydırma istiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Zor düzeyde birden çok kısıt varken: Görselin çözünürlüğü büyütülünce bulanıklaşıyor. Yarar ve olası etkileri birlikte ele alan yargı hangisidir?",
+    "secenekler": [
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak."
+    ],
+    "dogru": 1,
+    "aciklama": "Mizanpajın amacı bilgiyi düzenlemektir; metni küçültmek bulmayı ve okumayı zorlaştırır. Birden fazla kısıt birlikte verildiği için yalnız tek ölçüte dayalı çözüm yeterli değildir. Bu senaryoda doğru seçenek: “Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.”. Görselin çözünürlüğü büyütülünce bulanıklaşıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Metnin puntoları küçük. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Prova kullanım ortamındaki gerçek sorunları gösterir; ekran ve baskı farklı koşullar sunar. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.”. Metnin puntoları küçük. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: İki sütun arasında boşluk yok. İddianın doğruluğu nasıl denetlenmelidir?",
+    "secenekler": [
+      "Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Kullanıcı testi, tasarımcının tahmininden daha doğrudan bulma güçlüğü kanıtı verir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.”. İki sütun arasında boşluk yok. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Sayfada ana mesajı bulmak için uzun süre gerekiyor. Aynı ilke yeni örneğe nasıl aktarılır?",
+    "secenekler": [
+      "Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Kaynak ve alt yazı içeriğin güvenilirliği ve erişimi için son üründe de görünmelidir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.”. Sayfada ana mesajı bulmak için uzun süre gerekiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Renkli zemin toner baskısında okunurluğu düşürüyor. Bu örnekte belirleyici olan kavram hangisidir?",
+    "secenekler": [
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Mizanpajın amacı bilgiyi düzenlemektir; metni küçültmek bulmayı ve okumayı zorlaştırır. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.”. Renkli zemin toner baskısında okunurluğu düşürüyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Görsel açıklaması taslakta unutulmuş. Kısıtlar dikkate alındığında en savunulabilir karar hangisidir?",
+    "secenekler": [
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak."
+    ],
+    "dogru": 2,
+    "aciklama": "Prova kullanım ortamındaki gerçek sorunları gösterir; ekran ve baskı farklı koşullar sunar. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.”. Görsel açıklaması taslakta unutulmuş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Başlıklar sayfadan sayfaya değişiyor. Uygulamadaki temel eksiklik nedir?",
+    "secenekler": [
+      "Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Kullanıcı testi, tasarımcının tahmininden daha doğrudan bulma güçlüğü kanıtı verir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.”. Başlıklar sayfadan sayfaya değişiyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Slogan tasarımın tüm alanını kaplıyor. Verilen bulgudan hangi sonuç çıkarılabilir?",
+    "secenekler": [
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak."
+    ],
+    "dogru": 1,
+    "aciklama": "Kaynak ve alt yazı içeriğin güvenilirliği ve erişimi için son üründe de görünmelidir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “İçeriği önceliklendirip ızgara ve bilgi hiyerarşisiyle yeni taslak kurmak.”. Slogan tasarımın tüm alanını kaplıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Dijital bağlantı kâğıt broşürde kullanılıyor. Tasarım sürecinde bundan sonra hangi adım gelmelidir?",
+    "secenekler": [
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek."
+    ],
+    "dogru": 3,
+    "aciklama": "Mizanpajın amacı bilgiyi düzenlemektir; metni küçültmek bulmayı ve okumayı zorlaştırır. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Ürünü gerçek ekran veya baskı boyutunda prova edip taşma ve okunurluğu düzeltmek.”. Dijital bağlantı kâğıt broşürde kullanılıyor. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Kaynak bilgisi son üründe silinmiş. Başarıyı hangi ölçüt daha iyi gösterir?",
+    "secenekler": [
+      "Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.",
+      "Süsleme ekleyip okurun aradığı bilgiyi görünmez bırakmak.",
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak."
+    ],
+    "dogru": 0,
+    "aciklama": "Prova kullanım ortamındaki gerçek sorunları gösterir; ekran ve baskı farklı koşullar sunar. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Kullanıcıya kısa bulma testi yapıp yerleşimi veriye göre güncellemek.”. Kaynak bilgisi son üründe silinmiş. bilgisi bu gerekçeyi sınar."
+  },
+  {
+    "soru": "Konu: Sayfa Tasarımı (Mizanpaj) Oluşturma — Yeni nesil veri ve tasarım kaydı birlikte incelendiğinde: Okur etkinlik yerini yanlış anlıyor. Kullanıcı deneyimini hangi değişiklik iyileştirir?",
+    "secenekler": [
+      "Metni küçülterek bütün içeriği sayfaya sıkıştırmak.",
+      "Prova ve kaynak kontrolünü yayın sonrasına bırakmak.",
+      "Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.",
+      "Ekranda iyi göründüğü için baskıda da aynı sonucu varsaymak."
+    ],
+    "dogru": 2,
+    "aciklama": "Kullanıcı testi, tasarımcının tahmininden daha doğrudan bulma güçlüğü kanıtı verir. Veri kaydı ile yorum birbirinden ayrılmalı; kanıtın desteklemediği genelleme yapılmamalıdır. Bu senaryoda doğru seçenek: “Görsel kaynağı, alt yazı ve erişilebilirlik bilgilerini son üründe korumak.”. Okur etkinlik yerini yanlış anlıyor. bilgisi bu gerekçeyi sınar."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

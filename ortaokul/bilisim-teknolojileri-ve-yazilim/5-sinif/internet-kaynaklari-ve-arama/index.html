@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İnternette Bilgi Kaynakları ve Arama Yöntemleri – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Aramada soru, anahtar sözcük, kaynak sahibi, tarih ve bağımsız kanıtı birlikte değerlendir.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>5. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/5-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/5-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/5-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/5-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/5-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/5-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">‹ 5. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🌐</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="5. Sınıf Bilişim Teknolojileri ve Yazılım">İnternette Bilgi Kaynakları ve Arama Yöntemleri</h1></div>
+      <p>Aramada soru, anahtar sözcük, kaynak sahibi, tarih ve bağımsız kanıtı birlikte değerlendir.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>İnternet, birçok ağı birbirine bağlar. Web, bu ağ üzerinden bağlantıları takip ederek eriştiğimiz sayfaların bir bölümüdür. Tarayıcı sayfayı açan programdır; arama motoru aradığın sözcüklere uygun sayfaları bulmaya çalışır. Bir sitenin adresi, bilinen kurumun doğru alan adına gittiğini kontrol etmeye yardım eder. «https://www.meb.gov.tr» örneğinde https bağlantıda şifreli iletişim kullanıldığını ifade eder, www site adının ilk bölümü olabilir, meb.gov.tr alan adıdır. Adresin doğru olmasını ve kaynağın güvenilirliğini ayrıca kontrol et; kilit simgesi sitenin yazdıklarını doğru yapmaz.</p><p>Araştırmaya bir soru ile başla. Örneğin “İlimizdeki halk kütüphanesi pazar günü açık mı?” sorusunu yaz. Amaca uygun anahtar sözcükler kullan: kütüphane adı, konum ve çalışma saatleri gibi. Gerekirse sözcükleri değiştir ve kurumun sayfasını öne al. Arama listesindeki ilk sonuç reklam olabilir. Kaynağın yazarı veya kurumu, tarihi, amacı ve sunduğu kanıtı incele. İki kaynak birbirini kopyalıyorsa aynı bilgiyi iki yerde görmek bağımsız doğrulama sayılmaz.</p><p>Araştırmanda sadece ihtiyaç olan bilgiyi kullan ve kaynağı not et. Şüpheli mesajdaki bağlantıya girmek yerine bilinen kurumun sitesine kendin ulaş veya öğretmenine sor. Her siteye ad, fotoğraf ve konum yazılması gerekmez. Sonuçları karşılaştırırken işe yarayan ve yaramayan arama ifadelerini kaydet; sonraki aramayı böyle geliştirebilirsin.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="İnternette araştırma. Soruyu yaz: Tam olarak hangi bilgiyi arıyorsun? · Aramayı daralt: Konu, yer ve zamanı sözcüklerle belirt. · Kaynağı incele: Kurum, tarih, amaç ve kanıta bak. · Karşılaştır: Bağımsız kaynak ve güncel bilgiyi kullan."><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">İnternette araştırma</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Soruyu yaz</text><text x="29" y="83" fill="#193649" font-size="13">Tam olarak hangi bilgiyi arıyorsun?</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Aramayı daralt</text><text x="29" y="171" fill="#193649" font-size="13">Konu, yer ve zamanı sözcüklerle belirt.</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Kaynağı incele</text><text x="29" y="259" fill="#193649" font-size="13">Kurum, tarih, amaç ve kanıta bak.</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Karşılaştır</text><text x="29" y="347" fill="#193649" font-size="13">Bağımsız kaynak ve güncel bilgiyi kullan.</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>İnternette araştırma. Soruyu yaz: Tam olarak hangi bilgiyi arıyorsun? · Aramayı daralt: Konu, yer ve zamanı sözcüklerle belirt. · Kaynağı incele: Kurum, tarih, amaç ve kanıta bak. · Karşılaştır: Bağımsız kaynak ve güncel bilgiyi kullan.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Web tarayıcı</th><td>İnternet sayfalarını açmaya ve göstermeye yarayan program</td></tr><tr><th scope='row'>Arama motoru</th><td>Anahtar sözcüklere uygun web sayfalarını listeleyen hizmet</td></tr><tr><th scope='row'>Anahtar sözcük</th><td>Araştırma sorusunun önemli yönlerini belirten arama kelimesi</td></tr><tr><th scope='row'>Web adresi</th><td>Bir web kaynağına ait erişim konumu</td></tr><tr><th scope='row'>Alan adı</th><td>Sitenin adresindeki tanınabilir ad bölümü</td></tr><tr><th scope='row'>Adres uzantısı</th><td>Alan adının sonunda görülen tür veya ülke eki</td></tr><tr><th scope='row'>HTTPS</th><td>Tarayıcı ile bağlanılan site arasında şifreli iletişim sağlayabilen protokol</td></tr><tr><th scope='row'>Birincil kaynak</th><td>Bilgiyi doğrudan yetkili kişi veya kurumdan sağlayan kaynak</td></tr><tr><th scope='row'>Güncellik</th><td>Bilginin yayımlandığı veya yenilendiği zamanı dikkate alma</td></tr><tr><th scope='row'>Bağımsız doğrulama</th><td>Bir iddiayı birbirinden ayrı kanıt veya kaynaklarla karşılaştırma</td></tr><tr><th scope='row'>Yayın amacı</th><td>Bir içeriğin bilgi, reklam, eğlence veya başka hedef için hazırlanması</td></tr><tr><th scope='row'>Kaynak kaydı</th><td>Kullanılan kaynağın adını ve erişimi için gerekli bilgileri not etme</td></tr><tr><th scope='row'>Aramayı daraltma</th><td>Çok genel sorguya konu, yer veya zaman ölçütü ekleme</td></tr><tr><th scope='row'>Şüpheli bağlantıda durma</th><td>Tanımadığın iletideki adresle etkileşmeden doğrulama yapma</td></tr><tr><th scope='row'>Dijital hizmet gereği</th><td>Bir iş için hangi bilginin ve hangi bağlantının yeterli olduğunu düşünme</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Uygulama 1</h3><p>Arama ifadesini geliştir</p><ol><li>Soruyu yaz</li><li>Yer ve zaman sözcüğü seç</li><li>Sonuçları doğru kurumla karşılaştır</li></ol><p><strong>Sonuç</strong> Örnek: «İlçe halk kütüphanesi cumartesi çalışma saatleri».</p><h3>Uygulama 2</h3><p>Adresin parçasını ayır</p><ol><li>MEB sayfasının bilinen adresini kâğıda yaz</li><li>Alan adını işaretle</li><li>Kurum doğrulamasını anlat</li></ol><p><strong>Sonuç</strong> Alan adı ipucu verir, kaynak ayrıca incelenir.</p><h3>Uygulama 3</h3><p>İki kaynağı karşılaştır</p><ol><li>Kurum ve tarih notlarını çıkar</li><li>Birinin ötekini kopyalayıp kopyalamadığını kontrol et</li><li>Gerekçeni yaz</li></ol><p><strong>Sonuç</strong> İki farklı kayıt aynı haberin kopyasıysa tek kanıt olabilir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<h3>Problemi çöz</h3><p>Sınıftaki gezi için müze açık mı araştır.</p><ol><li>Adı, tarihi ve yeri yaz</li><li>Kurumun duyurusunu bul</li><li>Eski sayfayı güncelle karşılaştır</li><li>Sonuç ve kaynak bilgisi kaydet</li></ol><details><summary>Örnek çözüm ve kontrol</summary><p>Kurum güncel saat vermiyorsa tahmin yerine öğretmen ilgili birime danışabilir.</p><p>Arama, güvenilir tarihli kaynak, sonuç sınırı.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Tarayıcı ve arama motoru farkını örnekle.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Tarayıcı MEB sayfasını açan uygulamadır. Arama motoru anahtar sözcüklere göre sayfalar listeler.</p><p>İki işlev ve doğru örnek.</p></details><p>HTTPS simgesi neden bütün siteyi güvenilir yapmaz?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Bağlantının şifrelenmesiyle ilgilidir. Sitenin kime ait olduğunu ve yazdığı bilgiyi ayrıca doğrularım.</p><p>İletim ve içerik ayrımı.</p></details><p>İki kaynağın bağımsız olmamasına bir örnek ver.</p><details><summary>Örnek cevap ve ölçütler</summary><p>İki haber sitesi aynı eski okul ilanını kopyalar. Farklı sayfada görünse de ikisi aynı belgeye dayanır.</p><p>Örnek ve ortak kaynak.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<p>İlk sonuca, tanıdık ad benzerliğine veya güvenli bağlantı simgesine tek başına dayanma.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/aglar-ve-ag-bilesenleri/">Bilgisayar Ağları ve Ağ Bileşenleri</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/ag-turleri-ve-baglanti/">Bilgisayar Ağ Türleri ve Bağlanma Yöntemleri</a></li><li aria-current="page">İnternette Bilgi Kaynakları ve Arama Yöntemleri</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/bilgisayar-aglari-ve-iletisim-degerlendirme/">Bilgisayar Ağları ve İletişim · Tema Değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/676">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 41–46</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Aramada soru, anahtar sözcük, kaynak sahibi, tarih ve bağımsız kanıtı birlikte değerlendir.</li>
+            <li>İlk sonuca, tanıdık ad benzerliğine veya güvenli bağlantı simgesine tek başına dayanma.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "İnternet sayfalarını açmaya ve göstermeye yarayan program Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Anahtar sözcük",
+      "Web tarayıcı",
+      "Aramayı daraltma",
+      "Şüpheli bağlantıda durma"
+    ],
+    "dogru": 1,
+    "aciklama": "İnternet sayfalarını açmaya ve göstermeye yarayan program. Program var olan sayfayı açıp kullanıcıya gösterir."
+  },
+  {
+    "soru": "Anahtar sözcüklere uygun web sayfalarını listeleyen hizmet Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "HTTPS",
+      "Şüpheli bağlantıda durma",
+      "Web tarayıcı",
+      "Arama motoru"
+    ],
+    "dogru": 3,
+    "aciklama": "Anahtar sözcüklere uygun web sayfalarını listeleyen hizmet. Hizmet sözlerden erişilebilecek sayfaları bulmaya çalışır."
+  },
+  {
+    "soru": "Araştırma sorusunun önemli yönlerini belirten arama kelimesi Hangi terimle karşılanır?",
+    "secenekler": [
+      "Web tarayıcı",
+      "Anahtar sözcük",
+      "Adres uzantısı",
+      "Web adresi"
+    ],
+    "dogru": 1,
+    "aciklama": "Araştırma sorusunun önemli yönlerini belirten arama kelimesi. Yer ve zaman ifadeleri aramayı amaca yaklaştırır."
+  },
+  {
+    "soru": "Bir web kaynağına ait erişim konumu Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Birincil kaynak",
+      "Web adresi",
+      "Arama motoru",
+      "Anahtar sözcük"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir web kaynağına ait erişim konumu. Adres tarayıcıya hangi kaynağın açılacağını belirtir."
+  },
+  {
+    "soru": "Sitenin adresindeki tanınabilir ad bölümü Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Web tarayıcı",
+      "Güncellik",
+      "Bağımsız doğrulama",
+      "Alan adı"
+    ],
+    "dogru": 3,
+    "aciklama": "Sitenin adresindeki tanınabilir ad bölümü. Kurumun alan adı hedefi doğrulamaya yardım eder."
+  },
+  {
+    "soru": "Alan adının sonunda görülen tür veya ülke eki Hangi terimle karşılanır?",
+    "secenekler": [
+      "Alan adı",
+      "HTTPS",
+      "Adres uzantısı",
+      "Birincil kaynak"
+    ],
+    "dogru": 2,
+    "aciklama": "Alan adının sonunda görülen tür veya ülke eki. Uzantı bir sınıflama ipucu olabilir, içerik doğruluğuna tek kanıt olmaz."
+  },
+  {
+    "soru": "Tarayıcı ile bağlanılan site arasında şifreli iletişim sağlayabilen protokol Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Birincil kaynak",
+      "Bağımsız doğrulama",
+      "HTTPS",
+      "Yayın amacı"
+    ],
+    "dogru": 2,
+    "aciklama": "Tarayıcı ile bağlanılan site arasında şifreli iletişim sağlayabilen protokol. Şifreli iletim, sitede yazan her iddiayı doğrulamaz."
+  },
+  {
+    "soru": "Bilgiyi doğrudan yetkili kişi veya kurumdan sağlayan kaynak Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Aramayı daraltma",
+      "Birincil kaynak",
+      "Bağımsız doğrulama",
+      "Yayın amacı"
+    ],
+    "dogru": 1,
+    "aciklama": "Bilgiyi doğrudan yetkili kişi veya kurumdan sağlayan kaynak. Saati belirleyen kurumun duyurusu doğrudan bilgi verir."
+  },
+  {
+    "soru": "Bilginin yayımlandığı veya yenilendiği zamanı dikkate alma Hangi terimle karşılanır?",
+    "secenekler": [
+      "Güncellik",
+      "HTTPS",
+      "Birincil kaynak",
+      "Kaynak kaydı"
+    ],
+    "dogru": 0,
+    "aciklama": "Bilginin yayımlandığı veya yenilendiği zamanı dikkate alma. Aynı kurumun geçmiş koşullarına ait bilgi bugün değişmiş olabilir."
+  },
+  {
+    "soru": "Bir iddiayı birbirinden ayrı kanıt veya kaynaklarla karşılaştırma Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Bağımsız doğrulama",
+      "Dijital hizmet gereği",
+      "HTTPS",
+      "Kaynak kaydı"
+    ],
+    "dogru": 0,
+    "aciklama": "Bir iddiayı birbirinden ayrı kanıt veya kaynaklarla karşılaştırma. Kopyalar tek kaynağın tekrarına dönüşebilir."
+  },
+  {
+    "soru": "Bir içeriğin bilgi, reklam, eğlence veya başka hedef için hazırlanması Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Güncellik",
+      "Yayın amacı",
+      "Bağımsız doğrulama",
+      "Kaynak kaydı"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir içeriğin bilgi, reklam, eğlence veya başka hedef için hazırlanması. Amaç, anlatımın ve kanıtın nasıl seçildiğini etkileyebilir."
+  },
+  {
+    "soru": "Kullanılan kaynağın adını ve erişimi için gerekli bilgileri not etme Hangi terimle karşılanır?",
+    "secenekler": [
+      "Kaynak kaydı",
+      "Birincil kaynak",
+      "Dijital hizmet gereği",
+      "Şüpheli bağlantıda durma"
+    ],
+    "dogru": 0,
+    "aciklama": "Kullanılan kaynağın adını ve erişimi için gerekli bilgileri not etme. Okur bu notla kullanılan bilgiyi bulup doğrulayabilir."
+  },
+  {
+    "soru": "Çok genel sorguya konu, yer veya zaman ölçütü ekleme Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Bağımsız doğrulama",
+      "Aramayı daraltma",
+      "Yayın amacı",
+      "Kaynak kaydı"
+    ],
+    "dogru": 1,
+    "aciklama": "Çok genel sorguya konu, yer veya zaman ölçütü ekleme. Daha belirgin ifade amaca uygun sonuçları artırabilir."
+  },
+  {
+    "soru": "Tanımadığın iletideki adresle etkileşmeden doğrulama yapma Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Yayın amacı",
+      "Dijital hizmet gereği",
+      "Kaynak kaydı",
+      "Şüpheli bağlantıda durma"
+    ],
+    "dogru": 3,
+    "aciklama": "Tanımadığın iletideki adresle etkileşmeden doğrulama yapma. Mesajın hedefi ve amacı güvenilir kanaldan sınanır."
+  },
+  {
+    "soru": "Bir iş için hangi bilginin ve hangi bağlantının yeterli olduğunu düşünme Hangi terimle karşılanır?",
+    "secenekler": [
+      "Anahtar sözcük",
+      "Alan adı",
+      "Dijital hizmet gereği",
+      "Arama motoru"
+    ],
+    "dogru": 2,
+    "aciklama": "Bir iş için hangi bilginin ve hangi bağlantının yeterli olduğunu düşünme. Bilgiye erişim için kişisel veri vermek her zaman gerekli değildir."
+  },
+  {
+    "soru": "Öğrenci okulun adresini bir programa yazar, sayfa görünür. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Aramayı daraltma",
+      "Şüpheli bağlantıda durma",
+      "Anahtar sözcük",
+      "Web tarayıcı"
+    ],
+    "dogru": 3,
+    "aciklama": "Program var olan sayfayı açıp kullanıcıya gösterir."
+  },
+  {
+    "soru": "«Ay tutulması nasıl olur» sözünü yazınca sonuçlar sıralanıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Şüpheli bağlantıda durma",
+      "HTTPS",
+      "Arama motoru",
+      "Web tarayıcı"
+    ],
+    "dogru": 2,
+    "aciklama": "Hizmet sözlerden erişilebilecek sayfaları bulmaya çalışır."
+  },
+  {
+    "soru": "Öğrenci «kütüphane, pazar, saat» sözcüklerini seçiyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Web adresi",
+      "Anahtar sözcük",
+      "Web tarayıcı",
+      "Adres uzantısı"
+    ],
+    "dogru": 1,
+    "aciklama": "Yer ve zaman ifadeleri aramayı amaca yaklaştırır."
+  },
+  {
+    "soru": "Öğrenci bilinen kuruma önceden doğruladığı adresle ulaşıyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Web adresi",
+      "Birincil kaynak",
+      "Anahtar sözcük",
+      "Arama motoru"
+    ],
+    "dogru": 0,
+    "aciklama": "Adres tarayıcıya hangi kaynağın açılacağını belirtir."
+  },
+  {
+    "soru": "Öğrenci «meb.gov.tr» kısmını resmî sayfayla karşılaştırıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Güncellik",
+      "Alan adı",
+      "Bağımsız doğrulama",
+      "Web tarayıcı"
+    ],
+    "dogru": 1,
+    "aciklama": "Kurumun alan adı hedefi doğrulamaya yardım eder."
+  },
+  {
+    "soru": "Bir adresteki .tr bölümü ülke kodu olarak sınıfta inceleniyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Birincil kaynak",
+      "HTTPS",
+      "Adres uzantısı",
+      "Alan adı"
+    ],
+    "dogru": 2,
+    "aciklama": "Uzantı bir sınıflama ipucu olabilir, içerik doğruluğuna tek kanıt olmaz."
+  },
+  {
+    "soru": "Tarayıcıdaki güvenli bağlantı işaretinin veri iletimiyle ilgili olduğu anlatılıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Bağımsız doğrulama",
+      "Birincil kaynak",
+      "HTTPS",
+      "Yayın amacı"
+    ],
+    "dogru": 2,
+    "aciklama": "Şifreli iletim, sitede yazan her iddiayı doğrulamaz."
+  },
+  {
+    "soru": "Müzenin açılış saatini kendi duyurusunda buluyorsun. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Birincil kaynak",
+      "Bağımsız doğrulama",
+      "Aramayı daraltma",
+      "Yayın amacı"
+    ],
+    "dogru": 0,
+    "aciklama": "Saati belirleyen kurumun duyurusu doğrudan bilgi verir."
+  },
+  {
+    "soru": "Eski tatil günü duyurusunu kullanmadan yeni yılı kontrol ediyorsun. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Birincil kaynak",
+      "HTTPS",
+      "Kaynak kaydı",
+      "Güncellik"
+    ],
+    "dogru": 3,
+    "aciklama": "Aynı kurumun geçmiş koşullarına ait bilgi bugün değişmiş olabilir."
+  },
+  {
+    "soru": "İki sayfanın aynı haberi kopyaladığını fark edip doğrudan gözlem kaydı arıyorsun. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "HTTPS",
+      "Bağımsız doğrulama",
+      "Kaynak kaydı",
+      "Dijital hizmet gereği"
+    ],
+    "dogru": 1,
+    "aciklama": "Kopyalar tek kaynağın tekrarına dönüşebilir."
+  },
+  {
+    "soru": "Bir yazı ürün aldırmak için etkileyici bir başlık kullanıyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Yayın amacı",
+      "Güncellik",
+      "Bağımsız doğrulama",
+      "Kaynak kaydı"
+    ],
+    "dogru": 0,
+    "aciklama": "Amaç, anlatımın ve kanıtın nasıl seçildiğini etkileyebilir."
+  },
+  {
+    "soru": "Ödev sonunda kuruluş adı, sayfa başlığı ve tarih yazıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Birincil kaynak",
+      "Şüpheli bağlantıda durma",
+      "Kaynak kaydı",
+      "Dijital hizmet gereği"
+    ],
+    "dogru": 2,
+    "aciklama": "Okur bu notla kullanılan bilgiyi bulup doğrulayabilir."
+  },
+  {
+    "soru": "«Müze» yerine «Ankara çocuk müzesi çalışma saatleri» yazılıyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Aramayı daraltma",
+      "Yayın amacı",
+      "Bağımsız doğrulama",
+      "Kaynak kaydı"
+    ],
+    "dogru": 0,
+    "aciklama": "Daha belirgin ifade amaca uygun sonuçları artırabilir."
+  },
+  {
+    "soru": "Bir mesaj ödül için bağlantı gönderiyor, öğrenci açmadan öğretmenine gösteriyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Yayın amacı",
+      "Kaynak kaydı",
+      "Şüpheli bağlantıda durma",
+      "Dijital hizmet gereği"
+    ],
+    "dogru": 2,
+    "aciklama": "Mesajın hedefi ve amacı güvenilir kanaldan sınanır."
+  },
+  {
+    "soru": "Kütüphane saatini öğrenmek için hesap açmak yerine açık duyuruyu kullanıyorsun. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Alan adı",
+      "Arama motoru",
+      "Dijital hizmet gereği",
+      "Anahtar sözcük"
+    ],
+    "dogru": 2,
+    "aciklama": "Bilgiye erişim için kişisel veri vermek her zaman gerekli değildir."
+  },
+  {
+    "soru": "Müze pazar gününe ilişkin en yeni saatini resmî sitede yayımlamış. Üç blog geçen yılki duyuruyu paylaşıyor. En uygun yöntem nedir?",
+    "secenekler": [
+      "Müzenin güncel sayfasını esas alıp eski paylaşımların tarihlerine bakmak",
+      "Üç blogun çoğunluğuna göre eski saati kullanmak",
+      "Google’da en uzun başlığı seçmek",
+      "Yalnız en çok beğeni alan yazıya güvenmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Yetkili kurumun güncel duyurusu üç eski kopyadan daha doğrudan kanıt sağlar."
+  },
+  {
+    "soru": "Sonuçlarda «okul tatil» başlığı var. Gönderinin alan adı bir okulunkine benziyor ancak farklı. Hangi işlem iki riski birlikte ele alır?",
+    "secenekler": [
+      "Okulun bilinen adresine ayrı gidip oradaki güncel açıklamayı kontrol etmek",
+      "İlk haberi yakınlarına iletip sonra yazılımı güncellemek",
+      "Yalnız gönderi resmindeki okul logosunu kontrol etmek",
+      "Benzer alan adı ve kilit varsa sayfada kişisel bilgi yazmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Doğru alan adını ve içeriğin güncelliğini bağımsız kanalda doğrulamak aldatıcı görünümü ve yanlış haberi ayırır."
+  },
+  {
+    "soru": "Arama kaydında «kütüphane» 100 sonuç, kurum adı ve «pazar saatleri» 12 sonuç, üçüncü sorgu tek bir reklama gidiyor. Hangi sorgu hangi nedenle daha yararlı?",
+    "secenekler": [
+      "Kütüphane araması; çok sayfa her zaman daha güncel olduğu için",
+      "Her üçü eşit; sorgudaki yer ve zaman sonuçları etkilemez",
+      "Tek sonuçlu reklam; az sonuç her zaman doğruluğu gösterir",
+      "Kurum adı ve pazar saatleri araması; konu ve zaman daralıyor"
+    ],
+    "dogru": 3,
+    "aciklama": "Az ya da çok sonuç tek ölçüt değildir. Kurum ve tarih bilgisi aramayı ihtiyaca yaklaştırır."
+  },
+  {
+    "soru": "I. Öğrenci bilinen kuruma önceden doğruladığı adresle ulaşıyor.\nII. Eski tatil günü duyurusunu kullanmadan yeni yılı kontrol ediyorsun.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Güncellik. II — Web adresi.",
+      "I — Anahtar sözcük. II — Güncellik.",
+      "I — Web adresi. II — Birincil kaynak.",
+      "I — Web adresi. II — Güncellik."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Adres tarayıcıya hangi kaynağın açılacağını belirtir. II. Aynı kurumun geçmiş koşullarına ait bilgi bugün değişmiş olabilir."
+  },
+  {
+    "soru": "I. Öğrenci «meb.gov.tr» kısmını resmî sayfayla karşılaştırıyor.\nII. Ödev sonunda kuruluş adı, sayfa başlığı ve tarih yazıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Güncellik. II — Kaynak kaydı.",
+      "I — Alan adı. II — Kaynak kaydı.",
+      "I — Bağımsız doğrulama. II — Güncellik.",
+      "I — Alan adı. II — Web tarayıcı."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Kurumun alan adı hedefi doğrulamaya yardım eder. II. Okur bu notla kullanılan bilgiyi bulup doğrulayabilir."
+  },
+  {
+    "soru": "I. Bir adresteki .tr bölümü ülke kodu olarak sınıfta inceleniyor.\nII. İki sayfanın aynı haberi kopyaladığını fark edip doğrudan gözlem kaydı arıyorsun.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Alan adı. II — Bağımsız doğrulama.",
+      "I — Bağımsız doğrulama. II — HTTPS.",
+      "I — Adres uzantısı. II — Birincil kaynak.",
+      "I — Adres uzantısı. II — Bağımsız doğrulama."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Uzantı bir sınıflama ipucu olabilir, içerik doğruluğuna tek kanıt olmaz. II. Kopyalar tek kaynağın tekrarına dönüşebilir."
+  },
+  {
+    "soru": "I. Tarayıcıdaki güvenli bağlantı işaretinin veri iletimiyle ilgili olduğu anlatılıyor.\nII. Ödev sonunda kuruluş adı, sayfa başlığı ve tarih yazıyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — HTTPS. II — Kaynak kaydı.",
+      "I — Yayın amacı. II — Kaynak kaydı.",
+      "I — Kaynak kaydı. II — HTTPS.",
+      "I — HTTPS. II — Birincil kaynak."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Şifreli iletim, sitede yazan her iddiayı doğrulamaz. II. Okur bu notla kullanılan bilgiyi bulup doğrulayabilir."
+  },
+  {
+    "soru": "I. Müzenin açılış saatini kendi duyurusunda buluyorsun.\nII. Kütüphane saatini öğrenmek için hesap açmak yerine açık duyuruyu kullanıyorsun.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Bağımsız doğrulama. II — Dijital hizmet gereği.",
+      "I — Birincil kaynak. II — Yayın amacı.",
+      "I — Birincil kaynak. II — Dijital hizmet gereği.",
+      "I — Aramayı daraltma. II — Bağımsız doğrulama."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Saati belirleyen kurumun duyurusu doğrudan bilgi verir. II. Bilgiye erişim için kişisel veri vermek her zaman gerekli değildir."
+  },
+  {
+    "soru": "I. Eski tatil günü duyurusunu kullanmadan yeni yılı kontrol ediyorsun.\nII. «Müze» yerine «Ankara çocuk müzesi çalışma saatleri» yazılıyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Kaynak kaydı. II — Aramayı daraltma.",
+      "I — Aramayı daraltma. II — HTTPS.",
+      "I — Güncellik. II — Birincil kaynak.",
+      "I — Güncellik. II — Aramayı daraltma."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Aynı kurumun geçmiş koşullarına ait bilgi bugün değişmiş olabilir. II. Daha belirgin ifade amaca uygun sonuçları artırabilir."
+  },
+  {
+    "soru": "I. İki sayfanın aynı haberi kopyaladığını fark edip doğrudan gözlem kaydı arıyorsun.\nII. Kütüphane saatini öğrenmek için hesap açmak yerine açık duyuruyu kullanıyorsun.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Dijital hizmet gereği. II — Bağımsız doğrulama.",
+      "I — Bağımsız doğrulama. II — Dijital hizmet gereği.",
+      "I — Kaynak kaydı. II — Dijital hizmet gereği.",
+      "I — Bağımsız doğrulama. II — HTTPS."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Kopyalar tek kaynağın tekrarına dönüşebilir. II. Bilgiye erişim için kişisel veri vermek her zaman gerekli değildir."
+  },
+  {
+    "soru": "I. Bir yazı ürün aldırmak için etkileyici bir başlık kullanıyor.\nII. Öğrenci «kütüphane, pazar, saat» sözcüklerini seçiyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Güncellik. II — Kaynak kaydı.",
+      "I — Kaynak kaydı. II — Anahtar sözcük.",
+      "I — Yayın amacı. II — Bağımsız doğrulama.",
+      "I — Yayın amacı. II — Anahtar sözcük."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Amaç, anlatımın ve kanıtın nasıl seçildiğini etkileyebilir. II. Yer ve zaman ifadeleri aramayı amaca yaklaştırır."
+  },
+  {
+    "soru": "I. Ödev sonunda kuruluş adı, sayfa başlığı ve tarih yazıyor.\nII. Öğrenci okulun adresini bir programa yazar, sayfa görünür.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Web tarayıcı. II — Birincil kaynak.",
+      "I — Dijital hizmet gereği. II — Web tarayıcı.",
+      "I — Kaynak kaydı. II — Şüpheli bağlantıda durma.",
+      "I — Kaynak kaydı. II — Web tarayıcı."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Okur bu notla kullanılan bilgiyi bulup doğrulayabilir. II. Program var olan sayfayı açıp kullanıcıya gösterir."
+  },
+  {
+    "soru": "I. «Müze» yerine «Ankara çocuk müzesi çalışma saatleri» yazılıyor.\nII. Öğrenci «kütüphane, pazar, saat» sözcüklerini seçiyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Aramayı daraltma. II — Bağımsız doğrulama.",
+      "I — Yayın amacı. II — Anahtar sözcük.",
+      "I — Aramayı daraltma. II — Anahtar sözcük.",
+      "I — Anahtar sözcük. II — Aramayı daraltma."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Daha belirgin ifade amaca uygun sonuçları artırabilir. II. Yer ve zaman ifadeleri aramayı amaca yaklaştırır."
+  },
+  {
+    "soru": "I. Bir mesaj ödül için bağlantı gönderiyor, öğrenci açmadan öğretmenine gösteriyor.\nII. Bir adresteki .tr bölümü ülke kodu olarak sınıfta inceleniyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Şüpheli bağlantıda durma. II — Adres uzantısı.",
+      "I — Şüpheli bağlantıda durma. II — Yayın amacı.",
+      "I — Dijital hizmet gereği. II — Kaynak kaydı.",
+      "I — Kaynak kaydı. II — Adres uzantısı."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Mesajın hedefi ve amacı güvenilir kanaldan sınanır. II. Uzantı bir sınıflama ipucu olabilir, içerik doğruluğuna tek kanıt olmaz."
+  },
+  {
+    "soru": "I. Kütüphane saatini öğrenmek için hesap açmak yerine açık duyuruyu kullanıyorsun.\nII. Öğrenci bilinen kuruma önceden doğruladığı adresle ulaşıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Alan adı. II — Web adresi.",
+      "I — Web adresi. II — Anahtar sözcük.",
+      "I — Dijital hizmet gereği. II — Arama motoru.",
+      "I — Dijital hizmet gereği. II — Web adresi."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Bilgiye erişim için kişisel veri vermek her zaman gerekli değildir. II. Adres tarayıcıya hangi kaynağın açılacağını belirtir."
+  },
+  {
+    "soru": "Bir aramada ilk sonuç para karşılığı tanıtım, ikincisi kütüphanenin güncel sayfası.\nSaatleri doğrulamak için hangisine bakarsın?",
+    "secenekler": [
+      "Yayın amacı",
+      "Birincil kaynak",
+      "Aramayı daraltma",
+      "Kaynak kaydı"
+    ],
+    "dogru": 1,
+    "aciklama": "Saati belirleyen kurum doğrudan kaynak sağlar."
+  },
+  {
+    "soru": "Bir aramada ilk sonuç para karşılığı tanıtım, ikincisi kütüphanenin güncel sayfası.\nTanıtım sonucunu ayırt ederken neye dikkat edersin?",
+    "secenekler": [
+      "Web tarayıcı",
+      "Yayın amacı",
+      "HTTPS",
+      "Adres uzantısı"
+    ],
+    "dogru": 1,
+    "aciklama": "İçerik bir ürün veya hizmeti tanıtmak için hazırlanmış olabilir."
+  },
+  {
+    "soru": "İki sayfa aynı tarih ve cümleyle bir geziyi yazmış. İkisi de aynı eski ilanı kopyalamış.\nTekrar niçin yeterli değil?",
+    "secenekler": [
+      "Görünüşte iki sonuç aynı kanıta dayanıyor",
+      "İlk sayfanın yazısı her zaman doğrudur",
+      "Aynı bilgi iki kez yazılırsa yanlış olur",
+      "Eski olması tek başına yasak olduğu anlamına gelir"
+    ],
+    "dogru": 0,
+    "aciklama": "Kopyalamak yeni bir bağımsız kaynak oluşturmaz."
+  },
+  {
+    "soru": "İki sayfa aynı tarih ve cümleyle bir geziyi yazmış. İkisi de aynı eski ilanı kopyalamış.\nEk olarak hangi özellik denetlenmeli?",
+    "secenekler": [
+      "Aramayı daraltma",
+      "Adres uzantısı",
+      "Arama motoru",
+      "Güncellik"
+    ],
+    "dogru": 3,
+    "aciklama": "İlan eskiden kalmışsa tarih ve geçerlilik özellikle önem taşır."
+  },
+  {
+    "soru": "Bir adres güvenli bağlantı işareti gösteriyor. Etkinliğin saati okul sitesinden farklı.\nSimge doğrudan neyi açıklar?",
+    "secenekler": [
+      "HTTPS",
+      "Bağımsız doğrulama",
+      "Güncellik",
+      "Birincil kaynak"
+    ],
+    "dogru": 0,
+    "aciklama": "İşaret bağlantının şifrelenmesiyle ilgilidir."
+  },
+  {
+    "soru": "Bir adres güvenli bağlantı işareti gösteriyor. Etkinliğin saati okul sitesinden farklı.\nSaat bilgisini nasıl çözüme kavuşturursun?",
+    "secenekler": [
+      "Kilit simgesi olan saati doğrudan seçerek",
+      "Her iki saati toplayıp ortalamasını alarak",
+      "Bir karekod bulunana kadar bekleyerek",
+      "Okulun güncel resmî duyurusuyla karşılaştırarak"
+    ],
+    "dogru": 3,
+    "aciklama": "Etkinliği düzenleyen kurum saat için doğrudan kaynak sağlar."
+  },
+  {
+    "soru": "Bir öğrenci «müze» yazınca ilgisiz sonuçlar alıyor; arkadaşı şehir ve tarihi ekliyor.\nArkadaşın yaptığı nedir?",
+    "secenekler": [
+      "HTTPS",
+      "Aramayı daraltma",
+      "Arama motoru",
+      "Bağımsız doğrulama"
+    ],
+    "dogru": 1,
+    "aciklama": "İlgili yer ve zaman eklemek sonuçları daraltır."
+  },
+  {
+    "soru": "Bir öğrenci «müze» yazınca ilgisiz sonuçlar alıyor; arkadaşı şehir ve tarihi ekliyor.\nAraştırma bittikten sonra ne önemli olur?",
+    "secenekler": [
+      "Web adresi",
+      "Adres uzantısı",
+      "Kaynak kaydı",
+      "Alan adı"
+    ],
+    "dogru": 2,
+    "aciklama": "Kaynağı kaydetmek sonucun yeniden denetlenmesini sağlar."
+  },
+  {
+    "soru": "Bir mesaj ücretsiz oyun hediyesi için hesap ister. Oyunun gerçek duyurusunda böyle bir kampanya yok.\nİlk güvenli adım nedir?",
+    "secenekler": [
+      "Arama motoru",
+      "Aramayı daraltma",
+      "Yayın amacı",
+      "Şüpheli bağlantıda durma"
+    ],
+    "dogru": 3,
+    "aciklama": "Bağlantıyı açmadan bilinen kanaldan doğrulamak gerekir."
+  },
+  {
+    "soru": "Bir mesaj ücretsiz oyun hediyesi için hesap ister. Oyunun gerçek duyurusunda böyle bir kampanya yok.\nYalnız oyun saati öğrenmek isteyen bir kişi hesap vermek zorunda mı?",
+    "secenekler": [
+      "İlk çıkan arama mutlaka parola ister",
+      "Oyun başlığı güvenilirliği kanıtlar",
+      "Hediye vaadi hesabın güvenli olduğunu gösterir",
+      "Açık duyuru yeterliyse kişisel giriş gerekmez"
+    ],
+    "dogru": 3,
+    "aciklama": "Göreve gerekli değilse kişisel bilgi vermeden açık resmî duyuruya ulaşılabilir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

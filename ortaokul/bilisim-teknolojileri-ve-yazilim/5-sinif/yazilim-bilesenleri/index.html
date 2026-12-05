@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yazılımda Kullanılan Bileşenler – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Yazılım bileşenleri olay, komut, değer, işlem, koşul ve tekrar üzerinden birlikte çalışır.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>5. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/5-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/5-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/5-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/5-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/5-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/5-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">‹ 5. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🧩</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="5. Sınıf Bilişim Teknolojileri ve Yazılım">Yazılımda Kullanılan Bileşenler</h1></div>
+      <p>Yazılım bileşenleri olay, komut, değer, işlem, koşul ve tekrar üzerinden birlikte çalışır.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Bir yazılımda komut, belirli bir işi yaptıran adımdır. Olay, bu adımların ne zaman başlayacağını belirler. Örneğin yeşil bayrağa basıldığında bir karakter başlangıç konumuna gider. Bir oyun planında «puan» değişkendir, çünkü oyun boyunca değeri değişir. «Hedef puan 10» oyun turunda değişmiyorsa sabit gibi kullanılabilir. Sayacın başlangıç değerini açık yaz; böylece oyunu yeniden başlatınca önceki puan kalmaz.</p><p>Matematiksel operatörler (toplama, çıkarma, çarpma, bölme) sayılardan yeni sayı üretir. Karşılaştırma operatörleri iki değerin ilişkisini sorgular: büyük, küçük, eşit gibi. Karşılaştırma doğru veya yanlış olur. Mantıksal «ve» iki koşulun ikisi de doğru olunca, «veya» en az biri doğru olunca çalışır. «Değil» doğruyu yanlışa, yanlışı doğruya çevirir. Örneğin «puan 10’a ulaştı ve süre henüz bitmedi» koşulunda iki parça da gerekir.</p><p>Karar bloğu koşula göre yol seçer. Döngü aynı işi belirli sayıda veya belirli bir koşula kadar tekrarlar. Sıralı çalışmada komutlar sırayla yapılır. Değişken, işlemler ve kararlar birbiriyle ilişkilidir. Örneğin üç doğru yanıtı sayan oyunda puanı 0 başlat, her doğru yanıt sonrasında 1 artır, üç soru tamamlandığında puanı göster. Çalışmayı kâğıtta izleyip ilk ve son değerleri ayrı kaydet. Amacın basit bir oyunsa gereksiz değişken ve olay sayısını artırma.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Yazılımdaki temel parçalar. Olay: Başlangıç zamanını belirle. · Değişken: Puan veya süreyi sakla. · Karar: Koşul doğruysa bir yolu seç. · Döngü: Aynı işi ihtiyaç kadar yinele."><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Yazılımdaki temel parçalar</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Olay</text><text x="29" y="83" fill="#193649" font-size="13">Başlangıç zamanını belirle.</text><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Değişken</text><text x="29" y="171" fill="#193649" font-size="13">Puan veya süreyi sakla.</text><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Karar</text><text x="29" y="259" fill="#193649" font-size="13">Koşul doğruysa bir yolu seç.</text><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Döngü</text><text x="29" y="347" fill="#193649" font-size="13">Aynı işi ihtiyaç kadar yinele.</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Yazılımdaki temel parçalar. Olay: Başlangıç zamanını belirle. · Değişken: Puan veya süreyi sakla. · Karar: Koşul doğruysa bir yolu seç. · Döngü: Aynı işi ihtiyaç kadar yinele.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Komut</th><td>Programın yapacağı tek işlem veya yönerge</td></tr><tr><th scope='row'>Olay</th><td>Bir komut grubunu başlatan durum</td></tr><tr><th scope='row'>Değişken</th><td>Program sırasında değeri değişebilen isimli veri</td></tr><tr><th scope='row'>Sabit</th><td>Çalışma sürerken aynı değer olarak kullanılan bilgi</td></tr><tr><th scope='row'>Başlangıç değeri</th><td>Program çalışmaya başladığında verilen ilk değer</td></tr><tr><th scope='row'>Toplama operatörü</th><td>İki sayıdan toplam oluşturma işlemi</td></tr><tr><th scope='row'>Çarpma operatörü</th><td>Eş grupların toplam miktarını hesaplamaya yarayan işlem</td></tr><tr><th scope='row'>Karşılaştırma</th><td>İki değer arasında büyük, küçük veya eşit gibi ilişkiyi inceleme</td></tr><tr><th scope='row'>VE operatörü</th><td>İki koşulun ikisi de doğru olduğunda doğru olan mantıksal işlem</td></tr><tr><th scope='row'>VEYA operatörü</th><td>En az bir koşul doğruyken doğru olan mantıksal işlem</td></tr><tr><th scope='row'>DEĞİL operatörü</th><td>Bir koşulun doğru-yanlış sonucunu tersine çevirme</td></tr><tr><th scope='row'>Karar yapısı</th><td>Koşulun sonucuna göre farklı komut uygulama</td></tr><tr><th scope='row'>Döngü</th><td>Bir veya daha fazla komutu yinelemeye yarayan yapı</td></tr><tr><th scope='row'>Sıralı mantık</th><td>Komutların yazılan düzende bir kez izlenmesi</td></tr><tr><th scope='row'>Sayaç</th><td>Tekrar veya olay sayısını tutan değişken</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Uygulama 1</h3><p>Puan değişkeni aç</p><ol><li>Puanı sıfır başlat</li><li>İki defa birer artır</li><li>Her adımı kaydet</li></ol><p><strong>Sonuç</strong> 0, 1, 2. Son değer 2’dir.</p><h3>Uygulama 2</h3><p>VE ve VEYA yansıt</p><ol><li>Bilet var ve kapı kapalı örneğini yaz</li><li>Önce VE ile değerlendir</li><li>Sonra VEYA ile karşılaştır</li></ol><p><strong>Sonuç</strong> Koşullar doğru ve yanlış ise VE yanlış, VEYA doğrudur.</p><h3>Uygulama 3</h3><p>Döngüyle çizim yap</p><ol><li>Aynı uzunlukta 3 tekrarlı çizgi planla</li><li>Sayaçla her çizgiyi say</li><li>3 tamamlanınca bitir</li></ol><p><strong>Sonuç</strong> Döngünün sayısı istenen çizgi sayısını verir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<h3>Problemi çöz</h3><p>Kurgusal bir quiz sayacı planla.</p><ol><li>Başlangıç değerini ve hedefi yaz</li><li>Doğru cevaptan sonra puanı değiştir</li><li>Tur bitimini denetle</li><li>Bir doğru ve iki yanlış örneği izle</li></ol><details><summary>Örnek çözüm ve kontrol</summary><p>Başlangıç 0, üç soruda yalnız bir doğruysa çıktı 1 olabilir. Sayaç ve puan ayrı tutulabilir.</p><p>Başlangıç, değişim, doğru sonuç.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Değişken ve sabite çevrenden örnek ver.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Oyun boyunca değişen skor değişkendir. Tur başında belirlenip değişmeyen hedef puan sabittir.</p><p>İki örnek ve neden.</p></details><p>VE ile VEYA’yı iki koşul üzerinden ayır.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Yaş ve izin ikisi de gerekli ise VE. Kimlik kartı veya biletin birisi yeterliyse VEYA.</p><p>İki mantık ve örnek.</p></details><p>Olay ile komutun farkını yaz.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Bayrağa tıklama olayı başlatır. Karakteri ilerletme komutu tıklamadan sonra yapılır.</p><p>Tetikleyici ve işlem.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<p>Puanı başlangıçta kurmayı unutma. VE ile VEYA’yı aynı anlama getirme ve karşılaştırmayı sayı işlemi sanma.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/problem-ve-algoritma/">Problem Belirleme ve Algoritma Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/algoritmayi-sinama-ve-duzeltme/">Algoritmayı Sınama ve Geri Bildirim Alma</a></li><li aria-current="page">Yazılımda Kullanılan Bileşenler</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/blok-tabanli-yazilim/">Blok Tabanlı Ortamda Yazılım Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/yazilim-tasarimi-ve-programlama-degerlendirme/">Yazılım Tasarımı ve Programlama · Tema Değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/679">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 59–67</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Yazılım bileşenleri olay, komut, değer, işlem, koşul ve tekrar üzerinden birlikte çalışır.</li>
+            <li>Puanı başlangıçta kurmayı unutma. VE ile VEYA’yı aynı anlama getirme ve karşılaştırmayı sayı işlemi sanma.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Programın yapacağı tek işlem veya yönerge Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Komut",
+      "Döngü",
+      "Sabit",
+      "Başlangıç değeri"
+    ],
+    "dogru": 0,
+    "aciklama": "Programın yapacağı tek işlem veya yönerge. Belirli eylemi gerçekleştiren tek adımdır."
+  },
+  {
+    "soru": "Bir komut grubunu başlatan durum Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Sıralı mantık",
+      "Sabit",
+      "Olay",
+      "Çarpma operatörü"
+    ],
+    "dogru": 2,
+    "aciklama": "Bir komut grubunu başlatan durum. Tıklama komut dizisinin ne zaman başlayacağını belirler."
+  },
+  {
+    "soru": "Program sırasında değeri değişebilen isimli veri Hangi terimle karşılanır?",
+    "secenekler": [
+      "Olay",
+      "Başlangıç değeri",
+      "Değişken",
+      "Sıralı mantık"
+    ],
+    "dogru": 2,
+    "aciklama": "Program sırasında değeri değişebilen isimli veri. Puan adı korunur ama içindeki sayı değişir."
+  },
+  {
+    "soru": "Çalışma sürerken aynı değer olarak kullanılan bilgi Hangi kavramı tarif eder?",
+    "secenekler": [
+      "VE operatörü",
+      "Sayaç",
+      "Toplama operatörü",
+      "Sabit"
+    ],
+    "dogru": 3,
+    "aciklama": "Çalışma sürerken aynı değer olarak kullanılan bilgi. Hedef aynı tur içinde güncellenmiyor."
+  },
+  {
+    "soru": "Program çalışmaya başladığında verilen ilk değer Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Komut",
+      "Karşılaştırma",
+      "Başlangıç değeri",
+      "Çarpma operatörü"
+    ],
+    "dogru": 2,
+    "aciklama": "Program çalışmaya başladığında verilen ilk değer. Önceki oturumdan gelen sayıyla başlamayı önler."
+  },
+  {
+    "soru": "İki sayıdan toplam oluşturma işlemi Hangi terimle karşılanır?",
+    "secenekler": [
+      "Çarpma operatörü",
+      "Toplama operatörü",
+      "VE operatörü",
+      "DEĞİL operatörü"
+    ],
+    "dogru": 1,
+    "aciklama": "İki sayıdan toplam oluşturma işlemi. Yeni değer iki sayının toplanmasıyla bulunur."
+  },
+  {
+    "soru": "Eş grupların toplam miktarını hesaplamaya yarayan işlem Hangi kavramı tarif eder?",
+    "secenekler": [
+      "VE operatörü",
+      "Çarpma operatörü",
+      "Toplama operatörü",
+      "Karşılaştırma"
+    ],
+    "dogru": 1,
+    "aciklama": "Eş grupların toplam miktarını hesaplamaya yarayan işlem. Aynı miktardaki üç grubu çarparak toplam bulunur."
+  },
+  {
+    "soru": "İki değer arasında büyük, küçük veya eşit gibi ilişkiyi inceleme Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Karşılaştırma",
+      "VEYA operatörü",
+      "Döngü",
+      "Karar yapısı"
+    ],
+    "dogru": 0,
+    "aciklama": "İki değer arasında büyük, küçük veya eşit gibi ilişkiyi inceleme. İşlem yeni bir sayı yerine koşulun sonucunu üretir."
+  },
+  {
+    "soru": "İki koşulun ikisi de doğru olduğunda doğru olan mantıksal işlem Hangi terimle karşılanır?",
+    "secenekler": [
+      "VE operatörü",
+      "Karar yapısı",
+      "Karşılaştırma",
+      "Döngü"
+    ],
+    "dogru": 0,
+    "aciklama": "İki koşulun ikisi de doğru olduğunda doğru olan mantıksal işlem. Yalnız bir şartın gerçekleşmesi bu işleme yetmez."
+  },
+  {
+    "soru": "En az bir koşul doğruyken doğru olan mantıksal işlem Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Sıralı mantık",
+      "Karşılaştırma",
+      "VEYA operatörü",
+      "Toplama operatörü"
+    ],
+    "dogru": 2,
+    "aciklama": "En az bir koşul doğruyken doğru olan mantıksal işlem. Koşullardan birinin doğru olması yeterlidir."
+  },
+  {
+    "soru": "Bir koşulun doğru-yanlış sonucunu tersine çevirme Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Sıralı mantık",
+      "DEĞİL operatörü",
+      "Karar yapısı",
+      "VEYA operatörü"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir koşulun doğru-yanlış sonucunu tersine çevirme. DEĞİL, verilen doğruluk durumunu çevirir."
+  },
+  {
+    "soru": "Koşulun sonucuna göre farklı komut uygulama Hangi terimle karşılanır?",
+    "secenekler": [
+      "Komut",
+      "Sıralı mantık",
+      "Karar yapısı",
+      "Karşılaştırma"
+    ],
+    "dogru": 2,
+    "aciklama": "Koşulun sonucuna göre farklı komut uygulama. Verilen şart iki eylemin hangisinin uygulanacağını belirler."
+  },
+  {
+    "soru": "Bir veya daha fazla komutu yinelemeye yarayan yapı Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Sıralı mantık",
+      "Döngü",
+      "Karar yapısı",
+      "VEYA operatörü"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir veya daha fazla komutu yinelemeye yarayan yapı. Aynı adım belirlenen sayıda yürütülür."
+  },
+  {
+    "soru": "Komutların yazılan düzende bir kez izlenmesi Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Karar yapısı",
+      "Komut",
+      "DEĞİL operatörü",
+      "Sıralı mantık"
+    ],
+    "dogru": 3,
+    "aciklama": "Komutların yazılan düzende bir kez izlenmesi. Komutların sırası görünümü etkiler."
+  },
+  {
+    "soru": "Tekrar veya olay sayısını tutan değişken Hangi terimle karşılanır?",
+    "secenekler": [
+      "Sayaç",
+      "Sıralı mantık",
+      "Olay",
+      "Komut"
+    ],
+    "dogru": 0,
+    "aciklama": "Tekrar veya olay sayısını tutan değişken. Sayaç olayın kaç kez olduğunu kaydeder."
+  },
+  {
+    "soru": "Karaktere «10 adım ilerle» deniyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Başlangıç değeri",
+      "Sabit",
+      "Döngü",
+      "Komut"
+    ],
+    "dogru": 3,
+    "aciklama": "Belirli eylemi gerçekleştiren tek adımdır."
+  },
+  {
+    "soru": "Bayrağa basınca oyun işleme başlıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Çarpma operatörü",
+      "Sıralı mantık",
+      "Olay",
+      "Sabit"
+    ],
+    "dogru": 2,
+    "aciklama": "Tıklama komut dizisinin ne zaman başlayacağını belirler."
+  },
+  {
+    "soru": "Her doğru cevapta puan artıyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Sıralı mantık",
+      "Olay",
+      "Başlangıç değeri",
+      "Değişken"
+    ],
+    "dogru": 3,
+    "aciklama": "Puan adı korunur ama içindeki sayı değişir."
+  },
+  {
+    "soru": "Bir tur boyunca hedef puan 10 kalıyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "VE operatörü",
+      "Toplama operatörü",
+      "Sabit",
+      "Sayaç"
+    ],
+    "dogru": 2,
+    "aciklama": "Hedef aynı tur içinde güncellenmiyor."
+  },
+  {
+    "soru": "Yeni oyunda puan sıfıra ayarlanıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Çarpma operatörü",
+      "Başlangıç değeri",
+      "Karşılaştırma",
+      "Komut"
+    ],
+    "dogru": 1,
+    "aciklama": "Önceki oturumdan gelen sayıyla başlamayı önler."
+  },
+  {
+    "soru": "Puanı 4 olan öğrenci 2 kazanınca 6 oluyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "DEĞİL operatörü",
+      "Çarpma operatörü",
+      "VE operatörü",
+      "Toplama operatörü"
+    ],
+    "dogru": 3,
+    "aciklama": "Yeni değer iki sayının toplanmasıyla bulunur."
+  },
+  {
+    "soru": "Üç kutunun her birinde dört boncuk olduğu için 12 hesaplanıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "VE operatörü",
+      "Karşılaştırma",
+      "Çarpma operatörü",
+      "Toplama operatörü"
+    ],
+    "dogru": 2,
+    "aciklama": "Aynı miktardaki üç grubu çarparak toplam bulunur."
+  },
+  {
+    "soru": "«Puan 10’dan büyük mü?» sorusuna doğru ya da yanlış cevabı veriliyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "VEYA operatörü",
+      "Karşılaştırma",
+      "Karar yapısı",
+      "Döngü"
+    ],
+    "dogru": 1,
+    "aciklama": "İşlem yeni bir sayı yerine koşulun sonucunu üretir."
+  },
+  {
+    "soru": "Puan yeterli ve süre dolmadıysa oyuncu ilerliyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Karşılaştırma",
+      "VE operatörü",
+      "Karar yapısı",
+      "Döngü"
+    ],
+    "dogru": 1,
+    "aciklama": "Yalnız bir şartın gerçekleşmesi bu işleme yetmez."
+  },
+  {
+    "soru": "Kırmızı ya da mavi karttan biri varsa seçim yapılıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Toplama operatörü",
+      "Sıralı mantık",
+      "Karşılaştırma",
+      "VEYA operatörü"
+    ],
+    "dogru": 3,
+    "aciklama": "Koşullardan birinin doğru olması yeterlidir."
+  },
+  {
+    "soru": "«Kapı açık» yanlışken «Kapı açık değil» doğru oluyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Karar yapısı",
+      "VEYA operatörü",
+      "Sıralı mantık",
+      "DEĞİL operatörü"
+    ],
+    "dogru": 3,
+    "aciklama": "DEĞİL, verilen doğruluk durumunu çevirir."
+  },
+  {
+    "soru": "Kart bulunduysa ses çalıyor, bulunmadıysa aramayı sürdür diyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Komut",
+      "Karar yapısı",
+      "Karşılaştırma",
+      "Sıralı mantık"
+    ],
+    "dogru": 1,
+    "aciklama": "Verilen şart iki eylemin hangisinin uygulanacağını belirler."
+  },
+  {
+    "soru": "Kukla dört kez aynı uzaklıkta ilerliyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Döngü",
+      "Karar yapısı",
+      "Sıralı mantık",
+      "VEYA operatörü"
+    ],
+    "dogru": 0,
+    "aciklama": "Aynı adım belirlenen sayıda yürütülür."
+  },
+  {
+    "soru": "Sahneye önce arka plan konuyor sonra karakter yerleştiriliyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Komut",
+      "Sıralı mantık",
+      "Karar yapısı",
+      "DEĞİL operatörü"
+    ],
+    "dogru": 1,
+    "aciklama": "Komutların sırası görünümü etkiler."
+  },
+  {
+    "soru": "Her kapalı kutu açıldığında sayılan kutu adedi bir artıyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Sayaç",
+      "Sıralı mantık",
+      "Komut",
+      "Olay"
+    ],
+    "dogru": 0,
+    "aciklama": "Sayaç olayın kaç kez olduğunu kaydeder."
+  },
+  {
+    "soru": "Bir oyun puanı 2’den başlıyor. Üç kez 3 artırıyor, sonra 1 düşürüyor. Son değer kaçtır?",
+    "secenekler": [
+      "12 puan",
+      "10 puan",
+      "11 puan",
+      "9 puan"
+    ],
+    "dogru": 1,
+    "aciklama": "Önce 2 + 3 + 3 + 3 = 11; 1 çıkarılınca 10 olur."
+  },
+  {
+    "soru": "Bir kapı «kod doğru VEYA öğretmen onayladı» kuralıyla açılıyor. İki koşul da doğru. Bu işlemde sonuç nedir?",
+    "secenekler": [
+      "Doğru, ama sebep koşulların ikisinin de yanlış olmasıdır",
+      "Yanlış, iki koşul aynı anda doğru olunca VEYA kapanır",
+      "Doğru, en az bir koşul doğru ve ikisi de doğru olabilir",
+      "Yanlış, iki koşuldan yalnız birini seçmek gerekir"
+    ],
+    "dogru": 2,
+    "aciklama": "Burada kullanılan kapsayıcı VEYA, bir veya iki koşul doğruysa doğru olur."
+  },
+  {
+    "soru": "Bir tur için 4 görev sabit. Her yanlışta hata sayacı 1 artıyor. İki yanlış ve iki doğru görevden sonra hangi değerler beklenir?",
+    "secenekler": [
+      "Görev hedefi 0, hata sayacı 2",
+      "Görev hedefi 2, hata sayacı 4",
+      "Görev hedefi 4, hata sayacı 4",
+      "Görev hedefi 4, hata sayacı 2"
+    ],
+    "dogru": 3,
+    "aciklama": "Sabit hedef tur boyunca 4 kalır. Sayaç yalnız iki yanlışta artar."
+  },
+  {
+    "soru": "I. Bir tur boyunca hedef puan 10 kalıyor.\nII. Puan yeterli ve süre dolmadıysa oyuncu ilerliyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Sabit. II — Toplama operatörü.",
+      "I — VE operatörü. II — Sabit.",
+      "I — Sayaç. II — VE operatörü.",
+      "I — Sabit. II — VE operatörü."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Hedef aynı tur içinde güncellenmiyor. II. Yalnız bir şartın gerçekleşmesi bu işleme yetmez."
+  },
+  {
+    "soru": "I. Yeni oyunda puan sıfıra ayarlanıyor.\nII. Kart bulunduysa ses çalıyor, bulunmadıysa aramayı sürdür diyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Başlangıç değeri. II — Karar yapısı.",
+      "I — Komut. II — Karşılaştırma.",
+      "I — Başlangıç değeri. II — Çarpma operatörü.",
+      "I — Karşılaştırma. II — Karar yapısı."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Önceki oturumdan gelen sayıyla başlamayı önler. II. Verilen şart iki eylemin hangisinin uygulanacağını belirler."
+  },
+  {
+    "soru": "I. Puanı 4 olan öğrenci 2 kazanınca 6 oluyor.\nII. Kırmızı ya da mavi karttan biri varsa seçim yapılıyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Toplama operatörü. II — VEYA operatörü.",
+      "I — VE operatörü. II — VEYA operatörü.",
+      "I — VEYA operatörü. II — Çarpma operatörü.",
+      "I — Toplama operatörü. II — DEĞİL operatörü."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Yeni değer iki sayının toplanmasıyla bulunur. II. Koşullardan birinin doğru olması yeterlidir."
+  },
+  {
+    "soru": "I. Üç kutunun her birinde dört boncuk olduğu için 12 hesaplanıyor.\nII. Kart bulunduysa ses çalıyor, bulunmadıysa aramayı sürdür diyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Karar yapısı. II — Çarpma operatörü.",
+      "I — Toplama operatörü. II — Karar yapısı.",
+      "I — Çarpma operatörü. II — Karar yapısı.",
+      "I — Çarpma operatörü. II — VE operatörü."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Aynı miktardaki üç grubu çarparak toplam bulunur. II. Verilen şart iki eylemin hangisinin uygulanacağını belirler."
+  },
+  {
+    "soru": "I. «Puan 10’dan büyük mü?» sorusuna doğru ya da yanlış cevabı veriliyor.\nII. Her kapalı kutu açıldığında sayılan kutu adedi bir artıyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — VEYA operatörü. II — Sayaç.",
+      "I — Karşılaştırma. II — Karar yapısı.",
+      "I — Karşılaştırma. II — Sayaç.",
+      "I — Döngü. II — VEYA operatörü."
+    ],
+    "dogru": 2,
+    "aciklama": "I. İşlem yeni bir sayı yerine koşulun sonucunu üretir. II. Sayaç olayın kaç kez olduğunu kaydeder."
+  },
+  {
+    "soru": "I. Puan yeterli ve süre dolmadıysa oyuncu ilerliyor.\nII. Kukla dört kez aynı uzaklıkta ilerliyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — VE operatörü. II — Döngü.",
+      "I — Karşılaştırma. II — Döngü.",
+      "I — Döngü. II — Karar yapısı.",
+      "I — VE operatörü. II — DEĞİL operatörü."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Yalnız bir şartın gerçekleşmesi bu işleme yetmez. II. Aynı adım belirlenen sayıda yürütülür."
+  },
+  {
+    "soru": "I. Kırmızı ya da mavi karttan biri varsa seçim yapılıyor.\nII. Her kapalı kutu açıldığında sayılan kutu adedi bir artıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — VEYA operatörü. II — Sayaç.",
+      "I — VEYA operatörü. II — Karşılaştırma.",
+      "I — Toplama operatörü. II — Sayaç.",
+      "I — Sayaç. II — VEYA operatörü."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Koşullardan birinin doğru olması yeterlidir. II. Sayaç olayın kaç kez olduğunu kaydeder."
+  },
+  {
+    "soru": "I. «Kapı açık» yanlışken «Kapı açık değil» doğru oluyor.\nII. Her doğru cevapta puan artıyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — VEYA operatörü. II — Değişken.",
+      "I — DEĞİL operatörü. II — Sıralı mantık.",
+      "I — Karar yapısı. II — VEYA operatörü.",
+      "I — DEĞİL operatörü. II — Değişken."
+    ],
+    "dogru": 3,
+    "aciklama": "I. DEĞİL, verilen doğruluk durumunu çevirir. II. Puan adı korunur ama içindeki sayı değişir."
+  },
+  {
+    "soru": "I. Kart bulunduysa ses çalıyor, bulunmadıysa aramayı sürdür diyor.\nII. Karaktere «10 adım ilerle» deniyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Karar yapısı. II — VE operatörü.",
+      "I — Karar yapısı. II — Komut.",
+      "I — Komut. II — Sıralı mantık.",
+      "I — Karşılaştırma. II — Komut."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Verilen şart iki eylemin hangisinin uygulanacağını belirler. II. Belirli eylemi gerçekleştiren tek adımdır."
+  },
+  {
+    "soru": "I. Kukla dört kez aynı uzaklıkta ilerliyor.\nII. Her doğru cevapta puan artıyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Döngü. II — Değişken.",
+      "I — Değişken. II — Döngü.",
+      "I — VEYA operatörü. II — Değişken.",
+      "I — Döngü. II — Karar yapısı."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Aynı adım belirlenen sayıda yürütülür. II. Puan adı korunur ama içindeki sayı değişir."
+  },
+  {
+    "soru": "I. Sahneye önce arka plan konuyor sonra karakter yerleştiriliyor.\nII. Puanı 4 olan öğrenci 2 kazanınca 6 oluyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — DEĞİL operatörü. II — Karar yapısı.",
+      "I — Karar yapısı. II — Toplama operatörü.",
+      "I — Sıralı mantık. II — Komut.",
+      "I — Sıralı mantık. II — Toplama operatörü."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Komutların sırası görünümü etkiler. II. Yeni değer iki sayının toplanmasıyla bulunur."
+  },
+  {
+    "soru": "I. Her kapalı kutu açıldığında sayılan kutu adedi bir artıyor.\nII. Bir tur boyunca hedef puan 10 kalıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Olay. II — Sabit.",
+      "I — Sayaç. II — Komut.",
+      "I — Sabit. II — Sıralı mantık.",
+      "I — Sayaç. II — Sabit."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Sayaç olayın kaç kez olduğunu kaydeder. II. Hedef aynı tur içinde güncellenmiyor."
+  },
+  {
+    "soru": "Oyun başlarken puan 0 oluyor. Her doğru cevaba 2 ekleniyor. İki cevap doğru.\nBaşlangıçta hangi öğe belirlenmiştir?",
+    "secenekler": [
+      "Başlangıç değeri",
+      "Sabit",
+      "Olay",
+      "Toplama operatörü"
+    ],
+    "dogru": 0,
+    "aciklama": "Puan değişkenine oyunun ilk değeri verilir."
+  },
+  {
+    "soru": "Oyun başlarken puan 0 oluyor. Her doğru cevaba 2 ekleniyor. İki cevap doğru.\nSon puan nedir?",
+    "secenekler": [
+      "2 puan",
+      "6 puan",
+      "4 puan",
+      "0 puan"
+    ],
+    "dogru": 2,
+    "aciklama": "İlk değer 0; 0+2+2=4 puan olur."
+  },
+  {
+    "soru": "Geçiş için «bilet var ve salon açık» kuralı uygulanıyor. Bilet var ama salon kapalı.\nKuralın sonucu ve gerekçesi hangisidir?",
+    "secenekler": [
+      "Doğru, bir koşul yeterli",
+      "Doğru, salonun açık olup olmadığı önemli değil",
+      "Yanlış, iki koşul birlikte sağlanmadı",
+      "Yanlış, iki koşul da kesinlikle yanlış"
+    ],
+    "dogru": 2,
+    "aciklama": "VE için her iki parça doğru olmalıdır."
+  },
+  {
+    "soru": "Geçiş için «bilet var ve salon açık» kuralı uygulanıyor. Bilet var ama salon kapalı.\nBir koşul yeterli olsaydı hangi işleç kullanılırdı?",
+    "secenekler": [
+      "VE operatörü",
+      "DEĞİL operatörü",
+      "Karşılaştırma",
+      "VEYA operatörü"
+    ],
+    "dogru": 3,
+    "aciklama": "VEYA, en az bir koşul doğru olduğunda doğru olur."
+  },
+  {
+    "soru": "Bir oyun sabit hedefi 6 olarak belirliyor, üç görev boyunca puan artabiliyor.\nHedef hangi tür bilgidir?",
+    "secenekler": [
+      "Sabit",
+      "Değişken",
+      "Sayaç",
+      "Başlangıç değeri"
+    ],
+    "dogru": 0,
+    "aciklama": "Tur içinde değişmemesi sabit olduğunu gösterir."
+  },
+  {
+    "soru": "Bir oyun sabit hedefi 6 olarak belirliyor, üç görev boyunca puan artabiliyor.\nGörev sayısı ayrı tutulacaksa hangi yapı uygundur?",
+    "secenekler": [
+      "Sayaç",
+      "Olay",
+      "Sabit",
+      "Çarpma operatörü"
+    ],
+    "dogru": 0,
+    "aciklama": "Sayaç bir olayın kaç defa gerçekleştiğini izler."
+  },
+  {
+    "soru": "Karakter 4 kez 3 adım ilerliyor. Engel yok ve hep aynı yöne gidiyor.\nHangi yapı hareketi tekrar ettirir?",
+    "secenekler": [
+      "Sıralı mantık",
+      "DEĞİL operatörü",
+      "Karar yapısı",
+      "Döngü"
+    ],
+    "dogru": 3,
+    "aciklama": "Döngü ileri adımı dört defa uygular."
+  },
+  {
+    "soru": "Karakter 4 kez 3 adım ilerliyor. Engel yok ve hep aynı yöne gidiyor.\nToplam kaç adım olur?",
+    "secenekler": [
+      "7 adım",
+      "4 adım",
+      "16 adım",
+      "12 adım"
+    ],
+    "dogru": 3,
+    "aciklama": "4 × 3 = 12 adım."
+  },
+  {
+    "soru": "«Yağmur yağıyor» doğru. Program «yağmur yağmıyor» sonucunu hesaplamak istiyor.\nHangi mantıksal araç gerekir?",
+    "secenekler": [
+      "VE operatörü",
+      "VEYA operatörü",
+      "DEĞİL operatörü",
+      "Karşılaştırma"
+    ],
+    "dogru": 2,
+    "aciklama": "DEĞİL bir koşulun sonucunu tersine çevirir."
+  },
+  {
+    "soru": "«Yağmur yağıyor» doğru. Program «yağmur yağmıyor» sonucunu hesaplamak istiyor.\nYeni koşul hangi değerdedir?",
+    "secenekler": [
+      "Yanlış",
+      "Sayı",
+      "Belirsiz",
+      "Doğru"
+    ],
+    "dogru": 0,
+    "aciklama": "Doğru bir koşul ters çevrilince yanlış olur."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

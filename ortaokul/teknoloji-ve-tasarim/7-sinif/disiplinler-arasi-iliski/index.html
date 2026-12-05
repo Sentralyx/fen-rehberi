@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Disiplinler Arası İlişkiyi Gözlemlemek – 7. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Bir ürün ya da durumda disiplin ilişkilerini ölçüt belirleyip veri toplama aracıyla sınıflandır ve kaydet.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>7. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/7-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/7-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/7-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/7-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/7-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/7-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">‹ 7. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🔬</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="7. Sınıf Teknoloji ve Tasarım">Disiplinler Arası İlişkiyi Gözlemlemek</h1></div>
+      <p>Bir ürün ya da durumda disiplin ilişkilerini ölçüt belirleyip veri toplama aracıyla sınıflandır ve kaydet.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<h3>İlişki gözlemi</h3>
+<p>Amaç «hangi dersler var?» değil, <strong>«bilgi nasıl aktarılıyor?»</strong> sorusudur. Fen ölçümü → matematik grafiği → mühendislik kararı gibi.</p>
+<h3>Ölçüt belirle</h3>
+<p>Örneğin: bir alan başka alana <strong>veri</strong>, <strong>yöntem</strong>, <strong>sınır</strong> ya da <strong>biçim kararı</strong> veriyor mu?</p>
+<h3>Veri toplama aracı</h3>
+<ul>
+<li><strong>Gözlem formu:</strong> neyi nerede gördün?</li>
+<li><strong>İlişki matrisi:</strong> satır-sütunda alanlar, hücrede ilişki</li>
+<li><strong>Kısa görüşme:</strong> uzmana ya da kullanıcıya sorular</li>
+</ul>
+<h3>Sınıflandır ve kaydet</h3>
+<p>Veri aktarımı, ortak problem, birbirini sınırlama gibi kategoriler; kanıt notu ve tarih. Belirsiz ilişkiyi «araştırılacak» diye işaretle.</p>
+<h3>Çok disiplinli ve disiplinler arası</h3>
+<p><strong>Çok disiplinli:</strong> alanlar aynı konuya ayrı ayrı bakar. <strong>Disiplinler arası:</strong> bilgiler birbirine bağlanıp ortak karar üretir.</p>
+<h3>Etik</h3>
+<p>Görüşmede izin al, gereksiz kişisel bilgi toplama.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-matris.svg" width="360" height="276" alt="Gölgelik örneğinde hangi alanın hangi bilgiyi aktardığı." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>İlişki kayıt tablosu <a href="/ortak/img/teknoloji/7/tt7-matris.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Trafik lambasında süre hesabı, elektronik sistem ve görünür renk birbirine bağlıdır.</li><li>Fırında tarif oranı pişme sonucunu etkiler.</li><li>Okul bahçesinde güneş gözlemi oturma yeri kararını değiştirir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">İlişki türü</th><th scope="col">Örnek</th></tr></thead><tbody><tr><th scope="row">Veri aktarımı</th><td>Ölçülen sıcaklık → grafik → gölge kararı</td></tr><tr><th scope="row">Sınır koyma</th><td>Taşıma kapasitesi → dekor biçimi</td></tr><tr><th scope="row">Yöntem paylaşımı</th><td>Deney tekrarı → ürün testi</td></tr><tr><th scope="row">Ortak karar</th><td>Renk karşıtlığı + okunabilirlik testi</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>İlişki matrisi</h3><p>Okul kapısı zil-uyarı ışığı inceleniyor.</p><ol><li>Alanları satır-sütuna yaz</li><li>Her hücreye «veri, sınır, ortak karar ya da yok» yaz</li><li>Kanıtını ekle</li><li>En güçlü iki bağlantıyı okla göster</li></ol><p><strong>Sonuç:</strong> Ses düzeyi verisi görsel uyarı ihtiyacını gösterdi; ışık biçimi okunabilirlik testiyle seçildi.</p><h3>Gözlem formu</h3><p>Sınıf havalandırma rutini inceleniyor.</p><ol><li>Ölçüt: veri aktarımı</li><li>Sıcaklık ve kişi sayısını izinli kaydet</li><li>Pencere kararını nasıl etkilediğini yaz</li><li>Belirsizlik ekle</li></ol><p><strong>Sonuç:</strong> Ölçüm karar için bilgi verir; dış gürültü gibi ikinci sınır da not edilir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<h3>İlişki ağı</h3><p><strong>Malzemeler:</strong> İp, alan kartları, olay kartı</p><ol><li>Alan kartlarını dağıt</li><li>Olayı oku</li><li>Veri aktaran alan ipi diğerine uzatır ve nedenini söyler</li><li>İlişkiyi türle</li><li>Matrise geçir</li></ol><p><strong>Güvenlik:</strong> İpi boyuna ya da yürüyüş yoluna germeyin.</p><p><strong>Ölçüt:</strong> Her bağlantının kanıtı ve türü var mı?</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<h3>Pazar tezgâhı araştırması</h3><p>Bir pazar ya da kantin düzenini izinle gözle; en az üç disiplin ilişkisini kendi ölçütünle matrise kaydet.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Çok disiplinli ile disiplinler arası farkı örneklendir.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Su konulu ayrı posterler çok disiplinli; su verisini hesapla sulama tasarımını değiştirmek disiplinler arasıdır.</p><p>Bilgi aktarımı farkı olmalı.</p></details><p>Gözlem formuna hangi üç sütunu koyarsın? Neden?</p><details><summary>Örnek cevap ve ölçütler</summary><p>İlişkili alanlar, ilişki türü, kanıt; bağlantıyı izlemek için.</p><p>Sütun-amaç ilişkisi olmalı.</p></details><p>İlişkiyi kanıtlayamıyorsan ne yaparsın?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Varsayım olarak işaretleyip yeni gözlem ya da kaynak planlarım.</p><p>Belirsizlik açık yazılmalı.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> İki ders adının geçmesi ilişki kanıtıdır. <strong>Doğrusu:</strong> Hangi bilginin neyi etkilediği gösterilmeli.</li><li><strong>Yanlış:</strong> Ölçüt veriden sonra uydurulur. <strong>Doğrusu:</strong> Gözlem öncesi belirlenmeli.</li><li><strong>Yanlış:</strong> Görüşmede her bilgi toplanır. <strong>Doğrusu:</strong> Yalnız gerekli ve izinli bilgi.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/steam-disiplinleri/">STEAM Disiplinleri ve Alt Alanları</a></li><li aria-current="page">Disiplinler Arası İlişkiyi Gözlemlemek</li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/proje-turleri/">Proje Türlerini Karşılaştırmak</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/steam-ile-cozum/">STEAM Yaklaşımıyla Problem Çözme</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/steam-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/202651415165252-teknotasardöp.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>İlişki bilginin aktarımı ve karar üzerindeki etkisiyle gözlenir.</li>
+            <li>Ölçüt ve veri toplama aracı baştan belirlenir.</li>
+            <li>Çok disiplinli yan yana, disiplinler arası bağlantılı çalışır.</li>
+            <li>Kanıt, belirsizlik ve izin kaydedilir.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Alanların bilgisini birbirine bağlayan yaklaşım?",
+    "secenekler": [
+      "Disiplinler arası",
+      "Tek disiplinli",
+      "Rastgele",
+      "Sessiz"
+    ],
+    "dogru": 0,
+    "aciklama": "Disiplinler arası çalışmada bir alanın bilgisi ötekinin kararına girer."
+  },
+  {
+    "soru": "Aynı konuya ayrı ayrı bakmak?",
+    "secenekler": [
+      "Disiplinsiz",
+      "Holografik",
+      "Statik",
+      "Çok disiplinli"
+    ],
+    "dogru": 3,
+    "aciklama": "Çok disiplinli çalışmada alanlar yan yana durur, bilgi aktarımı zayıftır."
+  },
+  {
+    "soru": "İlişki hücrelerine not yazılan çizelge?",
+    "secenekler": [
+      "Takvim",
+      "İlişki matrisi",
+      "Menü",
+      "Biletli liste"
+    ],
+    "dogru": 1,
+    "aciklama": "Matriste satır ve sütunun kesiştiği hücreye aradaki bağ yazılır."
+  },
+  {
+    "soru": "Gözlem öncesinde belirlenen?",
+    "secenekler": [
+      "Kazanan",
+      "Ölçüt",
+      "Slogan",
+      "Ödül"
+    ],
+    "dogru": 1,
+    "aciklama": "Neyin ilişki sayılacağı baştan belli olursa gözlem tutarlı olur."
+  },
+  {
+    "soru": "Veri toplama aracı örneği?",
+    "secenekler": [
+      "Boya fırçası",
+      "Çalar saat melodisi",
+      "Çanta etiketi",
+      "Gözlem formu"
+    ],
+    "dogru": 3,
+    "aciklama": "Form, gözlenenlerin aynı başlıklarla kaydedilmesini sağlar."
+  },
+  {
+    "soru": "Görüşme öncesinde gerekli?",
+    "secenekler": [
+      "Parola",
+      "İzin",
+      "Nüfus belgesi",
+      "Ev anahtarı"
+    ],
+    "dogru": 1,
+    "aciklama": "Kişi neyin kaydedileceğini bilip kabul etmelidir."
+  },
+  {
+    "soru": "Sıcaklığı ölçüp grafiğe dökmek hangi ilişki?",
+    "secenekler": [
+      "Renk seçimi",
+      "Reklam",
+      "Kopyalama",
+      "Veri aktarımı"
+    ],
+    "dogru": 3,
+    "aciklama": "Ölçü sonraki işleme gider."
+  },
+  {
+    "soru": "Yük sınırının dekor biçimini etkilemesi?",
+    "secenekler": [
+      "Ses kaydı",
+      "Yemek tarifi",
+      "Süre uzatma",
+      "Sınır koyma"
+    ],
+    "dogru": 3,
+    "aciklama": "Teknik koşul sınır koyar."
+  },
+  {
+    "soru": "Kaydedilen gözleme eklenecek?",
+    "secenekler": [
+      "Tarih",
+      "Şifre",
+      "Boy",
+      "Gelir"
+    ],
+    "dogru": 0,
+    "aciklama": "Tarih, verinin hangi koşullarda toplandığını izlemeye yarar."
+  },
+  {
+    "soru": "Kanıtlanmamış ilişkiyi nasıl işaretlersin?",
+    "secenekler": [
+      "Kesin",
+      "Silinen",
+      "Araştırılacak",
+      "Kazanan"
+    ],
+    "dogru": 2,
+    "aciklama": "Dayanağı olmayan bağ kesinmiş gibi yazılmaz."
+  },
+  {
+    "soru": "Trafik lambasında bekleme süresi hesabı hangi bağ?",
+    "secenekler": [
+      "Müzik bilgisi → canlıların sınıflandırılması",
+      "Tarih → kimya",
+      "Matematik → sistem tasarımı",
+      "Sanat → jeoloji"
+    ],
+    "dogru": 2,
+    "aciklama": "Hesaplanan süre, lambayı yöneten sistemin ayarını belirler."
+  },
+  {
+    "soru": "Disiplin ilişkisini görselleştiren?",
+    "secenekler": [
+      "Tek renk daire",
+      "Ok ve açıklamalı ağ",
+      "Boş sayfa",
+      "Alfabe"
+    ],
+    "dogru": 1,
+    "aciklama": "Okun yönü ve yanındaki not hangi bilginin nereye gittiğini gösterir."
+  },
+  {
+    "soru": "Sınıflandırma neye göre yapılır?",
+    "secenekler": [
+      "Belirlenen kategorilere",
+      "Beğeniye",
+      "Alan adlarının alfabedeki sırasına",
+      "Boy sırasına"
+    ],
+    "dogru": 0,
+    "aciklama": "Önceden tanımlı kategoriler benzer ilişkilerin aynı yere yazılmasını sağlar."
+  },
+  {
+    "soru": "Veri toplarken gereksiz kişisel bilgi?",
+    "secenekler": [
+      "Toplanmaz",
+      "Zorunludur",
+      "Büyük yazılır",
+      "Paylaşılır"
+    ],
+    "dogru": 0,
+    "aciklama": "Amaç için gerekmeyen kişisel bilgi risk yaratır."
+  },
+  {
+    "soru": "Matris satırlarında genelde ne bulunur?",
+    "secenekler": [
+      "Slogan",
+      "Fiyat yalnız",
+      "Alanlar ya da ögeler",
+      "Nota"
+    ],
+    "dogru": 2,
+    "aciklama": "Satır ve sütunlara ilişkisi aranan öğeler yerleştirilir."
+  },
+  {
+    "soru": "Su posteri: fen yağış, sanat çizim, matematik soru; bağ yok. Tür?",
+    "secenekler": [
+      "Disiplinler arası",
+      "Tek disiplin",
+      "İlişki yok sayılamaz alan",
+      "Çok disiplinli"
+    ],
+    "dogru": 3,
+    "aciklama": "Alanlar aynı konuya bakmış ama birbirinin bilgisini kullanmamıştır."
+  },
+  {
+    "soru": "Nem verisiyle sulama süresi değişiyor.",
+    "secenekler": [
+      "Birbirini kullanmayan ayrı konu posterleri",
+      "Yalnız sanat",
+      "Disiplinler arası veri bağlantısı",
+      "Rastgele"
+    ],
+    "dogru": 2,
+    "aciklama": "Ölçülen nem sulama kararını doğrudan değiştirmektedir."
+  },
+  {
+    "soru": "İlişki matrisinde «renk-okunurluk testi» hücresi?",
+    "secenekler": [
+      "Sanat ↔ ölçüm/teknoloji ortak karar",
+      "Yer katmanlarıyla tarih dönemlerinin eşleşmesi",
+      "Fizik yalnız",
+      "Yok"
+    ],
+    "dogru": 0,
+    "aciklama": "Renk seçimi okuma ölçümüyle birlikte karara bağlanır."
+  },
+  {
+    "soru": "Ölçüt «veri aktarıyor mu?». Hangisi uyar?",
+    "secenekler": [
+      "Sunum posterinin mavi kâğıda basılmış olması",
+      "Ekip adı seçildi",
+      "Sunum sabah",
+      "Rüzgâr hızı pervane açısını belirledi"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir ölçüm sonucu başka bir tasarım kararını belirlemiştir."
+  },
+  {
+    "soru": "Gözlem formuna sadece «ilginç» yazılmış. Ekle?",
+    "secenekler": [
+      "İlginçliğe ondan geriye doğru bir puan",
+      "Gülen yüz",
+      "Hangi bilginin hangi karara geçtiği",
+      "Kalem rengi"
+    ],
+    "dogru": 2,
+    "aciklama": "Aktarılan bilgi ve etkilediği karar yazılınca ilişki denetlenebilir."
+  },
+  {
+    "soru": "Görüşme sorusu tarafsız olan?",
+    "secenekler": [
+      "«Matematik olmadan olmaz, değil mi?»",
+      "«Sanat gereksizdir, katılır mısınız?»",
+      "«Bizim fikir en iyi, öyle mi?»",
+      "«Bu ölçüyü hangi kararda kullanıyorsunuz?»"
+    ],
+    "dogru": 3,
+    "aciklama": "Soru bir yanıtı dayatmadan kullanımın kendisini öğrenmeye yöneliktir."
+  },
+  {
+    "soru": "12 ilişki gözlenmiş: 6 veri, 4 sınır, 2 yöntem. Veri payı?",
+    "secenekler": [
+      "%50",
+      "%60",
+      "%33",
+      "%12"
+    ],
+    "dogru": 0,
+    "aciklama": "6 / 12 yarıya, yani yüzde 50'ye eşittir."
+  },
+  {
+    "soru": "Kategorilerden biri iki ilişkiyi kapsıyor. Ne yap?",
+    "secenekler": [
+      "Birincil ve ikincil kodu açıklayarak belirlemek",
+      "Rastgele sil",
+      "Aynı gözlemi iki ayrı olaymış gibi gizlice iki kez saymak ve toplamı büyütmek",
+      "Ölçütsüz bırak"
+    ],
+    "dogru": 0,
+    "aciklama": "Kodlama kuralı açık olursa sayım şişmez ve ikinci ilişki de kaybolmaz."
+  },
+  {
+    "soru": "Gözlem: aşçı oranı artırınca pişme süresi değişti. Alan bağı?",
+    "secenekler": [
+      "Sanat-hukuk",
+      "Tarih-müzik",
+      "Coğrafya-spor",
+      "Matematik-fen"
+    ],
+    "dogru": 3,
+    "aciklama": "Oran matematiksel bir değişikliktir, pişme süresi ise ısıyla ilgili bir sonuçtur."
+  },
+  {
+    "soru": "Park gözleminde yalnız bir saat veri var. Sınır?",
+    "secenekler": [
+      "Park yoktur",
+      "Gün içindeki değişim temsil edilmeyebilir",
+      "Tek saatlik veri sonsuz sayıda durumu temsil eder",
+      "Ölçüt gereksiz"
+    ],
+    "dogru": 1,
+    "aciklama": "Parkın kullanımı ve gölgesi sabah, öğle ve akşam farklı olabilir."
+  },
+  {
+    "soru": "Müzede görevli bilgisi ile ziyaretçi davranışı çelişiyor.",
+    "secenekler": [
+      "Görevlinin sözü silinir",
+      "Her kaynağı ayrı kaydedip yeni gözlemle kontrol et",
+      "Davranış yok sayılır",
+      "İki bilginin ortasını bulan yeni bir cümle uydurmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Çelişki bir bulgudur; ek gözlem nedenini anlamaya yardım eder."
+  },
+  {
+    "soru": "Alan ağacında ok yönü neyi anlatır?",
+    "secenekler": [
+      "Bilginin kimden kime etki ettiği",
+      "Kâğıt rüzgârı",
+      "Alan adlarının hangi alfabetik sırayla okunacağını",
+      "Süre"
+    ],
+    "dogru": 0,
+    "aciklama": "Ok, etkinin ya da bilginin kaynağından hedefine doğru çizilir."
+  },
+  {
+    "soru": "Basit veri aracı için gereksiz sütun?",
+    "secenekler": [
+      "En sevilen emoji",
+      "İlişki türü",
+      "Kanıt",
+      "Zaman"
+    ],
+    "dogru": 0,
+    "aciklama": "Beğenilen simge araştırma sorusuna yanıt vermez."
+  },
+  {
+    "soru": "Köprü testinde fen deney yöntemi mühendisliğe ne verir?",
+    "secenekler": [
+      "Boya",
+      "Slogan",
+      "Kontrollü tekrar",
+      "Ücret"
+    ],
+    "dogru": 2,
+    "aciklama": "Aynı koşulda yineleme ürün testine de güvenilirlik kazandırır."
+  },
+  {
+    "soru": "Gözlem izni olmayan yer?",
+    "secenekler": [
+      "Fotoğraf ve kayıt yapılmaz",
+      "Gizli yapılır",
+      "Uzaktan yayınlanır",
+      "İsimle yazılır"
+    ],
+    "dogru": 0,
+    "aciklama": "İzin verilmeyen yerde kayıt almak kişilerin ve kurumun hakkını çiğner."
+  },
+  {
+    "soru": "Matris: A fen→mat, B mat→tas, C sanat↔tek, D tas→fen. Döngüsel veri akışı hangisi?",
+    "secenekler": [
+      "A-C",
+      "B-C",
+      "A-B-D",
+      "C-D"
+    ],
+    "dogru": 2,
+    "aciklama": "Fenden matematiğe, oradan tasarıma ve tasarımdan yeniden fene dönülür."
+  },
+  {
+    "soru": "İki gözlemci aynı olayda birine «veri» diğerine «sınır» demiş. Güvenilirlik?",
+    "secenekler": [
+      "Yazı tura",
+      "Birini yok saymak",
+      "Anlaşmazlık çıkan bütün gözlemleri silip yalnız uyuşanları saymak",
+      "Ölçüt tanımlarını netleştirip örnekleri birlikte kodlamak"
+    ],
+    "dogru": 3,
+    "aciklama": "Kategorinin sınırı netleşince iki gözlemci benzer kod verebilir."
+  },
+  {
+    "soru": "İlişki sayısı çok ama hepsi aynı kaynak cümle.",
+    "secenekler": [
+      "En güçlü ağ",
+      "Bağımsız kanıt sayısı az olabilir",
+      "Aynı cümle her ilişkide tekrar ettiği için kanıt katlanarak güçlenir",
+      "Kaynak gereksiz"
+    ],
+    "dogru": 1,
+    "aciklama": "Tek kaynaktan türeyen bağlar ayrı doğrulama sayılmaz."
+  },
+  {
+    "soru": "Matematik grafiği mühendislik ekibine yanlış birimle geliyor. İlişki etkisi?",
+    "secenekler": [
+      "Sanat düzeltir",
+      "Yanlış tasarım kararına yayılabilir; birim denetlenmeli",
+      "Birim yalnız grafiğin görünüşünü etkiler ve kararı hiçbir biçimde değiştirmez",
+      "Karar etkilenmez"
+    ],
+    "dogru": 1,
+    "aciklama": "Santimetrenin metre sanılması gibi bir hata ölçüleri kökten bozar."
+  },
+  {
+    "soru": "Gözlemde yalnız başarılı projeler seçildi. Sınıflandırma?",
+    "secenekler": [
+      "Başarılı örnekler seçildiği için sonuç bütün projeleri eksiksiz temsil eder",
+      "Ölçüt kanıtlandı",
+      "Veri artar",
+      "Başarısız örneklerdeki ilişkiler eksik; seçim yanlılığı"
+    ],
+    "dogru": 3,
+    "aciklama": "Aksayan projelerde kopan bağlar görülmeden ilişki türleri eksik kalır."
+  },
+  {
+    "soru": "Uzman görüşmesi: tek soru «Sanat önemli mi?»",
+    "secenekler": [
+      "Yalnız «evet» yanıtını ilişki matrisinin her hücresine aynen yazıp geçmeli",
+      "Soru yeterli",
+      "Hangi karar ve örnekte nasıl etkisi olduğunu sormalı",
+      "Uzman adı kanıt"
+    ],
+    "dogru": 2,
+    "aciklama": "Önemli olduğunu söylemek, hangi bilginin neyi değiştirdiğini göstermez."
+  },
+  {
+    "soru": "Kantinde akış, menü rengi, satış sayısı birlikte değişti. Neden?",
+    "secenekler": [
+      "Karışan değişkenleri ayırmadan rengin etkisi söylenemez",
+      "Renk kesin",
+      "Sayım anlamsız",
+      "Akış değiştiği her durumda satışın da yalnız akış yüzünden arttığı kesindir"
+    ],
+    "dogru": 0,
+    "aciklama": "Üç şey birlikte değiştiği için etkilerin hangisinden geldiği bilinemez."
+  },
+  {
+    "soru": "Dört alan her biri iki ilişki yazmış; bir alan sıfır.",
+    "secenekler": [
+      "Problem gerektirmiyorsa sıfır olabilir; gerekçeyle kontrol edilir",
+      "Tablo dengeli görünsün diye boş kalan alana gözlenmemiş iki ilişki uydurmak",
+      "Projeyi iptal",
+      "Alan sil"
+    ],
+    "dogru": 0,
+    "aciklama": "Sıfır da bir bulgudur; alanın gerçekten gereksiz olup olmadığı sorgulanır."
+  },
+  {
+    "soru": "Veri formu yeni öğrenciyle denenince herkes «sınır» sütununu farklı anladı.",
+    "secenekler": [
+      "Öğrencileri suçla",
+      "Tanım ve örnek ekleyip kısa pilot tekrar",
+      "Sütunu görünmez",
+      "Herkes farklı anlasa da yazılan bütün cevapları doğru kabul etmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Araç farklı yorumlanıyorsa veriler karşılaştırılamaz; tanım netleştirilir."
+  },
+  {
+    "soru": "Kaynakta «fen mühendisliği belirler» genellemesi var; projede maliyet fen deneyini sınırlamış.",
+    "secenekler": [
+      "İlişki iki yönlü olabilir, olayda ayrı oklarla gösterilir",
+      "Maliyet yazılamaz",
+      "Genelleme tek yön söylediği için projede gözlenen ters etkiyi kayıttan çıkarmak",
+      "Tek yön zorunlu"
+    ],
+    "dogru": 0,
+    "aciklama": "Gözlenen olayda sınır koyan taraf farklı olabilir ve ayrı okla yazılır."
+  },
+  {
+    "soru": "Grafik güzel, hücre ilişkisi açıklanmamış.",
+    "secenekler": [
+      "Renk kanıt",
+      "Ağ büyük ve renkli çizildiği için ilişkiler yeterince kanıtlanmıştır",
+      "Ölçüt gereksiz",
+      "Görsel bağın neden ve kanıtı eksik"
+    ],
+    "dogru": 3,
+    "aciklama": "Okuyan her bağın neden kurulduğunu ve neye dayandığını görmelidir."
+  },
+  {
+    "soru": "20 gözlem, 5'inde izin eksik. Etik analiz?",
+    "secenekler": [
+      "Eksik izinli kayıtlardan yalnız adları kaldırıp hepsini rapora aynen katmak",
+      "İzinsiz kayıtları kullanmayıp kalan veriyle sınır belirtmek",
+      "İzin sonradan uydurmak",
+      "Sayımı gizlemek"
+    ],
+    "dogru": 1,
+    "aciklama": "Rıza olmayan veri kullanılmaz; örneklemin küçüldüğü açıkça yazılır."
+  },
+  {
+    "soru": "Veri akışında sensör → grafik → karar; grafik eski gün.",
+    "secenekler": [
+      "Grafik hep güncel",
+      "Karar güncel durumu yansıtmayabilir; zaman damgası kontrol",
+      "Karar bozulursa sensörün dış kutusunu daha dikkat çekici renge boyamak yeterlidir",
+      "Karar veriden önce"
+    ],
+    "dogru": 1,
+    "aciklama": "Eski veriyle verilen karar şimdiki koşula uymayabilir."
+  },
+  {
+    "soru": "Çok disiplinli sergiyi arası bağlı hale getirmek için?",
+    "secenekler": [
+      "Bütün posterler aynı renk çerçeveye alınıp yan yana asılmalı",
+      "Masalar yan yana",
+      "Bir bölümün sonucu diğer bölümün kararına girdi yapılmalı",
+      "Ortak ekip adı"
+    ],
+    "dogru": 2,
+    "aciklama": "Aktarım kurulunca bölümler birbirine gerçekten bağlanır."
+  },
+  {
+    "soru": "İlişki araştırmasında «nasıl?» yerine «kaç ders?» soruluyor.",
+    "secenekler": [
+      "Ders sayısı arttıkça araştırma daha derinleşir",
+      "Etkileşim mekanizması kaçırılır",
+      "Ölçüt artar",
+      "Kanıt gerekmez"
+    ],
+    "dogru": 1,
+    "aciklama": "Sayı, alanların birbirini nasıl etkilediğini göstermez."
+  },
+  {
+    "soru": "Okul koridoru gürültüsü için gözlem planla.",
+    "secenekler": [
+      "Teneffüste en çok bağıran öğrencilerin adlarını ve sınıflarını panoya asılacak bir listeye yazmak",
+      "Yalnız duvar fotoğrafı",
+      "Saat, ses düzeyi, geçiş sayısı ve yerleşim kararını bağlayan izinli kimliksiz form",
+      "Rastgele renk anketi"
+    ],
+    "dogru": 2,
+    "aciklama": "Ölçülen değişkenler yerleşim kararına bağlanır ve kimse tanımlanmaz."
+  },
+  {
+    "soru": "Müze rehber robotu araştırması: ziyaretçi yön soruyor, robot yavaş.",
+    "secenekler": [
+      "Ziyaretçi sorularını hiç kaydetmeden robotun gövde rengini değiştirip beğenenleri saymak",
+      "Yüz tanıma toplamak",
+      "Soru türü verisi → arayüz sadeleştirme → süre testi ilişkisini kaydetmek",
+      "Tek ziyaretçiye genellemek"
+    ],
+    "dogru": 2,
+    "aciklama": "Gözlenen soru tasarım değişikliğini doğurur ve etkisi süreyle denetlenir."
+  },
+  {
+    "soru": "Okul bostanında biyoloji-matematik-mühendislik ilişkisi belirsiz.",
+    "secenekler": [
+      "Bitki boyu ve nemi ölçüp sulama aralığı kararını belgeleyen gözlem",
+      "Bostanın girişine biyoloji, matematik ve mühendislik sözcüklerini taşıyan renkli bir tabela asmak",
+      "Bitkiye rastgele su",
+      "Sonucu hayal"
+    ],
+    "dogru": 0,
+    "aciklama": "Ölçüm, hesap ve karar tek kayıtta izlenince bağ kanıtlanır."
+  },
+  {
+    "soru": "Tiyatro dekoru ekibi güzel ama ağır panel seçti.",
+    "secenekler": [
+      "Ağırlığı görünüşten tahmin",
+      "Güvenliği sanat saymama",
+      "Panel güzel göründüğü için ağırlığını ölçmeden provada oyunculara tek tek taşıtıp tepki almak",
+      "Ağırlık ölçümü ile sahne güvenlik sınırı ve estetik alternatif arasındaki ilişkiyi matrise koy"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir alanın isteği ötekinin sınırıyla birlikte görülünce güvenli seçenek aranır."
+  },
+  {
+    "soru": "Kütüphane afişi iki dilde: okunurluk, çeviri, ekran.",
+    "secenekler": [
+      "Makine çevirisini hiç denetlemeden basıp yalnız iki dilin yazı rengini birbirinden ayırmak",
+      "Hedef kullanıcı okuma testi dil, tasarım ve teknoloji kararlarını birleştirsin",
+      "Yalnız font oyu",
+      "Kullanıcı adı"
+    ],
+    "dogru": 1,
+    "aciklama": "Disiplin dışı bilgi de."
+  },
+  {
+    "soru": "Pazar atığı ağı: gıda bozulması, sayım, taşıma.",
+    "secenekler": [
+      "Atıkların hangisinin bozulduğunu anlamak için öğrencilerin eldivensiz karıştırıp koklamasını istemek",
+      "Tahmini ölçüm",
+      "Bozulma gözlemi→sayım→güvenli ayrıştırma planı; sağlık uzmanı sınırı",
+      "Sanat posteri tek"
+    ],
+    "dogru": 2,
+    "aciklama": "Akış, gözlemden plana uzanır ve sağlık riski olan noktada yetkili bilgi ister."
+  },
+  {
+    "soru": "Gölge araştırmasında bulutlu gün veri yok.",
+    "secenekler": [
+      "Güneşli günde alınan ölçümleri tarihlerini değiştirip bulutlu gün verisi olarak tabloya eklemek",
+      "Gölge her gün aynı",
+      "Mevcut güneşli gün sınırını yazıp farklı koşul planlamak",
+      "İlişki silinir"
+    ],
+    "dogru": 2,
+    "aciklama": "Sonuç yalnız gözlenen koşul için söylenir, eksik koşul planlanır."
+  },
+  {
+    "soru": "Proje ağı çok karmaşık.",
+    "secenekler": [
+      "Yazıları küçült",
+      "Okları kaldır",
+      "Her ilişkiyi tek renge boyayıp yazıları küçülterek bütün ağı aynı sayfaya sığdırmaya çalışmak",
+      "Ana karar akışını ayrı, ikincil ilişkileri lejantlı katmanla göstermek"
+    ],
+    "dogru": 3,
+    "aciklama": "Katmanlar ana mesajı görünür tutarken ayrıntıyı da korur."
+  },
+  {
+    "soru": "Görme engelli kullanıcı geri bildirimi ses tasarımı gerektiriyor.",
+    "secenekler": [
+      "Görüşü rapor sonuna ilgisiz bir ek not olarak atıp ses tasarımını ekip beğenisine göre seçmek",
+      "Ekranı büyütmek tek",
+      "Kullanıcı ihtiyacı→ses/titreşim→test bağlantısını kaydetmek",
+      "Kullanıcı adına karar"
+    ],
+    "dogru": 2,
+    "aciklama": "Kullanıcının bilgisi hangi kararı değiştirdiğiyle birlikte izlenmelidir."
+  },
+  {
+    "soru": "Grup yapay biçimde sanat ilişkisi uyduruyor.",
+    "secenekler": [
+      "Karara etkisi gözlenmiyorsa varsayım diye ayır ya da çıkar",
+      "Güzel bir cümle yazarak sanat ile ölçüm arasında kesin bağ olduğunu kanıtlanmış gibi sunmak",
+      "Beş harf dolsun",
+      "Kaynak yazma"
+    ],
+    "dogru": 0,
+    "aciklama": "İlişki ancak gözlenen bir etkiyle desteklenir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

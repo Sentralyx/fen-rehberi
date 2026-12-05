@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enerji Dönüşümü ve Korunumu Üzerine Akıl Yürütme – 7. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Örneklerde tekrar eden örüntüyü bulup enerjinin dönüşürken korunduğu genellemesine ulaş ve sına.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>7. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/7-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/7-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/7-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/7-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/7-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/7-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">‹ 7. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">⚡</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="7. Sınıf Teknoloji ve Tasarım">Enerji Dönüşümü ve Korunumu Üzerine Akıl Yürütme</h1></div>
+      <p>Örneklerde tekrar eden örüntüyü bulup enerjinin dönüşürken korunduğu genellemesine ulaş ve sına.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<h3>Örnekten genellemeye</h3>
+<p><strong>Tümevarım</strong>, tek tek örneklerdeki ortak noktayı bulup genel bir yargıya ulaşmaktır.</p>
+<ul>
+<li>Ampul: elektrik → ışık <strong>+ ısı</strong></li>
+<li>Motor: elektrik → hareket <strong>+ ısı + ses</strong></li>
+<li>Fren: hareket → <strong>ısı + ses</strong>
+Örüntü: giren enerji farklı biçimlere ayrılıyor. Genelleme: <strong>Enerji yoktan var olmaz, vardan yok olmaz; dönüşür.</strong> Buna enerjinin korunumu denir.</li>
+</ul>
+<h3>Hesapla görmek</h3>
+<p>Bir araca 100 birim enerji giriyor: 30 birim hareket, 65 birim ısı, 5 birim ses çıkıyor. 30 + 65 + 5 = 100. Toplam korunur.</p>
+<h3>Yararlı ve yararsız çıkış</h3>
+<p><strong>Verim</strong>, girenin ne kadarının istenen işe dönüştüğünü anlatır: 30/100 = yüzde 30. İstenmeyen çıkışa «kayıp» dense de enerji yok olmaz, işimize yaramayan biçime geçer.</p>
+<h3>Tasarruf</h3>
+<p>Enerjiyi gereksiz kullanmamak ve daha verimli araç seçmek, kaynakları korur.</p>
+<h3>Genellemeyi sınama</h3>
+<p>Birkaç örnek genellemeyi destekler ama kendi gözlemimizle her şeyi kanıtlamış olmayız. Ölçüm hatası ve fark edilmeyen çıkışları düşün.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/7/tt7-korunum.svg" width="360" height="330" alt="100 birim girişin hareket, ısı ve ses çıkışlarına dağılımı." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Enerji dağılımı ve verim <a href="/ortak/img/teknoloji/7/tt7-korunum.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>El ovuşturunca hareket ısıya dönüşür.</li><li>Zıplayan top her sekişte daha alçağa çıkar; enerjinin bir kısmı ısı ve sese geçmiştir.</li><li>Az ısınan LED lamba aynı ışık için daha az elektrik ister.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Örnek</th><th scope="col">Giren → çıkanlar</th></tr></thead><tbody><tr><th scope="row">Ampul</th><td>Elektrik → ışık + ısı</td></tr><tr><th scope="row">Fren</th><td>Hareket → ısı + ses</td></tr><tr><th scope="row">Davul</th><td>Hareket → ses + az ısı</td></tr><tr><th scope="row">Salıncak</th><td>Potansiyel ⇄ hareket (sürtünmeyle ısı)</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Seken topun incelenmesi</h3><p>Top 100 cm&#x27;den bırakılıyor.</p><ol><li>Üç kez sekme yüksekliğini ölç</li><li>Tabloya yaz</li><li>Örüntüyü bul</li><li>Eksilen yüksekliği ses ve ısıyla açıkla</li><li>Genellemeyi sınırıyla yaz</li></ol><p><strong>Sonuç:</strong> Yükseklik her sekmede azalır; enerji yok olmamış, bir bölümü başka biçimlere geçmiştir.</p><h3>Verim hesabı</h3><p>Lamba A: 20 birim girişten 8 ışık; Lamba B: 10 girişten 6 ışık.</p><ol><li>A için 8/20 hesapla</li><li>B için 6/10 hesapla</li><li>Yüzdelere çevir</li><li>Isı çıkışını bul</li><li>Yorumla</li></ol><p><strong>Sonuç:</strong> A %40, B %60 verimli; A&#x27;da 12, B&#x27;de 4 birim diğer biçimlere geçer.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<h3>Örüntü kartları</h3><p><strong>Malzemeler:</strong> Dönüşüm örnek kartları, tablo</p><ol><li>Altı örnek kartı seç</li><li>Giren ve çıkanları oklarla yaz</li><li>Ortak örüntüyü bul</li><li>Genelleme cümlesi kur</li><li>Genellemeyi yeni bir örnekle sına</li></ol><p><strong>Güvenlik:</strong> Top bırakma yalnız açık alanda yumuşak topla yapılır; sandalyeye çıkılmaz.</p><p><strong>Ölçüt:</strong> Genelleme en az üç örneğe dayanıyor mu; sınır belirtilmiş mi?</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<h3>Evde ısı kaçağı haritası</h3><p>Ailenle birlikte evde enerjinin istenmeyen biçime geçtiği ya da boşa kullanıldığı üç durumu gözle; zarar vermeyen birer iyileştirme öner.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Üç örnekten enerji korunumu genellemesine nasıl ulaşırsın?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Her örnekte giren enerjinin başka biçimlere dönüştüğünü, hesaplandığında toplamın değişmediğini görür ve genellerim; yeni örnekle sınarım.</p><p>Örnek, örüntü, genelleme sırası olmalı.</p></details><p>Fren yapan bisikletin hareket enerjisi nereye gider?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Sürtünmeyle frende ve tekerlekte ısıya, az miktar sese dönüşür.</p><p>Yok oldu denmemeli.</p></details><p>«Verimi yüzde 100&#x27;den büyük cihaz» iddiasını nasıl değerlendirirsin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Çıkan yararlı enerji girenden fazla olamaz; ölçüm ya da hesap hatası vardır.</p><p>Korunumla gerekçelenmeli.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Isıya dönüşen enerji yok olmuştur. <strong>Doğrusu:</strong> Başka biçime geçmiş, toplam korunmuştur.</li><li><strong>Yanlış:</strong> Bir örnek genellemeyi kanıtlar. <strong>Doğrusu:</strong> Birden çok örnek ve sınama gerekir.</li><li><strong>Yanlış:</strong> Verimli cihaz enerji üretir. <strong>Doğrusu:</strong> Aynı işi daha az girişle yapar.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/enerji-bilgisi/">Enerji Kaynakları, Türleri ve Dönüşümleri</a></li><li aria-current="page">Enerji Dönüşümü ve Korunumu Üzerine Akıl Yürütme</li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/yenilenebilir-siniflama/">Yenilenebilir ve Yenilenemez Kaynakları Sınıflandırma</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/yenilenemez-etkiler/">Yenilenemez Kaynakların Dünyaya Etkisini Tahmin Etme</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/yenilenebilir-urun/">Yenilenebilir Enerjiyle Ürün Taslağı</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/enerji-donusumu-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/202651415165252-teknotasardöp.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Tümevarım örneklerden genellemeye gider.</li>
+            <li>Enerji yoktan var olmaz, yok olmaz; dönüşür.</li>
+            <li>Çıkışların toplamı girişe eşittir.</li>
+            <li>Verim yararlı çıkışın girişe oranıdır.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Enerji yoktan var edilemez, yok edilemez. Buna ne denir?",
+    "secenekler": [
+      "Enerjinin korunumu",
+      "Enerji ithalatı",
+      "Isı yalıtımı",
+      "Voltaj ayarı"
+    ],
+    "dogru": 0,
+    "aciklama": "Toplam enerji dönüşümlerde ne artar ne azalır; bu ilke korunumdur."
+  },
+  {
+    "soru": "Örneklerden genel yargıya ulaşma?",
+    "secenekler": [
+      "Tümevarım",
+      "Ezberleme",
+      "Süsleme",
+      "Ölçekleme"
+    ],
+    "dogru": 0,
+    "aciklama": "Tek tek gözlemlerdeki ortak yandan genel bir yargı çıkarılır."
+  },
+  {
+    "soru": "Eller ovuşturulunca oluşan başlıca çıkış?",
+    "secenekler": [
+      "Işık",
+      "Isı",
+      "Elektrik",
+      "Yakıt"
+    ],
+    "dogru": 1,
+    "aciklama": "Sürtünen derinin sıcaklığı artar; el hareketi ısıya geçer."
+  },
+  {
+    "soru": "Girenin ne kadarının istenen işe dönüştüğünü anlatan?",
+    "secenekler": [
+      "Verim",
+      "Kütle",
+      "Kontrast",
+      "Antropometri"
+    ],
+    "dogru": 0,
+    "aciklama": "Yararlı çıkışın girişe oranı cihazın verimidir."
+  },
+  {
+    "soru": "Ampulde istenen çıkış?",
+    "secenekler": [
+      "Isı",
+      "Ses",
+      "Koku",
+      "Işık"
+    ],
+    "dogru": 3,
+    "aciklama": "Ampul aydınlatmak için kullanılır; ısınması amaç değildir."
+  },
+  {
+    "soru": "Davula vurunca hareket daha çok neye dönüşür?",
+    "secenekler": [
+      "Elektriğe",
+      "Yakıta",
+      "Besine",
+      "Sese"
+    ],
+    "dogru": 3,
+    "aciklama": "Gergin deri titreşir ve titreşim havada ses olarak yayılır."
+  },
+  {
+    "soru": "100 birim giriş: 40 ışık, kalanı ısı. Isı?",
+    "secenekler": [
+      "40 birim",
+      "140 birim",
+      "60 birim",
+      "100 birim"
+    ],
+    "dogru": 2,
+    "aciklama": "Çıkışların toplamı 100 olacağından 100 − 40 = 60 birimdir."
+  },
+  {
+    "soru": "Salıncak en yüksek noktada en çok hangi enerjiyi taşır?",
+    "secenekler": [
+      "Ses",
+      "Elektrik",
+      "Kimyasal",
+      "Potansiyel"
+    ],
+    "dogru": 3,
+    "aciklama": "En üstte hız en az, yükseklik en çoktur."
+  },
+  {
+    "soru": "Salıncak en alt noktadan geçerken en belirgin enerji?",
+    "secenekler": [
+      "Kimyasal",
+      "Işık",
+      "Hareket",
+      "Nükleer"
+    ],
+    "dogru": 2,
+    "aciklama": "Alt noktada yükseklik en azdır ve salıncak en hızlı hâlindedir."
+  },
+  {
+    "soru": "Frenleyen aracın balataları neden ısınır?",
+    "secenekler": [
+      "Hareket enerjisi ısıya dönüşür",
+      "Yakıt balataya akar",
+      "Hava elektriklenir",
+      "Ses ısıya engel olur"
+    ],
+    "dogru": 0,
+    "aciklama": "Tekerleği yavaşlatan sürtünme, aracın hızındaki enerjiyi balatada sıcaklığa geçirir."
+  },
+  {
+    "soru": "Enerji tasarrufu örneği?",
+    "secenekler": [
+      "Buzdolabı kapağını açık tutmak",
+      "Pencere açıkken ısıtıcıyı yükseltmek",
+      "Kullanılmayan cihazı çalıştırmak",
+      "Boş odanın ışığını kapatmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Kimsenin kullanmadığı ışık söndürülünce işten kayıp olmadan tüketim azalır."
+  },
+  {
+    "soru": "Aynı ışığı daha az elektrikle veren lamba?",
+    "secenekler": [
+      "Daha az korunumlu",
+      "Daha verimli",
+      "Daha ağır",
+      "Daha eski"
+    ],
+    "dogru": 1,
+    "aciklama": "Girişe göre yararlı çıkış yüksek."
+  },
+  {
+    "soru": "Genellemeyi sınamak için?",
+    "secenekler": [
+      "Yeni örnekle karşılaştırmak",
+      "Eski örnekleri silip yalnız yargıyı korumak",
+      "Cümleyi büyütmek",
+      "Oy vermek"
+    ],
+    "dogru": 0,
+    "aciklama": "Yeni durum destekler ya da çürütür."
+  },
+  {
+    "soru": "Seken top giderek alçalır çünkü?",
+    "secenekler": [
+      "Topun enerjisi her sekmede tamamen yok olur",
+      "Top ağırlaşır",
+      "Yerçekimi kapanır",
+      "Enerjinin bir kısmı ısı ve sese geçer"
+    ],
+    "dogru": 3,
+    "aciklama": "Yerle çarpışmada duyulan ses ve oluşan ısı topun yükselme payını azaltır."
+  },
+  {
+    "soru": "Giriş 50 birim, toplam çıkış kaç olmalı?",
+    "secenekler": [
+      "25 birim",
+      "60 birim",
+      "50 birim",
+      "0 birim"
+    ],
+    "dogru": 2,
+    "aciklama": "Dönüşümde toplam değişmediği için çıkışların toplamı girişe eşittir."
+  },
+  {
+    "soru": "Giren 200, hareket 90, ses 10. Kalan ısı?",
+    "secenekler": [
+      "110",
+      "80",
+      "100",
+      "300"
+    ],
+    "dogru": 2,
+    "aciklama": "200 − 90 − 10 = 100 birim ısıya gitmiştir."
+  },
+  {
+    "soru": "20 birim girişten 5 yararlı çıkış. Verim?",
+    "secenekler": [
+      "%5",
+      "%25",
+      "%15",
+      "%40"
+    ],
+    "dogru": 1,
+    "aciklama": "5 / 20 dörtte bir, yani yüzde 25 eder."
+  },
+  {
+    "soru": "A: 40 girişten 10 ışık; B: 25 girişten 10 ışık. Daha verimli?",
+    "secenekler": [
+      "B",
+      "A",
+      "Eşit",
+      "Karşılaştırılamaz"
+    ],
+    "dogru": 0,
+    "aciklama": "B %40, A %25."
+  },
+  {
+    "soru": "Fan, mikser, matkap örneklerinde ortak örüntü?",
+    "secenekler": [
+      "Üç cihaz da elektriği yalnızca ışığa çevirir ve ısınmaz",
+      "Elektrik harekete dönüşürken ısı ve ses de çıkar",
+      "Hiçbiri ısınmaz",
+      "Hepsi yakıt yakar"
+    ],
+    "dogru": 1,
+    "aciklama": "Fan, mikser ve matkapta dönme istenirken ses ve ısınma da hep birlikte görülür."
+  },
+  {
+    "soru": "Şu üç örnekten genelleme: fren ısınır, el ovma ısıtır, testere ısınır.",
+    "secenekler": [
+      "Her hareket ışık yapar",
+      "Metal kendi ısı üretir",
+      "Isı yalnız güneşten gelir",
+      "Sürtünmede hareket ısıya dönüşür"
+    ],
+    "dogru": 3,
+    "aciklama": "Üç durumda da sürtünen yüzeyler hareket sırasında ısınmaktadır."
+  },
+  {
+    "soru": "Salıncak itilmezse durur. En iyi açıklama?",
+    "secenekler": [
+      "Sürtünme ve hava direnciyle enerji ısıya geçer",
+      "Salıncağın enerjisi zamanla kaybolup tamamen yok olur",
+      "Salıncak dinlenmek ister",
+      "Potansiyel sürekli artar"
+    ],
+    "dogru": 0,
+    "aciklama": "Korunum başka biçimde sürer."
+  },
+  {
+    "soru": "Verimi artırmak neyi azaltır?",
+    "secenekler": [
+      "Toplam enerjinin korunmasını",
+      "Girişle çıkış eşitliğini",
+      "İstenmeyen biçime geçen payı",
+      "Yararlı çıkışı"
+    ],
+    "dogru": 2,
+    "aciklama": "Aynı işte kayıp küçülür."
+  },
+  {
+    "soru": "Kapalı tencerede su daha çabuk kaynar. Tasarrufla ilişkisi?",
+    "secenekler": [
+      "Enerji yoktan çoğalır",
+      "Isının havaya kaçışı azalır",
+      "Su hafifler",
+      "Ocak elektrik üretir"
+    ],
+    "dogru": 1,
+    "aciklama": "Kapak sıcak buharı içeride tutar ve aynı ısı için daha az yakıt gider."
+  },
+  {
+    "soru": "Üç ölçüm: 100→60 cm, 100→58 cm, 100→61 cm. Yorum?",
+    "secenekler": [
+      "Bir fizik kuralı gereği üç sonuç tam aynı olmalıydı; veriler geçersizdir",
+      "Sekme yaklaşık %60 yüksekliğe çıkıyor, küçük ölçüm farkı var",
+      "Yükseklik artıyor",
+      "Enerji girişten büyük"
+    ],
+    "dogru": 1,
+    "aciklama": "Küçük sapmalar ölçümde beklenir; genel oran birbirine yakındır."
+  },
+  {
+    "soru": "80 birim girişin %75'i ışık. Işık miktarı?",
+    "secenekler": [
+      "60",
+      "75",
+      "20",
+      "5"
+    ],
+    "dogru": 0,
+    "aciklama": "80'in dörtte üçü 60 birimdir."
+  },
+  {
+    "soru": "«Bütün cihazlar ısınır» genellemesini en iyi sınayacak?",
+    "secenekler": [
+      "Farklı türde cihazları güvenli yolla gözleyip karşı örnek aramak",
+      "Yalnız ütüye bakmak",
+      "Yalnız ısınan cihazları listeye alıp ısınmadığı görülen örnekleri dışarıda bırakmak",
+      "Soruyu oylamak"
+    ],
+    "dogru": 0,
+    "aciklama": "Genel yargı, onu bozabilecek farklı örnekler arandığında sınanmış olur."
+  },
+  {
+    "soru": "Rüzgâr türbininde elektrik rüzgârın tüm enerjisine eşit değil. Neden?",
+    "secenekler": [
+      "Türbin enerjiyi siler",
+      "Rüzgâr kaynak değildir",
+      "Üretilen elektrik aslında bir enerji biçimi sayılmaz",
+      "Bir kısmı havada kalır ya da ısı ve sese geçer"
+    ],
+    "dogru": 3,
+    "aciklama": "Dönüşüm tam yararlı olmaz."
+  },
+  {
+    "soru": "Aynı odayı ısıtan iki ısıtıcıdan A saatte 2, B 1,5 birim harcıyor. 4 saatte fark?",
+    "secenekler": [
+      "0,5 birim",
+      "2 birim",
+      "14 birim",
+      "3,5 birim"
+    ],
+    "dogru": 1,
+    "aciklama": "Saatlik 0,5 birimlik fark 4 saatte 2 birim olur."
+  },
+  {
+    "soru": "Yalıtım ne yapar?",
+    "secenekler": [
+      "Isının istenmeyen aktarımını yavaşlatır",
+      "Isı üretir",
+      "Elektriği doğrudan ışığa çevirir",
+      "Enerjiyi yok eder"
+    ],
+    "dogru": 0,
+    "aciklama": "Daha az girişle sıcaklık korunur."
+  },
+  {
+    "soru": "Tümevarımda ilk basamak?",
+    "secenekler": [
+      "Genel yargıyı oylamak",
+      "Sonucu süslemek",
+      "Örnekleri gözlemlemek",
+      "Karşı örneği silmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Veri genellemeden önce gelir."
+  },
+  {
+    "soru": "Giriş 500; rapor ışık 120, ısı 330, ses 20. Eksik 30 için en uygun yorum?",
+    "secenekler": [
+      "30 birim yok olmuş",
+      "Rakamlar tutsun diye giriş değerini sonradan 470 olarak değiştirmek",
+      "Korunum bu cihazda geçmez",
+      "Ölçülemeyen çıkış ya da ölçüm hatası araştırılmalı"
+    ],
+    "dogru": 3,
+    "aciklama": "Toplamlar uyuşmuyorsa ölçülmemiş bir biçim ya da hata vardır."
+  },
+  {
+    "soru": "«Cihazım 100 birim alıp 130 birim ışık veriyor.»",
+    "secenekler": [
+      "Korunumla çelişir; ölçüm ya da gizli kaynak kontrol edilmeli",
+      "Verimi yüksek bir cihazdır",
+      "Fazla gelen 30 birim sesten kazanıldığı için sonuç olağan kabul edilir",
+      "Işık enerji sayılmaz"
+    ],
+    "dogru": 0,
+    "aciklama": "Gizli bir giriş yoksa çıkanların toplamı girenden büyük olamaz."
+  },
+  {
+    "soru": "A lambası 10 girişten 4 ışık; B lambası 8 girişten 4 ışık. Aynı ışık için 100 saatte giriş farkı (saatlik değer)?",
+    "secenekler": [
+      "20 birim",
+      "2 birim",
+      "200 birim",
+      "800 birim"
+    ],
+    "dogru": 2,
+    "aciklama": "Saatlik fark 2 birimdir; 100 saatte 200 birim eder."
+  },
+  {
+    "soru": "Öğrenci yalnız elektrikli cihazlardan «her dönüşüm elektrikle başlar» genellemesi yaptı. Hata?",
+    "secenekler": [
+      "Genelleme için aslında tek bir elektrikli cihazı incelemek yeterliydi",
+      "Örnekler dar; yay, besin, yakıt gibi başlangıçlar incelenmemiş",
+      "Elektrik enerji değildir",
+      "Besin ve yay enerji taşımaz"
+    ],
+    "dogru": 1,
+    "aciklama": "Benzer örneklerden çıkan yargı, dışarıda kalan başlangıç türlerini kapsamaz."
+  },
+  {
+    "soru": "Top çimde 35, betonda 62 cm sekiyor (bırakma 100 cm). Sonuç?",
+    "secenekler": [
+      "Beton topa fazladan enerji ürettiği için top daha yükseğe çıkıyor",
+      "Çimde enerji yok oluyor",
+      "Zemin dönüşen pay üzerinde etkili; aynı top ve yükseklikle karşılaştırılmış",
+      "Zemin sonucu etkileyemez"
+    ],
+    "dogru": 2,
+    "aciklama": "Top ve yükseklik sabitken değişen yalnız yüzeydir."
+  },
+  {
+    "soru": "Verim %30 olan motor 600 birim yararlı iş veriyor. Giriş?",
+    "secenekler": [
+      "180 birim",
+      "630 birim",
+      "1800 birim",
+      "2000 birim"
+    ],
+    "dogru": 3,
+    "aciklama": "Giriş = yararlı iş / verim = 600 / 0,30 = 2000 birim."
+  },
+  {
+    "soru": "Isıtıcıda verim «%100» yazıyor ama pencere açık. Neden hâlâ israf?",
+    "secenekler": [
+      "Isıtıcı enerji yok ediyor",
+      "Üretilen ısı dışarı kaçıyor, istenen yerde kalmıyor",
+      "Verim negatif olur",
+      "Açık pencere ısıtıcıdan ayrıca elektrik çekip tüketiyor"
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanım koşulu da önemlidir."
+  },
+  {
+    "soru": "Beş örnek genellemeyi destekliyor, altıncı örnekte sayı tutmuyor. İlk iş?",
+    "secenekler": [
+      "Altıncıyı listeden silmek",
+      "Tek uymayan sonuç yüzünden genellemeyi hemen tersine çevirmek",
+      "Beş örneği yok saymak",
+      "Altıncı ölçümü ve gözden kaçan çıkışı kontrol etmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Uymayan veri ya bir hatayı ya da hesaba katılmamış bir çıkışı gösterebilir."
+  },
+  {
+    "soru": "İki grup farklı yükseklikten top bırakıp sekme cm'lerini karşılaştırdı. Adil karşılaştırma için?",
+    "secenekler": [
+      "Sayıca daha büyük sekme ölçen grubu kazanan saymak",
+      "Farklı topları da eklemek",
+      "Sekme/bırakma oranı kullanmak ya da yüksekliği eşitlemek",
+      "Verileri toplamak"
+    ],
+    "dogru": 2,
+    "aciklama": "Başlangıç koşulu dikkate alınır."
+  },
+  {
+    "soru": "Güneş paneli 300 birim ışık alıp 60 birim elektrik veriyor. Kalan 240 için doğru ifade?",
+    "secenekler": [
+      "Panelde silinir",
+      "Sonradan elektriğe eklenir",
+      "Kalan enerji güneşe geri ödenmiş bir pay olarak döner",
+      "Çoğunlukla ısı ya da yansıyan ışık olur, yok olmaz"
+    ],
+    "dogru": 3,
+    "aciklama": "Elektriğe dönüşmeyen kısım panelden ısı ya da yansıma olarak ayrılır."
+  },
+  {
+    "soru": "Bir telefon oyunda ısınıyor ve pil hızla azalıyor. İlişki?",
+    "secenekler": [
+      "Isı pili doldurur",
+      "Pil enerjisinin bir kısmı işlem ve ekran kullanımında ısıya dönüşür",
+      "Oyun enerjiyi yoktan üretir",
+      "Telefonun ısınmasının enerji ve pil tüketimiyle ilgisi yoktur"
+    ],
+    "dogru": 1,
+    "aciklama": "Daha fazla kullanım daha fazla dönüşüm."
+  },
+  {
+    "soru": "Tümevarımla ulaşılan yargı için en doğru dil?",
+    "secenekler": [
+      "Yaptığımız dört deneyle evrendeki bütün durumları kesin olarak kanıtladık",
+      "Hiçbir sonuç çıkarılamaz",
+      "Yargı oylamayla kesinleşti",
+      "İncelediğimiz örneklerde ... gözlendi; bu genel ilkeyle uyumlu"
+    ],
+    "dogru": 3,
+    "aciklama": "İfade neyin gözlendiğini sınırlar ve bilinen ilkeyle bağını söyler."
+  },
+  {
+    "soru": "Çıkışları: A ışık %45, B ışık %20, aynı girişte. B'nin ısısı A'dan kaç puan fazla (başka çıkış yok)?",
+    "secenekler": [
+      "25 puan",
+      "65 puan",
+      "20 puan",
+      "45 puan"
+    ],
+    "dogru": 0,
+    "aciklama": "Isı A 55, B 80."
+  },
+  {
+    "soru": "Kapıda «ışıkları kapatınca enerji korunur» yazıyor. Bilimsel düzeltme?",
+    "secenekler": [
+      "Korunum yasası yalnızca bütün düğmeler kapalıyken ve evde kimse yokken geçerlidir",
+      "Kapatınca enerji çoğalır",
+      "«Gereksiz kullanımı azaltırız»; korunum yasası zaten her zaman geçerlidir",
+      "Açıkken enerji yok olur"
+    ],
+    "dogru": 2,
+    "aciklama": "Tasarruf ile korunum farklıdır."
+  },
+  {
+    "soru": "Pedal çevirerek lamba yakan grup pedal zorlandıkça daha parlak ışık görüyor. Örüntü?",
+    "secenekler": [
+      "Lamba pedaldan bağımsız olarak kendi enerjisini üretiyor",
+      "Zorlanma ışığı azaltır",
+      "Giren hareket enerjisi arttıkça elektrik ve ışık çıkışı artabiliyor",
+      "Pedal yalnız ses üretir"
+    ],
+    "dogru": 2,
+    "aciklama": "Daha çok kas işi verildikçe lambaya ulaşan elektrik de artabilir."
+  },
+  {
+    "soru": "Okul koridorunda lamba değişimi tartışılıyor: eski 36, yeni 18 birim/saat, ışık eşit. 10 lamba günde 5 saat. Günlük fark?",
+    "secenekler": [
+      "900 birim",
+      "180 birim",
+      "90 birim",
+      "1800 birim"
+    ],
+    "dogru": 0,
+    "aciklama": "Lamba başı fark 18 birimdir; 18 × 10 × 5 = 900."
+  },
+  {
+    "soru": "Ece termosta suyun yine soğuduğunu görüp «yalıtım işe yaramaz» diyor. Daha iyi sınama?",
+    "secenekler": [
+      "Yalnız termostaki suyu ertesi gün tadıp sıcak bulmazsa yalıtımın işe yaramadığını yazmak",
+      "Kaynar suyu elle kontrol etmek",
+      "Termosu boş ölçmek",
+      "Aynı miktar ve sıcaklıkta suyu termos ve bardağa koyup eşit sürede, öğretmenle ölçmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Eşit koşulda iki kap yan yana ölçülünce soğuma hızı karşılaştırılabilir."
+  },
+  {
+    "soru": "Bisikletli «yokuşta hem hızlanıyorum hem pil doluyor, sonsuz gider miyim?» Gerekçeli yanıt?",
+    "secenekler": [
+      "Evet; her iniş bir öncekinden iki kat enerji kazandırdığı için pil hiç bitmeden yol sürer",
+      "Evet, pil enerji üretir",
+      "Hayır; çıkılan yokuş ve sürtünmeye de enerji gider, geri kazanım girişten küçüktür",
+      "Hayır, çünkü enerji yok olur"
+    ],
+    "dogru": 2,
+    "aciklama": "İnişte geri alınan pay, çıkışta ve sürtünmede harcanandan azdır."
+  },
+  {
+    "soru": "Sınıf üç ısı yalıtım malzemesini sıcak su kaplarında deneyecek. Biri geniş, biri dar kap. Düzeltme?",
+    "secenekler": [
+      "Geniş kaba daha az malzeme sarmak",
+      "Aynı kap, su miktarı, başlangıç sıcaklığı ve süre kullanmak",
+      "Sıcaklığı dokunarak tahmin etmek",
+      "Yalnız en pahalı malzemeyi geniş kaba sarıp sonucu ötekilerden üstün ilan etmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Tek değişken malzeme olmalı."
+  },
+  {
+    "soru": "Mağaza broşürü: «Bu fan enerjinin tamamını havaya hareket olarak verir.» Sorgulama?",
+    "secenekler": [
+      "Broşür renkliyse kabul etmek",
+      "Isı ve ses çıkışı olup olmadığını ve bağımsız ölçümü sormak",
+      "Fan gözle görülür biçimde döndüğüne göre enerjinin tamamını harekete verdiğini kabul etmek",
+      "Soru sormadan paylaşmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Gözlenen yan çıkışlar iddiayla çelişir."
+  },
+  {
+    "soru": "Aile elektrik tüketimini azaltmak istiyor. Veriye dayalı ilk adım?",
+    "secenekler": [
+      "En gürültülü cihazı suçlamak",
+      "Sigortaları söküp denemek",
+      "Cihaz güç etiketlerini yetişkinle okuyup kullanım sürelerini kaydetmek",
+      "Önce buzdolabını her gece fişten çekip faturanın ne kadar düştüğüne bakmak ve sürdürmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Tüketim güç ve süreye bağlıdır."
+  },
+  {
+    "soru": "Yokuş aşağı inen oyuncak arabanın her denemede aynı mesafeye gitmediği görülüyor. Rapor?",
+    "secenekler": [
+      "En uzun denemeyi tek sonuç yapmak",
+      "Kısa giden denemeleri enerjinin o seferlerde yok olduğunu yazıp tablodan çıkarmak ve yalnız en uzun mesafeyi vermek",
+      "Başlangıç, zemin ve tekerlek koşullarını sabitleyip tekrar ortalaması ve olası ısı-sürtünme etkisini yazmak",
+      "Rampayı her seferinde değiştirmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Koşullar sabitlenip tekrarlanınca saçılımın nedeni daha iyi anlaşılır."
+  },
+  {
+    "soru": "Grup «LED hiç ısı vermez» sunuyor ama gövde ılık. Sunumu nasıl düzeltir?",
+    "secenekler": [
+      "«Aynı ışık için daha az ısıya dönüştürür» diye kaynakla yazar",
+      "Ilıklığı sunumdan çıkarır",
+      "Ilıklık fark edilmesin diye sunumda LED'in enerjinin bir kısmını yok ettiğini yazar",
+      "Isıyı ışık diye adlandırır"
+    ],
+    "dogru": 0,
+    "aciklama": "İfade gözlemle uyumlu olmalı."
+  },
+  {
+    "soru": "Salıncak şeması hazırlanıyor. Hangisi üç anı doğru gösterir?",
+    "secenekler": [
+      "En üstte hareket en çok, en altta enerji sıfırdır ve her turda salıncak kendiliğinden enerji kazanır",
+      "En üst: potansiyel çok; en alt: hareket çok; her turda biraz ısıya geçiş",
+      "Her noktada enerji azalıp yok olur",
+      "Yalnız altta potansiyel vardır"
+    ],
+    "dogru": 1,
+    "aciklama": "Dönüşüm döngüsü ve sürtünme."
+  },
+  {
+    "soru": "Su değirmeni modelinde dökülen su arttıkça çark hızlanıyor. Genelleme için eksik?",
+    "secenekler": [
+      "Tek denemede çark hızlandığı için bunu doğrudan bütün değirmenler için yasa diye ilan etmek",
+      "Aynı yükseklikte birkaç su miktarını tekrarlı ölçmek ve sınır yazmak",
+      "Su rengini değiştirmek",
+      "Çarkı elle çevirmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Örüntü kontrollü tekrar ister."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

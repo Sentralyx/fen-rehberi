@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim Teknolojileri ve Çeşitleri – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="İletişim sürecinde gönderen bir ileti oluşturur, kanal iletiyi taşır, alıcı iletiyi alır ve geri bildirim verebilir.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/6-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">‹ 6. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🌐</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="6. Sınıf Bilişim Teknolojileri ve Yazılım">İletişim Teknolojileri ve Çeşitleri</h1></div>
+      <p>İletişim sürecinde gönderen bir ileti oluşturur, kanal iletiyi taşır, alıcı iletiyi alır ve geri bildirim verebilir.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>İletişim sürecinde gönderen bir ileti oluşturur, kanal iletiyi taşır, alıcı iletiyi alır ve geri bildirim verebilir. Gürültü, mesajın anlaşılmasını zorlaştıran her etkidir; bağlantı kesilmesi, yazım belirsizliği veya ortam sesi buna örnek olabilir. Canlı görüntülü görüşme eş zamanlıdır; e-posta ve forum çoğunlukla farklı zamanlı iletişim sağlar. Araç seçimi hız, katılımcı sayısı, kayıt gereksinimi ve mahremiyete bağlıdır. Aynı uygulama hem canlı hem gecikmeli iletişim özelliği sunabilir; sınıflama kullanılan özelliğe göre yapılır.</p><p>Günlük yaşam: Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur. Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="İletişim Teknolojileri ve Çeşitleri. Amaç: Gönderen · Bilgi/araç: Alıcı · Uygulama: İleti · Kontrol: Kanal"><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">İletişim Teknolojileri ve Çeşitleri</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Amaç</text><text x="29" y="83" fill="#193649" font-size="13">Gönderen</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Bilgi/araç</text><text x="29" y="171" fill="#193649" font-size="13">Alıcı</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Uygulama</text><text x="29" y="259" fill="#193649" font-size="13">İleti</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Kontrol</text><text x="29" y="347" fill="#193649" font-size="13">Kanal</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>İletişim Teknolojileri ve Çeşitleri. Amaç: Gönderen · Bilgi/araç: Alıcı · Uygulama: İleti · Kontrol: Kanal</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Gönderen</th><td>İletişim sürecinde mesajı oluşturan taraftır.</td></tr><tr><th scope='row'>Alıcı</th><td>Mesajı alan kişi veya gruptur.</td></tr><tr><th scope='row'>İleti</th><td>Gönderilen bilgi veya mesajdır.</td></tr><tr><th scope='row'>Kanal</th><td>İletinin taşındığı araç veya ortamdır.</td></tr><tr><th scope='row'>Geri bildirim</th><td>Alıcının mesaja verdiği yanıttır.</td></tr><tr><th scope='row'>Gürültü</th><td>Mesajın alınmasını veya anlaşılmasını bozan etkidir.</td></tr><tr><th scope='row'>Eş zamanlı iletişim</th><td>Katılımcıların aynı zamanda etkileştiği iletişimdir.</td></tr><tr><th scope='row'>Farklı zamanlı iletişim</th><td>Yanıtın daha sonra verilebildiği iletişimdir.</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Örnek 1</h3><p>İletişim amacını ve katılımcıları belirle.</p><p>Bu adımın gerekçesi: İletişim sürecinde mesajı oluşturan taraftır.</p><h3>Örnek 2</h3><p>İletişinin canlı mı gecikmeli mi olması gerektiğini seç.</p><p>Bu adımın gerekçesi: Mesajı alan kişi veya gruptur.</p><h3>Örnek 3</h3><p>Gönderen, ileti, kanal, alıcı ve olası gürültüyü işaretle.</p><p>Bu adımın gerekçesi: Gönderilen bilgi veya mesajdır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<p>Grup projesi için iki iletişim aracı seçip görevlerini ayır.</p><details><summary>Örnek çözüm ve kontrol</summary><p>Canlı toplantıyı eş zamanlı; paylaşılan belge yorumunu farklı zamanlı sınıflandır.</p><p>Belirsiz mesajı tarih ve görev ekleyerek yeniden yaz.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>İletişim sürecinin beş bileşenini bir günlük örnek üzerinde açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: İletişim amacını ve katılımcıları belirle. Örneğin Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur. Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Eş zamanlı iletişimin güçlü ve sınırlı yanlarına örnek ver.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Alıcı kavramı burada önemlidir; Mesajı alan kişi veya gruptur.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details><p>Aynı araç hangi koşulda farklı zamanlı iletişim sağlayabilir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Önce i̇letişim amacını ve katılımcıları belirle. Ardından gönderen, ileti, kanal, alıcı ve olası gürültüyü işaretle. Bu sıra amaca uygun sonucu kontrol etmeyi sağlar.</p><p>Değerlendirme: doğru kavram, soruya uygun örnek ve gerekçeli karar.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li>Kanalı iletiyle aynı şey sanmak.</li><li>Kullanılan aracın her zaman eş zamanlı olduğunu varsaymak.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/internette-ileri-duzey-arama/">İnternette İleri Düzey Arama</a></li><li aria-current="page">İletişim Teknolojileri ve Çeşitleri</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/iletisim-teknolojileri-ile-calisma/">İletişim Teknolojileri ile Çalışma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/bilgisayar-aglari-ve-iletisim-degerlendirmesi/">Tema değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/684">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 86–92</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>İletişim sürecinde gönderen bir ileti oluşturur, kanal iletiyi taşır, alıcı iletiyi alır ve geri bildirim verebilir.</li>
+            <li>Uygulama sırası: İletişim amacını ve katılımcıları belirle. İletişinin canlı mı gecikmeli mi olması gerektiğini seç.</li>
+            <li>Sık yapılan hata: Kanalı iletiyle aynı şey sanmak.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "“İletişim sürecinde mesajı oluşturan taraftır.” tanımı hangi kavramı anlatır?",
+    "secenekler": [
+      "Gönderen",
+      "İleti",
+      "Kanal",
+      "Geri bildirim"
+    ],
+    "dogru": 0,
+    "aciklama": "Gönderen, i̇letişim sürecinde mesajı oluşturan taraftır."
+  },
+  {
+    "soru": "Bir kavram kartında şu açıklama yazıyor: Mesajı alan kişi veya gruptur. Kartın başlığı hangisi olmalıdır?",
+    "secenekler": [
+      "Alıcı",
+      "Kanal",
+      "Geri bildirim",
+      "Gürültü"
+    ],
+    "dogru": 0,
+    "aciklama": "Alıcı, mesajı alan kişi veya gruptur."
+  },
+  {
+    "soru": "Ders notundaki “Gönderilen bilgi veya mesajdır.” cümlesi hangi terimle tamamlanır?",
+    "secenekler": [
+      "Geri bildirim",
+      "Eş zamanlı iletişim",
+      "Gürültü",
+      "İleti"
+    ],
+    "dogru": 3,
+    "aciklama": "İleti, gönderilen bilgi veya mesajdır."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri konusunda şu özelliğe sahip kavram hangisidir: İletinin taşındığı araç veya ortamdır.",
+    "secenekler": [
+      "Farklı zamanlı iletişim",
+      "Kanal",
+      "Eş zamanlı iletişim",
+      "Gürültü"
+    ],
+    "dogru": 1,
+    "aciklama": "Kanal, i̇letinin taşındığı araç veya ortamdır."
+  },
+  {
+    "soru": "Aşağıdaki seçeneklerden hangisi şu açıklamaya karşılık gelir: Alıcının mesaja verdiği yanıttır.",
+    "secenekler": [
+      "Geri bildirim",
+      "Farklı zamanlı iletişim",
+      "Gönderen",
+      "Eş zamanlı iletişim"
+    ],
+    "dogru": 0,
+    "aciklama": "Geri bildirim, alıcının mesaja verdiği yanıttır."
+  },
+  {
+    "soru": "Bir öğrenci kavramı “Mesajın alınmasını veya anlaşılmasını bozan etkidir.” diye tanımlıyor. Hangi terimi anlatıyor?",
+    "secenekler": [
+      "Alıcı",
+      "Gönderen",
+      "Gürültü",
+      "Farklı zamanlı iletişim"
+    ],
+    "dogru": 2,
+    "aciklama": "Gürültü, mesajın alınmasını veya anlaşılmasını bozan etkidir."
+  },
+  {
+    "soru": "Sözlükte “Katılımcıların aynı zamanda etkileştiği iletişimdir.” yazıyor. Bu tanımın karşılığı nedir?",
+    "secenekler": [
+      "Gönderen",
+      "İleti",
+      "Alıcı",
+      "Eş zamanlı iletişim"
+    ],
+    "dogru": 3,
+    "aciklama": "Eş zamanlı iletişim, katılımcıların aynı zamanda etkileştiği iletişimdir."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri çalışma kartında Yanıtın daha sonra verilebildiği iletişimdir. bilgisi hangi başlığın altına yazılır?",
+    "secenekler": [
+      "Alıcı",
+      "Farklı zamanlı iletişim",
+      "İleti",
+      "Kanal"
+    ],
+    "dogru": 1,
+    "aciklama": "Farklı zamanlı iletişim, yanıtın daha sonra verilebildiği iletişimdir."
+  },
+  {
+    "soru": "Öğretmen İletişim sürecinde mesajı oluşturan taraftır. ifadesini tahtaya yazdı. Hangi kavramı açıklıyor?",
+    "secenekler": [
+      "Geri bildirim",
+      "İleti",
+      "Kanal",
+      "Gönderen"
+    ],
+    "dogru": 3,
+    "aciklama": "Gönderen, i̇letişim sürecinde mesajı oluşturan taraftır."
+  },
+  {
+    "soru": "Tanım-eşleştirme etkinliğinde “Mesajı alan kişi veya gruptur.” hangi seçenekle eşleşir?",
+    "secenekler": [
+      "Kanal",
+      "Geri bildirim",
+      "Gürültü",
+      "Alıcı"
+    ],
+    "dogru": 3,
+    "aciklama": "Alıcı, mesajı alan kişi veya gruptur."
+  },
+  {
+    "soru": "Gönderilen bilgi veya mesajdır. özelliğini taşıyan araç veya durum hangi kavramla adlandırılır?",
+    "secenekler": [
+      "İleti",
+      "Geri bildirim",
+      "Gürültü",
+      "Eş zamanlı iletişim"
+    ],
+    "dogru": 0,
+    "aciklama": "İleti, gönderilen bilgi veya mesajdır."
+  },
+  {
+    "soru": "Kavram haritasında İletinin taşındığı araç veya ortamdır. açıklaması hangi düğüme bağlanır?",
+    "secenekler": [
+      "Eş zamanlı iletişim",
+      "Kanal",
+      "Gürültü",
+      "Farklı zamanlı iletişim"
+    ],
+    "dogru": 1,
+    "aciklama": "Kanal, i̇letinin taşındığı araç veya ortamdır."
+  },
+  {
+    "soru": "Bir bilgi kartı doğru biçimde Alıcının mesaja verdiği yanıttır. diyorsa başlıkta ne yazmalıdır?",
+    "secenekler": [
+      "Eş zamanlı iletişim",
+      "Geri bildirim",
+      "Farklı zamanlı iletişim",
+      "Gönderen"
+    ],
+    "dogru": 1,
+    "aciklama": "Geri bildirim, alıcının mesaja verdiği yanıttır."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri ünitesinde Mesajın alınmasını veya anlaşılmasını bozan etkidir. tanımı hangi terime aittir?",
+    "secenekler": [
+      "Gürültü",
+      "Alıcı",
+      "Gönderen",
+      "Farklı zamanlı iletişim"
+    ],
+    "dogru": 0,
+    "aciklama": "Gürültü, mesajın alınmasını veya anlaşılmasını bozan etkidir."
+  },
+  {
+    "soru": "Hangi seçenek Katılımcıların aynı zamanda etkileştiği iletişimdir. açıklamasını en doğru biçimde adlandırır?",
+    "secenekler": [
+      "Alıcı",
+      "Eş zamanlı iletişim",
+      "İleti",
+      "Gönderen"
+    ],
+    "dogru": 1,
+    "aciklama": "Eş zamanlı iletişim, katılımcıların aynı zamanda etkileştiği iletişimdir."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Bu durumda hangi kavram olayın temel özelliğini açıklar?",
+    "secenekler": [
+      "Gönderen",
+      "Geri bildirim",
+      "Kanal",
+      "İleti"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir durumu vardır. Gönderen, çünkü i̇letişim sürecinde mesajı oluşturan taraftır."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir İhtiyaca uygun kararda önce hangi özellik dikkate alınmalıdır?",
+    "secenekler": [
+      "Geri bildirim",
+      "Kanal",
+      "Alıcı",
+      "Gürültü"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir durumu vardır. Alıcı, çünkü mesajı alan kişi veya gruptur."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Bu işi doğru tanımlayan kavram hangisidir?",
+    "secenekler": [
+      "Gürültü",
+      "Geri bildirim",
+      "Eş zamanlı iletişim",
+      "İleti"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir durumu vardır. İleti, çünkü gönderilen bilgi veya mesajdır."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Öğrenci hangi ölçüte göre seçim yapmalıdır?",
+    "secenekler": [
+      "Eş zamanlı iletişim",
+      "Farklı zamanlı iletişim",
+      "Kanal",
+      "Gürültü"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir durumu vardır. Kanal, çünkü i̇letinin taşındığı araç veya ortamdır."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Hangi açıklama yapılan işlemi doğru yorumlar?",
+    "secenekler": [
+      "Gönderen",
+      "Eş zamanlı iletişim",
+      "Geri bildirim",
+      "Farklı zamanlı iletişim"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir durumu vardır. Geri bildirim, çünkü alıcının mesaja verdiği yanıttır."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Bu örnekte kullanılacak aracın hangi niteliği önemlidir?",
+    "secenekler": [
+      "Gürültü",
+      "Alıcı",
+      "Farklı zamanlı iletişim",
+      "Gönderen"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir durumu vardır. Gürültü, çünkü mesajın alınmasını veya anlaşılmasını bozan etkidir."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Karar vermeden önce hangi bilgiyi karşılaştırmak gerekir?",
+    "secenekler": [
+      "Eş zamanlı iletişim",
+      "İleti",
+      "Alıcı",
+      "Gönderen"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir durumu vardır. Eş zamanlı iletişim, çünkü katılımcıların aynı zamanda etkileştiği iletişimdir."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Öğrenci hangi uygulamayla amaca daha güvenli ulaşır?",
+    "secenekler": [
+      "İleti",
+      "Farklı zamanlı iletişim",
+      "Kanal",
+      "Alıcı"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir durumu vardır. Farklı zamanlı iletişim, çünkü yanıtın daha sonra verilebildiği iletişimdir."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Kayıttaki hangi özellik doğru sınıflandırmayı sağlar?",
+    "secenekler": [
+      "İleti",
+      "Gönderen",
+      "Geri bildirim",
+      "Kanal"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir durumu vardır. Gönderen, çünkü i̇letişim sürecinde mesajı oluşturan taraftır."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Bu seçimi hangi tanımla gerekçelendirebiliriz?",
+    "secenekler": [
+      "Geri bildirim",
+      "Kanal",
+      "Gürültü",
+      "Alıcı"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu örnekte mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir durumu vardır. Alıcı, çünkü mesajı alan kişi veya gruptur."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir İlk olarak hangi kavramı belirlemek gerekir?",
+    "secenekler": [
+      "İleti",
+      "Gürültü",
+      "Eş zamanlı iletişim",
+      "Geri bildirim"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir durumu vardır. İleti, çünkü gönderilen bilgi veya mesajdır."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Sonucu doğru yorumlamak için hangi ölçüt kullanılır?",
+    "secenekler": [
+      "Kanal",
+      "Gürültü",
+      "Farklı zamanlı iletişim",
+      "Eş zamanlı iletişim"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir durumu vardır. Kanal, çünkü i̇letinin taşındığı araç veya ortamdır."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Hangi adım amaca uygunluğu artırır?",
+    "secenekler": [
+      "Geri bildirim",
+      "Eş zamanlı iletişim",
+      "Gönderen",
+      "Farklı zamanlı iletişim"
+    ],
+    "dogru": 0,
+    "aciklama": "Bu örnekte mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir durumu vardır. Geri bildirim, çünkü alıcının mesaja verdiği yanıttır."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Bu durumda hangi bilgi gereksizdir ve dışarıda bırakılmalıdır?",
+    "secenekler": [
+      "Farklı zamanlı iletişim",
+      "Gürültü",
+      "Alıcı",
+      "Gönderen"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu örnekte mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir durumu vardır. Gürültü, çünkü mesajın alınmasını veya anlaşılmasını bozan etkidir."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Hangi özellik seçimin doğru olduğunu gösterir?",
+    "secenekler": [
+      "İleti",
+      "Alıcı",
+      "Eş zamanlı iletişim",
+      "Gönderen"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu örnekte mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir durumu vardır. Eş zamanlı iletişim, çünkü katılımcıların aynı zamanda etkileştiği iletişimdir."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur Bir öğrenci “İleti ve Gönderen aynı anlama gelir” diyor. Hangi değerlendirme doğrudur?",
+    "secenekler": [
+      "Gönderen",
+      "Kanal",
+      "İleti",
+      "Geri bildirim"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Gönderen i̇letişim sürecinde mesajı oluşturan taraftır."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur Amaç korunurken belirtilen sınırlamayı da gözeten seçim hangisidir?",
+    "secenekler": [
+      "Geri bildirim",
+      "Kanal",
+      "Alıcı",
+      "Gürültü"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Alıcı mesajı alan kişi veya gruptur."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur Bir iddianın doğru olup olmadığını sınamak için hangi kavramı ayırt etmek gerekir?",
+    "secenekler": [
+      "Eş zamanlı iletişim",
+      "Gürültü",
+      "İleti",
+      "Geri bildirim"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: İleti gönderilen bilgi veya mesajdır."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur Hangi seçenek hem verilen amaca uyar hem de yanlış genellemeyi önler?",
+    "secenekler": [
+      "Eş zamanlı iletişim",
+      "Kanal",
+      "Farklı zamanlı iletişim",
+      "Gürültü"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Kanal i̇letinin taşındığı araç veya ortamdır."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur Öğrencinin kararını gerekçelendirmesi için hangi bilgi belirleyicidir?",
+    "secenekler": [
+      "Farklı zamanlı iletişim",
+      "Gönderen",
+      "Eş zamanlı iletişim",
+      "Geri bildirim"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Geri bildirim alıcının mesaja verdiği yanıttır."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur İki seçenekten hangisi tanıma uyar; diğerinin eksik yanı nedir?",
+    "secenekler": [
+      "Alıcı",
+      "Gönderen",
+      "Gürültü",
+      "Farklı zamanlı iletişim"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Gürültü mesajın alınmasını veya anlaşılmasını bozan etkidir."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur Yanlış sonuca yol açabilecek varsayım hangisidir?",
+    "secenekler": [
+      "İleti",
+      "Gönderen",
+      "Eş zamanlı iletişim",
+      "Alıcı"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Eş zamanlı iletişim katılımcıların aynı zamanda etkileştiği iletişimdir."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur Kanıt ile tahmini birbirinden ayıran yorum hangisidir?",
+    "secenekler": [
+      "İleti",
+      "Farklı zamanlı iletişim",
+      "Kanal",
+      "Alıcı"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Farklı zamanlı iletişim yanıtın daha sonra verilebildiği iletişimdir."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur Hangi bilgi olmadan güvenilir karar verilemez?",
+    "secenekler": [
+      "Geri bildirim",
+      "Kanal",
+      "Gönderen",
+      "İleti"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Gönderen i̇letişim sürecinde mesajı oluşturan taraftır."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur Bir sınıf arkadaşı farklı bir seçim öneriyor. Hangi ölçütle karşılaştırma yapmalısın?",
+    "secenekler": [
+      "Kanal",
+      "Alıcı",
+      "Gürültü",
+      "Geri bildirim"
+    ],
+    "dogru": 1,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Alıcı mesajı alan kişi veya gruptur."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur Kullanıcı güvenliğini koruyan çıkarım hangisidir?",
+    "secenekler": [
+      "Gürültü",
+      "Geri bildirim",
+      "Eş zamanlı iletişim",
+      "İleti"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: İleti gönderilen bilgi veya mesajdır."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur Hangi seçenek hem veriye hem kullanım amacına dayanır?",
+    "secenekler": [
+      "Eş zamanlı iletişim",
+      "Gürültü",
+      "Farklı zamanlı iletişim",
+      "Kanal"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Kanal i̇letinin taşındığı araç veya ortamdır."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur Bir özelliği genellemeden önce hangi karşı örneği düşünmek gerekir?",
+    "secenekler": [
+      "Eş zamanlı iletişim",
+      "Gönderen",
+      "Farklı zamanlı iletişim",
+      "Geri bildirim"
+    ],
+    "dogru": 3,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Geri bildirim alıcının mesaja verdiği yanıttır."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur Kararın sınırını doğru belirten değerlendirme hangisidir?",
+    "secenekler": [
+      "Gönderen",
+      "Alıcı",
+      "Gürültü",
+      "Farklı zamanlı iletişim"
+    ],
+    "dogru": 2,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Gürültü mesajın alınmasını veya anlaşılmasını bozan etkidir."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri: Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur Hangi gerekçe, benzer görünen iki kavramı ayırır?",
+    "secenekler": [
+      "Eş zamanlı iletişim",
+      "İleti",
+      "Gönderen",
+      "Alıcı"
+    ],
+    "dogru": 0,
+    "aciklama": "Karar, senaryodaki koşulu kavramın tanımıyla karşılaştırınca bulunur: Eş zamanlı iletişim katılımcıların aynı zamanda etkileştiği iletişimdir."
+  },
+  {
+    "soru": "Vaka (İletişim Teknolojileri ve Çeşitleri): Grup projesi için iki iletişim aracı seçip görevlerini ayır. Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Gönderen ile ilgili hangi karar amaç ve sınırlılığı birlikte karşılar?",
+    "secenekler": [
+      "Kanal",
+      "İleti",
+      "Geri bildirim",
+      "Gönderen"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Gönderen uygundur; i̇letişim sürecinde mesajı oluşturan taraftır."
+  },
+  {
+    "soru": "Bir ekip (İletişim Teknolojileri ve Çeşitleri) kapsamında şu işi planlıyor: Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Belirsiz mesajı tarih ve görev ekleyerek yeniden yaz. Ekip kararını hangi kavramla gerekçelendirmelidir?",
+    "secenekler": [
+      "Gürültü",
+      "Kanal",
+      "Geri bildirim",
+      "Alıcı"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Alıcı uygundur; mesajı alan kişi veya gruptur."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri vaka çözümü: Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Ekip hem ihtiyacı hem güvenli kullanım koşulunu gözetiyor. Hangi kavram seçimi açıklar?",
+    "secenekler": [
+      "Eş zamanlı iletişim",
+      "Geri bildirim",
+      "Gürültü",
+      "İleti"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında İleti uygundur; gönderilen bilgi veya mesajdır."
+  },
+  {
+    "soru": "İki bilgi birlikte değerlendiriliyor: Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Ayrıca Katılımcıların aynı zamanda etkileştiği iletişimdir. Bu durumda hangi kavram sorunun çözümüne en doğrudan katkı verir?",
+    "secenekler": [
+      "Farklı zamanlı iletişim",
+      "Gürültü",
+      "Eş zamanlı iletişim",
+      "Kanal"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Kanal uygundur; i̇letinin taşındığı araç veya ortamdır."
+  },
+  {
+    "soru": "Senaryo (İletişim Teknolojileri ve Çeşitleri): Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur. Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir. Ekip hangi ölçütü kullanırsa sonucu amaca uygun ve güvenli değerlendirebilir?",
+    "secenekler": [
+      "Eş zamanlı iletişim",
+      "Gönderen",
+      "Farklı zamanlı iletişim",
+      "Geri bildirim"
+    ],
+    "dogru": 3,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Geri bildirim uygundur; alıcının mesaja verdiği yanıttır."
+  },
+  {
+    "soru": "Bir grup İletişim Teknolojileri ve Çeşitleri projesinde Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir gözlemliyor. Başarı ölçütü ve sınırlılığı birlikte düşününce hangi kavram öne çıkar?",
+    "secenekler": [
+      "Gürültü",
+      "Farklı zamanlı iletişim",
+      "Gönderen",
+      "Alıcı"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Gürültü uygundur; mesajın alınmasını veya anlaşılmasını bozan etkidir."
+  },
+  {
+    "soru": "Karar dosyası (İletişim Teknolojileri ve Çeşitleri): Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Belirsiz mesajı tarih ve görev ekleyerek yeniden yaz. Hangi açıklama kanıta dayanır?",
+    "secenekler": [
+      "Eş zamanlı iletişim",
+      "Gönderen",
+      "Alıcı",
+      "İleti"
+    ],
+    "dogru": 0,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Eş zamanlı iletişim uygundur; katılımcıların aynı zamanda etkileştiği iletişimdir."
+  },
+  {
+    "soru": "Vaka incelemesi (İletişim Teknolojileri ve Çeşitleri): Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur. Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir. Ekipten ilk önce doğru sınıflandırmayı yapması isteniyor. Hangi kavramı seçmelidir?",
+    "secenekler": [
+      "Kanal",
+      "Farklı zamanlı iletişim",
+      "İleti",
+      "Alıcı"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Farklı zamanlı iletişim uygundur; yanıtın daha sonra verilebildiği iletişimdir."
+  },
+  {
+    "soru": "İletişim Teknolojileri ve Çeşitleri için hazırlanan ürün Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir koşuluyla karşılaşıyor. Hangi ölçüt, işe yarar sonucu güvenli sınırda tutar?",
+    "secenekler": [
+      "Kanal",
+      "İleti",
+      "Gönderen",
+      "Geri bildirim"
+    ],
+    "dogru": 2,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Gönderen uygundur; i̇letişim sürecinde mesajı oluşturan taraftır."
+  },
+  {
+    "soru": "Uygulama raporu (İletişim Teknolojileri ve Çeşitleri): Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir Sonuç beklenenden farklıysa hangi kavram sorunun kaynağını bulmaya yardım eder?",
+    "secenekler": [
+      "Gürültü",
+      "Alıcı",
+      "Kanal",
+      "Geri bildirim"
+    ],
+    "dogru": 1,
+    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Alıcı uygundur; mesajı alan kişi veya gruptur."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

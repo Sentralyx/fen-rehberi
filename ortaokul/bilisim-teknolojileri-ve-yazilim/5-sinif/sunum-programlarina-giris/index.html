@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunum Programlarına Giriş – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Sunum programında slayt sırası, düzen, tema, öğe hareketi ve sayfa geçişi ayrı araçlardır.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>5. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/5-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/5-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/5-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/5-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/5-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/5-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">‹ 5. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🎨</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="5. Sınıf Bilişim Teknolojileri ve Yazılım">Sunum Programlarına Giriş</h1></div>
+      <p>Sunum programında slayt sırası, düzen, tema, öğe hareketi ve sayfa geçişi ayrı araçlardır.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Sunum programı, bilgiyi slaytlar halinde düzenleyip dinleyiciye aktarmaya yarar. Slayt bir sunum sayfasıdır. Kilit bilgileri, resim ve grafikler üzerinden akışı izlemek için kullanılır. Uzun bir raporu baştan sona göstermek yerine dinleyicinin görmesi gereken kısa bölümleri seç. Sunum aracı seçerken okul cihazında açılıp açılmadığını, internetsiz çalışıp çalışmadığını, sunuma kimin erişeceğini ve kullanım kolaylığını düşün.</p><p>Slayt listesi sırayı görür. Düzenleme alanında metin kutusu ve görseller yer alır. Slayt düzeni, başlık ve gövde gibi alanların yerlerini belirler. Tema, ortak renk ve yazı biçimlerini birlikte sağlar. Geçiş iki slayt arasında, animasyon ise bir slayttaki öğede görünen etkidir. Etki, önemli bir sırayı göstermeye yardım ediyorsa kullanılabilir. Her metne hareket eklemek dikkat dağıtabilir; hareketli öğeleri zorunlu bilgi haline getirme.</p><p>Konuşmacı notları sunucuya hatırlatma sağlar. Sunum görünümünde izleyicinin gördüğü ile düzenleme ekranı aynı olmayabilir. Birkaç slaytı gerçek gösterim sırasında açarak yazının arka sıralardan okunmasını ve ses varsa güvenli düzeyde duyulmasını denetle. İnternet yoksa uygun bir yerel kopya yararlı olabilir. İzinsiz fotoğraf veya gerçek hesap bilgisi kullanma.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Sunum ekranı. Slayt listesi: İçeriğin sırası ve küçük önizlemeler. · Düzenleme alanı: Başlık, metin kutusu ve görsel. · Notlar: Konuşmacının hatırlatmaları. · Gösterim: Dinleyicinin gördüğü tam sayfa."><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Sunum ekranı</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Slayt listesi</text><text x="29" y="83" fill="#193649" font-size="13">İçeriğin sırası ve küçük önizlemeler.</text><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Düzenleme alanı</text><text x="29" y="171" fill="#193649" font-size="13">Başlık, metin kutusu ve görsel.</text><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Notlar</text><text x="29" y="259" fill="#193649" font-size="13">Konuşmacının hatırlatmaları.</text><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Gösterim</text><text x="29" y="347" fill="#193649" font-size="13">Dinleyicinin gördüğü tam sayfa.</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Sunum ekranı. Slayt listesi: İçeriğin sırası ve küçük önizlemeler. · Düzenleme alanı: Başlık, metin kutusu ve görsel. · Notlar: Konuşmacının hatırlatmaları. · Gösterim: Dinleyicinin gördüğü tam sayfa.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Sunum programı</th><td>İçeriği seyirciye slaytlar halinde vermek için kullanılan yazılım</td></tr><tr><th scope='row'>Slayt</th><td>Sunumdaki tek sayfa</td></tr><tr><th scope='row'>Slayt listesi</th><td>Sayfaların küçük görünümlerini ve sırasını gösteren bölüm</td></tr><tr><th scope='row'>Düzenleme alanı</th><td>Açık slayttaki metin veya görselin değiştirildiği bölüm</td></tr><tr><th scope='row'>Slayt düzeni</th><td>Başlık ve içerik alanlarının hazır konumları</td></tr><tr><th scope='row'>Tema</th><td>Slaytlar arasında tutarlı renk, yazı ve stil ayarı</td></tr><tr><th scope='row'>Metin kutusu</th><td>Slayta serbestçe yerleştirilen yazı alanı</td></tr><tr><th scope='row'>Geçiş</th><td>Bir slayttan ötekine geçerken görülen etki</td></tr><tr><th scope='row'>Animasyon</th><td>Bir slayttaki öğenin görünme veya hareket etme etkisi</td></tr><tr><th scope='row'>Konuşmacı notu</th><td>Sunucunun hatırlamak için eklediği destek metni</td></tr><tr><th scope='row'>Sunum görünümü</th><td>Slaytların dinleyiciye gösterildiği çalışma biçimi</td></tr><tr><th scope='row'>Bağlantı uyumu</th><td>Seçilen aracın ve dosyanın gösterim koşulunda kullanılabilmesi</td></tr><tr><th scope='row'>Okunur yazı</th><td>Dinleyicinin gösterim uzaklığında okuyabileceği metin</td></tr><tr><th scope='row'>Aşamalı gösterim</th><td>Adımların ihtiyaç oldukça sırayla görünmesi</td></tr><tr><th scope='row'>Dışa aktarılan sunum kopyası</th><td>Başka cihaz veya formatta yedek olarak açılan dosya</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Uygulama 1</h3><p>Slayt ekle ve sırala</p><ol><li>Üç sayfa aç</li><li>Başlıkları ver</li><li>Liste üzerinden sıralamayı gözden geçir</li></ol><p><strong>Sonuç</strong> Konuşmanın sırasını liste taşır.</p><h3>Uygulama 2</h3><p>Geçiş ile animasyonu gör</p><ol><li>Bir öğeye görünme etkisi ver</li><li>İki sayfa arasına geçiş ekle</li><li>Gösterimde ayır</li></ol><p><strong>Sonuç</strong> İlki öğe, ikincisi sayfa düzeyindedir.</p><h3>Uygulama 3</h3><p>Notla prova yap</p><ol><li>Hatırlatma notu ekle</li><li>Gösterim görünümüne geç</li><li>İzleyicinin ekranını ve kendi notunu ayır</li></ol><p><strong>Sonuç</strong> Notu slayta yazmak zorunda kalmazsın.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<h3>Problemi çöz</h3><p>Çevrim dışı gösterime hazırlan.</p><ol><li>Salonun bağlantısını öğren</li><li>Yerel dosya seç</li><li>Bir kopya daha aç</li><li>Okunurluğu arka sıradan denetle</li></ol><details><summary>Örnek çözüm ve kontrol</summary><p>Yerel sunum ve hareketsiz PDF yedeği kullanılabilir; farklılıkları prova et.</p><p>Bağlantı, yerel kopya ve gerçek okuma kontrolü.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Tema ve düzen farkını yaz.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Tema renk ve yazı stilini tutarlı yapar. Düzen başlık ve öğe yerlerini belirler.</p><p>İki bağımsız işlev.</p></details><p>Bir animasyon ne zaman yararlı olur?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Şema adımlarını izlerken her adımı anlatıldığı anda gösteriyorsa yararlı olabilir. Gereksiz çok hareket okumayı böler.</p><p>Uygun örnek ve dikkat sınırı.</p></details><p>Sunum görünümünü niçin açıp denersin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Dinleyici neyi ve hangi büyüklükte görüyor kontrol ederim. Notlar ve araç çubukları sunumla karışmaz.</p><p>İki uygun kontrol.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<p>Gösterim provası olmadan editör görüntüsünü izleyicinin göreceği sayfa gibi kabul etme.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/gorsel-duzenlemeye-giris/">Görsel Düzenleme Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/gorsel-icin-kurgu/">Görsel Tasarıma Yönelik Kurgu Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/gorsel-urun-gelistirme/">Görsel Ürün Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/kelime-islemciye-giris/">Kelime İşlemci Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/kelime-islemci-dosyasi/">Kelime İşlemci Dosyası Geliştirme</a></li><li aria-current="page">Sunum Programlarına Giriş</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/sunum-dosyasi-olusturma/">Sunum Dosyası Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/dijital-urun-tasarimi-ve-gelistirme-degerlendirme/">Dijital Ürün Tasarımı ve Geliştirme · Tema Değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/675">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 28–40</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Sunum programında slayt sırası, düzen, tema, öğe hareketi ve sayfa geçişi ayrı araçlardır.</li>
+            <li>Gösterim provası olmadan editör görüntüsünü izleyicinin göreceği sayfa gibi kabul etme.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "İçeriği seyirciye slaytlar halinde vermek için kullanılan yazılım Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Sunum programı",
+      "Düzenleme alanı",
+      "Okunur yazı",
+      "Slayt düzeni"
+    ],
+    "dogru": 0,
+    "aciklama": "İçeriği seyirciye slaytlar halinde vermek için kullanılan yazılım. Slayt düzeni ve gösterim bu işin ana aracıdır."
+  },
+  {
+    "soru": "Sunumdaki tek sayfa Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Tema",
+      "Aşamalı gösterim",
+      "Slayt",
+      "Düzenleme alanı"
+    ],
+    "dogru": 2,
+    "aciklama": "Sunumdaki tek sayfa. Her slayt sunumun bir bölümünü taşır."
+  },
+  {
+    "soru": "Sayfaların küçük görünümlerini ve sırasını gösteren bölüm Hangi terimle karşılanır?",
+    "secenekler": [
+      "Slayt listesi",
+      "Metin kutusu",
+      "Sunum programı",
+      "Düzenleme alanı"
+    ],
+    "dogru": 0,
+    "aciklama": "Sayfaların küçük görünümlerini ve sırasını gösteren bölüm. Sayfaların dizilişi listede düzenlenebilir."
+  },
+  {
+    "soru": "Açık slayttaki metin veya görselin değiştirildiği bölüm Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Animasyon",
+      "Düzenleme alanı",
+      "Geçiş",
+      "Slayt düzeni"
+    ],
+    "dogru": 1,
+    "aciklama": "Açık slayttaki metin veya görselin değiştirildiği bölüm. Açık slaytın öğeleri burada yerleştirilir."
+  },
+  {
+    "soru": "Başlık ve içerik alanlarının hazır konumları Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Slayt",
+      "Tema",
+      "Sunum programı",
+      "Slayt düzeni"
+    ],
+    "dogru": 3,
+    "aciklama": "Başlık ve içerik alanlarının hazır konumları. Düzen, slayt içindeki öğe yerlerini belirler."
+  },
+  {
+    "soru": "Slaytlar arasında tutarlı renk, yazı ve stil ayarı Hangi terimle karşılanır?",
+    "secenekler": [
+      "Slayt düzeni",
+      "Tema",
+      "Düzenleme alanı",
+      "Geçiş"
+    ],
+    "dogru": 1,
+    "aciklama": "Slaytlar arasında tutarlı renk, yazı ve stil ayarı. Tema birden çok sayfanın genel görünümünü birleştirir."
+  },
+  {
+    "soru": "Slayta serbestçe yerleştirilen yazı alanı Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Tema",
+      "Bağlantı uyumu",
+      "Sunum görünümü",
+      "Metin kutusu"
+    ],
+    "dogru": 3,
+    "aciklama": "Slayta serbestçe yerleştirilen yazı alanı. Yazı kutusu slaytta ayrı konumlandırılabilen bir öğedir."
+  },
+  {
+    "soru": "Bir slayttan ötekine geçerken görülen etki Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Düzenleme alanı",
+      "Geçiş",
+      "Slayt düzeni",
+      "Okunur yazı"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir slayttan ötekine geçerken görülen etki. Etki iki sayfa arasındadır."
+  },
+  {
+    "soru": "Bir slayttaki öğenin görünme veya hareket etme etkisi Hangi terimle karşılanır?",
+    "secenekler": [
+      "Slayt düzeni",
+      "Aşamalı gösterim",
+      "Animasyon",
+      "Tema"
+    ],
+    "dogru": 2,
+    "aciklama": "Bir slayttaki öğenin görünme veya hareket etme etkisi. Etki yeni sayfaya geçmeden tek öğeyi değiştirir."
+  },
+  {
+    "soru": "Sunucunun hatırlamak için eklediği destek metni Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Konuşmacı notu",
+      "Okunur yazı",
+      "Tema",
+      "Sunum görünümü"
+    ],
+    "dogru": 0,
+    "aciklama": "Sunucunun hatırlamak için eklediği destek metni. Not, slayttaki herkesin göreceği metin değildir."
+  },
+  {
+    "soru": "Slaytların dinleyiciye gösterildiği çalışma biçimi Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Bağlantı uyumu",
+      "Konuşmacı notu",
+      "Sunum görünümü",
+      "Geçiş"
+    ],
+    "dogru": 2,
+    "aciklama": "Slaytların dinleyiciye gösterildiği çalışma biçimi. Gösterim ve düzenleme arayüzleri farklı iş yapar."
+  },
+  {
+    "soru": "Seçilen aracın ve dosyanın gösterim koşulunda kullanılabilmesi Hangi terimle karşılanır?",
+    "secenekler": [
+      "Bağlantı uyumu",
+      "Konuşmacı notu",
+      "Sunum görünümü",
+      "Sunum programı"
+    ],
+    "dogru": 0,
+    "aciklama": "Seçilen aracın ve dosyanın gösterim koşulunda kullanılabilmesi. Aracın hedef ortamda çalışması içerik kadar önemlidir."
+  },
+  {
+    "soru": "Dinleyicinin gösterim uzaklığında okuyabileceği metin Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Aşamalı gösterim",
+      "Sunum görünümü",
+      "Konuşmacı notu",
+      "Okunur yazı"
+    ],
+    "dogru": 3,
+    "aciklama": "Dinleyicinin gösterim uzaklığında okuyabileceği metin. Gösterimdeki mesafe ve punto okunmayı etkiler."
+  },
+  {
+    "soru": "Adımların ihtiyaç oldukça sırayla görünmesi Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Bağlantı uyumu",
+      "Slayt",
+      "Dışa aktarılan sunum kopyası",
+      "Aşamalı gösterim"
+    ],
+    "dogru": 3,
+    "aciklama": "Adımların ihtiyaç oldukça sırayla görünmesi. Hareket ancak anlatılacak sırayı desteklediğinde yararlıdır."
+  },
+  {
+    "soru": "Başka cihaz veya formatta yedek olarak açılan dosya Hangi terimle karşılanır?",
+    "secenekler": [
+      "Dışa aktarılan sunum kopyası",
+      "Slayt",
+      "Slayt düzeni",
+      "Sunum görünümü"
+    ],
+    "dogru": 0,
+    "aciklama": "Başka cihaz veya formatta yedek olarak açılan dosya. Başka biçim ayrıca kullanılabilir, bazı hareket ve sesler aktarılmayabilir."
+  },
+  {
+    "soru": "Sınıf kulübü etkinlik planını duvardaki ekrana sıralı sayfalarla yansıtıyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Sunum programı",
+      "Slayt düzeni",
+      "Okunur yazı",
+      "Düzenleme alanı"
+    ],
+    "dogru": 0,
+    "aciklama": "Slayt düzeni ve gösterim bu işin ana aracıdır."
+  },
+  {
+    "soru": "Dördüncü sırada ekrana yansıyan tek bir başlık ve grafik görülüyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Tema",
+      "Aşamalı gösterim",
+      "Slayt",
+      "Düzenleme alanı"
+    ],
+    "dogru": 2,
+    "aciklama": "Her slayt sunumun bir bölümünü taşır."
+  },
+  {
+    "soru": "Öğrenci son örneği önce anlatmak için küçük önizlemeleri yer değiştiriyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Slayt listesi",
+      "Metin kutusu",
+      "Düzenleme alanı",
+      "Sunum programı"
+    ],
+    "dogru": 0,
+    "aciklama": "Sayfaların dizilişi listede düzenlenebilir."
+  },
+  {
+    "soru": "Grafiğin kutusu sayfanın altına sürükleniyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Slayt düzeni",
+      "Geçiş",
+      "Düzenleme alanı",
+      "Animasyon"
+    ],
+    "dogru": 2,
+    "aciklama": "Açık slaytın öğeleri burada yerleştirilir."
+  },
+  {
+    "soru": "Öğrenci başlıkla birlikte iki sütuna uygun bir şablon seçiyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Sunum programı",
+      "Slayt",
+      "Tema",
+      "Slayt düzeni"
+    ],
+    "dogru": 3,
+    "aciklama": "Düzen, slayt içindeki öğe yerlerini belirler."
+  },
+  {
+    "soru": "Beş slayt aynı koyu yazı ve açık arka planla hazırlanıyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Düzenleme alanı",
+      "Geçiş",
+      "Tema",
+      "Slayt düzeni"
+    ],
+    "dogru": 2,
+    "aciklama": "Tema birden çok sayfanın genel görünümünü birleştirir."
+  },
+  {
+    "soru": "Görselin altına taşınabilir kısa bir açıklama ekleniyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Bağlantı uyumu",
+      "Tema",
+      "Metin kutusu",
+      "Sunum görünümü"
+    ],
+    "dogru": 2,
+    "aciklama": "Yazı kutusu slaytta ayrı konumlandırılabilen bir öğedir."
+  },
+  {
+    "soru": "Başka bir sayfaya geçince ekran kısa süre yumuşakça değişiyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Slayt düzeni",
+      "Düzenleme alanı",
+      "Okunur yazı",
+      "Geçiş"
+    ],
+    "dogru": 3,
+    "aciklama": "Etki iki sayfa arasındadır."
+  },
+  {
+    "soru": "Aynı sayfada ok işareti sunucu tıklayınca çıkar. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Aşamalı gösterim",
+      "Animasyon",
+      "Slayt düzeni",
+      "Tema"
+    ],
+    "dogru": 1,
+    "aciklama": "Etki yeni sayfaya geçmeden tek öğeyi değiştirir."
+  },
+  {
+    "soru": "Sunucu tarih açıklamasını yalnız kendi notlarında tutuyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Sunum görünümü",
+      "Konuşmacı notu",
+      "Tema",
+      "Okunur yazı"
+    ],
+    "dogru": 1,
+    "aciklama": "Not, slayttaki herkesin göreceği metin değildir."
+  },
+  {
+    "soru": "Öğretmen küçük önizleme listesini değil tam ekrandaki slaytı yansıtıyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Geçiş",
+      "Konuşmacı notu",
+      "Sunum görünümü",
+      "Bağlantı uyumu"
+    ],
+    "dogru": 2,
+    "aciklama": "Gösterim ve düzenleme arayüzleri farklı iş yapar."
+  },
+  {
+    "soru": "Ağ olmayan salonda yerel olarak açılabilen araç seçiliyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Konuşmacı notu",
+      "Sunum görünümü",
+      "Bağlantı uyumu",
+      "Sunum programı"
+    ],
+    "dogru": 2,
+    "aciklama": "Aracın hedef ortamda çalışması içerik kadar önemlidir."
+  },
+  {
+    "soru": "Sondaki öğrenci küçük tarih yazısını seçemediği için büyütülüyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Okunur yazı",
+      "Aşamalı gösterim",
+      "Sunum görünümü",
+      "Konuşmacı notu"
+    ],
+    "dogru": 0,
+    "aciklama": "Gösterimdeki mesafe ve punto okunmayı etkiler."
+  },
+  {
+    "soru": "Çözüm akışında her yeni ok anlatıldığında ekrana geliyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Dışa aktarılan sunum kopyası",
+      "Bağlantı uyumu",
+      "Slayt",
+      "Aşamalı gösterim"
+    ],
+    "dogru": 3,
+    "aciklama": "Hareket ancak anlatılacak sırayı desteklediğinde yararlıdır."
+  },
+  {
+    "soru": "Sunucu asıl dosyanın yanında internetsiz açılan PDF’yi de getiriyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Slayt",
+      "Dışa aktarılan sunum kopyası",
+      "Sunum görünümü",
+      "Slayt düzeni"
+    ],
+    "dogru": 1,
+    "aciklama": "Başka biçim ayrıca kullanılabilir, bazı hareket ve sesler aktarılmayabilir."
+  },
+  {
+    "soru": "Sunucu grafiğin iki aşamasını anlatmak için önce bir çizgi sonra ikincisini gösterecek. Hangi araç amaca en uygundur?",
+    "secenekler": [
+      "Grafik başlığını konuşmacı notlarına taşıma",
+      "Aynı slaytta ikinci çizginin belirme animasyonu",
+      "Bütün slaytların tema rengini değiştirme",
+      "İki slayt arası daha uzun geçiş"
+    ],
+    "dogru": 1,
+    "aciklama": "Sorun tek slayttaki öğelerin sırasıyla görünmesidir, sayfa geçişi değildir."
+  },
+  {
+    "soru": "Program menüsünde açık slaytın küçük resmi başa sürüklendi. Önizleme değişti ama metin kutularının konumu aynı. Ne değişmiştir?",
+    "secenekler": [
+      "Sunum görünümü bütün dosyaları yeniden kaydetmiştir",
+      "Tema değişmiş, sayfa sırası aynı kalmıştır",
+      "Sunumdaki sıra, slayt içi düzen korunmuştur",
+      "Animasyonlar metin kutularını farklı yerlere taşımıştır"
+    ],
+    "dogru": 2,
+    "aciklama": "Slayt listesinde kaydırma sayfa sırasını değiştirir, kutuların kendi yerini değiştirmez."
+  },
+  {
+    "soru": "Etkinlik salonunda ağ yok, cihaz uygulamayı açamıyor fakat PDF açabiliyor. Hareketli gösterim ilk plandaydı. Hangi yedek işe yarar ve ne sınıra sahiptir?",
+    "secenekler": [
+      "Sunum dosyasının adını değiştirince tüm özellikler PDF’de çalışır",
+      "Çevrim içi uygulama açılmazsa PDF de internet ister",
+      "PDF sunumdan daha fazla animasyon oluşturmaya izin verir",
+      "PDF temel içeriği gösterir ancak hareketler ve bazı etkileşimler aktarılamayabilir"
+    ],
+    "dogru": 3,
+    "aciklama": "PDF sabit okuma kopyasıdır; hareketli sunumun tüm özelliklerini korumaz."
+  },
+  {
+    "soru": "I. Grafiğin kutusu sayfanın altına sürükleniyor.\nII. Aynı sayfada ok işareti sunucu tıklayınca çıkar.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Animasyon. II — Düzenleme alanı.",
+      "I — Slayt düzeni. II — Animasyon.",
+      "I — Düzenleme alanı. II — Geçiş.",
+      "I — Düzenleme alanı. II — Animasyon."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Açık slaytın öğeleri burada yerleştirilir. II. Etki yeni sayfaya geçmeden tek öğeyi değiştirir."
+  },
+  {
+    "soru": "I. Öğrenci başlıkla birlikte iki sütuna uygun bir şablon seçiyor.\nII. Ağ olmayan salonda yerel olarak açılabilen araç seçiliyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Tema. II — Sunum programı.",
+      "I — Slayt düzeni. II — Slayt.",
+      "I — Slayt düzeni. II — Bağlantı uyumu.",
+      "I — Sunum programı. II — Bağlantı uyumu."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Düzen, slayt içindeki öğe yerlerini belirler. II. Aracın hedef ortamda çalışması içerik kadar önemlidir."
+  },
+  {
+    "soru": "I. Beş slayt aynı koyu yazı ve açık arka planla hazırlanıyor.\nII. Sunucu tarih açıklamasını yalnız kendi notlarında tutuyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Geçiş. II — Konuşmacı notu.",
+      "I — Tema. II — Düzenleme alanı.",
+      "I — Konuşmacı notu. II — Slayt düzeni.",
+      "I — Tema. II — Konuşmacı notu."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Tema birden çok sayfanın genel görünümünü birleştirir. II. Not, slayttaki herkesin göreceği metin değildir."
+  },
+  {
+    "soru": "I. Görselin altına taşınabilir kısa bir açıklama ekleniyor.\nII. Ağ olmayan salonda yerel olarak açılabilen araç seçiliyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Metin kutusu. II — Tema.",
+      "I — Bağlantı uyumu. II — Metin kutusu.",
+      "I — Sunum görünümü. II — Bağlantı uyumu.",
+      "I — Metin kutusu. II — Bağlantı uyumu."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Yazı kutusu slaytta ayrı konumlandırılabilen bir öğedir. II. Aracın hedef ortamda çalışması içerik kadar önemlidir."
+  },
+  {
+    "soru": "I. Başka bir sayfaya geçince ekran kısa süre yumuşakça değişiyor.\nII. Sunucu asıl dosyanın yanında internetsiz açılan PDF’yi de getiriyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Geçiş. II — Düzenleme alanı.",
+      "I — Geçiş. II — Dışa aktarılan sunum kopyası.",
+      "I — Slayt düzeni. II — Okunur yazı.",
+      "I — Okunur yazı. II — Dışa aktarılan sunum kopyası."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Etki iki sayfa arasındadır. II. Başka biçim ayrıca kullanılabilir, bazı hareket ve sesler aktarılmayabilir."
+  },
+  {
+    "soru": "I. Aynı sayfada ok işareti sunucu tıklayınca çıkar.\nII. Sondaki öğrenci küçük tarih yazısını seçemediği için büyütülüyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Aşamalı gösterim. II — Okunur yazı.",
+      "I — Animasyon. II — Tema.",
+      "I — Animasyon. II — Okunur yazı.",
+      "I — Okunur yazı. II — Slayt düzeni."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Etki yeni sayfaya geçmeden tek öğeyi değiştirir. II. Gösterimdeki mesafe ve punto okunmayı etkiler."
+  },
+  {
+    "soru": "I. Sunucu tarih açıklamasını yalnız kendi notlarında tutuyor.\nII. Sunucu asıl dosyanın yanında internetsiz açılan PDF’yi de getiriyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Sunum görünümü. II — Dışa aktarılan sunum kopyası.",
+      "I — Konuşmacı notu. II — Dışa aktarılan sunum kopyası.",
+      "I — Konuşmacı notu. II — Tema.",
+      "I — Dışa aktarılan sunum kopyası. II — Konuşmacı notu."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Not, slayttaki herkesin göreceği metin değildir. II. Başka biçim ayrıca kullanılabilir, bazı hareket ve sesler aktarılmayabilir."
+  },
+  {
+    "soru": "I. Öğretmen küçük önizleme listesini değil tam ekrandaki slaytı yansıtıyor.\nII. Öğrenci son örneği önce anlatmak için küçük önizlemeleri yer değiştiriyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Konuşmacı notu. II — Slayt listesi.",
+      "I — Sunum görünümü. II — Slayt listesi.",
+      "I — Geçiş. II — Konuşmacı notu.",
+      "I — Sunum görünümü. II — Bağlantı uyumu."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Gösterim ve düzenleme arayüzleri farklı iş yapar. II. Sayfaların dizilişi listede düzenlenebilir."
+  },
+  {
+    "soru": "I. Ağ olmayan salonda yerel olarak açılabilen araç seçiliyor.\nII. Sınıf kulübü etkinlik planını duvardaki ekrana sıralı sayfalarla yansıtıyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Bağlantı uyumu. II — Sunum programı.",
+      "I — Bağlantı uyumu. II — Animasyon.",
+      "I — Konuşmacı notu. II — Sunum programı.",
+      "I — Sunum programı. II — Sunum görünümü."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Aracın hedef ortamda çalışması içerik kadar önemlidir. II. Slayt düzeni ve gösterim bu işin ana aracıdır."
+  },
+  {
+    "soru": "I. Sondaki öğrenci küçük tarih yazısını seçemediği için büyütülüyor.\nII. Öğrenci son örneği önce anlatmak için küçük önizlemeleri yer değiştiriyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Okunur yazı. II — Slayt listesi.",
+      "I — Okunur yazı. II — Aşamalı gösterim.",
+      "I — Slayt listesi. II — Okunur yazı.",
+      "I — Sunum görünümü. II — Slayt listesi."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Gösterimdeki mesafe ve punto okunmayı etkiler. II. Sayfaların dizilişi listede düzenlenebilir."
+  },
+  {
+    "soru": "I. Çözüm akışında her yeni ok anlatıldığında ekrana geliyor.\nII. Beş slayt aynı koyu yazı ve açık arka planla hazırlanıyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Slayt. II — Bağlantı uyumu.",
+      "I — Aşamalı gösterim. II — Tema.",
+      "I — Aşamalı gösterim. II — Dışa aktarılan sunum kopyası.",
+      "I — Bağlantı uyumu. II — Tema."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Hareket ancak anlatılacak sırayı desteklediğinde yararlıdır. II. Tema birden çok sayfanın genel görünümünü birleştirir."
+  },
+  {
+    "soru": "I. Sunucu asıl dosyanın yanında internetsiz açılan PDF’yi de getiriyor.\nII. Grafiğin kutusu sayfanın altına sürükleniyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Düzenleme alanı. II — Sunum görünümü.",
+      "I — Dışa aktarılan sunum kopyası. II — Slayt düzeni.",
+      "I — Dışa aktarılan sunum kopyası. II — Düzenleme alanı.",
+      "I — Slayt. II — Düzenleme alanı."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Başka biçim ayrıca kullanılabilir, bazı hareket ve sesler aktarılmayabilir. II. Açık slaytın öğeleri burada yerleştirilir."
+  },
+  {
+    "soru": "Bir sunucu öğe görünümünde okların sırayla çıkmasını, sayfa değişiminde yumuşak etki istiyor.\nOkun çıkması neye örnektir?",
+    "secenekler": [
+      "Slayt düzeni",
+      "Tema",
+      "Geçiş",
+      "Animasyon"
+    ],
+    "dogru": 3,
+    "aciklama": "Aynı slayttaki öğe değişir."
+  },
+  {
+    "soru": "Bir sunucu öğe görünümünde okların sırayla çıkmasını, sayfa değişiminde yumuşak etki istiyor.\nSayfa değişimi için kullanılan etki hangisidir?",
+    "secenekler": [
+      "Animasyon",
+      "Geçiş",
+      "Sunum görünümü",
+      "Slayt listesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Geçiş iki slayt arasındaki hareketi düzenler."
+  },
+  {
+    "soru": "Editörde altı küçük önizleme ve bir açık slayt var. Öğrenci fotoğrafı ikinci sırada anlatmak istiyor.\nSlaytların sırası nerede değiştirilir?",
+    "secenekler": [
+      "Slayt listesi",
+      "Düzenleme alanı",
+      "Sunum görünümü",
+      "Konuşmacı notu"
+    ],
+    "dogru": 0,
+    "aciklama": "Küçük önizleme listesi sayfa sırasını gösterir."
+  },
+  {
+    "soru": "Editörde altı küçük önizleme ve bir açık slayt var. Öğrenci fotoğrafı ikinci sırada anlatmak istiyor.\nTek slayttaki fotoğrafın yeri nerede değiştirilir?",
+    "secenekler": [
+      "Konuşmacı notu",
+      "Slayt listesi",
+      "Düzenleme alanı",
+      "Sunum görünümü"
+    ],
+    "dogru": 2,
+    "aciklama": "Öğenin yeri düzenleme alanında değişir."
+  },
+  {
+    "soru": "Konuşmacı bir kaynağı hatırlamak istiyor; dinleyici ekranda sadece grafik görmeli.\nNot nereye yazılır?",
+    "secenekler": [
+      "Konuşmacı notu",
+      "Slayt düzeni",
+      "Metin kutusu",
+      "Slayt"
+    ],
+    "dogru": 0,
+    "aciklama": "Konuşmacı notları kısa hatırlatmalar içindir."
+  },
+  {
+    "soru": "Konuşmacı bir kaynağı hatırlamak istiyor; dinleyici ekranda sadece grafik görmeli.\nDinleyicinin ekranını sınamak için hangi görünüm kullanılır?",
+    "secenekler": [
+      "Düzenleme alanı",
+      "Metin kutusu",
+      "Slayt listesi",
+      "Sunum görünümü"
+    ],
+    "dogru": 3,
+    "aciklama": "Gösterim, izleyicinin gördüğü sayfayı açar."
+  },
+  {
+    "soru": "Bir salonun ağı kesiliyor. Sunumu hazırlayan kişi yerel ve çevrim içi iki sürüm getirmiş.\nÖncelikli seçim ölçütü nedir?",
+    "secenekler": [
+      "Animasyon",
+      "Bağlantı uyumu",
+      "Tema",
+      "Okunur yazı"
+    ],
+    "dogru": 1,
+    "aciklama": "Yalnız internete bağlı sürüm burada açılmayabilir."
+  },
+  {
+    "soru": "Bir salonun ağı kesiliyor. Sunumu hazırlayan kişi yerel ve çevrim içi iki sürüm getirmiş.\nBir yedek PDF'nin olası sınırı hangisidir?",
+    "secenekler": [
+      "Sunumun metnini her zaman siler",
+      "Animasyonların çoğunu taşımaz",
+      "İnternet yoksa yerel PDF de çalışmaz",
+      "Açıldığında bütün notları değiştirir"
+    ],
+    "dogru": 1,
+    "aciklama": "Sabit sayfalı PDF genellikle hareketli slayt etkilerini taşımaz."
+  },
+  {
+    "soru": "A sayfalarında yazı ve renk tutarlı, B sayfasında başlık ve iki sütun yeri önceden belirlenmiş.\nA için hangi kavram daha uygundur?",
+    "secenekler": [
+      "Tema",
+      "Slayt düzeni",
+      "Sunum görünümü",
+      "Geçiş"
+    ],
+    "dogru": 0,
+    "aciklama": "Bir bütünün yazı ve renk ayarları temaya girer."
+  },
+  {
+    "soru": "A sayfalarında yazı ve renk tutarlı, B sayfasında başlık ve iki sütun yeri önceden belirlenmiş.\nB hangi araçla ilişkilidir?",
+    "secenekler": [
+      "Slayt düzeni",
+      "Bağlantı uyumu",
+      "Animasyon",
+      "Tema"
+    ],
+    "dogru": 0,
+    "aciklama": "Başlık ve iki sütunun planlanmış yeri slayt düzenidir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

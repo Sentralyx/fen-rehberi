@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dijital Ortamlarda Gizlilik ve Güvenlik – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Ders Rehberi</title>
+  <meta name="description" content="Mahremiyet, hesap koruması ve çevrim içi emniyet birlikte önem taşır. Şüpheli durumda dur, doğrula ve yardım iste.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>5. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/5-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/5-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/5-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/5-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/5-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/5-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">‹ 5. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <span class="kapak-simge" aria-hidden="true">🛡️</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="5. Sınıf Bilişim Teknolojileri ve Yazılım">Dijital Ortamlarda Gizlilik ve Güvenlik</h1></div>
+      <p>Mahremiyet, hesap koruması ve çevrim içi emniyet birlikte önem taşır. Şüpheli durumda dur, doğrula ve yardım iste.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Kişisel veri, bir kişiyi tanıtan veya başka bilgilerle bir araya gelince tanınmasını sağlayan bilgidir. Ad, okul, adres, fotoğraf, ses kaydı, canlı konum ve telefon numarası örnek olabilir. «Sınıfta 24 öğrenci var» gibi kimseyle eşleştirilmeyen toplam bir bilgi genellikle kişiyi tanıtmaz. Mahremiyet, bu bilgiyi ne zaman kiminle paylaşacağını ve uygulamanın hangi yetkileri istediğini düşünmektir. Okul hesabını kullanırken kuralları öğretmen veya aileyle kontrol et, hizmetin yaş sınırlarını gözet.</p><p>Bilgi güvenliği üç soruya bakar. Gizlilik: Veriyi yalnız yetkili kişiler görüyor mu? Bütünlük: Kayıt izinsiz değişmiş mi? Erişilebilirlik (kullanılabilirlik): İzinli kişi gereksinim duyduğunda bilgiye ulaşabiliyor mu? Buradaki erişilebilirlik, engelli kullanıcılar için tasarım erişilebilirliğinden farklı bir güvenlik boyutudur. Hesaba zarar gelmesini önlemek dijital güvenlik; tehdit, zorbalık veya uygunsuz içerik karşısında kişinin güvende kalması çevrim içi emniyet örneğidir.</p><p>Her hesap için uzun, tahmin edilmesi zor ve farklı bir parola seç. Adın ve doğum tarihinle örnek parola oluşturma. Gerçek parolayı, tek kullanımlık doğrulama kodunu ve onay bildirimini kimseyle paylaşma. Okul veya aileyle birlikte, varsa iki aşamalı doğrulamayı aç; sen başlatmadıysan gelen onayı kabul etme. Cihaz ve uygulamaları yalnız onaylı kaynaklardan, yetişkin desteğiyle güncelle. Bir parola açığa çıkmış olabilir diye düşünürsen resmî yol üzerinden güvenilir yetişkinle veya okul yöneticisiyle birlikte değiştir.</p><p>Kimlik avı, seni acele ettirerek parola, kod veya başka bilgi vermeye kandıran iletilerle karşılaşabileceğin bir durumdur. Mesajdaki düğmeye veya eke dokunmadan dur. Önceden bildiğin resmî sayfayı ayrı aç ya da bilinen bir kişiye doğrulat. Tanımadığın dosya zararlı yazılım taşıyabilir. Başkasının senin adına hesap kullanması veya bilgi vermesi kimliğe zarar verebilir. Şüpheye düştüğünde yetişkine söyle; para göndermeden veya bağlantıya tıklamadan durmak en güvenli başlangıçtır. Gizli gezinti ve HTTPS, dijital ortamda görünmezlik veya herkese güvenme izni sağlamaz.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 411" width="360" height="411" style="max-width:100%;height:auto" role="img" aria-label="Şüpheli bir mesaj alınca. Dur: Bağlantıya, eke ve onaya dokunma. · Verme: Parola, kod veya kişisel bilgi yazma. · Doğrula: Bilinen kurum yolunu ayrı aç. · Bildir: Güvendiğin bir yetişkine haber ver."><rect width="360" height="411" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="17" font-weight="700">Şüpheli bir mesaj alınca</text><rect x="16" y="42" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="63" fill="#19586e" font-size="15" font-weight="700">Dur</text><text x="29" y="83" fill="#193649" font-size="13">Bağlantıya, eke ve onaya dokunma.</text><path d="M180 112v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="130" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="151" fill="#504273" font-size="15" font-weight="700">Verme</text><text x="29" y="171" fill="#193649" font-size="13">Parola, kod veya kişisel bilgi yazma.</text><path d="M180 200v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="218" width="328" height="68" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="239" fill="#19586e" font-size="15" font-weight="700">Doğrula</text><text x="29" y="259" fill="#193649" font-size="13">Bilinen kurum yolunu ayrı aç.</text><path d="M180 288v13m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="306" width="328" height="68" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="327" fill="#504273" font-size="15" font-weight="700">Bildir</text><text x="29" y="347" fill="#193649" font-size="13">Güvendiğin bir yetişkine haber ver.</text></svg><figcaption style='padding:8px 14px 0;font-size:.9rem;text-align:center'>Şüpheli bir mesaj alınca. Dur: Bağlantıya, eke ve onaya dokunma. · Verme: Parola, kod veya kişisel bilgi yazma. · Doğrula: Bilinen kurum yolunu ayrı aç. · Bildir: Güvendiğin bir yetişkine haber ver.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Kişisel veri</th><td>Bir kişiyi tanıtan veya başka bilgilerle tanınır kılan bilgi</td></tr><tr><th scope='row'>Gereksiz veriyi çıkarma</th><td>Bir iş için lazım olmayan kişisel veriyi kullanmama</td></tr><tr><th scope='row'>Gizlilik</th><td>Bilgiyi yalnız izinli kişilerin görebilmesi</td></tr><tr><th scope='row'>Bütünlük</th><td>Bilginin izinsiz veya fark edilmeden değiştirilmemesi</td></tr><tr><th scope='row'>Kullanılabilirlik</th><td>İzinli kişilerin gerekli zamanda bilgiye ulaşabilmesi</td></tr><tr><th scope='row'>Uzun ve farklı parola</th><td>Her hesap için zor tahmin edilen ayrı parola kullanma</td></tr><tr><th scope='row'>İki aşamalı doğrulama</th><td>Girişte parolaya ek kimlik doğrulaması kullanma</td></tr><tr><th scope='row'>Doğrulama kodunu koruma</th><td>Geçici giriş kodunu başkalarına iletmeme</td></tr><tr><th scope='row'>Kimlik avını fark etme</th><td>Acele veya ödül bahanesiyle kişisel bilgi istenen şüpheli iletiyi tanıma</td></tr><tr><th scope='row'>Bağımsız kanaldan doğrulama</th><td>Şüpheli iletideki yolu kullanmadan bilinen resmî kanala ulaşma</td></tr><tr><th scope='row'>Güncelleme</th><td>Programın üretici tarafından düzeltilmiş güvenli sürümüne geçme</td></tr><tr><th scope='row'>Uygulama izinleri</th><td>Bir uygulamanın konum, kamera veya mikrofona erişebilme şartları</td></tr><tr><th scope='row'>Zararlı dosya riski</th><td>Tanımadığın ek veya programın cihaza zarar verebilme ihtimali</td></tr><tr><th scope='row'>Kimliğin izinsiz kullanılması</th><td>Birinin başkasının adı veya hesabıyla onunmuş gibi davranması</td></tr><tr><th scope='row'>Çevrim içi emniyet</th><td>Dijital ortamda kişinin tehdit, zorbalık ve uygunsuz içerikten korunması</td></tr></tbody></table>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Uygulama 1</h3><p>Kişisel veri kartlarını ayır</p><ol><li>Kurgusal ad, okul rozeti, hava durumu ve sınıf toplamını düşün</li><li>Kişiyi tanıtanları işaretle</li><li>Gerekmeyenleri çıkar</li></ol><p><strong>Sonuç</strong> Ad ve rozet başka bilgilerle kişiyi tanıtabilir; hava ve toplama göre durum değişir.</p><h3>Uygulama 2</h3><p>Güvenli giriş planı yap</p><ol><li>Gerçek parola kullanma</li><li>Ayrı ve uzun parola ilkesini yaz</li><li>İkinci doğrulama istediğinde ne yapacağını konuş</li></ol><p><strong>Sonuç</strong> Yalnız başlattığın girişin doğrulamasını resmî ekranda kullan.</p><h3>Uygulama 3</h3><p>Şüpheli mesajı incele</p><ol><li>Mesajın şüpheli isteğini kâğıtta işaretle</li><li>Bağlantıya dokunmadan kurumu tanı</li><li>Bilinen kişiyle doğrulamayı anlat</li></ol><p><strong>Sonuç</strong> Acele ve gizli bilgi isteğinde durmak koruyucudur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<h3>Problemi çöz</h3><p>Sınıf dosyasına güvenli erişim planla.</p><ol><li>Kim okuyacak yaz</li><li>Kim düzenleyecek belirle</li><li>Ayrı kopya tut</li><li>Paylaşım linkinin kitle ayarını incele</li></ol><details><summary>Örnek çözüm ve kontrol</summary><p>Öğretmen düzenler, sınıf yalnız okur. Bir kopya okulun onayladığı yerde tutulur.</p><p>Gizlilik, bütünlük ve kullanılabilirliğe birer uygun adım.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Bir ekran görüntüsünde yüz, okul ve konum görünüyor. Ne yaparsın?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Paylaşım gerekmiyorsa yapmam. Ödev için gerekiyorsa tanıtıcı bilgileri kullanmayan kurgusal kart hazırlarım.</p><p>Risk ve güvenli alternatif.</p></details><p>Şüpheli mesajın linkine tıklamadan gerçekten okuldan gelip gelmediğini nasıl anlarsın?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Önceden bildiğim okul sayfasını ayrıca açar veya öğretmenime bilinen kanaldan sorarım. Gelen mesajdaki kod isteğini karşılamam.</p><p>Bağımsız yol ve bilgiyi koruma.</p></details><p>Gizlilik, bütünlük ve kullanılabilirliğe ayrı örnek ver.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Yalnız öğretmen görür; değer izinsiz değiştirilemez; öğretmen gerektiğinde yedekten açabilir.</p><p>Her doğru boyut ve örnek 1.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<p>Kilit simgesini kimlik kanıtı sanma. Doğrulama kodunu veya başlatmadığın onayı başkasına verme.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/bilisim-etigi-ve-ilkeleri/">Bilişim Etiği ve İlkeleri</a></li><li aria-current="page">Dijital Ortamlarda Gizlilik ve Güvenlik</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/bilisim-etigi-ve-siber-guvenlik-degerlendirme/">Bilişim Etiği ve Siber Güvenlik · Tema Değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/677">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 47–52</a></li><li><a href="https://www.kvkk.gov.tr/SharedFolderServer/CMSFiles/9ba9e385-47fc-468c-ad87-cceac1b4093a.pdf">KVKK: Çocukların Kişisel Verilerinin Korunması</a></li><li><a href="https://www.cisa.gov/sites/default/files/2023-09/SOW-Web-Page-Animation-Four-Easy-Ways-Audio-Description.pdf">CISA: Çevrim içi güvenlik alışkanlıkları</a></li><li><a href="https://pages.nist.gov/800-63-4/sp800-63b/authenticators/">NIST SP 800-63B-4: Kimlik doğrulama</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Mahremiyet, hesap koruması ve çevrim içi emniyet birlikte önem taşır. Şüpheli durumda dur, doğrula ve yardım iste.</li>
+            <li>Kilit simgesini kimlik kanıtı sanma. Doğrulama kodunu veya başlatmadığın onayı başkasına verme.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Bir kişiyi tanıtan veya başka bilgilerle tanınır kılan bilgi Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Kişisel veri",
+      "Zararlı dosya riski",
+      "Gizlilik",
+      "Kimliğin izinsiz kullanılması"
+    ],
+    "dogru": 0,
+    "aciklama": "Bir kişiyi tanıtan veya başka bilgilerle tanınır kılan bilgi. Yüz, okul ve başka ayrıntılar kişinin tanınmasını sağlayabilir."
+  },
+  {
+    "soru": "Bir iş için lazım olmayan kişisel veriyi kullanmama Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Kişisel veri",
+      "Çevrim içi emniyet",
+      "Kullanılabilirlik",
+      "Gereksiz veriyi çıkarma"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir iş için lazım olmayan kişisel veriyi kullanmama. Amaca toplam sayı yettiğinde kimliği tanıtan bilgiye gerek yoktur."
+  },
+  {
+    "soru": "Bilgiyi yalnız izinli kişilerin görebilmesi Hangi terimle karşılanır?",
+    "secenekler": [
+      "Çevrim içi emniyet",
+      "Kullanılabilirlik",
+      "Kişisel veri",
+      "Gizlilik"
+    ],
+    "dogru": 3,
+    "aciklama": "Bilgiyi yalnız izinli kişilerin görebilmesi. Gizlilik, yetkisiz okumayı engellemeye yönelir."
+  },
+  {
+    "soru": "Bilginin izinsiz veya fark edilmeden değiştirilmemesi Hangi kavramı tarif eder?",
+    "secenekler": [
+      "İki aşamalı doğrulama",
+      "Doğrulama kodunu koruma",
+      "Bütünlük",
+      "Kullanılabilirlik"
+    ],
+    "dogru": 2,
+    "aciklama": "Bilginin izinsiz veya fark edilmeden değiştirilmemesi. Verinin doğruluğunun korunması bütünlükle ilgilidir."
+  },
+  {
+    "soru": "İzinli kişilerin gerekli zamanda bilgiye ulaşabilmesi Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Doğrulama kodunu koruma",
+      "Kullanılabilirlik",
+      "Uzun ve farklı parola",
+      "Gereksiz veriyi çıkarma"
+    ],
+    "dogru": 1,
+    "aciklama": "İzinli kişilerin gerekli zamanda bilgiye ulaşabilmesi. Yetkili erişimin sürdürülebilmesi kullanılabilirliği destekler."
+  },
+  {
+    "soru": "Her hesap için zor tahmin edilen ayrı parola kullanma Hangi terimle karşılanır?",
+    "secenekler": [
+      "Uzun ve farklı parola",
+      "Bağımsız kanaldan doğrulama",
+      "İki aşamalı doğrulama",
+      "Doğrulama kodunu koruma"
+    ],
+    "dogru": 0,
+    "aciklama": "Her hesap için zor tahmin edilen ayrı parola kullanma. Bir hesaptaki sızıntı diğer hesaba aynı parolayla erişimi kolaylaştırmaz."
+  },
+  {
+    "soru": "Girişte parolaya ek kimlik doğrulaması kullanma Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Doğrulama kodunu koruma",
+      "Kimlik avını fark etme",
+      "Kullanılabilirlik",
+      "İki aşamalı doğrulama"
+    ],
+    "dogru": 3,
+    "aciklama": "Girişte parolaya ek kimlik doğrulaması kullanma. Ek doğrulama, parolayı tek başına yeterli olmaktan çıkarabilir."
+  },
+  {
+    "soru": "Geçici giriş kodunu başkalarına iletmeme Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Kullanılabilirlik",
+      "İki aşamalı doğrulama",
+      "Uygulama izinleri",
+      "Doğrulama kodunu koruma"
+    ],
+    "dogru": 3,
+    "aciklama": "Geçici giriş kodunu başkalarına iletmeme. Kod bir hesabın giriş adımıdır ve başkasına verilmez."
+  },
+  {
+    "soru": "Acele veya ödül bahanesiyle kişisel bilgi istenen şüpheli iletiyi tanıma Hangi terimle karşılanır?",
+    "secenekler": [
+      "Bağımsız kanaldan doğrulama",
+      "Kimlik avını fark etme",
+      "Uzun ve farklı parola",
+      "Uygulama izinleri"
+    ],
+    "dogru": 1,
+    "aciklama": "Acele veya ödül bahanesiyle kişisel bilgi istenen şüpheli iletiyi tanıma. Baskı, bağlantı ve gizli bilgi isteği durup doğrulamayı gerektirir."
+  },
+  {
+    "soru": "Şüpheli iletideki yolu kullanmadan bilinen resmî kanala ulaşma Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Güncelleme",
+      "Kimlik avını fark etme",
+      "Kimliğin izinsiz kullanılması",
+      "Bağımsız kanaldan doğrulama"
+    ],
+    "dogru": 3,
+    "aciklama": "Şüpheli iletideki yolu kullanmadan bilinen resmî kanala ulaşma. Mesajın içindeki iletişim bilgisi yerine eskiden tanınan yol kullanılır."
+  },
+  {
+    "soru": "Programın üretici tarafından düzeltilmiş güvenli sürümüne geçme Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Kimliğin izinsiz kullanılması",
+      "Kişisel veri",
+      "Güncelleme",
+      "Bağımsız kanaldan doğrulama"
+    ],
+    "dogru": 2,
+    "aciklama": "Programın üretici tarafından düzeltilmiş güvenli sürümüne geçme. Güncellemeler güvenlik ve çalışma sorunlarının düzeltilmesini sağlayabilir."
+  },
+  {
+    "soru": "Bir uygulamanın konum, kamera veya mikrofona erişebilme şartları Hangi terimle karşılanır?",
+    "secenekler": [
+      "Gereksiz veriyi çıkarma",
+      "Kimliğin izinsiz kullanılması",
+      "Zararlı dosya riski",
+      "Uygulama izinleri"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir uygulamanın konum, kamera veya mikrofona erişebilme şartları. Uygulama istenen izne gerçekten gerek duyuyor mu diye bakmak önemlidir."
+  },
+  {
+    "soru": "Tanımadığın ek veya programın cihaza zarar verebilme ihtimali Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Zararlı dosya riski",
+      "Kimlik avını fark etme",
+      "Gizlilik",
+      "Kişisel veri"
+    ],
+    "dogru": 0,
+    "aciklama": "Tanımadığın ek veya programın cihaza zarar verebilme ihtimali. Güvenilmeyen eki açmadan yetişkine danışmak gerekir."
+  },
+  {
+    "soru": "Birinin başkasının adı veya hesabıyla onunmuş gibi davranması Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Kimliğin izinsiz kullanılması",
+      "Gizlilik",
+      "Bütünlük",
+      "Gereksiz veriyi çıkarma"
+    ],
+    "dogru": 0,
+    "aciklama": "Birinin başkasının adı veya hesabıyla onunmuş gibi davranması. Taklit hesabı doğrulamak ve güvenli bildirim yapmak gerekir."
+  },
+  {
+    "soru": "Dijital ortamda kişinin tehdit, zorbalık ve uygunsuz içerikten korunması Hangi terimle karşılanır?",
+    "secenekler": [
+      "Bütünlük",
+      "Çevrim içi emniyet",
+      "Gizlilik",
+      "Güncelleme"
+    ],
+    "dogru": 1,
+    "aciklama": "Dijital ortamda kişinin tehdit, zorbalık ve uygunsuz içerikten korunması. Temel risk dosyadan önce kişinin güvenliğidir."
+  },
+  {
+    "soru": "Okul rozeti ve yüzü görülen bir fotoğraf paylaşılmak isteniyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Kimliğin izinsiz kullanılması",
+      "Kişisel veri",
+      "Gizlilik",
+      "Zararlı dosya riski"
+    ],
+    "dogru": 1,
+    "aciklama": "Yüz, okul ve başka ayrıntılar kişinin tanınmasını sağlayabilir."
+  },
+  {
+    "soru": "Bir kayıt formunda yalnız kitap sayısı istenmiş, isim alanı eklenmiyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Gereksiz veriyi çıkarma",
+      "Kullanılabilirlik",
+      "Kişisel veri",
+      "Çevrim içi emniyet"
+    ],
+    "dogru": 0,
+    "aciklama": "Amaca toplam sayı yettiğinde kimliği tanıtan bilgiye gerek yoktur."
+  },
+  {
+    "soru": "Bir sınıf listesi sadece görevli öğretmene açık tutuluyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Kişisel veri",
+      "Gizlilik",
+      "Kullanılabilirlik",
+      "Çevrim içi emniyet"
+    ],
+    "dogru": 1,
+    "aciklama": "Gizlilik, yetkisiz okumayı engellemeye yönelir."
+  },
+  {
+    "soru": "Yazılı notlar yetkisiz değişiklikten korunuyor ve sürüm kaydı tutuluyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "İki aşamalı doğrulama",
+      "Bütünlük",
+      "Doğrulama kodunu koruma",
+      "Kullanılabilirlik"
+    ],
+    "dogru": 1,
+    "aciklama": "Verinin doğruluğunun korunması bütünlükle ilgilidir."
+  },
+  {
+    "soru": "İnternet kesilince öğretmen yerel ders kopyasını açabiliyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Kullanılabilirlik",
+      "Doğrulama kodunu koruma",
+      "Gereksiz veriyi çıkarma",
+      "Uzun ve farklı parola"
+    ],
+    "dogru": 0,
+    "aciklama": "Yetkili erişimin sürdürülebilmesi kullanılabilirliği destekler."
+  },
+  {
+    "soru": "İki hesapta aynı parolayı kullanmaktan vazgeçiyorsun. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Bağımsız kanaldan doğrulama",
+      "İki aşamalı doğrulama",
+      "Uzun ve farklı parola",
+      "Doğrulama kodunu koruma"
+    ],
+    "dogru": 2,
+    "aciklama": "Bir hesaptaki sızıntı diğer hesaba aynı parolayla erişimi kolaylaştırmaz."
+  },
+  {
+    "soru": "Okul hesabında parolanın ardından kullanıcı onay cihazıyla doğrulama yapıyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Doğrulama kodunu koruma",
+      "Kullanılabilirlik",
+      "İki aşamalı doğrulama",
+      "Kimlik avını fark etme"
+    ],
+    "dogru": 2,
+    "aciklama": "Ek doğrulama, parolayı tek başına yeterli olmaktan çıkarabilir."
+  },
+  {
+    "soru": "Bir oyun sohbetindeki kullanıcı SMS kodunu isteyince öğrenci paylaşmıyor. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Doğrulama kodunu koruma",
+      "Uygulama izinleri",
+      "İki aşamalı doğrulama",
+      "Kullanılabilirlik"
+    ],
+    "dogru": 0,
+    "aciklama": "Kod bir hesabın giriş adımıdır ve başkasına verilmez."
+  },
+  {
+    "soru": "«Hemen mesajdaki düğmeye basıp şifreni yaz» diyen kurgusal bir uyarı geliyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Uygulama izinleri",
+      "Kimlik avını fark etme",
+      "Bağımsız kanaldan doğrulama",
+      "Uzun ve farklı parola"
+    ],
+    "dogru": 1,
+    "aciklama": "Baskı, bağlantı ve gizli bilgi isteği durup doğrulamayı gerektirir."
+  },
+  {
+    "soru": "Bir mesajı açmadan öğretmenine bilinen okul numarasından ulaşıyorsun. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Kimliğin izinsiz kullanılması",
+      "Kimlik avını fark etme",
+      "Bağımsız kanaldan doğrulama",
+      "Güncelleme"
+    ],
+    "dogru": 2,
+    "aciklama": "Mesajın içindeki iletişim bilgisi yerine eskiden tanınan yol kullanılır."
+  },
+  {
+    "soru": "Okul görevlisi cihazdaki programı doğrulanmış resmî mağazadan yeniliyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "secenekler": [
+      "Bağımsız kanaldan doğrulama",
+      "Kişisel veri",
+      "Güncelleme",
+      "Kimliğin izinsiz kullanılması"
+    ],
+    "dogru": 2,
+    "aciklama": "Güncellemeler güvenlik ve çalışma sorunlarının düzeltilmesini sağlayabilir."
+  },
+  {
+    "soru": "Bir hesap makinesi konum isteyince öğrencinin yetişkini ayarı ve ihtiyacı kontrol ediyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "secenekler": [
+      "Zararlı dosya riski",
+      "Kimliğin izinsiz kullanılması",
+      "Gereksiz veriyi çıkarma",
+      "Uygulama izinleri"
+    ],
+    "dogru": 3,
+    "aciklama": "Uygulama istenen izne gerçekten gerek duyuyor mu diye bakmak önemlidir."
+  },
+  {
+    "soru": "Kampanya mesajında kaynağı belirsiz bir dosya eki görüyorsun. Bu olay hangi işlevi örnekler?",
+    "secenekler": [
+      "Zararlı dosya riski",
+      "Kimlik avını fark etme",
+      "Kişisel veri",
+      "Gizlilik"
+    ],
+    "dogru": 0,
+    "aciklama": "Güvenilmeyen eki açmadan yetişkine danışmak gerekir."
+  },
+  {
+    "soru": "Arkadaşının adıyla açılmış ama ona ait olmayan hesap mesaj gönderiyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "secenekler": [
+      "Gereksiz veriyi çıkarma",
+      "Bütünlük",
+      "Gizlilik",
+      "Kimliğin izinsiz kullanılması"
+    ],
+    "dogru": 3,
+    "aciklama": "Taklit hesabı doğrulamak ve güvenli bildirim yapmak gerekir."
+  },
+  {
+    "soru": "Bir çocuk şiddet içeren tehdit mesajı alınca güvendiği büyüğe başvuruyor. Bu açıklamaya hangi etiket daha uygun?",
+    "secenekler": [
+      "Çevrim içi emniyet",
+      "Gizlilik",
+      "Güncelleme",
+      "Bütünlük"
+    ],
+    "dogru": 0,
+    "aciklama": "Temel risk dosyadan önce kişinin güvenliğidir."
+  },
+  {
+    "soru": "Bir kurgusal oyun ödül mesajında tanıdık logo var, bağlantı başka bir alan adı gösteriyor ve kısa sürede kod isteniyor. Hangi karar gerekçelidir?",
+    "secenekler": [
+      "Logoya güvenip kodu yazdıktan sonra alan adına bakmak",
+      "Kodu gizli sohbetten göndermek daha güvenlidir",
+      "Kodu vermeden mesajı bırakıp resmî oyun kanalını yetişkinle doğrulamak",
+      "Sadece süre dolmasını bekleyip aynı bağlantıya girmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Logo kopyalanabilir. Ayrı doğrulama kanalı ve kodu korumak kimlik avına karşı güvenli tepkilerdir."
+  },
+  {
+    "soru": "Bir belgeye herkes erişiyor, ancak yalnız öğretmen değiştirebiliyor. Yanlış sürümden yeni kayıt alındı ve hatalı bilgi kaldı. Ne doğru değerlendirilir?",
+    "secenekler": [
+      "Hatalı bilgi varsa tek çözüm dosyayı tam yetkiyle herkese açmaktır",
+      "Yalnız dosyayı her zaman açık tutmak yanlış veriyi doğrular",
+      "Okuma sınırı olmaması bütünlüğün kendiliğinden sağlandığını gösterir",
+      "Düzenleme sınırı var, hatalı bilgiyi önlemek için sürüm ve doğruluk denetimi de gerekir"
+    ],
+    "dogru": 3,
+    "aciklama": "Yetkisiz değişikliği sınırlamak bütünlüğün bir parçası, özgün ve doğru sürümü kontrol etmek başka bir parçasıdır."
+  },
+  {
+    "soru": "Bir fotoğraf düzenleme uygulaması ışığı değiştirmek için yüz ve konum bilgisi istiyor. Öğretmen fotoğrafta gerçek kişi olmasına gerek olmadığını söylüyor. Hangi önlem iki sorunu azaltır?",
+    "secenekler": [
+      "Adres yerine okulun tam adını eklemek",
+      "Yüzü yükledikten sonra yalnız dosyayı yeniden adlandırmak",
+      "Kişisel olmayan görüntü seçip gereksiz konum iznini vermemek",
+      "Gerçek fotoğrafı düşük çözünürlükte yükleyip konumu açık bırakmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Kurgusal içerik ve sınırlı izin, amaçla ilgisiz kişisel verilerin işlenme riskini düşürür."
+  },
+  {
+    "soru": "I. Yazılı notlar yetkisiz değişiklikten korunuyor ve sürüm kaydı tutuluyor.\nII. «Hemen mesajdaki düğmeye basıp şifreni yaz» diyen kurgusal bir uyarı geliyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Bütünlük. II — Doğrulama kodunu koruma.",
+      "I — Kullanılabilirlik. II — Kimlik avını fark etme.",
+      "I — Bütünlük. II — Kimlik avını fark etme.",
+      "I — Kimlik avını fark etme. II — Bütünlük."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Verinin doğruluğunun korunması bütünlükle ilgilidir. II. Baskı, bağlantı ve gizli bilgi isteği durup doğrulamayı gerektirir."
+  },
+  {
+    "soru": "I. İnternet kesilince öğretmen yerel ders kopyasını açabiliyor.\nII. Bir hesap makinesi konum isteyince öğrencinin yetişkini ayarı ve ihtiyacı kontrol ediyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Uzun ve farklı parola. II — Gereksiz veriyi çıkarma.",
+      "I — Kullanılabilirlik. II — Doğrulama kodunu koruma.",
+      "I — Gereksiz veriyi çıkarma. II — Uygulama izinleri.",
+      "I — Kullanılabilirlik. II — Uygulama izinleri."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Yetkili erişimin sürdürülebilmesi kullanılabilirliği destekler. II. Uygulama istenen izne gerçekten gerek duyuyor mu diye bakmak önemlidir."
+  },
+  {
+    "soru": "I. İki hesapta aynı parolayı kullanmaktan vazgeçiyorsun.\nII. Bir mesajı açmadan öğretmenine bilinen okul numarasından ulaşıyorsun.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — İki aşamalı doğrulama. II — Bağımsız kanaldan doğrulama.",
+      "I — Uzun ve farklı parola. II — Bütünlük.",
+      "I — Uzun ve farklı parola. II — Bağımsız kanaldan doğrulama.",
+      "I — Bağımsız kanaldan doğrulama. II — Doğrulama kodunu koruma."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Bir hesaptaki sızıntı diğer hesaba aynı parolayla erişimi kolaylaştırmaz. II. Mesajın içindeki iletişim bilgisi yerine eskiden tanınan yol kullanılır."
+  },
+  {
+    "soru": "I. Okul hesabında parolanın ardından kullanıcı onay cihazıyla doğrulama yapıyor.\nII. Bir hesap makinesi konum isteyince öğrencinin yetişkini ayarı ve ihtiyacı kontrol ediyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — İki aşamalı doğrulama. II — Uygulama izinleri.",
+      "I — İki aşamalı doğrulama. II — Doğrulama kodunu koruma.",
+      "I — Uygulama izinleri. II — İki aşamalı doğrulama.",
+      "I — Kullanılabilirlik. II — Uygulama izinleri."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Ek doğrulama, parolayı tek başına yeterli olmaktan çıkarabilir. II. Uygulama istenen izne gerçekten gerek duyuyor mu diye bakmak önemlidir."
+  },
+  {
+    "soru": "I. Bir oyun sohbetindeki kullanıcı SMS kodunu isteyince öğrenci paylaşmıyor.\nII. Bir çocuk şiddet içeren tehdit mesajı alınca güvendiği büyüğe başvuruyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Doğrulama kodunu koruma. II — Çevrim içi emniyet.",
+      "I — Doğrulama kodunu koruma. II — Kullanılabilirlik.",
+      "I — Uygulama izinleri. II — İki aşamalı doğrulama.",
+      "I — İki aşamalı doğrulama. II — Çevrim içi emniyet."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Kod bir hesabın giriş adımıdır ve başkasına verilmez. II. Temel risk dosyadan önce kişinin güvenliğidir."
+  },
+  {
+    "soru": "I. «Hemen mesajdaki düğmeye basıp şifreni yaz» diyen kurgusal bir uyarı geliyor.\nII. Kampanya mesajında kaynağı belirsiz bir dosya eki görüyorsun.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Kimlik avını fark etme. II — Uzun ve farklı parola.",
+      "I — Uygulama izinleri. II — Zararlı dosya riski.",
+      "I — Zararlı dosya riski. II — Bağımsız kanaldan doğrulama.",
+      "I — Kimlik avını fark etme. II — Zararlı dosya riski."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Baskı, bağlantı ve gizli bilgi isteği durup doğrulamayı gerektirir. II. Güvenilmeyen eki açmadan yetişkine danışmak gerekir."
+  },
+  {
+    "soru": "I. Bir mesajı açmadan öğretmenine bilinen okul numarasından ulaşıyorsun.\nII. Bir çocuk şiddet içeren tehdit mesajı alınca güvendiği büyüğe başvuruyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Çevrim içi emniyet. II — Bağımsız kanaldan doğrulama.",
+      "I — Kimliğin izinsiz kullanılması. II — Çevrim içi emniyet.",
+      "I — Bağımsız kanaldan doğrulama. II — Çevrim içi emniyet.",
+      "I — Bağımsız kanaldan doğrulama. II — Kimlik avını fark etme."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Mesajın içindeki iletişim bilgisi yerine eskiden tanınan yol kullanılır. II. Temel risk dosyadan önce kişinin güvenliğidir."
+  },
+  {
+    "soru": "I. Okul görevlisi cihazdaki programı doğrulanmış resmî mağazadan yeniliyor.\nII. Bir sınıf listesi sadece görevli öğretmene açık tutuluyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Kimliğin izinsiz kullanılması. II — Bağımsız kanaldan doğrulama.",
+      "I — Güncelleme. II — Gizlilik.",
+      "I — Güncelleme. II — Kişisel veri.",
+      "I — Bağımsız kanaldan doğrulama. II — Gizlilik."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Güncellemeler güvenlik ve çalışma sorunlarının düzeltilmesini sağlayabilir. II. Gizlilik, yetkisiz okumayı engellemeye yönelir."
+  },
+  {
+    "soru": "I. Bir hesap makinesi konum isteyince öğrencinin yetişkini ayarı ve ihtiyacı kontrol ediyor.\nII. Okul rozeti ve yüzü görülen bir fotoğraf paylaşılmak isteniyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Uygulama izinleri. II — Zararlı dosya riski.",
+      "I — Gereksiz veriyi çıkarma. II — Kişisel veri.",
+      "I — Kişisel veri. II — Kimliğin izinsiz kullanılması.",
+      "I — Uygulama izinleri. II — Kişisel veri."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Uygulama istenen izne gerçekten gerek duyuyor mu diye bakmak önemlidir. II. Yüz, okul ve başka ayrıntılar kişinin tanınmasını sağlayabilir."
+  },
+  {
+    "soru": "I. Kampanya mesajında kaynağı belirsiz bir dosya eki görüyorsun.\nII. Bir sınıf listesi sadece görevli öğretmene açık tutuluyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Gizlilik. II — Zararlı dosya riski.",
+      "I — Zararlı dosya riski. II — Gizlilik.",
+      "I — Zararlı dosya riski. II — Kişisel veri.",
+      "I — Kimlik avını fark etme. II — Gizlilik."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Güvenilmeyen eki açmadan yetişkine danışmak gerekir. II. Gizlilik, yetkisiz okumayı engellemeye yönelir."
+  },
+  {
+    "soru": "I. Arkadaşının adıyla açılmış ama ona ait olmayan hesap mesaj gönderiyor.\nII. İki hesapta aynı parolayı kullanmaktan vazgeçiyorsun.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Gereksiz veriyi çıkarma. II — Gizlilik.",
+      "I — Kimliğin izinsiz kullanılması. II — Bütünlük.",
+      "I — Kimliğin izinsiz kullanılması. II — Uzun ve farklı parola.",
+      "I — Gizlilik. II — Uzun ve farklı parola."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Taklit hesabı doğrulamak ve güvenli bildirim yapmak gerekir. II. Bir hesaptaki sızıntı diğer hesaba aynı parolayla erişimi kolaylaştırmaz."
+  },
+  {
+    "soru": "I. Bir çocuk şiddet içeren tehdit mesajı alınca güvendiği büyüğe başvuruyor.\nII. Yazılı notlar yetkisiz değişiklikten korunuyor ve sürüm kaydı tutuluyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Çevrim içi emniyet. II — Bütünlük.",
+      "I — Çevrim içi emniyet. II — Kişisel veri.",
+      "I — Güncelleme. II — Bütünlük.",
+      "I — Bütünlük. II — Gizlilik."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Temel risk dosyadan önce kişinin güvenliğidir. II. Verinin doğruluğunun korunması bütünlükle ilgilidir."
+  },
+  {
+    "soru": "Bir uygulama çizim yapmak için konum ve mikrofon istiyor. Çizimde bunlar kullanılmayacak.\nHangi işlemi incelemek uygun?",
+    "secenekler": [
+      "Uygulama izinleri",
+      "İki aşamalı doğrulama",
+      "Güncelleme",
+      "Kullanılabilirlik"
+    ],
+    "dogru": 0,
+    "aciklama": "İzinlerin görevle ilişkili olması gerekir."
+  },
+  {
+    "soru": "Bir uygulama çizim yapmak için konum ve mikrofon istiyor. Çizimde bunlar kullanılmayacak.\nÖğretmenin yalnız çizim toplamına ihtiyacı varsa hangi ilke uygulanır?",
+    "secenekler": [
+      "Kişisel veri",
+      "Bütünlük",
+      "İki aşamalı doğrulama",
+      "Gereksiz veriyi çıkarma"
+    ],
+    "dogru": 3,
+    "aciklama": "Gerekli en az veri kullanılır ve kişi ayrıntıları eklenmez."
+  },
+  {
+    "soru": "«Hesabın kapanacak» diyen bir mesaj doğrulama kodu istiyor.\nHangi belirti durmanı gerektirir?",
+    "secenekler": [
+      "Güncelleme",
+      "Kimlik avını fark etme",
+      "Kullanılabilirlik",
+      "Gizlilik"
+    ],
+    "dogru": 1,
+    "aciklama": "Acele ve gizli bilgi isteği kimlik avı belirtisi olabilir."
+  },
+  {
+    "soru": "«Hesabın kapanacak» diyen bir mesaj doğrulama kodu istiyor.\nSonraki güvenli adım hangisi?",
+    "secenekler": [
+      "Uzun ve farklı parola",
+      "Uygulama izinleri",
+      "Bağımsız kanaldan doğrulama",
+      "Bütünlük"
+    ],
+    "dogru": 2,
+    "aciklama": "Resmî, bilinen yol mesajdan bağımsız açılır."
+  },
+  {
+    "soru": "Bir rapor yalnız öğretmene açık. Öğretmenin yanlışlıkla kaydı değişti ve daha önceki kopyasında özgün değer var.\nİlk kısıttaki güvenlik boyutu nedir?",
+    "secenekler": [
+      "Gizlilik",
+      "Uygulama izinleri",
+      "Bütünlük",
+      "Kullanılabilirlik"
+    ],
+    "dogru": 0,
+    "aciklama": "Yalnız izinli öğretmenin görmesi gizliliktir."
+  },
+  {
+    "soru": "Bir rapor yalnız öğretmene açık. Öğretmenin yanlışlıkla kaydı değişti ve daha önceki kopyasında özgün değer var.\nKayıt değişikliğinde hangi boyut etkilenir?",
+    "secenekler": [
+      "Gizlilik",
+      "Kimlik avını fark etme",
+      "Kullanılabilirlik",
+      "Bütünlük"
+    ],
+    "dogru": 3,
+    "aciklama": "Gerçek değerin değişmesi bütünlük etkisidir."
+  },
+  {
+    "soru": "Bir öğrenci kendi başlatmadığı giriş için onay bildirimi alıyor. Başka biri aynı parolayı tüm hesaplarda kullanıyor.\nİlk öğrenci ne yapmalı?",
+    "secenekler": [
+      "Kodu canlı yayına yazmak",
+      "Onayı reddedip yetişkinle resmî kanalı kontrol etmek",
+      "Bildirimi hemen kabul etmek",
+      "Bildirimdeki kişiye parola sormak"
+    ],
+    "dogru": 1,
+    "aciklama": "Başlatılmayan onay, istenmeyen giriş denemesi olabilir."
+  },
+  {
+    "soru": "Bir öğrenci kendi başlatmadığı giriş için onay bildirimi alıyor. Başka biri aynı parolayı tüm hesaplarda kullanıyor.\nİkinci durumun çözümü hangisidir?",
+    "secenekler": [
+      "Uygulama izinleri",
+      "Uzun ve farklı parola",
+      "Zararlı dosya riski",
+      "Güncelleme"
+    ],
+    "dogru": 1,
+    "aciklama": "Her hesap için bağımsız parola bir sızıntının etkisini sınırlar."
+  },
+  {
+    "soru": "Bir öğretmen bağlantı bozulunca yerel ders kopyasını açıyor. Bir öğrenci tehdit mesajı alınca yetişkine danışıyor.\nİlk uygulama hangi boyuta hizmet eder?",
+    "secenekler": [
+      "İki aşamalı doğrulama",
+      "Gizlilik",
+      "Kullanılabilirlik",
+      "Bütünlük"
+    ],
+    "dogru": 2,
+    "aciklama": "Yetkili kullanıcının bilgiye zamanında erişmesi kullanılabilirliktir."
+  },
+  {
+    "soru": "Bir öğretmen bağlantı bozulunca yerel ders kopyasını açıyor. Bir öğrenci tehdit mesajı alınca yetişkine danışıyor.\nİkinci durumda öncelik nedir?",
+    "secenekler": [
+      "İki aşamalı doğrulama",
+      "Uzun ve farklı parola",
+      "Çevrim içi emniyet",
+      "Bütünlük"
+    ],
+    "dogru": 2,
+    "aciklama": "Tehdit kişinin güvenliğini ilgilendirir ve yetişkin desteği gerektirir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>
