@@ -190,7 +190,7 @@
     var TEST_HTML = true;
     var TEST_SORULARI = [
   {
-    "soru": "Bir kişiyi tanıtan veya başka bilgilerle tanınır kılan bilgi Hangi kavramı tarif eder?",
+    "soru": "Bir kişiyi tanıtan veya başka bilgilerle tanınır kılan bilgi: Hangi kavramı tarif eder?",
     "secenekler": [
       "Kişisel veri",
       "Zararlı dosya riski",
@@ -201,29 +201,29 @@
     "aciklama": "Bir kişiyi tanıtan veya başka bilgilerle tanınır kılan bilgi. Yüz, okul ve başka ayrıntılar kişinin tanınmasını sağlayabilir."
   },
   {
-    "soru": "Bir iş için lazım olmayan kişisel veriyi kullanmama Rehberde hangi başlık altında yer alır?",
+    "soru": "Bir iş için lazım olmayan kişisel veriyi kullanmama: Rehberde hangi başlık altında yer alır?",
     "secenekler": [
       "Kişisel veri",
-      "Çevrim içi emniyet",
-      "Kullanılabilirlik",
+      "Uygulama izinleri",
+      "Veri yedekleme",
       "Gereksiz veriyi çıkarma"
     ],
     "dogru": 3,
     "aciklama": "Bir iş için lazım olmayan kişisel veriyi kullanmama. Amaca toplam sayı yettiğinde kimliği tanıtan bilgiye gerek yoktur."
   },
   {
-    "soru": "Bilgiyi yalnız izinli kişilerin görebilmesi Hangi terimle karşılanır?",
+    "soru": "Bilgiyi yalnız izinli kişilerin görebilmesi: Hangi terimle karşılanır?",
     "secenekler": [
-      "Çevrim içi emniyet",
+      "Bütünlük",
       "Kullanılabilirlik",
       "Kişisel veri",
       "Gizlilik"
     ],
     "dogru": 3,
-    "aciklama": "Bilgiyi yalnız izinli kişilerin görebilmesi. Gizlilik, yetkisiz okumayı engellemeye yönelir."
+    "aciklama": "Gizlilik, bilgiye erişim hakkı olmayan kişilerin onu görmesini önlemeye yöneliktir. Örneğin özel bir belgeyi yalnız izin verilen kişilerle paylaşmak gizliliği destekler. Dosyanın silinmemesi ise tek başına gizli kaldığını göstermez."
   },
   {
-    "soru": "Bilginin izinsiz veya fark edilmeden değiştirilmemesi Hangi kavramı tarif eder?",
+    "soru": "Bilginin izinsiz veya fark edilmeden değiştirilmemesi: Hangi kavramı tarif eder?",
     "secenekler": [
       "İki aşamalı doğrulama",
       "Doğrulama kodunu koruma",
@@ -231,10 +231,10 @@
       "Kullanılabilirlik"
     ],
     "dogru": 2,
-    "aciklama": "Bilginin izinsiz veya fark edilmeden değiştirilmemesi. Verinin doğruluğunun korunması bütünlükle ilgilidir."
+    "aciklama": "Bütünlük, bir kaydın izinsiz değiştirilmeden korunmasıyla ilgilidir. Örneğin kaydedilen puanın başkası tarafından değiştirilmemesi gerekir. Puanın başlangıçta yanlış girilmiş olması ayrı bir sorundur; bütünlük, her kaydın kendiliğinden doğru olduğunu garanti etmez."
   },
   {
-    "soru": "İzinli kişilerin gerekli zamanda bilgiye ulaşabilmesi Rehberde hangi başlık altında yer alır?",
+    "soru": "İzinli kişilerin gerekli zamanda bilgiye ulaşabilmesi: Rehberde hangi başlık altında yer alır?",
     "secenekler": [
       "Doğrulama kodunu koruma",
       "Kullanılabilirlik",
@@ -242,10 +242,10 @@
       "Gereksiz veriyi çıkarma"
     ],
     "dogru": 1,
-    "aciklama": "İzinli kişilerin gerekli zamanda bilgiye ulaşabilmesi. Yetkili erişimin sürdürülebilmesi kullanılabilirliği destekler."
+    "aciklama": "Kullanılabilirlik, yetkili kişinin ihtiyaç duyduğunda bilgi veya hizmete erişebilmesidir. Örneğin izinli öğrencinin ders saatinde dosyayı açabilmesi gerekir. Dosya gizli tutulsa bile sistem sürekli erişilemiyorsa kullanılabilirlik sorunu vardır."
   },
   {
-    "soru": "Her hesap için zor tahmin edilen ayrı parola kullanma Hangi terimle karşılanır?",
+    "soru": "Her hesap için zor tahmin edilen ayrı parola kullanma: Hangi terimle karşılanır?",
     "secenekler": [
       "Uzun ve farklı parola",
       "Bağımsız kanaldan doğrulama",
@@ -256,7 +256,7 @@
     "aciklama": "Her hesap için zor tahmin edilen ayrı parola kullanma. Bir hesaptaki sızıntı diğer hesaba aynı parolayla erişimi kolaylaştırmaz."
   },
   {
-    "soru": "Girişte parolaya ek kimlik doğrulaması kullanma Hangi kavramı tarif eder?",
+    "soru": "Girişte parolaya ek kimlik doğrulaması kullanma: Hangi kavramı tarif eder?",
     "secenekler": [
       "Doğrulama kodunu koruma",
       "Kimlik avını fark etme",
@@ -267,7 +267,7 @@
     "aciklama": "Girişte parolaya ek kimlik doğrulaması kullanma. Ek doğrulama, parolayı tek başına yeterli olmaktan çıkarabilir."
   },
   {
-    "soru": "Geçici giriş kodunu başkalarına iletmeme Rehberde hangi başlık altında yer alır?",
+    "soru": "Geçici giriş kodunu başkalarına iletmeme: Rehberde hangi başlık altında yer alır?",
     "secenekler": [
       "Kullanılabilirlik",
       "İki aşamalı doğrulama",
@@ -278,7 +278,7 @@
     "aciklama": "Geçici giriş kodunu başkalarına iletmeme. Kod bir hesabın giriş adımıdır ve başkasına verilmez."
   },
   {
-    "soru": "Acele veya ödül bahanesiyle kişisel bilgi istenen şüpheli iletiyi tanıma Hangi terimle karşılanır?",
+    "soru": "Acele veya ödül bahanesiyle kişisel bilgi istenen şüpheli iletiyi tanıma: Hangi terimle karşılanır?",
     "secenekler": [
       "Bağımsız kanaldan doğrulama",
       "Kimlik avını fark etme",
@@ -289,7 +289,7 @@
     "aciklama": "Acele veya ödül bahanesiyle kişisel bilgi istenen şüpheli iletiyi tanıma. Baskı, bağlantı ve gizli bilgi isteği durup doğrulamayı gerektirir."
   },
   {
-    "soru": "Şüpheli iletideki yolu kullanmadan bilinen resmî kanala ulaşma Hangi kavramı tarif eder?",
+    "soru": "Şüpheli iletideki yolu kullanmadan bilinen resmî kanala ulaşma: Hangi kavramı tarif eder?",
     "secenekler": [
       "Güncelleme",
       "Kimlik avını fark etme",
@@ -300,7 +300,7 @@
     "aciklama": "Şüpheli iletideki yolu kullanmadan bilinen resmî kanala ulaşma. Mesajın içindeki iletişim bilgisi yerine eskiden tanınan yol kullanılır."
   },
   {
-    "soru": "Programın üretici tarafından düzeltilmiş güvenli sürümüne geçme Rehberde hangi başlık altında yer alır?",
+    "soru": "Programın üretici tarafından düzeltilmiş güvenli sürümüne geçme: Rehberde hangi başlık altında yer alır?",
     "secenekler": [
       "Kimliğin izinsiz kullanılması",
       "Kişisel veri",
@@ -311,7 +311,7 @@
     "aciklama": "Programın üretici tarafından düzeltilmiş güvenli sürümüne geçme. Güncellemeler güvenlik ve çalışma sorunlarının düzeltilmesini sağlayabilir."
   },
   {
-    "soru": "Bir uygulamanın konum, kamera veya mikrofona erişebilme şartları Hangi terimle karşılanır?",
+    "soru": "Bir uygulamanın konum, kamera veya mikrofona erişebilme şartları: Hangi terimle karşılanır?",
     "secenekler": [
       "Gereksiz veriyi çıkarma",
       "Kimliğin izinsiz kullanılması",
@@ -322,7 +322,7 @@
     "aciklama": "Bir uygulamanın konum, kamera veya mikrofona erişebilme şartları. Uygulama istenen izne gerçekten gerek duyuyor mu diye bakmak önemlidir."
   },
   {
-    "soru": "Tanımadığın ek veya programın cihaza zarar verebilme ihtimali Hangi kavramı tarif eder?",
+    "soru": "Tanımadığın ek veya programın cihaza zarar verebilme ihtimali: Hangi kavramı tarif eder?",
     "secenekler": [
       "Zararlı dosya riski",
       "Kimlik avını fark etme",
@@ -333,7 +333,7 @@
     "aciklama": "Tanımadığın ek veya programın cihaza zarar verebilme ihtimali. Güvenilmeyen eki açmadan yetişkine danışmak gerekir."
   },
   {
-    "soru": "Birinin başkasının adı veya hesabıyla onunmuş gibi davranması Rehberde hangi başlık altında yer alır?",
+    "soru": "Birinin başkasının adı veya hesabıyla onunmuş gibi davranması: Rehberde hangi başlık altında yer alır?",
     "secenekler": [
       "Kimliğin izinsiz kullanılması",
       "Gizlilik",
@@ -344,180 +344,180 @@
     "aciklama": "Birinin başkasının adı veya hesabıyla onunmuş gibi davranması. Taklit hesabı doğrulamak ve güvenli bildirim yapmak gerekir."
   },
   {
-    "soru": "Dijital ortamda kişinin tehdit, zorbalık ve uygunsuz içerikten korunması Hangi terimle karşılanır?",
+    "soru": "Dijital ortamda kişinin tehdit, zorbalık ve uygunsuz içerikten korunması: Hangi terimle karşılanır?",
     "secenekler": [
       "Bütünlük",
       "Çevrim içi emniyet",
       "Gizlilik",
-      "Güncelleme"
+      "Veri yedekleme"
     ],
     "dogru": 1,
     "aciklama": "Dijital ortamda kişinin tehdit, zorbalık ve uygunsuz içerikten korunması. Temel risk dosyadan önce kişinin güvenliğidir."
   },
   {
-    "soru": "Okul rozeti ve yüzü görülen bir fotoğraf paylaşılmak isteniyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "soru": "Bir afişte hangisi tek başına bir kişiyi tanıtmaz?",
     "secenekler": [
-      "Kimliğin izinsiz kullanılması",
-      "Kişisel veri",
-      "Gizlilik",
-      "Zararlı dosya riski"
+      "Bir öğrencinin ev adresi",
+      "«Kulübümüzde 18 üye var.»",
+      "Bir öğrencinin yüz fotoğrafı",
+      "«Ayşe Kaya, 5/B»"
     ],
     "dogru": 1,
-    "aciklama": "Yüz, okul ve başka ayrıntılar kişinin tanınmasını sağlayabilir."
+    "aciklama": "Kimseyle eşleşmeyen toplam sayı genellikle kişiyi tanıtmaz."
   },
   {
-    "soru": "Bir kayıt formunda yalnız kitap sayısı istenmiş, isim alanı eklenmiyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "soru": "Kitap kulübü kayıt formunda ad, sınıf, kimlik numarası ve ev konumu isteniyor. Kulüp için hangileri çıkarılmalıdır?",
     "secenekler": [
-      "Gereksiz veriyi çıkarma",
-      "Kullanılabilirlik",
-      "Kişisel veri",
-      "Çevrim içi emniyet"
+      "Sınıf ve kimlik numarası",
+      "Ad ve ev konumu",
+      "Kimlik numarası ve ev konumu",
+      "Ad ve sınıf"
     ],
-    "dogru": 0,
-    "aciklama": "Amaca toplam sayı yettiğinde kimliği tanıtan bilgiye gerek yoktur."
+    "dogru": 2,
+    "aciklama": "İş için gerekmeyen kişisel veri alınmaz."
   },
   {
-    "soru": "Bir sınıf listesi sadece görevli öğretmene açık tutuluyor. Bu olay hangi işlevi örnekler?",
+    "soru": "Sınıfın not listesi yanlışlıkla bağlantıyı bilen herkese açılmış. Güvenliğin hangi yönü bozulmuştur?",
     "secenekler": [
-      "Kişisel veri",
-      "Gizlilik",
+      "Parola uzunluğu",
       "Kullanılabilirlik",
-      "Çevrim içi emniyet"
-    ],
-    "dogru": 1,
-    "aciklama": "Gizlilik, yetkisiz okumayı engellemeye yönelir."
-  },
-  {
-    "soru": "Yazılı notlar yetkisiz değişiklikten korunuyor ve sürüm kaydı tutuluyor. Sonucu incelerken hangi başlığı kullanırsın?",
-    "secenekler": [
-      "İki aşamalı doğrulama",
       "Bütünlük",
-      "Doğrulama kodunu koruma",
-      "Kullanılabilirlik"
-    ],
-    "dogru": 1,
-    "aciklama": "Verinin doğruluğunun korunması bütünlükle ilgilidir."
-  },
-  {
-    "soru": "İnternet kesilince öğretmen yerel ders kopyasını açabiliyor. Bu açıklamaya hangi etiket daha uygun?",
-    "secenekler": [
-      "Kullanılabilirlik",
-      "Doğrulama kodunu koruma",
-      "Gereksiz veriyi çıkarma",
-      "Uzun ve farklı parola"
-    ],
-    "dogru": 0,
-    "aciklama": "Yetkili erişimin sürdürülebilmesi kullanılabilirliği destekler."
-  },
-  {
-    "soru": "İki hesapta aynı parolayı kullanmaktan vazgeçiyorsun. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
-    "secenekler": [
-      "Bağımsız kanaldan doğrulama",
-      "İki aşamalı doğrulama",
-      "Uzun ve farklı parola",
-      "Doğrulama kodunu koruma"
-    ],
-    "dogru": 2,
-    "aciklama": "Bir hesaptaki sızıntı diğer hesaba aynı parolayla erişimi kolaylaştırmaz."
-  },
-  {
-    "soru": "Okul hesabında parolanın ardından kullanıcı onay cihazıyla doğrulama yapıyor. Örneği açıklayan en uygun kavram hangisidir?",
-    "secenekler": [
-      "Doğrulama kodunu koruma",
-      "Kullanılabilirlik",
-      "İki aşamalı doğrulama",
-      "Kimlik avını fark etme"
-    ],
-    "dogru": 2,
-    "aciklama": "Ek doğrulama, parolayı tek başına yeterli olmaktan çıkarabilir."
-  },
-  {
-    "soru": "Bir oyun sohbetindeki kullanıcı SMS kodunu isteyince öğrenci paylaşmıyor. Bu olay hangi işlevi örnekler?",
-    "secenekler": [
-      "Doğrulama kodunu koruma",
-      "Uygulama izinleri",
-      "İki aşamalı doğrulama",
-      "Kullanılabilirlik"
-    ],
-    "dogru": 0,
-    "aciklama": "Kod bir hesabın giriş adımıdır ve başkasına verilmez."
-  },
-  {
-    "soru": "«Hemen mesajdaki düğmeye basıp şifreni yaz» diyen kurgusal bir uyarı geliyor. Sonucu incelerken hangi başlığı kullanırsın?",
-    "secenekler": [
-      "Uygulama izinleri",
-      "Kimlik avını fark etme",
-      "Bağımsız kanaldan doğrulama",
-      "Uzun ve farklı parola"
-    ],
-    "dogru": 1,
-    "aciklama": "Baskı, bağlantı ve gizli bilgi isteği durup doğrulamayı gerektirir."
-  },
-  {
-    "soru": "Bir mesajı açmadan öğretmenine bilinen okul numarasından ulaşıyorsun. Bu açıklamaya hangi etiket daha uygun?",
-    "secenekler": [
-      "Kimliğin izinsiz kullanılması",
-      "Kimlik avını fark etme",
-      "Bağımsız kanaldan doğrulama",
-      "Güncelleme"
-    ],
-    "dogru": 2,
-    "aciklama": "Mesajın içindeki iletişim bilgisi yerine eskiden tanınan yol kullanılır."
-  },
-  {
-    "soru": "Okul görevlisi cihazdaki programı doğrulanmış resmî mağazadan yeniliyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
-    "secenekler": [
-      "Bağımsız kanaldan doğrulama",
-      "Kişisel veri",
-      "Güncelleme",
-      "Kimliğin izinsiz kullanılması"
-    ],
-    "dogru": 2,
-    "aciklama": "Güncellemeler güvenlik ve çalışma sorunlarının düzeltilmesini sağlayabilir."
-  },
-  {
-    "soru": "Bir hesap makinesi konum isteyince öğrencinin yetişkini ayarı ve ihtiyacı kontrol ediyor. Örneği açıklayan en uygun kavram hangisidir?",
-    "secenekler": [
-      "Zararlı dosya riski",
-      "Kimliğin izinsiz kullanılması",
-      "Gereksiz veriyi çıkarma",
-      "Uygulama izinleri"
-    ],
-    "dogru": 3,
-    "aciklama": "Uygulama istenen izne gerçekten gerek duyuyor mu diye bakmak önemlidir."
-  },
-  {
-    "soru": "Kampanya mesajında kaynağı belirsiz bir dosya eki görüyorsun. Bu olay hangi işlevi örnekler?",
-    "secenekler": [
-      "Zararlı dosya riski",
-      "Kimlik avını fark etme",
-      "Kişisel veri",
       "Gizlilik"
     ],
-    "dogru": 0,
-    "aciklama": "Güvenilmeyen eki açmadan yetişkine danışmak gerekir."
-  },
-  {
-    "soru": "Arkadaşının adıyla açılmış ama ona ait olmayan hesap mesaj gönderiyor. Sonucu incelerken hangi başlığı kullanırsın?",
-    "secenekler": [
-      "Gereksiz veriyi çıkarma",
-      "Bütünlük",
-      "Gizlilik",
-      "Kimliğin izinsiz kullanılması"
-    ],
     "dogru": 3,
-    "aciklama": "Taklit hesabı doğrulamak ve güvenli bildirim yapmak gerekir."
+    "aciklama": "Bilgiyi yetkisiz kişiler görebiliyor."
   },
   {
-    "soru": "Bir çocuk şiddet içeren tehdit mesajı alınca güvendiği büyüğe başvuruyor. Bu açıklamaya hangi etiket daha uygun?",
+    "soru": "Bir yarışma puanı kimseye haber verilmeden 60’tan 90’a değiştirilmiş. Hangi yön bozulmuştur?",
     "secenekler": [
-      "Çevrim içi emniyet",
-      "Gizlilik",
       "Güncelleme",
+      "Gizlilik",
+      "Kullanılabilirlik",
       "Bütünlük"
     ],
+    "dogru": 3,
+    "aciklama": "Bilgi izinsiz değiştirilmiştir."
+  },
+  {
+    "soru": "Sınav sabahı ödev sistemi açılmadığı için öğrenciler dosyalarına ulaşamıyor. Hangi yön etkilenmiştir?",
+    "secenekler": [
+      "Kimlik doğrulama kodu",
+      "Kullanılabilirlik",
+      "Gizlilik",
+      "Bütünlük"
+    ],
+    "dogru": 1,
+    "aciklama": "İzinli kişiler gerektiği anda bilgiye ulaşamıyor."
+  },
+  {
+    "soru": "Parola seçimi için hangi yaklaşım en güvenlidir?",
+    "secenekler": [
+      "Bütün hesaplarda aynı kısa parola",
+      "Her hesapta uzun ve farklı parola",
+      "Ad ve doğum yılından parola",
+      "Okul numarasını parola yapmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Uzun ve ayrı parolalar tahmini ve yayılan zararı azaltır."
+  },
+  {
+    "soru": "Parolasını öğrenen biri Eda’nın hesabına girmeye çalışıyor ama telefona gelen ikinci onayı veremiyor. Hangi önlem işe yaradı?",
+    "secenekler": [
+      "Gizli gezinti penceresi",
+      "Büyük ekran kullanımı",
+      "Dosyayı sıkıştırma",
+      "İki aşamalı doğrulama"
+    ],
+    "dogru": 3,
+    "aciklama": "Parolaya ek doğrulama girişi engelleyebilir."
+  },
+  {
+    "soru": "Arkadaşın «Telefonuma yanlışlıkla senin kodun gitmiş olabilir, bana okur musun?» diye yazıyor. Ne yaparsın?",
+    "secenekler": [
+      "Yalnız ilk üç rakamını yazarım",
+      "Arkadaşım olduğu için kodu gönderirim",
+      "Kodu paylaşmam, yetişkine haber veririm",
+      "Kodun fotoğrafını yollarım"
+    ],
+    "dogru": 2,
+    "aciklama": "Tek kullanımlık kod kimseyle paylaşılmaz."
+  },
+  {
+    "soru": "Hangi ileti kimlik avı belirtisi taşır?",
+    "secenekler": [
+      "«Kitabını cuma günü geri getirmeyi unutma.»",
+      "«Yarınki ders programı okul panosuna asıldı.»",
+      "«10 dakikada parolanı yazmazsan hesabın silinir!»",
+      "«Gezi için saat 9’da okul kapısındayız.»"
+    ],
+    "dogru": 2,
+    "aciklama": "Acele ettirip bilgi isteyen ileti şüphelidir."
+  },
+  {
+    "soru": "Banka veya okul adına gelen şüpheli mesajda bir numara var. Doğrulamak için ne yapılır?",
+    "secenekler": [
+      "Mesajdaki bağlantı açılır",
+      "Mesajdaki numara hemen aranır",
+      "Mesaja bilgiler yazılıp sorulur",
+      "Önceden bilinen resmî numara aranır"
+    ],
+    "dogru": 3,
+    "aciklama": "Doğrulama bağımsız ve bilinen kanaldan yapılır."
+  },
+  {
+    "soru": "Tabletin işletim sistemi güncelleme bildirimi veriyor. Uygun davranış hangisidir?",
+    "secenekler": [
+      "İnternetten bulunan «hızlandırıcı»yı kurmak",
+      "Resmî yoldan yetişkinle güncellemek",
+      "Bildirimi sürekli kapatıp unutmak",
+      "Güncelleme için parolayı gruba yazmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Güncellemeler güvenlik düzeltmeleri içerir; onaylı kaynaktan yapılır."
+  },
+  {
+    "soru": "Bir el feneri uygulaması rehberine ve mikrofonuna erişmek istiyor. Doğru karar hangisidir?",
+    "secenekler": [
+      "Gereksiz izinleri vermemek",
+      "Bütün izinleri onaylamak",
+      "Mikrofonu sürekli açık tutmak",
+      "Rehbere yalan kişiler eklemek"
+    ],
     "dogru": 0,
-    "aciklama": "Temel risk dosyadan önce kişinin güvenliğidir."
+    "aciklama": "İzinler uygulamanın gerçek işiyle uyumlu olmalıdır."
+  },
+  {
+    "soru": "Tanımadığın biri «fotoğraflarımız» adlı bir program dosyası gönderdi. En güvenli davranış hangisidir?",
+    "secenekler": [
+      "Açmadan yetişkine göstermek",
+      "Adını değiştirip açmak",
+      "Merak edip hemen çalıştırmak",
+      "Arkadaşına iletip ona açtırmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Tanınmayan dosya zararlı yazılım taşıyabilir."
+  },
+  {
+    "soru": "Birisi Kaan’ın adı ve fotoğrafıyla profil açıp arkadaşlarından para istiyor. Bu olay nedir?",
+    "secenekler": [
+      "Dosyanın yedeklenmesi",
+      "Kaan’ın veri azaltması",
+      "Kimliğinin izinsiz kullanılması",
+      "Uygulamanın yeni sürüme güncellenmesi"
+    ],
+    "dogru": 2,
+    "aciklama": "Başkasının kimliğiyle davranmak kimliğe zarar verir; yetişkine bildirilir."
+  },
+  {
+    "soru": "Oyun sohbetinde tanımadığın biri buluşmak istiyor ve ailene söylememeni istiyor. Ne yapmalısın?",
+    "secenekler": [
+      "Konuşmayı bırakıp hemen yetişkine söylemelisin",
+      "Sırrı tutup önce buluşma yerini ayrıntılı sormalısın",
+      "Fotoğrafını gönderip tanışmalısın",
+      "Yalnız ev adresini verip beklemelisin"
+    ],
+    "dogru": 0,
+    "aciklama": "Gizlilik isteyen ve buluşma öneren yabancı ciddi bir emniyet uyarısıdır."
   },
   {
     "soru": "Bir kurgusal oyun ödül mesajında tanıdık logo var, bağlantı başka bir alan adı gösteriyor ve kısa sürede kod isteniyor. Hangi karar gerekçelidir?",

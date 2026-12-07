@@ -190,7 +190,7 @@
     var TEST_HTML = true;
     var TEST_SORULARI = [
   {
-    "soru": "Kurala göre üretilmesi gereken sonuç Hangi kavramı tarif eder?",
+    "soru": "Kurala göre üretilmesi gereken sonuç: Hangi kavramı tarif eder?",
     "secenekler": [
       "Beklenen çıktı",
       "Normal durum",
@@ -201,7 +201,7 @@
     "aciklama": "Kurala göre üretilmesi gereken sonuç. Sonuç program çalıştırılmadan kuraldan elde edilir."
   },
   {
-    "soru": "Yürütülen programın verdiği sonuç Rehberde hangi başlık altında yer alır?",
+    "soru": "Yürütülen programın verdiği sonuç: Rehberde hangi başlık altında yer alır?",
     "secenekler": [
       "Gerçekleşen çıktı",
       "Normal durum",
@@ -212,18 +212,18 @@
     "aciklama": "Yürütülen programın verdiği sonuç. Bu kayıt programın gerçekte ne yaptığını gösterir."
   },
   {
-    "soru": "Uygulamada sık rastlanan geçerli örnek Hangi terimle karşılanır?",
+    "soru": "Uygulamada sık rastlanan geçerli örnek: Hangi terimle karşılanır?",
     "secenekler": [
       "Girdi doğrulama",
       "Sınır durumu",
-      "Güvenli kurgu verisi",
+      "Geçersiz girdi",
       "Normal durum"
     ],
     "dogru": 3,
-    "aciklama": "Uygulamada sık rastlanan geçerli örnek. Örnek geçerlidir ve karar çizgisinden uzaktadır."
+    "aciklama": "Normal durum, izin verilen girdiler arasından sık karşılaşılan bir örnektir. Örneğin 0–100 arasında puan kabul eden bir sistemde 50 puanla deneme yapılabilir. 0 ve 100 gibi uç değerleri denemek ise sınır durumlarını incelemektir."
   },
   {
-    "soru": "Kuralın iki tarafını ayıran sınırdaki veya bitişiğindeki örnek Hangi kavramı tarif eder?",
+    "soru": "Kuralın iki tarafını ayıran sınırdaki veya bitişiğindeki örnek: Hangi kavramı tarif eder?",
     "secenekler": [
       "Döngü sınırı hatası",
       "Karar koşulu hatası",
@@ -234,7 +234,7 @@
     "aciklama": "Kuralın iki tarafını ayıran sınırdaki veya bitişiğindeki örnek. Eşitlik şartının dahil olup olmadığı görünür."
   },
   {
-    "soru": "Bir problemde kabul edilmemesi gereken tür veya değer Rehberde hangi başlık altında yer alır?",
+    "soru": "Bir problemde kabul edilmemesi gereken tür veya değer: Rehberde hangi başlık altında yer alır?",
     "secenekler": [
       "Normal durum",
       "Geçersiz girdi",
@@ -245,7 +245,7 @@
     "aciklama": "Bir problemde kabul edilmemesi gereken tür veya değer. Kitap adedi negatif olamaz, program durumu ele almalıdır."
   },
   {
-    "soru": "Karşılaştırmanın veya şartın yanlış yazılması Hangi terimle karşılanır?",
+    "soru": "Karşılaştırmanın veya şartın yanlış yazılması: Hangi terimle karşılanır?",
     "secenekler": [
       "Sınır durumu",
       "Normal durum",
@@ -256,7 +256,7 @@
     "aciklama": "Karşılaştırmanın veya şartın yanlış yazılması. Eşitlik eksik kaldığında sınırdaki sonuç değişir."
   },
   {
-    "soru": "Gerekli adımların yanlış sırayla yapılması Hangi kavramı tarif eder?",
+    "soru": "Gerekli adımların yanlış sırayla yapılması: Hangi kavramı tarif eder?",
     "secenekler": [
       "Sıra hatası",
       "Hata ayıklama",
@@ -267,7 +267,7 @@
     "aciklama": "Gerekli adımların yanlış sırayla yapılması. Çıktı bir işlem tamamlanmadan yazılmıştır."
   },
   {
-    "soru": "Verinin türünü ve aralığını işlemden önce kontrol etme Rehberde hangi başlık altında yer alır?",
+    "soru": "Verinin türünü ve aralığını işlemden önce kontrol etme: Rehberde hangi başlık altında yer alır?",
     "secenekler": [
       "İzleme tablosu",
       "Sınır durumu",
@@ -278,7 +278,7 @@
     "aciklama": "Verinin türünü ve aralığını işlemden önce kontrol etme. Yanlış girdinin hesaplamaya girmesi önlenir."
   },
   {
-    "soru": "Tekrarın bir eksik, fazla veya durmaksızın sürmesi Hangi terimle karşılanır?",
+    "soru": "Tekrarın bir eksik, fazla veya durmaksızın sürmesi: Hangi terimle karşılanır?",
     "secenekler": [
       "Döngü sınırı hatası",
       "Sıra hatası",
@@ -289,7 +289,7 @@
     "aciklama": "Tekrarın bir eksik, fazla veya durmaksızın sürmesi. Tekrar sayısı veya durma şartı doğru değildir."
   },
   {
-    "soru": "Her adımda değer ve kararın not edildiği çizelge Hangi kavramı tarif eder?",
+    "soru": "Her adımda değer ve kararın not edildiği çizelge: Hangi kavramı tarif eder?",
     "secenekler": [
       "Hata ayıklama",
       "İzleme tablosu",
@@ -300,7 +300,7 @@
     "aciklama": "Her adımda değer ve kararın not edildiği çizelge. Değişikliğin hangi adımda oluştuğu görünür."
   },
   {
-    "soru": "Yanlış davranışın nedenini bulup düzeltme Rehberde hangi başlık altında yer alır?",
+    "soru": "Yanlış davranışın nedenini bulup düzeltme: Rehberde hangi başlık altında yer alır?",
     "secenekler": [
       "Döngü sınırı hatası",
       "Hata ayıklama",
@@ -311,7 +311,7 @@
     "aciklama": "Yanlış davranışın nedenini bulup düzeltme. Neden anlaşılırsa hedefli değişiklik yapılabilir."
   },
   {
-    "soru": "Girdi, beklenen ve gerçekleşen sonucu aktaran açıklama Hangi terimle karşılanır?",
+    "soru": "Girdi, beklenen ve gerçekleşen sonucu aktaran açıklama: Hangi terimle karşılanır?",
     "secenekler": [
       "Yeniden sınama",
       "Güvenli kurgu verisi",
@@ -322,7 +322,7 @@
     "aciklama": "Girdi, beklenen ve gerçekleşen sonucu aktaran açıklama. Tekrarlanabilir veri, sorunun yerini bulmaya yardım eder."
   },
   {
-    "soru": "Düzeltmeden sonra örnekleri tekrar yürütme Hangi kavramı tarif eder?",
+    "soru": "Düzeltmeden sonra örnekleri tekrar yürütme: Hangi kavramı tarif eder?",
     "secenekler": [
       "Gerçekleşen çıktı",
       "Somut geri bildirim",
@@ -333,18 +333,18 @@
     "aciklama": "Düzeltmeden sonra örnekleri tekrar yürütme. Değişiklik sınırı ve önce çalışan örnekleri korumalıdır."
   },
   {
-    "soru": "Bir seferde yalnız bir nedeni değiştirip etkisini gözleme Rehberde hangi başlık altında yer alır?",
+    "soru": "Bir seferde yalnız bir nedeni değiştirip etkisini gözleme: Rehberde hangi başlık altında yer alır?",
     "secenekler": [
       "Tek değişiklikle inceleme",
       "Yeniden sınama",
-      "Normal durum",
+      "Normal durum denemesi",
       "Beklenen çıktı"
     ],
     "dogru": 0,
     "aciklama": "Bir seferde yalnız bir nedeni değiştirip etkisini gözleme. Etkisi hangi değişiklikten geldiği izlenebilir kalır."
   },
   {
-    "soru": "Gerçek öğrenci bilgisi yerine hayal edilmiş kayıt kullanma Hangi terimle karşılanır?",
+    "soru": "Gerçek öğrenci bilgisi yerine hayal edilmiş kayıt kullanma: Hangi terimle karşılanır?",
     "secenekler": [
       "Geçersiz girdi",
       "Normal durum",
@@ -355,169 +355,169 @@
     "aciklama": "Gerçek öğrenci bilgisi yerine hayal edilmiş kayıt kullanma. Sınama gerçek kişisel veri gerektirmeden yapılabilir."
   },
   {
-    "soru": "Öğrenci «5 ve üstü» kuralında 5 için rozet çıkması gerektiğini not ediyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
+    "soru": "Program iki sayıyı toplayacak. 4 ve 5 girildiğinde ekranda 20 görülüyor. Beklenen çıktı nedir?",
     "secenekler": [
-      "Normal durum",
-      "Beklenen çıktı",
-      "Yeniden sınama",
-      "Gerçekleşen çıktı"
+      "45",
+      "1",
+      "20",
+      "9"
     ],
-    "dogru": 1,
-    "aciklama": "Sonuç program çalıştırılmadan kuraldan elde edilir."
+    "dogru": 3,
+    "aciklama": "Toplama kuralına göre 4 + 5 = 9 olmalıdır."
   },
   {
-    "soru": "Kurala 5 girilince ekranda rozet görünmediğini kaydediyorsun. Örneği açıklayan en uygun kavram hangisidir?",
+    "soru": "Aynı toplama programında 4 ve 5 için 20 yazdı. 20 hangi addaki sonuçtur ve ne düşündürür?",
     "secenekler": [
-      "Normal durum",
-      "Gerçekleşen çıktı",
-      "Beklenen çıktı",
-      "Geçersiz girdi"
+      "Sınır durumu; hata aramaya gerek yok",
+      "Gerçekleşen çıktı; çarpma yapılıyor olabilir",
+      "Girdi; sayılar yanlış yazılmış olmalı",
+      "Beklenen çıktı; program toplama işini doğru yapıyor"
     ],
     "dogru": 1,
-    "aciklama": "Bu kayıt programın gerçekte ne yaptığını gösterir."
+    "aciklama": "4 × 5 = 20 olduğundan işlem yanlış seçilmiş olabilir."
   },
   {
-    "soru": "5 ve üzeri eşik kullanılan programda 12 gibi bir sayı deneniyor. Bu olay hangi işlevi örnekler?",
+    "soru": "Sinema bileti programı yaş alıyor. Hangisi normal durum örneğidir?",
     "secenekler": [
-      "Normal durum",
-      "Sınır durumu",
-      "Güvenli kurgu verisi",
-      "Girdi doğrulama"
+      "«elma»",
+      "-3",
+      "5000",
+      "11"
+    ],
+    "dogru": 3,
+    "aciklama": "Sık karşılaşılan geçerli bir yaş normal durumdur."
+  },
+  {
+    "soru": "«12 yaş ve altı indirimli» kuralı için sınır çevresini en iyi hangi üç değer sınar?",
+    "secenekler": [
+      "11, 12, 13",
+      "2, 4, 6",
+      "1, 5, 9",
+      "20, 30, 40"
     ],
     "dogru": 0,
-    "aciklama": "Örnek geçerlidir ve karar çizgisinden uzaktadır."
+    "aciklama": "Sınır ve bitişiğindeki değerler karşılaştırma hatasını gösterir."
   },
   {
-    "soru": "Ücretsiz giriş 10 ve altı yaşlara verilirken tam 10 yaş deneniyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "soru": "1 ile 100 arasında sayı isteyen programa hangisi girilirse uyarı vermesi beklenir?",
     "secenekler": [
-      "Döngü sınırı hatası",
-      "Karar koşulu hatası",
-      "Sınır durumu",
-      "Normal durum"
+      "50",
+      "1",
+      "150",
+      "100"
     ],
     "dogru": 2,
-    "aciklama": "Eşitlik şartının dahil olup olmadığı görünür."
+    "aciklama": "150 kabul edilen aralığın dışındadır."
   },
   {
-    "soru": "Kitap sayısına eksi bir değer giriliyor. Bu açıklamaya hangi etiket daha uygun?",
+    "soru": "Kural «sıcaklık 30’dan büyükse uyar». Programa «30 ve büyükse» yazılmış. Hangi girdi hatayı gösterir?",
     "secenekler": [
-      "Geçersiz girdi",
-      "Normal durum",
-      "Karar koşulu hatası",
-      "Gerçekleşen çıktı"
-    ],
-    "dogru": 0,
-    "aciklama": "Kitap adedi negatif olamaz, program durumu ele almalıdır."
-  },
-  {
-    "soru": "«5 ve üstü» yerine «5’ten büyük» kullanılan program tam 5’te yanılıyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
-    "secenekler": [
-      "Normal durum",
-      "Karar koşulu hatası",
-      "Sıra hatası",
-      "Sınır durumu"
+      "25",
+      "30",
+      "35",
+      "40"
     ],
     "dogru": 1,
-    "aciklama": "Eşitlik eksik kaldığında sınırdaki sonuç değişir."
+    "aciklama": "Yalnız 30’da beklenen ve gerçekleşen sonuç farklı olur."
   },
   {
-    "soru": "Toplamı ekrana gösterdikten sonra son ürün bedeli ekleniyor. Örneği açıklayan en uygun kavram hangisidir?",
+    "soru": "Tost tarifi algoritması: «ekmeği kızart → peyniri koy → ekmeği dilimle». Ne tür hata vardır?",
     "secenekler": [
-      "Hata ayıklama",
-      "Karar koşulu hatası",
-      "Döngü sınırı hatası",
-      "Sıra hatası"
-    ],
-    "dogru": 3,
-    "aciklama": "Çıktı bir işlem tamamlanmadan yazılmıştır."
-  },
-  {
-    "soru": "Sistem kitap sayısının sayı ve sıfır ya da daha büyük olup olmadığını soruyor. Bu olay hangi işlevi örnekler?",
-    "secenekler": [
-      "Sınır durumu",
-      "İzleme tablosu",
-      "Yeniden sınama",
-      "Girdi doğrulama"
-    ],
-    "dogru": 3,
-    "aciklama": "Yanlış girdinin hesaplamaya girmesi önlenir."
-  },
-  {
-    "soru": "Beş kart işleneceğine sayaç yalnız dördünü ele alıyor. Sonucu incelerken hangi başlığı kullanırsın?",
-    "secenekler": [
-      "Karar koşulu hatası",
-      "Döngü sınırı hatası",
+      "Girdi türü hatası",
+      "Yedekleme hatası",
       "Sıra hatası",
-      "Yeniden sınama"
-    ],
-    "dogru": 1,
-    "aciklama": "Tekrar sayısı veya durma şartı doğru değildir."
-  },
-  {
-    "soru": "Öğrenci başlangıç ve iki artış sonrası sayacı satır satır yazıyor. Bu açıklamaya hangi etiket daha uygun?",
-    "secenekler": [
-      "Karar koşulu hatası",
-      "Sıra hatası",
-      "Hata ayıklama",
-      "İzleme tablosu"
-    ],
-    "dogru": 3,
-    "aciklama": "Değişikliğin hangi adımda oluştuğu görünür."
-  },
-  {
-    "soru": "Koşulda yanlış işaret fark edilip yalnız ilgili satır düzeltiliyor. Bu ihtiyaç için hangi seçeneğe yönelmelisin?",
-    "secenekler": [
-      "Sıra hatası",
-      "Hata ayıklama",
-      "Döngü sınırı hatası",
-      "Yeniden sınama"
-    ],
-    "dogru": 1,
-    "aciklama": "Neden anlaşılırsa hedefli değişiklik yapılabilir."
-  },
-  {
-    "soru": "Akran «10 girince ücret istedi, oysa kural 10’u ücretsiz sayıyor» diyor. Örneği açıklayan en uygun kavram hangisidir?",
-    "secenekler": [
-      "Hata ayıklama",
-      "Yeniden sınama",
-      "Güvenli kurgu verisi",
-      "Somut geri bildirim"
-    ],
-    "dogru": 3,
-    "aciklama": "Tekrarlanabilir veri, sorunun yerini bulmaya yardım eder."
-  },
-  {
-    "soru": "Yeni koşulun ardından 4, 5 ve 6 tekrar deneniyor. Bu olay hangi işlevi örnekler?",
-    "secenekler": [
-      "Somut geri bildirim",
-      "Normal durum",
-      "Yeniden sınama",
-      "Gerçekleşen çıktı"
+      "Veri kotası hatası"
     ],
     "dogru": 2,
-    "aciklama": "Değişiklik sınırı ve önce çalışan örnekleri korumalıdır."
+    "aciklama": "Dilimleme, kızartmadan önce yapılmalıdır."
   },
   {
-    "soru": "Önce koşulu düzeltip sonucu kaydeden ekip, diğer komutlara dokunmuyor. Sonucu incelerken hangi başlığı kullanırsın?",
+    "soru": "Program yaş yerine «yedi» yazısını alınca duruyor. Hangi ekleme sorunu önler?",
     "secenekler": [
-      "Tek değişiklikle inceleme",
-      "Beklenen çıktı",
-      "Normal durum",
-      "Yeniden sınama"
+      "İşlemden önce sayı girildiğini denetlemek",
+      "Aynı hesabı iki kez yaptırmak",
+      "Programa yeni bir renk eklemek",
+      "Sonucu ekranda daha büyük ve renkli göstermek"
     ],
     "dogru": 0,
-    "aciklama": "Etkisi hangi değişiklikten geldiği izlenebilir kalır."
+    "aciklama": "Girdi doğrulama tür ve aralığı kontrol eder."
   },
   {
-    "soru": "Okul kimliği yerine «Örnek A» ile beklenen çıktılar deneniyor. Bu açıklamaya hangi etiket daha uygun?",
+    "soru": "1’den 5’e kadar yazdıracak döngü ekrana 1 2 3 4 gösteriyor. Sorun nedir?",
     "secenekler": [
-      "Tek değişiklikle inceleme",
-      "Güvenli kurgu verisi",
-      "Geçersiz girdi",
-      "Normal durum"
+      "Döngü bir tur eksik çalışıyor",
+      "Döngü bir tur fazla çalışıyor",
+      "Döngü hiç başlamıyor",
+      "Sayılar ters sırada yazılıyor"
+    ],
+    "dogru": 0,
+    "aciklama": "Son değer olan 5 yazılmadan döngü bitmiş."
+  },
+  {
+    "soru": "Toplam 0’dan başlıyor; sırayla 3, 4, 2 ekleniyor. İzleme tablosunda toplam sütunu nasıl ilerler?",
+    "secenekler": [
+      "3, 4, 2",
+      "3, 7, 9",
+      "7, 9, 12",
+      "0, 3, 4"
     ],
     "dogru": 1,
-    "aciklama": "Sınama gerçek kişisel veri gerektirmeden yapılabilir."
+    "aciklama": "Her adımda önceki toplama yeni sayı eklenir."
+  },
+  {
+    "soru": "Puan hesabı yanlış çıkıyor. Hata ayıklamaya nasıl başlamak uygundur?",
+    "secenekler": [
+      "Hatayı görmezden gelip paylaşmak",
+      "Yalnız ekrandaki yazı rengini değiştirmek",
+      "Bütün blokları silip rastgele dizmek",
+      "Girdi, koşul ve işlemi sırayla incelemek"
+    ],
+    "dogru": 3,
+    "aciklama": "Hata ayıklama yanlış davranışın nedenini arar."
+  },
+  {
+    "soru": "Arkadaşının programındaki hatayı bildireceksin. Hangi not en yararlıdır?",
+    "secenekler": [
+      "«Programın hiç olmamış bence.»",
+      "«Bir yerde bir sorun var galiba.»",
+      "«8 girdim, çift beklerken tek yazdı.»",
+      "«Daha iyi yapabilirdin aslında.»"
+    ],
+    "dogru": 2,
+    "aciklama": "Girdi, beklenen ve görülen sonuç hatayı yeniden bulmayı sağlar."
+  },
+  {
+    "soru": "Koşulu düzelttin; hata veren 10 değeri artık doğru. Sıradaki adım nedir?",
+    "secenekler": [
+      "Hemen teslim edip örnekleri silmek",
+      "Yalnız 10 değerini tekrar tekrar girmek",
+      "Koşulu bir kez daha rastgele değiştirmek",
+      "Önceki bütün örnekleri yeniden denemek"
+    ],
+    "dogru": 3,
+    "aciklama": "Düzeltme, önceden doğru çalışanı bozmamış olmalıdır."
+  },
+  {
+    "soru": "Ekip aynı anda koşulu, sayacı ve mesajı değiştirdi; program düzeldi ama neyin işe yaradığını bilmiyor. Ne yapmalıydı?",
+    "secenekler": [
+      "Her seferinde tek şeyi değiştirip denemeliydi",
+      "Beklenen çıktıyı hiç yazmadan denemeye başlamalıydı",
+      "Hiç örnek çalıştırmadan düzeltmeliydi",
+      "Dört değişikliği birden yapmalıydı"
+    ],
+    "dogru": 0,
+    "aciklama": "Tek değişiklik, etkisini gözlemeyi sağlar."
+  },
+  {
+    "soru": "Not ortalaması programını sınamak için hangi veri uygundur?",
+    "secenekler": [
+      "Öğretmenin hesap parolası",
+      "Hayalî «Öğrenci A: 70, 80» kaydı",
+      "Gerçek bir öğrencinin adı ve numarası",
+      "Sınıf arkadaşının gerçek notları"
+    ],
+    "dogru": 1,
+    "aciklama": "Sınamada gerçek kişisel veri yerine kurgu veri kullanılır."
   },
   {
     "soru": "Bir sistem «0 ve üstü sayıyı kabul et» kuralında 0’ı reddediyor. 1’i kabul ediyor, eksi 1’i reddediyor. Olası sorun nedir?",
@@ -786,9 +786,9 @@
   {
     "soru": "Bir öğrenci «bence bozuk» diyor. Diğeri «5 girince olmalıydı ama 0 gördüm» diyor.\nDaha ayrıntılı inceleme için hangi araç kullanılır?",
     "secenekler": [
-      "Güvenli kurgu verisi",
+      "Akış şeması",
       "İzleme tablosu",
-      "Girdi doğrulama",
+      "Blok paleti",
       "Sınır durumu"
     ],
     "dogru": 1,
