@@ -221,7 +221,7 @@
   <script>
     document.querySelectorAll('.sk-ac').forEach(function (d) {
       d.addEventListener('toggle', function () {
-        if (!d.open) return;
+        if (!d.open || d.hasAttribute('data-geri')) return;   // yenilemede konum korunur
         var ust = d.getBoundingClientRect().top;
         if (ust < 70 || ust > window.innerHeight * .45) d.scrollIntoView({ block: 'start' });
       });

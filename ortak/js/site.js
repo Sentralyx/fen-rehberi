@@ -113,6 +113,49 @@
   }
 })();
 
+// «Yukarı Çık»: yalnız uzun sayfada ve biraz aşağı inildiğinde görünür
+(function () {
+  var dugme = document.createElement("button");
+  dugme.type = "button";
+  dugme.className = "yukari-cik";
+  dugme.setAttribute("aria-label", "Yukarı çık");
+  dugme.title = "Yukarı çık";
+  dugme.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
+  dugme.addEventListener("click", function () {
+    var sade = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: sade ? "auto" : "smooth" });
+  });
+  document.body.appendChild(dugme);
+  function guncelle() {
+    var uzun = document.documentElement.scrollHeight > window.innerHeight * 2;
+    dugme.classList.toggle("acik", uzun && window.pageYOffset > 500);
+  }
+  window.addEventListener("scroll", guncelle, { passive: true });
+  window.addEventListener("resize", guncelle);
+  guncelle();
+})();
+
+// Açılır ders kartları (sınıf ekranı): açık ders adrese yazılır; yenileyince ve geri dönünce aynı ders açık kalır
+(function () {
+  var kartlar = Array.prototype.slice.call(document.querySelectorAll("details.sk-ac, details.k-ders"));
+  if (!kartlar.length) return;
+  function anahtar(d) {
+    var bag = d.querySelector(".k-tumu a");           // «… sayfası» bağlantısı: /ortaokul/<ders>/<n>-sinif/
+    var parca = bag ? bag.getAttribute("href").split("/").filter(Boolean) : [];
+    return "#ders-" + (parca[1] || kartlar.indexOf(d) + 1);
+  }
+  kartlar.forEach(function (d) {
+    if (anahtar(d) === window.location.hash) { d.setAttribute("data-geri", ""); d.open = true; }
+    d.addEventListener("toggle", function () {
+      d.removeAttribute("data-geri");
+      var acik = kartlar.filter(function (k) { return k.open; })[0];
+      var yeni = acik ? anahtar(acik) : "";
+      if (yeni !== window.location.hash && window.history.replaceState)
+        window.history.replaceState(window.history.state, "", window.location.pathname + window.location.search + yeni);
+    });
+  });
+})();
+
 // Merkezi arka plan: sayfanın adresinden en özel tanımı seçer. Kaynak: fen-araclar/arkaplan/
 (function () {
   var TANIM = {"kpss": {"g": {"masaustu": "/ortak/img/arkaplan/kahraman/kpss.webp?v=a4225d71"}, "karartma": 0, "konum": "46% center"}, "lise": {"g": {"masaustu": "/ortak/img/arkaplan/kahraman/lise.webp?v=2aaf79db"}, "karartma": 0, "konum": "42% center"}, "platform": {"g": {"masaustu": "/ortak/img/arkaplan/platform/masaustu.webp?v=15780db7", "mobil": "/ortak/img/arkaplan/platform/mobil.webp?v=ea42328c"}, "karartma": 0, "konum": "12% top"}, "yks": {"g": {"masaustu": "/ortak/img/arkaplan/kahraman/yks.webp?v=929be395"}, "karartma": 0, "konum": "46% center"}};
