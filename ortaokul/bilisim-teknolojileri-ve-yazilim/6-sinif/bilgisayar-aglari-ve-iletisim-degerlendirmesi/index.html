@@ -155,169 +155,169 @@
     var TEST_HTML = true;
     var TEST_SORULARI = [
   {
-    "soru": "Tema değerlendirmesi (İnternette İleri Düzey Arama): “Güneş sistemi” ifadesini tırnak içinde aramak tam ifadeli sonuçları öne çıkarır. Yalnız resmî kurumların içeriklerini aramak için site:meb.gov.tr eklenebilir. Sonuç, başka bir güvenilir kaynakla karşılaştırılmadan bilgi olarak kullanılmaz. Ek görev: Bir bilim konusu için önce geniş, sonra tırnak ve site: filtresi içeren arama yap. Karşılaştırma bilgisi: Bilgiyi kimin yayımladığını gösterir. Bu koşullarda hangi kavramı kullanarak kararını gerekçelendirirsin?",
+    "soru": "Bir öğrenci resmî kurumların sayfalarında “iklim değişikliği” ifadesini aynen aramak istiyor. Hangi sorgu uygundur?",
     "secenekler": [
-      "Tırnak işareti",
-      "Çapraz doğrulama",
-      "Yazar/kurum",
-      "Yayın tarihi"
+      "\"iklim değişikliği\" site:gov.tr",
+      "iklim OR hava site:com",
+      "site:\"iklim\" gov değişikliği",
+      "iklimdeğişikliğigovtr"
     ],
     "dogru": 0,
-    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Tırnak işareti uygundur; belirli sözcük dizisini birlikte aramaya yardım eder."
+    "aciklama": "Tırnak ifadeyi birlikte arar, site: alanı sınırlar."
   },
   {
-    "soru": "Tema değerlendirmesi (İletişim Teknolojileri ve Çeşitleri): Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur. Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir. Ek görev: Canlı toplantıyı eş zamanlı; paylaşılan belge yorumunu farklı zamanlı sınıflandır. Karşılaştırma bilgisi: Mesajın alınmasını veya anlaşılmasını bozan etkidir. Bu koşullarda hangi kavramı kullanarak kararını gerekçelendirirsin?",
+    "soru": "Canlı görüşmede bağlantı sık kopuyor; kararların sonradan da okunması isteniyor. Hangi düzenleme iki sorunu birlikte azaltır?",
+    "secenekler": [
+      "Daha uzun canlı görüşme yapmak",
+      "Gündem ve kararları paylaşılan yazılı belgede tutup yanıtlar için süre tanımak",
+      "Herkesin aynı anda konuşması",
+      "Bağlantı düzelene kadar aynı canlı görüşmeyi uzatıp kararları yine yalnız sözlü olarak duyurmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Farklı zamanlı ve kayıtlı iletişim gürültünün etkisini azaltır."
+  },
+  {
+    "soru": "Proje taslağı e-postasında hangi sıralama doğrudur?",
+    "secenekler": [
+      "Eki ekle, hemen gönder, ardından ayrı iletilerle konuyu, hitabı ve isteğini tamamla",
+      "Ek ekle, konusuz gönder, ertesi gün hitap yaz",
+      "Yalnız dosya adı yazıp herkese gönder",
+      "Alıcıyı yaz, konuyu belirt, hitap et, isteği açıkla, eki kontrol edip gönder"
+    ],
+    "dogru": 3,
+    "aciklama": "Mesajın bölümleri ve kontrol gönderimden önce tamamlanır."
+  },
+  {
+    "soru": "İki öğrenci aynı bilgiyi arıyor. Biri uygun anahtar sözcüklerle ikinci sonuçta buluyor, diğeri onlarca ilgisiz sayfa açıyor. Birincinin üstün olduğu nitelik hangisidir?",
+    "secenekler": [
+      "Tarayıcı geçmişi",
+      "Arama verimliliği",
+      "Yayın tarihi",
+      "İnternet aboneliği"
+    ],
+    "dogru": 1,
+    "aciklama": "İlgili sonuca daha az adımda ulaşmak arama verimliliğidir."
+  },
+  {
+    "soru": "Yönetici 25 öğretmene toplantı gününü soruyor ve herkesin yanıtını istiyor. Bu süreçte öğretmenlerin gönderdiği yanıtlar nedir?",
     "secenekler": [
       "Gürültü",
       "Kanal",
-      "Eş zamanlı iletişim",
-      "Farklı zamanlı iletişim"
-    ],
-    "dogru": 1,
-    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Kanal uygundur; i̇letinin taşındığı araç veya ortamdır."
-  },
-  {
-    "soru": "Tema değerlendirmesi (İletişim Teknolojileri ile Çalışma): Öğretmene proje taslağı gönderen öğrenci konuya ders ve amacı yazar, dosyanın doğru sürümünü ekler, nazik ve kısa bir not oluşturur. Alıcı adresini ve ekin açıldığını göndermeden önce kontrol eder. Ek görev: Gereksiz kişi bilgilerini çıkar; alıcı ve eki kontrol et. Karşılaştırma bilgisi: Yanıt gelmediğinde uygun sürede nazik hatırlatma yapar. Bu koşullarda hangi kavramı kullanarak kararını gerekçelendirirsin?",
-    "secenekler": [
-      "Veri minimizasyonu",
-      "Takip mesajı",
       "Konu satırı",
-      "Alıcı kontrolü"
-    ],
-    "dogru": 3,
-    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Alıcı kontrolü uygundur; gönderim öncesinde adresin doğru olduğuna bakmaktır."
-  },
-  {
-    "soru": "Tema değerlendirmesi (İnternette İleri Düzey Arama): “Güneş sistemi” ifadesini tırnak içinde aramak tam ifadeli sonuçları öne çıkarır. Yalnız resmî kurumların içeriklerini aramak için site:meb.gov.tr eklenebilir. Sonuç, başka bir güvenilir kaynakla karşılaştırılmadan bilgi olarak kullanılmaz. Ek görev: Bir bilim konusu için önce geniş, sonra tırnak ve site: filtresi içeren arama yap. Karşılaştırma bilgisi: Uygun sorguyla ilgili sonuçlara daha az adımda ulaşmaktır. Bu koşullarda hangi kavramı kullanarak kararını gerekçelendirirsin?",
-    "secenekler": [
-      "Arama motoru",
-      "Arama verimliliği",
-      "Tarayıcı",
-      "Yayın tarihi"
-    ],
-    "dogru": 3,
-    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Yayın tarihi uygundur; bilginin ne zaman yayımlandığını anlamaya yardım eder."
-  },
-  {
-    "soru": "Tema değerlendirmesi (İletişim Teknolojileri ve Çeşitleri): Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur. Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir. Ek görev: Canlı toplantıyı eş zamanlı; paylaşılan belge yorumunu farklı zamanlı sınıflandır. Karşılaştırma bilgisi: İletişim sürecinde mesajı oluşturan taraftır. Bu koşullarda hangi kavramı kullanarak kararını gerekçelendirirsin?",
-    "secenekler": [
-      "İleti",
-      "Alıcı",
-      "Gönderen",
-      "Eş zamanlı iletişim"
-    ],
-    "dogru": 3,
-    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Eş zamanlı iletişim uygundur; katılımcıların aynı zamanda etkileştiği iletişimdir."
-  },
-  {
-    "soru": "Tema değerlendirmesi (İletişim Teknolojileri ile Çalışma): Öğretmene proje taslağı gönderen öğrenci konuya ders ve amacı yazar, dosyanın doğru sürümünü ekler, nazik ve kısa bir not oluşturur. Alıcı adresini ve ekin açıldığını göndermeden önce kontrol eder. Ek görev: Gereksiz kişi bilgilerini çıkar; alıcı ve eki kontrol et. Karşılaştırma bilgisi: Mesajın kime yöneltildiğini saygılı biçimde gösterir. Bu koşullarda hangi kavramı kullanarak kararını gerekçelendirirsin?",
-    "secenekler": [
-      "Veri minimizasyonu",
-      "Hitap",
-      "Ek",
-      "Gövde"
-    ],
-    "dogru": 0,
-    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Veri minimizasyonu uygundur; e-postada yalnız amaç için gerekli kişisel bilgiyi tutar."
-  },
-  {
-    "soru": "Tema değerlendirmesi (İnternette İleri Düzey Arama): “Güneş sistemi” ifadesini tırnak içinde aramak tam ifadeli sonuçları öne çıkarır. Yalnız resmî kurumların içeriklerini aramak için site:meb.gov.tr eklenebilir. Sonuç, başka bir güvenilir kaynakla karşılaştırılmadan bilgi olarak kullanılmaz. Ek görev: Bir bilim konusu için önce geniş, sonra tırnak ve site: filtresi içeren arama yap. Karşılaştırma bilgisi: Belirli sözcük dizisini birlikte aramaya yardım eder. Bu koşullarda hangi kavramı kullanarak kararını gerekçelendirirsin?",
-    "secenekler": [
-      "Arama motoru",
-      "Tırnak işareti",
-      "site: operatörü",
-      "Yazar/kurum"
-    ],
-    "dogru": 0,
-    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Arama motoru uygundur; anahtar sözcüklerle web sonuçlarını bulur ve sıralar."
-  },
-  {
-    "soru": "Tema değerlendirmesi (İletişim Teknolojileri ve Çeşitleri): Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur. Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir. Ek görev: Canlı toplantıyı eş zamanlı; paylaşılan belge yorumunu farklı zamanlı sınıflandır. Karşılaştırma bilgisi: İletinin taşındığı araç veya ortamdır. Bu koşullarda hangi kavramı kullanarak kararını gerekçelendirirsin?",
-    "secenekler": [
-      "Alıcı",
-      "Geri bildirim",
-      "Kanal",
-      "Gürültü"
-    ],
-    "dogru": 0,
-    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Alıcı uygundur; mesajı alan kişi veya gruptur."
-  },
-  {
-    "soru": "Tema değerlendirmesi (İletişim Teknolojileri ile Çalışma): Öğretmene proje taslağı gönderen öğrenci konuya ders ve amacı yazar, dosyanın doğru sürümünü ekler, nazik ve kısa bir not oluşturur. Alıcı adresini ve ekin açıldığını göndermeden önce kontrol eder. Ek görev: Gereksiz kişi bilgilerini çıkar; alıcı ve eki kontrol et. Karşılaştırma bilgisi: Gönderim öncesinde adresin doğru olduğuna bakmaktır. Bu koşullarda hangi kavramı kullanarak kararını gerekçelendirirsin?",
-    "secenekler": [
-      "Erişim izni",
-      "Alıcı kontrolü",
-      "Gövde",
-      "Takip mesajı"
-    ],
-    "dogru": 2,
-    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Gövde uygundur; i̇steği veya bilgiyi açıkça anlatan ana metindir."
-  },
-  {
-    "soru": "Tema değerlendirmesi (İnternette İleri Düzey Arama): “Güneş sistemi” ifadesini tırnak içinde aramak tam ifadeli sonuçları öne çıkarır. Yalnız resmî kurumların içeriklerini aramak için site:meb.gov.tr eklenebilir. Sonuç, başka bir güvenilir kaynakla karşılaştırılmadan bilgi olarak kullanılmaz. Ek görev: Bir bilim konusu için önce geniş, sonra tırnak ve site: filtresi içeren arama yap. Karşılaştırma bilgisi: Bilginin ne zaman yayımlandığını anlamaya yardım eder. Bu koşullarda hangi kavramı kullanarak kararını gerekçelendirirsin?",
-    "secenekler": [
-      "Çapraz doğrulama",
-      "Arama verimliliği",
-      "Yayın tarihi",
-      "site: operatörü"
-    ],
-    "dogru": 3,
-    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında site: operatörü uygundur; aramayı belirtilen alan adıyla sınırlar."
-  },
-  {
-    "soru": "Tema değerlendirmesi (İletişim Teknolojileri ve Çeşitleri): Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur. Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir. Ek görev: Canlı toplantıyı eş zamanlı; paylaşılan belge yorumunu farklı zamanlı sınıflandır. Karşılaştırma bilgisi: Katılımcıların aynı zamanda etkileştiği iletişimdir. Bu koşullarda hangi kavramı kullanarak kararını gerekçelendirirsin?",
-    "secenekler": [
-      "Gönderen",
-      "Eş zamanlı iletişim",
-      "Farklı zamanlı iletişim",
       "Geri bildirim"
     ],
     "dogru": 3,
-    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Geri bildirim uygundur; alıcının mesaja verdiği yanıttır."
+    "aciklama": "Alıcının mesaja verdiği yanıt geri bildirimdir."
   },
   {
-    "soru": "Tema değerlendirmesi (İletişim Teknolojileri ile Çalışma): Öğretmene proje taslağı gönderen öğrenci konuya ders ve amacı yazar, dosyanın doğru sürümünü ekler, nazik ve kısa bir not oluşturur. Alıcı adresini ve ekin açıldığını göndermeden önce kontrol eder. Ek görev: Gereksiz kişi bilgilerini çıkar; alıcı ve eki kontrol et. Karşılaştırma bilgisi: E-postada yalnız amaç için gerekli kişisel bilgiyi tutar. Bu koşullarda hangi kavramı kullanarak kararını gerekçelendirirsin?",
+    "soru": "Bir veli listesine duyuru gönderilecek. Adreslerin birbirine görünmemesi ve ekin doğru olması için hangi iki işlem gerekir?",
     "secenekler": [
-      "Veri minimizasyonu",
-      "Konu satırı",
-      "Hitap",
-      "Erişim izni"
+      "Gizli alıcı alanını kullanmak ve eki açıp kontrol etmek",
+      "Herkesi açık alıcı yapmak ve eki açmamak",
+      "Adresleri gövdeye yazmak ve eki silmek",
+      "Bağlantıyı herkese düzenlemeye açmak"
     ],
-    "dogru": 3,
-    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Erişim izni uygundur; paylaşılan dosyayı kimlerin açabileceğini sınırlar."
+    "dogru": 0,
+    "aciklama": "Mahremiyet ve doğru ek birlikte sağlanır."
   },
   {
-    "soru": "Tema değerlendirmesi (İnternette İleri Düzey Arama): “Güneş sistemi” ifadesini tırnak içinde aramak tam ifadeli sonuçları öne çıkarır. Yalnız resmî kurumların içeriklerini aramak için site:meb.gov.tr eklenebilir. Sonuç, başka bir güvenilir kaynakla karşılaştırılmadan bilgi olarak kullanılmaz. Ek görev: Bir bilim konusu için önce geniş, sonra tırnak ve site: filtresi içeren arama yap. Karşılaştırma bilgisi: Anahtar sözcüklerle web sonuçlarını bulur ve sıralar. Bu koşullarda hangi kavramı kullanarak kararını gerekçelendirirsin?",
+    "soru": "İki sayfa bir tarihî olayın yılı için farklı bilgi veriyor. En güvenilir ilerleme yolu hangisidir?",
     "secenekler": [
-      "Arama motoru",
-      "Çapraz doğrulama",
-      "Tarayıcı",
-      "Tırnak işareti"
+      "Kaynakların kurumunu ve tarihini inceleyip bağımsız güvenilir bir kaynakla doğrulamak",
+      "Daha güzel görünen sayfayı seçmek",
+      "İki yılın ortasını almak",
+      "Arama sonuçlarında en üstte çıkan sayfadaki yılı, başka hiçbir kaynağa bakmadan kesin bilgi saymak"
     ],
-    "dogru": 1,
-    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Çapraz doğrulama uygundur; önemli bilgiyi bağımsız güvenilir kaynakla karşılaştırır."
+    "dogru": 0,
+    "aciklama": "Çelişen bilgi çapraz doğrulama gerektirir."
   },
   {
-    "soru": "Tema değerlendirmesi (İletişim Teknolojileri ve Çeşitleri): Grup projesinde toplantı saati ortaksa görüntülü görüşme; görev listesini farklı saatlerde gözden geçirmek için paylaşılan belge uygundur. Mesajda eksik tarih varsa iletişim gürültüsü oluşup yanlış anlaşılma çıkabilir. Ek görev: Canlı toplantıyı eş zamanlı; paylaşılan belge yorumunu farklı zamanlı sınıflandır. Karşılaştırma bilgisi: Mesajı alan kişi veya gruptur. Bu koşullarda hangi kavramı kullanarak kararını gerekçelendirirsin?",
+    "soru": "Farklı saat dilimlerindeki iki okul ortak proje yürütecek. Hangi iletişim planı en uygundur?",
     "secenekler": [
-      "İleti",
-      "Kanal",
-      "Farklı zamanlı iletişim",
-      "Alıcı"
+      "Günlük işleri ortak belge/foruma yazmak, gerektiğinde önceden planlı canlı görüşme yapmak",
+      "Her soruda anında arama yapmak",
+      "Yalnız bir okulun saatine göre habersiz toplantı",
+      "Bütün işleri yalnız canlı görüşmede konuşmak ve saat farkını gözetmeden bir okulun uygun zamanını seçmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Eş zamanlı ve farklı zamanlı yollar ihtiyaca göre birlikte kullanılır."
+  },
+  {
+    "soru": "Proje dosyasını bir uzmana göstermek isteyen öğrenci dosyada arkadaşlarının telefonlarını da tutuyor. Göndermeden önce ne yapmalıdır?",
+    "secenekler": [
+      "Telefonları küçük yazıyla bırakıp dosyayı bağlantıyı bilen herkesin düzenleyebileceği biçimde paylaşmak",
+      "Dosyayı herkese açık yapmak",
+      "Gerekmeyen kişisel bilgileri çıkarıp yalnız uzmana görüntüleme izni vermek",
+      "Listeyi konu satırına taşımak"
     ],
     "dogru": 2,
-    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Farklı zamanlı iletişim uygundur; yanıtın daha sonra verilebildiği iletişimdir."
+    "aciklama": "Veri minimizasyonu ve erişim sınırı birlikte uygulanır."
   },
   {
-    "soru": "Tema değerlendirmesi (İletişim Teknolojileri ile Çalışma): Öğretmene proje taslağı gönderen öğrenci konuya ders ve amacı yazar, dosyanın doğru sürümünü ekler, nazik ve kısa bir not oluşturur. Alıcı adresini ve ekin açıldığını göndermeden önce kontrol eder. Ek görev: Gereksiz kişi bilgilerini çıkar; alıcı ve eki kontrol et. Karşılaştırma bilgisi: İsteği veya bilgiyi açıkça anlatan ana metindir. Bu koşullarda hangi kavramı kullanarak kararını gerekçelendirirsin?",
+    "soru": "Tarayıcıda bir sayfa açılmıyor; arama motoru ise sonuçları listeliyor. Hangi yorum doğrudur?",
     "secenekler": [
-      "Alıcı kontrolü",
-      "Konu satırı",
-      "Gövde",
-      "Ek"
+      "Arama motoru ve tarayıcı tek bir şeydir",
+      "Sonuç listelendiyse sayfa kesin doğrudur",
+      "Arama motoru sonucu listelediyse sayfa çalışıyordur; açılmaması mutlaka kullanıcının bilgisayarının bozulduğunu gösterir",
+      "Listeleme arama motorunun işi, sayfayı görüntüleme tarayıcının ve sitenin erişimine bağlıdır"
+    ],
+    "dogru": 3,
+    "aciklama": "İki aracın görevleri farklıdır."
+  },
+  {
+    "soru": "“Raporu yarın getirin” mesajı gece 23.50'de gönderiliyor; bazıları ertesi gün, bazıları iki gün sonra getiriyor. En iyi düzeltme hangisidir?",
+    "secenekler": [
+      "Mesajı daha geç göndermek",
+      "“Yarın” sözcüğünü iki kez yazmak",
+      "Alıcı sayısını artırmak",
+      "Teslim gününü tarih ve saatle yazmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Göreli ifade farklı anlaşılabilir; açık tarih gürültüyü azaltır."
+  },
+  {
+    "soru": "Yarışma sorumlusundan beş gündür yanıt alamayan öğrenci için en uygun ileti hangisidir?",
+    "secenekler": [
+      "Sitem içeren herkese açık paylaşım",
+      "Boş konu ve boş gövdeli ileti",
+      "Hiçbir bilgi vermeden yalnız “Neden hâlâ yanıt vermediniz?” yazan bir ileti",
+      "Önceki başvurusunu tarihle hatırlatan kısa ve nazik bir takip mesajı"
+    ],
+    "dogru": 3,
+    "aciklama": "Takip mesajı bağlamı hatırlatır ve saygılıdır."
+  },
+  {
+    "soru": "Araştırmada kullanılacak bir grafiğin hangi bilgisi olmadan güncelliği değerlendirilemez?",
+    "secenekler": [
+      "Çizgi rengi",
+      "Yayın veya veri tarihi",
+      "Dosya boyutu",
+      "Sayfadaki reklam sayısı"
     ],
     "dogru": 1,
-    "aciklama": "Vakadaki amaç ve sınırlılık birlikte ele alındığında Konu satırı uygundur; e-postanın amacını kısaca bildirir."
+    "aciklama": "Tarih, bilginin ne zamana ait olduğunu gösterir."
+  },
+  {
+    "soru": "Sınıf, iletişim araçlarını sınıflandırıyor. Hangi liste yalnız eş zamanlı kullanım örneklerinden oluşur?",
+    "secenekler": [
+      "E-posta, forum, mektup",
+      "Telefon görüşmesi, forum yazısı, e-posta ile gönderilen ses kaydı",
+      "Telefon görüşmesi, canlı görüntülü ders, yüz yüze konuşma",
+      "Duyuru panosu, canlı ders, mektup"
+    ],
+    "dogru": 2,
+    "aciklama": "Üçünde de katılımcılar aynı anda etkileşir."
+  },
+  {
+    "soru": "Gönderilmeye hazır e-posta: konu “Selam”, ek doğru, alıcı doğru, gövde “Cevap bekliyorum.” Alıcının işi anlaması için ne gerekir?",
+    "secenekler": [
+      "Konu satırını büyük harfle yazıp aynı gövdeyi iki kez tekrarlayarak göndermek",
+      "Konuyu amaca göre yazmak ve gövdede istenen işlemi açıkça anlatmak",
+      "Alıcıyı değiştirmek",
+      "Mesajı büyük harfe çevirmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Konu satırı ve gövde amacı belirtmelidir."
   }
 ];
   </script>
