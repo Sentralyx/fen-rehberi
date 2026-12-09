@@ -451,7 +451,7 @@ a.sk:active { transform: scale(.98); }
 .ap-kaydir { animation: ap-kaydir 36s ease-in-out infinite alternate; }
 @keyframes ap-yakinlas { from { transform: scale(1); } to { transform: scale(1.08); } }
 @keyframes ap-kaydir { from { transform: scale(1.08) translateX(-2.5%); } to { transform: scale(1.08) translateX(2.5%); } }
-.ap-sade .ap-katman { opacity: 0; }
+.ap-sade .ap-katman { opacity: .35; }
 .ap-sade .ap-resim { animation-play-state: paused; }
 
 /* Okunabilirlik: yazılar hiçbir zaman doğrudan görselin üstünde kalmaz.
