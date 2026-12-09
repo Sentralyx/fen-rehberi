@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-dinkultur" style="--d:#0f766e;--da:#e3f5f2">
   <header class="yust">
@@ -45,7 +46,7 @@
       <span class="kapak-simge" aria-hidden="true">🤲</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg></span><h1 data-yer="8. Sınıf Din Kültürü ve Ahlak Bilgisi">Zekât ve Sadaka</h1></div>
       <p>Elindeki bir şeyi paylaşınca ne azalır, ne çoğalır? İslam’ın paylaşmaya verdiği önemi, zekât ve sadakayı, Hz. Şuayb’ı ve Maûn suresini öğren.</p>
-      <div class="ybas-alt"><span>28 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>28 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -144,9 +145,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -166,7 +178,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -440,6 +452,323 @@
     ],
     "dogru": 2,
     "aciklama": "Sure, ibadette içtenliği ve ihtiyaç sahibine karşı duyarlılığı birlikte hatırlatır."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "DKAB8-2-001",
+        "soru": "Bir okul, ihtiyaç sahibi ailelerin kırtasiye gereksinimini karşılamak için destek topluyor. Hangi uygulama yardım alan öğrencilerin onurunu daha iyi korur?",
+        "secenekler": [
+          "Yardım karşılığında öğrencilerden teşekkür konuşması istemek.",
+          "Destek alacakların adlarını okul panosunda duyurmak.",
+          "Her öğrencinin aldığı desteği sınıf grubunda paylaşmak.",
+          "İhtiyacı gizlice belirleyip desteği onur kırmadan ulaştırmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Bakara 2:263’ün mesajı incitmeden ve gönül alarak davranmayı öne çıkarır; yardım alanı teşhir etmemek bu anlayışla uyumludur.",
+        "kazanim": "8.2.1",
+        "beceri": "mahremiyet-ve-saygı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-002",
+        "soru": "Bir aile, düzenli bir mali ibadeti yerine getirmenin yanında komşusunun acil ihtiyacı için gönüllü destek veriyor. Bu iki davranış nasıl ayrılır?",
+        "secenekler": [
+          "Mali ibadet, gönüllü yardımın başka bir adıdır.",
+          "Gönüllü destek mali ibadet yükümlülüğünü karşılar.",
+          "Zekât dinî sorumluluk, sadaka gönüllü yardımdır.",
+          "İkisi aynı şart ve miktarla yerine getirilir."
+        ],
+        "dogru": 2,
+        "aciklama": "Zekât belirli şartlarla yerine getirilen mali bir ibadettir; sadaka ise gönüllü maddi veya manevi yardımları kapsayabilir. Bu nedenle kavramlar ilişkilidir, ancak aynı anlamda değildir.",
+        "kazanim": "8.2.2",
+        "beceri": "karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-003",
+        "soru": "Bir mahalle grubu, bir defalık yardımın ardından ihtiyaçların sürüp sürmediğini kontrol ediyor ve destek planını yeniliyor. Bu yaklaşım hangi anlayışı güçlendirir?",
+        "secenekler": [
+          "Yardımın değerini verilen miktarla ölçmeyi.",
+          "Yardımı düzenli dayanışmaya dönüştürmeyi.",
+          "Destek alanların durumunu çevreden saklamayı.",
+          "İhtiyacı olanların kendi başlarına kalmasını."
+        ],
+        "dogru": 1,
+        "aciklama": "İnfak kültürü, paylaşmayı tek seferlik bir davranış olmaktan çıkarıp alışkanlığa dönüştürür.",
+        "kazanim": "8.2.1",
+        "beceri": "süreç-yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-004",
+        "soru": "Bir yardım kampanyasında katkıların büyüklüğünden çok, desteğin gerçek ihtiyaca ulaşıp ulaşmadığı izleniyor. Bakara 2:261’deki paylaşma mesajı bu yaklaşımı nasıl destekler?",
+        "secenekler": [
+          "Katkının sonuçlarını incelemeyi gereksiz kılar.",
+          "Yardımın değerini verilen miktarla ölçmeyi önerir.",
+          "Paylaşma ve iyiliğin karşılık bulacağı umudunu vurgular.",
+          "Desteğin görünür olmasını, ihtiyacın belirlenmesinden önemli sayar."
+        ],
+        "dogru": 2,
+        "aciklama": "Bakara 2:261’deki ekin benzetmesi, Allah yolunda yapılan harcamanın kat kat karşılık bulabileceğini anlatır. Bu mesaj, yardımın gösterişe değil iyilik ve paylaşma amacına yönelmesini destekler.",
+        "kazanim": "8.2.1",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-005",
+        "soru": "Bir öğrenci, yardım için ayırdığı parayı verirken “Bu benim iyiliğim, karşılığında herkes teşekkür etmeli.” diyor. Hangi değerlendirme paylaşma ahlakına daha uygundur?",
+        "secenekler": [
+          "Yardım övgü beklentisine dönüştürülmemelidir.",
+          "Destek alan kişi, yardım edene sürekli borçlu kalmalıdır.",
+          "İyilik ancak teşekkür edildiğinde anlam kazanır.",
+          "Yardımın değeri, onu kaç kişinin gördüğüne bağlıdır."
+        ],
+        "dogru": 0,
+        "aciklama": "İnfak ve sadakada amaç Allah rızası ve ihtiyaç sahibine faydadır; incitmek ya da karşılık beklemek bu amacı zedeler.",
+        "kazanim": "8.2.1",
+        "beceri": "niyet-değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-006",
+        "soru": "Bir ilçede yardım kaynakları, farklı ihtiyaç gruplarına ulaştırılmak üzere planlanıyor. Tevbe 9:60’ın bu konudaki katkısı en iyi nasıl açıklanır?",
+        "secenekler": [
+          "Zekât gruplarını belirleyip dağıtıma çerçeve sunar.",
+          "Yardım kararlarını ihtiyaç değerlendirmesinden bağımsız kılar.",
+          "Gönüllü yardımların toplumsal ihtiyaçlara göre düzenlenmesini önler.",
+          "Her yardımın aynı kişiye ve aynı biçimde verilmesini şart koşar."
+        ],
+        "dogru": 0,
+        "aciklama": "Tevbe 9:60, zekâtın verileceği grupları bildirir. Bu bilgi, yardımların dinî çerçevesini anlamaya yardımcı olur; bütün destek biçimlerinin tek bir dağıtım yöntemine indirgenmesi anlamına gelmez.",
+        "kazanim": "8.2.3",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-007",
+        "soru": "Bir topluluk, bağış kampanyasının hangi ihtiyacı karşılayacağını ve desteğin nasıl kullanılacağını önceden açıklıyor. Bu şeffaflık en çok hangi sonucu destekler?",
+        "secenekler": [
+          "Desteğin tek bir kişinin kararına bağlanmasını.",
+          "İhtiyaç sahiplerinin kimliğini herkese açıklamayı.",
+          "Bağışçılarla yararlananlar arasındaki güveni artırmayı.",
+          "Yardımın etkisini değerlendirmeyi gereksiz kılmayı."
+        ],
+        "dogru": 2,
+        "aciklama": "Amacı ve kullanım biçimini açıklamak, kaynağın güvenilir ve hesap verebilir biçimde yönetilmesine yardımcı olur.",
+        "kazanim": "8.2.3",
+        "beceri": "toplumsal-etki",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-008",
+        "soru": "Bir öğrenci, sınıf arkadaşının ödünç istediği cetveli veriyor; daha sonra başka bir arkadaşına konuyu anlaması için zaman ayırıyor. Maûn suresinin günlük yardımlara verdiği önemle hangisi daha uyumludur?",
+        "secenekler": [
+          "Ödünç verdiği eşyayı herkesin önünde hatırlatması.",
+          "Sınıf arkadaşlarının ihtiyacını görmezden gelmesi.",
+          "İmkânı ölçüsünde eşya ve bilgiyle destek olmayı.",
+          "Yardımı karşılık beklediği kişilere yapması."
+        ],
+        "dogru": 2,
+        "aciklama": "Maûn suresi küçük yardımları da önemser; maddi olmayan destek de iyilik ve yardımlaşmanın parçasıdır.",
+        "kazanim": "8.2.5",
+        "beceri": "günlük-yaşam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-009",
+        "soru": "Bir işletme, ürünün kusurunu müşteriden saklayıp satıştan sonra bağış yapacağını söylüyor. Hz. Şuayb’ın ölçü ve adalet çağrısı açısından hangi sonuç çıkarılır?",
+        "secenekler": [
+          "Müşteri ürünü aldıysa satıcının bilgi verme sorumluluğu biter.",
+          "İyilik, ticaretteki kurallara uymaya gerek bırakmaz.",
+          "Bağış yapılınca alışverişte doğruluk aranmamalıdır.",
+          "Sonradan bağış yapmak, satıştaki haksızlığı ortadan kaldırmaz."
+        ],
+        "dogru": 3,
+        "aciklama": "Hûd 11:85’te aktarılan Hz. Şuayb’ın çağrısı, alışverişte adalet ve hakları gözetmeyi gerektirir; başka bir iyilik haksızlığı silmez.",
+        "kazanim": "8.2.4",
+        "beceri": "ilke-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-010",
+        "soru": "Bir öğrenci, yardım kolilerinin içeriğini belirlemek için mahalle sakinlerine ihtiyaçlarını soruyor. Bu adım hangi açıdan önemlidir?",
+        "secenekler": [
+          "Desteği ihtiyaca göre hazırlamayı sağlar.",
+          "Yardımı alanların karar verme hakkını azaltır.",
+          "Yardımın kimlere gideceğini önceden kesinleştirir.",
+          "Kampanyayı bağış miktarına göre yönlendirir."
+        ],
+        "dogru": 0,
+        "aciklama": "İhtiyaç sahiplerinin görüşünü almak, yardımın işe yarar ve uygun olmasına katkı sağlar.",
+        "kazanim": "8.2.1",
+        "beceri": "ihtiyaç-analizi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-011",
+        "soru": "Bir sınıf, ortak kullanılan malzemelerin eksildiğini fark ediyor. Maûn suresinin günlük yardımlara verdiği önemle uyumlu davranış hangisidir?",
+        "secenekler": [
+          "Eksikliği fark etse de sorumluluğu başkasına bırakmayı.",
+          "Malzemeleri kendisi için ayırıp diğerlerini bekletmeyi.",
+          "Malzemeyi paylaşmak ve korumaya katkı sunmak.",
+          "İhtiyacı olan arkadaşına kullanımı zorlaştırmayı."
+        ],
+        "dogru": 2,
+        "aciklama": "Maûn suresi küçük yardımları ve ortak ihtiyaçlara duyarlılığı önemser; paylaşımcı davranış bu anlayışla uyumludur.",
+        "kazanim": "8.2.5",
+        "beceri": "ayet-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-012",
+        "soru": "Bir aile, düzenli olarak ihtiyaç sahiplerine destek oluyor; bunu yaparken alan kişilerin kararlarına da saygı gösteriyor. Bu davranış paylaşmanın hangi yönünü yansıtır?",
+        "secenekler": [
+          "Destek alanın kendi tercihlerini bırakmasını.",
+          "Yardım edenin destek alan üzerinde söz sahibi olmasını.",
+          "İyiliğin görünür olduğunda değer kazanmasını.",
+          "Yardımın onur ve karşılıklı saygıyı gözetmesi."
+        ],
+        "dogru": 3,
+        "aciklama": "İslam’da yardımlaşma, ihtiyaç gidermenin yanında insan onurunu koruma ve incitmeme anlayışını da içerir.",
+        "kazanim": "8.2.1",
+        "beceri": "değer-yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-013",
+        "soru": "Zekâtın toplumsal faydasını inceleyen bir grup, yardımların farklı ihtiyaç alanlarına ulaştığını görüyor. Hangi sonuç daha temellidir?",
+        "secenekler": [
+          "Yardım alan herkes aynı koşullara ulaşır.",
+          "Ekonomik sorumluluklar bağış yapanlara aittir.",
+          "Toplumdaki bütün ekonomik sorunlar kendiliğinden biter.",
+          "Paylaşılan kaynaklar dayanışmayı destekleyebilir."
+        ],
+        "dogru": 3,
+        "aciklama": "Zekât ve sadaka, ihtiyaçların giderilmesine ve dayanışmanın güçlenmesine katkı sağlar; bütün sorunları tek başına çözmez.",
+        "kazanim": "8.2.3",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-014",
+        "soru": "Bir yardım ekibi, destek alanların fotoğraflarını izin almadan paylaşmayı planlıyor. Yardımlaşma ahlakına uygun karar hangisidir?",
+        "secenekler": [
+          "Yardımın etkisini göstermek amacıyla kişisel öyküleri yayımlamak.",
+          "Katkıların sürmesi için her alıcının adını duyurmak.",
+          "Paylaşımın yapılmasını, yardımın miktarını artırma şartına bağlamak.",
+          "Desteği ulaştırıp kişilerin görüntü ve bilgilerini korumak."
+        ],
+        "dogru": 3,
+        "aciklama": "Yardımın amacı ihtiyaçları karşılamak ve dayanışmayı güçlendirmektir. Kişinin mahremiyetini ve onurunu korumak bu amacı destekler.",
+        "kazanim": "8.2.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-015",
+        "soru": "Bir sınıf, dönem sonunda kullanılmayan ama iyi durumdaki kitapları paylaşmak istiyor. En uygun plan hangisidir?",
+        "secenekler": [
+          "Kitapları en yüksek bağışı yapanlara vermek.",
+          "Kitapları ihtiyaca göre, saygılı biçimde ulaştırmak.",
+          "Kitapları kimin daha çok hak ettiğini sınıfta tartışmak.",
+          "Kitapları kullanabilecek öğrencileri kampanyadan habersiz bırakmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Kullanılabilir kaynakları gerçek ihtiyaca göre paylaşmak, yardımın amacına ve adalet anlayışına uygundur.",
+        "kazanim": "8.2.1",
+        "beceri": "planlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-016",
+        "soru": "Bir esnaf, müşteriye ürünün özelliklerini açıkça anlatıp seçim için zaman tanıyor. Hz. Şuayb’ın ticaretteki adalet çağrısıyla bu davranış nasıl ilişkilidir?",
+        "secenekler": [
+          "Ürünün niteliğini ödeme sonrasında açıklamasıyla.",
+          "Dürüst bilgilendirip alıcının hakkını gözetmesiyle.",
+          "Satışın hızını doğruluktan daha önemli tutmasıyla.",
+          "Müşterinin kararını satıcının yerine vermesiyle."
+        ],
+        "dogru": 1,
+        "aciklama": "Hz. Şuayb’ın çağrısı ticarette hak ve adaleti gözetmeyi içerir; açık bilgi vermek dürüst alışverişi destekler.",
+        "kazanim": "8.2.4",
+        "beceri": "ilke-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-017",
+        "soru": "Bir öğrenci, topladığı yardımları teslim ederken ihtiyaç sahiplerine “Bunu geri ödemelisiniz.” diyor. Bu söz hangi açıdan sorunludur?",
+        "secenekler": [
+          "Gönüllü desteği borç sayıp alanı incitebilir.",
+          "Bağışın hangi ihtiyaç için kullanılacağını açıklar.",
+          "Yardımın zamanında teslim edildiğini gösterir.",
+          "Paylaşma davranışının düzenli yapılmasını sağlar."
+        ],
+        "dogru": 0,
+        "aciklama": "Sadaka ve gönüllü yardım karşılık beklemeden yapılır; yardım alanı borçlu hissettirmek incitici olabilir.",
+        "kazanim": "8.2.2",
+        "beceri": "iletişim-yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-018",
+        "soru": "Bir grup, yardım kampanyasında önce hangi ihtiyacın acil olduğunu belirliyor, sonra kaynakları buna göre paylaştırıyor. Bu sıralama hangi beceriyi gösterir?",
+        "secenekler": [
+          "Desteği kolay ulaşılan kişilere vermeyi.",
+          "Öncelikleri değerlendirerek imkânı uygun kullanmayı.",
+          "İhtiyaçları incelemeden eşit miktar dağıtmayı.",
+          "Kampanya amacını yardım tamamlandıktan sonra seçmeyi."
+        ],
+        "dogru": 1,
+        "aciklama": "İhtiyacı belirleyip kaynakları ona göre yönlendirmek, paylaşma ve yardımlaşmayı etkili kılar.",
+        "kazanim": "8.2.3",
+        "beceri": "problem-çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-019",
+        "soru": "Bir sınıf, ortak çalışma alanındaki dağınıklığın küçük bir sorun olduğunu düşünerek kimsenin sorumluluk almasına gerek görmüyor. Maûn suresinin günlük yardımlara verdiği önem hangi yorumu destekler?",
+        "secenekler": [
+          "Küçük görünen katkılar da ortak yaşamı kolaylaştırabilir.",
+          "Ortak sorumluluklar, bireysel ibadetlerden ayrı tutulmalıdır.",
+          "Günlük destekler, ihtiyaç sahibinin görüşü sorulmadan planlanmalıdır.",
+          "Yardım ancak maddi değeri yüksek olduğunda anlam taşır."
+        ],
+        "dogru": 0,
+        "aciklama": "Maûn suresi, ihtiyaç sahibine ve gündelik yardımlara karşı duyarlı olmayı hatırlatır. Ortak alanı düzenlemek de başkalarının işini kolaylaştıran küçük bir katkıdır.",
+        "kazanim": "8.2.5",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-2-020",
+        "soru": "Bir öğrenci, ailesiyle birlikte yardım kampanyasına katılmak istiyor ancak neye ihtiyaç olduğunu bilmiyor. En bilinçli ilk adım hangisidir?",
+        "secenekler": [
+          "Kampanya tamamlanana kadar hiçbir bilgi edinmemek.",
+          "İhtiyaç listesini güvenilir sorumlulardan öğrenmek.",
+          "Rastgele ürün toplayıp uygunluğunu sonradan düşünmek.",
+          "Yardım alacak kişilerin özel bilgilerini araştırmak."
+        ],
+        "dogru": 1,
+        "aciklama": "İhtiyacı ve güvenilir teslim yolunu öğrenmek, yardımın doğru yere ve uygun biçimde ulaşmasını sağlar.",
+        "kazanim": "8.2.1",
+        "beceri": "bilgi-değerlendirme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-dinkultur" style="--d:#0f766e;--da:#e3f5f2">
   <header class="yust">
@@ -45,7 +46,7 @@
       <span class="kapak-simge" aria-hidden="true">🧭</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg></span><h1 data-yer="8. Sınıf Din Kültürü ve Ahlak Bilgisi">Kader İnancı</h1></div>
       <p>Başına gelen her şeyi sen mi seçtin? Peki yaptığın her şey için «Kaderimmiş.» diyebilir misin? Kader ve kaza inancını, irade ve sorumlulukla birlikte öğren.</p>
-      <div class="ybas-alt"><span>32 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>32 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -178,9 +179,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -201,7 +213,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -475,6 +487,323 @@
     ],
     "dogru": 3,
     "aciklama": "İslam inancında Allah’ın her şeyi bilmesi, insanın irade sahibi ve sorumlu olmasını ortadan kaldırmaz."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "DKAB8-1-001",
+        "soru": "Hz. Mûsâ’nın annesi, çocuğunu suya bırakması bildirildiğinde kızından da onu izlemesini ister. Bu olay hangi düşünceyi birlikte gösterir?",
+        "secenekler": [
+          "Allah’a güvenmekle imkân içindeki tedbiri birlikte yürütmeyi.",
+          "Tehlike ihtimalini düşünmeden kararı başkasına devretmeyi.",
+          "Sonucu bilmediği için hiçbir adım atmamak gerektiğini.",
+          "Bir başkasının sorumluluğu üstlenmesiyle kendi iradesini bırakmayı."
+        ],
+        "dogru": 0,
+        "aciklama": "Kasas 28:7-11’deki anlatımda anne Allah’a güvenirken kızından bebeği izlemesini de ister; tevekkül tedbirle birlikte düşünülür.",
+        "kazanim": "8.1.5",
+        "beceri": "kıssa-çıkarımı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-002",
+        "soru": "Bir öğrenci, grup çalışmasında kendi görevini seçip hazırlamıyor; sunum aksayınca sonucu “önceden belirlenmiş” diye açıklıyor. Hangi değerlendirme daha uygundur?",
+        "secenekler": [
+          "Çalışma planını incelemeden aynı yolu sürdürmelidir.",
+          "Önceden bilmenin insanı seçimsiz bıraktığını kabul etmelidir.",
+          "Sonucun tamamını arkadaşlarının kararına bağlamalıdır.",
+          "Kendi tercih ve çabasının sonucuna katkısını da düşünmelidir."
+        ],
+        "dogru": 3,
+        "aciklama": "İnsanın sınırlı iradesi ve tercihleri vardır; kişi, kendi seçimi ve sorumluluk alanındaki davranışlarından sorumludur.",
+        "kazanim": "8.1.4",
+        "beceri": "sorumluluk-çıkarımı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-003",
+        "soru": "Hz. Mûsâ, istemeden bir kişinin ölümüne sebep olduktan sonra pişmanlık duyar ve Allah’tan bağışlanma diler. Bu olay hangi tutumu öne çıkarır?",
+        "secenekler": [
+          "İnsanların her olayın sonucunu önceden bildiğini.",
+          "Pişmanlığın davranışı değiştirmeye gerek bırakmadığını.",
+          "Hata karşısında sorumluluğu kabul edip doğruya yönelmeyi.",
+          "Sonuç beklenmedikse yapılan davranışı hiç değerlendirmemeyi."
+        ],
+        "dogru": 2,
+        "aciklama": "Kasas 28:15-16’da Hz. Mûsâ’nın pişman olup bağışlanma dilemesi aktarılır; kişi hatasını kabul edip doğruya yönelmelidir.",
+        "kazanim": "8.1.5",
+        "beceri": "kıssa-yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-004",
+        "soru": "Bir mahalle afet planı hazırlarken uzmanlar, geçmiş verilerden yola çıkarak güvenli toplanma alanları belirliyor. Bu çalışma neyi gösterir?",
+        "secenekler": [
+          "Doğal düzeni öğrenmenin tedbir almaya katkısını.",
+          "Düzenli gözlemlerin sorumluluğu gereksiz kıldığını.",
+          "Gelecekteki her olayın kesin biçimde bilindiğini.",
+          "İnsanların önlem alsa da seçim yapamayacağını."
+        ],
+        "dogru": 0,
+        "aciklama": "Doğadaki düzenlilikleri anlamak, riskleri azaltacak önlemler geliştirmeyi sağlar; bilgi ve tedbir sorumlulukla birlikte yürür.",
+        "kazanim": "8.1.3",
+        "beceri": "günlük-yaşam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-005",
+        "soru": "Firavun’un tehdidine rağmen sihirbazlar, gerçeği gördükten sonra inançlarından dönmüyor. Bu olay hangi davranış ilkesini örnekler?",
+        "secenekler": [
+          "Farklı bir görüş duyunca araştırmayı bırakmayı.",
+          "Baskı altında inandığı doğruyu savunmayı.",
+          "Güçlü olanın her iddiasını doğru kabul etmeyi.",
+          "Çıkarı değişince düşüncesini gizlemeyi."
+        ],
+        "dogru": 1,
+        "aciklama": "A’râf 7. suresindeki anlatımda sihirbazlar gerçeği gördükten sonra Firavun’un tehdidine rağmen inançlarından dönmez; kararlılık gösterir.",
+        "kazanim": "8.1.5",
+        "beceri": "kıssa-çıkarımı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-006",
+        "soru": "Bir ekip proje için veri toplamayı planlıyor. Üyelerden biri hazırlık yapmadığı hâlde başarısızlığı “kısmet” diye açıklıyor. Hangi adım sorumluluk bilinciyle daha uyumludur?",
+        "secenekler": [
+          "Sonucu değiştiremeyeceğini söyleyip çalışmayı bırakmak.",
+          "Yeni bir deneme yapmadan aynı planı tekrarlamak.",
+          "Başarısızlıkta ekip arkadaşlarını sorumlu görmek.",
+          "Hazırlık sürecini gözden geçirip eksikleri gidermek."
+        ],
+        "dogru": 3,
+        "aciklama": "Kişi kendi imkânları içindeki çabayı göstermeli ve eksiklerini değerlendirmelidir; sonucu Allah’a bırakmak çabasızlık değildir.",
+        "kazanim": "8.1.4",
+        "beceri": "problem-çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-007",
+        "soru": "Bir kişi, ulaşım saatlerini öğrenip zamanında yola çıkıyor; yine de beklenmedik bir gecikme yaşanıyor. Tevekkül açısından en dengeli değerlendirme hangisidir?",
+        "secenekler": [
+          "Tevekkül, ulaşım bilgisi toplamadan yola çıkmaktır.",
+          "Gecikme yaşandıysa önceden plan yapmanın anlamı yoktur.",
+          "İnsan bütün sonuçları kendi gücüyle belirleyebilir.",
+          "Önlem almak gerekir; her sonuç bütünüyle denetlenemez."
+        ],
+        "dogru": 3,
+        "aciklama": "Tevekkül, kişinin elinden gelen tedbiri aldıktan sonra denetleyemediği sonucu Allah’a bırakmasıdır.",
+        "kazanim": "8.1.4",
+        "beceri": "kavram-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-008",
+        "soru": "Ayet el-Kürsi’de Allah’ın diri ve her şeyi ayakta tutan olduğu, uyuklama ve uykunun O’nu tutmadığı bildirilir. Bu anlatımdan hangi sonuç çıkarılır?",
+        "secenekler": [
+          "İnsanların seçimlerinden sorumlu olmadığı.",
+          "Allah’ın bilgisinin ve kudretinin eksiksiz olduğu.",
+          "Evrenin düzeninin kendiliğinden sürdüğü.",
+          "Allah’ın yaratılmışlar gibi dinlenmeye ihtiyaç duyduğu."
+        ],
+        "dogru": 1,
+        "aciklama": "Bakara 2:255’te Allah’ın diri ve kayyûm oluşu ile uyuklama ve uykudan münezzeh olduğu anlatılır; bu, O’nun eksiksizliğini vurgular.",
+        "kazanim": "8.1.6",
+        "beceri": "ayet-yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-009",
+        "soru": "Bir tasarımcı, malzemenin dayanıklılığını test edip sınırlarını öğreniyor; sonra ürünü bu sınırlar içinde kullanıma sunuyor. Bu davranış hangi tutumu yansıtır?",
+        "secenekler": [
+          "İmkânları tanıyıp sorumlu davranmayı.",
+          "Sonuçları şansa bırakmayı.",
+          "Her riski ortadan kaldırmanın mümkün olduğunu sanmayı.",
+          "Bilgiyi kullanmadan başarı beklemeyi."
+        ],
+        "dogru": 0,
+        "aciklama": "İnsan, varlıklardaki özellikleri öğrenerek tedbir alabilir. İmkânları bilmek sorumluluğu ortadan kaldırmaz, bilinçli karar vermeyi sağlar.",
+        "kazanim": "8.1.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-010",
+        "soru": "Hz. Mûsâ, Firavun’un kendisini öldürmek istediğini öğrenince Mısır’dan ayrılıp Medyen’e gider. Bu karar hangi açıdan değerlendirilmelidir?",
+        "secenekler": [
+          "Sonucu bilerek bütün riskleri yok sayması açısından.",
+          "Tehlikeyi fark edip güvenli bir yol araması açısından.",
+          "Başına gelen her olayı seçimsiz kabul etmesi açısından.",
+          "Görev ve sorumluluklarını bütünüyle bırakması açısından."
+        ],
+        "dogru": 1,
+        "aciklama": "Kasas 28. suresindeki anlatımda Hz. Mûsâ kendisine yönelik tehdidi öğrenince bölgeden ayrılır; tedbir almak, sorumluluğu yok saymak değildir.",
+        "kazanim": "8.1.5",
+        "beceri": "kıssa-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-011",
+        "soru": "Bir çalışan güvenlik kuralını bildiği hâlde hız kazanmak için koruyucu ekipmanı kullanmıyor. Kader inancına uygun yaklaşım hangisidir?",
+        "secenekler": [
+          "Kendi tercihinin doğurabileceği riski kabul etmelidir.",
+          "Sonucu kadere bırakıp kuralı önemsiz görmelidir.",
+          "Kuralın sonucu değiştireceğine dair kesinlik beklemelidir.",
+          "Güvenlik önlemlerini yalnız yöneticilerin sorumluluğu saymalıdır."
+        ],
+        "dogru": 0,
+        "aciklama": "İnsan, canını korumak için tedbir almakla yükümlüdür. Kader inancı, bilerek riskli davranmayı doğru kılmaz.",
+        "kazanim": "8.1.4",
+        "beceri": "güvenlik-değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-012",
+        "soru": "Bir öğrenci yapabileceği bir görevi parçalara ayırıyor, zorlandığı yeri öğretmenine soruyor ve çalışmayı sürdürüyor. Bakara 2:286’nın mesajıyla hangi yönden ilişkilidir?",
+        "secenekler": [
+          "Yardım istemenin kişinin iradesini yok etmesiyle.",
+          "Her zorluğun sorumluluktan kaçma nedeni olmasıyla.",
+          "Çaba gösterip gerektiğinde destek aramayla.",
+          "Görevleri planlamanın inanca aykırı görülmesiyle."
+        ],
+        "dogru": 2,
+        "aciklama": "Bakara 2:286, yükümlülüğün güç yetirebilme ile ilişkisini bildirir. Kişi imkânı ölçüsünde çalışır ve gerektiğinde yardım ister.",
+        "kazanim": "8.1.4",
+        "beceri": "ayet-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-013",
+        "soru": "Bir tiyatro ekibinin ışıkları prova sırasında bozuluyor. Ekip arızayı giderip yedek planla gösteriyi sürdürüyor. Bu olay kader ve kaza kavramlarıyla nasıl yorumlanabilir?",
+        "secenekler": [
+          "Arıza yaşandığı için ekibin hiçbir sorumluluğu kalmamıştır.",
+          "Her teknik sorun insan iradesi dışında olduğundan çözülemez.",
+          "Olayın ardından ekibin kendi seçimiyle karşılık vermesi.",
+          "Sonuç önceden bilindiğinden yedek plan hazırlanmamalıdır."
+        ],
+        "dogru": 2,
+        "aciklama": "Kaza, takdir edilen şeyin gerçekleşmesi olarak açıklanır; insanların olaylara verdikleri iradi karşılıklar da sorumluluk alanındadır.",
+        "kazanim": "8.1.1",
+        "beceri": "kavram-yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-014",
+        "soru": "Bir kişi iş bulmak için başvuru yapıyor, yeni beceriler öğreniyor ve geçimini sağlamak için çalışıyor. Hûd 11:6’da rızkın Allah’a ait olduğunun bildirilmesi bu davranışla nasıl bağdaştırılır?",
+        "secenekler": [
+          "Allah’ın rızık verdiğine inanmak, çalışıp sorumlu davranmayı bırakmayı gerektirmez.",
+          "Çalışmak belirli bir sonucu garanti eder.",
+          "Rızık inancı, kişinin emek vermesini gereksiz kılar.",
+          "İş aramak, Allah’a güvenmemek anlamına gelir."
+        ],
+        "dogru": 0,
+        "aciklama": "Hûd 11:6’nın rızıkla ilgili mesajı emek ve tedbiri terk etme gerekçesi yapılmaz; kişi helal yollardan çalışır.",
+        "kazanim": "8.1.2",
+        "beceri": "ayet-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-015",
+        "soru": "Bir öğrenci, yaptığı tercihin sonucunu beğenmeyince “Benim seçimim değildi, zaten kaderimde varmış.” diyor. Bu açıklama hangi açıdan eksiktir?",
+        "secenekler": [
+          "İnsan, karşılaştığı her sonucu başkalarının davranışına bağlamalıdır.",
+          "Her sonucun önceden bilinmesi insanın karar vermesini engeller.",
+          "Doğru seçim yapmak, sonuçların kesin biçimde istenen gibi olmasını sağlar.",
+          "İnsan tercihinin sonuçları üzerindeki sorumluluğunu göz ardı eder."
+        ],
+        "dogru": 3,
+        "aciklama": "Kader inancı, insanın iradesini ve tercihlerinden doğan sorumluluğu yok saymayı gerektirmez. Kişi elindeki seçenekler arasında karar verir; bütün sonuçları denetleyemez.",
+        "kazanim": "8.1.4",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-016",
+        "soru": "Hz. Mûsâ ve Hz. Hârûn, Firavun’u uyarmakla görevlendirilirken ona yumuşak söz söylemeleri de istenir. Bu örnek hangi iletişim ilkesini gösterir?",
+        "secenekler": [
+          "Anlaşmazlığı çözmek için konuşmayı bırakmayı.",
+          "Hakkı ölçülü ve etkili bir dille anlatmayı.",
+          "Uyarı yaparken muhatabı küçümsemeyi.",
+          "Karşı taraf güçlü olduğunda düşüncesini gizlemeyi."
+        ],
+        "dogru": 1,
+        "aciklama": "Tâhâ 20:43-44’teki anlatım, önemli bir uyarıyı iletirken bile yumuşak ve ölçülü konuşmanın önemini gösterir.",
+        "kazanim": "8.1.5",
+        "beceri": "ayet-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-017",
+        "soru": "Bir öğrenci, başına gelen her beklenmedik olayı “Allah beni cezalandırıyor” diye yorumluyor. Kader inancı açısından hangi yaklaşım daha sağlıklıdır?",
+        "secenekler": [
+          "Olayın sebebini araştırmayı inanca aykırı görmek.",
+          "Üzücü sonuçların insanlara hiç sorumluluk yüklemediğini düşünmek.",
+          "Nedenleri ve sorumlulukları araştırmadan kesin yargıya varmamak.",
+          "Yaşanan her zorluğu belirli bir günahın kesin karşılığı saymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Bir olayın ilahi hikmetini kesin biçimde bildiğimizi söyleyemeyiz. Kişi görülebilen sebepleri ve kendi sorumluluğunu değerlendirir.",
+        "kazanim": "8.1.4",
+        "beceri": "eleştirel-düşünme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-018",
+        "soru": "Hz. Mûsâ, Firavun’a gönderilirken kardeşi Hz. Hârûn’un kendisine yardımcı olmasını ister. Bu istek hangi tutumu gösterir?",
+        "secenekler": [
+          "Dua etmenin hazırlık yapmayı gereksiz kıldığını.",
+          "Sorumluluğu başkasına bırakmanın doğru olduğunu.",
+          "Görevi paylaşmanın ve destek istemenin önemini.",
+          "Önemli bir görevi tek başına yapmanın zorunlu olduğunu."
+        ],
+        "dogru": 2,
+        "aciklama": "Tâhâ 20:29-32’de Hz. Mûsâ, kardeşi Hârûn’un kendisine yardımcı kılınmasını ister; destek istemek sorumluluktan kaçmak değildir.",
+        "kazanim": "8.1.5",
+        "beceri": "kıssa-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-019",
+        "soru": "Bir mahallede beklenmedik sel, alınan önlemlere rağmen bazı yolları kapatıyor. Komşular güvenli bölgelere geçip birbirlerine yardım ediyor. Kader ve irade açısından hangi yorum uygundur?",
+        "secenekler": [
+          "Sonuç önceden bilindiği için güvenli yere geçmek gereksizdir.",
+          "Doğal olaylar insan tercihinden bağımsız olsa da hiçbir önlem işe yaramaz.",
+          "Sel yaşandığı için insanların tedbir ve yardımlaşma sorumluluğu kalmamıştır.",
+          "Sel denetlenemese de insanlar güvenli davranıştan sorumludur."
+        ],
+        "dogru": 3,
+        "aciklama": "İnsan her doğal olayı kontrol edemez; ancak kendi imkânı içindeki tedbir ve yardımlaşma tercihlerinden sorumludur.",
+        "kazanim": "8.1.4",
+        "beceri": "durum-analizi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-1-020",
+        "soru": "Bir çiftçi, toprağın yapısını ve yağış düzenini inceleyip ekim zamanını buna göre belirliyor. Bu yaklaşım kader inancı bakımından nasıl değerlendirilir?",
+        "secenekler": [
+          "Ekinin gelişimi insan emeğinden bağımsız olduğu için hazırlık gereksizdir.",
+          "Doğal düzeni tanımak, sorumlu biçimde tedbir almaya yardımcı olur.",
+          "Planlama yapmak, tevekkül anlayışını geçersiz kılar.",
+          "İnsan, doğadaki düzeni öğrendiğinde bütün sonuçları yönetebilir."
+        ],
+        "dogru": 1,
+        "aciklama": "Doğadaki ölçü ve düzeni gözlemlemek, insanın imkânları içinde doğru önlemler almasını sağlar. Sonuçların tamamını yönetme iddiası ya da tedbiri bırakma, dengeli kader ve tevekkül anlayışı değildir.",
+        "kazanim": "8.1.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-dinkultur" style="--d:#0f766e;--da:#e3f5f2">
   <header class="yust">
@@ -45,7 +46,7 @@
       <span class="kapak-simge" aria-hidden="true">📖</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg></span><h1 data-yer="8. Sınıf Din Kültürü ve Ahlak Bilgisi">Kur’an-ı Kerim ve Özellikleri</h1></div>
       <p>Bir konuda dinî bilgiye ihtiyaç duyunca nereye bakarsın? İslam’ın temel kaynaklarını, Kur’an’ın ana konularını ve özelliklerini, Hz. Nuh’un davetini öğren.</p>
-      <div class="ybas-alt"><span>28 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>28 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -143,9 +144,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -164,7 +176,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -438,6 +450,323 @@
     ],
     "dogru": 3,
     "aciklama": "Kur’an yol gösterir; anlamak, düşünmek ve uygulamak birlikte önemlidir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "DKAB8-5-001",
+        "soru": "Bir öğrenci, dinî bir konuda Kur’an’daki genel ilkeyi anlıyor; uygulamanın nasıl yapıldığını öğrenmek için Peygamberimizin örnekliğine de bakıyor. Bu yaklaşım hangi ilişkiyi gösterir?",
+        "secenekler": [
+          "Sünnetin Kur’an’dan bağımsız yeni bir inanç oluşturmasını.",
+          "Kur’an’ın günlük yaşama yön vermediğini.",
+          "Sünnetin Kur’an ilkesini açıklayıp uygulamayı göstermesi.",
+          "Her geleneksel davranışın dinî kaynak sayılmasını."
+        ],
+        "dogru": 2,
+        "aciklama": "İslam’ın temel kaynakları Kur’an ve sünnettir; sünnet, Kur’an’daki ilkelerin yaşamdaki açıklanışına ve uygulanışına örnek olur.",
+        "kazanim": "8.5.1",
+        "beceri": "kaynak-ilişkisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-002",
+        "soru": "Bir öğrenci, iyilik, sorumluluk ve adaletle ilgili farklı ayetleri okuyor. Bu konuları Kur’an’ın ana başlıkları içinde nasıl inceleyebilir?",
+        "secenekler": [
+          "Ahlak ve toplum mesajlarını birlikte değerlendirmek.",
+          "Ayetleri tarih bilgisi yönüyle sınıflandırarak.",
+          "Her ayeti tek bir başlığa zorunlu olarak yerleştirerek.",
+          "Ayetleri konu başlıklarına ayrı ayrı yerleştirerek."
+        ],
+        "dogru": 0,
+        "aciklama": "Kur’an’ın ana konuları inanç, ibadet, ahlak, sosyal hayat ve kıssalardır; bir mesaj birden fazla alanla ilişki kurabilir.",
+        "kazanim": "8.5.2",
+        "beceri": "tema-sınıflandırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-003",
+        "soru": "Bir öğrenci, okul arkadaşının emeğini izinsiz kullanmanın doğru olup olmadığını değerlendiriyor. Kur’an’ın rehberliğinden yararlanırken hangi yolu izlemelidir?",
+        "secenekler": [
+          "Konuya ilişkin dinî ilkeleri araştırmadan kişisel yargıyla yetinmek.",
+          "Kararı, çevrim içi paylaşımlardaki çoğunluk görüşüne bırakmak.",
+          "Bir ayeti bağlamından bağımsız tek cümleyle yorumlamak.",
+          "İlgili ayetleri güvenilir mealden incelemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Kur’an’ın rehberliğinden yararlanmak için ilgili ayetlerin anlamını ve bağlamını güvenilir kaynaklardan incelemek gerekir.",
+        "kazanim": "8.5.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-004",
+        "soru": "Bir sınıfta, komşusuna destek olan bir öğrencinin davranışı konuşuluyor. Bu örnek Kur’an’ın ana konularından hangileriyle birlikte ilişkilendirilebilir?",
+        "secenekler": [
+          "Ahlak ve sosyal hayatla.",
+          "Kıssalarla.",
+          "İnanç esaslarıyla.",
+          "İbadetlerin uygulanış biçimiyle."
+        ],
+        "dogru": 0,
+        "aciklama": "Yardımlaşma hem ahlaki bir davranıştır hem de insanlar arasındaki sosyal ilişkileri düzenler.",
+        "kazanim": "8.5.2",
+        "beceri": "ilişki-kurma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-005",
+        "soru": "Bir öğrenci, Kur’an’ın toplumsal hayata dair ilkelerinin günümüzde nasıl karşılık bulabileceğini araştırıyor. Hangi çalışma daha sağlam bir başlangıçtır?",
+        "secenekler": [
+          "Geçmişteki olayların bugünkü hayatla bağlantı kuramayacağını varsaymak.",
+          "Ayetin anlamını güncel örneklerle ilişkilendirmek.",
+          "Bir ayetin mealini okuyup bağlamı değerlendirmeden hüküm çıkarmak.",
+          "Bir sosyal medya yorumunu ayetin açıklaması olarak kabul etmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Kur’an’ın mesajını anlamada ayetin anlamı ve bağlamı önemlidir. İlkeyi güncel örneklerle ilişkilendirmek, metni gelişigüzel yorumlamaktan kaçınmayı sağlar.",
+        "kazanim": "8.5.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-006",
+        "soru": "Bir öğrenci, Kur’an’ın yol gösterici oluşunu yalnızca geçmişte yaşanan olaylara ilişkin bilgi vermesiyle sınırlıyor. Hangi açıklama daha dengelidir?",
+        "secenekler": [
+          "Kur’an’ın mesajları güncel davranışlarla ilişkilendirilemez.",
+          "Kur’an inanç, ibadet, ahlak ve yaşama rehberlik eder.",
+          "Kur’an geçmiş toplumları anlatır.",
+          "Kur’an ibadet konularını da içerir."
+        ],
+        "dogru": 1,
+        "aciklama": "Kur’an’ın içerdiği ana konular ve temel özellikleri, onun yaşama rehberlik eden yönünü de kapsar.",
+        "kazanim": "8.5.3",
+        "beceri": "kavram-yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-007",
+        "soru": "Bir öğretmen, Hz. Nûh kıssasını işlerken öğrencilerden olayların yalnızca sırasını değil, bugüne bakan yönünü de tartışmalarını istiyor. Bu yöntem hangi amacı destekler?",
+        "secenekler": [
+          "Kıssaları eski olayların sırasına indirgemeyi.",
+          "Bir kıssayı başka bir dinî kaynağın yerine koymayı.",
+          "Kıssalardan ibret ve davranış ilkesi çıkarmayı.",
+          "Tarihsel olayların ahlaki yönünü görmezden gelmeyi."
+        ],
+        "dogru": 2,
+        "aciklama": "Kur’an’daki kıssalar, geçmiş olayları aktarmanın yanında düşünenler için ibret ve öğüt içerir.",
+        "kazanim": "8.5.4",
+        "beceri": "kıssa-yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-008",
+        "soru": "Bir öğrenci, Kur’an’da namaz, oruç ve dua ile ilgili ayetleri inceliyor. Bu örnekler Kur’an’ın ana konularından hangisiyle doğrudan ilişkilidir?",
+        "secenekler": [
+          "Kıssalar.",
+          "İnanç esasları.",
+          "Muamelat.",
+          "İbadet."
+        ],
+        "dogru": 3,
+        "aciklama": "Namaz, oruç ve dua ibadet alanındadır. Kur’an’ın ana konuları arasında ibadet de bulunur.",
+        "kazanim": "8.5.2",
+        "beceri": "sınıflandırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-009",
+        "soru": "Bir öğrenci, bir ayette hem inanç hem de ahlakla ilgili mesajlar bulunduğunu fark ediyor. Bu durum nasıl değerlendirilmelidir?",
+        "secenekler": [
+          "Ahlakla ilgili mesajlar Kur’an’ın konusu olamaz.",
+          "Ayet mutlaka yanlış sınıflandırılmıştır.",
+          "Kur’an konuları arasında ilişki kurulabilir.",
+          "Bir ayetin birden çok mesaj içermesi mümkün değildir."
+        ],
+        "dogru": 2,
+        "aciklama": "Kur’an’ın ana konuları öğretimde başlıklarla incelense de bir ayet birden fazla konuyla ilişkili mesaj taşıyabilir.",
+        "kazanim": "8.5.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-010",
+        "soru": "Hicr 15:9’da Kur’an’ın korunmasına ilişkin bir güvence bildirilir. Bu ayeti öğrenen bir öğrenci hangi çıkarıma ulaşabilir?",
+        "secenekler": [
+          "Kur’an’ın korunması, güvenilir kaynak sorumluluğunu kaldırmaz.",
+          "Metnin korunmasının farklı açıklamaları karşılaştırmayı gereksiz kıldığını.",
+          "Korunma güvencesinin çevrim içi aktarımları doğruladığını.",
+          "Korunma güvencesinin mesajın yalnız geçmişe yönelik olduğunu gösterdiğini."
+        ],
+        "dogru": 0,
+        "aciklama": "Hicr 15:9 Kur’an’ın korunmasına ilişkin ilahî güvenceyi bildirir; öğrencinin güvenilir meal ve kaynak kullanma sorumluluğu sürer.",
+        "kazanim": "8.5.3",
+        "beceri": "ayet-çıkarımı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-011",
+        "soru": "Bir grup, okulda adil davranış üzerine bir metin okuyor ve bunun Kur’an’ın hangi yönüyle ilgili olduğunu tartışıyor. En uygun değerlendirme hangisidir?",
+        "secenekler": [
+          "Kıssalarda geçen kişi adlarıyla.",
+          "Ahlak ve sosyal yaşam ilkeleriyle.",
+          "Kur’an’ın yazıldığı malzemenin tarihiyle.",
+          "İbadetlerin uygulanış biçimleriyle."
+        ],
+        "dogru": 1,
+        "aciklama": "Adalet, hem ahlaki davranışla hem de toplumsal ilişkilerle ilgilidir; Kur’an’ın ana konularında bu iki alan bulunur.",
+        "kazanim": "8.5.2",
+        "beceri": "tema-yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-012",
+        "soru": "Bir öğrenci, bir ayetin mealini okuduktan sonra açıklama bölümünde farklı yorumların bulunduğunu fark ediyor. En uygun yaklaşım hangisidir?",
+        "secenekler": [
+          "Bir yorum seçip ayetin bağlamını incelemeyi bırakmak.",
+          "Yorumların bulunmasını ayetin anlamının olmadığının kanıtı görmek.",
+          "Meal ve yorumu ayırt edip kaynakları incelemek.",
+          "Her açıklamayı ayetin doğrudan çevirisi saymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Meal, ayetin anlamını başka bir dile aktarır; tefsir ve açıklamalar ise anlamı yorumlayıp ayrıntılandırır. Türleri ve kaynakları ayırt etmek gerekir.",
+        "kazanim": "8.5.1",
+        "beceri": "kaynak değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-013",
+        "soru": "Bir sınıf, bir ayetin mealini incelerken önce öncesi ve sonrasındaki konuyu da okuyor. Bu çalışma hangi yanlışın önüne geçmeye yardımcı olur?",
+        "secenekler": [
+          "Ayetin sure bilgisini hatırlamanın.",
+          "Bağlamdan koparıp yanlış yorumlamanın.",
+          "Kaynağın güvenilir olup olmadığını kontrol etmenin.",
+          "Kur’an’ın farklı konularını öğrenmenin."
+        ],
+        "dogru": 1,
+        "aciklama": "Ayetin bağlamını dikkate almak, mesajı eksik veya yanlış anlamayı önlemeye yardımcı olur.",
+        "kazanim": "8.5.3",
+        "beceri": "bağlam-yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-014",
+        "soru": "Bir öğrenci, Kur’an’da emredilen bir ibadetin uygulamasını öğrenmek istiyor. Hz. Muhammed’in örnekliğine başvurmak neden önemlidir?",
+        "secenekler": [
+          "İbadetlerin tarihsel koşullara bağlı olduğunu kanıtladığı için.",
+          "Kur’an’ın mesajını geçersiz kılıp yeni bir kaynak oluşturduğu için.",
+          "Her uygulamanın farklı yorumlara kapalı olduğunu gösterdiği için.",
+          "Sünnet, Kur’an ilkesinin uygulamasını gösterir."
+        ],
+        "dogru": 3,
+        "aciklama": "Hz. Muhammed’in sünneti, Kur’an’daki ilkelerin nasıl yaşandığını gösterir ve açıklayıcı bir kaynak işlevi görür.",
+        "kazanim": "8.5.1",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-015",
+        "soru": "Bir öğrenci, Kur’an’daki bir kıssayı okuduktan sonra benzer bir durumda nasıl davranacağını düşünüyor. Bu okuma hangi sonucu destekler?",
+        "secenekler": [
+          "Kıssadaki ilkeleri günlük hayata aktarmayı.",
+          "Geçmişteki olayları sorgulamadan aynen tekrar etmeyi.",
+          "Kıssa dışındaki ahlaki mesajları önemsiz görmeyi.",
+          "Kıssaları eğlenceli anlatılar saymayı."
+        ],
+        "dogru": 0,
+        "aciklama": "Kur’an kıssaları, olaylardan ibret ve rehberlik çıkarmaya yöneliktir; amaç olayları aynen tekrarlamak değil, mesajı anlamaktır.",
+        "kazanim": "8.5.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-016",
+        "soru": "Hz. Nûh kıssasında uzun süreli davet ve farklı yöntemlerle insanlara seslenme anlatılır. Bu anlatım hangi çıkarımı destekler?",
+        "secenekler": [
+          "Sabır ve kararlılıkla sorumluluk sürdürmeyi.",
+          "İnsanlarla iletişimde tek bir yöntemin her zaman yeterli kaldığını.",
+          "Davetin değerini kısa sürede sonuç almasına bağlamayı.",
+          "Bir görevin sonucunu belirlemenin insanın elinde olduğunu."
+        ],
+        "dogru": 0,
+        "aciklama": "Hz. Nûh’un davetindeki süreklilik ve farklı anlatım yolları, sorumluluğu sabırla sürdürmenin önemini gösterir.",
+        "kazanim": "8.5.4",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-017",
+        "soru": "Bir öğrenci, Kur’an’ı yalnızca özel günlerde okunan bir metin olarak görüyor. Ders içeriğindeki temel özellikler bu düşünceyi nasıl genişletir?",
+        "secenekler": [
+          "Kur’an’ın günlük hayatla bağını sınırlı tutmasını.",
+          "Kur’an’ı tarihî bilgi kaynağıyla sınırlamasını.",
+          "Kur’an’ın mesajını anlamadan ezberlemesini.",
+          "Kur’an’ın inanç ve davranışlara rehberliğini görmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Kur’an’ın temel özellikleri arasında yol göstericilik bulunur; mesajı anlamak ve yaşama yansıtmak da önemlidir.",
+        "kazanim": "8.5.3",
+        "beceri": "kavram-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-018",
+        "soru": "Bir öğrenci, okulda adil paylaşımı savunurken Kur’an’ın ahlak ilkelerinden yararlanıyor ve kararın sonuçlarını gözden geçiriyor. Bu yaklaşım neyi gösterir?",
+        "secenekler": [
+          "Her toplumsal kararı araştırma yapmadan vermeyi.",
+          "Kur’an’ın rehberliğini düşünerek günlük hayata taşımayı.",
+          "Kur’an’ı geçmiş olayları anlatan bir kaynak saymayı.",
+          "Ahlaki ilkelerin günlük kararlarla ilişki kuramayacağını."
+        ],
+        "dogru": 1,
+        "aciklama": "Kur’an’ın rehberliği, ahlak ve sosyal hayatla ilgili ilkelerin günlük davranışlarda düşünülerek uygulanmasını kapsar.",
+        "kazanim": "8.5.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-019",
+        "soru": "Bir sınıf, Kur’an’ın ana konularını incelerken bir ayetin aile ilişkileri ve ahlakla da bağlantılı olduğunu fark ediyor. Hangi yaklaşım daha uygundur?",
+        "secenekler": [
+          "Ayetin ahlaki yönünü incelemeden bırakmak.",
+          "Ayet için tek bir anlam başlığı kabul etmek.",
+          "İlişkili konuları birbirinden tamamen koparmak.",
+          "Ayetin ilişkili konularını birlikte incelemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Kur’an’ın ana konu başlıkları öğrenmeyi kolaylaştırır; içerikte birden fazla alan arasında anlam ilişkisi bulunabilir.",
+        "kazanim": "8.5.2",
+        "beceri": "ilişki-kurma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-5-020",
+        "soru": "Bir genç, dinî bilgi öğrenirken Kur’an mealini, Peygamberimizin örnekliğini ve açıklayıcı ders kaynaklarını birlikte inceliyor; her birinin türünü de belirtiyor. Bu çalışma hangi beceriyi yansıtır?",
+        "secenekler": [
+          "Bütün kaynakları aynı türde kabul etmeyi.",
+          "Bilgiyi doğrulamadan ezberlemeyi.",
+          "Kaynak türlerini ayırt edip bilgiyi karşılaştırmak.",
+          "Kişisel görüşleri temel kaynakların yerine koymayı."
+        ],
+        "dogru": 2,
+        "aciklama": "Kur’an ve sünnet temel kaynaklardır; açıklayıcı kaynakların türünü bilmek bilgiyi doğru değerlendirmeyi sağlar.",
+        "kazanim": "8.5.1",
+        "beceri": "kaynak-değerlendirme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

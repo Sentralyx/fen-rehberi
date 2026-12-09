@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-dinkultur" style="--d:#0f766e;--da:#e3f5f2">
   <header class="yust">
@@ -45,7 +46,7 @@
       <span class="kapak-simge" aria-hidden="true">📜</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg></span><h1 data-yer="8. Sınıf Din Kültürü ve Ahlak Bilgisi">Hz. Muhammed’in Örnekliği</h1></div>
       <p>Birini «örnek insan» yapan nedir? Hz. Muhammed’in (sav) hayatından olaylarla doğruluğu, merhameti, danışmayı, cesareti ve adaleti incele.</p>
-      <div class="ybas-alt"><span>34 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>34 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -159,9 +160,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -184,7 +196,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -458,6 +470,323 @@
     ],
     "dogru": 1,
     "aciklama": "Surede besleyip korkudan emin kılan Rabbe kulluk etmeye çağrılır."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "DKAB8-4-001",
+        "soru": "Bir kulüp başkanı, gezi için toplanan parayı harcamadan önce makbuzları saklıyor ve hesap özetini gruba sunuyor. Hz. Muhammed’in güvenilir kişiliğiyle bu davranış nasıl ilişkilidir?",
+        "secenekler": [
+          "Hesap bilgisini gezi sonunda paylaşmasıyla.",
+          "Kişisel harcamalarını ortak bütçeden karşılamasıyla.",
+          "Görevi başka birine bırakıp kayıt tutmamasıyla.",
+          "Emaneti kayıtlı ve şeffaf biçimde yönetmesiyle."
+        ],
+        "dogru": 3,
+        "aciklama": "Hz. Muhammed’in güvenilirliği, emanet edilen şeyleri koruma ve hakkaniyetli davranma ilkesiyle örnektir.",
+        "kazanim": "8.4.1",
+        "beceri": "emanet-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-002",
+        "soru": "Bir sınıf projesinde iki çözüm yolu var. Sorumlu öğrenci, kararı açıklamadan önce her iki görüşü dinleyip ölçütleri birlikte belirliyor. Bu davranış hangi örnekliği yansıtır?",
+        "secenekler": [
+          "Görüş ayrılığını tartışmadan gizlemeyi.",
+          "Kararı önceden verip görüşleri sonradan toplamayı.",
+          "İstişareyle karar sürecine ilgili kişileri katmayı.",
+          "Sorumluluğu en yüksek sesli kişiye bırakmayı."
+        ],
+        "dogru": 2,
+        "aciklama": "İstişare, özellikle toplumu ilgilendiren konularda görüş alıp karar sürecini ortaklaştırmayı içerir.",
+        "kazanim": "8.4.3",
+        "beceri": "karar-verme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-003",
+        "soru": "Bir okulda yarışma puanlaması yapılırken jüri, değerlendirme ölçütlerini bütün katılımcılar için aynı biçimde uyguluyor. Bu tutum Hz. Muhammed’in hangi yönüyle daha çok ilişkilidir?",
+        "secenekler": [
+          "Sonuçları katılımcılardan gizli tutmasıyla.",
+          "Tanıdık ayrımı yapmadan hakkı gözetmesiyle.",
+          "Başarıyı niyete göre değerlendirmekle.",
+          "Kararları tanıdığı kişilere danışmasıyla."
+        ],
+        "dogru": 1,
+        "aciklama": "Nisâ 4:135’in adalet mesajı, kişi kendisi veya yakınları aleyhine olsa da hakkaniyetli davranmayı gerektirir.",
+        "kazanim": "8.4.4",
+        "beceri": "adalet-yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-004",
+        "soru": "Bir öğrenci, sınıfında yanlış bir karar verildiğini fark ediyor. Arkadaşları rahatsız olmasın diye sessiz kalmakla durumu saygılı biçimde dile getirmek arasında düşünüyor. Hangi tutum cesaret ve hikmeti birlikte yansıtır?",
+        "secenekler": [
+          "Herkesin önünde kişileri suçlayıp tartışmayı büyütmek.",
+          "Daha sonra düzeleceğini umup hiçbir adım atmamak.",
+          "Yanlış olduğunu bildiği kararı çıkarı için desteklemek.",
+          "Sorunu kanıt ve uygun dille sorumlu kişiye iletmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Hz. Muhammed’in örnekliğinde cesaret, doğru bildiğini uygun biçimde savunmakla; hikmet ise yerinde ve ölçülü davranmakla birleşir.",
+        "kazanim": "8.4.5",
+        "beceri": "etik-karar",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-005",
+        "soru": "Bir öğrenci, sınıfa yeni gelen ve dil konusunda zorlanan arkadaşının grup çalışmasına katılması için görevleri anlaşılır biçimde açıklıyor. Bu davranış hangi ilkeyle uyumludur?",
+        "secenekler": [
+          "Yeni arkadaşın adına bütün kararları vermekle.",
+          "Başarıyı hızlı çalışanlara bırakmakla.",
+          "Görevleri bilerek daha karmaşık hâle getirmekle.",
+          "Yeni arkadaşın katılımını desteklemekle."
+        ],
+        "dogru": 3,
+        "aciklama": "Hucurât 49:13, insanların farklılıklarının tanışma vesilesi olduğunu ve üstünlüğün soyla değil takvayla ilgili bulunduğunu bildirir.",
+        "kazanim": "8.4.6",
+        "beceri": "kapsayıcılık",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-006",
+        "soru": "Bir arkadaş, yarışmada kaybettiği için öfkeli. Takım arkadaşı onunla alay etmek yerine duygusunu anlamaya çalışıp birlikte yeniden deneme öneriyor. Bu tutum hangi özelliği yansıtır?",
+        "secenekler": [
+          "Başarıyı yalnız kazananların paylaşmasını.",
+          "Hata yapan kişinin gruptan çıkarılmasını.",
+          "Sonucu kişiliğin değeriyle eş tutmayı.",
+          "Merhametli ve destekleyici yaklaşımı."
+        ],
+        "dogru": 3,
+        "aciklama": "Merhamet, başkasının sıkıntısını önemseyip destekleyici ve incitmeyen biçimde yaklaşmayı içerir.",
+        "kazanim": "8.4.2",
+        "beceri": "duygu-yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-007",
+        "soru": "Bir ekip, kurumun yeni kuralını hazırlarken uygulamadan etkilenecek çalışanların görüşünü alıyor; son kararı gerekçeleriyle duyuruyor. Bu süreç istişare açısından neden anlamlıdır?",
+        "secenekler": [
+          "Sorumlunun kendi görevini tamamen bırakmasını sağlar.",
+          "Çoğunluğun görüşünün her koşulda doğru olmasını sağlar.",
+          "Bilgi ve deneyimden yararlanarak kararı geliştirmeyi sağlar.",
+          "Kararın sonuçlarından kimsenin sorumlu olmamasını sağlar."
+        ],
+        "dogru": 2,
+        "aciklama": "İstişare karar vericinin sorumluluğunu kaldırmaz; farklı bilgi ve deneyimleri değerlendirmesine yardımcı olur.",
+        "kazanim": "8.4.3",
+        "beceri": "süreç-değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-008",
+        "soru": "Bir arkadaş, gruba yanlış bilgi verdiğini fark edince hatasını kabul edip kaynağı düzeltir. Hz. Muhammed’in doğruluk ve güvenilirlik örnekliği bu davranışta nasıl görülür?",
+        "secenekler": [
+          "Yanlış bilgiyi başkalarına yüklemesinde.",
+          "Güveni korumak için gerçeği açıkça belirtmesinde.",
+          "Düzeltmeyi kimse fark etmeden silmesinde.",
+          "Grubun kararını etkilediği için bilgiyi saklamasında."
+        ],
+        "dogru": 1,
+        "aciklama": "Doğruluk ve emanet bilinci, hata fark edildiğinde bilgiyi düzeltmeyi ve güveni korumayı gerektirir.",
+        "kazanim": "8.4.1",
+        "beceri": "öz-değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-009",
+        "soru": "Bir grup, sınavdan önce ele geçirdiği cevapları sınıfta paylaşmayı öneriyor. Bir öğrenci arkadaş baskısına rağmen bunları kullanmayı reddedip öğretmene danışıyor. Bu tutum hangi yönüyle cesareti örnek alır?",
+        "secenekler": [
+          "Yanlış davranışa katılmayıp uygun yoldan destek aramasıyla.",
+          "Grubun çoğunluğu karar verdiği için cevapları kullanmasıyla.",
+          "Olayı büyütmemek için bilgiyi başka sınıflara göndermesiyle.",
+          "Sınavı bırakıp sorumluluğu arkadaşlarına vermesiyle."
+        ],
+        "dogru": 0,
+        "aciklama": "Cesaret, baskı altında da doğru bildiği davranışı sürdürmeyi gerektirir; öğretmene danışmak güvenli ve sorumlu bir yoldur.",
+        "kazanim": "8.4.4",
+        "beceri": "etik-karar",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-010",
+        "soru": "Bir topluluk, gençlerin önerisini dinleyip uygulanabilir olanları ortak plana alıyor. Bu yaklaşım Hz. Muhammed’in istişare örnekliğinden hangi sonuçla ilişkilidir?",
+        "secenekler": [
+          "Katılım, ortak sorumluluğu güçlendirebilir.",
+          "Kararı gençlerin vermesi gerektiğiyle.",
+          "Her önerinin koşulsuz kabul edilmesiyle.",
+          "Sonuçların değerlendirilmesine gerek kalmamasıyla."
+        ],
+        "dogru": 0,
+        "aciklama": "Görüş almak ortak sorumluluk ve katılımı destekler; istişarede öneriler değerlendirilir, her görüş otomatik olarak kabul edilmez.",
+        "kazanim": "8.4.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-011",
+        "soru": "Bir topluluk, yardım dağıtımında kişilerin kökeni yerine ihtiyaç ve belirlenmiş ölçütleri dikkate alıyor. Hucurât 49:13’ün mesajıyla hangi yönü örtüşür?",
+        "secenekler": [
+          "İnsanları kökenlerine göre üstün saymamakla.",
+          "Toplumsal grupların birbirinden uzak tutulmasıyla.",
+          "Yardımın aynı çevreden kişilere verilmesiyle.",
+          "Farklılıkların insanlar arasında üstünlük kurmasıyla."
+        ],
+        "dogru": 0,
+        "aciklama": "Hucurât 49:13, farklı halk ve kabilelerin tanışma amacı taşıdığını ve üstünlüğün soyla ölçülmediğini bildirir.",
+        "kazanim": "8.4.6",
+        "beceri": "ayet-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-012",
+        "soru": "İki öğrenci grup çalışmasında çözüm yöntemi konusunda anlaşamıyor. Arkadaşları, önce ikisinin gerekçesini dinleyip sonra güvenilir bilgiyi birlikte incelemelerini öneriyor. Nahl 16:125’teki hangi yaklaşım bu tutumla ilişkilidir?",
+        "secenekler": [
+          "Anlaşmazlığı çözmek için taraflardan birini susturmak.",
+          "Bir görüşü kanıtları incelemeden doğru kabul etmek.",
+          "Farklı görüşleri uygun biçimde dinleyip hikmetle yol göstermek.",
+          "Sorunu görmezden gelip grubun çalışmasını sürdürmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Nahl 16:125, hikmet ve güzel öğütle çağrıda bulunmayı vurgular. Gerekçeleri dinleyip güvenilir bilgiye bakmak, anlaşmazlığı saygılı biçimde çözmeye yardımcı olur.",
+        "kazanim": "8.4.8",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-013",
+        "soru": "Hz. Muhammed, Uhud öncesinde sahabilerle görüş alışverişinde bulunmuş ve çoğunluğun şehir dışında karşılaşma yönündeki görüşünü kabul etmiştir. Bu örnek hangi sonucu destekler?",
+        "secenekler": [
+          "Kararı çoğunluğun sayısına göre doğru saymayı.",
+          "Önderin kendi görüşünü uygulamasını.",
+          "Farklı görüşleri dinleyip ortak karara değer vermeyi.",
+          "Sorumluluğu, karar sürecine katılan kişilerden kaldırmayı."
+        ],
+        "dogru": 2,
+        "aciklama": "Uhud öncesindeki danışma, Hz. Muhammed’in farklı görüşleri dinlediğini ve ortak kararın sorumluluğunu üstlendiğini gösterir.",
+        "kazanim": "8.4.3",
+        "beceri": "tarihsel yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-014",
+        "soru": "Hz. Muhammed’in örnekliğini izleyen bir hakem, yarışmacılardan birinin ailesiyle tanışık olsa da puanları ilan edilmiş ölçütlere göre veriyor. Bu davranışın temel nedeni nedir?",
+        "secenekler": [
+          "Kararını kişisel izlenime dayandırmak.",
+          "Yakınını zor durumda bırakmamak.",
+          "Sonucu yarışmacıların tepkisine göre değiştirmek.",
+          "Herkesin hakkını eşit biçimde gözetmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Adalet, yakınlık ve kişisel çıkarın karar ölçütlerini değiştirmemesini gerektirir.",
+        "kazanim": "8.4.4",
+        "beceri": "ilke-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-015",
+        "soru": "Bir öğrenci, okulda yanlış davranışa tanık oluyor; önce güvenliğini gözetip sonra uygun bir yetişkine durumu anlatıyor. Bu örnekte cesaret nasıl anlaşılır?",
+        "secenekler": [
+          "Kendi güvenliğini önemsemeden tartışmaya girmekle.",
+          "Doğruyu güvenli ve sorumlu yoldan savunmakla.",
+          "Sorumluluğu başka öğrencilere bırakmakla.",
+          "Olayı büyütmek için doğrulanmamış bilgi yaymakla."
+        ],
+        "dogru": 1,
+        "aciklama": "Cesaret, düşünmeden tehlikeye atılmak değil; doğru davranışı uygun ve sorumlu biçimde sürdürmektir.",
+        "kazanim": "8.4.5",
+        "beceri": "güvenli-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-016",
+        "soru": "Bir ekip lideri, katkısı az görünen bir üyenin aslında düzenli not tuttuğunu fark edip bu emeği toplantıda takdir ediyor. Bu davranış hangi örnekliği gösterir?",
+        "secenekler": [
+          "Değeri görünür konuşma becerisine bağlamayı.",
+          "Sessiz çalışanları karar sürecinin dışında tutmayı.",
+          "İnsanların katkılarını fark edip değer vermeyi.",
+          "Takdirin ekip çalışmasına zarar verdiğini düşünmeyi."
+        ],
+        "dogru": 2,
+        "aciklama": "İnsanlara değer vermek, farklı katkıları fark etmeyi ve kişileri küçümsememeyi gerektirir.",
+        "kazanim": "8.4.6",
+        "beceri": "emeğe-saygı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-017",
+        "soru": "Kureyş suresinde güven ve geçim imkânları hatırlatılır. Bu nimetleri fark eden bir kişi hangi tutumu geliştirmelidir?",
+        "secenekler": [
+          "Sahip olduğu imkânlar için şükredip sorumlu davranmayı.",
+          "Nimetlerin değerini miktarlarıyla ölçmeyi.",
+          "Güvenliğin kişinin kendi çabasından doğduğunu düşünmeyi.",
+          "Geçim imkânlarını başkalarının ihtiyaçlarından bağımsız görmeyi."
+        ],
+        "dogru": 0,
+        "aciklama": "Kureyş suresinde güven ve rızık nimetleri hatırlatılır. Bu nimetleri fark etmek, şükür ve sorumluluk bilincini destekler.",
+        "kazanim": "8.4.7",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-018",
+        "soru": "Hz. Muhammed’in Taif dönüşünde kendisine kötü davrananlara karşı beddua etmek yerine hidayet dilemesi, hangi özelliğini gösterir?",
+        "secenekler": [
+          "Haksız davranışları onaylayıp sınır koymamasını.",
+          "Zorlukta merhametli ve umutlu kalmasını.",
+          "İnsanlarla iletişimi bütünüyle kesmesini.",
+          "Toplumsal sorunların çözümünü ertelemesini."
+        ],
+        "dogru": 1,
+        "aciklama": "Taif dönüşündeki tutumu, Hz. Muhammed’in incitici davranışlara rağmen merhamet ve ıslah umudunu korumasına örnektir.",
+        "kazanim": "8.4.2",
+        "beceri": "tarihsel yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-019",
+        "soru": "Medine’ye hicret sırasında Hz. Muhammed, yolculuk için hazırlık yapmış ve güvenilir bir rehberden yararlanmıştır. Bu olay hangi yaklaşımı birlikte gösterir?",
+        "secenekler": [
+          "Güvenin, hazırlık yapmaya ihtiyaç bırakmadığını.",
+          "Allah’a güvenme ile imkânlar ölçüsünde tedbir almayı.",
+          "Zor koşullarda sorumluluğu başkasına devretmeyi.",
+          "Yolculuğun sonucunu önceden kesin biçimde bilme iddiasını."
+        ],
+        "dogru": 1,
+        "aciklama": "Hicret hazırlıkları, Allah’a güvenmenin gerekli tedbirleri almayla çelişmediğini gösterir.",
+        "kazanim": "8.4.9",
+        "beceri": "tarihsel yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-4-020",
+        "soru": "Bir topluluk, anlaşmazlık yaşayan iki kişiyi dinleyip haklarını belirliyor ve çözümün uygulanmasını izliyor. Hz. Muhammed’in örnekliğinden hangi ilke çıkarılabilir?",
+        "secenekler": [
+          "Adaleti karar ve uygulamada gözetmesi.",
+          "Güçlü olanın görüşünün çözüm sayılması.",
+          "Anlaşmazlıkta taraflardan birinin dinlenmemesi.",
+          "Uzlaşmanın bazı hakları göz ardı etmesi."
+        ],
+        "dogru": 0,
+        "aciklama": "Hakkı gözetmek, tarafları dinlemeyi ve çözümün adil uygulanmasını da kapsar.",
+        "kazanim": "8.4.4",
+        "beceri": "adalet-uygulama",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

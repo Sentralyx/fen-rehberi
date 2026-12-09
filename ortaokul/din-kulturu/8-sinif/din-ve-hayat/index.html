@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-dinkultur" style="--d:#0f766e;--da:#e3f5f2">
   <header class="yust">
@@ -45,7 +46,7 @@
       <span class="kapak-simge" aria-hidden="true">🌱</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg></span><h1 data-yer="8. Sınıf Din Kültürü ve Ahlak Bilgisi">Din ve Hayat</h1></div>
       <p>Din yalnız ibadet vaktinde mi karşına çıkar? Dinin bireyle ve toplumla ilişkisini, korumayı amaçladığı beş temel değeri, Hz. Yusuf’u ve Asr suresini öğren.</p>
-      <div class="ybas-alt"><span>30 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>30 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -146,9 +147,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -167,7 +179,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -441,6 +453,323 @@
     ],
     "dogru": 0,
     "aciklama": "Hakkı söylemek ile güçlükte sabırlı olmayı hatırlatmak birlikte yürür."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "DKAB8-3-001",
+        "soru": "Bir okul, çevrim içi ders kayıtlarını saklarken öğrencilerin kişisel bilgilerini koruyan erişim kuralları belirliyor. Bu uygulama en çok hangi temel değerin korunmasıyla ilişkilidir?",
+        "secenekler": [
+          "Canın fiziksel tehlikelerden korunmasıyla.",
+          "Neslin devamlılığının düzenlenmesiyle.",
+          "Malın ve kişisel hakların korunmasıyla.",
+          "Dinin ibadet biçimlerinin belirlenmesiyle."
+        ],
+        "dogru": 2,
+        "aciklama": "Kişisel verilerin izinsiz kullanılması hak ve maddi zarara yol açabilir; güvenli erişim malın ve kişinin haklarının korunmasını destekler.",
+        "kazanim": "8.3.2",
+        "beceri": "değer-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-002",
+        "soru": "Bir atölyede öğrenciler küçük bir cihazı onarırken öğretmen önce enerjiyi kesmelerini ve uygun koruyucu araç kullanmalarını ister. Hangi amaç öne çıkar?",
+        "secenekler": [
+          "Toplumsal geleneklerin aktarılması.",
+          "Ticari kazancın artırılması.",
+          "Canın ve beden güvenliğinin korunması.",
+          "Ailenin karar verme biçiminin korunması."
+        ],
+        "dogru": 2,
+        "aciklama": "Canın korunması, kişinin kendisini ve başkalarını gereksiz tehlikeye atmamasını gerektirir.",
+        "kazanim": "8.3.2",
+        "beceri": "güvenlik-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-003",
+        "soru": "Bir çevrim içi paylaşım, bir hastalık hakkında kaynaksız ve korkutucu iddialar yayıyor. Okul bu iddiaları değerlendirmek için öğrencilerden güvenilir kaynakları karşılaştırmalarını istiyor. Hangi değerle en yakından ilişkilidir?",
+        "secenekler": [
+          "İbadetin biçimlerinin belirlenmesiyle.",
+          "Malın korunması ve alışverişin düzenlenmesiyle.",
+          "Aklın korunması ve doğru bilgiye ulaşılmasıyla.",
+          "Neslin korunması ve aile bağlarının sürmesiyle."
+        ],
+        "dogru": 2,
+        "aciklama": "Zararlı alışkanlıklardan ve yanıltıcı bilgilerden korunma, aklı doğru kullanmayı ve sağlam bilgiye yönelmeyi destekler.",
+        "kazanim": "8.3.2",
+        "beceri": "bilgi-değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-004",
+        "soru": "Bir öğrenci, okulun ortak araç gerecini kullanırken arıza fark ediyor ve kullanımı durdurup sorumlu kişiye haber veriyor. Bu davranış hangi amacı destekler?",
+        "secenekler": [
+          "Arızayı gizleyerek kullanım süresini uzatmayı.",
+          "Eşyayı kişisel kullanımına ayırmayı.",
+          "Sorumluluğu, aracı en son kullanan kişiye bırakmayı.",
+          "Ortak malı koruyup zararın büyümesini önlemeyi."
+        ],
+        "dogru": 3,
+        "aciklama": "Ortak eşyayı korumak ve oluşabilecek zararı bildirmek, malın korunmasına yönelik sorumlu davranıştır.",
+        "kazanim": "8.3.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-005",
+        "soru": "Bir belediye gençlere yönelik aile danışmanlığı ve ebeveyn destek hizmetleri açıyor. Dinin temel gayeleri açısından bu hizmetler hangi değere katkı sunabilir?",
+        "secenekler": [
+          "Aile desteğinin bireysel kararları sınırlamasına.",
+          "Aklın bilimsel araştırmadan uzak tutulmasına.",
+          "Malın miras yoluyla paylaşılmasına.",
+          "Neslin ve aile hayatının korunmasına."
+        ],
+        "dogru": 3,
+        "aciklama": "Aile kurumunun desteklenmesi, neslin sağlıklı ve güvenli biçimde yetişmesine katkı sunabilir.",
+        "kazanim": "8.3.2",
+        "beceri": "değer-yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-006",
+        "soru": "Bir öğrenci, okulun ortak bütçesinden alınan bir malzemenin kaybolduğunu fark ediyor. Hangi davranış dinin malı koruma amacıyla daha uyumludur?",
+        "secenekler": [
+          "Kayıp malzemeyi kendi ihtiyacı için kullanmak.",
+          "Kimse görmediği için durumu önemsememek.",
+          "Yeni malzeme alınana kadar kayıtları silmek.",
+          "Kaybı bildirmek ve kullanım kayıtlarını incelemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Ortak kaynakların korunması, şeffaflık ve sorumluluk gerektirir; kaybı bildirmek çözüm için ilk adımdır.",
+        "kazanim": "8.3.2",
+        "beceri": "sorumluluk",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-007",
+        "soru": "Bir grup çalışmasında üyeler, kendilerinden farklı görüş bildiren arkadaşlarını dinleyip ortak bir sonuca ulaşmaya çalışıyor. Din ve toplum ilişkisi açısından bu tutum neyi destekler?",
+        "secenekler": [
+          "Karşılıklı saygı ve birlikte yaşama kültürünü.",
+          "Toplumsal sorumluluğu tek kişiye bırakmayı.",
+          "Ayrı görüşlerin konuşulmasını engellemeyi.",
+          "Kararı çoğunluğun çıkarına göre vermeyi."
+        ],
+        "dogru": 0,
+        "aciklama": "Dinî ve ahlaki değerler, bireyin davranışlarını ve toplum içindeki ilişkilerini etkiler; saygılı iletişim ortak yaşamı güçlendirir.",
+        "kazanim": "8.3.1",
+        "beceri": "toplumsal-yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-008",
+        "soru": "Bir çevrim içi oyun, gençlerden kişisel bilgilerini ve ödeme ayrıntılarını paylaşmalarını istiyor. Aklın ve malın korunması birlikte düşünülürse en bilinçli adım hangisidir?",
+        "secenekler": [
+          "Arkadaşların da katılması için bağlantıyı yaymak.",
+          "Bilgileri doğrulamadan paylaşmayıp yetişkine danışmak.",
+          "Aynı ödeme bilgisini sınıf grubunda paylaşmak.",
+          "İçeriği okumadan bilgileri girip oyuna devam etmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Kişisel ve mali bilgileri korumak için kaynağı değerlendirmek, acele etmemek ve gerektiğinde güvenilir bir yetişkine danışmak gerekir.",
+        "kazanim": "8.3.2",
+        "beceri": "risk-değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-009",
+        "soru": "Bir öğrenci kulübü, gezi bütçesini kullanmadan önce üyelerden görüş alıyor ve harcamaları kayda geçiriyor. Bu uygulama dinin temel amaçlarından hangi değerle daha yakından ilişkilidir?",
+        "secenekler": [
+          "Bireyin fiziksel sağlığını doğrudan korumakla.",
+          "Malı ve kaynakları sorumlu kullanmakla.",
+          "Ailenin devamı ve neslin korunmasıyla.",
+          "İnanç özgürlüğünün güvence altına alınmasıyla."
+        ],
+        "dogru": 1,
+        "aciklama": "Ortak bütçeyi şeffaf biçimde yönetmek, maddi kaynakların korunmasına ve sorumlu kullanılmasına katkı sağlar.",
+        "kazanim": "8.3.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-010",
+        "soru": "Bir öğrenci, yoğun bir haftada ders, dinlenme ve aile sorumlulukları için zaman ayırıyor. Asr suresinin mesajıyla uyumlu yaklaşım hangisidir?",
+        "secenekler": [
+          "Zamanı planlayıp yararlı işler ve dayanışmaya yönelmek.",
+          "Boş zamanı tümüyle kaldırıp her anı ders çalışmaya ayırmak.",
+          "Önemli sorumlulukları erteleyip sonucu şansa bırakmak.",
+          "Başarıyı bireysel performansa göre değerlendirmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Asr suresi zamanın değerini, iman ve yararlı davranışla birlikte hakkı ve sabrı tavsiye etmeyi vurgular. Dengeli bir plan bu mesajı günlük yaşama taşır.",
+        "kazanim": "8.3.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-011",
+        "soru": "Bir öğrenci, kısa sürede kazanç sağlayacağını söyleyen bir çevrim içi işe para yatırmadan önce sözleşmeyi ve şirket bilgilerini inceliyor. Bu davranış hangi iki değeri korumaya yardımcı olur?",
+        "secenekler": [
+          "Dini ve zamanını korumaya.",
+          "Canını ve aile geleneklerini korumaya.",
+          "Aklını ve malını korumaya.",
+          "Neslini ve ibadet düzenini korumaya."
+        ],
+        "dogru": 2,
+        "aciklama": "Sözleşme ve şirket bilgisini incelemek, aldanma riskini azaltarak doğru değerlendirmeyi ve maddi varlığı korumayı destekler.",
+        "kazanim": "8.3.2",
+        "beceri": "risk-analizi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-012",
+        "soru": "Bir arkadaş, sınıf içinde bir öğrencinin ailesiyle ilgili özel bir bilgiyi paylaşmak istiyor. Dinin aile ve insan onuruna verdiği önem açısından hangi davranış uygundur?",
+        "secenekler": [
+          "Bilgiyi yaymayıp kişinin mahremiyetini korumak.",
+          "Ailenin izni olmadan durumu sınıf grubunda tartışmak.",
+          "Bilgiyi daha fazla kişiye ulaştırıp doğruluğunu sormak.",
+          "Bilgiyi eğlenceli bir hikâyeye dönüştürüp paylaşmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Kişinin ve ailesinin mahremiyetine saygı, insan onurunu ve aile hayatını korumaya yardımcı olur.",
+        "kazanim": "8.3.2",
+        "beceri": "mahremiyet",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-013",
+        "soru": "Bir sınıf, anlaşmazlık yaşayan iki öğrenciyi dinleyip ortak kullanımdaki eşyaların nasıl paylaşılacağını birlikte kararlaştırıyor. Bu süreç hangi toplumsal katkıyı sağlayabilir?",
+        "secenekler": [
+          "Farklı görüşlerin konuşulmadan ortadan kalkmasına.",
+          "Ortak kararların kişisel sorumluluğu azaltmasına.",
+          "Sorunun çözümünü yetkili bir kişiye bırakmaya.",
+          "Hakların gözetilmesine ve güvene dayalı ilişki kurulmasına."
+        ],
+        "dogru": 3,
+        "aciklama": "Karşılıklı dinleme ve hakkaniyetli paylaşım, ortak yaşamda güveni ve sorumluluğu güçlendirebilir.",
+        "kazanim": "8.3.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-014",
+        "soru": "Hz. Yûsuf, kendisini yanlış bir davranışa çağıran baskı karşısında Allah’a sığınır ve bu davranıştan uzak durur. Bu olay hangi ilkeyi öne çıkarır?",
+        "secenekler": [
+          "Başkasının kararlarının kişisel sorumluluğu ortadan kaldırdığını.",
+          "Zorlayıcı koşullarda da ahlaki sorumluluğunu korumayı.",
+          "Doğru davranışın ancak rahat bir ortamda mümkün olduğunu.",
+          "İnsanların her koşulda kendi isteklerini izleyebileceğini."
+        ],
+        "dogru": 1,
+        "aciklama": "Yûsuf suresinde Hz. Yûsuf’un karşılaştığı baskıya rağmen yanlış davranıştan uzak durması anlatılır. Bu örnek, ahlaki sorumluluğu korumayı vurgular.",
+        "kazanim": "8.3.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-015",
+        "soru": "Hz. Yûsuf, hükümdarın rüyasını yaklaşan bolluk ve kıtlık dönemleri olarak yorumlayıp ürünlerin saklanmasını önerir. Bu tutum hangi beceriyi öne çıkarır?",
+        "secenekler": [
+          "Kaynakları ihtiyaç doğduktan sonra değerlendirmeyi.",
+          "Bir sorunu ortaya çıktıktan sonra ele almayı.",
+          "Plan yapmayı sonucu değiştirmeyecek bir uğraş saymayı.",
+          "Gelecekteki ihtiyacı öngörüp önceden plan yapmayı."
+        ],
+        "dogru": 3,
+        "aciklama": "Yûsuf 12. suresindeki anlatımda Hz. Yûsuf, yaklaşan kıtlık yıllarına karşı ürünleri saklama planı önerir; öngörü ve tedbir birlikte kullanılır.",
+        "kazanim": "8.3.3",
+        "beceri": "kıssa-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-016",
+        "soru": "Bir iş yerinde çalışanlar, tehlikeli bir makineyi yalnızca üretim hedefi yetişsin diye koruyucusuz kullanmıyor; önce güvenlik kontrolü yapıyor. Bu karar hangi önceliği yansıtır?",
+        "secenekler": [
+          "Sorumluluğu makine üreticisine bırakmayı.",
+          "Üretim hızından önce can güvenliğini gözetmeyi.",
+          "İşin tamamlanmasını tek değer saymayı.",
+          "Malın korunmasını insan hayatından üstün tutmayı."
+        ],
+        "dogru": 1,
+        "aciklama": "Canın korunması dinin temel gayelerindendir; iş hedefleri insan güvenliğini riske atmanın gerekçesi olamaz.",
+        "kazanim": "8.3.2",
+        "beceri": "öncelik-belirleme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-017",
+        "soru": "Hz. Yûsuf’un hayatında yaşadığı zorluklara rağmen doğru davranışını sürdürmesi, bugünkü bir öğrenci için hangi çıkarımı destekler?",
+        "secenekler": [
+          "Zorluklar karşısında ahlaki tutumu ve umudu korumayı.",
+          "Başarı için her yolu uygun görmeyi.",
+          "Geçmişteki olayların bugüne hiçbir ders vermediğini.",
+          "Haksızlık karşısında kişinin doğruluktan vazgeçmesini."
+        ],
+        "dogru": 0,
+        "aciklama": "Yûsuf suresindeki kıssa, sabır ve doğru tutumu korumanın güç koşullarda da önemli olduğunu gösterir.",
+        "kazanim": "8.3.3",
+        "beceri": "kıssa-yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-018",
+        "soru": "Bir öğrenci, tüketim için ayırdığı bütçenin tamamını kullanmadan önce ailesinin temel ihtiyaçlarını ve gelecek giderlerini değerlendiriyor. Bu karar hangi ilkeyle daha yakından ilişkilidir?",
+        "secenekler": [
+          "Harcamayı anlık isteklere göre yapmakla.",
+          "Malı ölçülü kullanıp ihtiyaçları gözetmekle.",
+          "Maddi imkânı toplumsal sorumluluktan bağımsız görmekle.",
+          "Bütün kaynakları tek bir kişiye ayırmakla."
+        ],
+        "dogru": 1,
+        "aciklama": "Malın korunması, kaynakları bilinçli kullanmayı ve ihtiyaçları dikkate almayı gerektirir.",
+        "kazanim": "8.3.2",
+        "beceri": "planlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-019",
+        "soru": "Bir okul kulübü, sosyal medya kullanımının öğrencilerin uykusunu ve ders düzenini bozduğunu gözlemliyor. Kulüp hangi öneriyi aklın korunması amacıyla daha uyumlu bulabilir?",
+        "secenekler": [
+          "Bildirimleri artırıp ekran başında geçirilen zamanı uzatmak.",
+          "Ders ve dinlenme düzenini tümüyle bırakmak.",
+          "Kullanım süresini planlayıp güvenilir içerikleri seçmek.",
+          "İçeriğin doğruluğunu değerlendirmeden paylaşmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Aklın korunması, düşünme ve karar verme gücüne zarar verebilecek alışkanlıklara karşı bilinçli davranmayı gerektirir.",
+        "kazanim": "8.3.2",
+        "beceri": "günlük-yaşam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "DKAB8-3-020",
+        "soru": "Bir öğrenci, arkadaşının haksızlığa uğradığını gördüğünde güvenilir bir yetişkinden destek alıyor ve arkadaşının yanında duruyor. Asr suresindeki hangi davranış boyutları bu tutumda belirgindir?",
+        "secenekler": [
+          "Hakkı ve sabırlı dayanışmayı desteklemek.",
+          "Zamanı değerlendirme ve kişisel başarıyı artırma.",
+          "İnancı açıklama ve farklı görüşlerden uzak durma.",
+          "İyi işi erteleme ve sorunu başkasına bırakma."
+        ],
+        "dogru": 0,
+        "aciklama": "Haksızlığa uğrayanın yanında durmak hakkı destekler; uygun yoldan yardım aramak da dayanışmayı sürdürür.",
+        "kazanim": "8.3.4",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>
