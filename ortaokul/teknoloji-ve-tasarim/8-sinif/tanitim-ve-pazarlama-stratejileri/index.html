@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">📣</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Tanıtım ve Pazarlama Teknikleri</h1></div>
       <p>Marka, logo, afiş, broşür gibi tanıtım araçlarını ve reklam, doğrudan, ilişkisel, sanal pazarlama ile halkla ilişkileri açıklar.</p>
-      <div class="ybas-alt"><span>5 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>5 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -144,9 +145,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -172,7 +184,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -446,6 +458,323 @@
     ],
     "dogru": 2,
     "aciklama": "Başarı ölçütü amaçtan çıkar; erişim ve anlaşılma ayrı verilerdir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-001",
+        "soru": "Okul satranç kulübü yeni üyeler arıyor; koridora asılan uzun metin okunmuyor. Hangi tanıtım biçimi ilk teması güçlendirir?",
+        "secenekler": [
+          "Müşteri geri bildirimini kampanyadan bağımsız tutmak.",
+          "Kanıtsız üstünlük iddiasını satış amacıyla kullanmak.",
+          "İzin alınmayan görüntü ve tanıklığı tanıtıma eklemek.",
+          "Kısa ana mesajı ve başvuru bilgisini öne çıkaran bir afiş."
+        ],
+        "dogru": 3,
+        "aciklama": "Afiş, uzaktan fark edilen kısa ileti için uygundur.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-002",
+        "soru": "Bir üretici, ürünü tanıtmak için reklam yayımladı fakat kullanıcıların hangi özelliğe ihtiyaç duyduğunu araştırmadı. Pazarlamada hangi aşama eksik?",
+        "secenekler": [
+          "Müşteri geri bildirimini kampanyadan bağımsız tutmak.",
+          "Hedef kullanıcı gereksinimini ve ürüne verdiği değeri anlama.",
+          "Erişim sayısını ürünün işe yaradığının doğrudan kanıtı kabul etmek.",
+          "İzin alınmayan görüntü ve tanıklığı tanıtıma eklemek."
+        ],
+        "dogru": 1,
+        "aciklama": "Pazarlama tanıtımdan önce kullanıcı ihtiyacını anlamayı da kapsar.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-003",
+        "soru": "Bir atölye, önceki müşterilerine ürünü tamamlayacak yedek parçayı e-postayla sunuyor. Bu yaklaşım hangi yöntemdir?",
+        "secenekler": [
+          "Önceki müşterilere e-postayla doğrudan ürün sunmak.",
+          "Hedef kitle ve ihtiyacı tanıtmadan önce incelememek.",
+          "Kanıtsız üstünlük iddiasını satış mesajında kullanmak.",
+          "Müşteri geri bildirimini kampanya kararlarına katmamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Mesaj belirli müşterilere doğrudan ulaştırılır.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-004",
+        "soru": "Bir marka, müşteri önerilerini düzenli dinleyip ürünü geri bildirimle geliştiriyor. Hangi pazarlama yaklaşımı öne çıkar?",
+        "secenekler": [
+          "Fiyat ve kullanım sınırlarını mesajın dışında bırakmak.",
+          "Kanıtsız üstünlük iddiasını satış amacıyla kullanmak.",
+          "Uzun teknik açıklamayı her materyale aynı biçimde yerleştirmek.",
+          "Uzun süreli müşteri ilişkisi kurmaya dayalı pazarlama."
+        ],
+        "dogru": 3,
+        "aciklama": "İlişkisel yaklaşım tek seferlik satıştan çok sürekliliği gözetir.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-005",
+        "soru": "Bir okul projesi, çevrim içi mağazada ürünü tanıtıyor ve kullanıcılar bağlantıdan sipariş verebiliyor. Hangi araç kullanılıyor?",
+        "secenekler": [
+          "Erişim sayısını ürünün işe yaradığının doğrudan kanıtı kabul etmek.",
+          "Sanal pazarlama ve çevrim içi satış kanalı.",
+          "Müşteri geri bildirimini kampanyadan bağımsız tutmak.",
+          "Tanıtımı yalnız satış sonrasında yapılacak bir işlem saymak."
+        ],
+        "dogru": 1,
+        "aciklama": "Ürün dijital ortam üzerinden tanıtılıp erişime açılmıştır.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-006",
+        "soru": "Mahalledeki onarım atölyesi, ücretsiz tamir günü düzenleyip yerel basına bilgi veriyor. Bu çalışma en çok neyi destekler?",
+        "secenekler": [
+          "Tanıtımı yalnız satış sonrasında yapılacak bir işlem saymak.",
+          "Müşteri geri bildirimini kampanyadan bağımsız tutmak.",
+          "Halkla ilişkiler yoluyla kurumla toplum arasında güven kurmayı.",
+          "Ürünü tanıtmadan önce hedef kitle ve ihtiyacı incelememek."
+        ],
+        "dogru": 2,
+        "aciklama": "Toplumsal etkinlik ve açık bilgilendirme halkla ilişkiler işlevi görebilir.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-007",
+        "soru": "Bir broşür, ürünü alan herkese aynı mesajı veriyor; yaşlı kullanıcılar yazıları okuyamıyor. Hangi düzenleme önceliklidir?",
+        "secenekler": [
+          "Erişim sayısını ürünün işe yaradığının doğrudan kanıtı kabul etmek.",
+          "Hedef kitlenin okuma koşuluna uygun punto ve anlatım seçmek.",
+          "Müşteri geri bildirimini kampanyadan bağımsız tutmak.",
+          "İzin alınmayan görüntü ve tanıklığı tanıtıma eklemek."
+        ],
+        "dogru": 1,
+        "aciklama": "Tanıtım materyali hedef kitlenin kullanım koşullarına göre hazırlanmalıdır.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-008",
+        "soru": "Bir reklamda “en dayanıklı ürün” yazıyor ama karşılaştırma verisi yok. Hangi düzeltme daha sorumludur?",
+        "secenekler": [
+          "Ürünü tanıtmadan önce hedef kitle ve ihtiyacı incelememek.",
+          "Müşteri geri bildirimini kampanyadan bağımsız tutmak.",
+          "İzin alınmayan görüntü ve tanıklığı tanıtıma eklemek.",
+          "İddiayı kanıtlamak ya da doğrulanabilir ölçülü bir ifade kullanmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Reklam iddiası kanıta dayanmalı ve yanıltmamalıdır.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-009",
+        "soru": "Ürün için hedef kitle ergenler olarak belirlenmiş; mesajda teknik terimler yoğun. Hangi adım iletişimi iyileştirir?",
+        "secenekler": [
+          "İzin alınmayan görüntü ve tanıklığı tanıtıma eklemek.",
+          "Fiyat ve kullanım sınırlarını mesajın dışında bırakmak.",
+          "Dili ve örnekleri hedef kitlenin anlayacağı düzeye uyarlamak.",
+          "Kanıtsız üstünlük iddiasını satış amacıyla kullanmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Mesajın anlaşılması hedef kitleye göre biçimlenir.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-010",
+        "soru": "Bir ekip, sosyal medya paylaşımında ürünün fotoğrafını kullanıyor ancak satın alma bağlantısı ve ayrıntı vermiyor. Hangi pazarlama kararı eksik?",
+        "secenekler": [
+          "İlgilenen kişinin sonraki adımı ve ürün bilgisine erişimini düzenlemek.",
+          "Tanıtımı yalnız satış sonrasında yapılacak bir işlem saymak.",
+          "Kanıtsız üstünlük iddiasını satış amacıyla kullanmak.",
+          "Ürünü tanıtmadan önce hedef kitle ve ihtiyacı incelememek."
+        ],
+        "dogru": 0,
+        "aciklama": "Tanıtım içeriği ilgi uyandırmanın yanında eylem yolunu da göstermelidir.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-011",
+        "soru": "Bir üretici reklam kampanyası sonrası tıklama sayısı yükseliyor ancak siparişler aynı kalıyor. Hangi analiz gerekir?",
+        "secenekler": [
+          "Tıklayanların hangi aşamada vazgeçtiğini incelemek.",
+          "Kanıtsız üstünlük iddiasını satış amacıyla kullanmak.",
+          "Müşteri geri bildirimini kampanyadan bağımsız tutmak.",
+          "Erişim sayısını ürünün işe yaradığının doğrudan kanıtı kabul etmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Erişim ilgiyi, tamamlanan sipariş ise dönüşümü gösterir; aradaki süreç analiz edilmelidir.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-012",
+        "soru": "Bir broşürde ürünün kullanım sınırları yazılmıyor ve kullanıcılar yanlış beklentiye giriyor. Hangi içerik eklenmelidir?",
+        "secenekler": [
+          "Kanıtsız üstünlük iddiasını satış amacıyla kullanmak.",
+          "İzin alınmayan görüntü ve tanıklığı tanıtıma eklemek.",
+          "Fiyat ve kullanım sınırlarını mesajın dışında bırakmak.",
+          "Kimlerin hangi koşullarda yararlanamayacağını da belirten açıklama."
+        ],
+        "dogru": 3,
+        "aciklama": "Tanıtım, yarar kadar sınırları da dürüstçe aktarır.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-013",
+        "soru": "Bir ekip, ürün tanıtımında ünlü bir kişinin fotoğrafını izinsiz kullanıyor. Hangi adım doğru olur?",
+        "secenekler": [
+          "Müşteri geri bildirimini kampanyadan bağımsız tutmak.",
+          "Görsel kullanım izni almak veya izinli görselle değiştirmek.",
+          "Erişim sayısını ürünün işe yaradığının doğrudan kanıtı kabul etmek.",
+          "Ürünü tanıtmadan önce hedef kitle ve ihtiyacı incelememek."
+        ],
+        "dogru": 1,
+        "aciklama": "Tanıtım içeriğinde kişilik ve görsel kullanım hakları gözetilmelidir.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-014",
+        "soru": "Yerel bir okul şenliği için öğrenciler hem afiş hem el broşürü tasarlıyor. Broşürün afişten farklı işlevi ne olmalıdır?",
+        "secenekler": [
+          "Ziyaretçinin yanında götürebileceği ayrıntılı bilgi sunmak.",
+          "İzin alınmayan görüntü ve tanıklığı tanıtıma eklemek.",
+          "Müşteri geri bildirimini kampanyadan bağımsız tutmak.",
+          "Erişim sayısını ürünün işe yaradığının doğrudan kanıtı kabul etmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Afiş kısa mesajla dikkat çeker; broşür daha geniş bilgiyi taşır.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-015",
+        "soru": "Bir ürünün hedef kitlesi küçük çocuklar; kampanya korku ve acele duygusu yaratıyor. Hangi etik düzenleme gerekir?",
+        "secenekler": [
+          "Fiyat ve kullanım sınırlarını mesajın dışında bırakmak.",
+          "Uzun teknik açıklamayı her materyale aynı biçimde yerleştirmek.",
+          "İzin alınmayan görüntü ve tanıklığı tanıtıma eklemek.",
+          "Baskı kurmak yerine özellik ve kullanım bilgisini açık anlatmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Tanıtım, çocukların karar verme özelliklerini kötüye kullanmamalıdır.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-016",
+        "soru": "Yeni tasarlanmış bir uygulama ücretsiz görünüyor ancak bazı özellikler için ödeme gerekiyor. Hangi açıklama güveni korur?",
+        "secenekler": [
+          "Fiyat ve kullanım sınırlarını mesajın dışında bırakmak.",
+          "Kanıtsız üstünlük iddiasını satış amacıyla kullanmak.",
+          "Ücretsiz içerikle ücretli özellikleri tanıtımda ayrı belirtmek.",
+          "Ürünü tanıtmadan önce hedef kitle ve ihtiyacı incelememek."
+        ],
+        "dogru": 2,
+        "aciklama": "Maliyet koşulları baştan açıklanırsa kullanıcı yanıltılmaz.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-017",
+        "soru": "Bir ekip reklamı yalnızca görüntülenme sayısıyla başarılı sayıyor. Hangi ölçüm hedefe göre daha anlamlıdır?",
+        "secenekler": [
+          "Müşteri geri bildirimini kampanyadan bağımsız tutmak.",
+          "Ürünü tanıtmadan önce hedef kitle ve ihtiyacı incelememek.",
+          "Kampanya amacına göre başvuru, deneme veya satış verisini izlemek.",
+          "Tanıtımı yalnız satış sonrasında yapılacak bir işlem saymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Başarı göstergesi kampanyanın hedefiyle aynı olmalıdır.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-018",
+        "soru": "Bir atölye, ürünü tanıtırken önce sorun örneği sonra çözümün çalışma adımlarını gösteriyor. Bu sıralama hangi yararı sağlar?",
+        "secenekler": [
+          "Uzun teknik açıklamayı her materyale aynı biçimde yerleştirmek.",
+          "İzleyicinin ihtiyacı ve ürünün işlevi arasında bağ kurar.",
+          "Tanıtımı yalnız satış sonrasında yapılacak bir işlem saymak.",
+          "Müşteri geri bildirimini kampanyadan bağımsız tutmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Sorun-çözüm akışı, tanıtım mesajının anlaşılmasına yardım eder.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-019",
+        "soru": "Bir kurum aynı broşürü iki farklı yaş grubuna dağıtıyor; bir grupta geri dönüş düşük. Sonraki adım hangisidir?",
+        "secenekler": [
+          "Kanıtsız üstünlük iddiasını satış amacıyla kullanmak.",
+          "Tanıtımı yalnız satış sonrasında yapılacak bir işlem saymak.",
+          "Her grubun gereksinimine göre mesaj ve materyali yeniden tasarlamak.",
+          "İzin alınmayan görüntü ve tanıklığı tanıtıma eklemek."
+        ],
+        "dogru": 2,
+        "aciklama": "Hedef kitleler farklıysa iletişim biçimi de uyarlanabilir.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tanitim-ve-pazarlama-stratejileri-020",
+        "soru": "Bir ürün reklamında kullanıcı yorumu kullanılıyor. Mesajın güvenilirliğini artıran uygulama hangisidir?",
+        "secenekler": [
+          "İzinli gerçek deneyimi bağlamı ve tarih bilgisiyle sunmak.",
+          "Ürünü tanıtmadan önce hedef kitle ve ihtiyacı incelememek.",
+          "Tanıtımı yalnız satış sonrasında yapılacak bir işlem saymak.",
+          "Müşteri geri bildirimini kampanyadan bağımsız tutmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Gerçek kullanıcı görüşü izinli ve doğru bağlamla verilmelidir.",
+        "kazanim": "TT.8.B.2.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

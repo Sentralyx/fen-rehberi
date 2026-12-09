@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🛠️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Ürünü Değerlendirme ve Yeniden Yapılandırma</h1></div>
       <p>Ürünü kullanım ve malzeme özellikleriyle yapılabilirlik açısından değerlendirir ve sonuçlara göre yeniden yapılandırır.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -130,9 +131,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -158,7 +170,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -432,6 +444,323 @@
     ],
     "dogru": 2,
     "aciklama": "Veri dayanımdan değil, fark edilme ve kullanımdan kaynaklanan sorunu gösterir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-001",
+        "soru": "Bir saklama kutusu testte 20 kitap taşıdı, ancak kapağı açarken kenarından çatladı. Hangi değerlendirme dengelidir?",
+        "secenekler": [
+          "Ürünün görünüşünü bütün başarı ölçütlerinin yerine koymak.",
+          "Başarılı bir ölçümü diğer kullanım sorunlarını yok saymak için kullanmak.",
+          "Bir kez çalışan prototipi uzun ömürlü kabul etmek.",
+          "Taşıma ölçütü karşılandı; açma dayanımı için yapı geliştirilmelidir."
+        ],
+        "dogru": 3,
+        "aciklama": "Ürün bazı ölçütleri karşılayıp başka kullanım adımında sorun çıkarabilir.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-002",
+        "soru": "Ekip ürünü “çok kullanışlı” buluyor ama test kaydı yok. Değerlendirmeyi nasıl güçlendirmeli?",
+        "secenekler": [
+          "Olumsuz geri bildirimi rapordan çıkarmak.",
+          "Ölçütleri test sonucunu gördükten sonra değiştirmek.",
+          "Önceden belirlenen görev, hata ve süre verisini toplamak.",
+          "Kullanıcı önerisini yan etkileri incelemeden doğrudan uygulamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Değerlendirme izlenime değil ölçüt ve kanıta dayanır.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-003",
+        "soru": "Karton prototipin tabanı yükte eğiliyor. Yeniden yapılandırmada hangi karşılaştırma uygundur?",
+        "secenekler": [
+          "Kullanıcı önerisini yan etkileri incelemeden doğrudan uygulamak.",
+          "Destek biçimlerini aynı yükte deneyip eğilme miktarını ölçmek.",
+          "Ürünün görünüşünü bütün başarı ölçütlerinin yerine koymak.",
+          "Olumsuz geri bildirimi rapordan çıkarmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Aynı koşulda test edilen sürümler karşılaştırılabilir.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-004",
+        "soru": "Bir ekip ürünün bakımının kolay olduğunu söylüyor; parça sökümü hiç denenmemiş. Hangi test gerekir?",
+        "secenekler": [
+          "Parçayı sökme, temizleme ve yeniden takma süresini ölçmek.",
+          "Başarılı bir ölçümü diğer kullanım sorunlarını yok saymak için kullanmak.",
+          "Kullanıcı önerisini yan etkileri incelemeden doğrudan uygulamak.",
+          "Ürünün görünüşünü bütün başarı ölçütlerinin yerine koymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Bakım kolaylığı gerçek bakım göreviyle sınanmalıdır.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-005",
+        "soru": "Ürün kullanımı rahat, fakat üretimi üç saat sürüyor ve gerekli araç okulda yok. Hangi ölçüt yeniden değerlendirilmeli?",
+        "secenekler": [
+          "Maliyet ve bakım verisini değerlendirmeden son sürümü seçmek.",
+          "Olumsuz geri bildirimi rapordan çıkarmak.",
+          "Başarılı bir ölçümü diğer kullanım sorunlarını yok saymak için kullanmak.",
+          "Yapılabilirlik ve mevcut araçlarla üretim süresi."
+        ],
+        "dogru": 3,
+        "aciklama": "Kullanıcı yararı uygulanabilir üretim koşuluyla birlikte ele alınır.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-006",
+        "soru": "Kullanıcılar prototipi daha hafif istiyor; hafifletme sonrası dayanım düşüyor. Hangi karar veriye dayanır?",
+        "secenekler": [
+          "Maliyet ve bakım verisini değerlendirmeden son sürümü seçmek.",
+          "Kullanıcı önerisini yan etkileri incelemeden doğrudan uygulamak.",
+          "Kütle ve yük dayanımı hedeflerini birlikte sağlayan sürümü seçmek.",
+          "Bir kez çalışan prototipi uzun ömürlü kabul etmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Tasarım değişikliği bir ölçütü iyileştirirken diğerini zayıflatabilir.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-007",
+        "soru": "Bir ürün iki malzemeyle üretildi; biri ucuz, diğeri daha uzun ömürlü. Hangi değerlendirme yapılmalı?",
+        "secenekler": [
+          "Kullanım ömrü ve bakım giderini ilk maliyetle karşılaştırmak.",
+          "Başarılı bir ölçümü diğer kullanım sorunlarını yok saymak için kullanmak.",
+          "Deneme koşulları farklıyken sürümleri doğrudan kıyaslamak.",
+          "Maliyet ve bakım verisini değerlendirmeden son sürümü seçmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Ekonomiklik ürünün kullanım döngüsüyle birlikte incelenir.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-008",
+        "soru": "Geri bildirim formunda “beğenmedim” yanıtı yüksek. Hangi takip yöntemi geliştirme için daha yararlıdır?",
+        "secenekler": [
+          "Başarılı bir ölçümü diğer kullanım sorunlarını yok saymak için kullanmak.",
+          "Kullanıcıdan zorlandığı adımı göstermesini ve nedenini açıklamasını istemek.",
+          "Maliyet ve bakım verisini değerlendirmeden son sürümü seçmek.",
+          "Kullanıcı önerisini yan etkileri incelemeden doğrudan uygulamak."
+        ],
+        "dogru": 1,
+        "aciklama": "Ayrıntılı dönüt değiştirilecek tasarım özelliğini bulmaya yardım eder.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-009",
+        "soru": "Bir prototipte düğme yeri değiştirildi; testte hata azaldı ama ölçüm farklı sınıfta yapıldı. Sonuç nasıl doğrulanır?",
+        "secenekler": [
+          "Başarılı bir ölçümü diğer kullanım sorunlarını yok saymak için kullanmak.",
+          "Eski ve yeni sürümü benzer kullanıcı ve koşullarda yeniden karşılaştırmak.",
+          "Deneme koşulları farklıyken sürümleri doğrudan kıyaslamak.",
+          "Kullanıcı önerisini yan etkileri incelemeden doğrudan uygulamak."
+        ],
+        "dogru": 1,
+        "aciklama": "Farklı koşullar sonuçtaki değişikliğin nedenini belirsizleştirir.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-010",
+        "soru": "Ürün masaya sığıyor ama kullanımda yanındaki geçişi daraltıyor. Hangi değerlendirme ölçütü eklenmelidir?",
+        "secenekler": [
+          "Bir kez çalışan prototipi uzun ömürlü kabul etmek.",
+          "Ürünün çevre ve kullanıcı akışı üzerindeki etkisi.",
+          "Deneme koşulları farklıyken sürümleri doğrudan kıyaslamak.",
+          "Başarılı bir ölçümü diğer kullanım sorunlarını yok saymak için kullanmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Yerleşim uygunluğu çevredeki hareketi de kapsar.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-011",
+        "soru": "Bir öğrenci ürünün “özgün” olduğunu söylüyor; benzer tasarımları incelememiş. Hangi araştırma gerekir?",
+        "secenekler": [
+          "Deneme koşulları farklıyken sürümleri doğrudan kıyaslamak.",
+          "Başarılı bir ölçümü diğer kullanım sorunlarını yok saymak için kullanmak.",
+          "Benzer çözümleri karşılaştırıp farklı işlev veya biçimi kanıtlamak.",
+          "Ürünün görünüşünü bütün başarı ölçütlerinin yerine koymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Özgünlük iddiası mevcut çözümlerle karşılaştırılmalıdır.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-012",
+        "soru": "Bir ürün testte hedefi karşıladı, ancak numune yalnız bir kez kullanıldı. Hangi sınır açıklanmalıdır?",
+        "secenekler": [
+          "Tekrarlı kullanım dayanımı henüz doğrulanmamıştır.",
+          "Maliyet ve bakım verisini değerlendirmeden son sürümü seçmek.",
+          "Deneme koşulları farklıyken sürümleri doğrudan kıyaslamak.",
+          "Ürünün görünüşünü bütün başarı ölçütlerinin yerine koymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Tek kullanımlı test ürün ömrünü göstermez.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-013",
+        "soru": "Ekip farklı ürün sürümlerini puanladı; ölçütlerin ağırlığı belirtilmedi. Değerlendirmeyi nasıl iyileştirir?",
+        "secenekler": [
+          "Öncelikli gereksinimlere göre ölçüt ağırlığını önceden belirlemek.",
+          "Olumsuz geri bildirimi rapordan çıkarmak.",
+          "Maliyet ve bakım verisini değerlendirmeden son sürümü seçmek.",
+          "Bir kez çalışan prototipi uzun ömürlü kabul etmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Ağırlıklar sonuç görüldükten sonra seçilirse değerlendirme yanlı olabilir.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-014",
+        "soru": "Bir prototip yağmuru geçirmiyor fakat temizlenmesi çok zor. Yeniden yapılandırma nasıl ilerlemeli?",
+        "secenekler": [
+          "Ürünün görünüşünü bütün başarı ölçütlerinin yerine koymak.",
+          "Başarılı bir ölçümü diğer kullanım sorunlarını yok saymak için kullanmak.",
+          "Maliyet ve bakım verisini değerlendirmeden son sürümü seçmek.",
+          "Sızdırmazlığı koruyan, erişilebilir temizlik yüzeyini test etmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Bir özelliği korurken bakım sorununa çözüm aranmalıdır.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-015",
+        "soru": "Ürün maliyeti hedefin altında; ancak keskin kenar güvenlik riski yaratıyor. Hangi karar gerekir?",
+        "secenekler": [
+          "Kullanıcı önerisini yan etkileri incelemeden doğrudan uygulamak.",
+          "Bir kez çalışan prototipi uzun ömürlü kabul etmek.",
+          "Maliyet ve bakım verisini değerlendirmeden son sürümü seçmek.",
+          "Güvenli kenar tasarlayıp maliyet etkisini yeniden hesaplamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Maliyet başarısı güvenlik ölçütünü karşılamadan yeterli değildir.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-016",
+        "soru": "Bir kullanıcı önerisi ürünün boyutunu büyütmeyi gerektiriyor. Hangi bilgi değişikliğin değerini gösterir?",
+        "secenekler": [
+          "Ölçütleri test sonucunu gördükten sonra değiştirmek.",
+          "Ürünün görünüşünü bütün başarı ölçütlerinin yerine koymak.",
+          "Boyut artışının kullanım faydası ve taşıma etkisini karşılaştırmak.",
+          "Bir kez çalışan prototipi uzun ömürlü kabul etmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Geri bildirim tasarıma aktarılırken yan etkiler de değerlendirilmelidir.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-017",
+        "soru": "Ekip geliştirilmiş ürünü eski sürümle karşılaştırmadan sergiye gönderiyor. Hangi işlem eksik?",
+        "secenekler": [
+          "Bir kez çalışan prototipi uzun ömürlü kabul etmek.",
+          "Başarılı bir ölçümü diğer kullanım sorunlarını yok saymak için kullanmak.",
+          "Deneme koşulları farklıyken sürümleri doğrudan kıyaslamak.",
+          "Aynı görev ve ölçütlerle önceki-yeni sürüm testini belgelemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Karşılaştırmalı kanıt iyileşmenin nerede oluştuğunu gösterir.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-018",
+        "soru": "Prototip ilk kullanıcıda rahat, ikinci kullanıcıda erişilemiyor. Hangi yeniden yapılandırma denenebilir?",
+        "secenekler": [
+          "Bir kez çalışan prototipi uzun ömürlü kabul etmek.",
+          "Ayarlanabilir erişim parçası oluşturup farklı ölçülerde test etmek.",
+          "Kullanıcı önerisini yan etkileri incelemeden doğrudan uygulamak.",
+          "Deneme koşulları farklıyken sürümleri doğrudan kıyaslamak."
+        ],
+        "dogru": 1,
+        "aciklama": "Farklı kullanıcı verisi tasarım aralığını yeniden düşünmeyi gerektirir.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-019",
+        "soru": "Bir ekip testte başarısız ölçütü saklıyor çünkü ürün sunumda iyi görünüyor. Hangi değerlendirme yaklaşımı uygundur?",
+        "secenekler": [
+          "Ürünün görünüşünü bütün başarı ölçütlerinin yerine koymak.",
+          "Kullanıcı önerisini yan etkileri incelemeden doğrudan uygulamak.",
+          "Başarısızlığı da raporlayıp geliştirme adımını açıklamak.",
+          "Başarılı bir ölçümü diğer kullanım sorunlarını yok saymak için kullanmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Eksiklerin şeffaf sunumu ürünün sınırlarını ve sonraki çalışmayı gösterir.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunu-degerlendirme-ve-yeniden-yapilandirma-020",
+        "soru": "Ürün sadece sınıf içinde denenmiş; dış mekânda kullanılması planlanıyor. Hangi sonraki test gerekir?",
+        "secenekler": [
+          "Hava, zemin ve taşıma koşullarında işlevi yeniden sınamak.",
+          "Olumsuz geri bildirimi rapordan çıkarmak.",
+          "Deneme koşulları farklıyken sürümleri doğrudan kıyaslamak.",
+          "Ölçütleri test sonucunu gördükten sonra değiştirmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Gerçek kullanım ortamı farklı etkenler içerir.",
+        "kazanim": "TT.8.D.1.5, TT.8.D.1.6",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">📦</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Ürün Kullanımını Ergonomik Açıdan Analiz Etme</h1></div>
       <p>Mutfak robotu, kumanda, bardak, sandalye ve sürahi gibi ürünlerin günlük kullanımını ölçüt belirleyip gözlemle analiz eder.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -133,9 +134,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -161,7 +173,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -435,6 +447,323 @@
     ],
     "dogru": 0,
     "aciklama": "Yarar ve dışarıda kalan kullanıcı birlikte raporlanır."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-001",
+        "soru": "Bir ekip “Bardak rahat mı?” sorusuyla gözlem yapıyor; kişiler farklı cevap veriyor. Ölçütü nasıl belirginleştirmeli?",
+        "secenekler": [
+          "Ürün sorununu ölçmek yerine kullanıcının deneyimini yargılamak.",
+          "Test videosunu izin ve saklama koşulu olmadan paylaşmak.",
+          "Dökmeden kaldırma ve tutma sırasında yaşanan zorlanmayı kaydetmek.",
+          "Hata ve zorlanma anlarını kayıt formuna almamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Gözlenebilir ölçüt kişisel beğeniyi somut kullanımla ilişkilendirir.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-002",
+        "soru": "Kumanda testinde kullanıcılar yanlış tuşa basıyor. Ekip yalnız süre tutmuş. Hangi veri eklenmelidir?",
+        "secenekler": [
+          "Ürün sorununu ölçmek yerine kullanıcının deneyimini yargılamak.",
+          "Düğme çapını büyütüp hatanın hangi görevde oluştuğunu kaydetmemek.",
+          "Katılımcının genel beğenisini tek başına ölçüt yapmak.",
+          "Hata sayısı ve yanlış basılan tuşların konumu."
+        ],
+        "dogru": 3,
+        "aciklama": "Süre, hatanın nerede oluştuğunu açıklamayabilir.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-003",
+        "soru": "Bir sandalye testinde iki kullanıcı farklı yükseklikten şikâyet ediyor. Hangi kayıt karşılaştırmayı anlamlı kılar?",
+        "secenekler": [
+          "Gözlem sırasında kullanıcıya adımları söyleyerek sonucu etkilemek.",
+          "Kullanıcı boyu, oturma ölçüsü ve ayak temasını birlikte kaydetmek.",
+          "Hata ve zorlanma anlarını kayıt formuna almamak.",
+          "Katılımcının genel beğenisini tek başına ölçüt yapmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Beden ve kullanım bulguları birlikte yorumlanmalıdır.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-004",
+        "soru": "Mutfak robotu kullanımında kapak kapanmıyor; ekip kullanıcıya nasıl hissettiğini soruyor. Hangi görev gözlemi gerekir?",
+        "secenekler": [
+          "Katılımcının genel beğenisini tek başına ölçüt yapmak.",
+          "Kapağı kilitleme adımlarında hangi noktada takıldığını izlemek.",
+          "Kullanıcıya kapak rengini seçtirip kapatma biçimini gözlemlememek.",
+          "Gözlem sırasında kullanıcıya adımları söyleyerek sonucu etkilemek."
+        ],
+        "dogru": 1,
+        "aciklama": "Görevin adım adım gözlenmesi tasarım engelini gösterir.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-005",
+        "soru": "Bir kalem gözleminde kullanıcılar “yoruldum” diyor. Hangi ek yöntem yorulmanın kaynağını araştırır?",
+        "secenekler": [
+          "Yazma süresiyle kavrama biçimi ve el hareketini birlikte incelemek.",
+          "Gözlem sırasında kullanıcıya adımları söyleyerek sonucu etkilemek.",
+          "Kalem ağırlığını sabit tutup kullanıcıya tercih ettiği rengi sormak.",
+          "Test videosunu izin ve saklama koşulu olmadan paylaşmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Kullanım süreciyle bedensel tepki arasında ilişki kurulur.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-006",
+        "soru": "Bir okul sırası için yalnız en uzun öğrenciyle deneme yapılmış. Hangi örneklem daha uygun?",
+        "secenekler": [
+          "Test videosunu izin ve saklama koşulu olmadan paylaşmak.",
+          "Katılımcının genel beğenisini tek başına ölçüt yapmak.",
+          "Ürün sorununu ölçmek yerine kullanıcının deneyimini yargılamak.",
+          "Farklı boy gruplarından ve kullanım alışkanlıklarından öğrenciler."
+        ],
+        "dogru": 3,
+        "aciklama": "Farklı kullanıcı özellikleri uyum aralığını görmeye yardım eder.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-007",
+        "soru": "Bir kapı kolu testi, kuru elle yapılıyor; okulda çoğu kişi yağmurda kullanıyor. Hangi değişken eklenmelidir?",
+        "secenekler": [
+          "Kullanıcıya adımları söyleyip test davranışını yönlendirmek.",
+          "Islak elle kavrama gücü ve kolu açma başarısı.",
+          "Video kaydını izin ve saklama bilgisi olmadan paylaşmak.",
+          "Farklı sonuçları ortak ölçüt olmadan tek değerde birleştirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Test gerçek çevre koşuluna yaklaştıkça bulgu daha anlamlı olur.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-008",
+        "soru": "Bir ürün kullanıcıya göre kolay, gözlemciye göre zor görünüyor. Hangi kanıt daha doğrudan değerlendirilmelidir?",
+        "secenekler": [
+          "Hata ve zorlanma anlarını kayıt formuna almamak.",
+          "Kısa denemeyi uzun süreli kullanım için yeterli saymak.",
+          "Katılımcının genel beğenisini tek başına ölçüt yapmak.",
+          "Kullanıcının görevi tamamlarken yaptığı hareket ve hata."
+        ],
+        "dogru": 3,
+        "aciklama": "Gözlemci izlenimi yerine kullanıcı eylemi ölçütle ilişkilendirilir.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-009",
+        "soru": "Ekip, gözlem sırasında kullanıcıya her adımda ne yapacağını söylüyor. Hangi yanlılık oluşabilir?",
+        "secenekler": [
+          "Hata ve zorlanma anlarını kayıt formuna almamak.",
+          "Gözlem sırasında kullanıcıya adımları söyleyerek sonucu etkilemek.",
+          "Katılımcının genel beğenisini tek başına ölçüt yapmak.",
+          "Yönlendirme kullanıcının doğal kullanım biçimini değiştirebilir."
+        ],
+        "dogru": 3,
+        "aciklama": "Test talimatı sonucu etkileyebilir; görev nötr biçimde verilmelidir.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-010",
+        "soru": "Bir çanta askısı kullanımında omuz ağrısı bildirilmiş. Hangi veri geliştirilecek bölgeyi belirler?",
+        "secenekler": [
+          "Farklı kullanıcı ve ortam sonuçlarını tek değer olarak birleştirmek.",
+          "Test videosunu izin ve saklama koşulu olmadan paylaşmak.",
+          "Askı genişliği, yük miktarı ve taşıma süresini kaydetmek.",
+          "Ürün sorununu ölçmek yerine kullanıcının deneyimini yargılamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Ağrı farklı tasarım ve kullanım etkenlerinden etkilenebilir.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-011",
+        "soru": "Düğme aralığı testinde kullanıcılar zorlanmıyor, ancak hata sayısı artıyor. Hangi sonuç daha dikkatli yorumlanmalı?",
+        "secenekler": [
+          "Kısa denemeyi uzun süreli kullanım için yeterli saymak.",
+          "Ürün sorununu ölçmek yerine kullanıcının deneyimini yargılamak.",
+          "Erişim kolay görünse de düğme ayırt etme sorunu olabilir.",
+          "Farklı katılımcılarda görev süresini ölçüp hata kaydını dışarıda bırakmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Bir ölçütteki başarı, diğer kullanım ölçütlerinin de iyi olduğu anlamına gelmez.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-012",
+        "soru": "Kumanda kullanıcı testi iki odada yapılıyor; aydınlatma farklı. Karşılaştırma için ne yapılmalı?",
+        "secenekler": [
+          "Işık koşulunu eşitlemek ya da koşulu ayrıca kaydetmek.",
+          "İki odada görev sırasını ve kullanılan ekipmanı da değiştirmek.",
+          "Hata ve zorlanma anlarını kayıt formuna almamak.",
+          "Katılımcının genel beğenisini tek başına ölçüt yapmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Çevre değişkenleri sonuçların karşılaştırılmasını etkiler.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-013",
+        "soru": "Bir ekip yalnız memnun kalan kişilerin yorumlarını rapora almış. Değerlendirmeyi nasıl düzeltmeli?",
+        "secenekler": [
+          "Tüm katılımcıların bulgularını ve ayrılan örnekleri birlikte sunmak.",
+          "Katılımcının genel beğenisini tek başına ölçüt yapmak.",
+          "Test videosunu izin ve saklama koşulu olmadan paylaşmak.",
+          "Başarılı kullanıcıları ayrı tabloda gösterip hata notlarını eklememek."
+        ],
+        "dogru": 0,
+        "aciklama": "Seçici kayıt sonucu olduğundan olumlu gösterebilir.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-014",
+        "soru": "Bardak testi sırasında kullanıcı iki kez döküyor. Hangi ölçüm sonraki tasarım kararına yardımcı olur?",
+        "secenekler": [
+          "Dökülmenin hangi hareket ve kavrama anında gerçekleştiği.",
+          "Test videosunu izin ve saklama koşulu olmadan paylaşmak.",
+          "Gözlem sırasında kullanıcıya adımları söyleyerek sonucu etkilemek.",
+          "Farklı kullanıcı ve ortam sonuçlarını tek değer olarak birleştirmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Hata anı tasarımda değiştirilecek özelliği belirler.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-015",
+        "soru": "Bir oturma desteği testinde kullanıcılar rahat olduğunu söylüyor; ancak uzun görev yapılmamış. Hangi test eksiktir?",
+        "secenekler": [
+          "Hata ve zorlanma anlarını kayıt formuna almamak.",
+          "Belirlenen kullanım süresi boyunca duruş ve yorgunluğu izlemek.",
+          "Gözlem sırasında kullanıcıya adımları söyleyerek sonucu etkilemek.",
+          "Farklı kullanıcı ve ortam sonuçlarını tek değer olarak birleştirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Kısa deneme uzun süreli kullanım etkisini göstermeyebilir.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-016",
+        "soru": "Gözlem formunda “iyi kullandı” yazıyor ama ölçüt yok. Kayıt nasıl iyileştirilir?",
+        "secenekler": [
+          "Farklı kullanıcı ve ortam sonuçlarını tek değer olarak birleştirmek.",
+          "Test videosunu izin ve saklama koşulu olmadan paylaşmak.",
+          "Tamamlanan görev, hata ve süreyi açık alanlara ayırmak.",
+          "Gözlem sırasında kullanıcıya adımları söyleyerek sonucu etkilemek."
+        ],
+        "dogru": 2,
+        "aciklama": "Tanımlı ölçüt farklı kullanıcı sonuçlarının karşılaştırılmasını sağlar.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-017",
+        "soru": "Ekip, ürün kullanımını videoya alıyor. Hangi uygulama etik ve güvenlidir?",
+        "secenekler": [
+          "Hata ve zorlanma anlarını kayıt formuna almamak.",
+          "Katılımcıdan izin alıp kaydı yalnız tanımlı değerlendirme amacıyla kullanmak.",
+          "Katılımcının genel beğenisini tek başına ölçüt yapmak.",
+          "Farklı kullanıcı ve ortam sonuçlarını tek değer olarak birleştirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Gözlem kaydı kişisel görüntü içerir; izin ve saklama sınırı gerekir.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-018",
+        "soru": "Bir kullanıcı ürünü alışılmadık biçimde tutuyor ve işlev yine de çalışıyor. Ekip ne yapmalı?",
+        "secenekler": [
+          "Bu kullanımı not edip hedef kullanıcı gereksinimiyle karşılaştırmak.",
+          "Kısa denemeyi uzun süreli kullanım için yeterli saymak.",
+          "Ürün sorununu ölçmek yerine kullanıcının deneyimini yargılamak.",
+          "Test videosunu izin ve saklama koşulu olmadan paylaşmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Farklı kullanım biçimleri tasarımın esnekliğini gösterebilir.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-019",
+        "soru": "Testte bir kişinin el ölçüsü diğerlerinden çok farklı. Hangi yorum daha sağlamdır?",
+        "secenekler": [
+          "Hata ve zorlanma anlarını kayıt formuna almamak.",
+          "Test videosunu izin ve saklama koşulu olmadan paylaşmak.",
+          "Katılımcının genel beğenisini tek başına ölçüt yapmak.",
+          "Ölçüyü aykırı örnek olarak kaydedip tasarım aralığını yeniden incelemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Aykırı kullanıcıyı silmek yerine hedef kitlenin kapsanmasını değerlendirmek gerekir.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-gozlemi-020",
+        "soru": "Ekip değişiklikten sonra ürünü yeniden test etti ancak eski formu kullandı. Hangi düzenleme karşılaştırmayı iyileştirir?",
+        "secenekler": [
+          "Gözlem sırasında kullanıcıya adımları söyleyerek sonucu etkilemek.",
+          "Eski form ölçütlerini koruyup yeni deneme sonuçlarını aynı başlıkta toplamak.",
+          "Aynı ölçütleri ve benzer kullanım koşullarını iki sürümde uygulamak.",
+          "Test videosunu izin ve saklama koşulu olmadan paylaşmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Karşılaştırılabilir test, değişikliğin etkisini daha güvenilir gösterir.",
+        "kazanim": "TT.8.C.2.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

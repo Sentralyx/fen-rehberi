@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🖼️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Grafik Tasarım Eleman ve İlkeleriyle Logo</h1></div>
       <p>Çizgi, renk, doku, biçim ile denge, vurgu, ritim gibi ilkeleri kullanıp logo tasarlar ve geri bildirimle yeniden düzenler.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -141,9 +142,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -169,7 +181,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -443,6 +455,323 @@
     ],
     "dogru": 2,
     "aciklama": "Açık ve yönlendirmesiz soru somut sorunu ortaya çıkarır."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-001",
+        "soru": "Bir kulüp logosunda beş farklı çizgi kalınlığı ve yedi renk kullanılmış; küçük ölçekte ayrıntılar kayboluyor. Hangi geliştirme uygundur?",
+        "secenekler": [
+          "Görsel hiyerarşi yerine bütün öğeleri aynı ağırlıkta tutmak.",
+          "Renk ve çizgi sayısını azaltıp ölçekli kullanımda okunurluğu sınamak.",
+          "Küçük kullanımda kaybolan ayrıntıları baskıdan sonra düzeltmek.",
+          "Simgelerin sayısını mesajla ilişkisini incelemeden artırmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Basit yapı, logonun farklı boyutlarda tanınmasını kolaylaştırır.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-002",
+        "soru": "Bir logo taslağında simge sola yığılmış, yazı da çok hafif kalmış. Hangi tasarım ilkesi dengelenmelidir?",
+        "secenekler": [
+          "Kullanıcı dönütünü tasarım kararının dışında bırakmak.",
+          "Her öğeyi koruyup logoyu küçültmeden kullanmak.",
+          "Zemini ve üretim malzemesini prova sırasında değiştirmemek.",
+          "Görsel ağırlık ve yazı arasında denge kurmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Denge, öğelerin boyut ve konumlarının görsel ağırlığını düzenler.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-003",
+        "soru": "Bir okul kulübü logosunda adı vurgulamak istiyor. Hangi düzenleme vurgu oluşturur?",
+        "secenekler": [
+          "Gerçek markanın simgesini benzer biçimde yeniden çizmek.",
+          "Simgelerin sayısını mesajla ilişkisini incelemeden artırmak.",
+          "Görsel hiyerarşi yerine bütün öğeleri aynı ağırlıkta tutmak.",
+          "Adı diğer öğelerden ölçülü biçimde öne çıkaran boyut veya kontrast."
+        ],
+        "dogru": 3,
+        "aciklama": "Vurgu, ana öğenin hiyerarşide fark edilmesini sağlar.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-004",
+        "soru": "Bir amblemde benzer biçimler eşit aralıklarla yineleniyor, ancak göz nereye bakacağını bulamıyor. Hangi karar gerekir?",
+        "secenekler": [
+          "Görsel hiyerarşi yerine bütün öğeleri aynı ağırlıkta tutmak.",
+          "Her öğeyi koruyup logoyu küçültmeden kullanmak.",
+          "Ana simgeyi belirginleştirip tekrarın ritmini ona göre düzenlemek.",
+          "Küçük kullanımda kaybolan ayrıntıları baskıdan sonra düzeltmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Ritim tekrar sağlar; vurgu ana noktayı ayırt eder.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-005",
+        "soru": "Bir logo, renkli ekranda tanınıyor ancak tek renk baskıda biçimi kayboluyor. Hangi sınama yapılmalıdır?",
+        "secenekler": [
+          "Logoyu tek renk ve farklı zeminlerde test etmek.",
+          "Simgelerin sayısını mesajla ilişkisini incelemeden artırmak.",
+          "Kullanıcı dönütünü tasarım kararının dışında bırakmak.",
+          "Görsel hiyerarşi yerine bütün öğeleri aynı ağırlıkta tutmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Logo, rengin olmadığı kullanımda da ayırt edilebilir olmalıdır.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-006",
+        "soru": "Bir grafik tasarımda metin ve simgeler birbirinden kopuk duruyor. Hangi ilke ilişkiyi güçlendirir?",
+        "secenekler": [
+          "Simgelerin sayısını mesajla ilişkisini incelemeden artırmak.",
+          "Gerçek markanın simgesini benzer biçimde yeniden çizmek.",
+          "Öğeleri hizalayıp ortak boşluk ve biçimlerle birlik kurmak.",
+          "Zemini ve üretim malzemesini prova sırasında değiştirmemek."
+        ],
+        "dogru": 2,
+        "aciklama": "Birlik, parçaların aynı tasarımın öğeleri gibi algılanmasına yardım eder.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-007",
+        "soru": "Bir logo tasarımcısı gerçek bir markanın simgesini küçük değişikliklerle kullanmak istiyor. Hangi karar özgün tasarıma uygundur?",
+        "secenekler": [
+          "Markayı kopyalamadan kurumun değerinden hareketle yeni biçim üretmek.",
+          "Görsel hiyerarşi yerine bütün öğeleri aynı ağırlıkta tutmak.",
+          "Zemini ve üretim malzemesini prova sırasında değiştirmemek.",
+          "Her öğeyi koruyup logoyu küçültmeden kullanmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Gerçek marka işaretini taklit etmek özgünlük ve hak sorunları doğurur.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-008",
+        "soru": "Bir afişte tüm öğeler aynı renkte olduğundan metin arka plandan ayrılmıyor. Hangi düzenleme okunurluğu artırır?",
+        "secenekler": [
+          "Kullanıcı dönütünü tasarım kararının dışında bırakmak.",
+          "Yazı ve zemin arasında yeterli renk karşıtlığı kurmak.",
+          "Simgelerin sayısını mesajla ilişkisini incelemeden artırmak.",
+          "Renkli görünümü tek başına başarılı tasarım ölçütü saymak."
+        ],
+        "dogru": 1,
+        "aciklama": "Karşıtlık, öğelerin zeminden ve birbirinden seçilmesini sağlar.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-009",
+        "soru": "Bir logo üzerinde yaprak, kitap, yıldız ve kalem bulunuyor; kurumun ne yaptığı anlaşılmıyor. Hangi adım yararlıdır?",
+        "secenekler": [
+          "Renkli görünümü tek başına başarılı tasarım ölçütü saymak.",
+          "Görsel hiyerarşi yerine bütün öğeleri aynı ağırlıkta tutmak.",
+          "Ana mesajı belirleyip yalnız onu destekleyen simgeleri korumak.",
+          "Gerçek markanın simgesini benzer biçimde yeniden çizmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Fazla simge mesajı dağıtabilir; seçim anlam ilişkisine göre yapılmalıdır.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-010",
+        "soru": "Bir taslak logoda ince çizgiler ekranda görünüyor, nakışta kayboluyor. Hangi üretim koşulu düşünülmelidir?",
+        "secenekler": [
+          "Küçük kullanımda kaybolan ayrıntıları baskıdan sonra düzeltmek.",
+          "Gerçek markanın simgesini benzer biçimde yeniden çizmek.",
+          "Simgelerin sayısını mesajla ilişkisini incelemeden artırmak.",
+          "Logo çizgi kalınlığını farklı baskı ve malzeme örneklerinde sınamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Üretim yöntemi tasarım öğelerinin görünürlüğünü değiştirir.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-011",
+        "soru": "Bir logo, kare biçimde güçlü görünüyor fakat yatay tabelaya sığmıyor. Hangi çözüm sistem tasarımına uygundur?",
+        "secenekler": [
+          "Görsel hiyerarşi yerine bütün öğeleri aynı ağırlıkta tutmak.",
+          "Temel karakteri koruyan yatay ve kare sürümler hazırlamak.",
+          "Küçük kullanımda kaybolan ayrıntıları baskıdan sonra düzeltmek.",
+          "Simgelerin sayısını mesajla ilişkisini incelemeden artırmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Uyarlanabilir logo sürümleri farklı yerleşimlerde kimliği sürdürür.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-012",
+        "soru": "Akran dönütünde simgenin “çok karışık” olduğu söyleniyor ama gerekçe verilmemiş. Tasarımcı ne sormalı?",
+        "secenekler": [
+          "Renkli görünümü tek başına başarılı tasarım ölçütü saymak.",
+          "Kullanıcı dönütünü tasarım kararının dışında bırakmak.",
+          "Hangi ayrıntının hangi ölçekte anlaşılmadığını göstermelerini istemek.",
+          "Küçük kullanımda kaybolan ayrıntıları baskıdan sonra düzeltmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Belirli dönüt, hangi öğenin sadeleştirileceğini açıklar.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-013",
+        "soru": "Bir logo metni ile simgesi aynı konuya işaret etmiyor. Hangi düzenleme birlik sağlar?",
+        "secenekler": [
+          "Kullanıcı dönütünü tasarım kararının dışında bırakmak.",
+          "Simgedeki biçim ve adın kurumun ortak anlamını desteklemesi.",
+          "Her öğeyi koruyup logoyu küçültmeden kullanmak.",
+          "Gerçek markanın simgesini benzer biçimde yeniden çizmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Görsel ve sözel öğeler aynı kimlik mesajını taşımalıdır.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-014",
+        "soru": "Bir poster başlığındaki sözcükleri farklı boyutlarda yazınca okuma sırası karışıyor. Hangi ilkeyi uygulamalı?",
+        "secenekler": [
+          "Önem sırasına göre tipografik hiyerarşi kurmak.",
+          "Simgelerin sayısını mesajla ilişkisini incelemeden artırmak.",
+          "Gerçek markanın simgesini benzer biçimde yeniden çizmek.",
+          "Zemini ve üretim malzemesini prova sırasında değiştirmemek."
+        ],
+        "dogru": 0,
+        "aciklama": "Yazı boyutu ve ağırlığı gözün izlediği sırayı etkiler.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-015",
+        "soru": "Bir tasarımda boş alan kalmaması için her köşeye şekil ekleniyor. Hangi ilke gözün dinlenmesini sağlar?",
+        "secenekler": [
+          "Gerçek markanın simgesini benzer biçimde yeniden çizmek.",
+          "Küçük kullanımda kaybolan ayrıntıları baskıdan sonra düzeltmek.",
+          "Kullanıcı dönütünü tasarım kararının dışında bırakmak.",
+          "Öğeler arasında amaçlı boşluk ve görsel denge bırakmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Boşluk, öğelerin birbirinden ayrılmasını ve mesajın okunmasını sağlar.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-016",
+        "soru": "Bir logo, çok küçük uygulamada kurum adını okunmaz hâle getiriyor. Hangi iki sürüm kararı işe yarar?",
+        "secenekler": [
+          "Küçük ölçekte sade simge, geniş ölçekte tam ad kullanmak.",
+          "Gerçek markanın simgesini benzer biçimde yeniden çizmek.",
+          "Küçük kullanımda kaybolan ayrıntıları baskıdan sonra düzeltmek.",
+          "Zemini ve üretim malzemesini prova sırasında değiştirmemek."
+        ],
+        "dogru": 0,
+        "aciklama": "Ölçeğe uygun sürüm, tanınma ve okunurluğu birlikte korur.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-017",
+        "soru": "Bir tasarım ekibi logoyu beğenmeyen iki kişiyi “zevksiz” diye değerlendiriyor. Hangi geri bildirim yaklaşımı uygundur?",
+        "secenekler": [
+          "Renkli görünümü tek başına başarılı tasarım ölçütü saymak.",
+          "Zemini ve üretim malzemesini prova sırasında değiştirmemek.",
+          "Kullanıcının hangi öğeyi nasıl algıladığını görev üzerinden araştırmak.",
+          "Simgelerin sayısını mesajla ilişkisini incelemeden artırmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Kişisel beğeni yerine algı ve kullanım kanıtı tasarımı yönlendirir.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-018",
+        "soru": "Bir çizgideki kıvrımlar hareket hissi veriyor; bu etkiyi başka biçimler desteklemiyor. Hangi karar bütünlüğü sağlar?",
+        "secenekler": [
+          "Gerçek markanın simgesini benzer biçimde yeniden çizmek.",
+          "Renkli görünümü tek başına başarılı tasarım ölçütü saymak.",
+          "Zemini ve üretim malzemesini prova sırasında değiştirmemek.",
+          "Biçim dilini diğer öğelerde de tutarlı kullanmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Tekrarlanan görsel dil parçalar arasında birlik kurar.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-019",
+        "soru": "Bir logo, koyu kumaşa basıldığında açık renk alanları kayboluyor. Hangi prova tasarım kararını destekler?",
+        "secenekler": [
+          "Küçük kullanımda kaybolan ayrıntıları baskıdan sonra düzeltmek.",
+          "Gerçek malzeme üzerinde kontrast ve çizgi kalınlığını sınamak.",
+          "Gerçek markanın simgesini benzer biçimde yeniden çizmek.",
+          "Görsel hiyerarşi yerine bütün öğeleri aynı ağırlıkta tutmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Ekran görüntüsü üretim yüzeyindeki etkiyi göstermeyebilir.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-grafik-tasarim-ve-logo-020",
+        "soru": "Bir grup, son logoyu oylamayla seçiyor ancak kullanım ölçütü belirlemiyor. Hangi ölçütler kararı güçlendirir?",
+        "secenekler": [
+          "Tanınırlık, okunurluk ve farklı boyutlara uyum.",
+          "Kullanıcı dönütünü tasarım kararının dışında bırakmak.",
+          "Renkli görünümü tek başına başarılı tasarım ölçütü saymak.",
+          "Zemini ve üretim malzemesini prova sırasında değiştirmemek."
+        ],
+        "dogru": 0,
+        "aciklama": "İşlevsel ölçütler seçimi yalnız kişisel beğeniye bırakmaz.",
+        "kazanim": "TT.8.C.1.2, TT.8.C.1.3",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

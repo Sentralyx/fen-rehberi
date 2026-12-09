@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">⚙️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Mühendislik Tasarım Süreciyle Ürün Geliştirme</h1></div>
       <p>Bir senaryodaki problemi iş birliğiyle ve sınırlılıkları gözeterek tasarım süreci üzerinden çözen ürün geliştirir.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -127,9 +128,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -155,7 +167,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -429,6 +441,323 @@
     ],
     "dogru": 0,
     "aciklama": "Kayıt koşul, bulgu, değişiklik ve yeniden denemeyi içerir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-001",
+        "soru": "Bir okul bahçesinde yağmurda kayganlaşan yol için ekip çözüm geliştirecek. Tasarım sürecinin ilk çalışma adımı ne olmalı?",
+        "secenekler": [
+          "Maliyet ve malzeme verisini tasarım kararı dışında tutmak.",
+          "Ürünü seçip kullanıcı ve çevre koşullarını sonradan araştırmak.",
+          "Başarı sınırı belirlemeden test sonucuna “çalışıyor” demek.",
+          "Kimin hangi noktada kaydığını gözleyip problemi sınırlandırmak."
+        ],
+        "dogru": 3,
+        "aciklama": "İhtiyaç ve kullanım koşulu belirlenmeden çözüm seçilemez.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-002",
+        "soru": "Ekip, yol yüzeyini pürüzlendirmeyi öneriyor; ancak kışın buzlanma da görülüyor. Hangi araştırma gerekir?",
+        "secenekler": [
+          "Farklı hava koşullarında yüzey tutuşunu ve su tahliyesini incelemek.",
+          "Güvenlik, erişim ve bakım ölçütlerini üretim sonrasına bırakmak.",
+          "Bir kullanıcı grubundaki sonucu tüm kullanım koşullarına genellemek.",
+          "Maliyet ve malzeme verisini tasarım kararı dışında tutmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Araştırma, çözümün gerçek çevre koşullarında işlemesini sağlar.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-003",
+        "soru": "Üç çözüm fikri üretildi; biri ucuz, biri kolay temizleniyor, biri kaymayı azaltıyor. Hangi karar yöntemi uygundur?",
+        "secenekler": [
+          "Bir kullanıcı grubundaki sonucu tüm kullanım koşullarına genellemek.",
+          "Öncelikli ölçütleri belirleyip seçenekleri kanıta göre karşılaştırmak.",
+          "Ürünü çizmeden seri üretim biçimini kesinleştirmek.",
+          "Maliyet ve malzeme verisini tasarım kararı dışında tutmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Fikir seçimi problem, kısıt ve ölçütlerle gerekçelendirilmelidir.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-004",
+        "soru": "Kartondan yapılan rampanın ilk testinde su birikiyor. Ekip hangi adımı izlemelidir?",
+        "secenekler": [
+          "İlk denemeyi yeterli görüp prototip geliştirmeyi bırakmak.",
+          "Başarı sınırı belirlemeden test sonucuna “çalışıyor” demek.",
+          "Eğim ve yüzey değişikliğini ayrı ayrı deneyip akışı gözlemek.",
+          "Maliyet ve malzeme verisini tasarım kararı dışında tutmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Değişkenleri ayırmak hangi özelliğin etkili olduğunu gösterir.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-005",
+        "soru": "Bir prototip kaymayı azaltıyor fakat tekerlekli sandalye geçişini daraltıyor. Hangi ölçüt yeniden ele alınmalı?",
+        "secenekler": [
+          "Testte birden çok özelliği değiştirerek sonucu yorumlamak.",
+          "Tutuş kazanımıyla erişilebilir genişliği birlikte sağlamak.",
+          "Ürünü seçip kullanıcı ve çevre koşullarını sonradan araştırmak.",
+          "Güvenlik, erişim ve bakım ölçütlerini üretim sonrasına bırakmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Çözüm bir kullanıcı grubunun güvenliğini artırırken erişimi engellememelidir.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-006",
+        "soru": "Ekip, ürünün taslak çizimini yaptı; bağlantı parçalarının nasıl tutunacağı belli değil. Hangi aşama eksik?",
+        "secenekler": [
+          "Başarı sınırı belirlemeden test sonucuna “çalışıyor” demek.",
+          "Birleşimleri gösteren ayrıntılı çizim ve prototip planı.",
+          "Ürünü seçip kullanıcı ve çevre koşullarını sonradan araştırmak.",
+          "İlk denemeyi yeterli görüp prototip geliştirmeyi bırakmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Ürünün yapısal bağlantıları üretilebilirlik için tanımlanmalıdır.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-007",
+        "soru": "Prototipte suyu uzaklaştıran kanal tıkanıyor. Hangi test geliştirmeye yön verir?",
+        "secenekler": [
+          "Farklı miktarda su ve yaprakla akış performansını gözlemek.",
+          "Ürünü çizmeden seri üretim biçimini kesinleştirmek.",
+          "İlk denemeyi yeterli görüp prototip geliştirmeyi bırakmak.",
+          "Bir kullanıcı grubundaki sonucu tüm kullanım koşullarına genellemek."
+        ],
+        "dogru": 0,
+        "aciklama": "Test gerçek kullanımda oluşabilecek tıkanma koşulunu inceler.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-008",
+        "soru": "Bir öğrenci ekipten görüş almadan bütün prototipi yeniden yaptı. Hangi tasarım süreci ilkesi kaçırıldı?",
+        "secenekler": [
+          "İlk denemeyi yeterli görüp prototip geliştirmeyi bırakmak.",
+          "Bir kullanıcı grubundaki sonucu tüm kullanım koşullarına genellemek.",
+          "Kararları test bulgusu ve ekip değerlendirmesiyle birlikte geliştirmek.",
+          "Başarı sınırı belirlemeden test sonucuna “çalışıyor” demek."
+        ],
+        "dogru": 2,
+        "aciklama": "İşbirliği kararların gerekçeli ve paylaşılmış olmasına yardım eder.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-009",
+        "soru": "Ekip ürünün maliyetini ve montaj süresini kaydetmedi. Sonraki tasarım kararı için ne eklenmeli?",
+        "secenekler": [
+          "Malzeme gideri ve montaj süresini prototip denemelerinde ölçmek.",
+          "Başarı sınırı belirlemeden test sonucuna “çalışıyor” demek.",
+          "Testte birden çok özelliği değiştirerek sonucu yorumlamak.",
+          "Bir kullanıcı grubundaki sonucu tüm kullanım koşullarına genellemek."
+        ],
+        "dogru": 0,
+        "aciklama": "Üretilebilirlik maliyet ve uygulama verisiyle değerlendirilir.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-010",
+        "soru": "İlk fikir yağmur suyunu kapalı boruda topluyor, bakımda temizlik zorlaşıyor. Hangi yeni prototip sorusu sorulmalı?",
+        "secenekler": [
+          "Başarı sınırı belirlemeden test sonucuna “çalışıyor” demek.",
+          "Kanalın temizlenebilirliği ve bakım erişimi nasıl artırılabilir?",
+          "Ürünü çizmeden seri üretim biçimini kesinleştirmek.",
+          "Maliyet ve malzeme verisini tasarım kararı dışında tutmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Tasarım, işlevin yanında bakım gereksinimini de çözmelidir.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-011",
+        "soru": "Bir ekip, kayma önleyici bandı her yere yapıştırmayı öneriyor. Hangi değerlendirme çevre ve kaynak kullanımını kapsar?",
+        "secenekler": [
+          "Ürünü çizmeden seri üretim biçimini kesinleştirmek.",
+          "Bir kullanıcı grubundaki sonucu tüm kullanım koşullarına genellemek.",
+          "Başarı sınırı belirlemeden test sonucuna “çalışıyor” demek.",
+          "Gerekli bölgeyi belirleyip malzeme tüketimini ve bakım ömrünü ölçmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Etkin çözüm, gereksiz malzeme kullanımını azaltabilir.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-012",
+        "soru": "Testte bir bölüm kuru kaldı, diğerinde su birikti. Hangi gözlem taslağın güncellenmesine yarar?",
+        "secenekler": [
+          "Başarı sınırı belirlemeden test sonucuna “çalışıyor” demek.",
+          "Güvenlik, erişim ve bakım ölçütlerini üretim sonrasına bırakmak.",
+          "Maliyet ve malzeme verisini tasarım kararı dışında tutmak.",
+          "Akış yönü ve yüzey eğimini ölçüp biriken noktayı belirlemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Sorunun konumu kanal ve eğim düzenini yönlendirir.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-013",
+        "soru": "Prototip iyi çalışıyor; ekip seri üretim için kalıp siparişi vermek istiyor. Önce hangi doğrulama yapılmalı?",
+        "secenekler": [
+          "Güvenlik, erişim ve bakım ölçütlerini üretim sonrasına bırakmak.",
+          "Ürünü seçip kullanıcı ve çevre koşullarını sonradan araştırmak.",
+          "Ürünü çizmeden seri üretim biçimini kesinleştirmek.",
+          "Ölçütleri farklı kullanıcı ve hava koşullarında tekrar sınamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Tek prototipteki başarı seri üretim koşullarını doğrulamaz.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-014",
+        "soru": "Ekip bir çözümü seçti ama başarısızlık ölçütü tanımlamadı. Hangi test kuralı eklenmelidir?",
+        "secenekler": [
+          "Maliyet ve malzeme verisini tasarım kararı dışında tutmak.",
+          "Ürünü seçip kullanıcı ve çevre koşullarını sonradan araştırmak.",
+          "Testte birden çok özelliği değiştirerek sonucu yorumlamak.",
+          "Hangi miktar su ve hangi eğimde çözümün yetersiz sayılacağını belirlemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Başarı ve başarısızlık sınırı test sonucunu yorumlamayı mümkün kılar.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-015",
+        "soru": "Ürünün kenarı geçiş yolunda takılma riski yaratıyor. Hangi güvenlik çalışması yapılmalı?",
+        "secenekler": [
+          "Testte birden çok özelliği değiştirerek sonucu yorumlamak.",
+          "Ürünü seçip kullanıcı ve çevre koşullarını sonradan araştırmak.",
+          "Yaya ve tekerlekli kullanıcılarla geçiş alanını gözlemek.",
+          "Bir kullanıcı grubundaki sonucu tüm kullanım koşullarına genellemek."
+        ],
+        "dogru": 2,
+        "aciklama": "Güvenli kullanım, farklı kullanıcı hareketleriyle değerlendirilmelidir.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-016",
+        "soru": "Ekip test sonuçlarını yalnız “iyi” diye not etti. Hangi kayıt kararları güçlendirir?",
+        "secenekler": [
+          "Testte birden çok özelliği değiştirerek sonucu yorumlamak.",
+          "Her sürümde ölçüm, sorun ve yapılan değişikliği kaydetmek.",
+          "Ürünü çizmeden seri üretim biçimini kesinleştirmek.",
+          "İlk denemeyi yeterli görüp prototip geliştirmeyi bırakmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Süreç günlüğü tasarım değişikliğinin hangi bulguya dayandığını gösterir.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-017",
+        "soru": "İkinci prototip ilkinden daha pahalı, fakat dayanıklılığı artmış. Hangi karşılaştırma gerekir?",
+        "secenekler": [
+          "Maliyet ve malzeme verisini tasarım kararı dışında tutmak.",
+          "İlk denemeyi yeterli görüp prototip geliştirmeyi bırakmak.",
+          "Ömür ve bakım kazancını ek maliyetle birlikte değerlendirmek.",
+          "Başarı sınırı belirlemeden test sonucuna “çalışıyor” demek."
+        ],
+        "dogru": 2,
+        "aciklama": "Maliyet farkı ürün ömrü ve performansla birlikte anlam kazanır.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-018",
+        "soru": "Ekip yeni yüzey malzemesini güvenlik verisi olmadan seçiyor. Hangi adım üretimden önce yapılmalı?",
+        "secenekler": [
+          "Numunede ıslak-kuru tutuş ve çevresel dayanımı test etmek.",
+          "Testte birden çok özelliği değiştirerek sonucu yorumlamak.",
+          "Ürünü çizmeden seri üretim biçimini kesinleştirmek.",
+          "Başarı sınırı belirlemeden test sonucuna “çalışıyor” demek."
+        ],
+        "dogru": 0,
+        "aciklama": "Malzeme seçimi gerçek koşullarda sınanmalıdır.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-019",
+        "soru": "Ürünün bir kısmı sorunu çözüyor ancak diğer geçişi kapatıyor. Hangi tasarım yaklaşımı uygundur?",
+        "secenekler": [
+          "İlk denemeyi yeterli görüp prototip geliştirmeyi bırakmak.",
+          "Ürünü çizmeden seri üretim biçimini kesinleştirmek.",
+          "Yerleşimi ve ölçüyü yeniden planlayıp tüm akışı birlikte değerlendirmek.",
+          "Güvenlik, erişim ve bakım ölçütlerini üretim sonrasına bırakmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Sistem tasarımında parçanın etkisi çevresindeki kullanımla birlikte görülür.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-tasarim-urunu-020",
+        "soru": "Bir ekip son tasarımı sundu; hangi belge tasarım sürecini kanıtla anlatır?",
+        "secenekler": [
+          "Problem, ölçüt, fikir seçimi, prototip testi ve değişiklik kaydı.",
+          "Testte birden çok özelliği değiştirerek sonucu yorumlamak.",
+          "Güvenlik, erişim ve bakım ölçütlerini üretim sonrasına bırakmak.",
+          "Ürünü çizmeden seri üretim biçimini kesinleştirmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Süreç kanıtı kararların nasıl geliştirildiğini açıklar.",
+        "kazanim": "TT.8.C.3.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

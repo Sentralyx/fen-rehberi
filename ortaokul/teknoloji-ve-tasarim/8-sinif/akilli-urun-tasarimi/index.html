@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🖥️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Geleceğe Yönelik Akıllı Ürün Tasarlama</h1></div>
       <p>Gelecekte karşılaşılabilecek bir problemi tanımlar ve algılayan, karar veren, güvenli bir akıllı ürün tasarlar.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -133,9 +134,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -161,7 +173,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -435,6 +447,323 @@
     ],
     "dogru": 3,
     "aciklama": "Algılanan veri ile çıkarım arasındaki sınır açık belirtilmelidir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-akilli-urun-tasarimi-001",
+        "soru": "Yazın okul bahçesindeki gölgelik alan yetersiz kalıyor. Geleceğe yönelik akıllı ürün tasarımı için ilk adım ne olmalı?",
+        "secenekler": [
+          "Süs ışığını algılama ve karar verme işlevi saymak.",
+          "Her özelliği uygulamaya bağlayarak temel erişimi zorlaştırmak.",
+          "Sorunun hangi saatlerde ve hangi kullanıcıları etkilediğini gözlemek.",
+          "Ürüne ağ bağlantısı ekleyip kullanıcı gereksinimini ölçmemek."
+        ],
+        "dogru": 2,
+        "aciklama": "Gelecek problemi bugünkü eğilim ve kullanıcı verisiyle somutlaştırılır.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-002",
+        "soru": "Bir ekip, sınıf bitkileri kurumasın diye otomatik sulayıcı öneriyor. Hangi girdi ürünü karar vermek için kullanmalı?",
+        "secenekler": [
+          "Her özelliği uygulamaya bağlayarak temel erişimi zorlaştırmak.",
+          "Toprak nemini bitkinin gereksinimine göre ölçen veri.",
+          "Hata durumunda ürünü güvenli biçimde durduracak yol bırakmamak.",
+          "Ürüne ağ bağlantısı ekleyip kullanıcı gereksinimini ölçmemek."
+        ],
+        "dogru": 1,
+        "aciklama": "Akıllı ürünün girdisi çözülmek istenen sorunla ilgili olmalıdır.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-003",
+        "soru": "Akıllı dolap, kitap teslim tarihini hatırlatıyor ancak internet olmayınca çalışmıyor. Tasarım ekibi neyi değiştirmeli?",
+        "secenekler": [
+          "Ürüne ağ bağlantısı ekleyip kullanıcı gereksinimini ölçmemek.",
+          "Gerçek ortam yerine yalnız ekran çizimini başarılı saymak.",
+          "Hata durumunda ürünü güvenli biçimde durduracak yol bırakmamak.",
+          "Temel hatırlatmayı cihazda saklayıp bağlantı geri gelince eşitlemeli."
+        ],
+        "dogru": 3,
+        "aciklama": "Ağ kesintisinde temel işlevin sürmesi dayanıklı kullanım sağlar.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-004",
+        "soru": "Bir ekip, yaşlı kullanıcılar için ilaç kutusu tasarlıyor. Sesli uyarının yararlı olup olmadığını nasıl belirler?",
+        "secenekler": [
+          "Kullanıcının uyarıyı duyup doğru bölmeyi bulmasını gözlemleyerek.",
+          "Süs ışığını algılama ve karar verme işlevi saymak.",
+          "Gerçek ortam yerine yalnız ekran çizimini başarılı saymak.",
+          "Her özelliği uygulamaya bağlayarak temel erişimi zorlaştırmak."
+        ],
+        "dogru": 0,
+        "aciklama": "İşlevin başarısı gerçek görevde kullanıcıyla sınanır.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-005",
+        "soru": "Oda sıcaklığına göre pencere kapatan ürün düşünüldü; pencere önünde insan varsa sıkışma olabilir. Hangi ek girdi gerekir?",
+        "secenekler": [
+          "Gerçek ortam yerine yalnız ekran çizimini başarılı saymak.",
+          "Pencere hareket alanındaki engeli algılayan güvenlik bilgisi.",
+          "Konum ve ses verisini kimlerin göreceğini belirtmemek.",
+          "Kullanıcı testini yalnız teknik ekibin görüşüyle yapmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Akıllı ürün yalnız verimli değil, güvenli tepki de vermelidir.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-006",
+        "soru": "Bir öğrenci, okul çantasına GPS ekleyerek kaybolma sorununu çözmek istiyor. Tasarım kararı öncesi hangi risk değerlendirilmelidir?",
+        "secenekler": [
+          "Konum bilgisinin kimlerle paylaşılacağı ve nasıl korunacağı.",
+          "Konum ve ses verisini kimlerin göreceğini belirtmemek.",
+          "Kullanıcı testini yalnız teknik ekibin görüşüyle yapmak.",
+          "Ölçüt tanımlamadan daha çok sensör ve parça eklemek."
+        ],
+        "dogru": 0,
+        "aciklama": "Konum verisi kişisel bilgi içerdiğinden gizlilik tasarımın parçasıdır.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-007",
+        "soru": "Geleceğin sınıfı için enerji tüketimini azaltan ürün tasarlanıyor. Hangi veri otomatik kararı destekler?",
+        "secenekler": [
+          "Konum ve ses verisini kimlerin göreceğini belirtmemek.",
+          "Süs ışığını algılama ve karar verme işlevi saymak.",
+          "Ortam boşken kullanılan aydınlatma ve enerji miktarı.",
+          "Gerçek ortam yerine yalnız ekran çizimini başarılı saymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Sorunla doğrudan ilişkili veri, karar kuralının dayanağıdır.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-008",
+        "soru": "Bir akıllı saksı, nem azaldığında su veriyor; fakat sensör bozulunca sürekli akış başlıyor. Hangi mekanizma riski azaltır?",
+        "secenekler": [
+          "Akış süresini sınırlayan ve kullanıcıya hata bildiren koruma.",
+          "Konum ve ses verisini kimlerin göreceğini belirtmemek.",
+          "Hata durumunda ürünü güvenli biçimde durduracak yol bırakmamak.",
+          "Gerçek ortam yerine yalnız ekran çizimini başarılı saymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Arıza durumunda suyu kesen sınır, taşmayı ve kaynak israfını önler.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-009",
+        "soru": "Bir ürün ışık ve ekran eklenerek “akıllı” diye tanıtılıyor; çevreden veri almıyor. Tasarımda ne eksik?",
+        "secenekler": [
+          "Ölçüt tanımlamadan daha çok sensör ve parça eklemek.",
+          "Konum ve ses verisini kimlerin göreceğini belirtmemek.",
+          "Gerçek ortam yerine yalnız ekran çizimini başarılı saymak.",
+          "Veriyi algılayıp kurala göre eylem oluşturan işlevsel bağlantı."
+        ],
+        "dogru": 3,
+        "aciklama": "Süs veya ekran tek başına algılama-karar-tepki döngüsü kurmaz.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-010",
+        "soru": "Bir ekip, gelecekte yaşanabilecek sel için okul çantasına uyarı cihazı düşünüyor. Hangi tasarım varsayımı sınanmalıdır?",
+        "secenekler": [
+          "Her özelliği uygulamaya bağlayarak temel erişimi zorlaştırmak.",
+          "Süs ışığını algılama ve karar verme işlevi saymak.",
+          "Ürüne ağ bağlantısı ekleyip kullanıcı gereksinimini ölçmemek.",
+          "Uyarının kullanıcıya zamanında ulaşması ve anlaşılması."
+        ],
+        "dogru": 3,
+        "aciklama": "Uyarı, risk anında fark edilebilir ve eyleme dönüştürülebilir olmalıdır.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-011",
+        "soru": "Akıllı bisiklet ışığı ortam karardığında yanıyor, ancak gün ışığında tünelde açılmıyor. Hangi test uygundur?",
+        "secenekler": [
+          "Her özelliği uygulamaya bağlayarak temel erişimi zorlaştırmak.",
+          "Aydınlık değişimlerinin farklı hız ve seviyelerinde tepkiyi ölçmek.",
+          "Hata durumunda ürünü güvenli biçimde durduracak yol bırakmamak.",
+          "Ölçüt tanımlamadan daha çok sensör ve parça eklemek."
+        ],
+        "dogru": 1,
+        "aciklama": "Kullanım ortamı sensör kararının doğruluğunu etkiler.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-012",
+        "soru": "Öğrenciler, sınıf doluyken havalandırma uyarısı veren cihaz geliştirdi. Hangi ölçüt başarısını gösterir?",
+        "secenekler": [
+          "Ölçüt tanımlamadan daha çok sensör ve parça eklemek.",
+          "Uyarıların doğru koşulda verilmesi ve kullanıcıların ortamı iyileştirmesi.",
+          "Gerçek ortam yerine yalnız ekran çizimini başarılı saymak.",
+          "Hata durumunda ürünü güvenli biçimde durduracak yol bırakmamak."
+        ],
+        "dogru": 1,
+        "aciklama": "Ürün çıktısı ve kullanıcı davranışındaki sonuç birlikte ölçülebilir.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-013",
+        "soru": "Bir ekip ürünün tüm özelliklerini telefondan yönetmeyi planlıyor. Telefonu olmayan kullanıcılar için hangi yaklaşım daha kapsayıcıdır?",
+        "secenekler": [
+          "Hata durumunda ürünü güvenli biçimde durduracak yol bırakmamak.",
+          "Ürüne ağ bağlantısı ekleyip kullanıcı gereksinimini ölçmemek.",
+          "Temel işlevleri ürün üzerinden de kullanılır kılmak.",
+          "Her özelliği uygulamaya bağlayarak temel erişimi zorlaştırmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Uzaktan kontrol ek kolaylıktır; temel erişimi tek cihaza bağlamamak gerekir.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-014",
+        "soru": "Bir akıllı kapı, kuryenin paketi bırakmasını algılayıp bildirim gönderiyor. Yanlış bildirimleri azaltmak için ne yapılmalı?",
+        "secenekler": [
+          "Hata durumunda ürünü güvenli biçimde durduracak yol bırakmamak.",
+          "Ölçüt tanımlamadan daha çok sensör ve parça eklemek.",
+          "Kullanıcı testini yalnız teknik ekibin görüşüyle yapmak.",
+          "Algılayıcı verisini birden fazla koşulla doğrulayıp denemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Tek sinyal farklı olaylardan kaynaklanabilir; doğrulama hatayı azaltır.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-015",
+        "soru": "Ekip, gelecekte artan su kıtlığı için akıllı musluk tasarlıyor. Hangi çözüm kullanıcı davranışını da dikkate alır?",
+        "secenekler": [
+          "Kullanıcı testini yalnız teknik ekibin görüşüyle yapmak.",
+          "Ürüne ağ bağlantısı ekleyip kullanıcı gereksinimini ölçmemek.",
+          "Süs ışığını algılama ve karar verme işlevi saymak.",
+          "Akışı gerektiğinde kesip tüketim bilgisini anlaşılır biçimde göstermek."
+        ],
+        "dogru": 3,
+        "aciklama": "Tasarruf, otomatik kontrol ve kullanıcıya verilen geri bildirimle desteklenebilir.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-016",
+        "soru": "Bir cihaz, çevreden topladığı sesi bulut sistemine gönderiyor. Prototip öncesi hangi kararı açıkça belirlemek gerekir?",
+        "secenekler": [
+          "Her özelliği uygulamaya bağlayarak temel erişimi zorlaştırmak.",
+          "Ürüne ağ bağlantısı ekleyip kullanıcı gereksinimini ölçmemek.",
+          "Sesin saklanıp saklanmayacağı ve kullanıcı izni.",
+          "Süs ışığını algılama ve karar verme işlevi saymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Ses kaydı hassas veri içerebilir; veri amacı ve izni baştan düşünülmelidir.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-017",
+        "soru": "Akıllı ürün prototipi laboratuvarda çalışıyor ama okul bahçesinde güneş altında kapanıyor. Hangi geliştirme gerekir?",
+        "secenekler": [
+          "Isı ve ışık koşullarında bileşenlerin çalışma sınırını test etmek.",
+          "Gerçek ortam yerine yalnız ekran çizimini başarılı saymak.",
+          "Hata durumunda ürünü güvenli biçimde durduracak yol bırakmamak.",
+          "Kullanıcı testini yalnız teknik ekibin görüşüyle yapmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Gerçek kullanım ortamı laboratuvardan farklı koşullar içerir.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-018",
+        "soru": "Ekip bir sorunu çözmek için sensör, motor ve mobil uygulama eklemek istiyor. Hangi seçim ölçütü gereksiz karmaşıklığı önler?",
+        "secenekler": [
+          "Her özelliği uygulamaya bağlayarak temel erişimi zorlaştırmak.",
+          "Ürüne ağ bağlantısı ekleyip kullanıcı gereksinimini ölçmemek.",
+          "Her bileşenin tanımlı kullanıcı ihtiyacına katkısını sınamak.",
+          "Gerçek ortam yerine yalnız ekran çizimini başarılı saymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Bileşen sayısı arttıkça maliyet ve hata olasılığı da artabilir.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-019",
+        "soru": "Bir akıllı ilaç kutusu doz saatini doğru bildiriyor; kullanıcı kapağı açmadan alarmı kapatabiliyor. Hangi kullanıcı testi gereklidir?",
+        "secenekler": [
+          "Bildirimden sonra doğru bölmeye erişim ve doz alım adımını izlemek.",
+          "Ölçüt tanımlamadan daha çok sensör ve parça eklemek.",
+          "Gerçek ortam yerine yalnız ekran çizimini başarılı saymak.",
+          "Kullanıcı testini yalnız teknik ekibin görüşüyle yapmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Alarmın çalışması tek başına görev tamamlandığını göstermez.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-akilli-urun-tasarimi-020",
+        "soru": "Bir ürün sensörden sürekli veri topluyor ancak karar kuralı belirsiz. Tasarım ekibi ne yapmalı?",
+        "secenekler": [
+          "Hata durumunda ürünü güvenli biçimde durduracak yol bırakmamak.",
+          "Ölçülebilir eşik ve bu eşikte verilecek güvenli tepkiyi tanımlamak.",
+          "Kullanıcı testini yalnız teknik ekibin görüşüyle yapmak.",
+          "Ürüne ağ bağlantısı ekleyip kullanıcı gereksinimini ölçmemek."
+        ],
+        "dogru": 1,
+        "aciklama": "Akıllı sistemin veriden eyleme nasıl geçtiği açık olmalıdır.",
+        "kazanim": "TT.8.B.1.5",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

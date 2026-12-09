@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🚆</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Ulaşım Araçlarının Tasarım İlkeleri</h1></div>
       <p>Yakıt tasarrufu, sürtünme, aerodinamik, konfor, ergonomi, güvenlik ve maliyetin ulaşım aracı tasarımına etkisini açıklar.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -133,9 +134,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -161,7 +173,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -435,6 +447,323 @@
     ],
     "dogru": 0,
     "aciklama": "100 km'de fark 2 L; 10.000 km, 100 tane 100 km eder: 200 L."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-001",
+        "soru": "Küçük bir elektrikli servis aracı için gövde hafifletildi; fren mesafesi uzadı. Hangi denge yeniden değerlendirilmelidir?",
+        "secenekler": [
+          "Kütle azaltımı ile lastik-yol tutuşu ve durma güvenliği.",
+          "Araç maketindeki sonucu gerçek araç güvenlik kanıtı saymak.",
+          "Hız hedefini fren ve kullanıcı güvenliğinden bağımsız seçmek.",
+          "Gövde biçimini akış ve direnç ölçümü olmadan başarılı saymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Yakıt tasarrufu hedefi fren güvenliğini zayıflatmamalıdır.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-002",
+        "soru": "Bir öğrenci aracı düz yolda hızlı, virajda dengesiz. Hangi tasarım ölçümü gereklidir?",
+        "secenekler": [
+          "Ağırlık merkezi ve dönüş sırasında teker tutuşu.",
+          "Yalnız satın alma fiyatını toplam maliyet kabul etmek.",
+          "Konforu görünüş ve koltuk rengiyle değerlendirmek.",
+          "Araç maketindeki sonucu gerçek araç güvenlik kanıtı saymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Viraj kararlılığı hız kadar ağırlık dağılımına bağlıdır.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-003",
+        "soru": "Bisiklet zinciri ve mildeki sürtünme hareketi zorlaştırıyor. Hangi tasarım kararı enerji kaybını azaltabilir?",
+        "secenekler": [
+          "Hız hedefini fren ve kullanıcı güvenliğinden bağımsız seçmek.",
+          "Hareketli parçaları uygun yataklama ve bakım düzeniyle iyileştirmek.",
+          "Konforu görünüş ve koltuk rengiyle değerlendirmek.",
+          "Yalnız satın alma fiyatını toplam maliyet kabul etmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Mil ve yataktaki gereksiz sürtünme enerji kaybettirir.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-004",
+        "soru": "Kargo bisikletine daha geniş taşıma kutusu eklendi; yokuşta enerji tüketimi arttı. Hangi etki incelenmelidir?",
+        "secenekler": [
+          "Geniş alanın hava direnci ve toplam yük üzerindeki etkisi.",
+          "Bir ortamda çalışan çözümü başka ortamda aynı görevde kullanmak.",
+          "Gövde biçimini akış ve direnç ölçümü olmadan başarılı saymak.",
+          "Yalnız satın alma fiyatını toplam maliyet kabul etmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Biçim ve kütle enerji gereksinimini birlikte etkileyebilir.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-005",
+        "soru": "Bir araç taslağında sürücü koltuğu çok alçak, ön görüş kısıtlı. Hangi ölçüt önceliklidir?",
+        "secenekler": [
+          "Araç maketindeki sonucu gerçek araç güvenlik kanıtı saymak.",
+          "Sürücünün görüş alanı ve güvenli kontrol erişimi.",
+          "Bir ortamda çalışan çözümü başka ortamda aynı görevde kullanmak.",
+          "Hız hedefini fren ve kullanıcı güvenliğinden bağımsız seçmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Konfor tasarımı görüş ve güvenlik koşullarıyla birlikte düşünülmelidir.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-006",
+        "soru": "Bir su aracı gövdesi suda dengeli, ancak yüksek hızda su direnci artıyor. Hangi test karşılaştırmalıdır?",
+        "secenekler": [
+          "Araç maketindeki sonucu gerçek araç güvenlik kanıtı saymak.",
+          "Bir ortamda çalışan çözümü başka ortamda aynı görevde kullanmak.",
+          "Aynı hız ve yükte farklı gövde biçimlerinin ilerleme direncini.",
+          "Gövde biçimini akış ve direnç ölçümü olmadan başarılı saymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Gövde biçimi su akışını ve enerji kullanımını etkiler.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-007",
+        "soru": "Kara aracının lastiği düşük sürtünmeli zeminde kayıyor. Tasarım ekibi hangi özelliği test etmelidir?",
+        "secenekler": [
+          "Hız hedefini fren ve kullanıcı güvenliğinden bağımsız seçmek.",
+          "Yalnız satın alma fiyatını toplam maliyet kabul etmek.",
+          "Lastik deseni ve malzemesinin farklı zeminlerde tutunması.",
+          "Gövde biçimini akış ve direnç ölçümü olmadan başarılı saymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Yol tutuşu lastik ve yüzey etkileşimiyle değerlendirilir.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-008",
+        "soru": "Bir minibüs enerji tasarrufu sağlıyor fakat iniş-biniş basamağı yüksek. Hangi karar tasarım başarısını artırır?",
+        "secenekler": [
+          "Hız hedefini fren ve kullanıcı güvenliğinden bağımsız seçmek.",
+          "Bakım ve erişim gereksinimlerini tasarım kapsamı dışında bırakmak.",
+          "Kütle, yük ve enerji verilerini ayrı ayrı yorumlamak.",
+          "Enerji hedefiyle erişilebilir biniş ve güvenli inişi birlikte çözmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Ulaşım tasarımı farklı kullanıcıların erişimini gözetmelidir.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-009",
+        "soru": "Bir uçak gövdesindeki çıkıntılar hava akışını bozuyor. Hangi gözlem tasarım kararına yön verir?",
+        "secenekler": [
+          "Bakım ve erişim gereksinimlerini tasarım kapsamı dışında bırakmak.",
+          "Gövde biçimini akış ve direnç ölçümü olmadan başarılı saymak.",
+          "Konforu görünüş ve koltuk rengiyle değerlendirmek.",
+          "Akışın nerede ayrılıp direnç oluşturduğunu gösteren test."
+        ],
+        "dogru": 3,
+        "aciklama": "Aerodinamik biçim hava akışına göre değerlendirilir.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-010",
+        "soru": "Bir araç gövdesi kalınlaştırılarak dayanıklı yapıldı; yakıt tüketimi yükseldi. Hangi karşılaştırma gerekir?",
+        "secenekler": [
+          "Araç maketindeki sonucu gerçek araç güvenlik kanıtı saymak.",
+          "Dayanım kazanımını kütle ve enerji tüketimiyle birlikte ölçmek.",
+          "Kütle, yük ve enerji verilerini ayrı ayrı yorumlamak.",
+          "Bir ortamda çalışan çözümü başka ortamda aynı görevde kullanmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Tasarım etkenleri birbirini etkiler; tek ölçüt yeterli değildir.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-011",
+        "soru": "Bir otobüste koltuklar rahat, fakat acil çıkışa geçiş dar. Hangi tasarım ölçütü yeniden öncelik kazanır?",
+        "secenekler": [
+          "Araç maketindeki sonucu gerçek araç güvenlik kanıtı saymak.",
+          "Yolcu konforuyla güvenli tahliye alanı.",
+          "Kütle, yük ve enerji verilerini ayrı ayrı yorumlamak.",
+          "Konforu görünüş ve koltuk rengiyle değerlendirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Güvenlik konfor tercihlerinden önce gelmelidir.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-012",
+        "soru": "Bir öğrenci araç maketini aerodinamik bulduğu için gerçek araçta yakıt tasarrufu olacağını söylüyor. Hangi kanıt gerekir?",
+        "secenekler": [
+          "Kütle, yük ve enerji verilerini ayrı ayrı yorumlamak.",
+          "Bakım ve erişim gereksinimlerini tasarım kapsamı dışında bırakmak.",
+          "Farklı gövdeleri aynı hız ve koşulda ölçen karşılaştırmalı test.",
+          "Hız hedefini fren ve kullanıcı güvenliğinden bağımsız seçmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Maket biçimi tek başına gerçek araç performansını kanıtlamaz.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-013",
+        "soru": "Elektrikli scooter hızlı hızlanıyor ancak dar alanda frenlemesi geç. Hangi düzenleme araştırılmalı?",
+        "secenekler": [
+          "Kütle, yük ve enerji verilerini ayrı ayrı yorumlamak.",
+          "Konforu görünüş ve koltuk rengiyle değerlendirmek.",
+          "Gövde biçimini akış ve direnç ölçümü olmadan başarılı saymak.",
+          "Güç aktarımı ve fren sisteminin aynı kullanım koşulunda testi."
+        ],
+        "dogru": 3,
+        "aciklama": "Hızlanma ve durma performansı birlikte tasarlanmalıdır.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-014",
+        "soru": "Bir tren tasarımında kabin titreşimi yolcuları rahatsız ediyor. Hangi gözlem mühendislik kararını destekler?",
+        "secenekler": [
+          "Konforu görünüş ve koltuk rengiyle değerlendirmek.",
+          "Farklı hızlarda kabin titreşimi ve yolcu konforu ölçümü.",
+          "Kütle, yük ve enerji verilerini ayrı ayrı yorumlamak.",
+          "Bir ortamda çalışan çözümü başka ortamda aynı görevde kullanmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Titreşim seviyesi konforu ve güvenli kullanımı etkileyebilir.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-015",
+        "soru": "Araç koltuğunda ayar düğmesi sürücünün erişemediği noktada. Hangi test yapılmalıdır?",
+        "secenekler": [
+          "Kütle, yük ve enerji verilerini ayrı ayrı yorumlamak.",
+          "Bakım ve erişim gereksinimlerini tasarım kapsamı dışında bırakmak.",
+          "Farklı kullanıcıların sürüş konumunda düğmeye güvenli erişimi.",
+          "Hız hedefini fren ve kullanıcı güvenliğinden bağımsız seçmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Ergonomi, hareket hâlindeki kontrol erişimini de kapsar.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-016",
+        "soru": "Bir taşıma aracı daha az yakıt kullanıyor, fakat bakım parçaları sık değişiyor. Hangi maliyet hesabı uygundur?",
+        "secenekler": [
+          "Araç maketindeki sonucu gerçek araç güvenlik kanıtı saymak.",
+          "Kütle, yük ve enerji verilerini ayrı ayrı yorumlamak.",
+          "Enerji, bakım ve kullanım ömrü giderlerini birlikte değerlendirmek.",
+          "Gövde biçimini akış ve direnç ölçümü olmadan başarılı saymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Toplam maliyet satın alma ve enerji giderlerinden ibaret değildir.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-017",
+        "soru": "Bir okul servisi için hız artırma hedefi öneriliyor. Hangi ölçüt tasarım kararını sınırlamalıdır?",
+        "secenekler": [
+          "Yolcu güvenliği, fren mesafesi ve güzergâh koşulları.",
+          "Bakım ve erişim gereksinimlerini tasarım kapsamı dışında bırakmak.",
+          "Gövde biçimini akış ve direnç ölçümü olmadan başarılı saymak.",
+          "Kütle, yük ve enerji verilerini ayrı ayrı yorumlamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Hız tek başına ulaşım aracı başarısını belirlemez.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-018",
+        "soru": "Bir yük aracı arka bölümde ağırlaşınca ön tekerlerin tutuşu azalıyor. Hangi tasarım bilgisi incelenmelidir?",
+        "secenekler": [
+          "Hız hedefini fren ve kullanıcı güvenliğinden bağımsız seçmek.",
+          "Araç maketindeki sonucu gerçek araç güvenlik kanıtı saymak.",
+          "Konforu görünüş ve koltuk rengiyle değerlendirmek.",
+          "Yük dağılımının tekerleklerde oluşturduğu kuvvet ve denge."
+        ],
+        "dogru": 3,
+        "aciklama": "Yükün konumu aracın yön kontrolünü ve tutuşunu etkiler.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-019",
+        "soru": "Bir helikopter modeli hava akımında sallanıyor. Hangi tasarım öğesi öncelikle test edilmelidir?",
+        "secenekler": [
+          "Bir ortamda çalışan çözümü başka ortamda aynı görevde kullanmak.",
+          "Konforu görünüş ve koltuk rengiyle değerlendirmek.",
+          "Yalnız satın alma fiyatını toplam maliyet kabul etmek.",
+          "Rotor dengesi ve hava akışındaki titreşim."
+        ],
+        "dogru": 3,
+        "aciklama": "Dönen kanatların dengesi uçuş kararlılığını etkiler.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-020",
+        "soru": "Bir araç için yeni gövde biçimi hem sessiz hem düşük dirençli diye tanıtılıyor. Hangi rapor ikisini doğrular?",
+        "secenekler": [
+          "Aynı test koşullarında ses düzeyi ve hareket direnci ölçümleri.",
+          "Kütle, yük ve enerji verilerini ayrı ayrı yorumlamak.",
+          "Yalnız satın alma fiyatını toplam maliyet kabul etmek.",
+          "Hız hedefini fren ve kullanıcı güvenliğinden bağımsız seçmek."
+        ],
+        "dogru": 0,
+        "aciklama": "İki ayrı iddia iki ölçütle ve karşılaştırılabilir koşulda sınanmalıdır.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

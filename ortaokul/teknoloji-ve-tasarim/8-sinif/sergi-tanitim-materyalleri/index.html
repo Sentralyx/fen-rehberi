@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🏆</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Sergi İçin Tanıtım Materyalleri</h1></div>
       <p>Sergilenecek ürün için tanıtım kartı, afiş ve el broşürü hazırlar; bilgileri doğru, okunaklı ve kaynak belirterek sunar.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -130,9 +131,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -158,7 +170,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -432,6 +444,323 @@
     ],
     "dogru": 2,
     "aciklama": "Görsel sıra ve altyazı bilginin anlaşılmasını destekler."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-001",
+        "soru": "Sergide ürünün yanına ziyaretçi bir dakika içinde anlayacağı bilgi konacak. Hangi materyal uygundur?",
+        "secenekler": [
+          "Ürünün adı, çözdüğü sorun ve kullanımını kısaca veren tanıtım kartı.",
+          "Ürünün sınırlarını ziyaretçiden saklamak.",
+          "Dosya ve iletişim bilgisinin güncelliğini baskıdan sonra kontrol etmek.",
+          "Sergi ortamını ve izleme uzaklığını prova dışında bırakmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Tanıtım kartı ürünün yanında kısa temel bilgiyi verir.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-002",
+        "soru": "Koridorun ucundan görülecek etkinlik duyurusu hazırlanıyor. Hangi tasarım kararı önceliklidir?",
+        "secenekler": [
+          "Sergi ortamını ve izleme uzaklığını prova dışında bırakmak.",
+          "Bütün bilgileri tek materyale ve aynı puntoya sıkıştırmak.",
+          "Kaynak ve görsel kullanım iznini materyale yansıtmamak.",
+          "Az sözcük ve uzaktan seçilen büyük ana mesaj."
+        ],
+        "dogru": 3,
+        "aciklama": "Afiş uzaktan dikkat çekmek için kısa ve görünür bilgi taşır.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-003",
+        "soru": "Ziyaretçiler ürünün kullanım adımlarını fuarda yanlarında götürmek istiyor. Hangi materyal daha uygundur?",
+        "secenekler": [
+          "Dosya ve iletişim bilgisinin güncelliğini baskıdan sonra kontrol etmek.",
+          "Daha ayrıntılı bilgiyi taşıyan el broşürü.",
+          "Kanıtı olmayan özelliği tanıtım vaadi olarak yazmak.",
+          "Bütün bilgileri tek materyale ve aynı puntoya sıkıştırmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Broşür yakından okunup ziyaretçiyle birlikte taşınabilir.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-004",
+        "soru": "Bir ürün kartında “çevreyi korur” yazıyor; nasıl koruduğu anlatılmıyor. Hangi bilgi eklenmelidir?",
+        "secenekler": [
+          "Kaynak ve görsel kullanım iznini materyale yansıtmamak.",
+          "Bütün bilgileri tek materyale ve aynı puntoya sıkıştırmak.",
+          "Kanıtı olmayan özelliği tanıtım vaadi olarak yazmak.",
+          "Ürünün çevresel katkısını gösteren doğrulanabilir özellik veya kanıt."
+        ],
+        "dogru": 3,
+        "aciklama": "Genel iddia yerine somut bilgi ziyaretçinin değerlendirmesini sağlar.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-005",
+        "soru": "Afişte ürünün adı var, fakat hangi problemi çözdüğü yok. Hangi ileti eklenmelidir?",
+        "secenekler": [
+          "Sergi ortamını ve izleme uzaklığını prova dışında bırakmak.",
+          "Dosya ve iletişim bilgisinin güncelliğini baskıdan sonra kontrol etmek.",
+          "Ziyaretçinin anlayacağı kısa sorun ve çözüm açıklaması.",
+          "Kaynak ve görsel kullanım iznini materyale yansıtmamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Tanıtım ürünü kullanıcı ihtiyacıyla ilişkilendirmelidir.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-006",
+        "soru": "Bir broşür küçük puntolu yoğun metin içeriyor. Sergi ziyaretçileri ayakta okuyacak. Hangi düzenleme uygundur?",
+        "secenekler": [
+          "Kaynak ve görsel kullanım iznini materyale yansıtmamak.",
+          "Bütün bilgileri tek materyale ve aynı puntoya sıkıştırmak.",
+          "Metni bölümlere ayırıp kısa başlık ve okunur punto kullanmak.",
+          "Sergi ortamını ve izleme uzaklığını prova dışında bırakmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Ayakta ve kısa sürede okuma koşulu sayfa düzenini etkiler.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-007",
+        "soru": "Ürün kartında “bir dakikada kurulur” deniyor ama test kaydı yok. Yayın öncesi ne yapılmalıdır?",
+        "secenekler": [
+          "Kurulum süresini birkaç kullanıcıda ölçüp iddiayı doğrulamak.",
+          "Afişe ürünün tüm ayrıntılı kullanım adımlarını yerleştirmek.",
+          "Sergi ortamını ve izleme uzaklığını prova dışında bırakmak.",
+          "Kaynak ve görsel kullanım iznini materyale yansıtmamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Süre iddiası ölçümle desteklenmelidir.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-008",
+        "soru": "Bir broşür, ürünün bütün çizimlerini içeriyor ama kaynak belirtilmemiş. Hangi öğe eklenmeli?",
+        "secenekler": [
+          "Broşürü yalnız uzaktan dikkat çekmek için kullanmak.",
+          "Alıntı ve görseller için kaynak veya izin bilgisi.",
+          "Dosya ve iletişim bilgisinin güncelliğini baskıdan sonra kontrol etmek.",
+          "Afişe ürünün tüm ayrıntılı kullanım adımlarını yerleştirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Kaynak bilgisi telif ve güvenilirlik açısından gereklidir.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-009",
+        "soru": "Afiş farklı ışıkta soluk görünüyor; sergi loş salonda yapılacak. Hangi prova gerekir?",
+        "secenekler": [
+          "Sergi ortamını ve izleme uzaklığını prova dışında bırakmak.",
+          "Kaynak ve görsel kullanım iznini materyale yansıtmamak.",
+          "Sergi ışığında kontrast ve okunurluğu sınamak.",
+          "Dosya ve iletişim bilgisinin güncelliğini baskıdan sonra kontrol etmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Materyal gerçek sergi ortamında görülmelidir.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-010",
+        "soru": "Tanıtım kartı yalnız ürün adını veriyor; ziyaretçi tasarımcıyı da öğrenmek istiyor. Ne eklenebilir?",
+        "secenekler": [
+          "Kanıtı olmayan özelliği tanıtım vaadi olarak yazmak.",
+          "Tasarımcı adı ve iletişim için uygun kısa bilgi.",
+          "Bütün bilgileri tek materyale ve aynı puntoya sıkıştırmak.",
+          "Afişe ürünün tüm ayrıntılı kullanım adımlarını yerleştirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Kart ziyaretçiye ürünü ve üreticisini tanıtır.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-011",
+        "soru": "Bir ekip broşürde ürünün güçlü yanlarını yazdı ama kullanım sınırlarını sakladı. Hangi içerik daha dürüst olur?",
+        "secenekler": [
+          "Kanıtı olmayan özelliği tanıtım vaadi olarak yazmak.",
+          "Sergi ortamını ve izleme uzaklığını prova dışında bırakmak.",
+          "Hangi koşulda işe yaradığı ve nerede yeterli olmadığı.",
+          "Ürünün sınırlarını ziyaretçiden saklamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Ürünün sınırlarını belirtmek doğru beklenti kurar.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-012",
+        "soru": "Afiş ve broşürde ürün rengi farklı görünüyor. Hangi düzenleme tutarlılık sağlar?",
+        "secenekler": [
+          "Aynı renk değerlerini ve dosya sürümünü kullanmak.",
+          "Ürünün sınırlarını ziyaretçiden saklamak.",
+          "Broşürü yalnız uzaktan dikkat çekmek için kullanmak.",
+          "Kaynak ve görsel kullanım iznini materyale yansıtmamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Materyaller ortak görsel kimliği sürdürmelidir.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-013",
+        "soru": "Ziyaretçi ürün kartını okuyor fakat ürünü denemeye nasıl başlayacağını bilmiyor. Hangi bilgi eklenmeli?",
+        "secenekler": [
+          "Güvenli kullanım veya deneme için kısa yönerge.",
+          "Ürünün sınırlarını ziyaretçiden saklamak.",
+          "Bütün bilgileri tek materyale ve aynı puntoya sıkıştırmak.",
+          "Kanıtı olmayan özelliği tanıtım vaadi olarak yazmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Kullanım bilgisi ziyaretçinin ürünü anlamasına yardımcı olur.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-014",
+        "soru": "Bir ürün broşüründe istatistik var ancak hangi kaynaktan alındığı yok. Hangi düzeltme yapılmalıdır?",
+        "secenekler": [
+          "Kaynak ve görsel kullanım iznini materyale yansıtmamak.",
+          "Afişe ürünün tüm ayrıntılı kullanım adımlarını yerleştirmek.",
+          "Sergi ortamını ve izleme uzaklığını prova dışında bırakmak.",
+          "Verinin kaynağını, tarihini ve gerekiyorsa ölçüm koşulunu eklemek."
+        ],
+        "dogru": 3,
+        "aciklama": "İstatistiğin bağlamı ve kaynağı doğruluğunu değerlendirmeyi sağlar.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-015",
+        "soru": "Sergi için iki materyal hazırlanacak: uzaktan fark edilme ve ayrıntılı kullanım bilgisi. Hangisi uygun eşleşmedir?",
+        "secenekler": [
+          "Broşürü yalnız uzaktan dikkat çekmek için kullanmak.",
+          "Afişe ürünün tüm ayrıntılı kullanım adımlarını yerleştirmek.",
+          "Afiş uzaktan iletiye, broşür ayrıntılı açıklamaya.",
+          "Sergi ortamını ve izleme uzaklığını prova dışında bırakmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Materyal seçimi mesafe ve bilgi derinliğiyle uyumlu olmalıdır.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-016",
+        "soru": "Kartta ürün adı dekoratif yazıyla çok küçük basılmış. Hangi değişiklik işlevi artırır?",
+        "secenekler": [
+          "Broşürü yalnız uzaktan dikkat çekmek için kullanmak.",
+          "Bütün bilgileri tek materyale ve aynı puntoya sıkıştırmak.",
+          "Sergi ortamını ve izleme uzaklığını prova dışında bırakmak.",
+          "Adı okunur büyüklükte ve belirgin hiyerarşide sunmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Ürün adının bulunması tanıtım kartının temel işlevlerindendir.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-017",
+        "soru": "Broşürde QR kod var ancak bağlantının içeriği belirtilmemiş. Kullanıcı deneyimi için ne eklenmeli?",
+        "secenekler": [
+          "Dosya ve iletişim bilgisinin güncelliğini baskıdan sonra kontrol etmek.",
+          "Broşürü yalnız uzaktan dikkat çekmek için kullanmak.",
+          "Afişe ürünün tüm ayrıntılı kullanım adımlarını yerleştirmek.",
+          "Kodun açacağı içeriği ve erişim alternatifini açıklamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Kodun amacı bilinirse ziyaretçi tarama kararını verebilir.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-018",
+        "soru": "Bir afişte ürünün çizimi, slogan ve üç açıklama aynı büyüklükte. Hangi düzenleme mesajı belirginleştirir?",
+        "secenekler": [
+          "Ürünün sınırlarını ziyaretçiden saklamak.",
+          "Ana mesajı ve ürünü öne çıkarıp ikincil metni azaltmak.",
+          "Afişe ürünün tüm ayrıntılı kullanım adımlarını yerleştirmek.",
+          "Bütün bilgileri tek materyale ve aynı puntoya sıkıştırmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Görsel hiyerarşi dikkat sırasını kurar.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-019",
+        "soru": "Sergi kartında “kırılmaz” deniyor; ürün düşme testinde çatlamış. Hangi ifade doğrudur?",
+        "secenekler": [
+          "Test sonucunu açıklayıp kırılma sınırını dürüstçe belirtmek.",
+          "Broşürü yalnız uzaktan dikkat çekmek için kullanmak.",
+          "Kanıtı olmayan özelliği tanıtım vaadi olarak yazmak.",
+          "Ürünün sınırlarını ziyaretçiden saklamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Tanıtım metni gerçek test bulgusuyla tutarlı olmalıdır.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sergi-tanitim-materyalleri-020",
+        "soru": "Bir grup broşür bastı; son sayfada güncel olmayan iletişim bilgisi var. Hangi kontrol eksiktir?",
+        "secenekler": [
+          "İletişim bilgisini baskı bittikten sonra kontrol etmek.",
+          "Baskı öncesi metin, iletişim ve sürüm bilgilerini doğrulamak.",
+          "Materyali sergi ortamında okunurluk açısından denememek.",
+          "Kullanılan görsellerin kaynak ve izin bilgisini belirtmemek."
+        ],
+        "dogru": 1,
+        "aciklama": "Son prova içerik hatalarını dağıtımdan önce yakalamalıdır.",
+        "kazanim": "TT.8.D.2.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

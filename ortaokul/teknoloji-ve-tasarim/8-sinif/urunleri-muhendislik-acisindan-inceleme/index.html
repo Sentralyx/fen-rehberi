@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">⚙️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Çevremizdeki Ürünlerde Mühendislik ve Tasarım</h1></div>
       <p>Çevresindeki ürünleri mühendislik alanları, fen ilkeleri ve tasarım kararlarıyla ilişkilendirip ölçümle inceler.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -138,9 +139,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -166,7 +178,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -440,6 +452,323 @@
     ],
     "dogru": 1,
     "aciklama": "Tek değişkenli karşılaştırma neden ile sonucu ayırmaya yardım eder."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-001",
+        "soru": "Bir kapı menteşesi ağır kapıda gıcırdıyor ve zor dönüyor. Hangi ölçüm ürünün çalışma sorununu açıklamaya yardım eder?",
+        "secenekler": [
+          "Ortam etkisini ürünün teknik özelliklerinden ayrı tutmak.",
+          "Menteşe rengini ve kapı yüzeyini çalışma süresiyle birlikte kaydetmek.",
+          "Kapı yüküyle menteşenin dönme direncini karşılaştırmak.",
+          "Ölçüm koşullarını belirtmeden farklı ürünleri karşılaştırmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Yük ve hareket direnci birlikte incelenince sürtünme ve bağlantı etkisi görülebilir.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-002",
+        "soru": "Bisiklet freni ıslak havada daha uzun sürede duruyor. Ürün incelemesinde hangi karşılaştırma yapılmalı?",
+        "secenekler": [
+          "Kuru ve ıslak zeminde durma mesafesini ölçmek.",
+          "Balatayı değiştirip aynı testte lastik basıncını artırmak.",
+          "Beklenen sonucu ölçüm yerine rapora yazmak.",
+          "Ölçüm koşullarını eşitlemeden farklı frenleri kıyaslamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Yüzey koşulu sürtünme ve fren davranışını değiştirir.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-003",
+        "soru": "Termos içeceği beklenenden hızlı soğutuyor. Hangi test yalıtım sorununu bulmaya yarar?",
+        "secenekler": [
+          "Termosu boşken sallayıp yalnız dış yüzey sıcaklığını kaydetmek.",
+          "Kuvvet, süre ve boyutu ölçmeden nitel yargıyla yetinmek.",
+          "Aynı başlangıç sıcaklığında belirli aralıklarla ısı değişimini kaydetmek.",
+          "Birden fazla özelliği aynı anda değiştirip sonucu yorumlamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Zaman ve sıcaklık ölçümü yalıtım performansını karşılaştırır.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-004",
+        "soru": "Bir el fenerinin pili kısa sürede bitiyor. Hangi inceleme enerji tüketimini açıklayabilir?",
+        "secenekler": [
+          "Test sonucu yerine tasarım ekibinin beklentisini raporlamak.",
+          "Aydınlatma gücü ve kullanım süresini farklı ayarlarda ölçmek.",
+          "Birden fazla özelliği aynı anda değiştirip sonucu yorumlamak.",
+          "Ölçüm koşullarını belirtmeden farklı ürünleri karşılaştırmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Ayar ve kullanım süresi enerji tüketimini etkiler.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-005",
+        "soru": "Bir dolap kapağı kapanınca geri açılıyor. Hangi ürün özelliği gözlenmeli?",
+        "secenekler": [
+          "Birden fazla özelliği aynı anda değiştirip sonucu yorumlamak.",
+          "Bir arızayı kullanıcı hatası sayıp ürün davranışını incelememek.",
+          "Menteşe hizası, kapanma kuvveti ve kilit temas noktası.",
+          "Kapak rengi ve kulp biçimini farklı dolaplarda karşılaştırmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Mekanik ilişkiyi gözlemek arızanın kaynağını bulmayı sağlar.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-006",
+        "soru": "Bir plastik bardak aynı yükte farklı noktalardan çatlıyor. Deney nasıl karşılaştırılabilir olmalı?",
+        "secenekler": [
+          "Bardak örneklerini farklı yük ve yüzey koşullarında denemek.",
+          "Bardak biçimi ve yükleme koşulunu sabit tutup malzemeyi değiştirmek.",
+          "Bir arızayı kullanıcı hatası sayıp ürün davranışını incelememek.",
+          "Kuvvet, süre ve boyutu ölçmeden nitel yargıyla yetinmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Tek değişkenli karşılaştırma malzeme etkisini ayırır.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-007",
+        "soru": "Bir yağmur şemsiyesi rüzgârda ters dönüyor. Hangi gözlem tasarım düzeltmesine yön verir?",
+        "secenekler": [
+          "Rüzgâr yönüyle iskelet biçiminin açılma ve kapanma davranışı.",
+          "Kuvvet, süre ve boyutu ölçmeden nitel yargıyla yetinmek.",
+          "Test sonucu yerine tasarım ekibinin beklentisini raporlamak.",
+          "Ortam etkisini ürünün teknik özelliklerinden ayrı tutmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Kuvvetin uygulandığı yön ve taşıyıcı yapı birlikte incelenir.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-008",
+        "soru": "Bir masa lambasının eklemi zamanla aşağı düşüyor. Hangi test eklem dayanımını değerlendirir?",
+        "secenekler": [
+          "Birden fazla özelliği aynı anda değiştirip sonucu yorumlamak.",
+          "Ortam etkisini ürünün teknik özelliklerinden ayrı tutmak.",
+          "Test sonucu yerine tasarım ekibinin beklentisini raporlamak.",
+          "Tekrarlı açma-kapama sonrası açının ve tutuşun değişimini ölçmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Tekrar testi eklemin kullanım ömrünü gösterir.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-009",
+        "soru": "Bir su filtresi akışı azaltıyor, fakat su kalitesini ölçen veri yok. Hangi değerlendirme eksik?",
+        "secenekler": [
+          "Bir arızayı kullanıcı hatası sayıp ürün davranışını incelememek.",
+          "Akış hızıyla filtrelenen suyun ölçülen niteliğini birlikte kaydetmek.",
+          "Ürünün görünüşüne bakıp çalışma başarısını tahmin etmek.",
+          "Ölçüm koşullarını belirtmeden farklı ürünleri karşılaştırmak."
+        ],
+        "dogru": 1,
+        "aciklama": "İşlevin iki yönü olan kapasite ve çıktı kalitesi izlenmelidir.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-010",
+        "soru": "Bir oyuncak tekeri düz zeminde dönüyor, halıda takılıyor. Hangi inceleme yararlıdır?",
+        "secenekler": [
+          "Ürünün görünüşüne bakıp çalışma başarısını tahmin etmek.",
+          "Kuvvet, süre ve boyutu ölçmeden nitel yargıyla yetinmek.",
+          "Birden fazla özelliği aynı anda değiştirip sonucu yorumlamak.",
+          "Farklı zeminlerde teker çapı, yüzey ve hareket direncini karşılaştırmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Zemin ve teker özellikleri hareketi birlikte belirler.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-011",
+        "soru": "Bir okul çantası dikiş yerinden yırtılıyor. Hangi ölçüm dayanım sorununu ortaya koyar?",
+        "secenekler": [
+          "Dikiş hattına uygulanan yük ve hasarın başladığı noktayı kaydetmek.",
+          "Bir arızayı kullanıcı hatası sayıp ürün davranışını incelememek.",
+          "Test sonucu yerine tasarım ekibinin beklentisini raporlamak.",
+          "Dikiş rengini kullanım süresiyle birlikte kaydedip yükü ölçmemek."
+        ],
+        "dogru": 0,
+        "aciklama": "Yük testi zayıf birleşim bölgesini gösterir.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-012",
+        "soru": "Bir ekibin ürünü eldivenle kullanılamıyor. Hangi ürün-kişi etkileşimi incelenmelidir?",
+        "secenekler": [
+          "Düğme renklerini eldiven türlerine göre yeniden adlandırmak.",
+          "Birden fazla özelliği aynı anda değiştirip sonucu yorumlamak.",
+          "Eldivenin düğme erişimi ve kavrama üzerindeki etkisi.",
+          "Bir arızayı kullanıcı hatası sayıp ürün davranışını incelememek."
+        ],
+        "dogru": 2,
+        "aciklama": "Kullanıcının kullandığı ekipman erişimi değiştirebilir.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-013",
+        "soru": "Bir pilli oyuncak hem ağır hem kısa ömürlü. Hangi karşılaştırma daha adil olur?",
+        "secenekler": [
+          "Farklı pil türleri deneyip oyuncak ağırlığını karşılaştırmadan bırakmak.",
+          "Kuvvet, süre ve boyutu ölçmeden nitel yargıyla yetinmek.",
+          "Bir arızayı kullanıcı hatası sayıp ürün davranışını incelememek.",
+          "Aynı işlev süresinde farklı pil ve gövde seçeneklerinin ağırlığı."
+        ],
+        "dogru": 3,
+        "aciklama": "İşlev ve kütle aynı koşullarda karşılaştırılmalıdır.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-014",
+        "soru": "Bir kapta sıcak çorba taşınırken dış yüzey çok ısınıyor. Hangi özellik araştırılmalıdır?",
+        "secenekler": [
+          "Yalıtım malzemesi ve sıcaklık aktarımının süre içindeki değişimi.",
+          "Birden fazla özelliği aynı anda değiştirip sonucu yorumlamak.",
+          "Ürünün görünüşüne bakıp çalışma başarısını tahmin etmek.",
+          "Ölçüm koşullarını belirtmeden farklı ürünleri karşılaştırmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Isı aktarımı ölçümü dış yüzey güvenliğini değerlendirmeye yardım eder.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-015",
+        "soru": "Bir öğrencinin yaptığı küçük köprüde ortadaki parça bükülüyor. Hangi değişkeni ayrı test etmek gerekir?",
+        "secenekler": [
+          "Ürünün görünüşüne bakıp çalışma başarısını tahmin etmek.",
+          "Ölçüm koşullarını belirtmeden farklı ürünleri karşılaştırmak.",
+          "Köprülerin uzunluğunu değiştirip hepsine aynı yükü uygulamak.",
+          "Kiriş biçimini değiştirip yük ve açıklığı aynı tutmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Koşulları sabit tutmak geometri etkisini gösterir.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-016",
+        "soru": "Bir ürün düğmesi sert basılıyor. Hangi ölçüm kullanıcı zorlanmasını nesnelleştirir?",
+        "secenekler": [
+          "Düğme rengini değiştirip tepki süresini ölçmek.",
+          "Görünüşünden çalışma başarısını tahmin etmek.",
+          "Birden çok özelliği değiştirip sonucu yorumlamak.",
+          "Düğmeye basmak için gereken kuvveti ölçmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Kuvvet ölçümü kişisel izlenimden daha karşılaştırılabilir veri sunar.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-017",
+        "soru": "Bir bisiklet zili uzaktan duyulmuyor. Hangi test uygun olur?",
+        "secenekler": [
+          "Kuvvet, süre ve boyutu ölçmeden nitel yargıyla yetinmek.",
+          "Ürünün görünüşüne bakıp çalışma başarısını tahmin etmek.",
+          "Farklı uzaklık ve çevre gürültüsünde duyulma oranını ölçmek.",
+          "Birden fazla özelliği aynı anda değiştirip sonucu yorumlamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Sesin duyulması kullanım ortamı ve uzaklığa bağlıdır.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-018",
+        "soru": "Bir ürün sık sık tamire gidiyor fakat hangi parça bozulduğu kaydedilmiyor. İnceleme nasıl iyileştirilir?",
+        "secenekler": [
+          "Ürünün görünüşüne bakıp çalışma başarısını tahmin etmek.",
+          "Arıza türü, kullanım süresi ve değiştirilen parçayı düzenli kaydetmek.",
+          "Ölçüm koşullarını belirtmeden farklı ürünleri karşılaştırmak.",
+          "Ürünün dış görünüşünü onarımdan önce ve sonra fotoğraflamak."
+        ],
+        "dogru": 1,
+        "aciklama": "Arıza kaydı tekrarlanan zayıf noktayı belirlemeye yardım eder.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-019",
+        "soru": "Bir matara kapağı kapalıyken sızdırmıyor, çantada yatay durunca damlatıyor. Hangi kullanım deneyi eksik?",
+        "secenekler": [
+          "Birden fazla özelliği aynı anda değiştirip sonucu yorumlamak.",
+          "Kapağı farklı yönlerde taşıma ve hareket koşulunda sınamak.",
+          "Kuvvet, süre ve boyutu ölçmeden nitel yargıyla yetinmek.",
+          "Test sonucu yerine tasarım ekibinin beklentisini raporlamak."
+        ],
+        "dogru": 1,
+        "aciklama": "Gerçek taşıma durumu ilk dik testten farklı olabilir.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-urunleri-muhendislik-acisindan-inceleme-020",
+        "soru": "Bir ekip ürünün hafif olduğunu söylüyor ama ölçüm yapmamış. Hangi araç ve karşılaştırma uygundur?",
+        "secenekler": [
+          "Aynı işlevdeki ürünleri teraziyle ölçüp kütlelerini karşılaştırmak.",
+          "Ortam etkisini ürünün teknik özelliklerinden ayrı tutmak.",
+          "Ölçüm koşullarını belirtmeden farklı ürünleri karşılaştırmak.",
+          "Kuvvet, süre ve boyutu ölçmeden nitel yargıyla yetinmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Sayısal karşılaştırma “hafif” yargısını destekler.",
+        "kazanim": "TT.8.C.3.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

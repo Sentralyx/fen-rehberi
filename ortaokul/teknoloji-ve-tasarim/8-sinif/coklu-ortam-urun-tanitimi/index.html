@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🖼️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Marka, Reklam Senaryosu ve Reklam Filmi</h1></div>
       <p>Seçtiği bir ürün için marka oluşturur, reklam senaryosu ve kısa reklam filmi hazırlayıp geri bildirimle değerlendirir.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -129,9 +130,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -157,7 +169,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -431,6 +443,323 @@
     ],
     "dogru": 2,
     "aciklama": "Tanıtım yararla birlikte doğru ve güvenli kullanımı aktarmalıdır."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-001",
+        "soru": "Bir ekip, yeniden kullanılabilir matara için kısa reklam filmi çekiyor. İlk sahnede ürünün rengi gösteriliyor, fakat çözdüğü sorun anlaşılmıyor. Senaryoda ne öne alınmalı?",
+        "secenekler": [
+          "Senaryoya kısa süreye sığmayacak sayıda özellik eklemek.",
+          "Kullanıcının yaşadığı güçlükle ürünün sağladığı çözümü göstermek.",
+          "Hedef kitlenin izleme cihazını ve erişim gereksinimini göz ardı etmek.",
+          "Kullanım bağlamı olmadan ürünü süs gibi göstermek."
+        ],
+        "dogru": 1,
+        "aciklama": "Reklam öyküsü ürün özelliğini kullanıcı ihtiyacıyla ilişkilendirmelidir.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-002",
+        "soru": "Bir senaryoda üç farklı özellik anlatılıyor; film süresi 20 saniye. Hangi düzenleme mesajı netleştirir?",
+        "secenekler": [
+          "Hedef kitle için en önemli yararı seçip sahneleri ona göre sıralamak.",
+          "Gerçek ürün görünümünü reklam etkisi için değiştirmek.",
+          "Geri bildirimi toplayıp yeni kurguya yansıtmamak.",
+          "Hedef kitlenin izleme cihazını ve erişim gereksinimini göz ardı etmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Kısa sürede çok mesaj vermek ana yararın anlaşılmasını zorlaştırır.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-003",
+        "soru": "Bir reklamda ürün “su geçirmez” olarak gösteriliyor, ancak test yalnız hafif sıçramada yapılmış. Hangi değişiklik gerekir?",
+        "secenekler": [
+          "Hedef kitlenin izleme cihazını ve erişim gereksinimini göz ardı etmek.",
+          "Kanıtlanmamış özelliği ürünün kesin başarısı gibi göstermek.",
+          "İddianın sınırını test kanıtına göre açıklamak.",
+          "Kişi görüntüsü ve sesini izin almadan yayımlamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Reklam görseli ürünün doğrulanmış kapasitesini aşmamalıdır.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-004",
+        "soru": "Çekim planında arka plan müziği ürünün kullanım sesini bastırıyor. Hangi karar uygundur?",
+        "secenekler": [
+          "İzleyicinin dikkatini yalnız müzik ve geçiş efektleriyle çekmek.",
+          "Ses düzeyini mesaj ve sahne amacına göre dengelemek.",
+          "Senaryoya kısa süreye sığmayacak sayıda özellik eklemek.",
+          "Kullanım bağlamı olmadan ürünü süs gibi göstermek."
+        ],
+        "dogru": 1,
+        "aciklama": "Ses öğeleri ana mesajı desteklemeli, anlaşılmayı engellememelidir.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-005",
+        "soru": "Bir reklam filmi işitme güçlüğü olan izleyiciler için erişilebilir değil. Hangi ekleme yararlıdır?",
+        "secenekler": [
+          "Konuşma ve önemli sesleri karşılayan altyazı eklemek.",
+          "Geri bildirimi toplayıp yeni kurguya yansıtmamak.",
+          "Kullanım bağlamı olmadan ürünü süs gibi göstermek.",
+          "Hedef kitlenin izleme cihazını ve erişim gereksinimini göz ardı etmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Altyazı, sesle verilen bilgiyi izlenebilir hâle getirir.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-006",
+        "soru": "Ürün tanıtımı için çekilen videoda sınıf arkadaşlarının yüzleri görünüyor. Yayından önce ne yapılmalıdır?",
+        "secenekler": [
+          "Kişi görüntüsü ve sesini izin almadan yayımlamak.",
+          "Kullanım bağlamı olmadan ürünü süs gibi göstermek.",
+          "Hedef kitlenin izleme cihazını ve erişim gereksinimini göz ardı etmek.",
+          "Görüntüde tanınan kişilerden izin almak veya onları kadrajdan çıkarmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Kişisel görüntüler paylaşılırken izin ve mahremiyet gözetilir.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-007",
+        "soru": "Bir ekip, filmde ürünün kullanımını gösteriyor ama adını hiç söylemiyor. Hangi öğe marka tanınmasını güçlendirir?",
+        "secenekler": [
+          "Gerçek ürün görünümünü reklam etkisi için değiştirmek.",
+          "Kanıtlanmamış özelliği ürünün kesin başarısı gibi göstermek.",
+          "Kullanım bağlamı olmadan ürünü süs gibi göstermek.",
+          "Ürün adı ve görsel kimliğini tutarlı biçimde kullanmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Marka öğeleri filmi ürüne bağlar ve hatırlanmayı kolaylaştırır.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-008",
+        "soru": "Bir reklam senaryosunda olaylar rastgele sıralanmış; izleyici ürünün neden kullanıldığını anlamıyor. Hangi kurgu akışı yardımcı olur?",
+        "secenekler": [
+          "Kullanım bağlamı olmadan ürünü süs gibi göstermek.",
+          "Sorun, ürünün kullanımı ve gözlenen sonuç sırasını kurmak.",
+          "Kanıtlanmamış özelliği ürünün kesin başarısı gibi göstermek.",
+          "İzleyicinin dikkatini yalnız müzik ve geçiş efektleriyle çekmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Nedensel akış, izleyicinin çözümü izlemesini kolaylaştırır.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-009",
+        "soru": "Bir öğrenci reklamda “her sorunu çözer” diyor; ürün yalnız masa üstünü düzenliyor. Hangi ifade daha doğru olur?",
+        "secenekler": [
+          "Geri bildirimi toplayıp yeni kurguya yansıtmamak.",
+          "Gerçek ürün görünümünü reklam etkisi için değiştirmek.",
+          "Kişi görüntüsü ve sesini izin almadan yayımlamak.",
+          "Ürünün sınanmış kullanım alanını ve yararını belirtmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Aşırı genelleme kullanıcıda yanlış beklenti oluşturur.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-010",
+        "soru": "Kısa reklamda aynı sahne iki kez uzun süre gösteriliyor. Süreyi etkili kullanmak için ne yapılabilir?",
+        "secenekler": [
+          "Tekrarı azaltıp kullanım adımını veya sonucu gösteren sahne eklemek.",
+          "Senaryoya kısa süreye sığmayacak sayıda özellik eklemek.",
+          "İzleyicinin dikkatini yalnız müzik ve geçiş efektleriyle çekmek.",
+          "Gerçek ürün görünümünü reklam etkisi için değiştirmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Her sahne ürünün işlevini açıklamaya katkı sunmalıdır.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-011",
+        "soru": "Bir ürün filmi dikey telefon ekranında yayımlanacak. Çekim öncesi hangi kadraj kararı önemlidir?",
+        "secenekler": [
+          "Ürün ve yazıların dikey görüntü alanında kesilmemesini sağlamak.",
+          "Kanıtlanmamış özelliği ürünün kesin başarısı gibi göstermek.",
+          "Hedef kitlenin izleme cihazını ve erişim gereksinimini göz ardı etmek.",
+          "Gerçek ürün görünümünü reklam etkisi için değiştirmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Yayın ortamı görüntü oranını ve kadrajı belirler.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-012",
+        "soru": "Ekip, reklam filmi için kullanıcı yorumunu canlandırıyor ve gerçek müşteri gibi sunuyor. Hangi etik düzeltme gerekir?",
+        "secenekler": [
+          "Canlandırma olduğunu açıklamak ya da izinli gerçek yorum kullanmak.",
+          "Kullanım bağlamı olmadan ürünü süs gibi göstermek.",
+          "Hedef kitlenin izleme cihazını ve erişim gereksinimini göz ardı etmek.",
+          "Gerçek ürün görünümünü reklam etkisi için değiştirmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Tanıklık gerçekte yaşanmış deneyim gibi yanıltıcı sunulmamalıdır.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-013",
+        "soru": "Bir ürün videosunda kullanım adımları hızlı geçiyor; izleyici düğmenin yerini kaçırıyor. Hangi düzenleme anlaşılmayı artırır?",
+        "secenekler": [
+          "Hedef kitlenin izleme cihazını ve erişim gereksinimini göz ardı etmek.",
+          "Senaryoya kısa süreye sığmayacak sayıda özellik eklemek.",
+          "Kritik hareketi yakın planda ve yeterli sürede göstermek.",
+          "Gerçek ürün görünümünü reklam etkisi için değiştirmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Önemli kullanım ayrıntısı görüntüde fark edilebilir olmalıdır.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-014",
+        "soru": "Filmde yalnız ürün yakın planı var; kullanıcı ürünü hangi ortamda kullanacağını çıkaramıyor. Ne eklenebilir?",
+        "secenekler": [
+          "Geri bildirimi toplayıp yeni kurguya yansıtmamak.",
+          "Gerçek kullanım bağlamını gösteren kısa bir sahne.",
+          "Hedef kitlenin izleme cihazını ve erişim gereksinimini göz ardı etmek.",
+          "İzleyicinin dikkatini yalnız müzik ve geçiş efektleriyle çekmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Bağlam, ürünün işlevinin hangi durumda yarar sağladığını açıklar.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-015",
+        "soru": "Reklamın sonunda izleyici ürünü nereden bulacağını bilmiyor. Hangi bilgi eklenmelidir?",
+        "secenekler": [
+          "Kullanım bağlamı olmadan ürünü süs gibi göstermek.",
+          "Kanıtlanmamış özelliği ürünün kesin başarısı gibi göstermek.",
+          "Senaryoya kısa süreye sığmayacak sayıda özellik eklemek.",
+          "Doğrulanmış erişim veya iletişim bilgisini."
+        ],
+        "dogru": 3,
+        "aciklama": "Eylem çağrısı izleyiciye sonraki adımı gösterir.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-016",
+        "soru": "Bir ekip, videodaki renkleri ürüne göre ayarladı; gerçek ürün çekimde farklı görünüyor. Hangi kontrol gerekir?",
+        "secenekler": [
+          "Geri bildirimi toplayıp yeni kurguya yansıtmamak.",
+          "Renkleri gerçek numuneyle karşılaştırıp yanıltıcı düzenlemeyi düzeltmek.",
+          "Kanıtlanmamış özelliği ürünün kesin başarısı gibi göstermek.",
+          "Kullanım bağlamı olmadan ürünü süs gibi göstermek."
+        ],
+        "dogru": 1,
+        "aciklama": "Görsel düzenleme ürünün gerçek görünümünü bozarsa güven azalır.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-017",
+        "soru": "Filmde üç karakter aynı anda konuşuyor, mesaj anlaşılmıyor. Hangi ses düzeni uygundur?",
+        "secenekler": [
+          "Geri bildirimi toplayıp yeni kurguya yansıtmamak.",
+          "Hedef kitlenin izleme cihazını ve erişim gereksinimini göz ardı etmek.",
+          "Konuşmaları sıraya koyup arka plan sesini düşürmek.",
+          "Kişi görüntüsü ve sesini izin almadan yayımlamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Ses hiyerarşisi ana konuşmanın duyulmasını sağlar.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-018",
+        "soru": "Bir tanıtım filmi 20 saniyede çok ayrıntı anlatıyor. Ekip neye göre içerik çıkarmalı?",
+        "secenekler": [
+          "Geri bildirimi toplayıp yeni kurguya yansıtmamak.",
+          "İzleyicinin dikkatini yalnız müzik ve geçiş efektleriyle çekmek.",
+          "Hedef izleyicinin karar vermesi için gerekli bilgileri seçmek.",
+          "Hedef kitlenin izleme cihazını ve erişim gereksinimini göz ardı etmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Süre ve hedef kitle, mesaj yoğunluğunu sınırlar.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-019",
+        "soru": "Film taslağı sınıfta gösterildi; izleyiciler ürünün özelliğini farklı anladı. Sonraki adım ne olmalı?",
+        "secenekler": [
+          "Hedef kitlenin izleme cihazını ve erişim gereksinimini göz ardı etmek.",
+          "Senaryoya kısa süreye sığmayacak sayıda özellik eklemek.",
+          "Yanlış anlaşılan sahneyi bulup yeni sürümü tekrar izleyiciyle sınamak.",
+          "Geri bildirimi toplayıp yeni kurguya yansıtmamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Geri bildirim belirli değişiklik ve yeni testle kullanılmalıdır.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-coklu-ortam-urun-tanitimi-020",
+        "soru": "Bir reklam müziği popüler, fakat ürünün sakin kullanımına uymuyor. Hangi karar marka ve içerik uyumunu korur?",
+        "secenekler": [
+          "Kişi görüntüsü ve sesini izin almadan yayımlamak.",
+          "Kanıtlanmamış özelliği ürünün kesin başarısı gibi göstermek.",
+          "İzleyicinin dikkatini yalnız müzik ve geçiş efektleriyle çekmek.",
+          "Ton ve müziği ürün deneyimiyle eşleştirmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Çoklu ortam öğeleri aynı iletiyi desteklemelidir.",
+        "kazanim": "TT.8.C.1.7",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

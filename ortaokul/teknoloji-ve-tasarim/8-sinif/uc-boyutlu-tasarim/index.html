@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🖥️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Taslaktan Üç Boyutlu Bilgisayar Modeline</h1></div>
       <p>Çözüm fikrini kâğıtta üç boyutlu çizer, bilgisayarda modele dönüştürür; görünüşleri ve üç boyutlu yazıcıyı tanır.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -126,9 +127,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -154,7 +166,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -428,6 +440,323 @@
     ],
     "dogru": 3,
     "aciklama": "Hazır model başkasının emeğidir; kullanım koşulu ve katkı ayrımı gerekir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-uc-boyutlu-tasarim-001",
+        "soru": "Bir kapak taslağında dış ölçüler belli ancak kapağın gövdeye nasıl oturduğu görünmüyor. Bilgisayar modeline geçmeden ne eklenmeli?",
+        "secenekler": [
+          "Birleşme yüzeyini ve parçaların oturma boşluğunu göstermeli.",
+          "Ekrandaki perspektifi ölçü ve kesit bilgisi yerine kullanmak.",
+          "Görünmeyen birleşme yüzeylerini üretimden sonra çözmek.",
+          "Tüm parçalara aynı kalınlığı verip yük farkını yok saymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Parça ilişkisi modellenmeden uyum kontrolü yapılamaz.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-002",
+        "soru": "Ürün modelinde ön görünüş doğru, yandan görünüşte derinlik fazla çıkıyor. Hangi bilgi güncellenmeli?",
+        "secenekler": [
+          "Ekrandaki perspektifi ölçü ve kesit bilgisi yerine kullanmak.",
+          "Yazıcı ve malzeme koşullarını modellemeden ayrı değerlendirmek.",
+          "Derinlik ölçüsü ve bu ölçünün bağlı olduğu yan yüzey.",
+          "Tüm parçalara aynı kalınlığı verip yük farkını yok saymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Görünüşler aynı ölçülü üç boyutlu cismin farklı yönlerden izdüşümüdür.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-003",
+        "soru": "Bir öğrencinin modelinde delikler yalnız üst görünüşte var; yan görünüşte hizaları karışıyor. Ne yapmalıdır?",
+        "secenekler": [
+          "Tek bir görünüşün bütün ölçüleri anlattığını varsaymak.",
+          "Delik merkezlerini ortak referans ölçüye göre hizalamalı.",
+          "Ölçü uyumunu kontrol etmeden dosyayı yazıcıya göndermek.",
+          "Tüm parçalara aynı kalınlığı verip yük farkını yok saymak."
+        ],
+        "dogru": 1,
+        "aciklama": "Referans ölçüler farklı görünümlerin aynı parçayı tanımlamasını sağlar.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-004",
+        "soru": "3B yazıcıdan çıkan kutu kapağı gövdeye geçmiyor. Tasarımda ilk hangi karşılaştırma yapılmalı?",
+        "secenekler": [
+          "Ekrandaki perspektifi ölçü ve kesit bilgisi yerine kullanmak.",
+          "Tüm parçalara aynı kalınlığı verip yük farkını yok saymak.",
+          "Tek bir görünüşün bütün ölçüleri anlattığını varsaymak.",
+          "Kapağın iç ölçüsüyle gövdenin dış ölçüsü ve üretim payı."
+        ],
+        "dogru": 3,
+        "aciklama": "Boyut uyumu ve üretim toleransı parçaların birleşmesini etkiler.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-005",
+        "soru": "Bir modelde delik çapı, kullanılacak cıvatadan küçük çizilmiş. Hangi değişiklik işlevi düzeltir?",
+        "secenekler": [
+          "Modeldeki hataları son üründe elle düzeltmeyi planlamak.",
+          "Bağlantı elemanına uygun çap ve gerekli boşluğu tanımlamak.",
+          "Dış görünüşü koruyup işlevsel boşlukları tasarımdan çıkarmak.",
+          "Görünmeyen birleşme yüzeylerini üretimden sonra çözmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Delik ölçüsü, cıvatanın yerleşebileceği şekilde seçilmelidir.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-006",
+        "soru": "Öğrenci, modeli ekranda güzel göründüğü için üretime yolluyor. Hangi kontrol eksiktir?",
+        "secenekler": [
+          "Modeldeki hataları son üründe elle düzeltmeyi planlamak.",
+          "Ölçü, parça çakışması ve üretilebilirlik denetimi.",
+          "Görünmeyen birleşme yüzeylerini üretimden sonra çözmek.",
+          "Tek bir görünüşün bütün ölçüleri anlattığını varsaymak."
+        ],
+        "dogru": 1,
+        "aciklama": "Ekran görünümü tek başına parçanın basılabileceğini doğrulamaz.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-007",
+        "soru": "Bir gövdede duvar kalınlığı çok ince olduğu için baskı sırasında kırılıyor. CAD modelinde ne değiştirilmeli?",
+        "secenekler": [
+          "Ölçü uyumunu kontrol etmeden dosyayı yazıcıya göndermek.",
+          "Görünmeyen birleşme yüzeylerini üretimden sonra çözmek.",
+          "Tüm parçalara aynı kalınlığı verip yük farkını yok saymak.",
+          "Yük taşıyan bölgelerde kalınlığı malzeme ve baskı koşuluna göre artırmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Et kalınlığı dayanım ve üretim sürecine uygun seçilmelidir.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-008",
+        "soru": "Ürün sadece üstten bakıldığında dengeli görünüyor; yandan yüksek ve dar. Modeli değerlendirirken neye bakmalı?",
+        "secenekler": [
+          "Ölçü uyumunu kontrol etmeden dosyayı yazıcıya göndermek.",
+          "Tüm parçalara aynı kalınlığı verip yük farkını yok saymak.",
+          "Dış görünüşü koruyup işlevsel boşlukları tasarımdan çıkarmak.",
+          "Ağırlık dağılımı ve taban ölçüsünü farklı görünüşlerde karşılaştırmalı."
+        ],
+        "dogru": 3,
+        "aciklama": "Denge üç boyuttaki geometriye bağlıdır, tek görünüş yeterli değildir.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-009",
+        "soru": "Bir kutunun iç hacmi yetersiz çıkıyor. Hangi model ölçüsü doğrudan kapasiteyi artırır?",
+        "secenekler": [
+          "İç genişlik, uzunluk ya da yüksekliği artırmak.",
+          "Yazıcı ve malzeme koşullarını modellemeden ayrı değerlendirmek.",
+          "Tek bir görünüşün bütün ölçüleri anlattığını varsaymak.",
+          "Dış görünüşü koruyup işlevsel boşlukları tasarımdan çıkarmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Kullanılabilir hacmi belirleyen iç ölçülerdir.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-010",
+        "soru": "Dijital modelde iki parça birbirini kesiyor, fakat ekranda tek cisim gibi görünüyor. Üretimden önce ne yapılmalı?",
+        "secenekler": [
+          "Tüm parçalara aynı kalınlığı verip yük farkını yok saymak.",
+          "Dış görünüşü koruyup işlevsel boşlukları tasarımdan çıkarmak.",
+          "Çakışma kontrolü yapıp parçaların birleşim ilişkisini düzeltmek.",
+          "Modeldeki hataları son üründe elle düzeltmeyi planlamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Çakışan geometriler baskı ya da montaj sorununa yol açabilir.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-011",
+        "soru": "Bir ürün fikrinin bilgisayar modelinde yalnız dış yüzeyi çizilmiş, düğme hareketi gösterilmemiş. Hangi ekleme değerlendirmeyi kolaylaştırır?",
+        "secenekler": [
+          "Dış görünüşü koruyup işlevsel boşlukları tasarımdan çıkarmak.",
+          "Modeldeki hataları son üründe elle düzeltmeyi planlamak.",
+          "Düğmenin hareket aralığını ve bağlı olduğu parçayı modellemek.",
+          "Tüm parçalara aynı kalınlığı verip yük farkını yok saymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Hareketli işlev, parçaların ilişkisiyle birlikte gösterilmelidir.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-012",
+        "soru": "Üç boyutlu yazıcıda dar bir kanal destek malzemesi gerektiriyor. Modelleme sırasında hangi karar üretimi kolaylaştırabilir?",
+        "secenekler": [
+          "Modeldeki hataları son üründe elle düzeltmeyi planlamak.",
+          "Yazıcı ve malzeme koşullarını modellemeden ayrı değerlendirmek.",
+          "Tüm parçalara aynı kalınlığı verip yük farkını yok saymak.",
+          "Kanalın yönünü ve açıklığını yazıcı sınırlarını dikkate alarak düzenlemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Model geometrisi baskı yönünü ve destek gereksinimini etkiler.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-013",
+        "soru": "Bir tasarımın bilgisayar dosyası başkasının cihazında daha büyük ölçekte açılıyor. Hangi kayıt bu hatayı önleyebilir?",
+        "secenekler": [
+          "Birim ve gerçek boyut ölçülerini dosyada açık belirtmek.",
+          "Dış görünüşü koruyup işlevsel boşlukları tasarımdan çıkarmak.",
+          "Tüm parçalara aynı kalınlığı verip yük farkını yok saymak.",
+          "Tek bir görünüşün bütün ölçüleri anlattığını varsaymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Ölçek ve birim bilgisi üretim boyutunun doğru aktarılmasına yardım eder.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-014",
+        "soru": "Ürün çiziminde ön görünüşteki genişlik ile üst görünüşteki genişlik farklı. Hangi sonuç çıkar?",
+        "secenekler": [
+          "Dış görünüşü koruyup işlevsel boşlukları tasarımdan çıkarmak.",
+          "Aynı eksene ait ölçüler birbiriyle tutarsız çizilmiştir.",
+          "Modeldeki hataları son üründe elle düzeltmeyi planlamak.",
+          "Görünmeyen birleşme yüzeylerini üretimden sonra çözmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Görünüşler aynı cismin ölçülerinde birbiriyle uyumlu olmalıdır.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-015",
+        "soru": "Bir ekip, taslağı modelleyip baskı öncesi malzemeyi ve kullanım yükünü hesaba katmıyor. Hangi denetim eklenmeli?",
+        "secenekler": [
+          "Modeldeki hataları son üründe elle düzeltmeyi planlamak.",
+          "Malzeme dayanımı ve beklenen yük için prototip ölçütü belirlemek.",
+          "Tüm parçalara aynı kalınlığı verip yük farkını yok saymak.",
+          "Görünmeyen birleşme yüzeylerini üretimden sonra çözmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Üretim öncesi model, kullanım koşulları ve malzemeyle birlikte değerlendirilmelidir.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-016",
+        "soru": "Bir öğrenci kolu uzatarak ürüne erişimi artırdı; modelin ağırlık merkezi de yükseldi. Sonraki test ne olmalı?",
+        "secenekler": [
+          "Modeldeki hataları son üründe elle düzeltmeyi planlamak.",
+          "Tüm parçalara aynı kalınlığı verip yük farkını yok saymak.",
+          "Yeni geometride devrilme dengesini farklı yüklerle sınamak.",
+          "Görünmeyen birleşme yüzeylerini üretimden sonra çözmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Geometri değişikliği, kullanım kararlılığını da değiştirebilir.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-017",
+        "soru": "Bir modelde vida başı yüzeyden taşıyor ve ürün masaya düz oturmuyor. Hangi ayrıntı düzenlenmeli?",
+        "secenekler": [
+          "Vida başı yuvasını yüzeyle hizalı olacak biçimde tasarlamak.",
+          "Modeldeki hataları son üründe elle düzeltmeyi planlamak.",
+          "Dış görünüşü koruyup işlevsel boşlukları tasarımdan çıkarmak.",
+          "Ekrandaki perspektifi ölçü ve kesit bilgisi yerine kullanmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Bağlantı ayrıntısı ürünün yerleşimini ve kullanımını etkiler.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-018",
+        "soru": "Ekip, tasarımın ön görünüşünü teknik çizime ekliyor ancak derinlik bilgisi bulunmuyor. Hangi görünüş tamamlayıcıdır?",
+        "secenekler": [
+          "Ölçü uyumunu kontrol etmeden dosyayı yazıcıya göndermek.",
+          "Tek bir görünüşün bütün ölçüleri anlattığını varsaymak.",
+          "Üst veya yan görünüşten derinlik ölçüsünü gösteren çizim.",
+          "Ekrandaki perspektifi ölçü ve kesit bilgisi yerine kullanmak."
+        ],
+        "dogru": 2,
+        "aciklama": "İki boyutlu görünüşler cismin farklı boyutlarını birlikte tanımlar.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-019",
+        "soru": "Baskı maliyetini azaltmak isteyen ekip modelde içi tamamen dolu duvarlar bırakıyor. Hangi düzenleme ölçülü karar sağlar?",
+        "secenekler": [
+          "Ölçü uyumunu kontrol etmeden dosyayı yazıcıya göndermek.",
+          "Dış görünüşü koruyup işlevsel boşlukları tasarımdan çıkarmak.",
+          "Tüm parçalara aynı kalınlığı verip yük farkını yok saymak.",
+          "Gereken dayanımı test edip doluluk ve duvar kalınlığını ayarlamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Malzeme miktarı dayanım gereksinimiyle birlikte optimize edilir.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-uc-boyutlu-tasarim-020",
+        "soru": "Bir bağlantı prototipi ilk baskıda tutuyor ama tekrar açıldığında çatlıyor. Modeli nasıl geliştirmek gerekir?",
+        "secenekler": [
+          "Tekrarlı kullanım testine göre tırnak kalınlığı ve esnemeyi düzenlemek.",
+          "Tüm parçalara aynı kalınlığı verip yük farkını yok saymak.",
+          "Modeldeki hataları son üründe elle düzeltmeyi planlamak.",
+          "Dış görünüşü koruyup işlevsel boşlukları tasarımdan çıkarmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Tek seferlik tutma testi parçanın kullanım ömrünü göstermez.",
+        "kazanim": "TT.8.B.1.1, TT.8.B.1.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

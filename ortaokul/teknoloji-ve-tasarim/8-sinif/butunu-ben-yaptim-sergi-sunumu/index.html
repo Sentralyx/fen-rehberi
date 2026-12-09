@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🏆</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Sergi ve Ürün Sunumu</h1></div>
       <p>Sergiyi güvenlik, erişim ve akışa göre planlar; ürününün sorunu, süreci, kanıtı ve sınırlarını anlaşılır biçimde sunar.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -127,9 +128,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -155,7 +167,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -429,6 +441,323 @@
     ],
     "dogru": 0,
     "aciklama": "Fiziksel risk yalnız uyarıyla bırakılmaz, düzen değiştirilir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-001",
+        "soru": "Sergi planında masalar koridoru daraltıyor; ziyaretçiler karşılıklı geçemiyor. Hangi düzenleme erişimi iyileştirir?",
+        "secenekler": [
+          "Ürünün kanıtlanmamış başarısını sunumda kesin sonuç diye anlatmak.",
+          "Panoları girişe yaklaştırıp masa aralarındaki açıklığı aynı bırakmak.",
+          "Geçiş genişliğini ölçüp masa yerleşimini ziyaretçi akışına göre yenilemek.",
+          "Kurulum ve söküm sorumluluğunu önceden belirlememek."
+        ],
+        "dogru": 2,
+        "aciklama": "Mekân ve dolaşım güvenli sergi düzeninin temelidir.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-002",
+        "soru": "Bir ürünün yanında yalnız son hâli bulunuyor; ziyaretçi sorunun nasıl çözüldüğünü anlamıyor. Hangi sunum öğesi eklenmeli?",
+        "secenekler": [
+          "Ürünün kanıtlanmamış başarısını sunumda kesin sonuç diye anlatmak.",
+          "Farklı kullanıcıların görüş ve erişim alanını hesaba katmamak.",
+          "Problem, tasarım adımları ve test kanıtını gösteren kısa süreç panosu.",
+          "Ürün ve açıklamayı birbirinden uzak noktalara koymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Sergi ürünü kadar tasarım sürecini de anlatır.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-003",
+        "soru": "Sergide çalışan prototipin kablosu geçiş alanında duruyor. Hangi güvenlik önlemi gerekir?",
+        "secenekler": [
+          "Kabloyu sabitleyip ziyaretçinin temas edemeyeceği güzergâha almak.",
+          "Farklı kullanıcıların görüş ve erişim alanını hesaba katmamak.",
+          "Ziyaretçi akışını masa ve kablo yerleşiminden bağımsız planlamak.",
+          "Ürünün kanıtlanmamış başarısını sunumda kesin sonuç diye anlatmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Elektrik ve takılma riski sergi planında önlenmelidir.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-004",
+        "soru": "Bir ürün masada yüksekliğinden dolayı çocuk ziyaretçilerce görülemiyor. Hangi karar hedef kitleyi gözetir?",
+        "secenekler": [
+          "Güvenlik ve erişim sorunlarını ziyaretçiye bırakmak.",
+          "Ürün ve açıklamayı birbirinden uzak noktalara koymak.",
+          "Ürünü belirgin renkle işaretleyip bulunduğu yüksekliği korumak.",
+          "Ürünü güvenli biçimde çocukların görüş ve erişim düzeyine yerleştirmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Sergi yerleşimi ziyaretçi grubunun erişim özelliklerini dikkate alır.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-005",
+        "soru": "Ürün sunumunda ekip yalnız “başarılı oldu” diyor; hangi kanıt ziyaretçiye güven verir?",
+        "secenekler": [
+          "Ziyaretçi sorularını ve yanlış kullanımları değerlendirme dışında bırakmak.",
+          "Kurulum ve söküm sorumluluğunu önceden belirlememek.",
+          "Önceden belirlenen ölçüt ve test sonucunu açıkça göstermek.",
+          "Güvenlik ve erişim sorunlarını ziyaretçiye bırakmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Kanıt, ürünün hangi görevde nasıl performans verdiğini anlatır.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-006",
+        "soru": "Sergi alanına aynı anda çok kişi geliyor ve ürünler birbirini kapatıyor. Hangi yerleşim kararı uygundur?",
+        "secenekler": [
+          "Ürünler arasında görüş boşluğu ve tek yönlü dolaşım planlamak.",
+          "Güvenlik ve erişim sorunlarını ziyaretçiye bırakmak.",
+          "Masaları sıkıştırıp ziyaretçi akışını denetlemeden bırakmak.",
+          "Farklı kullanıcıların görüş ve erişim alanını hesaba katmamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Akış ve görünürlük ziyaretçinin sergiyi incelemesini kolaylaştırır.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-007",
+        "soru": "Bir ürün denemesi ziyaretçilerin eline verilecek. Hangi hazırlık güvenliği ve kullanımı destekler?",
+        "secenekler": [
+          "Ziyaretçi akışını masa ve kablo yerleşiminden bağımsız planlamak.",
+          "Kısa yönerge, gözetim ve tehlikeli parçaların kontrolü.",
+          "Kurulum ve söküm sorumluluğunu önceden belirlememek.",
+          "Güvenlik ve erişim sorunlarını ziyaretçiye bırakmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Etkileşimli sergi etkinliği açık yönerge ve güvenlik gerektirir.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-008",
+        "soru": "Ekip sunumda prototipin gerçek ölçekte denenmediğini saklıyor. Hangi anlatım daha güvenilirdir?",
+        "secenekler": [
+          "Ürün ve açıklamayı birbirinden uzak noktalara koymak.",
+          "Ürünün kanıtlanmamış başarısını sunumda kesin sonuç diye anlatmak.",
+          "Ziyaretçi sorularını ve yanlış kullanımları değerlendirme dışında bırakmak.",
+          "Modelin gösterdiği yönleri ve sınırlarını açıkça belirtmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Model kanıtı, test etmediği gerçek kullanım iddiasını desteklemez.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-009",
+        "soru": "Sergide ziyaretçiler ürünün hangi sorunu çözdüğünü farklı yorumluyor. Sunum nasıl yenilenmelidir?",
+        "secenekler": [
+          "Sorun ve hedef kullanıcıyı ürünün yanında açık bir cümleyle göstermek.",
+          "Farklı kullanıcıların görüş ve erişim alanını hesaba katmamak.",
+          "Ziyaretçi akışını masa ve kablo yerleşiminden bağımsız planlamak.",
+          "Ürün ve açıklamayı birbirinden uzak noktalara koymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Bağlam, ziyaretçinin işlevi doğru anlamasına yardımcı olur.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-010",
+        "soru": "Bir ekip sergi masasına ürün, broşür ve test örneklerini üst üste koymuş. Hangi düzenleme incelemeyi kolaylaştırır?",
+        "secenekler": [
+          "Ziyaretçi sorularını ve yanlış kullanımları değerlendirme dışında bırakmak.",
+          "Ürün ve açıklamayı birbirinden uzak noktalara koymak.",
+          "Öğeleri kullanım sırasına ve ziyaretçi erişimine göre ayırmak.",
+          "Ürünün kanıtlanmamış başarısını sunumda kesin sonuç diye anlatmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Düzenli sergi, ürün ve açıklamanın birlikte incelenmesini sağlar.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-011",
+        "soru": "Sergi alanındaki priz ziyaretçilerin erişebileceği yerde. Hangi önlem alınmalıdır?",
+        "secenekler": [
+          "Ziyaretçi akışını masa ve kablo yerleşiminden bağımsız planlamak.",
+          "Enerji bağlantısını koruyup kablo ve prizi bariyerle güvenli alana almak.",
+          "Ürünün kanıtlanmamış başarısını sunumda kesin sonuç diye anlatmak.",
+          "Ürün ve açıklamayı birbirinden uzak noktalara koymak."
+        ],
+        "dogru": 1,
+        "aciklama": "Elektrik donanımı ziyaretçi erişiminden korunmalıdır.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-012",
+        "soru": "Ürün görseli panoda, gerçek prototip masanın altında kalmış. Hangi yerleşim ilişkiyi güçlendirir?",
+        "secenekler": [
+          "Ziyaretçi sorularını ve yanlış kullanımları değerlendirme dışında bırakmak.",
+          "Prototip ve açıklamayı aynı görüş alanında yan yana konumlandırmak.",
+          "Güvenlik ve erişim sorunlarını ziyaretçiye bırakmak.",
+          "Farklı kullanıcıların görüş ve erişim alanını hesaba katmamak."
+        ],
+        "dogru": 1,
+        "aciklama": "Yakın yerleşim anlatım ile ürünü ilişkilendirir.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-013",
+        "soru": "Sergi için 10 dakikalık sunum hazırlanmış ancak ziyaretçi akışı hızlı. Hangi içerik seçimi uygundur?",
+        "secenekler": [
+          "Güvenlik ve erişim sorunlarını ziyaretçiye bırakmak.",
+          "Ana problem, çözüm ve kanıtı kısa sırayla aktarmak.",
+          "Ürün ve açıklamayı birbirinden uzak noktalara koymak.",
+          "Ziyaretçi akışını masa ve kablo yerleşiminden bağımsız planlamak."
+        ],
+        "dogru": 1,
+        "aciklama": "Sunum süresi ve ziyaretçi davranışı bilgi yoğunluğunu belirler.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-014",
+        "soru": "Bir ziyaretçi prototipin kullanımını yanlış yapıyor. Sergi ekibi ne yapmalıdır?",
+        "secenekler": [
+          "Yönergenin hangi adımda anlaşılmadığını gözleyip talimatı düzeltmek.",
+          "Ürün ve açıklamayı birbirinden uzak noktalara koymak.",
+          "Kurulum ve söküm sorumluluğunu önceden belirlememek.",
+          "Ziyaretçinin denemesini durdurup ürünü ekip adına çalıştırmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Yanlış kullanım yönerge veya tasarımda anlaşılmayan noktayı gösterebilir.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-015",
+        "soru": "Sergi alanında tekerlekli sandalye kullanan ziyaretçi masalara yaklaşamıyor. Hangi düzenleme gerekir?",
+        "secenekler": [
+          "Masa altı boşluğu ve geçiş genişliğini erişilebilirliğe göre ayarlamak.",
+          "Güvenlik ve erişim sorunlarını ziyaretçiye bırakmak.",
+          "Masaları bir araya getirip ürünlerin çevresinde daha geniş alan açmak.",
+          "Farklı kullanıcıların görüş ve erişim alanını hesaba katmamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Erişim planı farklı hareket biçimlerine uygun olmalıdır.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-016",
+        "soru": "Ürün tanıtımında “hiç bakım gerektirmez” deniyor; ekip bakım testi yapmamış. Hangi düzeltme uygundur?",
+        "secenekler": [
+          "Ürünün kanıtlanmamış başarısını sunumda kesin sonuç diye anlatmak.",
+          "Farklı kullanıcıların görüş ve erişim alanını hesaba katmamak.",
+          "Ürün ve açıklamayı birbirinden uzak noktalara koymak.",
+          "Bakım koşullarını sınayana kadar doğrulanmamış vaadi kaldırmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Sergi metninde iddialar eldeki kanıtı aşmamalıdır.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-017",
+        "soru": "Sunum sırasında ziyaretçiler sorular soruyor fakat ekip yanıtları kaydetmiyor. Hangi uygulama sonraki geliştirmeye katkı verir?",
+        "secenekler": [
+          "Ziyaretçi akışını masa ve kablo yerleşiminden bağımsız planlamak.",
+          "Soruları ve tekrar eden karışıklıkları kaydedip tasarım ekibinde değerlendirmek.",
+          "Ürün ve açıklamayı birbirinden uzak noktalara koymak.",
+          "Sık sorulan konuları panoya ekleyip ziyaretçi görüşlerini toplamamak."
+        ],
+        "dogru": 1,
+        "aciklama": "Ziyaretçi soruları, ürün ve anlatımda belirsiz kalan yönleri gösterir.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-018",
+        "soru": "Sergi bittikten sonra ürün masası dağınık ve parçalar eksik. Hangi plan önceden yapılmalıydı?",
+        "secenekler": [
+          "Sergi bitiminde masa düzenini kuracak kişileri sonradan belirlemek.",
+          "Güvenlik ve erişim sorunlarını ziyaretçiye bırakmak.",
+          "Toplama, parça sayımı ve güvenli saklama sorumluluğu.",
+          "Farklı kullanıcıların görüş ve erişim alanını hesaba katmamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Sergi planı kurulum yanında söküm ve korumayı da kapsar.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-019",
+        "soru": "Bir ürün yüksek ses çıkararak çalışıyor; yanındaki sunum alanında konuşma duyulmuyor. Hangi düzenleme uygundur?",
+        "secenekler": [
+          "Ziyaretçi akışını masa ve kablo yerleşiminden bağımsız planlamak.",
+          "Ürünün kanıtlanmamış başarısını sunumda kesin sonuç diye anlatmak.",
+          "Ziyaretçi sorularını ve yanlış kullanımları değerlendirme dışında bırakmak.",
+          "Gösterim zamanını veya alanını ses etkisini azaltacak biçimde planlamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Sergi akışı çevredeki diğer kullanıcı deneyimini de etkiler.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-butunu-ben-yaptim-sergi-sunumu-020",
+        "soru": "Ekip ürününü anlattı, fakat ziyaretçiler deneme için nereden başlayacağını bilmiyor. Hangi bilgi eksiktir?",
+        "secenekler": [
+          "Kurulum ve söküm sorumluluğunu önceden belirlememek.",
+          "Ürün ve açıklamayı birbirinden uzak noktalara koymak.",
+          "Farklı kullanıcıların görüş ve erişim alanını hesaba katmamak.",
+          "Deneme sırasını gösteren görünür ve güvenli başlangıç yönergesi."
+        ],
+        "dogru": 3,
+        "aciklama": "Erişilebilir yönerge etkileşimli deneyimi anlaşılır kılar.",
+        "kazanim": "TT.8.D.2.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

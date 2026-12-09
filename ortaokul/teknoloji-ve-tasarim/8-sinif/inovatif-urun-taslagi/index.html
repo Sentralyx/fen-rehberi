@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">💡</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">İnovatif Fikir Geliştirme ve Değerlendirme</h1></div>
       <p>Problem tanımlar, beş yenilik işlem basamağıyla fikir geliştirir; öz ve akran dönütüyle değerlendirip yeniden geliştirir.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -135,9 +136,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -163,7 +175,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -437,6 +449,323 @@
     ],
     "dogru": 0,
     "aciklama": "Öncelik, bulgunun kullanıma etkisine ve sıklığına göre gerekçelendirilir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-inovatif-urun-taslagi-001",
+        "soru": "Sırada beklerken çantası yere düşen öğrenciler için bir destek taslağı hazırlanıyor. Problem cümlesinde hangi bilgi mutlaka yer almalı?",
+        "secenekler": [
+          "Hangi öğrencinin hangi koşulda çantayı sabitlemekte zorlandığı.",
+          "Geri bildirimi almadan taslağı son hâli saymak.",
+          "Bütün önerileri ölçütsüz biçimde aynı prototipe eklemek.",
+          "Kullanıcının yerine ekibin beğenisini temel almak."
+        ],
+        "dogru": 0,
+        "aciklama": "Kullanıcı ve durum netleşince çözüm sınanabilir bir ihtiyaca bağlanır.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-002",
+        "soru": "Bir ekip fikir üretmeden önce okul bahçesindeki gölgeli alanları inceliyor. Bu hazırlık hangi nedenle önemlidir?",
+        "secenekler": [
+          "Bir denemede başarılı olmayı her kullanıcı için kanıt saymak.",
+          "Bütün önerileri ölçütsüz biçimde aynı prototipe eklemek.",
+          "Görünüşü değiştirip kullanım güçlüğünü ölçmemek.",
+          "Çözüm fikirlerini gözlenen ihtiyaç ve çevre koşullarına dayandırmak için."
+        ],
+        "dogru": 3,
+        "aciklama": "Araştırma, çözümün varsayıma değil probleme dayanmasına yardım eder.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-003",
+        "soru": "Bir grup, aynı probleme yönelik katlanır ayak, duvar askısı ve tekerli taşıyıcı öneriyor. Hangi seçim yöntemi daha tutarlıdır?",
+        "secenekler": [
+          "Önceden belirlenen gereksinim ve kısıtlara göre seçenekleri karşılaştırmak.",
+          "Üretim planını deneme sonuçlarından önce kesinleştirmek.",
+          "Bütün önerileri ölçütsüz biçimde aynı prototipe eklemek.",
+          "Uygulanabilirlik ve güvenlik sınırlarını değerlendirme dışı bırakmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Açık ölçütler, fikri kişisel beğeniye göre seçmeyi önler.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-004",
+        "soru": "Taslakta ürünün kapağı açılıyor ancak menteşe yönü çizimde belirsiz kalıyor. Prototipten önce hangi düzeltme gerekir?",
+        "secenekler": [
+          "Üretim planını deneme sonuçlarından önce kesinleştirmek.",
+          "Bir denemede başarılı olmayı her kullanıcı için kanıt saymak.",
+          "Hareket eden parçanın yönünü ve bağlantı yerini çizimde göstermek.",
+          "Bütün önerileri ölçütsüz biçimde aynı prototipe eklemek."
+        ],
+        "dogru": 2,
+        "aciklama": "Taslak, yapım ve hareket ilişkisini anlaşılır biçimde aktarmalıdır.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-005",
+        "soru": "Bir ekip, ilk prototipini öğretmenine gösterip “Güzel olmuş mu?” diye soruyor. Daha işe yarar geri bildirim sorusu hangisidir?",
+        "secenekler": [
+          "Hangi kullanım adımında zorlandın ve neye dayanarak?",
+          "Uygulanabilirlik ve güvenlik sınırlarını değerlendirme dışı bırakmak.",
+          "Bütün önerileri ölçütsüz biçimde aynı prototipe eklemek.",
+          "Kullanıcının yerine ekibin beğenisini temel almak."
+        ],
+        "dogru": 0,
+        "aciklama": "Gözlenebilir görev sorusu, geliştirilebilir sorunları ortaya çıkarır.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-006",
+        "soru": "Bir kullanıcı, tutamağın eli acıttığını bildiriyor; ekip daha kalın boya sürmeyi öneriyor. Hangi adım önce gelmeli?",
+        "secenekler": [
+          "Geri bildirimi almadan taslağı son hâli saymak.",
+          "Tutuş ölçüsünü ve basıncın oluştuğu yeri gözlemlemek.",
+          "Bir denemede başarılı olmayı her kullanıcı için kanıt saymak.",
+          "Üretim planını deneme sonuçlarından önce kesinleştirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Sorunun kaynağı anlaşılmadan yapılan değişiklik etkili olmayabilir.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-007",
+        "soru": "Bir grup, problem tanımını “daha eğlenceli bir ürün” diye yazıyor. Tanımı nasıl iyileştirmelidir?",
+        "secenekler": [
+          "Kullanıcının yerine ekibin beğenisini temel almak.",
+          "Geri bildirimi almadan taslağı son hâli saymak.",
+          "Kullanıcıyı, yaşadığı güçlüğü ve istenen sonucu belirtmelidir.",
+          "Önce ürünü çizip kullanıcıyı sonradan seçmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Belirsiz sıfat yerine gözlenebilir ihtiyaç tasarım yönünü belirler.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-008",
+        "soru": "Bir fikir, kullanıcının işini kolaylaştırıyor ancak okulda bulunan araçlarla üretilemiyor. Ekip hangi değerlendirmeyi yapmalı?",
+        "secenekler": [
+          "Üretim planını deneme sonuçlarından önce kesinleştirmek.",
+          "Görünüşü değiştirip kullanım güçlüğünü ölçmemek.",
+          "Uygulanabilirlik ve güvenlik sınırlarını değerlendirme dışı bırakmak.",
+          "Gereksinimi koruyarak uygulanabilir malzeme veya üretim yolu aramalı."
+        ],
+        "dogru": 3,
+        "aciklama": "Fikir seçerken yarar kadar eldeki kaynak ve kısıt da dikkate alınır.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-009",
+        "soru": "Akran dönütünde iki öğrenci prototipin düğmesine erişemediklerini söylüyor. Ekip hangi kanıtı kaydetmelidir?",
+        "secenekler": [
+          "Kullanıcının düğmeye uzanma ve basma sırasında yaşadığı güçlüğü.",
+          "Önce ürünü çizip kullanıcıyı sonradan seçmek.",
+          "Üretim planını deneme sonuçlarından önce kesinleştirmek.",
+          "Uygulanabilirlik ve güvenlik sınırlarını değerlendirme dışı bırakmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Belirli kullanım gözlemi, çizimde neyin değişeceğini gösterir.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-010",
+        "soru": "Bir öğrenci tüm fikirleri tek taslağa eklemek istiyor. Yenilik sürecinde daha sağlıklı karar nedir?",
+        "secenekler": [
+          "Üretim planını deneme sonuçlarından önce kesinleştirmek.",
+          "Bir denemede başarılı olmayı her kullanıcı için kanıt saymak.",
+          "Her fikri ölçütlerle karşılaştırıp temel ihtiyacı en iyi çözeni seçmek.",
+          "Kullanıcının yerine ekibin beğenisini temel almak."
+        ],
+        "dogru": 2,
+        "aciklama": "Çok özellik eklemek karmaşıklık yaratabilir; seçim probleme göre yapılır.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-011",
+        "soru": "Bir ekip, taslağın ölçülerini değiştirince ürün masaya sığmıyor. Hangi planlama bilgisi gözden geçirilmelidir?",
+        "secenekler": [
+          "Kullanıcının yerine ekibin beğenisini temel almak.",
+          "Bütün önerileri ölçütsüz biçimde aynı prototipe eklemek.",
+          "Kullanılacağı alanın ölçüsü ve ürünün yerleşim boşluğu.",
+          "Uygulanabilirlik ve güvenlik sınırlarını değerlendirme dışı bırakmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Çevre ve boyut kısıtları tasarımın uygulanabilirliğini etkiler.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-012",
+        "soru": "İlk prototipin tabanı kayıyor. Tasarımcı yalnızca üst kısmı yeniden çizmek yerine hangi denemeyi yapmalıdır?",
+        "secenekler": [
+          "Görünüşü değiştirip kullanım güçlüğünü ölçmemek.",
+          "Uygulanabilirlik ve güvenlik sınırlarını değerlendirme dışı bırakmak.",
+          "Tabanın temasını değiştirip farklı yüzeylerde kaymayı karşılaştırmak.",
+          "Bütün önerileri ölçütsüz biçimde aynı prototipe eklemek."
+        ],
+        "dogru": 2,
+        "aciklama": "Soruna yönelik kontrollü test, hangi tasarım özelliğinin etkili olduğunu gösterir.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-013",
+        "soru": "Ekip, kendi fikrini savunmak için yalnız olumlu yorumları seçiyor. Öz değerlendirmede ne yapmalıdır?",
+        "secenekler": [
+          "Başarılı yönlerle birlikte ölçütü karşılamayan bulguları da kaydetmek.",
+          "Bir denemede başarılı olmayı her kullanıcı için kanıt saymak.",
+          "Geri bildirimi almadan taslağı son hâli saymak.",
+          "Kullanıcının yerine ekibin beğenisini temel almak."
+        ],
+        "dogru": 0,
+        "aciklama": "Dengeli değerlendirme geliştirme ihtiyacını görünür kılar.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-014",
+        "soru": "Bir ürün taslağı, kullanıcının günlük işini kolaylaştırıyor; fakat küçük çocuklar için keskin kenar içeriyor. Fikir seçerken hangi ölçüt öne alınmalı?",
+        "secenekler": [
+          "Geri bildirimi almadan taslağı son hâli saymak.",
+          "Üretim planını deneme sonuçlarından önce kesinleştirmek.",
+          "Kullanıcının yerine ekibin beğenisini temel almak.",
+          "Kullanım yararını koruyup güvenli kenar çözümü geliştirmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Gereksinim karşılanırken güvenlik kısıtı da sağlanmalıdır.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-015",
+        "soru": "Akran geri bildirimi “Daha kullanışlı olsun” şeklinde geliyor. Bu dönütü nasıl işe dönüştürürsünüz?",
+        "secenekler": [
+          "Bir denemede başarılı olmayı her kullanıcı için kanıt saymak.",
+          "Hangi görevin hangi adımında sorun yaşandığını sorarak netleştirmek.",
+          "Bütün önerileri ölçütsüz biçimde aynı prototipe eklemek.",
+          "Geri bildirimi almadan taslağı son hâli saymak."
+        ],
+        "dogru": 1,
+        "aciklama": "Ölçülebilir ve belirli dönüt, taslakta değişiklik yapmayı kolaylaştırır.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-016",
+        "soru": "Bir grup üç fikirden en hızlı çizileni seçiyor. Daha doğru karar için hangi adım eklenmeli?",
+        "secenekler": [
+          "Bir denemede başarılı olmayı her kullanıcı için kanıt saymak.",
+          "Uygulanabilirlik ve güvenlik sınırlarını değerlendirme dışı bırakmak.",
+          "Bütün önerileri ölçütsüz biçimde aynı prototipe eklemek.",
+          "Fikirleri kullanıcı ihtiyacı, kaynak ve güvenlik ölçütleriyle puanlamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Hız tek başına çözümün uygunluğunu göstermez.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-017",
+        "soru": "Bir prototip, belirlenen ölçüte göre başarılı; ancak kullanıcı yeni bir ihtiyaç bildiriyor. Süreç nasıl ilerlemeli?",
+        "secenekler": [
+          "Bir denemede başarılı olmayı her kullanıcı için kanıt saymak.",
+          "Yeni bulguyu kaydedip problem ve ölçütlerle ilişkilendirerek taslağı güncellemek.",
+          "Uygulanabilirlik ve güvenlik sınırlarını değerlendirme dışı bırakmak.",
+          "Kullanıcının yerine ekibin beğenisini temel almak."
+        ],
+        "dogru": 1,
+        "aciklama": "Tasarım yinelemeli ilerler; yeni kanıt önceki kararlara dönmeyi gerektirebilir.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-018",
+        "soru": "Ekip, tasarım günlüğüne yalnız son ürünü çizmiş. Hangi kayıt geliştirme sürecini daha iyi açıklar?",
+        "secenekler": [
+          "Görünüşü değiştirip kullanım güçlüğünü ölçmemek.",
+          "Bütün önerileri ölçütsüz biçimde aynı prototipe eklemek.",
+          "Bir denemede başarılı olmayı her kullanıcı için kanıt saymak.",
+          "Fikir seçeneklerini, seçim gerekçesini ve test değişikliklerini sıralamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Süreç kaydı kararların hangi bulguya dayandığını gösterir.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-019",
+        "soru": "Bir öğrenci ürününün herkes için uygun olduğunu iddia ediyor; deneme yalnız iki arkadaşıyla yapılmış. Hangi sonuç daha temkinlidir?",
+        "secenekler": [
+          "Bir denemede başarılı olmayı her kullanıcı için kanıt saymak.",
+          "Bu kullanıcılarla ilgili ilk bulgular edinildi; daha geniş deneme gerekir.",
+          "Önce ürünü çizip kullanıcıyı sonradan seçmek.",
+          "Uygulanabilirlik ve güvenlik sınırlarını değerlendirme dışı bırakmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Küçük bir grup, bütün kullanıcılar hakkında kesin sonuç vermez.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovatif-urun-taslagi-020",
+        "soru": "Bir fikrin taslağı üretilebilir görünüyor; ekip kaynak ve zaman kısıtını hesaplamamış. Hangi adım eksik?",
+        "secenekler": [
+          "Geri bildirimi almadan taslağı son hâli saymak.",
+          "Malzeme, araç ve süre gereksinimini uygulama öncesinde planlamak.",
+          "Bir denemede başarılı olmayı her kullanıcı için kanıt saymak.",
+          "Görünüşü değiştirip kullanım güçlüğünü ölçmemek."
+        ],
+        "dogru": 1,
+        "aciklama": "Uygulanabilirlik, üretim kaynaklarının gerçekçi değerlendirilmesini gerektirir.",
+        "kazanim": "TT.8.A.1.2, TT.8.A.1.3, TT.8.A.1.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

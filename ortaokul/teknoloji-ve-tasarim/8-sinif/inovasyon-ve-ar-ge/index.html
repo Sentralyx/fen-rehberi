@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">💡</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">İnovasyon ve AR-GE</h1></div>
       <p>İcat, keşif ve inovasyonu ayırır; inovasyon türlerini, AR-GE sürecini ve yeniliğin insan hayatındaki önemini açıklar.</p>
-      <div class="ybas-alt"><span>5 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>5 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -134,9 +135,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -162,7 +174,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -436,6 +448,323 @@
     ],
     "dogru": 3,
     "aciklama": "İnovasyonu belirleyen yalnız tarih değil, yeniliğin yarattığı değerdir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-001",
+        "soru": "Bir okul, duyurularını kâğıtta dağıtmak yerine ekranla vermeyi deniyor. Öğrencilerin gerçekten daha kolay bilgi alıp almadığını anlamak için ekip ne yapmalı?",
+        "secenekler": [
+          "Farklı sınıflarda kullanımı gözleyip anlama süresini karşılaştırmalı.",
+          "Ürünün yeni görünmesi kullanıcı yararını tek başına kanıtlar.",
+          "Ürünü kullanmadan önce tanıtıma çıkarıp talebi ölçmek.",
+          "Yalnız ekip beğenisini hedef kullanıcı kanıtı kabul etmek."
+        ],
+        "dogru": 0,
+        "aciklama": "İnovasyonun değeri ihtiyacı karşılamasıyla anlaşılır; karşılaştırma bunu sınar.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-002",
+        "soru": "Bir grup, yeni bir kalemlik tasarladı ancak benzer ürünlerden daha pahalı ve kullanımı aynı. Hangi ek adım yenilik değerini ortaya koyabilir?",
+        "secenekler": [
+          "Kullanıcıya zaman ya da iş kolaylığı kazandıran farkı sınamalı.",
+          "Benzer ürünün biçimini kopyalayıp aynı çözümle yetinmek.",
+          "Kullanım ihtiyacını araştırmadan özellik ekleyip maliyeti artırmak.",
+          "Başarısız denemeyi incelemeden prototipi değiştirmeden sürdürmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Yenilik, farklı görünmekten çok ölçülebilir yarar üretmelidir.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-003",
+        "soru": "Bir ekip, karton bardak kapağındaki dökülme sorununu önce küçük kesilerle deneyerek çözüyor. Bu çalışma AR-GE'nin hangi yönünü gösterir?",
+        "secenekler": [
+          "Ürünü kullanmadan önce tanıtıma çıkarıp talebi ölçmek.",
+          "Deneme sonuçlarını kaydetmeden fikri doğrulanmış saymak.",
+          "Fikrin kontrollü denemelerle geliştirilmesini.",
+          "Yalnız ekip beğenisini hedef kullanıcı kanıtı kabul etmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Deneme sonuçları tasarım kararlarının kanıtla ilerlemesini sağlar.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-004",
+        "soru": "Bir atölye, pazarda satılan bir ürünü değiştirmeden aynı biçimde yeniden üretiyor. Bu karar inovasyon sayılmıyorsa ekip neyi araştırmalı?",
+        "secenekler": [
+          "Ürünün yeni görünmesi kullanıcı yararını tek başına kanıtlar.",
+          "Başarısız denemeyi incelemeden prototipi değiştirmeden sürdürmek.",
+          "Üründe hangi kullanıcı ihtiyacının mevcut çözümlerden iyi karşılanacağını.",
+          "Kullanım ihtiyacını araştırmadan özellik ekleyip maliyeti artırmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Kopyalama, tek başına yeni değer veya özgün çözüm oluşturmaz.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-005",
+        "soru": "Bir sağlık merkezinde randevu kuyruğu uzuyor. Ekip uygulama geliştirmeden önce hangi bilgiye odaklanmalı?",
+        "secenekler": [
+          "Yalnız ekip beğenisini hedef kullanıcı kanıtı kabul etmek.",
+          "Ürünü kullanmadan önce tanıtıma çıkarıp talebi ölçmek.",
+          "Kullanım ihtiyacını araştırmadan özellik ekleyip maliyeti artırmak.",
+          "Beklemenin hangi aşamada ve hangi kullanıcı gruplarında arttığına."
+        ],
+        "dogru": 3,
+        "aciklama": "Problemin kaynağını belirlemek, uygun inovasyon türünü seçmeye yardım eder.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-006",
+        "soru": "Bir tasarımcı, çantaya güneş paneli ekliyor; fakat kullanıcılar ağır bulduğu için ürünü taşımıyor. Hangi değerlendirme eksik kalmıştır?",
+        "secenekler": [
+          "Başarısız denemeyi incelemeden prototipi değiştirmeden sürdürmek.",
+          "Yeni özelliğin kullanım kolaylığı ve gerçek gereksinimle uyumunun.",
+          "Bir özelliğin teknolojik olmasını doğrudan inovasyon saymak.",
+          "Ürünü kullanmadan önce tanıtıma çıkarıp talebi ölçmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Teknolojik özellik yararlı olsa da kullanım sorununu çözmüyorsa değer üretmeyebilir.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-007",
+        "soru": "Bir ekip, okul kantinindeki sırayı azaltmak için ön sipariş yöntemi deniyor. Hangi sonuç bunu hizmet inovasyonu olarak destekler?",
+        "secenekler": [
+          "Benzer ürünün biçimini kopyalayıp aynı çözümle yetinmek.",
+          "Ürünü kullanmadan önce tanıtıma çıkarıp talebi ölçmek.",
+          "Sipariş verme ve teslim alma sürecinin daha akıcı işlemesi.",
+          "Deneme sonuçlarını kaydetmeden fikri doğrulanmış saymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Hizmet inovasyonu, kullanıcının hizmeti alma biçimini geliştirebilir.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-008",
+        "soru": "Bir kütüphane, kitap ayırtma sistemini telefondan da kullanılabilir yapıyor. Bu değişikliğin başarısını gösteren kanıt hangisidir?",
+        "secenekler": [
+          "Kullanıcıların ayırtma süresinin ve tamamlanmayan işlemlerin azalması.",
+          "Yalnız ekip beğenisini hedef kullanıcı kanıtı kabul etmek.",
+          "Bir özelliğin teknolojik olmasını doğrudan inovasyon saymak.",
+          "Ürünü kullanmadan önce tanıtıma çıkarıp talebi ölçmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Sistemin erişilebilirliğini ve işleyişini kullanıcı verisiyle değerlendirmek gerekir.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-009",
+        "soru": "Bir ekip, geri dönüştürülmüş kumaştan çanta yaptı; dikişleri ilk kullanımda açıldı. AR-GE sürecinde izlenecek doğru yol hangisidir?",
+        "secenekler": [
+          "Benzer ürünün biçimini kopyalayıp aynı çözümle yetinmek.",
+          "Dayanım testindeki bulguyla dikiş biçimini değiştirip yeniden denemek.",
+          "Başarısız denemeyi incelemeden prototipi değiştirmeden sürdürmek.",
+          "Deneme sonuçlarını kaydetmeden fikri doğrulanmış saymak."
+        ],
+        "dogru": 1,
+        "aciklama": "Test başarısızlığı, ürünün iyileştirilmesi için veri sağlar.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-010",
+        "soru": "Bir üretici, aynı miktar malzemeyle daha az atık çıkaran kesim düzeni kuruyor. Bu yenilik en çok hangi alana girer?",
+        "secenekler": [
+          "Yeni görünüşü kullanıcı yararı için kanıt saymak.",
+          "Teknolojik özelliği yenilik için yeterli görmek.",
+          "Biçimi değiştirip benzer çözümü sürdürmek.",
+          "Atığı azaltan bir üretim yöntemi geliştirmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Değişiklik üretim sürecini iyileştiriyor, ürünün kendisini değil.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-011",
+        "soru": "Bir sınıf, ihtiyaç sahibi öğrenciler için kitap değişim ağı kuruyor. Uygulamanın yenilik değerini hangi kanıt güçlendirir?",
+        "secenekler": [
+          "Kitapların daha çok öğrenciye ulaştığını ve atıl kalmadığını gösteren kayıtlar.",
+          "Kullanım ihtiyacını araştırmadan özellik ekleyip maliyeti artırmak.",
+          "Başarısız denemeyi incelemeden prototipi değiştirmeden sürdürmek.",
+          "Ürünün yeni görünmesi kullanıcı yararını tek başına kanıtlar."
+        ],
+        "dogru": 0,
+        "aciklama": "Sosyal fayda ve kaynak kullanımı sonuçlarıyla birlikte incelenebilir.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-012",
+        "soru": "Bir girişimci, ürün fikri için sadece arkadaşlarının beğenisini soruyor. Hedef kullanıcıyı anlamak için daha iyi yöntem hangisidir?",
+        "secenekler": [
+          "Kullanım ihtiyacını araştırmadan özellik ekleyip maliyeti artırmak.",
+          "Başarısız denemeyi incelemeden prototipi değiştirmeden sürdürmek.",
+          "Ürünün yeni görünmesi kullanıcı yararını tek başına kanıtlar.",
+          "Ürünü kullanacak kişilerle görüşüp görev sırasında gözlem yapmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Beğeni, kullanım koşullarını ve gerçek gereksinimi tek başına açıklamaz.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-013",
+        "soru": "Bir okul, her sınıfa aynı duyuru yöntemini uyguluyor; işitme güçlüğü olan öğrenciler bilgiyi kaçırıyor. Hangi çözüm daha yenilikçidir?",
+        "secenekler": [
+          "Benzer ürünün biçimini kopyalayıp aynı çözümle yetinmek.",
+          "Metin, ses ve görsel seçenekleriyle erişimi farklı ihtiyaçlara göre düzenlemek.",
+          "Deneme sonuçlarını kaydetmeden fikri doğrulanmış saymak.",
+          "Ürünün yeni görünmesi kullanıcı yararını tek başına kanıtlar."
+        ],
+        "dogru": 1,
+        "aciklama": "Kapsayıcı çözüm farklı kullanıcıların bilgiye ulaşmasını kolaylaştırır.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-014",
+        "soru": "Bir ekip, yeni bir matara fikrinin sızıntıyı önlediğini söylüyor. Üretime geçmeden önce hangi sınama en anlamlıdır?",
+        "secenekler": [
+          "Farklı açılarda ve taşıma koşullarında sızdırmazlığı ölçmek.",
+          "Bir özelliğin teknolojik olmasını doğrudan inovasyon saymak.",
+          "Ürünün yeni görünmesi kullanıcı yararını tek başına kanıtlar.",
+          "Kullanım ihtiyacını araştırmadan özellik ekleyip maliyeti artırmak."
+        ],
+        "dogru": 0,
+        "aciklama": "İddianın kullanımdaki koşullarda sınanması, tasarım kararını doğrular.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-015",
+        "soru": "Bir ürün, az enerji harcasa da sık sık bozulup atılıyor. Çevresel yenilik açısından hangi karşılaştırma gerekir?",
+        "secenekler": [
+          "Benzer ürünün biçimini kopyalayıp aynı çözümle yetinmek.",
+          "Başarısız denemeyi incelemeden prototipi değiştirmeden sürdürmek.",
+          "Yalnız ekip beğenisini hedef kullanıcı kanıtı kabul etmek.",
+          "Ömrü, tamir edilebilirliği ve toplam kaynak kullanımını birlikte değerlendirmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Tek bir çevresel ölçüt ürünün tüm etkisini göstermez.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-016",
+        "soru": "Bir ekip, prototip üzerinde beş düğme ekliyor; kullanıcılar temel işlevi bulamıyor. Hangi inovasyon kararı daha uygundur?",
+        "secenekler": [
+          "Başarısız denemeyi incelemeden prototipi değiştirmeden sürdürmek.",
+          "Ürünü kullanmadan önce tanıtıma çıkarıp talebi ölçmek.",
+          "Ürünün yeni görünmesi kullanıcı yararını tek başına kanıtlar.",
+          "Gereksiz kontrolleri azaltıp ana işlevi görünür kılmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Kullanılabilirlik iyileştirmesi, ek özellik sayısından daha değerlidir.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-017",
+        "soru": "Bir belediye, çöp toplama saatlerini değiştirdi; sokakta taşma azaldı fakat bazı mahalleler hizmet alamadı. Sonraki adım ne olmalı?",
+        "secenekler": [
+          "Ürünü kullanmadan önce tanıtıma çıkarıp talebi ölçmek.",
+          "Kullanım ihtiyacını araştırmadan özellik ekleyip maliyeti artırmak.",
+          "Mahalle bazındaki veriyi inceleyip hizmet planını yeniden düzenlemek.",
+          "Yalnız ekip beğenisini hedef kullanıcı kanıtı kabul etmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Süreç inovasyonu farklı kullanıcı gruplarındaki sonuçlarla değerlendirilmelidir.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-018",
+        "soru": "Bir öğrencinin fikri ilk denemede çalışmadı. AR-GE yaklaşımında hangi tutum en uygundur?",
+        "secenekler": [
+          "Benzer ürünün biçimini kopyalayıp aynı çözümle yetinmek.",
+          "Ürünün yeni görünmesi kullanıcı yararını tek başına kanıtlar.",
+          "Hatanın nedenini kaydedip değişkenlerden birini düzenleyerek yeniden denemek.",
+          "Kullanım ihtiyacını araştırmadan özellik ekleyip maliyeti artırmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Kontrollü yineleme, sorunun kaynağını ayırt etmeyi sağlar.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-019",
+        "soru": "Bir atölye, yeni ürününü sadece görünüşü değiştiği için inovasyon diye tanıtıyor. Hangi soru iddiayı sınar?",
+        "secenekler": [
+          "Bir özelliğin teknolojik olmasını doğrudan inovasyon saymak.",
+          "Bu değişiklik kimin hangi ihtiyacını nasıl daha iyi karşılıyor?",
+          "Yalnız ekip beğenisini hedef kullanıcı kanıtı kabul etmek.",
+          "Ürünü kullanmadan önce tanıtıma çıkarıp talebi ölçmek."
+        ],
+        "dogru": 1,
+        "aciklama": "İnovasyon iddiası somut kullanıcı yararıyla gerekçelendirilmelidir.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-inovasyon-ve-ar-ge-020",
+        "soru": "Bir okul kantini, yemek israfını azaltan porsiyon seçeneğini uyguluyor. Bu yeniliğin etkisini güvenilir biçimde nasıl değerlendirebilir?",
+        "secenekler": [
+          "Benzer ürünün biçimini kopyalayıp aynı çözümle yetinmek.",
+          "Uygulama öncesi ve sonrası atık miktarını benzer günlerde ölçerek.",
+          "Ürünün yeni görünmesi kullanıcı yararını tek başına kanıtlar.",
+          "Ürünü kullanmadan önce tanıtıma çıkarıp talebi ölçmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Karşılaştırılabilir ölçüm, değişikliğin etkisine dair daha güçlü kanıt verir.",
+        "kazanim": "TT.8.A.1.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

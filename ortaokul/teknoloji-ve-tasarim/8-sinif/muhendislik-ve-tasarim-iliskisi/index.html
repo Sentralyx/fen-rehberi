@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">⚙️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Mühendislik ve Tasarım İlişkisi</h1></div>
       <p>Mühendisliği ve alanlarını tanır; mühendislik bilgisi ile tasarım kararlarının birbirini nasıl etkilediğini açıklar.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -134,9 +135,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -162,7 +174,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -436,6 +448,323 @@
     ],
     "dogru": 2,
     "aciklama": "Teknik çözüm kullanıcı ve çevre koşuluyla birlikte geliştirilir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-001",
+        "soru": "Bir yaya köprüsü için mimar açıklığı genişletmek istiyor; mühendis hesapta kirişlerin esnediğini görüyor. Hangi çalışma tasarım kararını güçlendirir?",
+        "secenekler": [
+          "Kullanıcı gereksinimini hesaplama ve malzeme kararlarına aktarmamak.",
+          "Yük ve açıklık ölçülerini kullanarak taşıyıcı biçimi yeniden değerlendirmek.",
+          "Üretim ve bakım koşullarını tasarım kapsamı dışında bırakmak.",
+          "İstenen özelliği ölçmeden malzemeyi yalnız fiyatla seçmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Mühendislik hesabı tasarımın güvenli biçimini etkiler.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-002",
+        "soru": "Bir su şişesi için hafif gövde seçildi, fakat düşme testinde çatladı. Hangi bilgi sonraki tasarım kararını belirlemeli?",
+        "secenekler": [
+          "Malzemenin dayanım ve ağırlık özelliklerini birlikte ölçmek.",
+          "Hata kaynağını araştırmadan biçimi rastgele değiştirmek.",
+          "Bir mühendislik alanının bütün sorunları tek başına çözeceğini varsaymak.",
+          "İstenen özelliği ölçmeden malzemeyi yalnız fiyatla seçmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Tasarım hedefi ile malzeme davranışı birlikte ele alınmalıdır.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-003",
+        "soru": "Bir okul bahçesi rampası yapılacak; kullanıcılar rahat eğim istiyor, alan ise sınırlı. Hangi ekip kararı uygundur?",
+        "secenekler": [
+          "Tek bir başarılı örneği bütün üretim için kanıt saymak.",
+          "Hata kaynağını araştırmadan biçimi rastgele değiştirmek.",
+          "Kullanıcı gereksinimiyle mekân ölçüsünü teknik çözümde uzlaştırmak.",
+          "Üretim ve bakım koşullarını tasarım kapsamı dışında bırakmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Tasarım ve mühendislik gereksinimleri ortak çözümde birleşir.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-004",
+        "soru": "Bir ürünün motoru ısınıyor; dış biçim sıcak havayı içeride tutuyor. Hangi değerlendirme tasarım-mühendislik ilişkisini gösterir?",
+        "secenekler": [
+          "İstenen özelliği ölçmeden malzemeyi yalnız fiyatla seçmek.",
+          "Hava akışı için gövde biçimini ve teknik ısı koşulunu birlikte değiştirmek.",
+          "Güvenliği son aşamada denetlenecek ayrı bir konu saymak.",
+          "Üretim ve bakım koşullarını tasarım kapsamı dışında bırakmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Teknik gereksinim biçim kararını, biçim de sistemin çalışmasını etkiler.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-005",
+        "soru": "Bir bisiklet sepeti ağır yükte bağlantı yerinden ayrılıyor. Hangi uzmanlık katkısı en doğrudan gerekir?",
+        "secenekler": [
+          "Ürün görünüşünü teknik davranıştan bağımsız kabul etmek.",
+          "Tek bir başarılı örneği bütün üretim için kanıt saymak.",
+          "Üretim ve bakım koşullarını tasarım kapsamı dışında bırakmak.",
+          "Taşıyıcı bağlantı ve yük dağılımını inceleyen mekanik tasarım."
+        ],
+        "dogru": 3,
+        "aciklama": "Sorunun kaynağı bağlantı dayanımı ve yük aktarımıdır.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-006",
+        "soru": "Bir öğrencinin geliştirdiği su filtresi fikri çalışıyor fakat parçalar çok sıkı geçiyor. Hangi yaklaşım uygulanmalı?",
+        "secenekler": [
+          "Hata kaynağını araştırmadan biçimi rastgele değiştirmek.",
+          "Üretim ve bakım koşullarını tasarım kapsamı dışında bırakmak.",
+          "Parça toleransını ölçüp üretilebilir bağlantı biçimi belirlemek.",
+          "Ürün görünüşünü teknik davranıştan bağımsız kabul etmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Teknik üretim ölçüleri tasarım fikrinin uygulanabilirliğini etkiler.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-007",
+        "soru": "Bir oyuncak aracı hızlı yapmak isteyen ekip, fren mesafesini test etmiyor. Hangi tasarım kararı eksik kalmıştır?",
+        "secenekler": [
+          "Hız hedefini durma güvenliğiyle birlikte belirlemek.",
+          "Bir mühendislik alanının bütün sorunları tek başına çözeceğini varsaymak.",
+          "Tek bir başarılı örneği bütün üretim için kanıt saymak.",
+          "Güvenliği son aşamada denetlenecek ayrı bir konu saymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Mühendislikte işlev, güvenlik ölçütleriyle birlikte değerlendirilir.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-008",
+        "soru": "Bir aydınlatma ürünü az enerji harcıyor ancak çalışma alanını yetersiz aydınlatıyor. Hangi değerlendirme dengelidir?",
+        "secenekler": [
+          "Ürün görünüşünü teknik davranıştan bağımsız kabul etmek.",
+          "Enerji kullanımı ve görev alanındaki ışık düzeyini birlikte ölçmek.",
+          "Tek bir başarılı örneği bütün üretim için kanıt saymak.",
+          "Kullanıcı gereksinimini hesaplama ve malzeme kararlarına aktarmamak."
+        ],
+        "dogru": 1,
+        "aciklama": "Tek ölçüte göre tasarım yapmak kullanıcı ihtiyacını karşılamayabilir.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-009",
+        "soru": "Bir okul dolabının rafı kitap yükünde bükülüyor. Hangi mühendislik ölçümü yapısal soruna ışık tutar?",
+        "secenekler": [
+          "Bir mühendislik alanının bütün sorunları tek başına çözeceğini varsaymak.",
+          "İstenen özelliği ölçmeden malzemeyi yalnız fiyatla seçmek.",
+          "Hata kaynağını araştırmadan biçimi rastgele değiştirmek.",
+          "Yük miktarı ve rafın sehim miktarı arasındaki ilişki."
+        ],
+        "dogru": 3,
+        "aciklama": "Yük-deformasyon verisi malzeme ve destek kararlarını yönlendirir.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-010",
+        "soru": "Bir takım, tasarım çizimini mühendislik hesabından sonra yeniden değiştirmek zorunda kalıyor. Süreci nasıl iyileştirebilir?",
+        "secenekler": [
+          "İstenen özelliği ölçmeden malzemeyi yalnız fiyatla seçmek.",
+          "Üretim ve bakım koşullarını tasarım kapsamı dışında bırakmak.",
+          "Ürün görünüşünü teknik davranıştan bağımsız kabul etmek.",
+          "Kritik ölçütleri taslak ve hesaplama aşamasında birlikte ele almak."
+        ],
+        "dogru": 3,
+        "aciklama": "Erken eşgüdüm, sonraki aşamada büyük değişiklikleri azaltır.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-011",
+        "soru": "Bir kapı kolu dayanıklı ancak çocuklar çeviremiyor. Hangi iki alan birlikte çalışmalı?",
+        "secenekler": [
+          "Güvenliği son aşamada denetlenecek ayrı bir konu saymak.",
+          "Kullanıcı ergonomisi ile mekanik kuvvet gereksinimi.",
+          "Bir mühendislik alanının bütün sorunları tek başına çözeceğini varsaymak.",
+          "Ürün görünüşünü teknik davranıştan bağımsız kabul etmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Kullanım kolaylığı ve mekanik işlev birlikte tasarlanır.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-012",
+        "soru": "Bir güneş fırını projesinde yansıtıcı yüzey ısıyı toplayamıyor. Hangi ölçüm tasarım çözümünü belirler?",
+        "secenekler": [
+          "Yüzey açısı ve odak bölgesindeki sıcaklık değişimi.",
+          "Güvenliği son aşamada denetlenecek ayrı bir konu saymak.",
+          "Üretim ve bakım koşullarını tasarım kapsamı dışında bırakmak.",
+          "Kullanıcı gereksinimini hesaplama ve malzeme kararlarına aktarmamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Optik ve ısıl ölçümler yüzey biçimi kararını destekler.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-013",
+        "soru": "Bir ekip, uçurtma gövdesini hafifletiyor fakat rüzgârda yönünü koruyamıyor. Hangi veriler birlikte değerlendirilmelidir?",
+        "secenekler": [
+          "Tek bir başarılı örneği bütün üretim için kanıt saymak.",
+          "İstenen özelliği ölçmeden malzemeyi yalnız fiyatla seçmek.",
+          "Bir mühendislik alanının bütün sorunları tek başına çözeceğini varsaymak.",
+          "Ağırlık, yüzey alanı ve rüzgârda denge gözlemi."
+        ],
+        "dogru": 3,
+        "aciklama": "Hafiflik tek başına uçuş kararlılığını sağlamaz.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-014",
+        "soru": "Bir sınıf sandalyesinin ayakları kaygan zeminde ilerliyor. Hangi çözüm bilimsel ve tasarımsal ölçütleri birleştirir?",
+        "secenekler": [
+          "Üretim ve bakım koşullarını tasarım kapsamı dışında bırakmak.",
+          "Tek bir başarılı örneği bütün üretim için kanıt saymak.",
+          "Uç malzemesinin sürtünmesini farklı yüzeylerde test etmek.",
+          "Bir mühendislik alanının bütün sorunları tek başına çözeceğini varsaymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Sürtünme ölçümü, tutuş ve zemin uyumuna yönelik karar verir.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-015",
+        "soru": "Bir akıllı sulama ürünü tasarlayan ekip elektronik devreyi seçti ama suyun elektronikle temas riski var. Hangi uzmanlık katkısı gerekir?",
+        "secenekler": [
+          "Yalıtım ve güvenli devre yerleşimini sistem tasarımına katmak.",
+          "İstenen özelliği ölçmeden malzemeyi yalnız fiyatla seçmek.",
+          "Ürün görünüşünü teknik davranıştan bağımsız kabul etmek.",
+          "Bir mühendislik alanının bütün sorunları tek başına çözeceğini varsaymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Elektrik ve su bileşenleri güvenli mühendislik düzeniyle ayrılmalıdır.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-016",
+        "soru": "Bir ürünün gövdesi sağlam, fakat üretim maliyeti bütçeyi aşıyor. Hangi karar daha dengeli olur?",
+        "secenekler": [
+          "Bir mühendislik alanının bütün sorunları tek başına çözeceğini varsaymak.",
+          "Üretim ve bakım koşullarını tasarım kapsamı dışında bırakmak.",
+          "Dayanım ölçütünü koruyarak alternatif malzeme ve üretim yolu karşılaştırmak.",
+          "İstenen özelliği ölçmeden malzemeyi yalnız fiyatla seçmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Maliyet tasarımın diğer ölçütleriyle birlikte değerlendirilir.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-017",
+        "soru": "Bir takım yeni bağlantı biçimi geliştirdi. Ürünün farklı kullanıcılarca onarılabilmesi için ne test edilmelidir?",
+        "secenekler": [
+          "İstenen özelliği ölçmeden malzemeyi yalnız fiyatla seçmek.",
+          "Bağlantının sökülme, yeniden takılma ve kullanım ömrü.",
+          "Hata kaynağını araştırmadan biçimi rastgele değiştirmek.",
+          "Tek bir başarılı örneği bütün üretim için kanıt saymak."
+        ],
+        "dogru": 1,
+        "aciklama": "Bakım yapılabilirlik ürünün kullanım döngüsünün parçasıdır.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-018",
+        "soru": "Bir oyuncak köprüde geniş açıklık isteniyor; karton kirişler yükte çöküyor. Hangi tasarım-mühendislik kararı denenebilir?",
+        "secenekler": [
+          "İstenen özelliği ölçmeden malzemeyi yalnız fiyatla seçmek.",
+          "Üretim ve bakım koşullarını tasarım kapsamı dışında bırakmak.",
+          "Kiriş kesitini veya destek düzenini değiştirip yük testini yinelemek.",
+          "Hata kaynağını araştırmadan biçimi rastgele değiştirmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Geometri ve taşıyıcı düzen dayanımı etkiler.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-019",
+        "soru": "Bir ekip, ürünün “çevre dostu” olduğunu söylüyor ama malzeme ve ömür verisi yok. Hangi teknik araştırma gerekir?",
+        "secenekler": [
+          "Malzeme kaynağı, kullanım ömrü ve atık etkisini karşılaştırmak.",
+          "Kullanıcı gereksinimini hesaplama ve malzeme kararlarına aktarmamak.",
+          "İstenen özelliği ölçmeden malzemeyi yalnız fiyatla seçmek.",
+          "Bir mühendislik alanının bütün sorunları tek başına çözeceğini varsaymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Çevresel iddia somut tasarım ve malzeme verisine dayanmalıdır.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislik-ve-tasarim-iliskisi-020",
+        "soru": "Bir ürün testte hedeflenen kuvveti taşıyor ancak bağlantı yerinde ses yapıyor. Hangi adım uygundur?",
+        "secenekler": [
+          "Bir mühendislik alanının bütün sorunları tek başına çözeceğini varsaymak.",
+          "İstenen özelliği ölçmeden malzemeyi yalnız fiyatla seçmek.",
+          "Hata kaynağını araştırmadan biçimi rastgele değiştirmek.",
+          "Bağlantı boşluğunu gözleyip dayanım testini farklı örneklerde tekrarlamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Ses, bağlantıdaki hareketin işareti olabilir; ek test gerekir.",
+        "kazanim": "TT.8.C.3.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

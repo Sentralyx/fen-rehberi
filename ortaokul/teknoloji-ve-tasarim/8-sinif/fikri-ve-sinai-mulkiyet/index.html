@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">💡</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Fikrî ve Sınai Mülkiyet Hakları</h1></div>
       <p>Patent, faydalı model, marka ve tasarım tescilini ayırır; hakların korunmasının teknolojik ilerlemedeki önemini açıklar.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -133,9 +134,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -161,7 +173,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -435,6 +447,323 @@
     ],
     "dogru": 1,
     "aciklama": "Daha önce açıklanmış çözüm yeni değildir; dürüst yol farkı geliştirmek ya da kaynağı belirtmektir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-001",
+        "soru": "Bir öğrenci, yeni bir mandal mekanizmasının çalışma biçimini korumak istiyor. Başvuru türünü belirlemeden önce neyi araştırmalı?",
+        "secenekler": [
+          "Hak durumunu doğrulamadan kesin güvence vermek.",
+          "Teknik çözümün yenilik ve buluş niteliği taşıyıp taşımadığını.",
+          "Ürünün görünüşünü teknik işleyişle aynı hak olarak değerlendirmek.",
+          "Yalnız ürünün satış fiyatını belirleyip hakkı araştırmamak."
+        ],
+        "dogru": 1,
+        "aciklama": "Koruma yolu, korunacak şeyin teknik çözüm mü tasarım mı olduğuna bağlıdır.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-002",
+        "soru": "Bir ekip, ürününe “Yelken” adını verip aynı adı taşıyan benzer ürün buluyor. Hangi çalışma daha uygundur?",
+        "secenekler": [
+          "Marka, patent ve tasarım tescilini aynı kapsama koymak.",
+          "Ürünün görünüşünü teknik işleyişle aynı hak olarak değerlendirmek.",
+          "Kullanacağı marka adının ayırt ediciliğini ve mevcut kayıtları araştırmak.",
+          "Koruma başvurusunun koşullarını sosyal medya yorumundan öğrenmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Marka, ürünün kaynağını ayırt etmeye yarayan işarettir.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-003",
+        "soru": "Bir mobilya tasarımında işlev aynı kalırken dış görünüş ve yüzey biçimi özgünleşiyor. Hangi hakkın araştırılması daha yerindedir?",
+        "secenekler": [
+          "Benzer kayıtları incelemeden işareti kullanıma açmak.",
+          "Kaynak ve lisans koşullarını dikkate almadan görseli kullanmak.",
+          "Başka tasarımın kopyasını küçük renk değişikliğiyle özgün saymak.",
+          "Ürünün görsel görünümünü koruyan tasarım tescilinin."
+        ],
+        "dogru": 3,
+        "aciklama": "Tasarım tescili görünüş özelliklerine odaklanır; teknik işleyiş başka tür koruma konusudur.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-004",
+        "soru": "Bir mucit, su tasarrufu sağlayan valf mekanizmasının teknik çalışma ilkesini korumak istiyor. Hangi başlık öncelikle incelenmelidir?",
+        "secenekler": [
+          "Patent veya koşullara göre faydalı model koruması.",
+          "Benzer kayıtları incelemeden işareti kullanıma açmak.",
+          "Hak durumunu doğrulamadan kesin güvence vermek.",
+          "Başka tasarımın kopyasını küçük renk değişikliğiyle özgün saymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Teknik çözüm için hangi koruma türünün uygun olduğu yenilik ve şartlara göre araştırılır.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-005",
+        "soru": "Bir öğrenci, başka tasarımcının çizimini kaynak göstermeden proje kapağına koyuyor. Emeğe saygı için ne yapmalıdır?",
+        "secenekler": [
+          "Benzer kayıtları incelemeden işareti kullanıma açmak.",
+          "Kaynak ve lisans koşullarını dikkate almadan görseli kullanmak.",
+          "Hak durumunu doğrulamadan kesin güvence vermek.",
+          "İzin ve kullanım koşullarını kontrol edip kaynağı belirtmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Telif ve kullanım izinleri başkasının yaratıcı emeğinin izinsiz kullanımını önler.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-006",
+        "soru": "Bir ürün adı tescilli; başka ekip aynı adı kendi ürünü için kullanmak istiyor. Hangi değerlendirme yapılmalı?",
+        "secenekler": [
+          "İşaretin kullanım hakkı ve ilgili koruma kapsamı araştırılmalı.",
+          "Yalnız ürünün satış fiyatını belirleyip hakkı araştırmamak.",
+          "Kaynak ve lisans koşullarını dikkate almadan görseli kullanmak.",
+          "Hak durumunu doğrulamadan kesin güvence vermek."
+        ],
+        "dogru": 0,
+        "aciklama": "Tescilli marka kullanımı için koruma kapsamı ve izinler dikkate alınır.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-007",
+        "soru": "Bir tasarımcı, kendi ürününün çizimini çevrim içi paylaşıyor ancak tarih ve sürüm kaydı tutmuyor. Hak iddiasını desteklemek için ne eklemelidir?",
+        "secenekler": [
+          "Başka tasarımın kopyasını küçük renk değişikliğiyle özgün saymak.",
+          "Tasarımın oluşum ve paylaşım sürecine ait tarihli kayıtlar.",
+          "Yalnız ürünün satış fiyatını belirleyip hakkı araştırmamak.",
+          "Benzer kayıtları incelemeden işareti kullanıma açmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Düzenli kayıt, emeğin ve zaman çizgisinin belgelenmesine yardım eder.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-008",
+        "soru": "Bir ekip, rakip ürünün logosuna çok benzeyen simge tasarlıyor. Hangi risk doğar?",
+        "secenekler": [
+          "Kullanıcıların iki kaynağı karıştırması ve başkasının marka hakkının ihlali.",
+          "Marka, patent ve tasarım tescilini aynı kapsama koymak.",
+          "Kaynak ve lisans koşullarını dikkate almadan görseli kullanmak.",
+          "Yalnız ürünün satış fiyatını belirleyip hakkı araştırmamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Ayırt edicilik hem kullanıcıyı hem marka sahibinin hakkını korur.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-009",
+        "soru": "Öğrenci buluşunu korumak için fikrini herkesten gizli tutmayı seçiyor. Hangi yaklaşım daha dengelidir?",
+        "secenekler": [
+          "Koruma başvurusunun koşullarını sosyal medya yorumundan öğrenmek.",
+          "Gizlilik, kayıt, araştırma ve uygun başvuru yolunu birlikte planlamak.",
+          "Kaynak ve lisans koşullarını dikkate almadan görseli kullanmak.",
+          "Ürünün görünüşünü teknik işleyişle aynı hak olarak değerlendirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Hak koruma, paylaşım ve geliştirme süreçleriyle birlikte yürütülebilir.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-010",
+        "soru": "Bir ekip, ürünü için patent başvurusu yaptığını söylüyor; teknik çizimlerde işleyişi açıklanmıyor. Hangi belgeyi güçlendirmelidir?",
+        "secenekler": [
+          "Benzer kayıtları incelemeden işareti kullanıma açmak.",
+          "Ürünün görünüşünü teknik işleyişle aynı hak olarak değerlendirmek.",
+          "Yalnız ürünün satış fiyatını belirleyip hakkı araştırmamak.",
+          "Çözümün nasıl çalıştığını gösteren teknik açıklama ve çizimleri."
+        ],
+        "dogru": 3,
+        "aciklama": "Teknik koruma iddiası, çözümün özelliklerini anlaşılır biçimde ortaya koymalıdır.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-011",
+        "soru": "Bir marka adı başka dilde istenmeyen bir anlam taşıyor. Lansman öncesi hangi araştırma yararlıdır?",
+        "secenekler": [
+          "Benzer kayıtları incelemeden işareti kullanıma açmak.",
+          "Başka tasarımın kopyasını küçük renk değişikliğiyle özgün saymak.",
+          "Hedef pazarın dil ve kültüründe adın çağrışımını incelemek.",
+          "Koruma başvurusunun koşullarını sosyal medya yorumundan öğrenmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Marka işareti farklı hedef kitlelerde nasıl algılandığıyla da değerlendirilir.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-012",
+        "soru": "Bir öğrenci, açık lisanslı çizimi proje sunumunda kullanacak. Hangi davranış uygundur?",
+        "secenekler": [
+          "Hak durumunu doğrulamadan kesin güvence vermek.",
+          "Lisans koşullarını izleyip gerekiyorsa atıf vermek.",
+          "Yalnız ürünün satış fiyatını belirleyip hakkı araştırmamak.",
+          "Ürünün görünüşünü teknik işleyişle aynı hak olarak değerlendirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Açık lisans kullanım hakkı tanır, ancak koşullarını yerine getirmeyi gerektirir.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-013",
+        "soru": "Bir ekip ürünü patentle korumayı düşünüyor; asıl farkı ürünün renk ve deseninden oluşuyor. Hangi seçeneği önce araştırmalıdır?",
+        "secenekler": [
+          "Görsel tasarım özelliklerinin tescille korunup korunamayacağını.",
+          "Ürünün görünüşünü teknik işleyişle aynı hak olarak değerlendirmek.",
+          "Benzer kayıtları incelemeden işareti kullanıma açmak.",
+          "Yalnız ürünün satış fiyatını belirleyip hakkı araştırmamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Renk ve desen gibi görünüş kararları teknik işleyişten ayrıdır.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-014",
+        "soru": "Bir mucit daha önce yayımlanmış çözümü aynen kullanıyor ve kendine aitmiş gibi tanıtıyor. Etik sorun hangisidir?",
+        "secenekler": [
+          "Başkasının emeğini sahiplenip kullanıcıyı yanlış bilgilendirmek.",
+          "Kaynak ve lisans koşullarını dikkate almadan görseli kullanmak.",
+          "Ürünün görünüşünü teknik işleyişle aynı hak olarak değerlendirmek.",
+          "Benzer kayıtları incelemeden işareti kullanıma açmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Kaynak göstermeden sahiplenme hem etik hem hak sorunu doğurabilir.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-015",
+        "soru": "Bir öğrenci prototipini fuarda gösterecek; koruma başvurusunun zamanını bilmiyor. En güvenilir adım nedir?",
+        "secenekler": [
+          "Benzer kayıtları incelemeden işareti kullanıma açmak.",
+          "Koruma başvurusunun koşullarını sosyal medya yorumundan öğrenmek.",
+          "Güncel başvuru ve açıklama koşullarını yetkili kurumdan öğrenmek.",
+          "Hak durumunu doğrulamadan kesin güvence vermek."
+        ],
+        "dogru": 2,
+        "aciklama": "Hakların koşulları ve süreçleri güncel resmî kaynaktan doğrulanmalıdır.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-016",
+        "soru": "Bir tasarım tescili, ürünün dış görünüşünü koruyor. Üretici aynı görünüşte işlevsiz bir ürün ortaya çıkarıyor. Hangi ayrım önemlidir?",
+        "secenekler": [
+          "Koruma başvurusunun koşullarını sosyal medya yorumundan öğrenmek.",
+          "Görünüş koruması ile ürünün teknik işlevine ilişkin korumanın farklılığı.",
+          "Hak durumunu doğrulamadan kesin güvence vermek.",
+          "Yalnız ürünün satış fiyatını belirleyip hakkı araştırmamak."
+        ],
+        "dogru": 1,
+        "aciklama": "Tasarım ve teknik buluş hakları farklı özelliklere yöneliktir.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-017",
+        "soru": "Bir şirket, çalışanının geliştirdiği fikri kullanmak istiyor. Ekip hangi belgeyi incelemelidir?",
+        "secenekler": [
+          "Yalnız ürünün satış fiyatını belirleyip hakkı araştırmamak.",
+          "Hak durumunu doğrulamadan kesin güvence vermek.",
+          "Koruma başvurusunun koşullarını sosyal medya yorumundan öğrenmek.",
+          "İş sözleşmesi, kurum kuralları ve fikrî haklara dair hükümleri."
+        ],
+        "dogru": 3,
+        "aciklama": "Hak sahipliği, çalışmanın koşulları ve yürürlükteki kurallarla belirlenebilir.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-018",
+        "soru": "Bir öğrenci kendi çizimlerini korumak için arkadaşına gönderdiğinde ne yapması yararlı olur?",
+        "secenekler": [
+          "Benzer kayıtları incelemeden işareti kullanıma açmak.",
+          "Yalnız ürünün satış fiyatını belirleyip hakkı araştırmamak.",
+          "Başka tasarımın kopyasını küçük renk değişikliğiyle özgün saymak.",
+          "Paylaşım tarihini, dosya sürümünü ve kullanım iznini açıkça kaydetmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Açık kayıt, hangi içeriğin ne zaman ve hangi koşulla paylaşıldığını gösterir.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-019",
+        "soru": "Bir girişimci yeni ürün için marka ve tasarım tescilini aynı başvuru sanıyor. Hangi ayrım doğrudur?",
+        "secenekler": [
+          "Koruma başvurusunun koşullarını sosyal medya yorumundan öğrenmek.",
+          "Hak durumunu doğrulamadan kesin güvence vermek.",
+          "Marka kaynağı ayırt eder; tasarım ürünün görünüm özelliklerine yönelir.",
+          "Ürünün görünüşünü teknik işleyişle aynı hak olarak değerlendirmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Korunan unsurun türü, başvuru yolunu belirler.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-fikri-ve-sinai-mulkiyet-020",
+        "soru": "Bir ekip, fikrî haklar konusunda kesin bilgiye ulaşmadan yatırımcıya garanti veriyor. Hangi iletişim daha sorumludur?",
+        "secenekler": [
+          "Yalnız ürünün satış fiyatını belirleyip hakkı araştırmamak.",
+          "Ürünün görünüşünü teknik işleyişle aynı hak olarak değerlendirmek.",
+          "Koruma başvurusunun durumunu ve doğrulanması gereken koşulları açıkça anlatmak.",
+          "Marka, patent ve tasarım tescilini aynı kapsama koymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Kanıtlanmamış hak iddiası yatırımcıyı yanıltabilir; durum şeffaf sunulmalıdır.",
+        "kazanim": "TT.8.A.1.5, TT.8.A.1.6",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

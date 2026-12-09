@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🖼️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">İletişim ve Görsel İletişim Tasarımı</h1></div>
       <p>İletişimi ve türlerini tanır; görsel iletişim tasarımını mesaj, hedef kitle, ortam ve doğruluk yönleriyle açıklar.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -135,9 +136,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -163,7 +175,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -437,6 +449,323 @@
     ],
     "dogru": 2,
     "aciklama": "Görsel mesaj veriden fazlasını iddia etmemelidir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-001",
+        "soru": "Bir sağlık merkezinin yönlendirme afişi renkli ama girişteki ziyaretçiler hangi kapıya gideceğini bulamıyor. Hangi tasarım denemesi yararlı olur?",
+        "secenekler": [
+          "Afişi farklı ziyaretçilere gösterip yön bulma süresini gözlemek.",
+          "Bütün bilgileri aynı büyüklük ve ağırlıkta yerleştirmek.",
+          "Okunurluğu baskı ve ekran koşullarından bağımsız düşünmek.",
+          "Sonucu gerçek kullanıcıda denemeden iletişimi başarılı saymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Görsel mesajın başarısı hedef kullanıcının doğru eyleme ulaşmasıyla ölçülür.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-002",
+        "soru": "Bir duyuruda tarih küçük yazılmış, başlık ise sayfanın çoğunu kaplıyor. Bilgi hiyerarşisini nasıl düzeltmeli?",
+        "secenekler": [
+          "Kaynağı belirsiz görsel ve veriyi afişte kullanmak.",
+          "Renk ve süslemeyi artırıp mesajın sırasını değiştirmemek.",
+          "Tarih ve yer bilgisini okunur biçimde öne alıp başlıkla dengelemek.",
+          "Kullanım ortamını ve görme uzaklığını hesaba katmamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Önemli eylem bilgisi görsel hiyerarşide fark edilmelidir.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-003",
+        "soru": "Bir okul, laboratuvar güvenlik işaretini koridora asıyor. İşaretin anlaşılmasını hangi koşulda test etmek gerekir?",
+        "secenekler": [
+          "Kullanım ortamını ve görme uzaklığını hesaba katmamak.",
+          "Renk ve süslemeyi artırıp mesajın sırasını değiştirmemek.",
+          "Sonucu gerçek kullanıcıda denemeden iletişimi başarılı saymak.",
+          "İşaretin görüleceği uzaklık ve ışık düzeyinde."
+        ],
+        "dogru": 3,
+        "aciklama": "Görsel iletişim gerçek ortamın görüş koşullarında sınanmalıdır.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-004",
+        "soru": "Bir infografikte sıcaklık değerleri gösteriliyor, fakat birim belirtilmiyor. Hangi düzenleme yanlış yorumu azaltır?",
+        "secenekler": [
+          "Okunurluğu baskı ve ekran koşullarından bağımsız düşünmek.",
+          "Ölçüm birimini ve verinin hangi döneme ait olduğunu eklemek.",
+          "Kaynağı belirsiz görsel ve veriyi afişte kullanmak.",
+          "Görseli yalnız tasarım ekibinin beğenisine göre onaylamak."
+        ],
+        "dogru": 1,
+        "aciklama": "Birim ve bağlam, görsel verinin doğru anlaşılmasına yardım eder.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-005",
+        "soru": "Bir afiş, renk körü ziyaretçilerin ayırt edemediği iki rengi kategori işareti olarak kullanıyor. Hangi çözüm erişimi artırır?",
+        "secenekler": [
+          "Kaynağı belirsiz görsel ve veriyi afişte kullanmak.",
+          "Simgeyi herkesin bildiğini varsayıp açıklama eklememek.",
+          "Sonucu gerçek kullanıcıda denemeden iletişimi başarılı saymak.",
+          "Renk farkına ek olarak simge veya etiket kullanmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Bilgi tek başına renge bağlı kalmazsa daha çok kişi tarafından algılanır.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-006",
+        "soru": "Bir öğrenci, kampanya görseline çok sayıda küçük simge ekliyor; ana mesaj seçilemiyor. Ne yapmalı?",
+        "secenekler": [
+          "Kaynağı belirsiz görsel ve veriyi afişte kullanmak.",
+          "İkincil görselleri azaltıp mesajla ilişkili öğeleri öne çıkarmalı.",
+          "Bütün bilgileri aynı büyüklük ve ağırlıkta yerleştirmek.",
+          "Simgeyi herkesin bildiğini varsayıp açıklama eklememek."
+        ],
+        "dogru": 1,
+        "aciklama": "Görsel yoğunluğu mesajın okunmasını zorlaştırmamalıdır.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-007",
+        "soru": "Bir ürün etiketi ekranda iyi görünüyor, basılı ambalajda metin silikleşiyor. Hangi kontrol eksiktir?",
+        "secenekler": [
+          "Kaynağı belirsiz görsel ve veriyi afişte kullanmak.",
+          "Görseli yalnız tasarım ekibinin beğenisine göre onaylamak.",
+          "Simgeyi herkesin bildiğini varsayıp açıklama eklememek.",
+          "Baskı boyutu, kontrast ve malzeme üzerinde prova."
+        ],
+        "dogru": 3,
+        "aciklama": "Dijital önizleme basılı yüzeyin renk ve okunurluk farkını göstermez.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-008",
+        "soru": "Bir müze, çocuklar için sergi yönlendirmesi tasarlıyor. Hangi karar hedef kitleyle uyumludur?",
+        "secenekler": [
+          "Bütün bilgileri aynı büyüklük ve ağırlıkta yerleştirmek.",
+          "Görseli yalnız tasarım ekibinin beğenisine göre onaylamak.",
+          "Basit simge, kısa metin ve çocukların göz hizasında yerleşim.",
+          "Simgeyi herkesin bildiğini varsayıp açıklama eklememek."
+        ],
+        "dogru": 2,
+        "aciklama": "Yaş ve erişim koşulları mesaj biçimini etkiler.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-009",
+        "soru": "Bir görsel, acil çıkışı gösteriyor ama ok işareti kapıya değil duvara yönelmiş. Tasarım değerlendirmesinde neye bakılmalı?",
+        "secenekler": [
+          "Bütün bilgileri aynı büyüklük ve ağırlıkta yerleştirmek.",
+          "İşaretin kullanıcıyı gerçek çıkışa götürüp götürmediğine.",
+          "Görseli yalnız tasarım ekibinin beğenisine göre onaylamak.",
+          "Okunurluğu baskı ve ekran koşullarından bağımsız düşünmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Yönlendirme işareti işlevi doğru rota bilgisi vermektir.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-010",
+        "soru": "Bir ürün görseli çok çekici, fakat özellikleri gerçekte bulunmuyor. İletişimde hangi ilke ihlal edilir?",
+        "secenekler": [
+          "Sonucu gerçek kullanıcıda denemeden iletişimi başarılı saymak.",
+          "Görseli yalnız tasarım ekibinin beğenisine göre onaylamak.",
+          "Kaynağı belirsiz görsel ve veriyi afişte kullanmak.",
+          "Görselin ürünü yanıltıcı biçimde temsil etmemesi."
+        ],
+        "dogru": 3,
+        "aciklama": "Görsel iletişim mesajı doğruluğu korumalıdır.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-011",
+        "soru": "Bir duyuruda ikon var ancak anlamını bilmeyen öğrenciler yanlış kapıya gidiyor. Hangi ek bilgi yardımcı olur?",
+        "secenekler": [
+          "İkonun yanına kısa ve açık bir sözcük etiketi koymak.",
+          "Kullanım ortamını ve görme uzaklığını hesaba katmamak.",
+          "Kaynağı belirsiz görsel ve veriyi afişte kullanmak.",
+          "Okunurluğu baskı ve ekran koşullarından bağımsız düşünmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Metin ve simgenin birlikte kullanılması belirsizliği azaltabilir.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-012",
+        "soru": "Bir infografik, uzun metinleri küçük puntoyla sıkıştırıyor. Hangi düzenleme anlaşılmayı artırır?",
+        "secenekler": [
+          "Bütün bilgileri aynı büyüklük ve ağırlıkta yerleştirmek.",
+          "Bilgiyi başlıklara ayırıp metni okunabilir büyüklükte sunmak.",
+          "Simgeyi herkesin bildiğini varsayıp açıklama eklememek.",
+          "Kaynağı belirsiz görsel ve veriyi afişte kullanmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Hiyerarşi ve okunabilirlik, bilgiyi taramayı kolaylaştırır.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-013",
+        "soru": "Bir okul kampanyası için aynı görsel hem telefon ekranında hem büyük panoda kullanılacak. Tasarımcı neyi kontrol etmelidir?",
+        "secenekler": [
+          "Okunurluğu baskı ve ekran koşullarından bağımsız düşünmek.",
+          "Kaynağı belirsiz görsel ve veriyi afişte kullanmak.",
+          "Ölçek değişince yazı ve ana öğelerin seçilebilir kalmasını.",
+          "Renk ve süslemeyi artırıp mesajın sırasını değiştirmemek."
+        ],
+        "dogru": 2,
+        "aciklama": "Ortam ve boyut değişimi görsel algıyı etkiler.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-014",
+        "soru": "Bir haritada renkler iki mahalleyi gösteriyor; lejant bulunmuyor. Hangi öğe eklenmelidir?",
+        "secenekler": [
+          "Kullanım ortamını ve görme uzaklığını hesaba katmamak.",
+          "Kaynağı belirsiz görsel ve veriyi afişte kullanmak.",
+          "Renklerin hangi alanı temsil ettiğini açıklayan lejant.",
+          "Simgeyi herkesin bildiğini varsayıp açıklama eklememek."
+        ],
+        "dogru": 2,
+        "aciklama": "Lejant, görsel kodun anlamını kullanıcıya açıklar.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-015",
+        "soru": "Bir broşürde fotoğrafın kime ait olduğu ve çekildiği tarih bilinmiyor. Yayın öncesi hangi işlem gerekir?",
+        "secenekler": [
+          "Bütün bilgileri aynı büyüklük ve ağırlıkta yerleştirmek.",
+          "Okunurluğu baskı ve ekran koşullarından bağımsız düşünmek.",
+          "Renk ve süslemeyi artırıp mesajın sırasını değiştirmemek.",
+          "Görsel kaynağını ve kullanım iznini doğrulamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Kaynak ve izin, görsel bilginin güvenilir ve etik kullanımını sağlar.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-016",
+        "soru": "Bir afişte mesaj, hedef kitlenin kullandığı dil yerine teknik terimlerle yazılmış. Hangi geri bildirim sorusu daha uygundur?",
+        "secenekler": [
+          "Okuyucuya ne yapacağını kendi sözleriyle anlatmasını istemek.",
+          "Simgeyi herkesin bildiğini varsayıp açıklama eklememek.",
+          "Renk ve süslemeyi artırıp mesajın sırasını değiştirmemek.",
+          "Okunurluğu baskı ve ekran koşullarından bağımsız düşünmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Kullanıcının mesajı nasıl yorumladığını anlamak tasarımı geliştirmeye yardım eder.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-017",
+        "soru": "Bir dijital ekranda animasyon sürekli hareket ediyor ve duyuru okunamıyor. Hangi tasarım kararı daha işlevseldir?",
+        "secenekler": [
+          "Hareketi kısa tutup metin okunurken duraklama eklemek.",
+          "Görseli yalnız tasarım ekibinin beğenisine göre onaylamak.",
+          "Okunurluğu baskı ve ekran koşullarından bağımsız düşünmek.",
+          "Kullanım ortamını ve görme uzaklığını hesaba katmamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Hareket dikkat çeker; ancak mesajı okumayı engellememelidir.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-018",
+        "soru": "Bir yön levhası koridordaki parlak camın önünde parlıyor. Hangi düzenleme okunurluğu iyileştirir?",
+        "secenekler": [
+          "Yansıma yapmayan konum ve yeterli kontrast seçmek.",
+          "Okunurluğu baskı ve ekran koşullarından bağımsız düşünmek.",
+          "Sonucu gerçek kullanıcıda denemeden iletişimi başarılı saymak.",
+          "Görseli yalnız tasarım ekibinin beğenisine göre onaylamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Görüş ortamı ve yüzey yansımaları okunurluğu etkiler.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-019",
+        "soru": "Bir görsel iletişim projesi, kaynağı belirtilmeyen istatistik kullanıyor. Hangi adım mesajın doğruluğunu güçlendirir?",
+        "secenekler": [
+          "Renk ve süslemeyi artırıp mesajın sırasını değiştirmemek.",
+          "Veriyi güvenilir kaynağa göre kontrol edip kaynak bilgisini eklemek.",
+          "Kullanım ortamını ve görme uzaklığını hesaba katmamak.",
+          "Simgeyi herkesin bildiğini varsayıp açıklama eklememek."
+        ],
+        "dogru": 1,
+        "aciklama": "Görselin doğru olması, verinin kaynağının doğrulanmasını da gerektirir.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gorsel-iletisim-tasarimi-020",
+        "soru": "Bir ekip, kullanıcı testinde afişin ana mesajının anlaşılmadığını görüyor. Hangi süreç kararı uygundur?",
+        "secenekler": [
+          "Renk ve süslemeyi artırıp mesajın sırasını değiştirmemek.",
+          "Kaynağı belirsiz görsel ve veriyi afişte kullanmak.",
+          "Yanlış anlaşılan öğeyi bulup yeni sürümü aynı görevle yeniden sınamak.",
+          "Görseli yalnız tasarım ekibinin beğenisine göre onaylamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Dönüt, tasarım değişikliğine ve tekrar teste dönüşmelidir.",
+        "kazanim": "TT.8.C.1.1",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

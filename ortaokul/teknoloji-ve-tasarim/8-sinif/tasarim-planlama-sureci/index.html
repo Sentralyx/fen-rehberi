@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🛠️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Tasarımı Planlama</h1></div>
       <p>Kullanıcı, malzeme, uygulama ve çevre etkenleriyle çözüm önerisi geliştirir, taslağı verilere göre yeniler ve malzeme seçer.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -125,9 +126,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -153,7 +165,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -427,6 +439,323 @@
     ],
     "dogru": 0,
     "aciklama": "Kullanım ortamı dayanımı, kullanıcı ise güvenli kenarı zorunlu kılar."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-tasarim-planlama-sureci-001",
+        "soru": "Bir sandalye düzenleyici tasarlanıyor. Ekip kullanıcının eşyalarını rahatça almasını istiyor; hangi plan bilgisi önce netleşmelidir?",
+        "secenekler": [
+          "Test ve düzeltme zamanını proje çizelgesinden çıkarmak.",
+          "Malzeme ve araç bulunabilirliğini üretim sonrasına bırakmak.",
+          "Kullanıcı, erişim yüksekliği ve kullanım sıklığı.",
+          "Bakım ve çevresel atık koşullarını plan dışında bırakmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Kullanıcı özellikleri tasarım ölçüsünü belirler.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-002",
+        "soru": "Bir ürünün taslağı var ancak karton ve bağlantı malzemesi okulda bulunmuyor. Plan nasıl güncellenmeli?",
+        "secenekler": [
+          "Bulunabilir malzemelerle işlevi koruyacak alternatifleri karşılaştırmak.",
+          "Tek bir malzeme özelliğiyle seçimi kesinleştirmek.",
+          "Bakım ve çevresel atık koşullarını plan dışında bırakmak.",
+          "Kullanıcı ölçüsü yerine ekibin kendi ölçülerini esas almak."
+        ],
+        "dogru": 0,
+        "aciklama": "Malzeme seçimi erişilebilirlik ve kullanım işlevini birlikte gözetir.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-003",
+        "soru": "Bir proje iki gün içinde tamamlanmalı; ekip önce tanıtım afişi hazırlıyor. Planı nasıl iyileştirmeli?",
+        "secenekler": [
+          "Test ve düzeltme zamanını proje çizelgesinden çıkarmak.",
+          "İşlevsel taslak, üretim ve denemeye gereken süreyi önceliklendirmek.",
+          "Kullanıcı ölçüsü yerine ekibin kendi ölçülerini esas almak.",
+          "Tek bir malzeme özelliğiyle seçimi kesinleştirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Planlama kritik iş adımlarını ve test zamanını sıralar.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-004",
+        "soru": "Çalışma masası için düzenleyici tasarlanıyor ancak masa kenarının kalınlığı bilinmiyor. Hangi veri taslağı günceller?",
+        "secenekler": [
+          "Tek bir malzeme özelliğiyle seçimi kesinleştirmek.",
+          "Test ve düzeltme zamanını proje çizelgesinden çıkarmak.",
+          "Malzeme ve araç bulunabilirliğini üretim sonrasına bırakmak.",
+          "Kenar ölçüsü ve ürünün takılacağı boşluk."
+        ],
+        "dogru": 3,
+        "aciklama": "Ürünün çevreyle birleşimi ölçülmeden doğru bağlantı çizilemez.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-005",
+        "soru": "Bir ekip karton maket yapacak; kesim ve birleştirme adımlarını rastgele yapıyor. Hangi planlama uygundur?",
+        "secenekler": [
+          "Ölçme, kesme, birleştirme ve prova adımlarını sıraya koymak.",
+          "Bakım ve çevresel atık koşullarını plan dışında bırakmak.",
+          "İş adımlarını güvenlik ve araç kullanım sırasından bağımsız yapmak.",
+          "Test ve düzeltme zamanını proje çizelgesinden çıkarmak."
+        ],
+        "dogru": 0,
+        "aciklama": "İş sırası hem üretim kalitesini hem güvenliği etkiler.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-006",
+        "soru": "Bir tasarım dış mekânda kullanılacak; kâğıt model suyla bozuluyor. Malzeme planında ne düşünülmeli?",
+        "secenekler": [
+          "Bir tasarım değişince şablon ve malzeme listesini güncellememek.",
+          "Test ve düzeltme zamanını proje çizelgesinden çıkarmak.",
+          "Ölçüleri kullanım alanından bağımsız tahmin etmek.",
+          "Kullanım çevresine dayanıklı, erişilebilir malzeme ve koruma yöntemi."
+        ],
+        "dogru": 3,
+        "aciklama": "Çevre etkenleri malzeme kararını belirler.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-007",
+        "soru": "Ürün çizimi kullanıcının göz hizasında olmalı, fakat duvar yüksekliği sınırlı. Ekip hangi iki etkeni birlikte planlamalı?",
+        "secenekler": [
+          "Test ve düzeltme zamanını proje çizelgesinden çıkarmak.",
+          "Kullanıcı erişimi ve kurulum alanının ölçüsü.",
+          "İş adımlarını güvenlik ve araç kullanım sırasından bağımsız yapmak.",
+          "Bakım ve çevresel atık koşullarını plan dışında bırakmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Kullanıcı ile çevre koşulu tasarım planında birlikte değerlendirilir.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-008",
+        "soru": "Bir ekip geri dönüştürülmüş karton seçti ama yük taşıma gereksinimini incelemedi. Hangi plan adımı eklenmelidir?",
+        "secenekler": [
+          "Bir tasarım değişince şablon ve malzeme listesini güncellememek.",
+          "Malzemenin taşıyacağı yükü numunede test etmek.",
+          "Tek bir malzeme özelliğiyle seçimi kesinleştirmek.",
+          "Bakım ve çevresel atık koşullarını plan dışında bırakmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Malzeme çevreci olduğu için otomatik olarak uygun sayılmaz.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-009",
+        "soru": "Bir ürün taslağı güncel kullanıcı ölçüsüne göre değişti, fakat kesim şablonu eski kaldı. Hangi dosya güncellenmelidir?",
+        "secenekler": [
+          "Test ve düzeltme zamanını proje çizelgesinden çıkarmak.",
+          "İş adımlarını güvenlik ve araç kullanım sırasından bağımsız yapmak.",
+          "Bir tasarım değişince şablon ve malzeme listesini güncellememek.",
+          "Ölçü değişikliğini yansıtan üretim şablonu ve malzeme listesi."
+        ],
+        "dogru": 3,
+        "aciklama": "Planın tüm parçaları aynı sürüme dayanmalıdır.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-010",
+        "soru": "Bir proje için ekipman paylaşılacak, fakat herkes aynı saatte kullanmayı planlıyor. Hangi plan bilgisi sorunu çözer?",
+        "secenekler": [
+          "Araç kullanım sırası ve sorumlu kişileri.",
+          "Test ve düzeltme zamanını proje çizelgesinden çıkarmak.",
+          "Ölçüleri kullanım alanından bağımsız tahmin etmek.",
+          "İş adımlarını güvenlik ve araç kullanım sırasından bağımsız yapmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Kaynak planı zaman çakışmasını önler.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-011",
+        "soru": "Bir tasarımın rengi seçildi ama ürünün nereye kurulacağı değişebilir. Hangi karar bekletilmelidir?",
+        "secenekler": [
+          "Tek bir malzeme özelliğiyle seçimi kesinleştirmek.",
+          "Bakım ve çevresel atık koşullarını plan dışında bırakmak.",
+          "Ölçüleri kullanım alanından bağımsız tahmin etmek.",
+          "Ortam ışığı ve yüzey koşulu görülmeden son renk seçimi."
+        ],
+        "dogru": 3,
+        "aciklama": "Çevre bilgisi görünüş ve görünürlük kararını etkiler.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-012",
+        "soru": "Bir takım ürünün bakımını kullanıcıya bırakıyor; parçalar sökülmüyor. Hangi plan değişikliği yararlı olur?",
+        "secenekler": [
+          "Bakım ve çevresel atık koşullarını plan dışında bırakmak.",
+          "Bakım için erişilebilir ve güvenli sökülebilir bağlantı tasarlamak.",
+          "Tek bir malzeme özelliğiyle seçimi kesinleştirmek.",
+          "Kullanıcı ölçüsü yerine ekibin kendi ölçülerini esas almak."
+        ],
+        "dogru": 1,
+        "aciklama": "Bakım biçimi ürünün yapısal planına dâhil edilmelidir.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-013",
+        "soru": "Bir ürün düşük maliyetli malzemeden yapılacak; ancak tedarik süresi uzun. Hangi çizelge verisi gerekir?",
+        "secenekler": [
+          "Test ve düzeltme zamanını proje çizelgesinden çıkarmak.",
+          "Bakım ve çevresel atık koşullarını plan dışında bırakmak.",
+          "Kullanıcı ölçüsü yerine ekibin kendi ölçülerini esas almak.",
+          "Malzemenin temin süresi ve üretim başlangıç tarihi."
+        ],
+        "dogru": 3,
+        "aciklama": "Uygulanabilir plan kaynak ve zamanı birlikte hesaplar.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-014",
+        "soru": "Bir taslakta ölçüler yaklaşık yazılmış, ama hangi ölçünün kritik olduğu belirtilmemiş. Hangi işaretleme gerekir?",
+        "secenekler": [
+          "Ölçüleri kullanım alanından bağımsız tahmin etmek.",
+          "İş adımlarını güvenlik ve araç kullanım sırasından bağımsız yapmak.",
+          "Uyum ve güvenliği etkileyen ölçüleri toleransla belirtmek.",
+          "Malzeme ve araç bulunabilirliğini üretim sonrasına bırakmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Kritik ölçüler parçaların birleşmesi ve güvenli kullanımını belirler.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-015",
+        "soru": "Bir ekip, ürünün nerede duracağını belirlemeden ayak biçimini çiziyor. Planlama nasıl başlamalı?",
+        "secenekler": [
+          "Ölçüleri kullanım alanından bağımsız tahmin etmek.",
+          "Bakım ve çevresel atık koşullarını plan dışında bırakmak.",
+          "Kullanım yüzeyini, alanı ve devrilme riskini ölçmek.",
+          "Kullanıcı ölçüsü yerine ekibin kendi ölçülerini esas almak."
+        ],
+        "dogru": 2,
+        "aciklama": "Yerleşim çevresi taban ve destek biçimini etkiler.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-016",
+        "soru": "Bir tasarım planında atık malzeme nereye gideceği yazmıyor. Hangi çevre bilgisi eklenmeli?",
+        "secenekler": [
+          "Bakım ve çevresel atık koşullarını plan dışında bırakmak.",
+          "Tek bir malzeme özelliğiyle seçimi kesinleştirmek.",
+          "Artan malzemenin yeniden kullanım veya ayrıştırma yolu.",
+          "İş adımlarını güvenlik ve araç kullanım sırasından bağımsız yapmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Plan üretim sonrası atığı da değerlendirmelidir.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-017",
+        "soru": "Bir ekip yeni bir fikir seçti; ama üretim için gereken beceri ekipte yok. Hangi seçenek uygundur?",
+        "secenekler": [
+          "İş adımlarını güvenlik ve araç kullanım sırasından bağımsız yapmak.",
+          "Kullanıcı ölçüsü yerine ekibin kendi ölçülerini esas almak.",
+          "Güvenli öğrenme veya destek gereksinimini planlayıp uygulanabilirliği gözden geçirmek.",
+          "Malzeme ve araç bulunabilirliğini üretim sonrasına bırakmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Uygulama yetkinliği ve güvenli araç kullanımı planın parçasıdır.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-018",
+        "soru": "Bir ekip ilk taslakta ürün ölçülerini değiştirdi. Hangi plan belgesi aynı anda yenilenmelidir?",
+        "secenekler": [
+          "Malzeme listesi, kesim ölçüsü ve iş adımları.",
+          "Test ve düzeltme zamanını proje çizelgesinden çıkarmak.",
+          "Kullanıcı ölçüsü yerine ekibin kendi ölçülerini esas almak.",
+          "İş adımlarını güvenlik ve araç kullanım sırasından bağımsız yapmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Tasarım değişikliği üretim planına aktarılmalıdır.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-019",
+        "soru": "Okul koridorunda kullanılacak bank tasarlanıyor; temizlik ekibiyle görüşülmemiş. Hangi paydaş bilgisi eksiktir?",
+        "secenekler": [
+          "Temizlik için gereken boşluk ve günlük bakım yöntemi.",
+          "Ölçüleri kullanım alanından bağımsız tahmin etmek.",
+          "İş adımlarını güvenlik ve araç kullanım sırasından bağımsız yapmak.",
+          "Tek bir malzeme özelliğiyle seçimi kesinleştirmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Ürün planı kullanıcıların yanında bakım sürecini de gözetmelidir.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarim-planlama-sureci-020",
+        "soru": "Bir tasarım için iki malzeme eşit işlev görüyor; biri ağır, diğeri kolay kırılıyor. Seçim nasıl yapılır?",
+        "secenekler": [
+          "Bakım ve çevresel atık koşullarını plan dışında bırakmak.",
+          "Kütle, dayanım ve kullanım koşullarını ortak ölçüt tablosunda karşılaştırmak.",
+          "Malzeme ve araç bulunabilirliğini üretim sonrasına bırakmak.",
+          "Tek bir malzeme özelliğiyle seçimi kesinleştirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Tek bir özellik malzeme seçimi için yeterli değildir.",
+        "kazanim": "TT.8.D.1.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

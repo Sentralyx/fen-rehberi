@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🖥️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Sensörler ve İnternete Bağlı Teknolojiler</h1></div>
       <p>Sensörlü uygulamaların nasıl çalıştığını değerlendirir; internete ve ağlara bağlı araçların günlük kullanımına örnek verir.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -126,9 +127,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -154,7 +166,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -428,6 +440,323 @@
     ],
     "dogru": 0,
     "aciklama": "Sınırlı ve güvenli pilot uygulama yarar ile riski birlikte gösterir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-001",
+        "soru": "Seradaki sulama düzeneği toprak nemi azaldığında su veriyor; ancak sensör saksı kenarını ölçüp kuru gösteriyor. Hangi iyileştirme daha doğrudan sorunu çözer?",
+        "secenekler": [
+          "Kişisel veriyi toplama amacını belirtmeden saklamak.",
+          "Güvenlik sınırını kullanıcı deneyiminden ayrı ele almak.",
+          "Denetleyici kuralını sensör ölçümünden bağımsız kurmak.",
+          "Sensörü kök bölgesindeki temsili toprağa yerleştirip ölçümü yeniden sınamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Ölçüm noktası gerçek koşulu temsil etmelidir.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-002",
+        "soru": "Koridor lambası hareket sensörüyle yanıyor; güneşli saatlerde de gereksiz çalışıyor. Hangi veri kararını geliştirebilir?",
+        "secenekler": [
+          "Işık ve hareket ölçümlerini birlikte değerlendirip eşik belirlemek.",
+          "İlk başarılı denemeyi farklı koşullar için yeterli kanıt saymak.",
+          "Ağ ve enerji kesintisini kullanım senaryosu dışında bırakmak.",
+          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Birden fazla sensör bilgisi gereksiz çalışmayı azaltabilir.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-003",
+        "soru": "Otomatik musluk kısa el hareketlerinde bazen açılmıyor. Hangi test sensörün algılama alanını anlamaya yarar?",
+        "secenekler": [
+          "Güvenlik sınırını kullanıcı deneyiminden ayrı ele almak.",
+          "Farklı uzaklık ve yaklaşma yönlerinde açılma oranını ölçmek.",
+          "Kişisel veriyi toplama amacını belirtmeden saklamak.",
+          "Ağ ve enerji kesintisini kullanım senaryosu dışında bırakmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Sensörün kapsama alanı farklı kullanım konumlarında sınanmalıdır.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-004",
+        "soru": "Bir soğuk depoda sıcaklık sensörü sürekli eşik üstü değer gösteriyor. Kontrol kartını değiştirmeden önce ne incelenmeli?",
+        "secenekler": [
+          "Bir hatayı düzeltirken sistemin temel işlevini devre dışı bırakmak.",
+          "İlk başarılı denemeyi farklı koşullar için yeterli kanıt saymak.",
+          "Ham ölçümü yorumlamadan her sinyale aynı tepkiyi vermek.",
+          "Sensörün kalibrasyonu ve ölçüm noktasının doğru yerleşimi."
+        ],
+        "dogru": 3,
+        "aciklama": "Hatalı ölçüm, denetleyicinin doğru karar vermesini engelleyebilir.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-005",
+        "soru": "Akıllı çöp kutusu doluluk sensörü boş kutuyu dolu bildiriyor. Ekip hangi kaydı tutmalıdır?",
+        "secenekler": [
+          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek.",
+          "Güvenlik sınırını kullanıcı deneyiminden ayrı ele almak.",
+          "Gerçek dolulukla sensör bildiriminin aynı andaki karşılaştırmasını.",
+          "Ağ ve enerji kesintisini kullanım senaryosu dışında bırakmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Ölçüm hatası ile gerçek durum arasındaki fark veriye dayanarak bulunur.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-006",
+        "soru": "Okul kapısı sensörlü otomatik açılıyor; elektrik kesilince giriş kapanıyor. Tasarımda hangi özellik düşünülmelidir?",
+        "secenekler": [
+          "Kesintide güvenli elle açma veya yedek güç yolu.",
+          "Ham ölçümü yorumlamadan her sinyale aynı tepkiyi vermek.",
+          "İlk başarılı denemeyi farklı koşullar için yeterli kanıt saymak.",
+          "Kişisel veriyi toplama amacını belirtmeden saklamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Bağlı sistemlerde enerji kesintisi için güvenli kullanım planlanmalıdır.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-007",
+        "soru": "Öğrenci, sınıf ışıklarının doluluk sensöründen gelen bilgiyle kapanmasını öneriyor. Sistem yanlışlıkla boş sınıfta açık kalırsa ne test edilmelidir?",
+        "secenekler": [
+          "Ağ ve enerji kesintisini kullanım senaryosu dışında bırakmak.",
+          "Sensörün farklı oturma bölgelerindeki algılama başarısı.",
+          "Ham ölçümü yorumlamadan her sinyale aynı tepkiyi vermek.",
+          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Yerleşim, algılanan hareketin güvenilirliğini etkiler.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-008",
+        "soru": "Bir akıllı sayaç evdeki tüketimi ağa gönderiyor. Kullanıcı verisinin korunması için hangi tercih önemlidir?",
+        "secenekler": [
+          "Kişisel veriyi toplama amacını belirtmeden saklamak.",
+          "Bir hatayı düzeltirken sistemin temel işlevini devre dışı bırakmak.",
+          "Hangi verinin ne süreyle ve kimlerle paylaşılacağını sınırlandırmak.",
+          "Ağ ve enerji kesintisini kullanım senaryosu dışında bırakmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Ağa bağlı araçlarda veri erişimi tasarım kararının parçasıdır.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-009",
+        "soru": "Kütüphane kapısındaki sayıcı, iki kişinin art arda geçişini tek kişi sayıyor. Hangi deneme bunu teşhis eder?",
+        "secenekler": [
+          "Güvenlik sınırını kullanıcı deneyiminden ayrı ele almak.",
+          "Kişisel veriyi toplama amacını belirtmeden saklamak.",
+          "Farklı geçiş aralıklarında sayım doğruluğunu karşılaştırmak.",
+          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Sınama koşulları hata biçiminin ortaya çıkmasına yardım eder.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-010",
+        "soru": "Nem sensörü toprağı kuru bildirdiğinde vana su veriyor; vana takılı kalırsa taşma olabilir. Hangi emniyet önlemi uygundur?",
+        "secenekler": [
+          "Bir hatayı düzeltirken sistemin temel işlevini devre dışı bırakmak.",
+          "Ağ ve enerji kesintisini kullanım senaryosu dışında bırakmak.",
+          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek.",
+          "Maksimum çalışma süresi koyup akışı ayrıca kontrol etmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Algılama veya vana hatası için ikinci bir sınır taşmayı azaltır.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-011",
+        "soru": "Bir ekip, sensörlü kapının her yaklaşmada açılmasını istiyor fakat küçük çocuklar yaklaştığında sıkışma riski var. Hangi karar önceliklidir?",
+        "secenekler": [
+          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek.",
+          "Güvenlik sınırını kullanıcı deneyiminden ayrı ele almak.",
+          "Kişisel veriyi toplama amacını belirtmeden saklamak.",
+          "Açılma alanını güvenli tutup engel algılamasını sınamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Akıllı tepki, kullanıcı güvenliğiyle birlikte değerlendirilmelidir.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-012",
+        "soru": "Bağlı termometre internet yokken veri gönderemiyor. Kullanıcının ölçüm alabilmesi için hangi düzenleme yararlıdır?",
+        "secenekler": [
+          "İlk başarılı denemeyi farklı koşullar için yeterli kanıt saymak.",
+          "Kişisel veriyi toplama amacını belirtmeden saklamak.",
+          "Ölçümü yerel ekranda saklayıp bağlantı gelince aktarım yapmak.",
+          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Ağ bağlantısı kesilse de temel işlevin sürmesi kullanım sürekliliği sağlar.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-013",
+        "soru": "Bir öğrenci akıllı bileklikten sağlık bilgilerini sınıf sunumunda gösterecek. Hangi adım mahremiyet açısından uygundur?",
+        "secenekler": [
+          "Ham ölçümü yorumlamadan her sinyale aynı tepkiyi vermek.",
+          "Ağ ve enerji kesintisini kullanım senaryosu dışında bırakmak.",
+          "Kişi izni olmadan tanımlayıcı verileri paylaşmamak.",
+          "İlk başarılı denemeyi farklı koşullar için yeterli kanıt saymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Kişisel ölçüm verisi tanınabilir biçimde sunulmadan önce izin gerekir.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-014",
+        "soru": "Uzaktan kapı kilidi bazen komut gelmeden açılıyor. Ekip hangi bileşen akışını izlemelidir?",
+        "secenekler": [
+          "Bir hatayı düzeltirken sistemin temel işlevini devre dışı bırakmak.",
+          "Sensör girdisi, denetleyici kuralı ve kilit komutunu birlikte kaydetmek.",
+          "Ham ölçümü yorumlamadan her sinyale aynı tepkiyi vermek.",
+          "Kişisel veriyi toplama amacını belirtmeden saklamak."
+        ],
+        "dogru": 1,
+        "aciklama": "Bütün iş akışının kaydı hatanın hangi aşamada olduğunu ayırır.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-015",
+        "soru": "Güneş ışığıyla çalışan sensörlü sulama sistemi kışın erken kapanıyor. Hangi ölçüm tasarım varsayımını sınar?",
+        "secenekler": [
+          "Farklı mevsim ve ışık koşullarında enerji üretimini kaydetmek.",
+          "Güvenlik sınırını kullanıcı deneyiminden ayrı ele almak.",
+          "Ham ölçümü yorumlamadan her sinyale aynı tepkiyi vermek.",
+          "Kişisel veriyi toplama amacını belirtmeden saklamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Enerji bütçesi kullanım ortamındaki değişkenlerle test edilmelidir.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-016",
+        "soru": "Bir depo kapısı sensöründen veri ağa gönderiliyor. Bağlantı sorununda komutlar gecikiyor. Hangi düzenleme tepkiyi hızlandırabilir?",
+        "secenekler": [
+          "Güvenlik için gereken kararı yerel denetleyicide vermek.",
+          "Güvenlik sınırını kullanıcı deneyiminden ayrı ele almak.",
+          "Denetleyici kuralını sensör ölçümünden bağımsız kurmak.",
+          "Bir hatayı düzeltirken sistemin temel işlevini devre dışı bırakmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Her kararın uzak sunucuya bağlı olması gecikme ve kesinti yaratabilir.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-017",
+        "soru": "Hareket sensörü kedileri de algıladığı için lamba sık açılıyor. Hangi değişiklik hedef kullanıcı ve algılama ölçütünü birlikte gözetir?",
+        "secenekler": [
+          "İlk başarılı denemeyi farklı koşullar için yeterli kanıt saymak.",
+          "Algılama yüksekliğini ve eşik ayarını kullanım alanında sınamak.",
+          "Bir hatayı düzeltirken sistemin temel işlevini devre dışı bırakmak.",
+          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Yerleşim ve eşik, istenen hareketleri ayırt etmeye yardım eder.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-018",
+        "soru": "Sınıf hava kalitesi sensörü ekranda sayı gösteriyor ama öğretmen ne yapacağını bilmiyor. Hangi çıktı daha kullanışlıdır?",
+        "secenekler": [
+          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek.",
+          "Ölçüm aralığına bağlı anlaşılır uyarı ve öneri sunmak.",
+          "Güvenlik sınırını kullanıcı deneyiminden ayrı ele almak.",
+          "Denetleyici kuralını sensör ölçümünden bağımsız kurmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Ham veri, karar için anlaşılır bir gösterime dönüştürülmelidir.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-019",
+        "soru": "Bir sensörlü cihaz gereğinden sık ölçüm yaptığı için pil çabuk bitiyor. Hangi test uygun örnekleme aralığını bulur?",
+        "secenekler": [
+          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek.",
+          "Ağ ve enerji kesintisini kullanım senaryosu dışında bırakmak.",
+          "Denetleyici kuralını sensör ölçümünden bağımsız kurmak.",
+          "Ölçüm sıklığını değiştirip pil süresi ile tepki hızını karşılaştırmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Güç kullanımı ve yanıt süresi birlikte değerlendirilmelidir.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-sensorler-ve-bagli-teknolojiler-020",
+        "soru": "Ağ bağlantılı bir dolap kilidi, yetkisiz denemeleri kaydediyor. Bu bilgiyi kimlerin inceleyebileceği nasıl belirlenmeli?",
+        "secenekler": [
+          "Görev gereği erişecek kişileri tanımlayıp erişim kayıtlarını tutmak.",
+          "Ağ ve enerji kesintisini kullanım senaryosu dışında bırakmak.",
+          "İlk başarılı denemeyi farklı koşullar için yeterli kanıt saymak.",
+          "Kişisel veriyi toplama amacını belirtmeden saklamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Veri güvenliğinde erişim yetkisi ve izlenebilirlik önemlidir.",
+        "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

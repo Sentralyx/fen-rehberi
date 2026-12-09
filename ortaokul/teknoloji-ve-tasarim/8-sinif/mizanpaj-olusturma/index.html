@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🖼️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Grup Çalışmasıyla Mizanpaj Tasarlama</h1></div>
       <p>Grup çalışmasıyla bir kitap, dergi ya da gazete ürününün taslağını mizanpaj ilkelerine göre oluşturur ve prova eder.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -126,9 +127,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -154,7 +166,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -428,6 +440,323 @@
     ],
     "dogru": 1,
     "aciklama": "İçerik doğruluğu ve görsel tutarlılık yayım öncesi bütün üründe denetlenir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-mizanpaj-olusturma-001",
+        "soru": "Bir öğrenci dergisi tasarlanırken spor haberi en çok okunan bölüm; etkinlik takvimi ise tarihleriyle aranıyor. Sayfa sırası nasıl planlanmalı?",
+        "secenekler": [
+          "Sayfa öğelerini içerik öneminden bağımsız eşit dağıtmak.",
+          "İçeriğin okur için önem ve kullanım sırasına göre.",
+          "Okur görevini düşünmeden sayfa sırasını belirlemek.",
+          "Her metni küçülterek tek sayfaya sığdırmak."
+        ],
+        "dogru": 1,
+        "aciklama": "İçerik hiyerarşisi sayfa akışını ve bilgiye erişimi belirler.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-002",
+        "soru": "Bir ekip üç sütunlu sayfa hazırlıyor; uzun başlık sütun dışına taşıyor. Hangi düzenleme uygundur?",
+        "secenekler": [
+          "Başlığın sütunlar üzerindeki yerini ve metin genişliğini ızgaraya göre ayarlamak.",
+          "Her metni küçülterek tek sayfaya sığdırmak.",
+          "Düzenlemeyi ekip üyelerinin ortak ölçütleri olmadan tamamlamak.",
+          "Sayfa öğelerini içerik öneminden bağımsız eşit dağıtmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Izgara, farklı öğelerin hizalanmasını ve taşmamasını sağlar.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-003",
+        "soru": "Bir kitapçıkta her sayfada farklı kenar boşluğu var. Grup hangi kuralı belirlemelidir?",
+        "secenekler": [
+          "Sayfa öğelerini içerik öneminden bağımsız eşit dağıtmak.",
+          "Sayfa türlerine göre tutarlı kenar ve içerik alanı.",
+          "Izgara, kenar ve kesim ölçülerini prova dışında bırakmak.",
+          "Her metni küçülterek tek sayfaya sığdırmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Ortak ölçüler sayfalar arasında görsel süreklilik oluşturur.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-004",
+        "soru": "Bir sayfada fotoğrafla açıklama farklı sütunlara düşüyor. Okuma akışını düzeltmek için ne yapılmalı?",
+        "secenekler": [
+          "Görsel haklarını düzenleme ekibinin sorumluluğu saymamak.",
+          "Her metni küçülterek tek sayfaya sığdırmak.",
+          "Birbiriyle ilişkili öğeleri aynı görsel bölgede gruplayıp hizalamak.",
+          "Düzenlemeyi ekip üyelerinin ortak ölçütleri olmadan tamamlamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Yakınlık, görsel ve açıklama ilişkisini okura gösterir.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-005",
+        "soru": "Bir broşür telefonda okunacak; satırlar ekranda yatay kaydırma gerektiriyor. Hangi karar işe yarar?",
+        "secenekler": [
+          "Okur görevini düşünmeden sayfa sırasını belirlemek.",
+          "İçeriği dar ekran sütununa ve dikey akışa göre yeniden düzenlemek.",
+          "Düzenlemeyi ekip üyelerinin ortak ölçütleri olmadan tamamlamak.",
+          "Her metni küçülterek tek sayfaya sığdırmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Ekran boyutu mizanpaj ve satır uzunluğunu belirler.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-006",
+        "soru": "Grup üyeleri sayfa başlıklarını farklı biçimlerde uyguluyor. Üretim öncesi ne yapılmalıdır?",
+        "secenekler": [
+          "Tek cihazdaki önizlemeyi bütün yayın koşulları için yeterli görmek.",
+          "Izgara, kenar ve kesim ölçülerini prova dışında bırakmak.",
+          "Sayfa öğelerini içerik öneminden bağımsız eşit dağıtmak.",
+          "Başlık hiyerarşisini ve yazı stillerini ortak şablonda tanımlamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Şablon ortak sayfa öğelerinin tutarlı kullanılmasını sağlar.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-007",
+        "soru": "Bir sayfada fotoğraf kenara çok yakın, baskıda kesilme ihtimali var. Hangi düzenleme gerekir?",
+        "secenekler": [
+          "Her metni küçülterek tek sayfaya sığdırmak.",
+          "Okur görevini düşünmeden sayfa sırasını belirlemek.",
+          "Görseli güvenli baskı alanına çekip prova almak.",
+          "Düzenlemeyi ekip üyelerinin ortak ölçütleri olmadan tamamlamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Kesim payı tasarımda hesaba katılmalıdır.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-008",
+        "soru": "Bir ekip, sayfa düzenini yalnız bir üyenin bilgisayarında kontrol ediyor. Hangi işbirliği adımı kaliteyi artırır?",
+        "secenekler": [
+          "Her metni küçülterek tek sayfaya sığdırmak.",
+          "Izgara, kenar ve kesim ölçülerini prova dışında bırakmak.",
+          "Düzenlemeyi ekip üyelerinin ortak ölçütleri olmadan tamamlamak.",
+          "Her üyenin içerik ve okunurluk kontrolü için rolünü belirlemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Rol paylaşımı farklı hata türlerinin gözden geçirilmesini sağlar.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-009",
+        "soru": "Dergi taslağında alt bilgi sayfa numarasını kapatıyor. Hangi denetim bunu erken bulurdu?",
+        "secenekler": [
+          "Tüm sayfaları gerçek boyutta prova edip alt alanı kontrol etmek.",
+          "Görsel haklarını düzenleme ekibinin sorumluluğu saymamak.",
+          "Izgara, kenar ve kesim ölçülerini prova dışında bırakmak.",
+          "Düzenlemeyi ekip üyelerinin ortak ölçütleri olmadan tamamlamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Gerçek boyutlu prova yerleşim çakışmalarını görünür kılar.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-010",
+        "soru": "Bir sayfanın sol sütunu çok yoğun, sağ sütunu boş kalıyor. Hangi değişiklik dengeyi kurabilir?",
+        "secenekler": [
+          "Tek cihazdaki önizlemeyi bütün yayın koşulları için yeterli görmek.",
+          "Görsel haklarını düzenleme ekibinin sorumluluğu saymamak.",
+          "Izgara, kenar ve kesim ölçülerini prova dışında bırakmak.",
+          "Metin ve görsel öğeleri önem sırasıyla iki alana dağıtmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Denge içerik ağırlığının sayfa üzerinde uyumlu dağılımıdır.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-011",
+        "soru": "Bir ekip, her sayfaya aynı büyüklükte fotoğraf eklemek istiyor. Hangi ölçüt fotoğraf boyutunu belirlemelidir?",
+        "secenekler": [
+          "Tek cihazdaki önizlemeyi bütün yayın koşulları için yeterli görmek.",
+          "Izgara, kenar ve kesim ölçülerini prova dışında bırakmak.",
+          "Görselin bilgiye katkısı ve sayfadaki önem düzeyi.",
+          "Düzenlemeyi ekip üyelerinin ortak ölçütleri olmadan tamamlamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Tek tip boyut, içerik önceliğini yansıtmayabilir.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-012",
+        "soru": "Dergide bir başlığın altında çok sıkışık paragraf var. Hangi düzenleme okumayı kolaylaştırır?",
+        "secenekler": [
+          "Satır aralığını ve paragraf boşluğunu okunurluğa göre ayarlamak.",
+          "Sayfa öğelerini içerik öneminden bağımsız eşit dağıtmak.",
+          "Düzenlemeyi ekip üyelerinin ortak ölçütleri olmadan tamamlamak.",
+          "Görsel haklarını düzenleme ekibinin sorumluluğu saymamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Metin yoğunluğu ve boşluk okuma hızını etkiler.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-013",
+        "soru": "Bir grup, görseli çevrim içinden almış ancak lisans bilgisini bilmiyor. Yayına geçmeden ne yapmalıdır?",
+        "secenekler": [
+          "Kullanım iznini doğrulayıp kaynağı belirtmek veya görseli değiştirmek.",
+          "Tek cihazdaki önizlemeyi bütün yayın koşulları için yeterli görmek.",
+          "Başlık ve açıklama ilişkisini yakınlık olmadan kurmak.",
+          "Sayfa öğelerini içerik öneminden bağımsız eşit dağıtmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Mizanpajda kullanılan içeriklerin hakları da gözetilmelidir.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-014",
+        "soru": "Sayfa taslağında başlık fotoğrafın üstünde, fakat kontrast düşük. Hangi düzenleme uygundur?",
+        "secenekler": [
+          "Izgara, kenar ve kesim ölçülerini prova dışında bırakmak.",
+          "Başlık arkasına okunabilir alan verip zemin kontrastını artırmak.",
+          "Her metni küçülterek tek sayfaya sığdırmak.",
+          "Görsel haklarını düzenleme ekibinin sorumluluğu saymamak."
+        ],
+        "dogru": 1,
+        "aciklama": "Başlığın arka planla ayrılması görsel hiyerarşiyi korur.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-015",
+        "soru": "Bir ekip, dergi sayfasını prova etmeden PDF olarak paylaşıyor. Hangi sorun gözden kaçabilir?",
+        "secenekler": [
+          "Düzenlemeyi ekip üyelerinin ortak ölçütleri olmadan tamamlamak.",
+          "Kırpılma, taşan metin ve farklı cihazlardaki yerleşim.",
+          "Her metni küçülterek tek sayfaya sığdırmak.",
+          "Izgara, kenar ve kesim ölçülerini prova dışında bırakmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Dijital dosya farklı ekran ve üretim koşullarında kontrol edilmelidir.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-016",
+        "soru": "Bir sayfa ızgarası metin ve görseli düzenliyor ancak bazı bölümlerde esneklik gerekiyor. Tasarımcı ne yapabilir?",
+        "secenekler": [
+          "Görsel haklarını düzenleme ekibinin sorumluluğu saymamak.",
+          "Sayfa öğelerini içerik öneminden bağımsız eşit dağıtmak.",
+          "Ana hizaları koruyup özel öğe için kontrollü ızgara alanı ayırmak.",
+          "Düzenlemeyi ekip üyelerinin ortak ölçütleri olmadan tamamlamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Izgara düzen sağlar; amaçlı sapma içerik ihtiyacına göre kullanılabilir.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-017",
+        "soru": "Öğrenci dergisinde okurun etkinlik tarihini bulması zor. Hangi mizanpaj kararı yardımcı olur?",
+        "secenekler": [
+          "Tarihleri tutarlı bir liste veya takvim bloğunda gruplamak.",
+          "Başlık ve açıklama ilişkisini yakınlık olmadan kurmak.",
+          "Görsel haklarını düzenleme ekibinin sorumluluğu saymamak.",
+          "Her metni küçülterek tek sayfaya sığdırmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Aranan bilgiler ortak biçimde gruplanınca hızlı taranabilir.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-018",
+        "soru": "Grup, farklı fikirleri tek sayfaya sığdırmak için yazıları küçültüyor. Hangi çözüm daha uygun?",
+        "secenekler": [
+          "Okur görevini düşünmeden sayfa sırasını belirlemek.",
+          "Düzenlemeyi ekip üyelerinin ortak ölçütleri olmadan tamamlamak.",
+          "Izgara, kenar ve kesim ölçülerini prova dışında bırakmak.",
+          "İçeriği önem sırasıyla kısaltıp sayfa alanını yeniden planlamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Aşırı küçük punto yerine içerik ve yerleşim birlikte düzenlenmelidir.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-019",
+        "soru": "Kapak sayfasında logo başlığı, sayı bilgisini örtüyor. Hangi ekip kontrolü eksik?",
+        "secenekler": [
+          "Sayfa öğelerini içerik öneminden bağımsız eşit dağıtmak.",
+          "Görsel haklarını düzenleme ekibinin sorumluluğu saymamak.",
+          "Öğelerin çakışma ve öncelik ilişkisini son provada incelemek.",
+          "Tek cihazdaki önizlemeyi bütün yayın koşulları için yeterli görmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Kapakta hiyerarşi ve çakışmalar birlikte kontrol edilmelidir.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-mizanpaj-olusturma-020",
+        "soru": "Bir mizanpaj ekibi, baskıdan sonra başlık yazım hatası buluyor. Gelecek sayıda hangi süreç yararlı olur?",
+        "secenekler": [
+          "Okur görevini düşünmeden sayfa sırasını belirlemek.",
+          "Sayfa öğelerini içerik öneminden bağımsız eşit dağıtmak.",
+          "Tek cihazdaki önizlemeyi bütün yayın koşulları için yeterli görmek.",
+          "İçerik kontrolünü, tasarım provasından önce ayrı bir aşama yapmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Yazım kontrolü ile görsel yerleşim kontrolü farklı hata türlerini yakalar.",
+        "kazanim": "TT.8.C.1.6",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🛠️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Model ve Prototip Oluşturma</h1></div>
       <p>Güvenlik önlemleriyle fikrini maket ya da çizimle görselleştirir, model veya prototip yapar ve öz değerlendirmeyle geliştirir.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -127,9 +128,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -155,7 +167,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -429,6 +441,323 @@
     ],
     "dogru": 3,
     "aciklama": "İşlev sorusu, kapağı gerçekten açıp kapatabilen prototiple sınanır."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-001",
+        "soru": "Bir fikir çizimde çalışıyor görünüyor; ancak parçaların birleştirileceği yer işaretlenmemiş. Prototipten önce ne eklenmeli?",
+        "secenekler": [
+          "Birleşim noktası, ölçüsü ve kullanılacak bağlantı yöntemi.",
+          "Riskli araçları gözetim ve koruma olmadan kullanmak.",
+          "Ürünü test etmeden bitmiş görünüşe göre başarılı saymak.",
+          "Prototip malzemesini kullanım koşulunu düşünmeden seçmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Üretim çizimi parçaların nasıl bir araya geleceğini göstermelidir.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-002",
+        "soru": "Karton makasla kesilecek parçalar küçük öğrencilere ait. Hangi üretim düzeni güvenliği artırır?",
+        "secenekler": [
+          "Çalışma çizimi olmadan parçaları göz kararı birleştirmek.",
+          "Gerçek ölçekte doğrulanmamış modeli güvenlik kanıtı sunmak.",
+          "Ürünü test etmeden bitmiş görünüşe göre başarılı saymak.",
+          "Kesimi uygun araçla yetişkin gözetiminde yapmak ve kesim alanını düzenlemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Araç seçimi ve gözetim yaşa uygun güvenliği sağlar.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-003",
+        "soru": "Bir prototip, aynı ölçüde iki parça birleştirilince eğri duruyor. Hangi adım hatayı azaltır?",
+        "secenekler": [
+          "Atık, kablo ve kesici araçları çalışma alanında bırakmak.",
+          "Kesimden önce ölçü ve açıları şablonla işaretlemek.",
+          "Gerçek ölçekte doğrulanmamış modeli güvenlik kanıtı sunmak.",
+          "Ürünü test etmeden bitmiş görünüşe göre başarılı saymak."
+        ],
+        "dogru": 1,
+        "aciklama": "Ölçme ve işaretleme birleştirme doğruluğunu artırır.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-004",
+        "soru": "Ekip, ürününü kartondan yaptı ancak dış ortamda suya dayanması gerekiyor. Hangi prototip kararı uygundur?",
+        "secenekler": [
+          "Test ölçütü belirlemeden aynı anda birçok özelliği değiştirmek.",
+          "Önce uygun malzeme numunesini sızdırmazlık koşulunda test etmek.",
+          "Çalışma çizimi olmadan parçaları göz kararı birleştirmek.",
+          "Ürünü test etmeden bitmiş görünüşe göre başarılı saymak."
+        ],
+        "dogru": 1,
+        "aciklama": "Model malzemesi ürünün gerçek kullanım gereksinimini karşılamalıdır.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-005",
+        "soru": "Bir maket güzel görünüyor fakat kapağı açılmıyor. Hangi tasarım bilgisi yeniden kontrol edilmeli?",
+        "secenekler": [
+          "Kullanım koşuluna uygun olmayan prototip malzemesi seçmek.",
+          "Ölçüt koymadan aynı anda birçok özelliği değiştirmek.",
+          "Atık ve kesici araçları çalışma alanında açık bırakmak.",
+          "Menteşe boşluğunu ve kapağın hareket yolunu denetlemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Hareketli parçaların açıklığı prototipte sınanmalıdır.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-006",
+        "soru": "Bir öğrenci silikon tabancası kullanırken kabloyu geçiş yolunda bırakıyor. Hangi güvenlik düzeni gerekir?",
+        "secenekler": [
+          "Geri bildirimi dikkate almadan son ürünü değiştirmemek.",
+          "Prototip malzemesini kullanım koşulunu düşünmeden seçmek.",
+          "Atık, kablo ve kesici araçları çalışma alanında bırakmak.",
+          "Çalışma alanını ayırıp kabloyu takılma riski yaratmayacak biçimde yerleştirmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Çalışma alanı ve kablo düzeni üretim güvenliğinin parçasıdır.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-007",
+        "soru": "Bir prototipin ayağı yükte bükülüyor. Hangi değişiklik deneme yoluyla karşılaştırılabilir?",
+        "secenekler": [
+          "Atık, kablo ve kesici araçları çalışma alanında bırakmak.",
+          "Test ölçütü belirlemeden aynı anda birçok özelliği değiştirmek.",
+          "Ayak kesitini veya destek sayısını değiştirip aynı yükle sınamak.",
+          "Prototip malzemesini kullanım koşulunu düşünmeden seçmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Aynı yük koşulu değişikliğin etkisini karşılaştırmayı sağlar.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-008",
+        "soru": "Ekip önce ürünü tamamlıyor, sonra kullanılabilirliğini test ediyor. Hangi deneme daha erken yapılmalıydı?",
+        "secenekler": [
+          "Çalışma çizimi olmadan parçaları göz kararı birleştirmek.",
+          "Ürünü test etmeden bitmiş görünüşe göre başarılı saymak.",
+          "Prototip malzemesini kullanım koşulunu düşünmeden seçmek.",
+          "Kritik işlevi gösteren basit modelle kullanıcı görevini sınamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Erken model büyük üretimden önce işlev sorununu gösterebilir.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-009",
+        "soru": "Bir karton maket dayanıklı görünüyor, fakat prototipin hangi özelliği sınadığı yazılmamış. Hangi kayıt eklenmelidir?",
+        "secenekler": [
+          "Çalışma çizimi olmadan parçaları göz kararı birleştirmek.",
+          "Geri bildirimi dikkate almadan son ürünü değiştirmemek.",
+          "Atık, kablo ve kesici araçları çalışma alanında bırakmak.",
+          "Test sorusu, başarı ölçütü ve gözlenen sonucu."
+        ],
+        "dogru": 3,
+        "aciklama": "Prototip testinin amacı önceden tanımlanmalıdır.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-010",
+        "soru": "Bir ekip, maketi keserken ölçüyü göz kararı ayarlıyor; parçalar uymuyor. Hangi araç kullanımı gerekir?",
+        "secenekler": [
+          "Ölçü çizgileriyle işaretleyip kesim kılavuzunu kullanmak.",
+          "Prototipi test etmeden görünüşüne göre başarılı saymak.",
+          "Geri bildirimi almadan modelde son değişikliği yapmak.",
+          "Kesim araçlarını koruyucu ekipman olmadan kullanmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Ölçülü kesim parçaların uyumunu geliştirir.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-011",
+        "soru": "Bir prototip ilk kullanıcıya göre iyi çalışıyor; ikinci kullanıcıda düğmeye erişilemiyor. Sonraki sürüm nasıl geliştirilmelidir?",
+        "secenekler": [
+          "Riskli araçları gözetim ve koruma olmadan kullanmak.",
+          "Prototip malzemesini kullanım koşulunu düşünmeden seçmek.",
+          "Erişim aralığını farklı kullanıcılarla test edip düğme yerini ayarlamak.",
+          "Çalışma çizimi olmadan parçaları göz kararı birleştirmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Kullanıcı çeşitliliği prototipin uyum aralığını belirler.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-012",
+        "soru": "Bir ürün modelinde gevşek birleşim var. Hangi seçenek prototipin bakımını ve dayanımını birlikte iyileştirebilir?",
+        "secenekler": [
+          "Prototip malzemesini kullanım koşulunu düşünmeden seçmek.",
+          "Sökülebilir bağlantıyı kullanım yükünde tekrar tekrar sınamak.",
+          "Ürünü test etmeden bitmiş görünüşe göre başarılı saymak.",
+          "Geri bildirimi dikkate almadan son ürünü değiştirmemek."
+        ],
+        "dogru": 1,
+        "aciklama": "Bağlantı hem onarılabilir hem kullanımda güvenli olmalıdır.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-013",
+        "soru": "Bir ekip prototipin bütün parçalarını aynı malzemeden üretiyor. Hangi seçim daha işlevsel olabilir?",
+        "secenekler": [
+          "Ürünü test etmeden bitmiş görünüşe göre başarılı saymak.",
+          "Geri bildirimi dikkate almadan son ürünü değiştirmemek.",
+          "Her parçanın yük ve temas koşuluna uygun malzeme seçmek.",
+          "Riskli araçları gözetim ve koruma olmadan kullanmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Parça görevleri farklı olduğunda malzeme gereksinimi de farklı olabilir.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-014",
+        "soru": "Kesim sonrası küçük parçalar zemine dağılmış, ekip test alanında prototip deneyecek. Hangi adım önce gelmeli?",
+        "secenekler": [
+          "Atıkları toplayıp test alanını temiz ve düzenli hâle getirmek.",
+          "Gerçek ölçekte doğrulanmamış modeli güvenlik kanıtı sunmak.",
+          "Ürünü test etmeden bitmiş görünüşe göre başarılı saymak.",
+          "Geri bildirimi dikkate almadan son ürünü değiştirmemek."
+        ],
+        "dogru": 0,
+        "aciklama": "Temiz alan takılma ve kesilme riskini azaltır.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-015",
+        "soru": "Bir ürün modeli gerçek üründen çok daha büyük ölçekli yapılmış. Hangi deneme sınırı raporlanmalıdır?",
+        "secenekler": [
+          "Model ölçüsünün gerçek yük ve kullanım performansını temsil etmediği.",
+          "Çalışma çizimi olmadan parçaları göz kararı birleştirmek.",
+          "Gerçek ölçekte doğrulanmamış modeli güvenlik kanıtı sunmak.",
+          "Ürünü test etmeden bitmiş görünüşe göre başarılı saymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Ölçekli maket, gerçek ürün güvenlik kanıtı değildir.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-016",
+        "soru": "Bir prototipte keskin köşe kullanıcıya takılıyor. Hangi revizyon gerekir?",
+        "secenekler": [
+          "Test ölçütü belirlemeden aynı anda birçok özelliği değiştirmek.",
+          "Köşeyi yuvarlatıp tutuş ve güvenliği yeniden test etmek.",
+          "Ürünü test etmeden bitmiş görünüşe göre başarılı saymak.",
+          "Prototip malzemesini kullanım koşulunu düşünmeden seçmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Kullanıcı teması güvenli biçime göre değerlendirilmelidir.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-017",
+        "soru": "Bir ekip prototipte başarılı olmuş ama test sonucu yazılmamış. Öz değerlendirmede ne kaydedilmelidir?",
+        "secenekler": [
+          "Hangi ölçütün karşılandığı ve hangi sorunun sürdüğü.",
+          "Riskli araçları gözetim ve koruma olmadan kullanmak.",
+          "Geri bildirimi dikkate almadan son ürünü değiştirmemek.",
+          "Gerçek ölçekte doğrulanmamış modeli güvenlik kanıtı sunmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Öz değerlendirme kanıta dayalı güçlü ve geliştirilecek yönleri açıklar.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-018",
+        "soru": "Dijital model, parçaların birbirine çarptığını gösteriyor; ekip yine de maket üretmek istiyor. Hangi karar uygundur?",
+        "secenekler": [
+          "Geri bildirimi dikkate almadan son ürünü değiştirmemek.",
+          "Prototip malzemesini kullanım koşulunu düşünmeden seçmek.",
+          "Çakışmayı modelde düzeltip üretimden önce hareketi yeniden kontrol etmek.",
+          "Atık, kablo ve kesici araçları çalışma alanında bırakmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Dijital çakışma fiziksel montajda hata çıkarabilir.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-019",
+        "soru": "Bir prototipte renk ve biçim değişti; ekip çalışma süresini de değiştirdi. Sonuç adil karşılaştırma için nasıl test edilmeli?",
+        "secenekler": [
+          "Riskli araçları gözetim ve koruma olmadan kullanmak.",
+          "Bir değişkeni sabit tutup yeni tasarımı aynı süre koşulunda sınamak.",
+          "Test ölçütü belirlemeden aynı anda birçok özelliği değiştirmek.",
+          "Ürünü test etmeden bitmiş görünüşe göre başarılı saymak."
+        ],
+        "dogru": 1,
+        "aciklama": "Karşılaştırma koşulları benzer olmalıdır.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-020",
+        "soru": "Son prototipte kullanılan yapıştırıcı kokulu ve tahriş edici. Hangi uygulama güvenlidir?",
+        "secenekler": [
+          "Ürünü test etmeden bitmiş görünüşe göre başarılı saymak.",
+          "Riskli araçları gözetim ve koruma olmadan kullanmak.",
+          "Ürün bilgisini kontrol edip uygun havalandırma ve koruyucu önlem almak.",
+          "Prototip malzemesini kullanım koşulunu düşünmeden seçmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Malzeme güvenliği kullanım öncesinde değerlendirilmelidir.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

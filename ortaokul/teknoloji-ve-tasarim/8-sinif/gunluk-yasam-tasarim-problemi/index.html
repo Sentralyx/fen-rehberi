@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🛠️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Tasarım Problemini Belirleme ve Araştırma</h1></div>
       <p>Günlük hayattaki tasarım problemlerini tanımlar; veri kaynaklarını ve benzer çözümleri inceleyip özgün fikir geliştirir.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -133,9 +134,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -161,7 +173,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -435,6 +447,323 @@
     ],
     "dogru": 1,
     "aciklama": "C fikrindeki yeni katlama biçimi, mevcut çözümden ayrılan yönü kullanıcı ihtiyacıyla ilişkilendirir ve sınanabilir. Yalnız farklı olmak yeterli değildir; ihtiyaca katkı ve uygulanabilirlik de değerlendirilir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-001",
+        "soru": "Sınıfta yere düşen çantalar için çözüm arayan ekip, “Daha iyi bir sınıf olsun” diye problem yazıyor. Hangi bilgi tanımı geliştirir?",
+        "secenekler": [
+          "Kullanıcı ihtiyacını tek kişinin beğenisiyle genellemek.",
+          "Çantanın kimde, hangi sırada ve hangi durumda düştüğünü gözlemek.",
+          "Ölçülebilir belirti yerine “daha güzel” gibi genel ifade kullanmak.",
+          "Bir internet yorumunu doğrulanmış kullanıcı araştırması saymak."
+        ],
+        "dogru": 1,
+        "aciklama": "Kullanıcı, durum ve güçlük belirginleşince araştırma hedefi kurulur.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-002",
+        "soru": "Bir grup teneffüste su şişelerinin çantalara sızdığını söylüyor; yalnız bir öğrenciyi gözlemiş. Hangi araştırma gerekir?",
+        "secenekler": [
+          "Farklı şişe, kapak ve taşıma koşullarında sızıntı sıklığını kaydetmek.",
+          "Kullanıcı ihtiyacını tek kişinin beğenisiyle genellemek.",
+          "Benzer ürünleri işlev ve kullanım verisi olmadan kopyalamak.",
+          "Başlangıç verisi olmadan iyileşme iddiası sunmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Birden çok örnek ve koşul sorunun yaygınlığını anlamaya yardım eder.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-003",
+        "soru": "Ekip “öğrenciler çantasını sevmiyor” sonucuna anketten varıyor; soru yalnız renk beğenisini soruyor. Hangi veri eksik?",
+        "secenekler": [
+          "Çantanın taşınması sırasında yaşanan işlev güçlükleri.",
+          "Kullanıcı ihtiyacını tek kişinin beğenisiyle genellemek.",
+          "Başlangıç verisi olmadan iyileşme iddiası sunmak.",
+          "Farklı kullanıcı koşullarını aynı deneyim kabul etmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Renk beğenisi taşıma problemine doğrudan kanıt sağlamaz.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-004",
+        "soru": "Bir okul duyurusunun fark edilmediği düşünülüyor. Problem tanımını sınamak için ekip ne yapmalı?",
+        "secenekler": [
+          "Farklı kullanıcı koşullarını aynı deneyim kabul etmek.",
+          "Duyurunun nerede görüldüğünü ve öğrencilerin bilgiyi bulma süresini gözlemek.",
+          "Kullanıcı ihtiyacını tek kişinin beğenisiyle genellemek.",
+          "Çözüm ürününü belirleyip problemi ona göre yazmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Sorunun davranış ve ortamla tarif edilmesi çözüm hedefini netleştirir.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-005",
+        "soru": "Bir ekip kitap sayfası kapanıyor diye tutucu tasarlıyor. Ürün fikrine geçmeden hangi kullanıcı bilgisi gerekir?",
+        "secenekler": [
+          "Bir internet yorumunu doğrulanmış kullanıcı araştırması saymak.",
+          "Hangi kitapta, hangi çalışma sırasında sayfanın kapanma sorunu yaşandığı.",
+          "Ölçülebilir belirti yerine “daha güzel” gibi genel ifade kullanmak.",
+          "Çözüm ürününü belirleyip problemi ona göre yazmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Kullanım bağlamı çözümün ölçü ve biçimini belirler.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-006",
+        "soru": "Bir grup, okulda atık arttığını söylüyor ama hangi atık olduğu belli değil. Araştırma nasıl daraltılmalı?",
+        "secenekler": [
+          "Sorun kapsamını netleştirmeden ürün özelliklerini seçmek.",
+          "Ölçülebilir belirti yerine “daha güzel” gibi genel ifade kullanmak.",
+          "Benzer ürünleri işlev ve kullanım verisi olmadan kopyalamak.",
+          "Atık türü, kaynak noktası ve yoğun zamanları ayrı ayrı kaydetmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Problem sınırlandırılınca veri toplama ve ölçüt seçimi mümkün olur.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-007",
+        "soru": "Öğrenciler, sıra altındaki çanta alanının dar olduğunu bildiriyor. Tasarım problemi için hangi ölçüm uygundur?",
+        "secenekler": [
+          "Sorun kapsamını netleştirmeden ürün özelliklerini seçmek.",
+          "Bir internet yorumunu doğrulanmış kullanıcı araştırması saymak.",
+          "Çanta boyutları ve sırada kullanılabilir boşluğu ölçmek.",
+          "Ölçülebilir belirti yerine “daha güzel” gibi genel ifade kullanmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Mekân verisi çözümün gerçek boyut sınırını gösterir.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-008",
+        "soru": "Ekip, benzer ürünleri internetten buldu ancak kullanıcı yorumlarını okumadı. Araştırmaya ne eklemeli?",
+        "secenekler": [
+          "Mevcut çözümlerin hangi kullanım sorunlarını bıraktığını incelemek.",
+          "Başlangıç verisi olmadan iyileşme iddiası sunmak.",
+          "Bir internet yorumunu doğrulanmış kullanıcı araştırması saymak.",
+          "Ölçülebilir belirti yerine “daha güzel” gibi genel ifade kullanmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Benzer ürün araştırması çözülmemiş gereksinimleri ortaya çıkarabilir.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-009",
+        "soru": "Bir çözüm fikri için tek kaynaklı blog yazısı incelenmiş. Tasarım kararı öncesi ne yapılmalı?",
+        "secenekler": [
+          "Benzer ürünleri işlev ve kullanım verisi olmadan kopyalamak.",
+          "Farklı kullanıcı koşullarını aynı deneyim kabul etmek.",
+          "Kullanıcı ihtiyacını tek kişinin beğenisiyle genellemek.",
+          "Bilgiyi farklı güvenilir kaynaklarla karşılaştırıp belirsizliği kaydetmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Kaynaklar arası doğrulama yanlış varsayım riskini azaltır.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-010",
+        "soru": "Bir öğrenci “sıra yüksekliği uygun değil” diyor. Hangi araştırma sorusu daha ölçülebilirdir?",
+        "secenekler": [
+          "Sorun kapsamını netleştirmeden ürün özelliklerini seçmek.",
+          "Farklı boydaki öğrenciler yazarken hangi duruşta zorlanıyor?",
+          "Çözüm ürününü belirleyip problemi ona göre yazmak.",
+          "Kullanıcı ihtiyacını tek kişinin beğenisiyle genellemek."
+        ],
+        "dogru": 1,
+        "aciklama": "Belirli kullanıcı ve görev, araştırma sorusunu gözlenebilir kılar.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-011",
+        "soru": "Ekip kütüphanede gürültü problemi olduğunu düşünüyor. Hangi veri çözümün kapsamını belirlemeye yardım eder?",
+        "secenekler": [
+          "Benzer ürünleri işlev ve kullanım verisi olmadan kopyalamak.",
+          "Başlangıç verisi olmadan iyileşme iddiası sunmak.",
+          "Çözüm ürününü belirleyip problemi ona göre yazmak.",
+          "Gürültü düzeyi, saat ve etkinlik türünü birlikte kaydetmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Zaman ve etkinlik koşulu gürültünün kaynağını ayırabilir.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-012",
+        "soru": "Bir ürün fikri kullanıcıya yararlı görünüyor; fakat okul kurallarıyla çelişebilir. Araştırmada ne incelenmeli?",
+        "secenekler": [
+          "Çözüm ürününü belirleyip problemi ona göre yazmak.",
+          "Ölçülebilir belirti yerine “daha güzel” gibi genel ifade kullanmak.",
+          "Kullanım yeri, güvenlik ve kurumun uygulama koşulları.",
+          "Kullanıcı ihtiyacını tek kişinin beğenisiyle genellemek."
+        ],
+        "dogru": 2,
+        "aciklama": "Çözüm gerçek kullanım sınırları içinde değerlendirilmeli.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-013",
+        "soru": "Çanta sorunu için ekip, yalnız bir marka ürünü inceliyor. Özgün çözüm araştırması nasıl genişletilir?",
+        "secenekler": [
+          "Ölçülebilir belirti yerine “daha güzel” gibi genel ifade kullanmak.",
+          "Kullanıcı ihtiyacını tek kişinin beğenisiyle genellemek.",
+          "Benzer ürünleri işlev ve kullanım verisi olmadan kopyalamak.",
+          "Farklı ürün biçim ve kullanım yöntemlerini ortak ölçütlerle karşılaştırmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Alternatifler tek ürüne bağlı varsayımı önler.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-014",
+        "soru": "Bir problem tanımı çözüm ürününü baştan adlandırıyor: “Sıraya yeni askı takılmalı.” Hangi sorun vardır?",
+        "secenekler": [
+          "Kullanıcı ihtiyacını tek kişinin beğenisiyle genellemek.",
+          "Bir internet yorumunu doğrulanmış kullanıcı araştırması saymak.",
+          "Çözüm ürününü belirleyip problemi ona göre yazmak.",
+          "İhtiyaç ve kanıt yerine çözüm seçeneği problem gibi yazılmıştır."
+        ],
+        "dogru": 3,
+        "aciklama": "Problem cümlesi birden çok çözüm olasılığına açık kalmalıdır.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-015",
+        "soru": "Öğrenciler servis beklerken yağmurda ıslanıyor. Hangi gözlem kullanıcı gereksinimini açıklar?",
+        "secenekler": [
+          "Sorun kapsamını netleştirmeden ürün özelliklerini seçmek.",
+          "Çözüm ürününü belirleyip problemi ona göre yazmak.",
+          "Bekleme süresi, yağmur yönü ve korunabilecek alanın ölçüsü.",
+          "Bir internet yorumunu doğrulanmış kullanıcı araştırması saymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Çevre ve kullanım süresi çözüm özelliklerini belirler.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-016",
+        "soru": "Bir ekip, kaynak araştırmasında “tasarımcılar böyle yapmalı” türü görüş buluyor. Hangi ayrımı yapmalıdır?",
+        "secenekler": [
+          "Farklı kullanıcı koşullarını aynı deneyim kabul etmek.",
+          "Benzer ürünleri işlev ve kullanım verisi olmadan kopyalamak.",
+          "Gözlenmiş veri ile kişisel öneriyi birbirinden ayırmak.",
+          "Çözüm ürününü belirleyip problemi ona göre yazmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Araştırma bulgusu ve yorum aynı tür kanıt değildir.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-017",
+        "soru": "Bir tasarım problemi için farklı sınıflardan 30 öğrenciye soru sorulmuş, ancak tümü aynı sınıf arkadaşları. Hangi yanlılık olabilir?",
+        "secenekler": [
+          "Ölçülebilir belirti yerine “daha güzel” gibi genel ifade kullanmak.",
+          "Benzer ürünleri işlev ve kullanım verisi olmadan kopyalamak.",
+          "Örneklem hedef kullanıcı çeşitliliğini yeterince temsil etmeyebilir.",
+          "Farklı kullanıcı koşullarını aynı deneyim kabul etmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Katılımcı sayısı tek başına temsil gücünü garanti etmez.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-018",
+        "soru": "Bir grup, okuma sırasında masadaki aydınlatmadan şikâyet aldı. Hangi sonraki araştırma ışık sorununu ayrıştırır?",
+        "secenekler": [
+          "Farklı masa noktalarında aydınlık ve gölgeyi ölçmek.",
+          "Farklı kullanıcı koşullarını aynı deneyim kabul etmek.",
+          "Bir internet yorumunu doğrulanmış kullanıcı araştırması saymak.",
+          "Ölçülebilir belirti yerine “daha güzel” gibi genel ifade kullanmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Ölçüm, sorunun alan ve konumla ilişkisini gösterir.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-019",
+        "soru": "Ekip, araştırma sonucunda her kullanıcı için farklı ihtiyaç buldu. Problem nasıl raporlanmalıdır?",
+        "secenekler": [
+          "Sorun kapsamını netleştirmeden ürün özelliklerini seçmek.",
+          "Ortak gereksinimleri ve farklı alt grupları ayrı tanımlamak.",
+          "Başlangıç verisi olmadan iyileşme iddiası sunmak.",
+          "Farklı kullanıcı koşullarını aynı deneyim kabul etmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Kullanıcı çeşitliliği birden fazla tasarım ölçütü gerektirebilir.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-020",
+        "soru": "Bir tasarım ekibi “çözüm başarılı oldu” diyor; ancak başlangıç verisi tutulmamış. Hangi eksik vardır?",
+        "secenekler": [
+          "Değişiklik öncesi durumla karşılaştırma yapılabilecek temel ölçüm.",
+          "Başlangıç verisi olmadan iyileşme iddiası sunmak.",
+          "Sorun kapsamını netleştirmeden ürün özelliklerini seçmek.",
+          "Benzer ürünleri işlev ve kullanım verisi olmadan kopyalamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Başlangıç ölçümü olmadan iyileşmenin miktarı belirlenemez.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🖼️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Yayın Grafiği ve Mizanpaj İlkeleri</h1></div>
       <p>Kitap, dergi ve gazete sayfalarını inceleyerek yayın grafiğini, sayfa ögelerini ve vurgu, birlik, karşıtlık ilkelerini açıklar.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -142,9 +143,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -170,7 +182,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -444,6 +456,323 @@
     ],
     "dogru": 0,
     "aciklama": "Gözlenen düzen özellikleri olası okuma etkisiyle ilişkilendirilir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-001",
+        "soru": "Bir dergi sayfasında başlık, fotoğraf ve açıklama var; ancak okur metnin hangi görselle ilgili olduğunu karıştırıyor. Hangi öğe ilişkiyi netleştirir?",
+        "secenekler": [
+          "Sayfa kesim ve katlama koşullarını düzenleme dışında tutmak.",
+          "Bütün metni tek punto ve aynı ağırlıkta dizmek.",
+          "Fotoğrafın yanına doğru ve kısa bir görsel açıklaması yerleştirmek.",
+          "Öncelik sırası kurmadan yeni içerik öğeleri eklemek."
+        ],
+        "dogru": 2,
+        "aciklama": "Açıklama, görsel ile metin arasındaki bağı kurar.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-002",
+        "soru": "Bir gazetede önemli haber sayfa altına küçük puntoda konmuş. Sayfa çözümlemesinde hangi tasarım kararı sorgulanmalıdır?",
+        "secenekler": [
+          "Görsel sayısını mesajın anlaşılmasının önüne koymak.",
+          "Haberin önemine göre hiyerarşi ve yerleşim.",
+          "Sayfa kesim ve katlama koşullarını düzenleme dışında tutmak.",
+          "Sayfa bileşenlerini içerik ilişkisine bakmadan yerleştirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Yerleşim, okuyucunun hangi bilgiyi önce fark edeceğini etkiler.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-003",
+        "soru": "Bir yayın sayfasında tüm yazılar aynı sütunda ve aynı puntoda görünüyor. Hangi öğe okuma akışını destekler?",
+        "secenekler": [
+          "Öncelik sırası kurmadan yeni içerik öğeleri eklemek.",
+          "Prova yerine yalnız tasarımcının ekran önizlemesine güvenmek.",
+          "Bütün metni tek punto ve aynı ağırlıkta dizmek.",
+          "Başlık, alt başlık ve gövde metni arasında belirgin hiyerarşi."
+        ],
+        "dogru": 3,
+        "aciklama": "Yazı stillerinin ayrımı farklı bilgi düzeylerini görünür kılar.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-004",
+        "soru": "Bir broşürde dört fotoğraf art arda kullanılmış ama konu bağlantısı açıklanmamış. Hangi düzenleme anlamı güçlendirir?",
+        "secenekler": [
+          "Sayfa kesim ve katlama koşullarını düzenleme dışında tutmak.",
+          "Kaynak ve görsel açıklamalarını baskıdan sonra eklemek.",
+          "Görsel sayısını mesajın anlaşılmasının önüne koymak.",
+          "Fotoğrafları ilgili metinle gruplayıp uygun sıra kurmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Yakınlık ve sıralama parçalar arasındaki ilişkiyi gösterir.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-005",
+        "soru": "Bir sayfada kenar boşluğu yok; metin baskıda kesiliyor. Hangi ölçüm tasarım öncesi yapılmalı?",
+        "secenekler": [
+          "Öncelik sırası kurmadan yeni içerik öğeleri eklemek.",
+          "Baskı payı ve güvenli metin alanını belirlemek.",
+          "Prova yerine yalnız tasarımcının ekran önizlemesine güvenmek.",
+          "Telefon ve baskı ortamını aynı ölçüde kabul etmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Kenar ve kesim payı metnin basımda kaybolmasını önler.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-006",
+        "soru": "Dergi sayfasında reklam ile haber aynı tipografi ve renk ağırlığında. Okurun ayırmasını ne kolaylaştırır?",
+        "secenekler": [
+          "Bölümleri başlık, çizgi ve boşlukla belirgin biçimde ayırmak.",
+          "Prova yerine yalnız tasarımcının ekran önizlemesine güvenmek.",
+          "Sayfa kesim ve katlama koşullarını düzenleme dışında tutmak.",
+          "Görsel sayısını mesajın anlaşılmasının önüne koymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Görsel sınırlar içerik türlerinin karışmasını azaltır.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-007",
+        "soru": "Bir makaledeki grafik, başlıktan çok daha büyük ve dikkat çekici. Hangi karar sayfa odağını düzeltir?",
+        "secenekler": [
+          "Grafik boyutunu içerik önemine göre ayarlayıp başlığı görünür kılmak.",
+          "Telefon ve baskı ortamını aynı ölçüde kabul etmek.",
+          "Prova yerine yalnız tasarımcının ekran önizlemesine güvenmek.",
+          "Görsel sayısını mesajın anlaşılmasının önüne koymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Görsel ağırlık içerik hiyerarşisiyle uyumlu olmalıdır.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-008",
+        "soru": "Bir fotoğrafın kaynağı ve tarih bilgisi yayın sayfasında yok. Hangi öğe eklenmelidir?",
+        "secenekler": [
+          "Sayfa kesim ve katlama koşullarını düzenleme dışında tutmak.",
+          "Öncelik sırası kurmadan yeni içerik öğeleri eklemek.",
+          "Kaynak satırı ve gerekiyorsa tarih bilgisini veren açıklama.",
+          "Prova yerine yalnız tasarımcının ekran önizlemesine güvenmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Kaynak bilgisi görsel içeriğin izlenebilirliğini sağlar.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-009",
+        "soru": "Bir e-dergide metin satırları telefon ekranında çok geniş. Okuma kolaylığı için ne değiştirilmeli?",
+        "secenekler": [
+          "Görsel sayısını mesajın anlaşılmasının önüne koymak.",
+          "Ekrana uygun sütun genişliği ve yazı boyutu seçmek.",
+          "Bütün metni tek punto ve aynı ağırlıkta dizmek.",
+          "Sayfa bileşenlerini içerik ilişkisine bakmadan yerleştirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Satır uzunluğu ve punto ekrandaki izleme rahatlığını etkiler.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-010",
+        "soru": "Bir sayfada koyu zemin üzerine ince açık renk yazı kullanılmış; düşük parlaklıkta okunmuyor. Hangi test gerekir?",
+        "secenekler": [
+          "Prova yerine yalnız tasarımcının ekran önizlemesine güvenmek.",
+          "Bütün metni tek punto ve aynı ağırlıkta dizmek.",
+          "Sayfa bileşenlerini içerik ilişkisine bakmadan yerleştirmek.",
+          "Farklı ekran parlaklıklarında kontrastı ve okunurluğu denemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Okuma ortamı görünürlük koşullarını değiştirir.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-011",
+        "soru": "Bir yayın tasarımında benzer başlıklar farklı biçimlerde yazılmış. Hangi düzenleme görsel birlik sağlar?",
+        "secenekler": [
+          "Başlık düzeyleri için ortak yazı ve biçim kuralları tanımlamak.",
+          "Telefon ve baskı ortamını aynı ölçüde kabul etmek.",
+          "Sayfa bileşenlerini içerik ilişkisine bakmadan yerleştirmek.",
+          "Bütün metni tek punto ve aynı ağırlıkta dizmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Tutarlı stiller okuyucunun sayfada yön bulmasını kolaylaştırır.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-012",
+        "soru": "Bir haber sayfasında ana fotoğrafın yanında dört benzer fotoğraf var. Hangi seçim daha etkilidir?",
+        "secenekler": [
+          "Sayfa bileşenlerini içerik ilişkisine bakmadan yerleştirmek.",
+          "Öncelik sırası kurmadan yeni içerik öğeleri eklemek.",
+          "Sayfa kesim ve katlama koşullarını düzenleme dışında tutmak.",
+          "Haberin temelini en iyi açıklayan görseli öne almak."
+        ],
+        "dogru": 3,
+        "aciklama": "Görsel sayısı değil, mesajla ilişkisi önemlidir.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-013",
+        "soru": "Sayfada alt başlıklar metinden ayrılmıyor. Hangi tasarım kararı bölüm geçişini belirginleştirir?",
+        "secenekler": [
+          "Sayfa kesim ve katlama koşullarını düzenleme dışında tutmak.",
+          "Bütün metni tek punto ve aynı ağırlıkta dizmek.",
+          "Alt başlık öncesi boşluk ve tutarlı tipografi kullanmak.",
+          "Telefon ve baskı ortamını aynı ölçüde kabul etmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Boşluk ve yazı stili okuma yapısını görünür kılar.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-014",
+        "soru": "Bir grafiğin renkleri açıklama metnindeki kategorilerle uyuşmuyor. Hangi kontrol yayın hatasını yakalar?",
+        "secenekler": [
+          "Sayfa bileşenlerini içerik ilişkisine bakmadan yerleştirmek.",
+          "Grafik işaretleriyle lejant ve metin etiketlerini karşılaştırmak.",
+          "Prova yerine yalnız tasarımcının ekran önizlemesine güvenmek.",
+          "Sayfa kesim ve katlama koşullarını düzenleme dışında tutmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Görsel kodların eşleşmesi yanlış okumayı önler.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-015",
+        "soru": "Bir kitap sayfasında alıntı metin kaynak gösterilmeden kullanılmış. Hangi yayın öğesi eksik?",
+        "secenekler": [
+          "Alıntının kaynağını belirten atıf bilgisi.",
+          "Öncelik sırası kurmadan yeni içerik öğeleri eklemek.",
+          "Bütün metni tek punto ve aynı ağırlıkta dizmek.",
+          "Sayfa bileşenlerini içerik ilişkisine bakmadan yerleştirmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Atıf, kullanılan içeriğin kaynağını okura bildirir.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-016",
+        "soru": "Bir broşür katlanınca başlığın bir kısmı kıvrım çizgisinde kalıyor. Hangi prova kararı gerekir?",
+        "secenekler": [
+          "Prova yerine yalnız tasarımcının ekran önizlemesine güvenmek.",
+          "Katlama çizgisini işaretleyip başlık ve görselleri güvenli alana almak.",
+          "Telefon ve baskı ortamını aynı ölçüde kabul etmek.",
+          "Bütün metni tek punto ve aynı ağırlıkta dizmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Katlama ve kesim, sayfa elemanlarının görünürlüğünü etkiler.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-017",
+        "soru": "Bir dergide kenar notları ana metinden ayırt edilmiyor. Hangi görsel kod yardımcı olur?",
+        "secenekler": [
+          "Sayfa kesim ve katlama koşullarını düzenleme dışında tutmak.",
+          "Prova yerine yalnız tasarımcının ekran önizlemesine güvenmek.",
+          "Farklı zemin, çizgi veya tipografiyle yan bilgiyi ayırmak.",
+          "Öncelik sırası kurmadan yeni içerik öğeleri eklemek."
+        ],
+        "dogru": 2,
+        "aciklama": "Kod farkı ana metinle ek bilginin işlevini açık eder.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-018",
+        "soru": "Bir sayfa kalabalık; fakat editör daha çok bilgi eklemek istiyor. Önce hangi inceleme yapılmalı?",
+        "secenekler": [
+          "Öncelik sırası kurmadan yeni içerik öğeleri eklemek.",
+          "Prova yerine yalnız tasarımcının ekran önizlemesine güvenmek.",
+          "Bütün metni tek punto ve aynı ağırlıkta dizmek.",
+          "Hangi bilginin hedef okur için gerekli olduğunu ve tekrarları."
+        ],
+        "dogru": 3,
+        "aciklama": "İçerik önceliği netleşmeden öğe eklemek sayfa yükünü artırır.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-019",
+        "soru": "Bir sayfada fotoğraf açıklaması fotoğrafla aynı hizaya gelmiyor. Mizanpajda hangi ilişki düzeltilmelidir?",
+        "secenekler": [
+          "Görsel sayısını mesajın anlaşılmasının önüne koymak.",
+          "Öncelik sırası kurmadan yeni içerik öğeleri eklemek.",
+          "Görsel ve açıklamasını yakınlık ve hizalamayla eşleştirmek.",
+          "Prova yerine yalnız tasarımcının ekran önizlemesine güvenmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Yakın yerleşim hangi açıklamanın hangi görsele ait olduğunu gösterir.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-yayin-grafigini-cozumleme-020",
+        "soru": "Bir yayın sayfası ekran görüntüsüyle onaylandı; baskıda metin kırpıldı. Sonraki işte ne yapılmalıdır?",
+        "secenekler": [
+          "Baskı provası alıp kesim çizgileriyle metin alanını kontrol etmek.",
+          "Görsel sayısını mesajın anlaşılmasının önüne koymak.",
+          "Bütün metni tek punto ve aynı ağırlıkta dizmek.",
+          "Telefon ve baskı ortamını aynı ölçüde kabul etmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Baskı provası gerçek üretim ölçülerindeki sorunları gösterir.",
+        "kazanim": "TT.8.C.1.4, TT.8.C.1.5",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

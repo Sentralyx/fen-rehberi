@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🚆</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Ulaşım Araçlarını Sınıflandırma</h1></div>
       <p>Kara, su, hava ve uzay ulaşım araçlarını ortam, amaç, enerji ve hareket biçimi gibi ölçütlerle sınıflandırır.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -132,9 +133,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -160,7 +172,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -434,6 +446,323 @@
     ],
     "dogru": 3,
     "aciklama": "Ortam su, görev yolcu ve araç taşımadır."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-001",
+        "soru": "Bir elektrikli otobüs kara yolunda yolcu taşıyor. Ekip aracı “elektrikli” ve “toplu taşıma” gruplarına ayırıyor. Hata var mı?",
+        "secenekler": [
+          "Farklı sınıflandırma ölçütleri açıkça belirtilirse araç iki gruba da girebilir.",
+          "Sınıf sınırlarını ölçü veya özellik belirtmeden adlandırmak.",
+          "Farklı ölçütleri aynı başlıkta açıklamasız birleştirmek.",
+          "Görünüşten hız, enerji veya kullanım amacını çıkarmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Aynı araç enerji kaynağı ve kullanım amacı gibi farklı ölçütlerle sınıflandırılabilir.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-002",
+        "soru": "Bir listeye otomobil, tren ve vapur konmuş; ölçüt yazılmamış. Tutarlılık için ilk ne yapılmalı?",
+        "secenekler": [
+          "Sınıf sınırlarını ölçü veya özellik belirtmeden adlandırmak.",
+          "Farklı ölçütleri aynı başlıkta açıklamasız birleştirmek.",
+          "Araçların hangi ortak özelliğe göre gruplanacağını belirtmek.",
+          "Ölçüt belirtmeden aracı tek gruba zorla yerleştirmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Ölçüt, sınıf sınırlarını belirler ve listeyi yorumlanabilir kılar.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-003",
+        "soru": "Bir öğrenci uçağı, uydu ve helikopteri “havada görünenler” diye grupluyor. Hangi sınıflandırma sorunu vardır?",
+        "secenekler": [
+          "Farklı ölçütleri aynı başlıkta açıklamasız birleştirmek.",
+          "Araçların özel görevlerini sınıflandırma dışında bırakmak.",
+          "Ölçüt belirtmeden aracı tek gruba zorla yerleştirmek.",
+          "Görünme yeri, aracın hareket ortamını güvenilir biçimde göstermeyebilir."
+        ],
+        "dogru": 3,
+        "aciklama": "Uydu uzay aracıdır; görünmesi onu hava aracına dönüştürmez.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-004",
+        "soru": "Bir grup yalnızca kara araçlarını inceliyor; tramvayı demir yolu kullandığı için dışarıda bırakıyor. Hangi bilgi sınıflandırmayı düzeltir?",
+        "secenekler": [
+          "Görünüşten hız, enerji veya kullanım amacını çıkarmak.",
+          "Farklı ölçütleri aynı başlıkta açıklamasız birleştirmek.",
+          "Tramvay raylı sistem olsa da kara ulaşım aracıdır.",
+          "Bir aracın birden fazla kullanım özelliği olamayacağını varsaymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Sınıflar birbiriyle çelişmek zorunda değildir; belirlenen ölçüt önemlidir.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-005",
+        "soru": "Yelkenli, elektrikli vapur ve denizaltı enerji kaynağına göre sınıflandırılacak. Hangi ek bilgi gerekir?",
+        "secenekler": [
+          "Ölçüt belirtmeden aracı tek gruba zorla yerleştirmek.",
+          "Her aracın kullandığı enerji türünü belirlemek.",
+          "Farklı ölçütleri aynı başlıkta açıklamasız birleştirmek.",
+          "Araçların özel görevlerini sınıflandırma dışında bırakmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Araç adı veya görünüşü enerji kaynağını her zaman göstermez.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-006",
+        "soru": "Araçlar “hızlı” ve “yavaş” diye gruplandırılmış fakat test verisi yok. Hangi yöntem gerekir?",
+        "secenekler": [
+          "Görünüşten hız, enerji veya kullanım amacını çıkarmak.",
+          "Sınıf sınırlarını ölçü veya özellik belirtmeden adlandırmak.",
+          "Araçların özel görevlerini sınıflandırma dışında bırakmak.",
+          "Hız ölçümünü aynı koşulda yapıp sınıf sınırını tanımlamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Hız sınıflandırması gözleme değil ölçülebilir veriye dayanmalıdır.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-007",
+        "soru": "Roket, uzay aracı ve uçak farklı amaçlarla kullanılıyor. Ortama göre gruplamak isteyen ekip nasıl ilerler?",
+        "secenekler": [
+          "Araçların özel görevlerini sınıflandırma dışında bırakmak.",
+          "Farklı ölçütleri aynı başlıkta açıklamasız birleştirmek.",
+          "Atmosfer içi ve dışı hareket koşullarını ölçüt almalı.",
+          "Roket ve uçağı hızlarına göre ayırıp hareket ortamını ikinci ölçüt yapmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Ortam ölçütü aracın nerede hareket ettiğini temel alır.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-008",
+        "soru": "Bir deniz uçağı hem suya hem havaya ilişkin gruba yazılmış. Bu sınıflandırma neden tutarlı olabilir?",
+        "secenekler": [
+          "Sınıf sınırlarını ölçü veya özellik belirtmeden adlandırmak.",
+          "Araçları tek bir ölçüte göre sıralayıp çift gruptaki kaydı kaldırmak.",
+          "Kullanılan ölçütler farklıysa araç birden fazla sınıfa girebilir.",
+          "Ölçüt belirtmeden aracı tek gruba zorla yerleştirmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Sınıflandırmalar tek bir listeyle sınırlı değildir.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-009",
+        "soru": "Bir sınıflandırma ağacında “araçlar” altında önce “elektrikli”, sonra “su araçları” alt grubu konmuş. Yapı nasıl açıklığa kavuşur?",
+        "secenekler": [
+          "Ölçüt belirtmeden aracı tek gruba zorla yerleştirmek.",
+          "Her dalda kullanılan ölçütü ayrı başlıkla belirtmek.",
+          "Araçların özel görevlerini sınıflandırma dışında bırakmak.",
+          "Enerji kaynağı ile hareket ortamını aynı düzeyde alt başlıklar yapmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Farklı ölçütler aynı ağaçta karışırsa alt gruplar anlaşılmaz.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-010",
+        "soru": "Kamyon hem yük taşır hem karada gider. Öğrenci amaca göre sınıflandırma yapıyor. Hangi grup uygundur?",
+        "secenekler": [
+          "İşlevine göre yük taşıyan araçlar.",
+          "Ölçüt belirtmeden tek gruba yerleştirmek.",
+          "Farklı ölçütleri aynı başlıkta toplamak.",
+          "Özellik belirtmeden grupları adlandırmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Amaca göre sınıflandırmada hareket ortamı değil taşınan yük dikkate alınır.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-011",
+        "soru": "Balon ve uçak aynı ortamda hareket ediyor; nasıl farklılık gösterir?",
+        "secenekler": [
+          "Sınıf sınırlarını ölçü veya özellik belirtmeden adlandırmak.",
+          "Ölçüt belirtmeden aracı tek gruba zorla yerleştirmek.",
+          "Sınıflandırmayı araç adlarını ezberleme listesine çevirmek.",
+          "Uçak kanat ve ilerleme, balon sıcak havanın kaldırmasıyla yükselir."
+        ],
+        "dogru": 3,
+        "aciklama": "Aynı ortamda araçlar farklı hareket ilkeleri kullanabilir.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-012",
+        "soru": "Bir öğrenci metro ve otobüsü “toplu taşıma” olarak aynı gruba alıyor. Hangi ek sınıflandırma farkı gösterebilir?",
+        "secenekler": [
+          "Araçları gövde yapısına göre ayırıp sefer sıklığını aynı düzeye eklemek.",
+          "Farklı ölçütleri aynı başlıkta açıklamasız birleştirmek.",
+          "Hareket ortamı ölçütüyle raylı ve kara yolu ayrımı.",
+          "Sınıf sınırlarını ölçü veya özellik belirtmeden adlandırmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Amaç aynı olabilir; hareket biçimi farklıdır.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-013",
+        "soru": "Uydu haberleşme sağlıyor ama yolcu taşımıyor. Göreve göre sınıflandırma hangisidir?",
+        "secenekler": [
+          "Haberleşme veya gözlem görevi yapan uzay aracı.",
+          "Görünüşten hız, enerji veya kullanım amacını çıkarmak.",
+          "Ölçüt belirtmeden aracı tek gruba zorla yerleştirmek.",
+          "Uyduları hava ulaşımına, uçakları görev türüne göre sınıflandırmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Araç amacı, yolcu taşıma dışında özel görevler içerebilir.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-014",
+        "soru": "Bir sınıf araçları enerji kaynağına göre “yakıtlı ve elektrikli” diye ayırıyor; hibrit araç var. Hangi düzenleme gerekir?",
+        "secenekler": [
+          "Hibrit araçları ayrı başlığa koyup enerji kaynaklarıyla ilişkisini göstermemek.",
+          "Bir aracın birden fazla kullanım özelliği olamayacağını varsaymak.",
+          "Araçların özel görevlerini sınıflandırma dışında bırakmak.",
+          "Birden fazla enerji kaynağı kullanan araçlar için kesişen sınıf tanımlamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Bazı araçlar birden çok enerji kaynağı kullanabilir.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-015",
+        "soru": "Hava yastıklı tekne hem su hem düz kara üzerinde hareket ediyor. Hangi sınıflandırma özelliği bunu gösterir?",
+        "secenekler": [
+          "Hareket ölçütü belirtmeden aracı tek gruba yerleştirmek.",
+          "Aracın su ve kara gibi hareket ettiği ortama göre gruplama.",
+          "Farklı sınıflandırma ölçütlerini tek başlıkta karıştırmak.",
+          "Araçları özellikleri yerine adlarını ezberleme listesine çevirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Araç iki ortam için tasarlanmışsa iki ortam grubunda da incelenebilir.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-016",
+        "soru": "Bir araç listesindeki sınıfların her birine aynı araç düşüyor. Bu durum neyi düşündürür?",
+        "secenekler": [
+          "Sınıflandırmayı araç adlarını ezberleme listesine çevirmek.",
+          "Sınıf sınırlarını ölçü veya özellik belirtmeden adlandırmak.",
+          "Araçların özel görevlerini sınıflandırma dışında bırakmak.",
+          "Seçilen ölçütün grupları ayırt etmeye yetmediğini."
+        ],
+        "dogru": 3,
+        "aciklama": "Sınıflandırma ölçütü anlamlı farklılık oluşturmalıdır.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-017",
+        "soru": "Bir ekip araçları “küçük, orta, büyük” olarak ayırıyor. Bu grupları karşılaştırılabilir yapmak için ne eklemeli?",
+        "secenekler": [
+          "Farklı ölçütleri aynı başlıkta açıklamasız birleştirmek.",
+          "Boyutun hangi ölçüyle ve hangi sınırlarla belirlendiğini.",
+          "Ölçüt belirtmeden aracı tek gruba zorla yerleştirmek.",
+          "Araçların özel görevlerini sınıflandırma dışında bırakmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Sınıf etiketleri ölçülebilir aralıklara bağlanmalıdır.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-018",
+        "soru": "Helikopteri “kanatlı hava aracı” olarak sınıflandırmak isteyen öğrenci hangi özelliği dikkate almalı?",
+        "secenekler": [
+          "Dönen rotor kanatlarının kaldırma sağlamasını.",
+          "Görünüşten hız, enerji veya kullanım amacını çıkarmak.",
+          "Farklı ölçütleri aynı başlıkta açıklamasız birleştirmek.",
+          "Sınıf sınırlarını ölçü veya özellik belirtmeden adlandırmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Sınıflandırma, aracın çalışma özelliğine göre gerekçelendirilmelidir.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-019",
+        "soru": "Bir ulaşım posteri araçları yalnız dış görünüş renklerine göre gruplayıp çevre etkisini tartışıyor. Hangi sınıflandırma daha işlevli olur?",
+        "secenekler": [
+          "Enerji kaynağı veya kullanım amacını ölçüt seçmek.",
+          "Görünüşten hız, enerji veya kullanım amacını çıkarmak.",
+          "Sınıflandırmayı araç adlarını ezberleme listesine çevirmek.",
+          "Araçların özel görevlerini sınıflandırma dışında bırakmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Renk, çevresel etkiyi açıklayan anlamlı ölçüt değildir.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araclarini-siniflandirma-020",
+        "soru": "Ekip sınıflandırma sunumunda bir aracı iki kez yazmış. Bu tekrar hangi durumda sorun sayılmaz?",
+        "secenekler": [
+          "Araçların özel görevlerini sınıflandırma dışında bırakmak.",
+          "Her yazım farklı ve açık bir sınıflandırma ölçütüne bağlıysa.",
+          "Sınıflandırmayı araç adlarını ezberleme listesine çevirmek.",
+          "Çift yazımı sunum öncesi bir kopya kaydı silerek gidermek."
+        ],
+        "dogru": 1,
+        "aciklama": "Araç farklı yönlerden sınıflanabilir; ölçüt her defasında açık olmalıdır.",
+        "kazanim": "TT.8.Ç.1.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

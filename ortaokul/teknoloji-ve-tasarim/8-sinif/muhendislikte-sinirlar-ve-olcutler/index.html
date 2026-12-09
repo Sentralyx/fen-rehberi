@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">⚙️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Mühendislik Tasarımında Sınırlılıklar</h1></div>
       <p>Zaman, bütçe, mekân, kültür, malzeme ve güvenlik sınırlılıklarını ölçüte dönüştürüp çözüm seçeneklerini değerlendirir.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -134,9 +135,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -162,7 +174,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -436,6 +448,323 @@
     ],
     "dogru": 3,
     "aciklama": "Kültür, mekân ve güvenlik sınırları birlikte gözetilir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-001",
+        "soru": "Proje için yalnız iki haftalık süre var. Ekip sürenin tasarıma etkisini hangi ölçüte dönüştürmelidir?",
+        "secenekler": [
+          "Bir kısıta uymak için kullanıcı gereksinimini değerlendirme dışı bırakmak.",
+          "Kullanım alanı ve güvenlik koşulunu ürün bittikten sonra düşünmek.",
+          "Ölçülebilir hedef yerine “iyi” veya “uygun” ifadesini kullanmak.",
+          "Her prototip aşaması için tamamlanma tarihi ve süre belirlemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Zaman sınırı planlanabilir ve izlenebilir aşamalara çevrilir.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-002",
+        "soru": "Bir kuş evi tasarımı yağmur alan bölgeye kurulacak; kullanılabilir malzeme sınırlı. Hangi karar önceliklidir?",
+        "secenekler": [
+          "Bulunabilen malzemeyle suya dayanım ve bakım koşulunu sınamak.",
+          "Malzeme ve araç sınırını ekip becerisiyle karıştırmak.",
+          "Ölçülebilir hedef yerine “iyi” veya “uygun” ifadesini kullanmak.",
+          "Bir kısıta uymak için kullanıcı gereksinimini değerlendirme dışı bırakmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Malzeme sınırı, çevre ve işlev gereksinimleriyle birlikte değerlendirilir.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-003",
+        "soru": "Bir ekip bütçeyi aşan motorlu çözüm öneriyor. Hangi değerlendirme daha doğrudur?",
+        "secenekler": [
+          "Temel işlevi koruyan daha düşük maliyetli seçenekleri karşılaştırmak.",
+          "Bir kısıta uymak için kullanıcı gereksinimini değerlendirme dışı bırakmak.",
+          "Bütün koşulları aynı öncelikte sayıp karar vermemek.",
+          "Kullanım alanı ve güvenlik koşulunu ürün bittikten sonra düşünmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Bütçe, problemi çözmekten vazgeçmeyi değil alternatif aramayı gerektirir.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-004",
+        "soru": "Küçük bir sınıfta kullanılacak ürün masaya sığmıyor. Hangi ölçüt mekân sınırını somutlaştırır?",
+        "secenekler": [
+          "Bir kısıta uymak için kullanıcı gereksinimini değerlendirme dışı bırakmak.",
+          "En büyük dış ölçü ve gerekli kullanım boşluğunu belirlemek.",
+          "Sınırı yazmadan ekibin tahminiyle çözüme geçmek.",
+          "Ölçülebilir hedef yerine “iyi” veya “uygun” ifadesini kullanmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Mekân kısıtı sayısal boyut ve erişim alanıyla ifade edilir.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-005",
+        "soru": "Bir proje için yalnız geri dönüştürülebilir malzeme kullanılacak. Hangi araştırma üretim kararını destekler?",
+        "secenekler": [
+          "Kullanım alanı ve güvenlik koşulunu ürün bittikten sonra düşünmek.",
+          "Malzeme ve araç sınırını ekip becerisiyle karıştırmak.",
+          "Malzemenin dayanım, bulunabilirlik ve işlenme özellikleri.",
+          "Sınırı yazmadan ekibin tahminiyle çözüme geçmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Çevresel tercih teknik uygulanabilirlikle birlikte incelenmelidir.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-006",
+        "soru": "Bir ekip sesli uyarı öneriyor; ürün sessiz çalışma alanında kullanılacak. Hangi kısıt dikkate alınmalı?",
+        "secenekler": [
+          "Kullanım alanı ve güvenlik koşulunu ürün bittikten sonra düşünmek.",
+          "Ölçülebilir hedef yerine “iyi” veya “uygun” ifadesini kullanmak.",
+          "Kullanım çevresinin gürültü ve rahatsızlık sınırı.",
+          "Malzeme ve araç sınırını ekip becerisiyle karıştırmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Çevre ve kullanıcı koşulları uyarı biçimini belirler.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-007",
+        "soru": "Bir maket çok sağlam ancak taşınması için ağır. Hangi ölçütler arasında denge aranmalı?",
+        "secenekler": [
+          "Dayanım, toplam kütle ve taşıma kolaylığı.",
+          "Sınırları belirlemeden tahmine göre çözüm seçmek.",
+          "Güvenlik ve kullanım alanını ürün bitince incelemek.",
+          "Test ve düzeltme sürelerini plana dahil etmemek."
+        ],
+        "dogru": 0,
+        "aciklama": "Bir özelliği artırmak başka kullanım gereksinimini zayıflatabilir.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-008",
+        "soru": "Proje bütçesi 500 TL ile sınırlı; ekip fiyatları tahmin ederek malzeme seçiyor. Hangi adım gerekir?",
+        "secenekler": [
+          "Güncel maliyetleri toplayıp toplam bütçeyle karşılaştırmak.",
+          "Kullanım alanı ve güvenlik koşulunu ürün bittikten sonra düşünmek.",
+          "Sınırı yazmadan ekibin tahminiyle çözüme geçmek.",
+          "Malzeme ve araç sınırını ekip becerisiyle karıştırmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Bütçe sınırı gerçek fiyat verisiyle izlenmelidir.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-009",
+        "soru": "Bir ürün halka açık alanda kurulacak. Hangi sınır tasarım kararını etkiler?",
+        "secenekler": [
+          "Zaman planında test ve düzeltmeye yer ayırmamak.",
+          "Güvenli geçiş ve farklı kullanıcıların erişim alanı.",
+          "Kullanım alanı ve güvenlik koşulunu ürün bittikten sonra düşünmek.",
+          "İşlevi karşılamayan ucuz seçeneği bütçe başarısı saymak."
+        ],
+        "dogru": 1,
+        "aciklama": "Kamusal mekânda güvenlik ve erişilebilirlik temel kısıtlardır.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-010",
+        "soru": "Bir grup, çalışmayı üç haftada tamamlayacak ama öğretmen ara değerlendirme de istiyor. Hangi plan daha uygulanabilir?",
+        "secenekler": [
+          "Bir kısıta uymak için kullanıcı gereksinimini değerlendirme dışı bırakmak.",
+          "Bütün koşulları aynı öncelikte sayıp karar vermemek.",
+          "Ara teslimleri belirleyip prototip ve test için süre ayırmak.",
+          "Kullanım alanı ve güvenlik koşulunu ürün bittikten sonra düşünmek."
+        ],
+        "dogru": 2,
+        "aciklama": "İş planı ara kontrol ve yineleme zamanını içermelidir.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-011",
+        "soru": "İki tasarım da işlevi karşılıyor; biri kolay tamir ediliyor, diğeri ucuz üretiliyor. Seçim nasıl yapılmalı?",
+        "secenekler": [
+          "Zaman planında test ve düzeltmeye yer ayırmamak.",
+          "Bütün koşulları aynı öncelikte sayıp karar vermemek.",
+          "Öncelikli kullanıcı ve yaşam döngüsü ölçütlerine göre karşılaştırmak.",
+          "İşlevi karşılamayan ucuz seçeneği bütçe başarısı saymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Karar hangi değerin hedeflendiği açıkça belirtilerek verilir.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-012",
+        "soru": "Bir tasarım, erişilebilir araç gereçle üretilemiyor. Hangi alternatif doğru başlangıçtır?",
+        "secenekler": [
+          "Benzer işlevi sağlayan erişilebilir yöntem veya malzemeyi araştırmak.",
+          "Bütün koşulları aynı öncelikte sayıp karar vermemek.",
+          "Kullanım alanı ve güvenlik koşulunu ürün bittikten sonra düşünmek.",
+          "Sınırı yazmadan ekibin tahminiyle çözüme geçmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Kaynak sınırı çözüm biçimini değiştirir; problem ihtiyacı korunabilir.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-013",
+        "soru": "Bir okul projesinde kesici alet kullanımı sınırlı. Hangi yöntem güvenli ve uygulanabilir olur?",
+        "secenekler": [
+          "Sınırı yazmadan ekibin tahminiyle çözüme geçmek.",
+          "Malzeme ve araç sınırını ekip becerisiyle karıştırmak.",
+          "Bir kısıta uymak için kullanıcı gereksinimini değerlendirme dışı bırakmak.",
+          "Kesici gerektirmeyen malzeme veya öğretmen gözetimli işlem seçmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Güvenlik kısıtı üretim yöntemini belirler.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-014",
+        "soru": "Bir prototip suya dayanmalı, fakat bütçe pahalı kaplama almaya yetmiyor. Hangi karar gerekir?",
+        "secenekler": [
+          "Ölçülebilir hedef yerine “iyi” veya “uygun” ifadesini kullanmak.",
+          "Zaman planında test ve düzeltmeye yer ayırmamak.",
+          "Kullanım alanı ve güvenlik koşulunu ürün bittikten sonra düşünmek.",
+          "Uygun maliyetli alternatifleri küçük numunelerde sızdırmazlıkla denemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Kısıtlar arasında çözüm ararken test kanıtı kullanılır.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-015",
+        "soru": "Bir tasarımın ölçütü “kolay taşınır” olarak yazılmış. Hangi ifade daha gözlenebilirdir?",
+        "secenekler": [
+          "Ölçülebilir hedef yerine “iyi” veya “uygun” ifadesini kullanmak.",
+          "İşlevi karşılamayan ucuz seçeneği bütçe başarısı saymak.",
+          "Kullanım alanı ve güvenlik koşulunu ürün bittikten sonra düşünmek.",
+          "Ürünün bir öğrenci tarafından belirli mesafede rahatça taşınması."
+        ],
+        "dogru": 3,
+        "aciklama": "Gözlenebilir ölçüt değerlendirme ölçüsünü açıklar.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-016",
+        "soru": "Bir ekip renk seçimini yalnız moda eğilimine göre yapıyor; ürün görme güçlüğü olanlara da sunulacak. Hangi kısıt eklenmeli?",
+        "secenekler": [
+          "İşlevi karşılamayan ucuz seçeneği bütçe başarısı saymak.",
+          "Renk karşıtlığı ve renk dışı ayırt edici işaret kullanımı.",
+          "Kullanım alanı ve güvenlik koşulunu ürün bittikten sonra düşünmek.",
+          "Ölçülebilir hedef yerine “iyi” veya “uygun” ifadesini kullanmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Kullanıcı erişimi görsel tercihleri sınırlayan tasarım ölçütüdür.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-017",
+        "soru": "Bir proje mekânı, ürünü duvara sabitlemeye izin vermiyor. Hangi çözüm araştırılabilir?",
+        "secenekler": [
+          "Zaman planında test ve düzeltmeye yer ayırmamak.",
+          "Bağımsız durabilen veya zarar vermeyen geçici bağlantı seçenekleri.",
+          "Sınırı yazmadan ekibin tahminiyle çözüme geçmek.",
+          "Kullanım alanı ve güvenlik koşulunu ürün bittikten sonra düşünmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Mekân kullanım kuralı montaj biçimini etkiler.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-018",
+        "soru": "Ürün çok sayıda farklı vida gerektiriyor; okul atölyesinde sınırlı araç var. Hangi kısıt gözetilmelidir?",
+        "secenekler": [
+          "Zaman planında test ve düzeltmeye yer ayırmamak.",
+          "İşlevi karşılamayan ucuz seçeneği bütçe başarısı saymak.",
+          "Araç çeşitliliğini azaltan ortak bağlantı ve montaj yöntemi.",
+          "Ölçülebilir hedef yerine “iyi” veya “uygun” ifadesini kullanmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Üretim altyapısı uygulanabilirlik ölçütüdür.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-019",
+        "soru": "Bir ekip, “çevreye duyarlı olsun” hedefini ölçemiyor. Hangi ölçüte çevirebilir?",
+        "secenekler": [
+          "Sınırı yazmadan ekibin tahminiyle çözüme geçmek.",
+          "İşlevi karşılamayan ucuz seçeneği bütçe başarısı saymak.",
+          "Ölçülebilir hedef yerine “iyi” veya “uygun” ifadesini kullanmak.",
+          "Kullanılan malzeme miktarı ve tekrar kullanım sayısını kaydetmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Sınanabilir ölçüt hedefin gerçekleşmesini izlenebilir kılar.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-muhendislikte-sinirlar-ve-olcutler-020",
+        "soru": "Bir prototip, hedef maliyetin altında ama güvenlik testinde başarısız. Hangi karar önceliklidir?",
+        "secenekler": [
+          "İşlevi karşılamayan ucuz seçeneği bütçe başarısı saymak.",
+          "Güvenlik koşulunu sağlayan tasarımı yeniden geliştirip maliyeti tekrar hesaplamak.",
+          "Bütün koşulları aynı öncelikte sayıp karar vermemek.",
+          "Malzeme ve araç sınırını ekip becerisiyle karıştırmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Bütçe başarısı güvenlik gereksinimini ortadan kaldırmaz.",
+        "kazanim": "TT.8.C.3.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

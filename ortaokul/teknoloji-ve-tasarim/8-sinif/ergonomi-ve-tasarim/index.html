@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">📦</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Ergonomi ve Antropometri</h1></div>
       <p>Ergonomi kavramını, antropometriyle ilişkisini ve ürün tasarımında insana uygunluğun neden önemli olduğunu açıklar.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -133,9 +134,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -161,7 +173,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -435,6 +447,323 @@
     ],
     "dogru": 2,
     "aciklama": "Farklılık büyükse ayarlanabilirlik ve güvenlik birlikte aranır."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-ergonomi-ve-tasarim-001",
+        "soru": "Yeni bir çalışma masası yalnız yetişkin boyuna göre çizilmiş; ortaokul öğrencileri ayaklarını yere koyamıyor. Hangi veri tasarımı yönlendirir?",
+        "secenekler": [
+          "Kullanıcı verisini ölçmeden tasarım ölçüsü seçmek.",
+          "Farklı öğrenci gruplarının oturma ve masa yüksekliği ölçüleri.",
+          "Kullanım süresini ve tekrarlı hareketi değerlendirme dışında bırakmak.",
+          "Erişim güçlüğünü kullanıcı beceriksizliği olarak açıklamak."
+        ],
+        "dogru": 1,
+        "aciklama": "Antropometrik ölçüler kullanıcı bedenine uygun boyut seçimini destekler.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-002",
+        "soru": "Bir ürün ortalama el ölçüsüne göre yapılmış, küçük elli kullanıcılar düğmeye ulaşamıyor. Hangi yaklaşım kapsayıcılığı artırır?",
+        "secenekler": [
+          "Ürünü ortalama kullanıcı ölçüsüne göre sabitleyip uyumu varsaymak.",
+          "Bakım ve temizlik adımlarını tasarım kapsamına almamak.",
+          "Kullanıcı ölçü aralığını inceleyip düğmenin erişim yerini ayarlamak.",
+          "Erişim güçlüğünü kullanıcı beceriksizliği olarak açıklamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Tek bir ortalama ölçü bütün kullanıcıları temsil etmeyebilir.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-003",
+        "soru": "Bir sandalyenin yüksekliği uygun, fakat sırt desteği uzun oturuşta rahatsız ediyor. Ergonomik değerlendirmede ne eklenmeli?",
+        "secenekler": [
+          "Oturma süresi ve farklı bedenlerde sırt temasını gözlemek.",
+          "Kullanıcı verisini ölçmeden tasarım ölçüsü seçmek.",
+          "Farklı bedenlerde test yapmadan tek ölçüye karar vermek.",
+          "Ürünü ortalama kullanıcı ölçüsüne göre sabitleyip uyumu varsaymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Ergonomi ürün, görev, süre ve kullanıcı ilişkisini birlikte inceler.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-004",
+        "soru": "Bir mutfak aracı kavraması kolay ancak ıslak elde kayıyor. Tasarım ölçütü nasıl genişletilmelidir?",
+        "secenekler": [
+          "Kullanıcı verisini ölçmeden tasarım ölçüsü seçmek.",
+          "Kullanım süresini ve tekrarlı hareketi değerlendirme dışında bırakmak.",
+          "Tutma güvenliğini kuru ve ıslak kullanımda karşılaştırmak.",
+          "Sap yüzeyini pürüzlendirip ölçütü yalnız kuru elde denemek."
+        ],
+        "dogru": 2,
+        "aciklama": "Kullanım çevresi kavrama güvenliğini değiştirebilir.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-005",
+        "soru": "Bir okul sırası yüksekliği değiştirilebilir olarak tasarlanıyor. Hangi test ayar aralığını doğrular?",
+        "secenekler": [
+          "Kullanıcı verisini ölçmeden tasarım ölçüsü seçmek.",
+          "Farklı boydaki öğrencilerin çalışma duruşunu ölçmek.",
+          "Güvenliği ergonomik rahatlıktan ayrı düşünmek.",
+          "Farklı bedenlerde test yapmadan tek ölçüye karar vermek."
+        ],
+        "dogru": 1,
+        "aciklama": "Ayarlanabilir aralık kullanıcı ölçülerini kapsamalıdır.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-006",
+        "soru": "Bir ürünün tutacağı el bileğini sürekli büküyor. Hangi tasarım değişikliği daha uygundur?",
+        "secenekler": [
+          "Kullanım süresini ve tekrarlı hareketi değerlendirme dışında bırakmak.",
+          "Farklı bedenlerde test yapmadan tek ölçüye karar vermek.",
+          "Sap çapını büyütüp kullanım açısını aynı bırakmak.",
+          "Tutma açısını doğal bilek konumuna yaklaştırıp kullanımda denemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Eklem konumu ve tekrar eden hareket ergonomik yükü etkiler.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-007",
+        "soru": "Bir kapı kolu çocukların erişemeyeceği yükseklikte. Hangi çözüm güvenliği koruyup erişimi artırır?",
+        "secenekler": [
+          "Erişim güçlüğünü kullanıcı beceriksizliği olarak açıklamak.",
+          "Kullanıcıların erişim ölçülerini inceleyerek uygun yükseklik belirlemek.",
+          "Kapı kolunu sabit bırakıp kullanıcılara basamaklı tabure önermek.",
+          "Kullanım süresini ve tekrarlı hareketi değerlendirme dışında bırakmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Yükseklik kararı kullanıcı boyu ve kullanım amacıyla verilmelidir.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-008",
+        "soru": "Bir masa lambası gözü almadan çalışma alanını aydınlatmalı. Hangi gözlem yapılmalıdır?",
+        "secenekler": [
+          "Işığın masaya düşüşünü ve kullanıcının göz kamaşması bildirimini ölçmek.",
+          "Daha parlak ampul takıp çalışma alanındaki gölgeleri gözlemek.",
+          "Güvenliği ergonomik rahatlıktan ayrı düşünmek.",
+          "Kullanım süresini ve tekrarlı hareketi değerlendirme dışında bırakmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Aydınlatma hem görev alanında yeterli olmalı hem kamaşmayı azaltmalıdır.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-009",
+        "soru": "Bir kumanda düğmeleri sık yerleştirilmiş; kullanıcı yanlış tuşa basıyor. Hangi ergonomik ölçüt geliştirilmelidir?",
+        "secenekler": [
+          "Erişim güçlüğünü kullanıcı beceriksizliği olarak açıklamak.",
+          "Güvenliği ergonomik rahatlıktan ayrı düşünmek.",
+          "Parmak erişimi ve düğmeler arasındaki aralık.",
+          "Kullanım süresini ve tekrarlı hareketi değerlendirme dışında bırakmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Aralık ve erişim, hatalı basmayı etkiler.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-010",
+        "soru": "Bir iş istasyonunda araçlar uzakta olduğu için kullanıcı her seferinde ayağa kalkıyor. Hangi düzenleme uygundur?",
+        "secenekler": [
+          "Sık kullanılan araçları rahat erişim alanına yerleştirmek.",
+          "Kullanıcı verisini ölçmeden tasarım ölçüsü seçmek.",
+          "Ürünü ortalama kullanıcı ölçüsüne göre sabitleyip uyumu varsaymak.",
+          "Bakım ve temizlik adımlarını tasarım kapsamına almamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Erişim alanı hareket yükünü ve işi tamamlama süresini etkiler.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-011",
+        "soru": "Bir koltuk tasarımcısı yalnız fotoğrafa bakarak rahatlığı değerlendiriyor. Hangi yöntem daha güvenilir olur?",
+        "secenekler": [
+          "Bakım ve temizlik adımlarını tasarım kapsamına almamak.",
+          "Ürünü ortalama kullanıcı ölçüsüne göre sabitleyip uyumu varsaymak.",
+          "Kullanıcıların gerçek görevde oturuşunu ve zorlandığı noktaları gözlemek.",
+          "Koltuk kumaşını farklı renklerde sunup tercih anketi yapmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Görünüş, beden uyumu ve kullanım rahatlığını tek başına göstermez.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-012",
+        "soru": "Bir ürün küçük kullanıcıya uygun, büyük kullanıcıda hareketi kısıtlıyor. Hangi çözüm düşünülmelidir?",
+        "secenekler": [
+          "Erişim güçlüğünü kullanıcı beceriksizliği olarak açıklamak.",
+          "Ürünü ortalama kullanıcı ölçüsüne göre sabitleyip uyumu varsaymak.",
+          "Ölçü aralığını kapsayan ayar veya alternatif boyut geliştirmek.",
+          "Bakım ve temizlik adımlarını tasarım kapsamına almamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Kullanıcı çeşitliliği tasarım aralığıyla karşılanabilir.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-013",
+        "soru": "Bir öğrenci uzun süre yazarken kalemini sıkıca kavrıyor ve eli yoruluyor. Hangi veri ergonomi kararını destekler?",
+        "secenekler": [
+          "Farklı bedenlerde test yapmadan tek ölçüye karar vermek.",
+          "Erişim güçlüğünü kullanıcı beceriksizliği olarak açıklamak.",
+          "Güvenliği ergonomik rahatlıktan ayrı düşünmek.",
+          "Kavrama çapı, basınç noktası ve yazma süresini birlikte gözlemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Yorgunluğun kaynağı kullanım sürecinde ölçülmelidir.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-014",
+        "soru": "Bir ayakkabı bağlama aparatı kolay takılıyor ama yürürken takılma riski yaratıyor. Hangi ölçüt önceliklidir?",
+        "secenekler": [
+          "Güvenliği ergonomik rahatlıktan ayrı düşünmek.",
+          "Hareket sırasında güvenli bağlantı ve serbest adım.",
+          "Kullanıcı verisini ölçmeden tasarım ölçüsü seçmek.",
+          "Ürünü ortalama kullanıcı ölçüsüne göre sabitleyip uyumu varsaymak."
+        ],
+        "dogru": 1,
+        "aciklama": "İşlev kolaylığı güvenli kullanım koşuluyla birlikte değerlendirilmelidir.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-015",
+        "soru": "Bir öğrenci ekrana bakarken boynunu öne eğiyor. Ergonomik düzenlemede hangi ilişki gözden geçirilmeli?",
+        "secenekler": [
+          "Kullanım süresini ve tekrarlı hareketi değerlendirme dışında bırakmak.",
+          "Güvenliği ergonomik rahatlıktan ayrı düşünmek.",
+          "Ekran parlaklığıyla klavye rengini birlikte değiştirip kullanıcıya sormak.",
+          "Ekran yüksekliği, görüş açısı ve oturma duruşu."
+        ],
+        "dogru": 3,
+        "aciklama": "Ekran yerleşimi boyun ve göz yükünü etkiler.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-016",
+        "soru": "Bir mutfak robotunun kapağı temizlenmek için zor sökülüyor. Ergonomi hangi kullanım aşamasını da kapsar?",
+        "secenekler": [
+          "Temizlik ve bakım sırasında parçaya erişimi.",
+          "Bakım ve temizlik adımlarını tasarım kapsamına almamak.",
+          "Erişim güçlüğünü kullanıcı beceriksizliği olarak açıklamak.",
+          "Farklı bedenlerde test yapmadan tek ölçüye karar vermek."
+        ],
+        "dogru": 0,
+        "aciklama": "Kullanıcı uyumu kullanımın yanında bakım adımlarını da içerir.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-017",
+        "soru": "Bir ürün, eldivenle çalışan kullanıcı için tasarlanıyor. Hangi ölçü doğrudan test edilmelidir?",
+        "secenekler": [
+          "Eldivenli elde tutuş ve düğmelere erişimi sınamak.",
+          "Uzun kullanımda tekrarlı el hareketlerini dışlamak.",
+          "Tek beden ölçüsüne göre tasarlayıp uyumu varsaymak.",
+          "Farklı el ölçülerini prototipte denememek."
+        ],
+        "dogru": 0,
+        "aciklama": "Kullanılan ekipman el ve erişim ölçülerini değiştirir.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-018",
+        "soru": "Bir okul çantası yükü iki omuz arasında dengesiz dağıtıyor. Hangi değerlendirme yararlıdır?",
+        "secenekler": [
+          "Güvenliği ergonomik rahatlıktan ayrı düşünmek.",
+          "Taşıma sırasında basınç ve yük dağılımını farklı bedenlerde incelemek.",
+          "Kullanım süresini ve tekrarlı hareketi değerlendirme dışında bırakmak.",
+          "Çanta askılarını eşit uzunlukta yapıp taşıma süresini kaydetmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Taşıma konforu ağırlık kadar yükün dağılımına bağlıdır.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-019",
+        "soru": "Bir sandalye ayakları zemine tam değmediğinde kullanıcı öne kayıyor. Hangi ölçü düzenlenmelidir?",
+        "secenekler": [
+          "Güvenliği ergonomik rahatlıktan ayrı düşünmek.",
+          "Ayak uzunluğunu artırıp oturma yüksekliğini aynı bırakmak.",
+          "Kullanıcı verisini ölçmeden tasarım ölçüsü seçmek.",
+          "Oturma yüksekliğini kullanıcının bacak ve ayak ölçülerine göre ayarlamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Ayak desteği ve oturma yüksekliği duruşu etkiler.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomi-ve-tasarim-020",
+        "soru": "Ekip ergonomik ürününü yalnız bir kullanıcıda denemiş. Sonuçları genellemeden önce ne yapmalıdır?",
+        "secenekler": [
+          "Bakım ve temizlik adımlarını tasarım kapsamına almamak.",
+          "Erişim güçlüğünü kullanıcı beceriksizliği olarak açıklamak.",
+          "Kullanım süresini ve tekrarlı hareketi değerlendirme dışında bırakmak.",
+          "Farklı beden ve kullanım alışkanlıklarından örnek kullanıcılarla test etmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Tek kullanıcı bütün hedef kitlenin ölçü ve gereksinimini temsil etmez.",
+        "kazanim": "TT.8.C.2.1, TT.8.C.2.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

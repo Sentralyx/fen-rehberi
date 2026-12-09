@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">📣</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Kurumsal Kimlik ve Pazarlama Analizi</h1></div>
       <p>Bir kurumun kurumsal kimlik çalışmalarını, hedef kitlesini ve pazarlama tekniklerini gözlenebilir kanıtlarla analiz eder.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -154,9 +155,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -182,7 +194,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -456,6 +468,323 @@
     ],
     "dogru": 0,
     "aciklama": "Yenileme, tanınırlık ve özgünlüğü koruyup kullanıcıyla sınanmalıdır."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-001",
+        "soru": "Bir okul kulübü logosunda her afişte farklı yazı tipi ve renk kullanıyor. Kimlik algısını güçlendirmek için ne yapmalı?",
+        "secenekler": [
+          "Benzer kurum işaretini küçük değişiklikle yeniden kullanmak.",
+          "Hedef kitleyi araştırmadan aynı dili her kanala taşımak.",
+          "Her materyalde farklı renk, yazı ve işaret kullanmak.",
+          "Tekrarlanan renk, yazı ve logo kullanımını ortak kurala bağlamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Tutarlılık kurumun farklı temas noktalarında tanınmasını sağlar.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-002",
+        "soru": "Bir kafe yeni logosunu beğendi ancak menüde okunmuyor. Marka çalışmasında hangi kanıt önceliklidir?",
+        "secenekler": [
+          "Marka vaadini ürünün gerçek performansından bağımsız kurmak.",
+          "Logonun kişisel beğenisini kullanıcı deneyimi yerine koymak.",
+          "Menüyü kullanan kişilerin adı ve bilgiyi ne kadar kolay bulduğu.",
+          "Kullanıcı verisini örneklem koşulunu açıklamadan genellemek."
+        ],
+        "dogru": 2,
+        "aciklama": "Görsel beğeni kadar kullanım ortamında okunabilirlik de önemlidir.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-003",
+        "soru": "Bir kurum hedef kitlesini gençler olarak belirledi fakat iletişimi yalnız resmî yazışma diliyle yürütüyor. Hangi analiz gerekir?",
+        "secenekler": [
+          "Hedef kitlenin hangi kanalları ve anlatım biçimlerini kullandığını incelemek.",
+          "Hedef kitleyi araştırmadan aynı dili her kanala taşımak.",
+          "Kimlik kurallarını uygulayan ekip ve dosyaları tanımlamamak.",
+          "Benzer kurum işaretini küçük değişiklikle yeniden kullanmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Kurumsal kimlik, kullanıcıların iletişim koşullarına uygun olmalıdır.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-004",
+        "soru": "Bir ürünün ambalajı, reklamı ve satış noktası farklı vaatlerde bulunuyor. Hangi karar marka güvenini destekler?",
+        "secenekler": [
+          "Benzer kurum işaretini küçük değişiklikle yeniden kullanmak.",
+          "Ürün deneyimiyle tüm iletişimlerdeki vaadi aynı temele dayandırmak.",
+          "Her materyalde farklı renk, yazı ve işaret kullanmak.",
+          "Kimlik kurallarını uygulayan ekip ve dosyaları tanımlamamak."
+        ],
+        "dogru": 1,
+        "aciklama": "Marka algısı ürün deneyimi ve kurumsal iletişimin tutarlılığıyla oluşur.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-005",
+        "soru": "Bir dernek logosu başka bir kurumun işaretine çok benziyor. Hedef kitleyle karışıklığı önlemek için ne yapılmalı?",
+        "secenekler": [
+          "Logonun kişisel beğenisini kullanıcı deneyimi yerine koymak.",
+          "Ayırt edici biçim ve renk kararları geliştirip farklı kullanıcılarla sınamak.",
+          "Her materyalde farklı renk, yazı ve işaret kullanmak.",
+          "Marka vaadini ürünün gerçek performansından bağımsız kurmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Özgün ve ayırt edilir işaret kurumların karıştırılmasını azaltır.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-006",
+        "soru": "Bir şirket “çevre dostu” mesajı veriyor ancak ambalajı gereksiz katmanlardan oluşuyor. Hangi analiz daha anlamlıdır?",
+        "secenekler": [
+          "Marka vaadini ürünün gerçek performansından bağımsız kurmak.",
+          "Logonun kişisel beğenisini kullanıcı deneyimi yerine koymak.",
+          "Mesajı ambalajın malzeme ve atık özellikleriyle karşılaştırmak.",
+          "Tanınmayı ürün değerinin anlaşıldığına dair yeterli kanıt saymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Kurumsal iddia ürün ve uygulamadaki kanıtla uyumlu olmalıdır.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-007",
+        "soru": "İki marka benzer renk kullanıyor; kullanıcılar birini diğeri sanıyor. Hangi test yararlıdır?",
+        "secenekler": [
+          "Hedef kitleyi araştırmadan aynı dili her kanala taşımak.",
+          "Logoları kısa süre gösterip katılımcılardan hangi kurumu hatırladıklarını sormak.",
+          "Her materyalde farklı renk, yazı ve işaret kullanmak.",
+          "Tanınmayı ürün değerinin anlaşıldığına dair yeterli kanıt saymak."
+        ],
+        "dogru": 1,
+        "aciklama": "Hatırlama ve ayırt etme testi kimlik işaretinin etkisini ölçer.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-008",
+        "soru": "Bir okul kulübü, afişlerde logosunu çok küçük kullanıyor. İşaretin tanınmasını artırmak için ne kontrol edilmeli?",
+        "secenekler": [
+          "Her materyalde farklı renk, yazı ve işaret kullanmak.",
+          "Marka vaadini ürünün gerçek performansından bağımsız kurmak.",
+          "Kullanıcı verisini örneklem koşulunu açıklamadan genellemek.",
+          "Farklı boyutlarda okunurluk ve görünürlük denemesi yapmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Logo değişik ortamlarda da seçilebilir olmalıdır.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-009",
+        "soru": "Marka adı hedef kitle tarafından doğru telaffuz edilemiyor. Hangi karar veriye dayanır?",
+        "secenekler": [
+          "Her materyalde farklı renk, yazı ve işaret kullanmak.",
+          "Kullanıcılarla adın okunma ve hatırlanma denemesini yapmak.",
+          "Hedef kitleyi araştırmadan aynı dili her kanala taşımak.",
+          "Tanınmayı ürün değerinin anlaşıldığına dair yeterli kanıt saymak."
+        ],
+        "dogru": 1,
+        "aciklama": "Adın hatırlanması ve söylenmesi marka erişimini etkiler.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-010",
+        "soru": "Bir kurum, kimlik kılavuzunda renk kodlarını ve boşluk kurallarını yazdı ancak ekipler farklı sürüm kullanıyor. Ne eklenmelidir?",
+        "secenekler": [
+          "Marka vaadini ürünün gerçek performansından bağımsız kurmak.",
+          "Logonun kişisel beğenisini kullanıcı deneyimi yerine koymak.",
+          "Güncel dosyanın sorumlusunu ve paylaşım yerini belirlemek.",
+          "Kullanıcı verisini örneklem koşulunu açıklamadan genellemek."
+        ],
+        "dogru": 2,
+        "aciklama": "Kuralın uygulanması için doğru varlıkların erişilebilir ve güncel olması gerekir.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-011",
+        "soru": "Bir okulun sosyal medya tonu samimi, resmî yazıları ise anlaşılmaz derecede teknik. Kimlikte hangi unsur tutarsız?",
+        "secenekler": [
+          "Kurumun kullandığı dil ve iletişim üslubu.",
+          "Başka kurumun işaretini ufakça değiştirmek.",
+          "Tanınmayı ürün değerinin kanıtı saymak.",
+          "Materyallerde renk ve yazı kullanımını sık değiştirmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Kurumsal kimlik görsel öğeler kadar dili de kapsar.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-012",
+        "soru": "Bir ürün yeni hedef kitleye açılıyor; önceki renk sistemi uzaktan seçilemiyor. Ne yapılmalı?",
+        "secenekler": [
+          "Farklı ortam ve kullanıcılarla kontrastı test edip sistemi güncellemek.",
+          "Tanınmayı ürün değerinin anlaşıldığına dair yeterli kanıt saymak.",
+          "Her materyalde farklı renk, yazı ve işaret kullanmak.",
+          "Benzer kurum işaretini küçük değişiklikle yeniden kullanmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Görsel karar hedef kitle ve kullanım bağlamıyla sınanmalıdır.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-013",
+        "soru": "Marka araştırmasında kullanıcılar logoyu tanıyor ama ürünün ne sunduğunu çıkaramıyor. Hangi öge yetersiz olabilir?",
+        "secenekler": [
+          "Logonun kişisel beğenisini kullanıcı deneyimi yerine koymak.",
+          "İşlev veya değer önerisini açıklayan ad ve iletişim mesajı.",
+          "Marka vaadini ürünün gerçek performansından bağımsız kurmak.",
+          "Kullanıcı verisini örneklem koşulunu açıklamadan genellemek."
+        ],
+        "dogru": 1,
+        "aciklama": "Tanınma, ürünün sunduğu değerin anlaşılmasıyla aynı şey değildir.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-014",
+        "soru": "Bir kurumun sloganı hızlı teslimat vadediyor; kayıtlar teslim süresinin sık aşıldığını gösteriyor. Hangi yaklaşım uygundur?",
+        "secenekler": [
+          "Kullanıcı verisini örneklem koşulunu açıklamadan genellemek.",
+          "Marka vaadini ürünün gerçek performansından bağımsız kurmak.",
+          "Önce hizmeti iyileştirip kanıtlanabilir vaadi belirlemek.",
+          "Logonun kişisel beğenisini kullanıcı deneyimi yerine koymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Marka sözü gerçek hizmet performansını yansıtmalıdır.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-015",
+        "soru": "Bir tasarım ekibi yeni logo alternatiflerini yalnız kendi üyeleriyle değerlendiriyor. Hangi grup da testte yer almalı?",
+        "secenekler": [
+          "Logonun kişisel beğenisini kullanıcı deneyimi yerine koymak.",
+          "Benzer kurum işaretini küçük değişiklikle yeniden kullanmak.",
+          "Hedef kitleyi araştırmadan aynı dili her kanala taşımak.",
+          "Logonun hitap ettiği kullanıcılar ve kurumu ilk kez gören kişiler."
+        ],
+        "dogru": 3,
+        "aciklama": "Hedef kullanıcıların algısı tasarımın tanınma ve anlaşılma düzeyini gösterir.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-016",
+        "soru": "Bir kurumun görsel kimliği doğru ancak tüm şubelerde tabelalar farklı oranla basılmış. Sorunun kaynağı nedir?",
+        "secenekler": [
+          "Tanınmayı ürün değerinin anlaşıldığına dair yeterli kanıt saymak.",
+          "Her materyalde farklı renk, yazı ve işaret kullanmak.",
+          "Kimlik kurallarını uygulayan ekip ve dosyaları tanımlamamak.",
+          "Dosya ve uygulama standartlarının üreticilere tutarlı aktarılmaması."
+        ],
+        "dogru": 3,
+        "aciklama": "Ölçek ve kullanım talimatı ortak standartla korunabilir.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-017",
+        "soru": "Bir marka, rakibinin renklerini ve sloganını benzer biçimde kullanmaya başladı. Hangi sonuç doğabilir?",
+        "secenekler": [
+          "Logonun kişisel beğenisini kullanıcı deneyimi yerine koymak.",
+          "Kimlik kurallarını uygulayan ekip ve dosyaları tanımlamamak.",
+          "Marka vaadini ürünün gerçek performansından bağımsız kurmak.",
+          "Kaynakların karışması ve marka ayırt ediciliğinin azalması."
+        ],
+        "dogru": 3,
+        "aciklama": "Taklit, kullanıcıda karışıklık yaratabilir ve kurumsal özgünlüğü zayıflatır.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-018",
+        "soru": "Bir anket, kullanıcıların kurumu güvenilir bulduğunu söylüyor; ancak sorular yalnız mevcut müşterilere sorulmuş. Sonuç nasıl raporlanmalı?",
+        "secenekler": [
+          "Bulguların mevcut müşterileri temsil ettiği belirtilip yeni gruplar da araştırılmalı.",
+          "Logonun kişisel beğenisini kullanıcı deneyimi yerine koymak.",
+          "Marka vaadini ürünün gerçek performansından bağımsız kurmak.",
+          "Hedef kitleyi araştırmadan aynı dili her kanala taşımak."
+        ],
+        "dogru": 0,
+        "aciklama": "Örneklem, sonucu hangi kullanıcılar için yorumlayabileceğimizi belirler.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-019",
+        "soru": "Bir kurum logosunu koyu zeminli afişte kullanınca bazı çizgiler kayboluyor. Hangi çözüm kimlik bütünlüğünü korur?",
+        "secenekler": [
+          "Kılavuza uygun açık-koyu sürüm hazırlayıp kontrastı sınamak.",
+          "Tanınmayı ürün değerinin anlaşıldığına dair yeterli kanıt saymak.",
+          "Kullanıcı verisini örneklem koşulunu açıklamadan genellemek.",
+          "Logonun kişisel beğenisini kullanıcı deneyimi yerine koymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Farklı zeminler için tanımlı sürümler okunurluğu korur.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-kurumsal-kimlik-ve-marka-020",
+        "soru": "Bir marka, kullanıcı şikâyetlerini görmezden geliyor fakat yeni reklamda güven vadediyor. Kimlik analizinde hangi veri karşılaştırılmalı?",
+        "secenekler": [
+          "Kullanıcı verisini örneklem koşulunu açıklamadan genellemek.",
+          "Kimlik kurallarını uygulayan ekip ve dosyaları tanımlamamak.",
+          "Kullanıcı deneyimi ve marka iletişiminde verilen güven sözünü.",
+          "Benzer kurum işaretini küçük değişiklikle yeniden kullanmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Algılanan marka, iletişim vaadiyle yaşanan deneyimin birlikte değerlendirilmesini gerektirir.",
+        "kazanim": "TT.8.B.2.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🚆</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Farklı Ortamlarda Çalışan Araç Tasarımı</h1></div>
       <p>Kara, su, hava ve uzaydan en az ikisinde çalışabilecek bir araç fikrini koşulları gözeterek tasarlayıp çizer.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -134,9 +135,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -162,7 +174,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -436,6 +448,323 @@
     ],
     "dogru": 1,
     "aciklama": "Sorun kaldırma ile ağırlık dengesidir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-001",
+        "soru": "Bir kara-su aracı taslağında tekerlekler su içindeyken gövdeye çarpıyor. Hangi tasarım kararı geçişi iyileştirebilir?",
+        "secenekler": [
+          "Gerçek suya elektronik cihaz koyarak ilk denemeyi yapmak.",
+          "Yük ve denge sorunlarını yalnız gövde görünüşüyle çözmeye çalışmak.",
+          "Geçişteki parça hareketini çizim ve test dışında bırakmak.",
+          "Tekerleklerin katlanma veya konum değiştirme yolunu çizmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Ortam değişirken hareket parçalarının çakışması çözülmelidir.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-002",
+        "soru": "Bir amfibi model suda yana yatıyor. Hangi test denge sorununu açıklamaya yardım eder?",
+        "secenekler": [
+          "Yükün gövdeye farklı noktalarda yerleştirilmesini karşılaştırmak.",
+          "Gerçek suya elektronik cihaz koyarak ilk denemeyi yapmak.",
+          "Bir ortamda alınan sonucu diğerine doğrudan aktarmak.",
+          "Maketin başarısını gerçek araç güvenliği kanıtı saymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Yük dağılımı ve kaldırma dengesi yana yatmayı etkileyebilir.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-003",
+        "soru": "Kara-su aracının gövdesine su giriyor. Üretim planında hangi aşama önce güçlendirilmelidir?",
+        "secenekler": [
+          "Gövde birleşimlerini sızdırmazlık testine göre düzenlemek.",
+          "Sızdırmazlık ve devrilme riskini prototip tamamlanınca düşünmek.",
+          "Her ortama ayrı parça ekleyip toplam kütleyi ölçmemek.",
+          "Maketin başarısını gerçek araç güvenliği kanıtı saymak."
+        ],
+        "dogru": 0,
+        "aciklama": "Su geçişini azaltmak iki ortamlı kullanımın temel gereğidir.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-004",
+        "soru": "Bir ekip kara-su modeline hem tekerlek hem palet ekliyor; ağırlık artıyor. Hangi karar uygundur?",
+        "secenekler": [
+          "Her ortama ayrı parça ekleyip toplam kütleyi ölçmemek.",
+          "Bir ortamda alınan sonucu diğerine doğrudan aktarmak.",
+          "Yük ve denge sorunlarını yalnız gövde görünüşüyle çözmeye çalışmak.",
+          "Her ortamda gerekli hareket parçasını belirleyip gereksiz parçayı azaltmak."
+        ],
+        "dogru": 3,
+        "aciklama": "İki ortamın koşulu işlev gerektirir; fazladan parça dengeyi bozabilir.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-005",
+        "soru": "Model suda yüzüyor ancak kıyıdaki rampaya çıkamıyor. Hangi tasarım özelliği test edilmeli?",
+        "secenekler": [
+          "Sızdırmazlık ve devrilme riskini prototip tamamlanınca düşünmek.",
+          "Tekerlek veya paletin zemine tutunması ve geçiş açısı.",
+          "Yük ve denge sorunlarını yalnız gövde görünüşüyle çözmeye çalışmak.",
+          "İki ortamın hareket koşullarını aynı kabul etmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Ortam değişimi hem yüzmeyi hem karadaki hareketi gerektirir.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-006",
+        "soru": "Bir araç hem su hem hava ortamında çalışacak. Tasarım ekibi hangi iki gereksinimi ayrı yazmalı?",
+        "secenekler": [
+          "Her ortama ayrı parça ekleyip toplam kütleyi ölçmemek.",
+          "İki ortamın hareket koşullarını aynı kabul etmek.",
+          "Suda kaldırma-sızdırmazlık, havada denge ve yön kontrolü.",
+          "Sızdırmazlık ve devrilme riskini prototip tamamlanınca düşünmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Her ortam farklı kuvvet ve güvenlik koşulu getirir.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-007",
+        "soru": "Kara-su modelinde elektronik motor var. Su testinde hangi güvenlik yaklaşımı kullanılmalıdır?",
+        "secenekler": [
+          "Gerçek suya elektronik cihaz koyarak ilk denemeyi yapmak.",
+          "İki ortamın hareket koşullarını aynı kabul etmek.",
+          "Elektroniği sudan uzak tutup güvenli, öğretmen gözetimli model denemek.",
+          "Sızdırmazlık ve devrilme riskini prototip tamamlanınca düşünmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Ders modelinde elektrikli parçaları suya maruz bırakmak risklidir.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-008",
+        "soru": "Bir çizimde aracın iki ortamda da hareket edeceği yazıyor; hangi geçiş mekanizması gösterilmemiş?",
+        "secenekler": [
+          "Geçişteki parça hareketini çizim ve test dışında bırakmak.",
+          "Hareket parçalarının ne zaman açılıp kapanacağı veya yön değiştireceği.",
+          "Sızdırmazlık ve devrilme riskini prototip tamamlanınca düşünmek.",
+          "Yük ve denge sorunlarını yalnız gövde görünüşüyle çözmeye çalışmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Geçiş biçimi açıkça çizilmedikçe işlev anlaşılamaz.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-009",
+        "soru": "Suya uygun geniş gövde karada dar kapıdan geçmiyor. Hangi tasarım uzlaşması denenebilir?",
+        "secenekler": [
+          "Açılır-kapanır yan parçayla suda genişliği, karada geçişi dengelemek.",
+          "Gerçek suya elektronik cihaz koyarak ilk denemeyi yapmak.",
+          "Geçişteki parça hareketini çizim ve test dışında bırakmak.",
+          "Her ortama ayrı parça ekleyip toplam kütleyi ölçmemek."
+        ],
+        "dogru": 0,
+        "aciklama": "Ortam gerekleri çatıştığında ortak veya değişen parça çözüm olabilir.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-010",
+        "soru": "Kara testinde model ilerliyor fakat dönüşte devriliyor. Hangi ölçüm tasarım kararını destekler?",
+        "secenekler": [
+          "Gerçek suya elektronik cihaz koyarak ilk denemeyi yapmak.",
+          "Yük ve denge sorunlarını yalnız gövde görünüşüyle çözmeye çalışmak.",
+          "Dönüş hızı, gövde genişliği ve yük dağılımını birlikte kaydetmek.",
+          "Geçişteki parça hareketini çizim ve test dışında bırakmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Denge koşulu yalnız düz ilerlemede ölçülmemelidir.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-011",
+        "soru": "Bir grup modeli büyük su dolu havuzda denemek istiyor; elektronik bağlantılar korunmamış. Hangi alternatif güvenlidir?",
+        "secenekler": [
+          "Bir ortamda alınan sonucu diğerine doğrudan aktarmak.",
+          "Geçişteki parça hareketini çizim ve test dışında bırakmak.",
+          "İki ortamın hareket koşullarını aynı kabul etmek.",
+          "Sığ tepsi içinde elektriksiz, küçük ölçekli yüzme modeli kullanmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Ders etkinliğinde su ve elektrik bileşenleri ayrılmalıdır.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-012",
+        "soru": "Model suda yüzüyor; ancak yük eklendiğinde su çizgisi yükseliyor. Hangi kapasite bilgisi belirlenmeli?",
+        "secenekler": [
+          "Maketin başarısını gerçek araç güvenliği kanıtı saymak.",
+          "Güvenli taşıma yükünü denge ve gövde payıyla birlikte test etmek.",
+          "Her ortama ayrı parça ekleyip toplam kütleyi ölçmemek.",
+          "Sızdırmazlık ve devrilme riskini prototip tamamlanınca düşünmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Yükselme ve devrilme sınırı yük kapasitesini belirler.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-013",
+        "soru": "Ekip suya dayanıklı ama geri dönüşümü zor malzeme seçti. Hangi değerlendirme daha dengelidir?",
+        "secenekler": [
+          "Sızdırmazlık, ağırlık, geri dönüşüm ve kullanım ömrünü karşılaştırmak.",
+          "Yük ve denge sorunlarını yalnız gövde görünüşüyle çözmeye çalışmak.",
+          "Bir ortamda alınan sonucu diğerine doğrudan aktarmak.",
+          "İki ortamın hareket koşullarını aynı kabul etmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Malzeme seçimi birden fazla kullanım ve çevre ölçütü içerir.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-014",
+        "soru": "Kara-su prototipi bir kez kıyıya çıktı; ekip geçişi başarılı ilan etti. Hangi doğrulama gerekir?",
+        "secenekler": [
+          "Gerçek suya elektronik cihaz koyarak ilk denemeyi yapmak.",
+          "Farklı zemin ve su koşullarında tekrarlı geçiş denemeleri.",
+          "İki ortamın hareket koşullarını aynı kabul etmek.",
+          "Yük ve denge sorunlarını yalnız gövde görünüşüyle çözmeye çalışmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Bir geçiş denemesi bütün koşulları doğrulamaz.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-015",
+        "soru": "Araçta pervane su içinde, fakat karada yere sürtünüyor. Hangi düzenleme uygun?",
+        "secenekler": [
+          "Bir ortamda alınan sonucu diğerine doğrudan aktarmak.",
+          "Sızdırmazlık ve devrilme riskini prototip tamamlanınca düşünmek.",
+          "Pervaneyi karada koruyan veya sudayken devreye alan mekanizma.",
+          "Gerçek suya elektronik cihaz koyarak ilk denemeyi yapmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Parçalar ortam değişince güvenli konum almalıdır.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-016",
+        "soru": "Bir ekip önce gövdeyi, sonra hareket parçasını tasarlıyor; ikisi birleşmiyor. Hangi çalışma biçimi yararlı olur?",
+        "secenekler": [
+          "Gerçek suya elektronik cihaz koyarak ilk denemeyi yapmak.",
+          "Sızdırmazlık ve devrilme riskini prototip tamamlanınca düşünmek.",
+          "Gövde ve hareket sisteminin ölçülerini ortak çizimde birlikte planlamak.",
+          "Bir ortamda alınan sonucu diğerine doğrudan aktarmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Alt sistemler baştan birlikte düzenlenirse çakışma azalır.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-017",
+        "soru": "İki ortamda çalışacak ürün için hangi başarı tablosu hazırlanmalıdır?",
+        "secenekler": [
+          "Bir ortamda alınan sonucu diğerine doğrudan aktarmak.",
+          "Geçişteki parça hareketini çizim ve test dışında bırakmak.",
+          "Maketin başarısını gerçek araç güvenliği kanıtı saymak.",
+          "Her ortam için ayrı işlev, güvenlik ve geçiş ölçütleri."
+        ],
+        "dogru": 3,
+        "aciklama": "Bir ortamda başarılı olma diğer ortamı doğrulamaz.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-018",
+        "soru": "Model suya girdiğinde gövde içindeki hava cebi bir yana kayıyor. Hangi değişiklik test edilebilir?",
+        "secenekler": [
+          "Her ortama ayrı parça ekleyip toplam kütleyi ölçmemek.",
+          "Sızdırmazlık ve devrilme riskini prototip tamamlanınca düşünmek.",
+          "Yük ve denge sorunlarını yalnız gövde görünüşüyle çözmeye çalışmak.",
+          "İç bölme ve ağırlık merkezinin konumunu düzenlemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Hava boşluğu ve kütle dağılımı dengeyi etkileyebilir.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-019",
+        "soru": "Bir tasarım raporu, maketin gerçek taşıma aracı gibi güvenli olduğunu söylüyor. Hangi ifade doğru olur?",
+        "secenekler": [
+          "Maket seçilen ilkeleri gösterir; gerçek araç güvenliği ayrıca doğrulanmalıdır.",
+          "Bir ortamda alınan sonucu diğerine doğrudan aktarmak.",
+          "Gerçek suya elektronik cihaz koyarak ilk denemeyi yapmak.",
+          "Sızdırmazlık ve devrilme riskini prototip tamamlanınca düşünmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Küçük model, gerçek ölçekte taşıma kapasitesi kanıtı değildir.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-cok-ortamli-arac-tasarimi-020",
+        "soru": "Bir eskiz, kara ve su hareketini gösteriyor fakat ölçü ve etiket içermiyor. Hangi ekleme yapım kararını netleştirir?",
+        "secenekler": [
+          "Gerçek suya elektronik cihaz koyarak ilk denemeyi yapmak.",
+          "Yaklaşık ölçüler, malzemeler ve her ortamda çalışan parçaları etiketlemek.",
+          "Her ortama ayrı parça ekleyip toplam kütleyi ölçmemek.",
+          "Yük ve denge sorunlarını yalnız gövde görünüşüyle çözmeye çalışmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Açıklamalı çizim modelin nasıl üretileceğini ve çalışacağını anlatır.",
+        "kazanim": "TT.8.Ç.1.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

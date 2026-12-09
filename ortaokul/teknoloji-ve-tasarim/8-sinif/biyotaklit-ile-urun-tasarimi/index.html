@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🌿</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Biyotaklitle Soruna Çözüm Tasarlama</h1></div>
       <p>Günlük hayattaki bir sorunu seçip doğadaki bir ilkeden yararlanan ürün fikri geliştirir ve açıklamalı biçimde çizer.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -145,9 +146,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -173,7 +185,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -447,6 +459,323 @@
     ],
     "dogru": 2,
     "aciklama": "Güvenlik iddiası denemeden kurulamaz."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-001",
+        "soru": "Kütüphane kapısındaki rüzgâr kapıyı çarptırıyor. Biyotaklit tasarımına başlayan ekip hangi araştırma sorusunu sormalıdır?",
+        "secenekler": [
+          "Canlı örnekten parça koparıp tasarım malzemesi yapmak.",
+          "Doğada hareketi yavaşlatan veya dengeleyen hangi yapıdan öğrenebiliriz?",
+          "Doğal ilkeyi açıklamadan benzer biçimi ürüne eklemek.",
+          "Canlının görünüşünü çizip kullanıcı sorununu belirtmemek."
+        ],
+        "dogru": 1,
+        "aciklama": "Sorundan doğaya yaklaşımı ihtiyaca karşılık veren doğal ilkeyi araştırır.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-002",
+        "soru": "Bir öğrenci, yağmur suyunun çantaya girmesini önlemek istiyor. Doğadaki örneği bulduktan sonra ilk ne yapmalı?",
+        "secenekler": [
+          "Örneğin suyu hangi yüzey veya hareket ilkesiyle uzaklaştırdığını açıklamak.",
+          "Güvenlik, bakım ve çevresel sınırları çizim dışında bırakmak.",
+          "Doğal ilkeyi açıklamadan benzer biçimi ürüne eklemek.",
+          "Canlının görünüşünü çizip kullanıcı sorununu belirtmemek."
+        ],
+        "dogru": 0,
+        "aciklama": "Doğal örneğin mekanizması anlaşılmadan ürüne aktarım yapılamaz.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-003",
+        "soru": "Bir ekip kancalı bitki tohumundan esinlenip ayakkabı bağcığı yerine bağlantı tasarlıyor. İlk eskizde ne gösterilmelidir?",
+        "secenekler": [
+          "Kanca ve ilmek yüzeylerinin nerede birleştiği.",
+          "Canlı örnekten parça koparıp tasarım malzemesi yapmak.",
+          "Fikirleri ihtiyaca göre değil çizim kolaylığına göre seçmek.",
+          "Güvenlik, bakım ve çevresel sınırları çizim dışında bırakmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Açıklamalı eskiz, doğal ilke ile ürün parçasını eşleştirir.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-004",
+        "soru": "Okul çantası hafif ama yükte omuz askıları kopuyor. Petek yapısından esinli çözüm öneriliyor. Hangi test gerekir?",
+        "secenekler": [
+          "Canlı örnekten parça koparıp tasarım malzemesi yapmak.",
+          "Prototip bulgusu gelmeden son üretim ölçülerini kesinleştirmek.",
+          "Ağırlık ve yük dağılımını farklı taşıyıcı biçimlerde karşılaştırmak.",
+          "Güvenlik, bakım ve çevresel sınırları çizim dışında bırakmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Petek benzetmesi dayanım ve malzeme kullanımını test etmeyi gerektirir.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-005",
+        "soru": "Bir ekip termit yuvasından esinlenen sınıf modeli hazırlıyor. Hangi işlevi çizimde göstermelidir?",
+        "secenekler": [
+          "Fikirleri ihtiyaca göre değil çizim kolaylığına göre seçmek.",
+          "Güvenlik, bakım ve çevresel sınırları çizim dışında bırakmak.",
+          "Canlı örnekten parça koparıp tasarım malzemesi yapmak.",
+          "Hava giriş-çıkış yollarının sınıf içi dolaşımla ilişkisini."
+        ],
+        "dogru": 3,
+        "aciklama": "Sistem düzeyindeki esinlenme hava akışının nasıl düzenlendiğini açıklar.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-006",
+        "soru": "Lotus yaprağından esinlenen pencere kaplaması tasarlanıyor. Hangi başarı ölçütü uygundur?",
+        "secenekler": [
+          "Fikirleri ihtiyaca göre değil çizim kolaylığına göre seçmek.",
+          "Aynı kirli suyla yüzeyde kalan kir miktarını karşılaştırmak.",
+          "Doğal ilkeyi açıklamadan benzer biçimi ürüne eklemek.",
+          "Ürün parçasını ve doğal örneği eşleştirmeden sunum yapmak."
+        ],
+        "dogru": 1,
+        "aciklama": "İşlev ölçütü tasarım hedefiyle doğrudan bağlantılı olmalıdır.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-007",
+        "soru": "Bir öğrenci yarasa kanadına benzeyen bir çatı çiziyor; ürünün hangi sorunu çözeceği yazılmamış. Hangi adım önce tamamlanmalı?",
+        "secenekler": [
+          "Fikirleri ihtiyaca göre değil çizim kolaylığına göre seçmek.",
+          "Modeli farklı koşullarda sınamadan işlevi başarılı ilan etmek.",
+          "Canlının görünüşünü çizip kullanıcı sorununu belirtmemek.",
+          "Kullanıcıyı ve çatıda çözülmesi istenen güçlüğü belirlemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Tasarım doğal örnekten değil, tanımlanmış kullanıcı probleminden ilerlemelidir.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-008",
+        "soru": "Bir tasarım, doğal örneğin biçimini taklit ediyor fakat çalışma ilkesi farklı. Hangi açıklama gerekli?",
+        "secenekler": [
+          "Ürün parçasını ve doğal örneği eşleştirmeden sunum yapmak.",
+          "Canlı örnekten parça koparıp tasarım malzemesi yapmak.",
+          "Biçimden neyin aktarıldığını ve bunun kullanıcıya nasıl yarar sağladığını.",
+          "Doğal ilkeyi açıklamadan benzer biçimi ürüne eklemek."
+        ],
+        "dogru": 2,
+        "aciklama": "Biçimsel esinlenme varsa aktarımın tasarımdaki etkisi açık olmalıdır.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-009",
+        "soru": "Ekip, doğal yüzeyi incelerken canlıya zarar vermeden veri toplamak istiyor. Hangi yöntem uygundur?",
+        "secenekler": [
+          "Modeli farklı koşullarda sınamadan işlevi başarılı ilan etmek.",
+          "Fotoğraf, çizim ve güvenilir gözlem kayıtlarını kullanmak.",
+          "Canlı örnekten parça koparıp tasarım malzemesi yapmak.",
+          "Güvenlik, bakım ve çevresel sınırları çizim dışında bırakmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Doğal örnekler incelenirken canlılar korunmalıdır.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-010",
+        "soru": "Bir prototip kancalı bağlantıyı hızlı açıyor ama çamurda tutmuyor. Hangi deneme geliştirmeyi yönlendirir?",
+        "secenekler": [
+          "Fikirleri ihtiyaca göre değil çizim kolaylığına göre seçmek.",
+          "Ürün parçasını ve doğal örneği eşleştirmeden sunum yapmak.",
+          "Doğal ilkeyi açıklamadan benzer biçimi ürüne eklemek.",
+          "Farklı kir düzeylerinde tutunma ve temizlenme süresini ölçmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Kullanım sınırı hedeflenen çevre koşulunda sınanmalıdır.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-011",
+        "soru": "Bir doğa ilkesini ürüne aktaran ekip iki eskiz yaptı. Hangisini seçmek için ne kullanmalı?",
+        "secenekler": [
+          "Fikirleri ihtiyaca göre değil çizim kolaylığına göre seçmek.",
+          "Prototip bulgusu gelmeden son üretim ölçülerini kesinleştirmek.",
+          "İhtiyaç, güvenlik ve üretilebilirlik ölçütlerini karşılaştırmalı.",
+          "Doğal ilkeyi açıklamadan benzer biçimi ürüne eklemek."
+        ],
+        "dogru": 2,
+        "aciklama": "Seçim ölçütleri fikirlerin probleme uygunluğunu gösterir.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-012",
+        "soru": "Bir mimari taslak termit yuvası biçimini kullanıyor ancak duvarlar güneşte çok ısınıyor. Hangi model testi gerekir?",
+        "secenekler": [
+          "Hava geçişlerinin ve iç sıcaklığın farklı açıklıklarda değişimi.",
+          "Fikirleri ihtiyaca göre değil çizim kolaylığına göre seçmek.",
+          "Doğal ilkeyi açıklamadan benzer biçimi ürüne eklemek.",
+          "Prototip bulgusu gelmeden son üretim ölçülerini kesinleştirmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Yalnız biçim benzerliği havalandırma başarısını garanti etmez.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-013",
+        "soru": "Bir ürünün yüzeyi lotus etkisiyle suyu akıtıyor; yoğun sürtünmede özellik kaybolabilir. Tasarım planına ne eklenmeli?",
+        "secenekler": [
+          "Aşınma sonrası su iticiliği yeniden ölçen dayanım testi.",
+          "Canlının görünüşünü çizip kullanıcı sorununu belirtmemek.",
+          "Modeli farklı koşullarda sınamadan işlevi başarılı ilan etmek.",
+          "Canlı örnekten parça koparıp tasarım malzemesi yapmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Yüzey işlevi kullanım ömrü boyunca korunup korunmadığıyla değerlendirilir.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-014",
+        "soru": "Bir ekip tasarım çizimine doğal örneğin adını yazdı ama ürün parçasını göstermedi. Hangi ekleme gereklidir?",
+        "secenekler": [
+          "Prototip bulgusu gelmeden son üretim ölçülerini kesinleştirmek.",
+          "Canlının görünüşünü çizip kullanıcı sorununu belirtmemek.",
+          "İlkenin uygulandığı yeri ok ve etiketle işaretlemek.",
+          "Modeli farklı koşullarda sınamadan işlevi başarılı ilan etmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Çizim, doğa ve ürün arasındaki aktarımı görünür kılmalıdır.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-015",
+        "soru": "Bir malzeme seçimi biyotaklit ürünü hafifletiyor, ancak geri dönüşümü zorlaşıyor. Hangi karar daha dengelidir?",
+        "secenekler": [
+          "Prototip bulgusu gelmeden son üretim ölçülerini kesinleştirmek.",
+          "Kütle kazanımıyla kullanım sonu etkisini karşılaştırıp alternatif aramak.",
+          "Canlı örnekten parça koparıp tasarım malzemesi yapmak.",
+          "Fikirleri ihtiyaca göre değil çizim kolaylığına göre seçmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Tasarım yararı çevresel ve yaşam döngüsü etkileriyle birlikte ele alınır.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-016",
+        "soru": "Bir öğrenci biyotaklit fikrini yalnız internetten gördüğü üründen kopyalıyor. Özgün geliştirme için hangi adımı atmalı?",
+        "secenekler": [
+          "Fikirleri ihtiyaca göre değil çizim kolaylığına göre seçmek.",
+          "Ürün parçasını ve doğal örneği eşleştirmeden sunum yapmak.",
+          "Canlı örnekten parça koparıp tasarım malzemesi yapmak.",
+          "Kendi tanımladığı soruna uygun doğal ilke ve farklı aktarım yolu araştırmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Kopya ürün yerine ilkeyi yeni gereksinime uygulamak özgün tasarımdır.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-017",
+        "soru": "İlk modelde parça birleştirme biçimi anlaşılmıyor. Ürün taslağında hangi ayrıntı geliştirilmelidir?",
+        "secenekler": [
+          "Birleşim, yaklaşık ölçü ve malzeme notlarını eklemek.",
+          "Doğal ilkeyi açıklamadan benzer biçimi ürüne eklemek.",
+          "Canlının görünüşünü çizip kullanıcı sorununu belirtmemek.",
+          "Canlı örnekten parça koparıp tasarım malzemesi yapmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Açıklamalı çizim yapım ve işlev ilişkisini anlatır.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-018",
+        "soru": "Bir ekip suyu uzaklaştırmak için ördek tüyünü inceliyor, ancak kaplama kimyasal içeriyor. Hangi sınır ayrıca araştırılmalı?",
+        "secenekler": [
+          "Canlıdan parça alıp doğrudan yeni kaplamaya katmak.",
+          "Kaplamanın güvenlik ve bakım koşullarını yalnız satış sonrasına bırakmak.",
+          "Kaplamanın üretim, kullanım ve atık aşamalarındaki etkisi.",
+          "Tasarım kararını ihtiyaca göre değil çizim kolaylığına göre vermek."
+        ],
+        "dogru": 2,
+        "aciklama": "Doğal esinlenme malzemenin güvenli olduğunu tek başına göstermez.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-019",
+        "soru": "Prototip hedeflenen sorunu azaltıyor; akranlar bakımın zor olduğunu bildiriyor. Sonraki adım hangisidir?",
+        "secenekler": [
+          "Güvenlik, bakım ve çevresel sınırları çizim dışında bırakmak.",
+          "Prototip bulgusu gelmeden son üretim ölçülerini kesinleştirmek.",
+          "Canlının görünüşünü çizip kullanıcı sorununu belirtmemek.",
+          "Bakım adımını ölçüte ekleyip erişilebilir bir yapı denemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Dönüt ürünü yalnız ilk kullanıma göre değil, bakım açısından da geliştirir.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ile-urun-tasarimi-020",
+        "soru": "Bir öğrenci tasarımının doğadan esinlendiğini sunuyor. İzleyicinin ilkeyi anlaması için hangi kanıtı göstermeli?",
+        "secenekler": [
+          "Güvenlik, bakım ve çevresel sınırları çizim dışında bırakmak.",
+          "Kaynak örnek, ürün parçası ve test sonucunu aynı açıklamada ilişkilendirmek.",
+          "Prototip bulgusu gelmeden son üretim ölçülerini kesinleştirmek.",
+          "Modeli farklı koşullarda sınamadan işlevi başarılı ilan etmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Doğa-ürün ilişkisi ve ölçüm, esinlenme iddiasını anlaşılır kılar.",
+        "kazanim": "TT.8.C.4.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

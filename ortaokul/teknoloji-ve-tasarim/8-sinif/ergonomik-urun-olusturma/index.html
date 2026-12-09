@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">📦</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Ergonomik Ürün Tasarlama ve Üç Boyutlu Modelleme</h1></div>
       <p>Ergonomiyi dikkate alarak eskiz çizer, akran dönütüyle yeniden düzenler ve fikrini üç boyutlu tasarıma dönüştürür.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -147,9 +148,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -175,7 +187,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -449,6 +461,323 @@
     ],
     "dogru": 3,
     "aciklama": "Soru gözlenebilir deneyime yönelir ve yanıtı yönlendirmez."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-ergonomik-urun-olusturma-001",
+        "soru": "Yeni bir kitap ayracı tasarlayan ekip, kullanıcıların sayfa köşesini kolay bulmasını istiyor. İlk eskizde hangi gereksinim belirtilmeli?",
+        "secenekler": [
+          "Model ve eskiz farklı ölçülerdeyken üretime geçmek.",
+          "Estetik kazanımı erişim ve tutuş testinin yerine koymak.",
+          "Güvenli kenar ve hareket alanını prototip sonrasına bırakmak.",
+          "Kullanıcının ayracı nasıl takıp çıkaracağı ve kitabı koruma ihtiyacı."
+        ],
+        "dogru": 3,
+        "aciklama": "Tasarım ölçütü, hedef görev ve kullanıcının gereksiniminden türetilir.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-002",
+        "soru": "Bir kalem gövdesi çizildi; ancak farklı el büyüklükleri için çap belirlenmedi. Hangi veri alınmalı?",
+        "secenekler": [
+          "Gövde taslağında tek bir el ölçüsünü temel alıp çapı ona göre çizmek.",
+          "Model ve eskiz farklı ölçülerdeyken üretime geçmek.",
+          "Bakım, temizlik ve taşıma koşullarını tasarım dışında tutmak.",
+          "Hedef kullanıcıların kavrama ölçülerini ve yazma biçimini incelemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Ergonomik ölçü, kullanıcı beden ve görev verisine dayanmalıdır.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-003",
+        "soru": "Prototipte düğme küçük çocuklarca bulunamıyor. Ekip hangi değişikliği test etmelidir?",
+        "secenekler": [
+          "Model ve eskiz farklı ölçülerdeyken üretime geçmek.",
+          "Düğme boyutu ve yüzey işaretini değiştirip bulma süresini karşılaştırmak.",
+          "Estetik kazanımı erişim ve tutuş testinin yerine koymak.",
+          "Güvenli kenar ve hareket alanını prototip sonrasına bırakmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Bir değişiklik, gözlenebilir kullanım ölçütüyle sınanmalıdır.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-004",
+        "soru": "Bir tasarım eskizinde keskin kenarlar var; ürün çocukların elinde kullanılacak. Üretimden önce ne yapılmalı?",
+        "secenekler": [
+          "Güvenli kenar ve hareket alanını prototip sonrasına bırakmak.",
+          "Kenarları güvenli forma dönüştürüp tutuşla birlikte modellemek.",
+          "Model ve eskiz farklı ölçülerdeyken üretime geçmek.",
+          "Kenarları zımparalayıp prototipi yalnız yetişkin kullanıcılarla denemek."
+        ],
+        "dogru": 1,
+        "aciklama": "Çocuk kullanımında güvenlik biçim ve malzeme kararına dâhildir.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-005",
+        "soru": "Bir ekip, tutacağın uzunluğunu artırdı; kullanıcılar çantaya sığmadığını belirtti. Hangi kısıt yeniden ele alınmalı?",
+        "secenekler": [
+          "Model ve eskiz farklı ölçülerdeyken üretime geçmek.",
+          "Bakım, temizlik ve taşıma koşullarını tasarım dışında tutmak.",
+          "Estetik kazanımı erişim ve tutuş testinin yerine koymak.",
+          "Taşıma ve saklama boyutu ile kavrama gereksinimini birlikte dengelemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Ergonomik özellik, ürünün taşınma ve depolanma koşulunu da etkilememelidir.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-006",
+        "soru": "Bir ürünün 3B modeli rahat tutuş veriyor ama başparmak hareketini sınırlıyor. Hangi prototip testi gerekir?",
+        "secenekler": [
+          "Farklı görevlerde parmak hareket alanını ve erişimi gözlemek.",
+          "Model ve eskiz farklı ölçülerdeyken üretime geçmek.",
+          "Geri bildirimdeki sorunu göstermeden biçimi rastgele değiştirmek.",
+          "Tek bir kişinin beden ölçüsünü bütün hedef gruba uygulamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Model görünümü gerçek hareket açıklığını tek başına doğrulamaz.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-007",
+        "soru": "Akran dönütü “daha rahat olmalı” diyor. Tasarımcı hangi takip sorusunu sormalı?",
+        "secenekler": [
+          "Model ve eskiz farklı ölçülerdeyken üretime geçmek.",
+          "Rahatlık derecesini sorup hareketin nerede zorlaştığını kaydetmemek.",
+          "Hangi hareketin hangi noktada zorlaştığını göstermelerini istemek.",
+          "Geri bildirimdeki sorunu göstermeden biçimi rastgele değiştirmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Belirsiz dönüt, belirli hareket ve bölgeye indirgenmelidir.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-008",
+        "soru": "Bir ekip, ürün düğmelerini ölçü çiziminden değiştirdi ancak teknik model güncellenmedi. Hangi adım gereklidir?",
+        "secenekler": [
+          "Eskiz ve üç boyutlu modeli aynı ölçülere göre eşitlemek.",
+          "Bir kullanıcıdan alınan olumlu sonucu genellemek.",
+          "Güvenli kenar ve hareket alanını prototip sonrasına bırakmak.",
+          "Ölçü çizimini güncelleyip dijital modeli önceki sürümde bırakmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Üretim dosyası güncel tasarım kararlarını yansıtmalıdır.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-009",
+        "soru": "Bir araç, sağ el kullanımında iyi; sol el kullananlarda zorlayıcı. Hangi tasarım seçeneği kapsayıcı olabilir?",
+        "secenekler": [
+          "Kontrolleri iki elle erişilebilir yerleştirmek veya uyarlanabilir parça eklemek.",
+          "Tek bir kişinin beden ölçüsünü bütün hedef gruba uygulamak.",
+          "Bir kullanıcıdan alınan olumlu sonucu genellemek.",
+          "Geri bildirimdeki sorunu göstermeden biçimi rastgele değiştirmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Kullanıcı çeşitliliği kontrol yerleşiminde dikkate alınabilir.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-010",
+        "soru": "Bir öğrenci, ürünü daha şık yapmak için kavrama yerini inceltiyor; testte kayma artıyor. Hangi ölçüt belirleyici olmalı?",
+        "secenekler": [
+          "Model ve eskiz farklı ölçülerdeyken üretime geçmek.",
+          "Bir kullanıcıdan alınan olumlu sonucu genellemek.",
+          "Görünüş değişikliğinin güvenli tutuş üzerindeki etkisi.",
+          "Kavrama yüzeyini parlaklaştırıp estetik tercihi önceliklendirmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Estetik karar işlev ve güvenlik ölçütlerini zayıflatmamalıdır.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-011",
+        "soru": "Bir model, kullanıcının masada ürünü uzanarak almasını gerektiriyor. Hangi değişiklik erişimi iyileştirir?",
+        "secenekler": [
+          "Güvenli kenar ve hareket alanını prototip sonrasına bırakmak.",
+          "Geri bildirimdeki sorunu göstermeden biçimi rastgele değiştirmek.",
+          "Ürünü doğal erişim alanına taşıyan yerleşim veya biçim.",
+          "Model ve eskiz farklı ölçülerdeyken üretime geçmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Erişim mesafesi görev ve beden özellikleriyle uyumlu olmalıdır.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-012",
+        "soru": "Bir prototip iki kullanıcıda rahat bulundu ancak üçüncü kullanıcıda bilek ağrısı yaptı. Ekip ne yapmalı?",
+        "secenekler": [
+          "Ağrı oluşturan tutuş ve hareketi inceleyip tasarım aralığını değerlendirmek.",
+          "Geri bildirimdeki sorunu göstermeden biçimi rastgele değiştirmek.",
+          "Bakım, temizlik ve taşıma koşullarını tasarım dışında tutmak.",
+          "Model ve eskiz farklı ölçülerdeyken üretime geçmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Aykırı geri bildirim, göz ardı edilmeden neden ve kullanıcı grubu açısından incelenir.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-013",
+        "soru": "Bir kulaklık askısının baş üzerindeki basıncı yüksek. Hangi prototip değişikliği test edilebilir?",
+        "secenekler": [
+          "Temas alanını ve ayar aralığını değiştirip basıncı karşılaştırmak.",
+          "Askı pedini kalınlaştırıp basınç farkını ölçmeden biçimi seçmek.",
+          "Bakım, temizlik ve taşıma koşullarını tasarım dışında tutmak.",
+          "Geri bildirimdeki sorunu göstermeden biçimi rastgele değiştirmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Temas alanı ve sıkılık basınç hissini etkiler.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-014",
+        "soru": "Dijital modelde ayar düğmesi gövdeye çok yakın. Hangi analiz hatayı üretimden önce gösterir?",
+        "secenekler": [
+          "Tek bir kişinin beden ölçüsünü bütün hedef gruba uygulamak.",
+          "El erişim alanını model üzerinde farklı kullanıcı ölçüleriyle kontrol etmek.",
+          "Model ve eskiz farklı ölçülerdeyken üretime geçmek.",
+          "Düğmeyi belirgin renge boyayıp erişim sorununu test dışında tutmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Erişim denetimi fiziksel prototip öncesi bazı uyum sorunlarını bulabilir.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-015",
+        "soru": "Bir ekip prototipte yalnız dış ölçüyü test etti, ama kullanım sırasında açılma yönü sorunlu. Hangi model bilgisi eksik kalmıştır?",
+        "secenekler": [
+          "Bir kullanıcıdan alınan olumlu sonucu genellemek.",
+          "Hareketli parçanın açılma yolu ve kullanıcıya gereken alan.",
+          "Model ve eskiz farklı ölçülerdeyken üretime geçmek.",
+          "Geri bildirimdeki sorunu göstermeden biçimi rastgele değiştirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Ergonomi, ürünün çevredeki hareket alanıyla ilişkisini içerir.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-016",
+        "soru": "Bir tasarım incelemesinde kullanıcı eldiven takarak ürünü kullanacak. Hangi özellik prototipte denenmelidir?",
+        "secenekler": [
+          "Bakım, temizlik ve taşıma koşullarını tasarım dışında tutmak.",
+          "Model ve eskiz farklı ölçülerdeyken üretime geçmek.",
+          "Eldivenle kavrama, düğme erişimi ve parça kontrolü.",
+          "Bir kullanıcıdan alınan olumlu sonucu genellemek."
+        ],
+        "dogru": 2,
+        "aciklama": "Kullanım ekipmanı ölçü ve hareket kabiliyetini değiştirir.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-017",
+        "soru": "Geliştirilmiş prototip daha rahat ancak maliyeti yükselmiş. Hangi karar süreci uygundur?",
+        "secenekler": [
+          "Güvenli kenar ve hareket alanını prototip sonrasına bırakmak.",
+          "Bakım, temizlik ve taşıma koşullarını tasarım dışında tutmak.",
+          "Tek bir kişinin beden ölçüsünü bütün hedef gruba uygulamak.",
+          "Ergonomik kazanımı bütçe ve üretim koşuluyla birlikte karşılaştırmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Tasarım kararı kullanıcı yararı ve uygulanabilirliği birlikte gözetir.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-018",
+        "soru": "Bir ekibin eskizi, kullanıcı işini hızlandırıyor fakat temizlik için dar boşluklar içeriyor. Hangi ek kullanım ölçütü eklenmeli?",
+        "secenekler": [
+          "Model ve eskiz farklı ölçülerdeyken üretime geçmek.",
+          "Güvenli kenar ve hareket alanını prototip sonrasına bırakmak.",
+          "Temizlik süresi ve erişilebilir yüzeyleri test etmek.",
+          "Geri bildirimdeki sorunu göstermeden biçimi rastgele değiştirmek."
+        ],
+        "dogru": 2,
+        "aciklama": "Bakım ve temizlik, ürünün günlük kullanımının parçasıdır.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-019",
+        "soru": "Son model akran dönütüyle değiştirildi; ekip eski ve yeni sürümleri yan yana denemedi. Hangi test gerekir?",
+        "secenekler": [
+          "İki sürümü farklı görevlerle deneyip sonuçları doğrudan karşılaştırmak.",
+          "Aynı kullanıcı görevini iki sürümde uygulayıp farkı kaydetmek.",
+          "Bakım, temizlik ve taşıma koşullarını tasarım dışında tutmak.",
+          "Geri bildirimdeki sorunu göstermeden biçimi rastgele değiştirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Karşılaştırmalı test değişikliğin etkisini ayırmaya yardım eder.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ergonomik-urun-olusturma-020",
+        "soru": "Bir ürün hedef kullanıcıya göre rahat; fakat sınıfın ortak kullanımında farklı bedenler var. Hangi seçenek daha uygundur?",
+        "secenekler": [
+          "Ortak bir ölçü seçip ayarlanabilir parçayı tasarıma eklememek.",
+          "Güvenli kenar ve hareket alanını prototip sonrasına bırakmak.",
+          "Bir kullanıcıdan alınan olumlu sonucu genellemek.",
+          "Ayarlanabilir ölçü veya değiştirilebilir tutuş parçasını prototiplemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Ortak kullanımda ayarlanabilirlik farklı kullanıcı gereksinimlerini karşılayabilir.",
+        "kazanim": "TT.8.C.2.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

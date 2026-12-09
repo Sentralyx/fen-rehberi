@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🌿</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Biyotaklit ve Doğadan Esinlenen Ürünler</h1></div>
       <p>Biyotaklit kavramını açıklar, doğadan esinlenerek geliştirilen ürünlere ve nanoteknolojik yüzeylere örnekler verir.</p>
-      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -135,9 +136,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -163,7 +175,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -437,6 +449,323 @@
     ],
     "dogru": 3,
     "aciklama": "İlke, havadaki su damlacıklarını yüzeyde toplamaktır; sis koşulu gerekir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-001",
+        "soru": "Bir ekip kaktüs biçiminde bir saksı yapıyor; ancak tasarım kaktüsün hangi özelliğinden yararlandığını açıklamıyor. Biyotaklit bağlantısını nasıl güçlendirir?",
+        "secenekler": [
+          "Tek bir denemeyi farklı kullanıcı ve ortamlara genellemek.",
+          "İlke aktarımını test etmeden tanıtım ifadesine dönüştürmek.",
+          "Doğal örneği incelemeden ürünü taklit olarak adlandırmak.",
+          "Doğadaki işlevi belirleyip üründe hangi parçaya aktarıldığını göstermek."
+        ],
+        "dogru": 3,
+        "aciklama": "Biyotaklit, görünüşü kopyalamaktan çok işlev veya sistemi anlamayı gerektirir.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-002",
+        "soru": "Dulavrat otu tohumları kumaşa takılıyor; bu gözlemden geliştirilen cırt cırtın hangi çalışma ilkesi aktarılmıştır?",
+        "secenekler": [
+          "Tek bir gözlemden her kumaş türünde aynı sonucu beklemek.",
+          "Küçük kancaların kumaş ilmeklerine takılarak tutunması.",
+          "Tutunma ilkesini sınamadan ürünün başarısını ilan etmek.",
+          "Canlıyı tanıtıp bağlantı mekanizmasını ürünle ilişkilendirmemek."
+        ],
+        "dogru": 1,
+        "aciklama": "Ürünün bağlantı yöntemi tohum yüzeyindeki kanca-ilmek etkileşiminden esinlenir.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-003",
+        "soru": "Tren tasarım ekibi tüneldeki gürültüyü azaltmak istiyor. Yalıçapkını örneğini incelerken hangi özelliğe odaklanmalı?",
+        "secenekler": [
+          "Doğadaki canlıya zarar vererek gözlem malzemesi toplamak.",
+          "Tek bir denemeyi farklı kullanıcı ve ortamlara genellemek.",
+          "Gagadan esinlenen ön biçimin hava akışına etkisine.",
+          "Malzeme etkisini ve üretim koşulunu değerlendirme dışında bırakmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Hızlı tren burnu biçiminden esinlenme, tünel gürültüsü ve hava direnciyle ilgilidir.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-004",
+        "soru": "Bir yüzey suyu damla hâlinde akıtıp kiri sürüklüyor. Tasarım ekibi hangi doğa örneği ve etkiyi ilişkilendirmelidir?",
+        "secenekler": [
+          "Ürünün çevresel etkisini doğal esinlenme iddiasıyla açıklamak.",
+          "Görünüş benzerliğini işlev aktarımının kanıtı saymak.",
+          "Doğadaki canlıya zarar vererek gözlem malzemesi toplamak.",
+          "Lotus yaprağındaki mikro yapı ile suyun kiri taşımasını."
+        ],
+        "dogru": 3,
+        "aciklama": "Lotus yüzeyinin küçük pürüzleri damlaların yuvarlanmasına yardım eder.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-005",
+        "soru": "Bir bina doğal havalandırma için termit yuvasını araştırıyor. Hangi veriyi incelemek tasarım aktarımını açıklar?",
+        "secenekler": [
+          "Doğal örneği incelemeden ürünü taklit olarak adlandırmak.",
+          "Yuvadaki hava dolaşım yolları ve binadaki hava akış düzeni.",
+          "Malzeme etkisini ve üretim koşulunu değerlendirme dışında bırakmak.",
+          "Canlının adını yazıp ürünün nasıl çalıştığını açıklamamak."
+        ],
+        "dogru": 1,
+        "aciklama": "İlkenin aktarımı, yapının hava akışını nasıl düzenlediğiyle açıklanır.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-006",
+        "soru": "Bir panel tasarımında petek biçimi kullanılıyor. Hangi iddia testle sınanmalıdır?",
+        "secenekler": [
+          "Görünüş benzerliğini işlev aktarımının kanıtı saymak.",
+          "Doğal örneği incelemeden ürünü taklit olarak adlandırmak.",
+          "Aynı ağırlıktaki farklı panel biçimlerinin yük altında dayanımı.",
+          "Ürünün çevresel etkisini doğal esinlenme iddiasıyla açıklamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Az malzemeyle dayanım iddiası karşılaştırmalı yük testi gerektirir.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-007",
+        "soru": "Bir öğrenci yaprak damarlarına benzeyen desenli masa örtüsü çiziyor. Bu çalışma biyotaklit sayılmayabilir; hangi gerekçeyle?",
+        "secenekler": [
+          "İlke aktarımını test etmeden tanıtım ifadesine dönüştürmek.",
+          "Doğadaki işlev tasarım sorununa aktarılmamış, yalnız görünüş benzetilmiştir.",
+          "Doğadaki canlıya zarar vererek gözlem malzemesi toplamak.",
+          "Malzeme etkisini ve üretim koşulunu değerlendirme dışında bırakmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Biçimsel benzerlik işlev aktarımı olmadığında biyotaklit yaklaşımını kanıtlamaz.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-008",
+        "soru": "Bir su geçirmez kumaş, doğadaki yüzeyden esinlenerek geliştirildi. Nanoteknolojiyle ilişkisini anlamak için ne araştırılmalı?",
+        "secenekler": [
+          "Yüzey yapısının hangi ölçekte su iticilik sağladığı.",
+          "Görünüş benzerliğini işlev aktarımının kanıtı saymak.",
+          "Ürünün çevresel etkisini doğal esinlenme iddiasıyla açıklamak.",
+          "Malzeme etkisini ve üretim koşulunu değerlendirme dışında bırakmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Nanoteknolojik yapı ölçeği ve işlevi ayrıca doğrulanmalıdır.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-009",
+        "soru": "Ekip, ürüne nano kaplama uygulandığı için onun biyotaklit olduğunu söylüyor. Hangi bilgi eksik?",
+        "secenekler": [
+          "Canlının adını yazıp ürünün nasıl çalıştığını açıklamamak.",
+          "Doğal örneği incelemeden ürünü taklit olarak adlandırmak.",
+          "Kaplamanın belirli bir doğal ilkeyi taklit edip etmediği.",
+          "Malzeme etkisini ve üretim koşulunu değerlendirme dışında bırakmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Nanoteknoloji tek başına doğadan esinlenme anlamına gelmez.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-010",
+        "soru": "Bir doğa örneğini incelemek için öğrenciler yapraktan parça koparıp laboratuvara götürmek istiyor. Hangi yöntem uygundur?",
+        "secenekler": [
+          "Görünüş benzerliğini işlev aktarımının kanıtı saymak.",
+          "Canlıya zarar vermeden fotoğraf, gözlem ve güvenilir kaynaklardan veri toplamak.",
+          "Doğal örneği incelemeden ürünü taklit olarak adlandırmak.",
+          "Doğadaki canlıya zarar vererek gözlem malzemesi toplamak."
+        ],
+        "dogru": 1,
+        "aciklama": "Doğa gözleminde canlılara ve çevreye zarar verilmemelidir.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-011",
+        "soru": "Bir ürün bal peteğine benziyor ancak çok ağır ve malzeme tasarrufu sağlamıyor. Hangi sonuç çıkar?",
+        "secenekler": [
+          "Canlının adını yazıp ürünün nasıl çalıştığını açıklamamak.",
+          "Doğadaki canlıya zarar vererek gözlem malzemesi toplamak.",
+          "Biçim benzerliği, beklenen hafiflik ve dayanımı tek başına kanıtlamaz.",
+          "Ürünün çevresel etkisini doğal esinlenme iddiasıyla açıklamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Aktarılan ilkenin performansı ölçülmelidir.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-012",
+        "soru": "Biyotaklit tasarımında önce birikmiş plastik atık sorunu tanımlandı. Doğaya yönelen araştırmada ne sorulmalı?",
+        "secenekler": [
+          "Doğal sistemlerde atıkların başka süreçlere nasıl kaynak olduğu.",
+          "Görünüş benzerliğini işlev aktarımının kanıtı saymak.",
+          "Doğal örneği incelemeden ürünü taklit olarak adlandırmak.",
+          "Doğadaki canlıya zarar vererek gözlem malzemesi toplamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Sistem düzeyinde esinlenme, parçaların döngü içindeki ilişkisini inceler.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-013",
+        "soru": "Bir öğrenci arı peteğinden esinlenen bir taşıyıcı tasarlıyor. Hangi işlev aktarımını netleştirmelidir?",
+        "secenekler": [
+          "Görünüş benzerliğini işlev aktarımının kanıtı saymak.",
+          "Canlının adını yazıp ürünün nasıl çalıştığını açıklamamak.",
+          "Doğadaki canlıya zarar vererek gözlem malzemesi toplamak.",
+          "Petek hücrelerinin malzeme kullanımı ve yük dağılımıyla ilişkisini."
+        ],
+        "dogru": 3,
+        "aciklama": "Sistem ilkesi görünüş değil, yapının yükü nasıl taşıdığıdır.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-014",
+        "soru": "Bir nanoteknolojik kaplama suyu itiyor ama çevresel etkisi bilinmiyor. Ürün kararı için hangi araştırma gerekir?",
+        "secenekler": [
+          "Malzemenin kullanım ve atık aşamasındaki insan-çevre etkisi.",
+          "Doğadaki canlıya zarar vererek gözlem malzemesi toplamak.",
+          "Doğal örneği incelemeden ürünü taklit olarak adlandırmak.",
+          "İlke aktarımını test etmeden tanıtım ifadesine dönüştürmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Yeni yüzey malzemelerinin çevresel etkisi ayrıca değerlendirilmelidir.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-015",
+        "soru": "Bir ekip deniz kabuğu biçiminde telefon kılıfı yapıyor; düşme testinde darbe emilimi artmıyor. Ne yapmalı?",
+        "secenekler": [
+          "Kabuğun biçimini değil darbe dağıtma ilkesini inceleyip yeniden denemek.",
+          "Malzeme etkisini ve üretim koşulunu değerlendirme dışında bırakmak.",
+          "Ürünün çevresel etkisini doğal esinlenme iddiasıyla açıklamak.",
+          "Canlının adını yazıp ürünün nasıl çalıştığını açıklamamak."
+        ],
+        "dogru": 0,
+        "aciklama": "Biyotaklit analojisinin ürün performansına katkısı ölçülmelidir.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-016",
+        "soru": "Bir okul duvarında termit yuvası resmi kullanılıyor ve proje “doğal havalandırma” diye tanıtılıyor. Hangi kanıt iddiayı destekler?",
+        "secenekler": [
+          "İlke aktarımını test etmeden tanıtım ifadesine dönüştürmek.",
+          "Malzeme etkisini ve üretim koşulunu değerlendirme dışında bırakmak.",
+          "Tek bir denemeyi farklı kullanıcı ve ortamlara genellemek.",
+          "Duvar sistemindeki hava değişimini ölçen karşılaştırmalı sonuçlar."
+        ],
+        "dogru": 3,
+        "aciklama": "Görsel benzerlik, havalandırma performansını kanıtlamaz.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-017",
+        "soru": "Bir tasarım, doğal tüy biçimini kullanıyor fakat uçuşta sürüklenmeyi artırıyor. Hangi soru önem kazanır?",
+        "secenekler": [
+          "Ürünün çevresel etkisini doğal esinlenme iddiasıyla açıklamak.",
+          "Tüyün işlevsel özelliğinin bu hız ve ortamda gerçekten yararlı olup olmadığı.",
+          "Canlının adını yazıp ürünün nasıl çalıştığını açıklamamak.",
+          "Tek bir denemeyi farklı kullanıcı ve ortamlara genellemek."
+        ],
+        "dogru": 1,
+        "aciklama": "Bir doğal ilke, farklı koşullara aktarılırken etkisini korumayabilir.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-018",
+        "soru": "Ekip lotus yaprağı örneğini araştırıyor ancak bir blog dışında kaynak bulamıyor. Nasıl ilerlemeli?",
+        "secenekler": [
+          "İlke aktarımını test etmeden tanıtım ifadesine dönüştürmek.",
+          "Malzeme etkisini ve üretim koşulunu değerlendirme dışında bırakmak.",
+          "Bilgiyi ikinci güvenilir kaynaktan doğrulayıp belirsizliği kaydetmek.",
+          "Ürünün çevresel etkisini doğal esinlenme iddiasıyla açıklamak."
+        ],
+        "dogru": 2,
+        "aciklama": "Tek kaynak özellikle teknik iddialar için yeterli kanıt sağlamayabilir.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-019",
+        "soru": "Bir ürün, doğadaki hava akış sistemini örnek alıyor. Hangi tasarım sınırı raporda açıklanmalı?",
+        "secenekler": [
+          "Modelin gerçek bina ölçeğinde havalandırma başarısını kanıtlamadığı.",
+          "İlke aktarımını test etmeden tanıtım ifadesine dönüştürmek.",
+          "Doğadaki canlıya zarar vererek gözlem malzemesi toplamak.",
+          "Malzeme etkisini ve üretim koşulunu değerlendirme dışında bırakmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Maket, ilkeyi gösterebilir; gerçek performans için ayrıca ölçekli ölçüm gerekir.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-biyotaklit-ve-ornekleri-020",
+        "soru": "Bir biyotaklit posteri hem kaynak canlıyı hem ürün parçasını gösteriyor. İzleyicinin aktarımı anlaması için ne eklenmeli?",
+        "secenekler": [
+          "Doğal örneği incelemeden ürünü taklit olarak adlandırmak.",
+          "Görünüş benzerliğini işlev aktarımının kanıtı saymak.",
+          "Doğadaki canlıya zarar vererek gözlem malzemesi toplamak.",
+          "Canlıdaki ilke ile ürün işlevi arasında etiketli eşleştirme."
+        ],
+        "dogru": 3,
+        "aciklama": "Açık görsel eşleme doğadaki özellik ile tasarım kararı bağını kurar.",
+        "kazanim": "TT.8.C.4.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>
