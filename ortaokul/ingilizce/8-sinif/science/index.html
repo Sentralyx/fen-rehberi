@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-ingilizce" style="--d:#1d4ed8;--da:#e8effd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🔬</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg></span><h1 data-yer="8. Sınıf İngilizce">Science</h1></div>
       <p>Şu sıralar hangi proje üzerinde çalışıyorsun? Geçmişteki bir buluş bugün hayatını nasıl etkiliyor?</p>
-      <div class="ybas-alt"><span>28 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>28 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -136,9 +137,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -158,7 +170,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -432,6 +444,323 @@
     ],
     "dogru": 2,
     "aciklama": "«Are still looking for» hâlâ aradıklarını bildirir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "E8-8-001",
+        "soru": "A science club compares cups wrapped in felt, foil, or no covering. Each cup starts with the same amount of hot water in the same room. What should students measure after 15 minutes?",
+        "secenekler": [
+          "The price of the table in the room.",
+          "The number of students in the club.",
+          "The water temperature in each cup.",
+          "The colour of each cup’s covering."
+        ],
+        "dogru": 2,
+        "aciklama": "Temperature after the same time shows how well each covering keeps the water warm.",
+        "kazanim": "E8.8.R1",
+        "beceri": "deney-çıktı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-002",
+        "soru": "A science club tests whether warm water dissolves sugar faster than cold water. What should remain the same for a fair comparison?",
+        "secenekler": [
+          "The colour of the cup labels.",
+          "The amount of sugar and the volume of water.",
+          "The names of the students recording.",
+          "The water temperature in both cups."
+        ],
+        "dogru": 1,
+        "aciklama": "To compare temperature fairly, other conditions such as sugar amount and water volume should stay constant.",
+        "kazanim": "E8.8.R1",
+        "beceri": "deney-tasarımı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-003",
+        "soru": "Read the report: “Our first model did not move. We changed the angle of the panel, repeated the test, and recorded the result.” What does the team do after the first result?",
+        "secenekler": [
+          "Changes every part and hides the first result.",
+          "Stops the project without recording anything.",
+          "Writes a conclusion before checking the model.",
+          "Makes one change and tests the model again."
+        ],
+        "dogru": 3,
+        "aciklama": "The team adjusts the panel angle, repeats the test, and records the new result.",
+        "kazanim": "E8.8.R1",
+        "beceri": "okuma-süreç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-004",
+        "soru": "A student writes, “The result proves my idea is always right,” after one test. Which revision is more scientific?",
+        "secenekler": [
+          "“I will remove the result because it is unexpected.”",
+          "“My idea is correct even if later tests disagree.”",
+          "“This test supports my idea; more trials are needed.”",
+          "“One test is enough to prove every possible case.”"
+        ],
+        "dogru": 2,
+        "aciklama": "A single test offers limited evidence; repeating trials makes a conclusion more reliable.",
+        "kazanim": "E8.8.R1",
+        "beceri": "bilimsel-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-005",
+        "soru": "Read the science poster: “The Moon reflects sunlight; it does not produce its own visible light.” Which statement follows?",
+        "secenekler": [
+          "The Sun reflects the Moon’s light toward itself.",
+          "We see the Moon when sunlight reflects toward Earth.",
+          "The Moon is visible only when it is daytime everywhere.",
+          "The Moon makes sunlight during the night."
+        ],
+        "dogru": 1,
+        "aciklama": "The poster states that reflected sunlight makes the Moon visible from Earth.",
+        "kazanim": "E8.8.R1",
+        "beceri": "okuma-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-006",
+        "soru": "A group has two thermometers, one warm cup and one cool cup. They want to compare temperatures after ten minutes. Which plan is best?",
+        "secenekler": [
+          "Measure both cups after the same ten-minute wait.",
+          "Change the water while one thermometer is recording.",
+          "Measure one cup now and the other tomorrow.",
+          "Put both thermometers in the warm cup only."
+        ],
+        "dogru": 0,
+        "aciklama": "Taking both readings after the same time gives a fair comparison between the two cups.",
+        "kazanim": "E8.8.R1",
+        "beceri": "deney-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-007",
+        "soru": "Read the biography: “Dr Kaya studies insects in city parks. She compares observations from different seasons and shares her data with other researchers.” What is her work mainly based on?",
+        "secenekler": [
+          "Studying only insects kept at home.",
+          "Repeating one experiment without sharing results.",
+          "Guessing without recording what she sees.",
+          "Collecting and comparing observations over time."
+        ],
+        "dogru": 3,
+        "aciklama": "The biography describes seasonal observations, comparison, and sharing data.",
+        "kazanim": "E8.8.R1",
+        "beceri": "okuma-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-008",
+        "soru": "A lab instruction says, “Wear goggles while heating the liquid and wait for the glass to cool before touching it.” What should a student do after heating?",
+        "secenekler": [
+          "Carry the hot glass without asking for help.",
+          "Touch the glass to check its temperature quickly.",
+          "Remove the goggles while the liquid is heating.",
+          "Leave the glass to cool before handling it."
+        ],
+        "dogru": 3,
+        "aciklama": "The instruction specifically says to wait until the glass cools before touching it.",
+        "kazanim": "E8.8.R1",
+        "beceri": "güvenlik-talimat",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-009",
+        "soru": "The team’s first bridge model collapsed under three books. Which next step will give the most useful information?",
+        "secenekler": [
+          "Add books until the bridge breaks again without observing it.",
+          "Change one feature and retest with the same load.",
+          "Stop recording results because the model failed.",
+          "Change the design, materials, and load all at once."
+        ],
+        "dogru": 1,
+        "aciklama": "Changing one feature at a time helps identify which design choice affects strength.",
+        "kazanim": "E8.8.R1",
+        "beceri": "problem-çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-010",
+        "soru": "A chart lists plant height at the end of each week: 2 cm, 4 cm, and 4 cm. What happened between weeks two and three?",
+        "secenekler": [
+          "It stayed at 4 cm in both weeks.",
+          "The plant stopped growing before week two.",
+          "The plant lost 4 cm of height.",
+          "The plant doubled its height again."
+        ],
+        "dogru": 0,
+        "aciklama": "The recorded height is 4 cm at both the end of week two and week three.",
+        "kazanim": "E8.8.R1",
+        "beceri": "grafik-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-011",
+        "soru": "A student reads two articles about a new planet. One gives the observatory, date, and method; the other has no source. Which article is a stronger starting point?",
+        "secenekler": [
+          "The article that identifies its source, date, and method.",
+          "The article with no source because it is shorter.",
+          "Both are equally reliable because they discuss a planet.",
+          "The article with the most dramatic headline."
+        ],
+        "dogru": 0,
+        "aciklama": "A source, date, and method make a scientific claim easier to check.",
+        "kazanim": "E8.8.R1",
+        "beceri": "kaynak-değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-012",
+        "soru": "Read the message: “The experiment is delayed because the safety goggles have not arrived. We will not heat anything until they do.” Why is the experiment delayed?",
+        "secenekler": [
+          "The group has already finished heating the samples.",
+          "The group is waiting for required safety equipment.",
+          "The team is waiting for a new classroom schedule.",
+          "The goggles are needed to write the report."
+        ],
+        "dogru": 1,
+        "aciklama": "The message directly links the delay to goggles needed before heating.",
+        "kazanim": "E8.8.R1",
+        "beceri": "okuma-neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-013",
+        "soru": "A student wants to know whether a paper airplane travels farther when its wings are wider. What should the student measure?",
+        "secenekler": [
+          "The angle at which each plane is launched.",
+          "The distance travelled by each plane.",
+          "The mass of each paper plane.",
+          "The colour of each plane’s paper."
+        ],
+        "dogru": 1,
+        "aciklama": "Distance is the outcome needed to compare how far each airplane travels.",
+        "kazanim": "E8.8.R1",
+        "beceri": "deney-değişken",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-014",
+        "soru": "A report records that salt dissolved in 40 seconds in warm water and 95 seconds in cool water. Both cups held the same amount of water. Which conclusion is supported?",
+        "secenekler": [
+          "Salt never dissolves in cool water.",
+          "The cool cup contained more water.",
+          "It dissolved faster in warm water during the test.",
+          "Warm water always dissolves every solid faster."
+        ],
+        "dogru": 2,
+        "aciklama": "The measured time was shorter in warm water while the water amounts were held equal.",
+        "kazanim": "E8.8.R1",
+        "beceri": "veri-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-015",
+        "soru": "A science podcast guest says, “We have evidence for this explanation, but we are still collecting data.” What does this suggest?",
+        "secenekler": [
+          "The explanation was rejected.",
+          "The team has stopped collecting information.",
+          "The investigation is still in progress.",
+          "The evidence is not connected to the explanation."
+        ],
+        "dogru": 2,
+        "aciklama": "The speaker says evidence exists and more data is still being collected.",
+        "kazanim": "E8.8.R1",
+        "beceri": "dinleme-metni-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-016",
+        "soru": "Which question would help a reader evaluate a science claim online?",
+        "secenekler": [
+          "“Is the page colour easy to read?”",
+          "“Does the headline use the largest letters?”",
+          "“What evidence and source support this claim?”",
+          "“Can I share it before checking the date?”"
+        ],
+        "dogru": 2,
+        "aciklama": "Evidence and a traceable source help readers judge whether a claim is supported.",
+        "kazanim": "E8.8.R1",
+        "beceri": "eleştirel-okuma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-017",
+        "soru": "A class finds that ice melts faster on a metal tray than on a wooden board. What should they record to make the comparison useful?",
+        "secenekler": [
+          "Only the colour of the ice cubes.",
+          "The names of students who entered the room.",
+          "A conclusion before measuring either cube.",
+          "Measure and record each cube’s melting time."
+        ],
+        "dogru": 3,
+        "aciklama": "Recording time and conditions allows the class to compare the two surfaces fairly.",
+        "kazanim": "E8.8.R1",
+        "beceri": "veri-kaydı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-018",
+        "soru": "A student spills an unknown liquid in the laboratory. What should the student do first?",
+        "secenekler": [
+          "Step away and tell the teacher immediately.",
+          "Ask a classmate to identify it before telling anyone.",
+          "Move the container to the sink without touching the liquid.",
+          "Cover the spill with paper towels while the teacher is away."
+        ],
+        "dogru": 0,
+        "aciklama": "An unknown spill can be hazardous; the student should avoid contact and alert the teacher.",
+        "kazanim": "E8.8.R1",
+        "beceri": "laboratuvar-güvenliği",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-019",
+        "soru": "Read the project reflection: “Our solar oven worked best when the foil faced the Sun. On a cloudy day, the temperature stayed lower.” What can the team infer?",
+        "secenekler": [
+          "The foil produced heat even without sunlight.",
+          "The team’s temperature readings were unnecessary.",
+          "Clouds made the oven hotter than on sunny days.",
+          "Sunlight affected how well the oven worked."
+        ],
+        "dogru": 3,
+        "aciklama": "The reflection connects better performance with sunlight and lower temperature with cloudy conditions.",
+        "kazanim": "E8.8.R1",
+        "beceri": "okuma-neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-8-020",
+        "soru": "A team’s data do not match its prediction. What is the best response?",
+        "secenekler": [
+          "Report the results honestly and consider another test.",
+          "Change the numbers until they match the prediction.",
+          "Hide the data and claim the model was perfect.",
+          "Blame the equipment without checking it."
+        ],
+        "dogru": 0,
+        "aciklama": "Unexpected results are useful; honest reporting and further testing are part of scientific work.",
+        "kazanim": "E8.8.R1",
+        "beceri": "bilimsel-tutum",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

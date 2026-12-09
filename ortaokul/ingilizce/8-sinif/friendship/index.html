@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-ingilizce" style="--d:#1d4ed8;--da:#e8effd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🤝</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg></span><h1 data-yer="8. Sınıf İngilizce">Friendship</h1></div>
       <p>Arkadaşın seni davet etti ama gidemiyorsun. İngilizcede nasıl kibarca «hayır» dersin, sebebini nasıl anlatırsın?</p>
-      <div class="ybas-alt"><span>28 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>28 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -166,9 +167,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -189,7 +201,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -463,6 +475,323 @@
     ],
     "dogru": 2,
     "aciklama": "«I wish I could» keşke gelebilsem demektir; «but» sonrasında engel olan söz anlatılır."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "E8-1-001",
+        "soru": "Read Nisa’s message: “I can bring the posters, but I can’t stay after lunch. My bus leaves at one.” What can the group infer?",
+        "secenekler": [
+          "Nisa can stay if someone calls her bus driver.",
+          "Nisa wants the group to cancel the project.",
+          "They should plan Nisa’s task before lunch.",
+          "Nisa will take the posters home after lunch."
+        ],
+        "dogru": 2,
+        "aciklama": "Nisa can contribute the posters but must leave at one, so the group should give her an earlier task.",
+        "kazanim": "E8.1.R1",
+        "beceri": "okuma-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-002",
+        "soru": "A friend says, “I know I made a mistake, but please don’t tell anyone yet. I want to explain it myself.” What is the most supportive reply?",
+        "secenekler": [
+          "“I’ll decide what you need to say.”",
+          "“I’ll give you space to explain it yourself.”",
+          "“I’ll tell everyone so they hear both sides.”",
+          "“You should pretend nothing happened.”"
+        ],
+        "dogru": 1,
+        "aciklama": "The friend asks for time to explain personally; respecting that request supports them without taking over.",
+        "kazanim": "E8.1.F",
+        "beceri": "diyalog-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-003",
+        "soru": "Mert cannot attend a study session, but he sends his notes and asks what topics the group will review. What does this show?",
+        "secenekler": [
+          "He has decided to stop studying with them.",
+          "He wants to help even though he is absent.",
+          "He expects the group to do all his work.",
+          "He thinks the notes are more useful than a meeting."
+        ],
+        "dogru": 1,
+        "aciklama": "Sending notes and asking about the topics are practical ways to contribute despite being unable to attend.",
+        "kazanim": "E8.1.R1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-004",
+        "soru": "Read the exchange: “A: I’m stuck choosing between two ideas for our class display. B: What matters most to you: clear information or colourful design?” What is B doing?",
+        "secenekler": [
+          "Asking A to cancel the class display.",
+          "Helping A decide by asking about the goal.",
+          "Choosing one idea without listening to A.",
+          "Telling A that colour is always more important."
+        ],
+        "dogru": 1,
+        "aciklama": "B asks what A wants the display to achieve instead of making the choice for A.",
+        "kazanim": "E8.1.F",
+        "beceri": "diyalog-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-005",
+        "soru": "Read the note: “Thanks for lending me your camera. I’ll return it after the school trip on Tuesday. I’ll keep it in its case.” Which statement is supported?",
+        "secenekler": [
+          "The writer plans to return the camera on Tuesday.",
+          "The writer borrowed the camera for a whole term.",
+          "The writer will return the camera before the trip.",
+          "The camera belongs to the school trip leader."
+        ],
+        "dogru": 0,
+        "aciklama": "The note explicitly says the camera will be returned after the trip on Tuesday.",
+        "kazanim": "E8.1.R1",
+        "beceri": "okuma-bilgi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-006",
+        "soru": "Two classmates disagree about a project idea. Which response keeps the discussion constructive?",
+        "secenekler": [
+          "“Let’s compare both ideas with the project rules.”",
+          "“Your idea is silly, so we should ignore it.”",
+          "“We can choose mine without hearing the rest.”",
+          "“I’ll agree with you if you stop asking questions.”"
+        ],
+        "dogru": 0,
+        "aciklama": "Comparing both ideas against shared requirements focuses the discussion on evidence rather than personal conflict.",
+        "kazanim": "E8.1.F",
+        "beceri": "diyalog-işlev",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-007",
+        "soru": "Eda often invites new students to sit with her group and introduces them to others. What can you infer about Eda?",
+        "secenekler": [
+          "She tries to help people feel included.",
+          "She prefers working without any classmates.",
+          "She wants everyone to follow her choices.",
+          "She avoids speaking to people she has just met."
+        ],
+        "dogru": 0,
+        "aciklama": "Inviting newcomers and introducing them are actions that help others join the group.",
+        "kazanim": "E8.1.R1",
+        "beceri": "okuma-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-008",
+        "soru": "Read the exchange: “A: I didn’t mean to ignore your message. My phone was in my bag during rehearsal. B: Thanks for explaining; I thought I had upset you.” What caused the misunderstanding?",
+        "secenekler": [
+          "A had decided not to speak to B again.",
+          "B wanted A to leave the rehearsal early.",
+          "A did not see the message during rehearsal.",
+          "B had sent the message to the wrong person."
+        ],
+        "dogru": 2,
+        "aciklama": "A’s phone was in a bag, so A did not see the message; B misunderstood the silence.",
+        "kazanim": "E8.1.R1",
+        "beceri": "okuma-neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-009",
+        "soru": "Read the class chat: “Lena: I’m worried about presenting. Ali: I can listen while you practise. Lena: That would help. Please tell me if I speak too quickly.” What does Ali offer?",
+        "secenekler": [
+          "To rewrite the presentation without asking Lena.",
+          "To give the presentation instead of Lena.",
+          "A chance to practise and get feedback.",
+          "To tell the class that Lena is worried."
+        ],
+        "dogru": 2,
+        "aciklama": "Ali offers to listen to a rehearsal; Lena asks for feedback on her speaking pace.",
+        "kazanim": "E8.1.R1",
+        "beceri": "okuma-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-010",
+        "soru": "Your friend shares a private message that was sent to them. What is the best way to respond?",
+        "secenekler": [
+          "“Send it to me and I’ll change the sender’s name.”",
+          "“Let’s not forward it; the sender expected privacy.”",
+          "“We should guess who else has already read it.”",
+          "“I’ll post it so more people can comment.”"
+        ],
+        "dogru": 1,
+        "aciklama": "A private message should not be forwarded without permission, even if names are removed.",
+        "kazanim": "E8.1.F",
+        "beceri": "günlük-karar",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-011",
+        "soru": "Read the invitation: “Meet at the community centre at 10:30. We will prepare care bags until noon. Wear clothes you can move in.” What should a guest bring or wear?",
+        "secenekler": [
+          "Comfortable clothes for the activity.",
+          "Formal clothes for an evening ceremony.",
+          "Sports equipment for an outdoor match.",
+          "A packed lunch for a full-day trip."
+        ],
+        "dogru": 0,
+        "aciklama": "The activity involves preparing bags, and the invitation specifically asks for clothes that allow movement.",
+        "kazanim": "E8.1.R1",
+        "beceri": "okuma-bilgi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-012",
+        "soru": "A teammate says, “I can finish the slides, but I’m not sure how to cite the pictures.” What is the most helpful response?",
+        "secenekler": [
+          "“Ask someone else; citations are not our problem.”",
+          "“Leave the pictures uncited; no one will notice.”",
+          "“I’ll remove your slides and make new ones.”",
+          "“I can show you how to add the image sources.”"
+        ],
+        "dogru": 3,
+        "aciklama": "The teammate has identified a specific difficulty; offering guidance addresses it while keeping them involved.",
+        "kazanim": "E8.1.F",
+        "beceri": "diyalog-yardım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-013",
+        "soru": "Read the exchange: “A: You seemed quiet at lunch. Is something wrong? B: I had a difficult morning. I don’t want advice yet; could you just listen?” What should A do next?",
+        "secenekler": [
+          "Listen first instead of giving immediate advice.",
+          "Change the subject because B is being difficult.",
+          "Give several solutions before B finishes speaking.",
+          "Tell other classmates so they can question B."
+        ],
+        "dogru": 0,
+        "aciklama": "B clearly asks to be heard rather than advised, so listening is the appropriate response.",
+        "kazanim": "E8.1.F",
+        "beceri": "diyalog-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-014",
+        "soru": "A friend forgot to bring the materials they promised for a shared activity. Which message is clear and respectful?",
+        "secenekler": [
+          "“I told everyone you would forget the materials.”",
+          "“We need the paper. Could you bring it tomorrow?”",
+          "“You never help, so do not join our group again.”",
+          "“It does not matter; I will do every task myself.”"
+        ],
+        "dogru": 1,
+        "aciklama": "The message describes the specific problem and asks for a practical next step without attacking the person.",
+        "kazanim": "E8.1.R1",
+        "beceri": "yazılı-iletişim",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-015",
+        "soru": "Read the profile: “Mina prefers a quiet café to a crowded concert. She enjoys long conversations and usually remembers important dates.” Which plan is most likely to suit Mina?",
+        "secenekler": [
+          "A fast race followed by a crowded stadium event.",
+          "A surprise trip where nobody shares the schedule.",
+          "A small birthday gathering where friends can talk.",
+          "A loud concert with no time to meet friends."
+        ],
+        "dogru": 2,
+        "aciklama": "The profile suggests Mina enjoys calm settings and conversation, so a small gathering fits best.",
+        "kazanim": "E8.1.R1",
+        "beceri": "okuma-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-016",
+        "soru": "“Thanks for waiting. I was helping my little brother, and I lost track of time.” Which response acknowledges the explanation and moves forward?",
+        "secenekler": [
+          "“You should have left your brother alone.”",
+          "“I will not work with you again because you were late.”",
+          "“Let’s wait another hour before opening the book.”",
+          "“No problem. Shall we start with the first question?”"
+        ],
+        "dogru": 3,
+        "aciklama": "The reply accepts the explanation and returns the group to its shared task.",
+        "kazanim": "E8.1.F",
+        "beceri": "diyalog-işlev",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-017",
+        "soru": "A peer-support meeting has three steps: let each person speak, list the group’s concerns, then agree on one next step. What should the group do second?",
+        "secenekler": [
+          "Ask one person to speak for the whole group.",
+          "End the meeting before noting the problem.",
+          "List the concerns after everyone has spoken.",
+          "Choose a solution before hearing anyone."
+        ],
+        "dogru": 2,
+        "aciklama": "The plan places listing concerns after each person has spoken and before agreeing on a next step.",
+        "kazanim": "E8.1.R1",
+        "beceri": "okuma-sıralama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-018",
+        "soru": "Your friend says, “I disagree with your choice, but I understand why you made it.” What does this show?",
+        "secenekler": [
+          "The friend did not understand your choice at all.",
+          "The friend wants to end the friendship.",
+          "The friend has changed their mind completely.",
+          "The friend can disagree and still respect your view."
+        ],
+        "dogru": 3,
+        "aciklama": "The statement expresses disagreement and understanding at the same time.",
+        "kazanim": "E8.1.F",
+        "beceri": "diyalog-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-019",
+        "soru": "Read the club message: “We have two places left for Saturday’s visit. Reply by Thursday if you want to come. Bring your student card.” What must a student do to reserve a place?",
+        "secenekler": [
+          "Bring a parent’s card and reply on Saturday.",
+          "Arrive on Thursday without contacting the club.",
+          "Wait until the visit begins to ask for a place.",
+          "Reply by Thursday and bring a student card."
+        ],
+        "dogru": 3,
+        "aciklama": "The message sets Thursday as the reply deadline and asks students to bring their own student card.",
+        "kazanim": "E8.1.R1",
+        "beceri": "okuma-bilgi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-1-020",
+        "soru": "A classmate is left out of a group conversation because they do not know the topic. Which action is most considerate?",
+        "secenekler": [
+          "Ask them to leave until they learn the topic.",
+          "Tell them they should already know what everyone means.",
+          "Continue talking faster so the conversation ends sooner.",
+          "Briefly explain the topic and ask for their ideas."
+        ],
+        "dogru": 3,
+        "aciklama": "A short explanation and an invitation help the classmate participate in the conversation.",
+        "kazanim": "E8.1.F",
+        "beceri": "günlük-karar",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

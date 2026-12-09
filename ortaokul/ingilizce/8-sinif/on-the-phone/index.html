@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-ingilizce" style="--d:#1d4ed8;--da:#e8effd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">📞</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg></span><h1 data-yer="8. Sınıf İngilizce">On the Phone</h1></div>
       <p>Telefonu İngilizce konuşan biri açarsa ne dersin? Aradığın kişi yoksa nasıl mesaj bırakırsın?</p>
-      <div class="ybas-alt"><span>26 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>26 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -147,9 +148,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -169,7 +181,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -443,6 +455,323 @@
     ],
     "dogru": 3,
     "aciklama": "«You have the wrong number» yanlış numara demektir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "E8-4-001",
+        "soru": "Read the voicemail: “This is the school office. The meeting has moved from room 12 to room 18. It still starts at 2:15.” What changed?",
+        "secenekler": [
+          "The meeting was cancelled for today.",
+          "Both the room and the meeting time changed.",
+          "The time changed, but the room stayed the same.",
+          "The room changed, but the time stayed the same."
+        ],
+        "dogru": 3,
+        "aciklama": "The voicemail gives a new room and explicitly keeps the 2:15 start time.",
+        "kazanim": "E8.4.R1",
+        "beceri": "mesaj-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-002",
+        "soru": "You call a shop and hear, “All our lines are busy. Please hold or call again later.” What are your two options?",
+        "secenekler": [
+          "Wait on the line, or call the shop again later.",
+          "Change your number or wait until next week.",
+          "Leave the shop a text message or visit tomorrow.",
+          "Speak to a manager or end the call immediately."
+        ],
+        "dogru": 0,
+        "aciklama": "The recorded message offers holding or calling again later.",
+        "kazanim": "E8.4.F",
+        "beceri": "günlük-telefon",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-003",
+        "soru": "A: “Could you check whether the music room is free at lunch?” B: “I’ll look at the booking sheet and text you.” What will B do?",
+        "secenekler": [
+          "Check the room schedule and send an update.",
+          "Ask A to call the music teacher immediately.",
+          "Cancel all the lunch activities by phone.",
+          "Book the room for the entire afternoon."
+        ],
+        "dogru": 0,
+        "aciklama": "B says they will check the booking sheet and text A with the information.",
+        "kazanim": "E8.4.F",
+        "beceri": "diyalog-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-004",
+        "soru": "A: “May I speak to Dr Patel?” B: “I’m afraid she is with a patient. Would you like to leave a message?” Which reply is suitable?",
+        "secenekler": [
+          "“Yes, please ask her to call me after three.”",
+          "“No, she called me after three yesterday.”",
+          "“No, I would like to speak to the receptionist’s sister.”",
+          "“Yes, please tell her I am the patient.”"
+        ],
+        "dogru": 0,
+        "aciklama": "The reply gives a clear callback request that B can pass on.",
+        "kazanim": "E8.4.F",
+        "beceri": "diyalog-uygunluk",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-005",
+        "soru": "You have reached the wrong number. Which sentence is the most polite?",
+        "secenekler": [
+          "“You answered the phone incorrectly.”",
+          "“Give me the right number immediately.”",
+          "“I’m sorry, I think I’ve dialled the wrong number.”",
+          "“This number must belong to my friend.”"
+        ],
+        "dogru": 2,
+        "aciklama": "The sentence politely recognises the mistake without blaming the person who answered.",
+        "kazanim": "E8.4.F",
+        "beceri": "nezaket",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-006",
+        "soru": "Read the call note: “Rana called at 11:20. She needs the signed form before the office closes at 4:00.” What should the listener understand?",
+        "secenekler": [
+          "The form must reach the office before 4:00.",
+          "Rana will call again exactly at 4:00.",
+          "The office opens at 11:20 tomorrow.",
+          "The form was signed after the office closed."
+        ],
+        "dogru": 0,
+        "aciklama": "The note gives a deadline: before the office closes at four.",
+        "kazanim": "E8.4.R1",
+        "beceri": "not-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-007",
+        "soru": "A: “I can hear you, but your voice keeps breaking up.” What is the likely problem?",
+        "secenekler": [
+          "The caller has already ended the conversation.",
+          "The connection is poor and keeps cutting out.",
+          "The caller is speaking in a different language.",
+          "The phone number has too many digits."
+        ],
+        "dogru": 1,
+        "aciklama": "“Breaking up” describes a poor or interrupted phone connection.",
+        "kazanim": "E8.4.R1",
+        "beceri": "bağlamdan-anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-008",
+        "soru": "You need to call a classmate’s parent about a group project. Which opening sounds most appropriate?",
+        "secenekler": [
+          "“Hey, give me Elif’s parent right now.”",
+          "“This is the group project; you know what to do.”",
+          "“Good afternoon. May I speak to Mr Kaya?”",
+          "“Are you the person who owns this house?”"
+        ],
+        "dogru": 2,
+        "aciklama": "The greeting, introduction, and polite request suit a call to an adult.",
+        "kazanim": "E8.4.F",
+        "beceri": "resmiyet",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-009",
+        "soru": "Read the message: “Please call the dentist to confirm Friday’s appointment. If you cannot reach them, leave your name and phone number.” What should you do first?",
+        "secenekler": [
+          "Call the dentist and confirm the appointment.",
+          "Cancel Friday’s appointment without calling.",
+          "Wait until Friday and ask whether you have an appointment.",
+          "Leave someone else’s phone number at the clinic."
+        ],
+        "dogru": 0,
+        "aciklama": "The first instruction is to contact the dentist and confirm; leaving details is a fallback.",
+        "kazanim": "E8.4.R1",
+        "beceri": "talimat-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-010",
+        "soru": "A: “Could you repeat the last part? I didn’t catch the room number.” What does A need?",
+        "secenekler": [
+          "The room number to be removed from the message.",
+          "The room number to be repeated clearly.",
+          "The whole call to be transferred to a different person.",
+          "The meeting to be moved to another day."
+        ],
+        "dogru": 1,
+        "aciklama": "“I didn’t catch” means the speaker did not hear or understand that information.",
+        "kazanim": "E8.4.F",
+        "beceri": "diyalog-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-011",
+        "soru": "A receptionist says, “Mr Lee is away from his desk until noon. Would you prefer to call back or leave a message?” Which reply keeps both options open?",
+        "secenekler": [
+          "“There is no reason to speak with him at all.”",
+          "“Please ask him to answer while he is away.”",
+          "“I will only call after the office has closed.”",
+          "“I’ll leave a message and try again later.”"
+        ],
+        "dogru": 3,
+        "aciklama": "The reply chooses a message and allows for a later call if necessary.",
+        "kazanim": "E8.4.F",
+        "beceri": "diyalog-karar",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-012",
+        "soru": "You are taking a message for a teacher. Which set of details is most useful to write down?",
+        "secenekler": [
+          "The length of the call and the phone’s colour.",
+          "Caller’s favourite subject, lunch choice, and shoe size.",
+          "Caller’s name, reason for calling, and callback number.",
+          "Teacher’s home address and private schedule."
+        ],
+        "dogru": 2,
+        "aciklama": "A name, purpose, and callback number help the teacher respond to the call.",
+        "kazanim": "E8.4.R1",
+        "beceri": "bilgi-seçme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-013",
+        "soru": "Read the announcement: “For booking changes, press 1. For opening hours, press 2. For a staff member, press 3.” You want to ask whether the office is open on Saturday. Which key should you press?",
+        "secenekler": [
+          "3",
+          "1",
+          "2",
+          "0"
+        ],
+        "dogru": 2,
+        "aciklama": "The question is about opening hours, which the announcement assigns to option 2.",
+        "kazanim": "E8.4.R1",
+        "beceri": "menü-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-014",
+        "soru": "A: “Can I call you back in twenty minutes? I’m on the bus.” What is A asking?",
+        "secenekler": [
+          "Permission to end the friendship.",
+          "Permission to return the call later.",
+          "The other person to call a different number now.",
+          "The other person to get off the bus."
+        ],
+        "dogru": 1,
+        "aciklama": "“Call you back” means contact the person again later.",
+        "kazanim": "E8.4.F",
+        "beceri": "dil-işlev",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-015",
+        "soru": "A voicemail says, “The library tour starts at 9:00. Please arrive fifteen minutes early and wait by the main entrance.” When should the student arrive?",
+        "secenekler": [
+          "At 9:15 by the side entrance.",
+          "At 8:45 by the main entrance.",
+          "At 8:30 behind the library building.",
+          "At 9:00 inside the library office."
+        ],
+        "dogru": 1,
+        "aciklama": "Fifteen minutes before 9:00 is 8:45, and the meeting point is the main entrance.",
+        "kazanim": "E8.4.R1",
+        "beceri": "zaman-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-016",
+        "soru": "You are in a noisy place and cannot hear the caller. Which response is clear and courteous?",
+        "secenekler": [
+          "“Stop calling until you know my location.”",
+          "“Speak louder; I don’t care where I am.”",
+          "“I heard everything, so I will guess the details.”",
+          "“Sorry, it’s too noisy here. May I call you back?”"
+        ],
+        "dogru": 3,
+        "aciklama": "The response explains the problem and proposes calling back where the conversation will be clearer.",
+        "kazanim": "E8.4.F",
+        "beceri": "nezaket-problem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-017",
+        "soru": "A caller asks for your home address and says they are a delivery driver, but you are not expecting a delivery. What is the safest response?",
+        "secenekler": [
+          "Send a photo of the front door to the caller.",
+          "Give the address and say when you are home alone.",
+          "Ask the caller to repeat your address to confirm it.",
+          "Do not share it; check with a trusted adult first."
+        ],
+        "dogru": 3,
+        "aciklama": "Unexpected requests for personal information should be checked with a trusted adult.",
+        "kazanim": "E8.4.R1",
+        "beceri": "güvenlik",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-018",
+        "soru": "A: “I’ll put you through to the science department now.” What will happen next?",
+        "secenekler": [
+          "The caller will be asked to hang up permanently.",
+          "A message will be deleted from the phone.",
+          "The call will be connected to that department.",
+          "The department will call the caller next week."
+        ],
+        "dogru": 2,
+        "aciklama": "“Put you through” means transfer or connect a call to another person or department.",
+        "kazanim": "E8.4.R1",
+        "beceri": "bağlamdan-anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-019",
+        "soru": "The phone menu says, “Press 4 to hear the address again.” You missed the street name. What should you do?",
+        "secenekler": [
+          "Wait for the address to appear in a text message.",
+          "Call a random extension and ask for directions.",
+          "Press 2 to cancel the phone menu.",
+          "Press 4 to replay the address."
+        ],
+        "dogru": 3,
+        "aciklama": "The menu explicitly assigns replaying the address to key 4.",
+        "kazanim": "E8.4.F",
+        "beceri": "günlük-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-4-020",
+        "soru": "Read the exchange: “A: I’m afraid I can’t make our call at five. B: No problem. Would six work?” What does B do?",
+        "secenekler": [
+          "Cancels the call and refuses to reschedule.",
+          "Responds politely and suggests another time.",
+          "Accepts five o’clock without noticing the change.",
+          "Asks A to call before five without explanation."
+        ],
+        "dogru": 1,
+        "aciklama": "B accepts the change and proposes six as an alternative.",
+        "kazanim": "E8.4.F",
+        "beceri": "diyalog-yorum",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

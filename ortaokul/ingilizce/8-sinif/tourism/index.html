@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-ingilizce" style="--d:#1d4ed8;--da:#e8effd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🧳</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg></span><h1 data-yer="8. Sınıf İngilizce">Tourism</h1></div>
       <p>Daha önce hiç antik bir kent gezdin mi? Deniz mi tarih mi? Yerleri ve deneyimlerini İngilizce anlat.</p>
-      <div class="ybas-alt"><span>28 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>28 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -144,9 +145,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -167,7 +179,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -441,6 +453,323 @@
     ],
     "dogru": 2,
     "aciklama": "«Destination» insanların gitmek istediği yerdir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "E8-7-001",
+        "soru": "Read the travel note: “We have one free afternoon in Safranbolu. We enjoy old buildings, but we also want time for a local meal.” Which plan fits both interests?",
+        "secenekler": [
+          "Visit the historic centre and leave time for dinner nearby.",
+          "Spend the afternoon at a modern shopping mall outside town.",
+          "Take a long bus ride to a beach several hours away.",
+          "Stay in the hotel room and skip the town centre."
+        ],
+        "dogru": 0,
+        "aciklama": "The historic centre matches the interest in old buildings, and nearby dinner leaves time for local food.",
+        "kazanim": "E8.7.R1",
+        "beceri": "gezi-planlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-002",
+        "soru": "A brochure says, “The museum is closed on Mondays. Guided tours start at 11:00 and 14:00.” A visitor arrives at 12:15 on Monday. What can they do?",
+        "secenekler": [
+          "They cannot visit that Monday because it is closed.",
+          "Enter the museum and ask for a Monday tour.",
+          "Join the 11:00 tour after it has finished.",
+          "Join a tour at 12:15 because tours run continuously."
+        ],
+        "dogru": 0,
+        "aciklama": "The museum is closed on Mondays, so neither listed tour is available that day.",
+        "kazanim": "E8.7.R1",
+        "beceri": "broşür-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-003",
+        "soru": "Read the review: “The room was small, but the hosts were helpful and the old town was a short walk away.” What did the reviewer appreciate?",
+        "secenekler": [
+          "A swimming pool inside the old town.",
+          "A large room far from the town centre.",
+          "Helpful hosts and a nearby historic area.",
+          "A free bus to a beach outside the city."
+        ],
+        "dogru": 2,
+        "aciklama": "The review names the hosts and walkable old town as positive points.",
+        "kazanim": "E8.7.R1",
+        "beceri": "okuma-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-004",
+        "soru": "A family wants a quiet holiday in nature and does not need nightlife. Which accommodation is most suitable?",
+        "secenekler": [
+          "A resort designed around evening concerts.",
+          "A room above a crowded shopping street.",
+          "A small guesthouse beside a walking trail.",
+          "A hotel next to a busy late-night club."
+        ],
+        "dogru": 2,
+        "aciklama": "The guesthouse near a trail best matches a quiet nature-focused holiday.",
+        "kazanim": "E8.7.R1",
+        "beceri": "tercih-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-005",
+        "soru": "Read the itinerary: “8:30 bus station; 10:00 castle visit; 12:30 lunch; 14:00 craft workshop.” What is planned immediately after the castle visit?",
+        "secenekler": [
+          "Lunch is planned for 12:30.",
+          "The bus station at 8:30.",
+          "Returning home before 10:00.",
+          "The craft workshop at 14:00."
+        ],
+        "dogru": 0,
+        "aciklama": "Lunch follows the 10:00 castle visit in the itinerary.",
+        "kazanim": "E8.7.R1",
+        "beceri": "gezi-sıralama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-006",
+        "soru": "A visitor says, “I have never travelled by ferry, but I have taken a train many times.” Which statement is correct?",
+        "secenekler": [
+          "The visitor has never used any kind of transport.",
+          "The visitor has travelled by ferry many times.",
+          "The visitor is travelling by train right now.",
+          "The visitor has used trains, but never a ferry."
+        ],
+        "dogru": 3,
+        "aciklama": "The present perfect statements describe experience: many train trips and no ferry trip so far.",
+        "kazanim": "E8.7.F",
+        "beceri": "dil-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-007",
+        "soru": "A: “Would you rather visit the castle or the art gallery?” B: “The gallery, because I enjoy contemporary paintings.” What does B prefer?",
+        "secenekler": [
+          "Skipping both places to go shopping.",
+          "Taking a guided tour of the castle.",
+          "Visiting the castle because it is older.",
+          "Visiting the gallery instead of the castle."
+        ],
+        "dogru": 3,
+        "aciklama": "B directly chooses the gallery and gives an interest in contemporary art as the reason.",
+        "kazanim": "E8.7.F",
+        "beceri": "diyalog-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-008",
+        "soru": "Read the travel website: “The island boat leaves at 9:00 and 13:00. Return boats leave at 12:00 and 16:00.” A visitor takes the 9:00 boat and wants to spend more than three hours on the island. Which return works?",
+        "secenekler": [
+          "The 12:00 boat.",
+          "The 16:00 boat.",
+          "There is no return boat on the same day.",
+          "The 9:00 boat."
+        ],
+        "dogru": 1,
+        "aciklama": "The 12:00 boat allows only three hours; the 16:00 boat allows more than three hours on the island.",
+        "kazanim": "E8.7.R1",
+        "beceri": "zaman-planlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-009",
+        "soru": "A hotel listing says “breakfast included” but does not mention dinner. What can a traveller safely assume?",
+        "secenekler": [
+          "All meals are included in the price.",
+          "Breakfast is included; dinner is not mentioned.",
+          "No meals are available at the hotel.",
+          "Dinner is free because breakfast is included."
+        ],
+        "dogru": 1,
+        "aciklama": "The listing confirms breakfast only, so it does not establish whether dinner is included.",
+        "kazanim": "E8.7.R1",
+        "beceri": "bilgi-değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-010",
+        "soru": "Read the postcard: “It rained all morning, so we visited the archaeology museum instead of walking along the coast.” Why did the plan change?",
+        "secenekler": [
+          "The travellers had already finished the walk.",
+          "The coast was closed for an archaeology lesson.",
+          "Rain led them to choose an indoor museum visit.",
+          "The museum was the original outdoor activity."
+        ],
+        "dogru": 2,
+        "aciklama": "The postcard connects rainy weather with choosing an indoor museum visit.",
+        "kazanim": "E8.7.R1",
+        "beceri": "okuma-neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-011",
+        "soru": "A visitor wants to respect local customs while visiting a place of worship. Which action is most appropriate?",
+        "secenekler": [
+          "Photograph people closely without asking.",
+          "Speak loudly during a quiet service.",
+          "Ignore signs because the visit is short.",
+          "Check the guidance and dress respectfully."
+        ],
+        "dogru": 3,
+        "aciklama": "Following local guidance and dressing respectfully shows consideration at a place of worship.",
+        "kazanim": "E8.7.R1",
+        "beceri": "kültürel-duyarlılık",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-012",
+        "soru": "Two tours are offered: “City walk: 2 hours, 5 km. Heritage bus: 90 minutes, includes three historic stops.” A visitor has limited time and wants historic sites. Which option is more suitable?",
+        "secenekler": [
+          "The heritage bus tour.",
+          "Both tours last exactly two hours.",
+          "Neither tour visits historic places.",
+          "The city walk."
+        ],
+        "dogru": 0,
+        "aciklama": "The bus tour is shorter and explicitly includes historic stops.",
+        "kazanim": "E8.7.R1",
+        "beceri": "seçenek-karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-013",
+        "soru": "A: “I think the coast is more relaxing than the city.” B: “I see your point, but I prefer museums and cafés.” What does B express?",
+        "secenekler": [
+          "A fact that proves the coast is closed.",
+          "A request to cancel the whole trip.",
+          "A different personal preference politely.",
+          "Agreement that the city is more relaxing."
+        ],
+        "dogru": 2,
+        "aciklama": "B acknowledges the other view and then states a different preference.",
+        "kazanim": "E8.7.F",
+        "beceri": "diyalog-işlev",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-014",
+        "soru": "Read the ticket: “Departure: 10:40. Platform changes are announced on the station screen. Please arrive 15 minutes early.” When should the traveller arrive?",
+        "secenekler": [
+          "At 10:55.",
+          "By 11:10.",
+          "At 10:40 exactly.",
+          "By 10:25."
+        ],
+        "dogru": 3,
+        "aciklama": "Fifteen minutes before 10:40 is 10:25.",
+        "kazanim": "E8.7.R1",
+        "beceri": "zaman-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-015",
+        "soru": "A travel blog describes a town as “walkable, with narrow streets and cafés around the central square.” Which visitor would likely enjoy it most?",
+        "secenekler": [
+          "Someone who only wants a quiet beach resort.",
+          "Someone who wants to drive between distant skyscrapers.",
+          "Someone who avoids walking and cafés.",
+          "Someone who enjoys walking and stopping for coffee."
+        ],
+        "dogru": 3,
+        "aciklama": "The description highlights walking, narrow streets, and cafés around a central square.",
+        "kazanim": "E8.7.R1",
+        "beceri": "betimleme-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-016",
+        "soru": "A family has a museum ticket for 11:00, but the train arrives at 11:20. What is the most practical action?",
+        "secenekler": [
+          "Pretend the train arrived before the ticket time.",
+          "Ask the museum about changing the entry time.",
+          "Buy the same ticket again without asking anyone.",
+          "Leave the station without checking the museum policy."
+        ],
+        "dogru": 1,
+        "aciklama": "The family will miss its time slot, so contacting the museum about options is sensible.",
+        "kazanim": "E8.7.R1",
+        "beceri": "problem-çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-017",
+        "soru": "A brochure says, “The village festival is on 18 June. The craft stalls close at 5 p.m.; music begins at 6 p.m.” What can a visitor infer?",
+        "secenekler": [
+          "The festival takes place every evening in June.",
+          "The craft stalls close before the music begins.",
+          "The music ends before the stalls open.",
+          "The stalls stay open throughout the music."
+        ],
+        "dogru": 1,
+        "aciklama": "The brochure gives a 5 p.m. closing time for stalls and a 6 p.m. start for music.",
+        "kazanim": "E8.7.R1",
+        "beceri": "broşür-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-018",
+        "soru": "A traveller has visited Ankara before and wants to describe that experience. Which sentence is correct?",
+        "secenekler": [
+          "“I have visited Ankara tomorrow.”",
+          "“I have visited Ankara before.”",
+          "“I has visited Ankara before.”",
+          "“I have visit Ankara before.”"
+        ],
+        "dogru": 1,
+        "aciklama": "The present perfect form “have visited” describes past experience without a finished time.",
+        "kazanim": "E8.7.F",
+        "beceri": "dil-yapısı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-019",
+        "soru": "Read the review: “The guide spoke clearly and gave us time to ask questions. I wish the tour had included more breaks.” What is the reviewer’s overall view?",
+        "secenekler": [
+          "Unclear because no part of the tour is mentioned.",
+          "Completely positive with no criticism.",
+          "Mostly positive, with one suggestion for improvement.",
+          "Completely negative because the guide spoke clearly."
+        ],
+        "dogru": 2,
+        "aciklama": "The reviewer praises the guide but wishes for more breaks, combining positive feedback and a suggestion.",
+        "kazanim": "E8.7.R1",
+        "beceri": "okuma-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-7-020",
+        "soru": "A map legend shows a dotted line from the station to the museum and says “15 min on foot.” What does the map tell the visitor?",
+        "secenekler": [
+          "The museum is about a 15-minute walk from the station.",
+          "The museum opens 15 minutes after the station.",
+          "The dotted line shows a bus that runs every 15 minutes.",
+          "The museum is 15 kilometres from the station."
+        ],
+        "dogru": 0,
+        "aciklama": "The legend identifies the dotted route as a 15-minute walk.",
+        "kazanim": "E8.7.R1",
+        "beceri": "harita-okuma",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

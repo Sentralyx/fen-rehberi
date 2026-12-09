@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-ingilizce" style="--d:#1d4ed8;--da:#e8effd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🍳</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg></span><h1 data-yer="8. Sınıf İngilizce">In the Kitchen</h1></div>
       <p>En sevdiğin yemeğin yapılışını İngilizce anlatabilir misin? Adımları doğru sırayla söylemeyi öğren.</p>
-      <div class="ybas-alt"><span>28 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>28 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -159,9 +160,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -181,7 +193,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -455,6 +467,323 @@
     ],
     "dogru": 1,
     "aciklama": "«Spicy» baharatlı, acı demektir; «too» fazlalık bildirir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "E8-3-001",
+        "soru": "A recipe says, “Fold the berries into the yoghurt gently; do not stir quickly.” What should the cook do?",
+        "secenekler": [
+          "Beat the berries until they become a smooth liquid.",
+          "Heat the yoghurt until it begins to boil.",
+          "Keep the berries separate from the yoghurt.",
+          "Mix the berries in with slow, careful movements."
+        ],
+        "dogru": 3,
+        "aciklama": "“Fold in gently” means combine ingredients carefully without vigorous mixing.",
+        "kazanim": "E8.3.R1",
+        "beceri": "tarif-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-002",
+        "soru": "Read the recipe: “For four servings, use 2 cups of rice and 6 cups of water. We are cooking for two.” How much rice is needed?",
+        "secenekler": [
+          "4 cups of rice.",
+          "3 cups of rice.",
+          "1 cup of rice.",
+          "2 cups of rice."
+        ],
+        "dogru": 2,
+        "aciklama": "Two servings are half of four, so each ingredient should be halved: 2 cups becomes 1 cup.",
+        "kazanim": "E8.3.R1",
+        "beceri": "miktar-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-003",
+        "soru": "A recipe says to let the sauce cool before putting it in a sealed container. Why is this instruction useful?",
+        "secenekler": [
+          "It prevents sealing food while it is very hot.",
+          "It changes the sauce into a dry ingredient.",
+          "It makes the sauce boil for a longer time.",
+          "It removes the need to wash the container."
+        ],
+        "dogru": 0,
+        "aciklama": "Cooling first prevents trapping very hot food and steam in a sealed container.",
+        "kazanim": "E8.3.R1",
+        "beceri": "talimat-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-004",
+        "soru": "A recipe says, “Let the dough rest for 20 minutes before rolling it out.” A cook rolls it immediately and finds it difficult to shape. What should the cook try next time?",
+        "secenekler": [
+          "Put the dough in the pan before mixing it.",
+          "Let the dough rest before rolling it.",
+          "Roll the dough after it has been baked.",
+          "Add extra flour and skip the resting time."
+        ],
+        "dogru": 1,
+        "aciklama": "The recipe gives resting time before rolling; following that step may make the dough easier to shape.",
+        "kazanim": "E8.3.R1",
+        "beceri": "tarif-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-005",
+        "soru": "A guest cannot eat dairy products. Which dessert from the menu is the safest choice to ask about first?",
+        "secenekler": [
+          "Fruit salad with no dairy listed.",
+          "Milk pudding made with whole milk.",
+          "Cheesecake with a cream topping.",
+          "Ice cream served with whipped cream."
+        ],
+        "dogru": 0,
+        "aciklama": "The fruit salad lists no dairy ingredient, though checking with the cook about preparation is still sensible.",
+        "kazanim": "E8.3.R1",
+        "beceri": "menü-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-006",
+        "soru": "The oven is set to 180°C, but the recipe says 200°C. What should the cook do before putting the dish in?",
+        "secenekler": [
+          "Turn the oven off and put the dish in immediately.",
+          "Leave the oven as it is and double the cooking time.",
+          "Set the oven to its highest temperature.",
+          "Adjust the oven to the temperature in the recipe."
+        ],
+        "dogru": 3,
+        "aciklama": "The recipe specifies 200°C, so the oven should reach that temperature before baking.",
+        "kazanim": "E8.3.F",
+        "beceri": "günlük-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-007",
+        "soru": "“The soup is too salty. Add a little water and taste it again.” What is the purpose of tasting again?",
+        "secenekler": [
+          "To check whether the added water improved the flavour.",
+          "To find out whether the soup has cooled completely.",
+          "To decide how many bowls are on the table.",
+          "To make the salt dissolve without stirring."
+        ],
+        "dogru": 0,
+        "aciklama": "Tasting after the adjustment helps judge whether the flavour is now balanced.",
+        "kazanim": "E8.3.R1",
+        "beceri": "talimat-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-008",
+        "soru": "A student has a knife and a cutting board. Which instruction is safest when cutting carrots?",
+        "secenekler": [
+          "Stabilise the board and keep fingers clear.",
+          "Ask a younger child to hold the carrot for you.",
+          "Use the knife near the edge of the table.",
+          "Hold the carrot in the air while cutting quickly."
+        ],
+        "dogru": 0,
+        "aciklama": "A stable board and fingers kept clear reduce the chance of a cut.",
+        "kazanim": "E8.3.R1",
+        "beceri": "güvenlik",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-009",
+        "soru": "A recipe asks for “one tablespoon of oil.” Which tool gives the most reliable amount?",
+        "secenekler": [
+          "A serving plate.",
+          "A measuring tablespoon.",
+          "A drinking glass filled halfway.",
+          "A large soup bowl."
+        ],
+        "dogru": 1,
+        "aciklama": "A measuring tablespoon is designed to measure the quantity named in the recipe.",
+        "kazanim": "E8.3.R1",
+        "beceri": "ölçü-kullanımı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-010",
+        "soru": "Read the note: “The dough is sticky, so dust your hands lightly with flour. Add more only if needed.” What should the baker avoid?",
+        "secenekler": [
+          "Adding a large amount of flour at once.",
+          "Using a small amount of flour to prevent sticking.",
+          "Touching the dough with clean hands.",
+          "Checking the dough before adding more flour."
+        ],
+        "dogru": 0,
+        "aciklama": "The note recommends only a light dusting and adding more if necessary.",
+        "kazanim": "E8.3.R1",
+        "beceri": "okuma-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-011",
+        "soru": "The recipe says “bake for 25 minutes, then check the centre with a clean toothpick.” Why check the centre?",
+        "secenekler": [
+          "The toothpick measures how sweet the cake is.",
+          "The cake may still be uncooked in the centre.",
+          "The outside must be cooler than the centre.",
+          "The cake should be stirred after baking."
+        ],
+        "dogru": 1,
+        "aciklama": "Checking the centre helps determine whether the inside is cooked through.",
+        "kazanim": "E8.3.R1",
+        "beceri": "tarif-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-012",
+        "soru": "A cook needs to serve dinner at 7:00. The rice takes 20 minutes and the vegetables take 15 minutes. If they are cooked one after the other, when should cooking begin at the latest?",
+        "secenekler": [
+          "At 6:45.",
+          "At 6:40.",
+          "At 6:25.",
+          "At 6:55."
+        ],
+        "dogru": 2,
+        "aciklama": "The total time is 20 + 15 = 35 minutes; 7:00 minus 35 minutes is 6:25.",
+        "kazanim": "E8.3.R1",
+        "beceri": "zaman-hesaplama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-013",
+        "soru": "“Cover the pan and reduce the heat once the water boils.” What is the cook expected to do after boiling begins?",
+        "secenekler": [
+          "Increase the heat and remove the lid.",
+          "Pour the water away and add cold oil.",
+          "Take the pan off the cooker and uncover it.",
+          "Lower the heat and put the lid on."
+        ],
+        "dogru": 3,
+        "aciklama": "The instruction gives two actions after boiling: reduce heat and cover the pan.",
+        "kazanim": "E8.3.R1",
+        "beceri": "talimat-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-014",
+        "soru": "A recipe uses fresh tomatoes, but the kitchen only has canned tomatoes. What is the best next step?",
+        "secenekler": [
+          "Use any amount of canned tomatoes without checking.",
+          "Leave out every ingredient that is unavailable.",
+          "Check the recipe or ask the cook before substituting.",
+          "Replace the tomatoes with sugar."
+        ],
+        "dogru": 2,
+        "aciklama": "A substitution can change liquid and flavour, so the recipe or cook should guide the amount.",
+        "kazanim": "E8.3.R1",
+        "beceri": "problem-çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-015",
+        "soru": "Read the menu: “Vegetable soup; baked fish with potatoes; apple slices.” Which item is the main course?",
+        "secenekler": [
+          "The full menu together.",
+          "Baked fish with potatoes.",
+          "Vegetable soup.",
+          "Apple slices."
+        ],
+        "dogru": 1,
+        "aciklama": "The menu lists soup as the starter, fish with potatoes as the main course, and fruit as dessert.",
+        "kazanim": "E8.3.R1",
+        "beceri": "menü-okuma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-016",
+        "soru": "A recipe says, “Turn the pancakes when small bubbles appear and the edges look dry.” What is the sign to turn them?",
+        "secenekler": [
+          "The top is still wet and the edges are liquid.",
+          "The pan becomes cold and the batter disappears.",
+          "Bubbles appear and the edges begin to look dry.",
+          "The pancakes turn dark before any bubbles form."
+        ],
+        "dogru": 2,
+        "aciklama": "The recipe names both bubbles and dry-looking edges as the cue to flip.",
+        "kazanim": "E8.3.R1",
+        "beceri": "gözlem-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-017",
+        "soru": "Your friend has never used the blender. Which instruction is clearest and safest?",
+        "secenekler": [
+          "“Leave the blender running when you walk away.”",
+          "“Touch the blades to check whether they are sharp.”",
+          "“Put the lid on before you switch the blender on.”",
+          "“Pour the ingredients in while the blades are moving.”"
+        ],
+        "dogru": 2,
+        "aciklama": "Securing the lid before starting helps prevent splashes and keeps hands away from moving blades.",
+        "kazanim": "E8.3.R1",
+        "beceri": "güvenli-talimat",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-018",
+        "soru": "A recipe serves six people and uses 3 lemons. How many lemons are needed for twelve people if the portions stay the same?",
+        "secenekler": [
+          "12 lemons.",
+          "3 lemons.",
+          "9 lemons.",
+          "6 lemons."
+        ],
+        "dogru": 3,
+        "aciklama": "Twelve is double six, so the ingredients also double: 3 × 2 = 6 lemons.",
+        "kazanim": "E8.3.R1",
+        "beceri": "miktar-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-019",
+        "soru": "A cooking video skips from “mix the batter” to “take the muffins out of the oven.” Which information is missing?",
+        "secenekler": [
+          "The name of the person watching.",
+          "The number of spoons in the drawer.",
+          "The colour of the mixing bowl.",
+          "The baking temperature and time."
+        ],
+        "dogru": 3,
+        "aciklama": "Temperature and duration are needed to reproduce the baking step safely and reliably.",
+        "kazanim": "E8.3.R1",
+        "beceri": "bilgi-değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-3-020",
+        "soru": "Read the instruction: “Let the pasta drain, then return it to the warm pot. Stir in the sauce.” What happens before the sauce is added?",
+        "secenekler": [
+          "The sauce is poured into the sink.",
+          "The pasta is drained and put back in the warm pot.",
+          "The uncooked pasta is mixed with cold sauce.",
+          "The pasta is baked before it is cooked."
+        ],
+        "dogru": 1,
+        "aciklama": "The instruction places draining and returning the pasta before stirring in the sauce.",
+        "kazanim": "E8.3.R1",
+        "beceri": "sıralama",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

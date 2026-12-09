@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-ingilizce" style="--d:#1d4ed8;--da:#e8effd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🎧</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg></span><h1 data-yer="8. Sınıf İngilizce">Teen Life</h1></div>
       <p>Boş zamanında ne yaparsın? Hangi müziği seversin, hangisine katlanamazsın? Görüşünü İngilizce söylemeyi öğren.</p>
-      <div class="ybas-alt"><span>26 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>26 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -143,9 +144,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -165,7 +177,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -439,6 +451,323 @@
     ],
     "dogru": 3,
     "aciklama": "Sıra: always (her zaman), usually (genellikle), seldom (nadiren), never (hiç)."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "E8-2-001",
+        "soru": "Read the schedule: “Mon: robotics club; Tue: homework with Ela; Wed: free; Thu: basketball practice.” Which evening is available for another activity?",
+        "secenekler": [
+          "Tuesday evening.",
+          "Wednesday evening.",
+          "Monday evening.",
+          "Thursday evening."
+        ],
+        "dogru": 1,
+        "aciklama": "The schedule marks Wednesday as free; each other evening already has a plan.",
+        "kazanim": "E8.2.R1",
+        "beceri": "okuma-tablo",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-002",
+        "soru": "A student says, “I like the idea of a school concert, but I would rather help with the lights than perform.” What is the student’s preference?",
+        "secenekler": [
+          "Taking part behind the scenes.",
+          "Skipping the concert and staying home.",
+          "Choosing the songs for every performer.",
+          "Performing on stage as a singer."
+        ],
+        "dogru": 0,
+        "aciklama": "“Would rather help with the lights” expresses a preference for a backstage role.",
+        "kazanim": "E8.2.F",
+        "beceri": "diyalog-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-003",
+        "soru": "Read the review: “The film starts slowly, but the characters become interesting. I stayed until the end because I wanted to know what happened.” Why did the writer continue watching?",
+        "secenekler": [
+          "The actors asked the writer to stay in the cinema.",
+          "The film was short enough to finish quickly.",
+          "The writer already knew how the story ended.",
+          "The developing story made the writer curious."
+        ],
+        "dogru": 3,
+        "aciklama": "The writer says the characters became interesting and wanted to know the outcome.",
+        "kazanim": "E8.2.R1",
+        "beceri": "okuma-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-004",
+        "soru": "Your friend says, “I’m not keen on crowded places. Could we meet somewhere quieter?” Which plan best responds?",
+        "secenekler": [
+          "Watching a match from the busiest stand.",
+          "Shopping at the mall during a holiday sale.",
+          "Meeting at a small café after school.",
+          "Going to a packed music festival."
+        ],
+        "dogru": 2,
+        "aciklama": "A small café is a quieter meeting place than the other crowded options.",
+        "kazanim": "E8.2.F",
+        "beceri": "günlük-kullanım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-005",
+        "soru": "Read the profile: “Maya enjoys basketball but does not like competing. She likes editing short clips and working with a team.” Which role would probably suit her?",
+        "secenekler": [
+          "Editing video highlights for the school team.",
+          "Keeping the score during a close match.",
+          "Training alone for a regional competition.",
+          "Watching the game without joining the team."
+        ],
+        "dogru": 0,
+        "aciklama": "Maya likes teamwork and editing clips, so making video highlights fits her stated interests.",
+        "kazanim": "E8.2.R1",
+        "beceri": "okuma-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-006",
+        "soru": "Read the message: “I can’t join the film tonight. I have promised to help my sister prepare for her exam. Could we go on Saturday?” What does the writer do?",
+        "secenekler": [
+          "Accepts tonight’s plan and changes the film.",
+          "Rejects Saturday because of an exam.",
+          "Gives a reason and suggests a new time.",
+          "Asks the friend to help the sister instead."
+        ],
+        "dogru": 2,
+        "aciklama": "The message explains why tonight is not possible and proposes Saturday.",
+        "kazanim": "E8.2.R1",
+        "beceri": "okuma-işlev",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-007",
+        "soru": "A classmate says, “That band is awful.” You like the band, but want to keep the conversation polite. Which reply works best?",
+        "secenekler": [
+          "“I will pretend to agree so we can finish.”",
+          "“Everyone must listen to the music I choose.”",
+          "“Your opinion is wrong, so stop talking.”",
+          "“I see why you like it, but it is not for me.”"
+        ],
+        "dogru": 3,
+        "aciklama": "The reply expresses a different view without insulting the other person.",
+        "kazanim": "E8.2.F",
+        "beceri": "diyalog-nezaket",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-008",
+        "soru": "Read the profile: “Jonas checks sports news every morning, but he rarely watches live matches. He prefers short reports.” What does Jonas probably do?",
+        "secenekler": [
+          "Read a brief update about a match.",
+          "Avoid all sports information.",
+          "Watch every match from start to finish.",
+          "Play a match every morning before school."
+        ],
+        "dogru": 0,
+        "aciklama": "He checks sports news and prefers short reports, so a brief written update fits.",
+        "kazanim": "E8.2.R1",
+        "beceri": "okuma-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-009",
+        "soru": "Choose a natural answer: “How often do you practise the guitar?”",
+        "secenekler": [
+          "“For about twenty minutes each time I play.”",
+          "“I have played since I was ten.”",
+          "“In the music room after school.”",
+          "“Usually twice a week, after homework.”"
+        ],
+        "dogru": 3,
+        "aciklama": "The question asks about frequency; the answer gives a regular schedule.",
+        "kazanim": "E8.2.F",
+        "beceri": "dil-kullanımı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-010",
+        "soru": "Read the class poll: 12 students choose basketball, 8 choose swimming, and 5 choose cycling. Which statement is supported?",
+        "secenekler": [
+          "More students choose cycling than swimming.",
+          "The poll includes all students in the town.",
+          "Everyone prefers team sports.",
+          "Basketball leads the class poll."
+        ],
+        "dogru": 3,
+        "aciklama": "Basketball has the highest count; the poll says nothing about students beyond the class.",
+        "kazanim": "E8.2.R1",
+        "beceri": "veri-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-011",
+        "soru": "A student has three free hours and wants an activity that is social but not expensive. Which suggestion best fits?",
+        "secenekler": [
+          "Travel to another city for a weekend festival.",
+          "Join a free board-game afternoon at the library.",
+          "Order a private lesson at an expensive studio.",
+          "Buy a ticket for a premium concert."
+        ],
+        "dogru": 1,
+        "aciklama": "A library event can be social and free, matching both stated preferences.",
+        "kazanim": "E8.2.F",
+        "beceri": "günlük-karar",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-012",
+        "soru": "Read the diary: “I used to spend Sunday scrolling through videos. This month I have started cycling with my cousin, and I feel less tired in the evening.” What changed?",
+        "secenekler": [
+          "The writer gave up every activity on Sundays.",
+          "The writer began watching videos later at night.",
+          "The writer stopped seeing their cousin.",
+          "The writer started cycling instead of scrolling."
+        ],
+        "dogru": 3,
+        "aciklama": "The diary contrasts earlier video scrolling with a new cycling routine.",
+        "kazanim": "E8.2.R1",
+        "beceri": "okuma-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-013",
+        "soru": "Which sentence gives a balanced opinion about a new phone app?",
+        "secenekler": [
+          "“It is perfect because I downloaded it today.”",
+          "“It is terrible, and nobody should try it.”",
+          "“The design is useful, but it can drain the battery.”",
+          "“It is the most useful app because my friend said so.”"
+        ],
+        "dogru": 2,
+        "aciklama": "A balanced opinion includes a positive point and a limitation supported by experience.",
+        "kazanim": "E8.2.R1",
+        "beceri": "yazılı-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-014",
+        "soru": "Read the message: “The photography club meets at 3:30, but the bus reaches school at 3:40. The teacher can keep the room open until four.” Can the student still attend?",
+        "secenekler": [
+          "No; the club ends before the bus reaches school.",
+          "Yes; the room remains open after the bus arrives.",
+          "No; the teacher closes the room at 3:30.",
+          "Yes; the bus arrives before the meeting starts."
+        ],
+        "dogru": 1,
+        "aciklama": "The bus arrives at 3:40 and the room stays open until 4:00.",
+        "kazanim": "E8.2.R1",
+        "beceri": "okuma-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-015",
+        "soru": "A friend says, “I enjoy documentaries because I learn something while I watch.” Which follow-up question is most relevant?",
+        "secenekler": [
+          "“What did you learn from the last one?”",
+          "“Would you like to borrow my basketball?”",
+          "“How many shoes do you own?”",
+          "“Where did you put the concert tickets?”"
+        ],
+        "dogru": 0,
+        "aciklama": "The follow-up invites the friend to expand on the reason they enjoy documentaries.",
+        "kazanim": "E8.2.F",
+        "beceri": "diyalog-sürdürme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-016",
+        "soru": "Read the notice: “Bring headphones for the language podcast session. Phones must stay in your bags during the discussion.” What are students expected to do during the discussion?",
+        "secenekler": [
+          "They should send messages while others are speaking.",
+          "They should discuss without using their phones.",
+          "They should listen to the podcast through loudspeakers.",
+          "They should record every classmate on a phone."
+        ],
+        "dogru": 1,
+        "aciklama": "The notice allows headphones for listening but asks students to put phones away during discussion.",
+        "kazanim": "E8.2.R1",
+        "beceri": "okuma-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-017",
+        "soru": "Choose the correct completion: “My cousins ___ to the youth centre on Fridays, but this week they are visiting us.”",
+        "secenekler": [
+          "is going",
+          "is usually going",
+          "usually go",
+          "are usually go"
+        ],
+        "dogru": 2,
+        "aciklama": "“My cousins” is plural, and a repeated Friday activity takes the present simple: “usually go.”",
+        "kazanim": "E8.2.F",
+        "beceri": "dil-yapısı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-018",
+        "soru": "Read two comments: “A: The new game is challenging.” “B: True, but the levels are fair and you can practise before competing.” What is B’s attitude?",
+        "secenekler": [
+          "B thinks the game has no rules at all.",
+          "B says practice makes the game unfair.",
+          "B thinks practice will help with the challenge.",
+          "B refuses to play because the levels are easy."
+        ],
+        "dogru": 2,
+        "aciklama": "B agrees that the game is challenging and points to practice as a useful response.",
+        "kazanim": "E8.2.F",
+        "beceri": "diyalog-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-019",
+        "soru": "Your friend asks whether you want to join a weekend hike. You have never hiked before and want to ask about the difficulty. Which question is best?",
+        "secenekler": [
+          "“Is the trail suitable for a first-time hiker?”",
+          "“Who invented walking in the mountains?”",
+          "“How many songs will we hear on the route?”",
+          "“Can we finish the hike before it starts?”"
+        ],
+        "dogru": 0,
+        "aciklama": "The question asks for information needed to decide whether a first hike is manageable.",
+        "kazanim": "E8.2.F",
+        "beceri": "günlük-kullanım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-2-020",
+        "soru": "A survey says many teenagers prefer meeting friends outdoors, while some choose online games when the weather is bad. Which summary is accurate?",
+        "secenekler": [
+          "Outdoor activities are impossible in the summer.",
+          "The weather helps determine what they choose.",
+          "The survey says nobody enjoys meeting friends.",
+          "All teenagers prefer online games in every season."
+        ],
+        "dogru": 1,
+        "aciklama": "The survey links online games to bad weather and describes outdoor meetings as another preference.",
+        "kazanim": "E8.2.R1",
+        "beceri": "okuma-özet",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

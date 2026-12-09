@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-ingilizce" style="--d:#1d4ed8;--da:#e8effd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🧗</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg></span><h1 data-yer="8. Sınıf İngilizce">Adventures</h1></div>
       <p>Rafting mi kano mu? Hangisi daha heyecanlı, hangisi daha zor? Karşılaştır ve tercihini sebebiyle söyle.</p>
-      <div class="ybas-alt"><span>27 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>27 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -145,9 +146,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -167,7 +179,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -441,6 +453,323 @@
     ],
     "dogru": 2,
     "aciklama": "«However» (ancak) zıtlık gösterir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "E8-6-001",
+        "soru": "A school trip offers rafting on a fast river and a guided nature walk. One student is recovering from an ankle injury. What should the student do first?",
+        "secenekler": [
+          "Ask an adult which activity is safe for them.",
+          "Hide the injury so the group can leave sooner.",
+          "Choose rafting because it uses a boat.",
+          "Join the walk and ignore any pain."
+        ],
+        "dogru": 0,
+        "aciklama": "An injury can affect safety; the student should discuss suitable options with a responsible adult or organiser.",
+        "kazanim": "E8.6.R1",
+        "beceri": "güvenlik-kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-002",
+        "soru": "Read the review: “The zip line was thrilling, but my favourite part was solving clues with my teammates. I would choose another activity where we work together.” What did the writer enjoy most?",
+        "secenekler": [
+          "Moving quickly above the ground alone.",
+          "Watching the activity without taking part.",
+          "Competing to finish before every other group.",
+          "Working with teammates to solve a challenge."
+        ],
+        "dogru": 3,
+        "aciklama": "The writer names solving clues with teammates as the favourite part and wants a similar group activity.",
+        "kazanim": "E8.6.R1",
+        "beceri": "okuma-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-003",
+        "soru": "A: “I want an outdoor activity, but I don’t want to travel far.” B: “The lake trail is ten minutes from here.” Why is B’s suggestion relevant?",
+        "secenekler": [
+          "It offers an indoor activity in another town.",
+          "It is outdoors and close by, as requested.",
+          "It removes the need to choose any activity.",
+          "It is the longest trip available."
+        ],
+        "dogru": 1,
+        "aciklama": "The lake trail is outdoors and close, matching both conditions in A’s request.",
+        "kazanim": "E8.6.F",
+        "beceri": "diyalog-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-004",
+        "soru": "Read the review: “The route was steep, but our guide stopped often and explained the local plants.” What did the reviewer value?",
+        "secenekler": [
+          "The guide made the challenging walk informative.",
+          "The group finished without taking any breaks.",
+          "The route was flat and had no plants.",
+          "The guide asked the group to walk faster."
+        ],
+        "dogru": 0,
+        "aciklama": "The review mentions the steep route and the guide’s breaks and explanations positively.",
+        "kazanim": "E8.6.R1",
+        "beceri": "okuma-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-005",
+        "soru": "A booking page says: “Kayak hire: 60 minutes. Arrive 20 minutes early for a safety briefing. Your slot begins at 10:30.” When should the visitor arrive?",
+        "secenekler": [
+          "At 10:10.",
+          "At 11:30.",
+          "At 10:50.",
+          "At 10:30."
+        ],
+        "dogru": 0,
+        "aciklama": "Arriving 20 minutes before 10:30 means arriving at 10:10.",
+        "kazanim": "E8.6.R1",
+        "beceri": "zaman-hesaplama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-006",
+        "soru": "Two friends compare activities. “The ropes course is more challenging than the guided walk, but both last one hour.” What is true?",
+        "secenekler": [
+          "Both activities are equally challenging and have different lengths.",
+          "The ropes course is easier and lasts less time.",
+          "The ropes course is harder, and the activities take equal time.",
+          "The guided walk is harder and lasts longer."
+        ],
+        "dogru": 2,
+        "aciklama": "The sentence compares difficulty and explicitly gives the same duration for both.",
+        "kazanim": "E8.6.R1",
+        "beceri": "karşılaştırma-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-007",
+        "soru": "A friend says, “I would rather try kayaking than watch from the shore.” What would the friend prefer?",
+        "secenekler": [
+          "Watching the activity without joining.",
+          "Choosing a different sport for the group.",
+          "Trying kayaking instead of watching.",
+          "Leaving before the activity begins."
+        ],
+        "dogru": 2,
+        "aciklama": "“Would rather try X than Y” expresses a preference for X.",
+        "kazanim": "E8.6.F",
+        "beceri": "dil-işlev",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-008",
+        "soru": "The notice says: “Bring closed shoes, a water bottle, and a light jacket. The activity may be cancelled during lightning.” Which item can help if the weather becomes cool?",
+        "secenekler": [
+          "A formal hat.",
+          "A camera tripod.",
+          "A second pair of sunglasses.",
+          "A light jacket."
+        ],
+        "dogru": 3,
+        "aciklama": "The jacket is the item connected with changing outdoor weather; the notice also says lightning may cancel the activity.",
+        "kazanim": "E8.6.R1",
+        "beceri": "okuma-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-009",
+        "soru": "Read the diary: “The rope bridge looked difficult. I watched the instructor demonstrate, then crossed slowly with the safety line attached.” Which detail shows the writer followed the guidance?",
+        "secenekler": [
+          "The writer crossed before the instructor arrived.",
+          "The writer watched the demonstration and used the safety line.",
+          "The writer chose not to look at the bridge.",
+          "The writer removed the safety line to move faster."
+        ],
+        "dogru": 1,
+        "aciklama": "The writer watched the instructor and kept the safety line attached while crossing.",
+        "kazanim": "E8.6.R1",
+        "beceri": "okuma-bilgi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-010",
+        "soru": "The group has 90 minutes. The climbing wall takes 50 minutes and the walk to it takes 25 minutes each way. Is there enough time to complete the activity and return?",
+        "secenekler": [
+          "Yes; the return walk does not count toward the time.",
+          "Yes; the trip and activity take 75 minutes.",
+          "No; the activity itself takes 115 minutes.",
+          "No; the trip and activity take 100 minutes in total."
+        ],
+        "dogru": 3,
+        "aciklama": "Walking takes 25 + 25 = 50 minutes; with 50 minutes climbing, the total is 100 minutes.",
+        "kazanim": "E8.6.R1",
+        "beceri": "zaman-problemi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-011",
+        "soru": "Read the report: “We planned to cycle along the coast. Strong winds made the route unsafe, so the guide chose a sheltered path inland.” Why was the route changed?",
+        "secenekler": [
+          "The bikes could not travel on any path.",
+          "The inland path was longer than the coastal one.",
+          "The wind made the coastal route unsafe.",
+          "The group wanted to avoid seeing the coast."
+        ],
+        "dogru": 2,
+        "aciklama": "The report directly links strong winds to the safety decision.",
+        "kazanim": "E8.6.R1",
+        "beceri": "okuma-neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-012",
+        "soru": "A group wants an activity that is less expensive than a zip-line ride and does not need special equipment. Which option best fits?",
+        "secenekler": [
+          "A two-day climbing course with gear rental.",
+          "A guided trail walk that is free to join.",
+          "A motor-racing session with a safety package.",
+          "A private zip-line lesson with equipment hire."
+        ],
+        "dogru": 1,
+        "aciklama": "A free marked-trail walk costs less and needs no special activity equipment.",
+        "kazanim": "E8.6.R1",
+        "beceri": "seçenek-karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-013",
+        "soru": "A: “I’m not sure about paragliding; heights make me nervous.” B: “That’s fair. We can choose something on the ground.” What does B do?",
+        "secenekler": [
+          "Says A must watch from a high platform.",
+          "Respects the concern and suggests another plan.",
+          "Cancels every future plan with A.",
+          "Pressures A to try paragliding immediately."
+        ],
+        "dogru": 1,
+        "aciklama": "B acknowledges the concern and suggests an alternative without pressure.",
+        "kazanim": "E8.6.F",
+        "beceri": "diyalog-nezaket",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-014",
+        "soru": "Read the equipment list: “Helmet, knee pads, gloves, signed permission form.” Which item is not protective equipment?",
+        "secenekler": [
+          "The knee pads.",
+          "The gloves.",
+          "Signed form.",
+          "The helmet."
+        ],
+        "dogru": 2,
+        "aciklama": "The form gives permission; the helmet, knee pads and gloves protect the body.",
+        "kazanim": "E8.6.R1",
+        "beceri": "bilgi-sınıflama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-015",
+        "soru": "A website describes a cave tour as “dark, narrow, and guided by trained staff.” What should a visitor check before booking?",
+        "secenekler": [
+          "Whether the staff can remove every narrow passage.",
+          "Whether the visitor can bring food into the cave.",
+          "Whether the cave has a concert stage.",
+          "Check whether the route suits your needs."
+        ],
+        "dogru": 3,
+        "aciklama": "Dark, narrow conditions may not suit everyone, so checking accessibility and comfort is useful.",
+        "kazanim": "E8.6.R1",
+        "beceri": "okuma-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-016",
+        "soru": "A: “This trail is shorter than the ridge route, but the ridge has better views.” B has only one hour and wants a quiet walk. Which route best fits?",
+        "secenekler": [
+          "The ridge route because views always matter most.",
+          "Neither route because quiet walks are indoors.",
+          "Either route because both take exactly an hour.",
+          "The shorter trail better fits the one-hour limit."
+        ],
+        "dogru": 3,
+        "aciklama": "A short route best fits the limited time; nothing says the ridge is quiet or short.",
+        "kazanim": "E8.6.R1",
+        "beceri": "bilgi-karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-017",
+        "soru": "A sign says, “Follow the guide and stay behind the marked line.” What is the main reason to follow this instruction?",
+        "secenekler": [
+          "It lets visitors choose a different guide.",
+          "It helps keep visitors away from unsafe areas.",
+          "It guarantees the weather will stay dry.",
+          "It makes the group reach the activity before opening."
+        ],
+        "dogru": 1,
+        "aciklama": "Marked boundaries and guide directions are safety measures in an activity area.",
+        "kazanim": "E8.6.R1",
+        "beceri": "talimat-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-018",
+        "soru": "Read two comments: “A: The climb was exhausting.” “B: It was tiring, but reaching the top made it worthwhile.” How does B feel about the activity?",
+        "secenekler": [
+          "B found it difficult but rewarding.",
+          "B thought it was easy and uninteresting.",
+          "B did not reach the top of the climb.",
+          "B believes the activity should be cancelled."
+        ],
+        "dogru": 0,
+        "aciklama": "B acknowledges the effort and says the result made it worthwhile.",
+        "kazanim": "E8.6.F",
+        "beceri": "diyalog-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-019",
+        "soru": "Your friend wants to try mountain biking but has never used the trail. What is the best first plan?",
+        "secenekler": [
+          "Race an experienced rider without a helmet.",
+          "Borrow a bike without checking its brakes.",
+          "Choose a beginner route and go with a guide.",
+          "Start on the steepest route alone after sunset."
+        ],
+        "dogru": 2,
+        "aciklama": "A beginner route, a guide, and properly checked safety gear are suitable preparation.",
+        "kazanim": "E8.6.R1",
+        "beceri": "güvenlik-öneri",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-6-020",
+        "soru": "A brochure says, “The canyon walk is more demanding than the forest path. Both are closed during heavy rain.” Which statement is accurate?",
+        "secenekler": [
+          "The canyon walk is harder, and rain affects both routes.",
+          "Only the canyon walk closes during heavy rain.",
+          "Both routes are equally demanding and always open.",
+          "The forest path is harder and closes only in sunshine."
+        ],
+        "dogru": 0,
+        "aciklama": "The brochure compares the canyon walk as more demanding and gives the same rain closure for both.",
+        "kazanim": "E8.6.R1",
+        "beceri": "okuma-yorum",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

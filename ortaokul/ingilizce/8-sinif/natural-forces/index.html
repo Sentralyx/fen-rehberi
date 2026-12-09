@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-ingilizce" style="--d:#1d4ed8;--da:#e8effd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🌋</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg></span><h1 data-yer="8. Sınıf İngilizce">Natural Forces</h1></div>
       <p>Gelecekte Dünya nasıl olacak? Tahminini İngilizce söyle, sebebini ve sonucunu da anlat.</p>
-      <div class="ybas-alt"><span>28 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>28 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -151,9 +152,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -174,7 +186,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -448,6 +460,323 @@
     ],
     "dogru": 3,
     "aciklama": "«I’m not sure… but I don’t think all of them…» ölçülü karşı görüş bildirir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "E8-9-001",
+        "soru": "Read the weather alert: “Heavy rain is expected after 6 p.m. Avoid the riverside path and check the town website for updates.” What should a family do before going out?",
+        "secenekler": [
+          "Wait beside the river to see whether the water rises.",
+          "Check the latest alert, then avoid the riverside.",
+          "Ignore later updates because the alert is already old.",
+          "Walk along the river before the rain begins."
+        ],
+        "dogru": 1,
+        "aciklama": "The alert recommends avoiding the riverside and checking for updates before making plans.",
+        "kazanim": "E8.9.R1",
+        "beceri": "uyarı-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-002",
+        "soru": "A forecast says, “There may be strong winds tonight, so secure loose objects in the garden.” Which action follows the advice?",
+        "secenekler": [
+          "Open every window and leave the house.",
+          "Leave a large umbrella open on the patio.",
+          "Bring lightweight garden chairs inside.",
+          "Put empty boxes on the balcony rail."
+        ],
+        "dogru": 2,
+        "aciklama": "Loose chairs could be moved by strong wind; bringing them inside follows the warning.",
+        "kazanim": "E8.9.R1",
+        "beceri": "güvenlik-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-003",
+        "soru": "Read the report: “The hillside lost many trees. After two days of rain, mud covered part of the road.” What connection does the report suggest?",
+        "secenekler": [
+          "Trees caused the rain to last two days.",
+          "The road made the hillside lose all its trees.",
+          "Fewer trees leave soil less protected from rain.",
+          "Mud prevented the rain from reaching the ground."
+        ],
+        "dogru": 2,
+        "aciklama": "The report places tree loss before heavy rain and soil on the road, suggesting less protection from erosion.",
+        "kazanim": "E8.9.R1",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-004",
+        "soru": "A: “I think summers will become hotter here.” B: “That seems possible; last year we had more very hot days than usual.” What supports B’s view?",
+        "secenekler": [
+          "A different town had a snowy spring.",
+          "The town has no weather records.",
+          "The recent increase in very hot days.",
+          "The winter lasted for one extra day."
+        ],
+        "dogru": 2,
+        "aciklama": "B refers to more very hot days last year as evidence related to hotter summers.",
+        "kazanim": "E8.9.F",
+        "beceri": "diyalog-kanıt",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-005",
+        "soru": "Read the emergency plan: “If the school alarm sounds, leave bags behind, use the nearest safe exit, and meet at the garden gate.” What should students do with their bags?",
+        "secenekler": [
+          "Put them outside the nearest exit.",
+          "Wait until the alarm stops to collect them.",
+          "Take them to the classroom before leaving.",
+          "Leave them behind and go to the meeting point."
+        ],
+        "dogru": 3,
+        "aciklama": "The plan explicitly says to leave bags and proceed to the meeting point.",
+        "kazanim": "E8.9.R1",
+        "beceri": "talimat-anlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-006",
+        "soru": "A town receives less rain than usual for several months. Which problem is most likely to become more serious?",
+        "secenekler": [
+          "A decrease in the number of sunny days.",
+          "A sudden increase in river levels everywhere.",
+          "A longer school day in every neighbourhood.",
+          "A shortage of water for homes and farms."
+        ],
+        "dogru": 3,
+        "aciklama": "A long period with little rain can reduce available water for people and agriculture.",
+        "kazanim": "E8.9.R1",
+        "beceri": "bilgi-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-007",
+        "soru": "Read the notice: “The coastal road is closed because waves have damaged the bridge. Use the inland road until engineers inspect it.” Why is the inland road recommended?",
+        "secenekler": [
+          "The engineers have closed all roads in town.",
+          "The bridge may be unsafe after wave damage.",
+          "The inland road is shorter in every direction.",
+          "The waves have changed the inland road."
+        ],
+        "dogru": 1,
+        "aciklama": "The notice identifies damage to the bridge and recommends the inland route until inspection.",
+        "kazanim": "E8.9.R1",
+        "beceri": "okuma-neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-008",
+        "soru": "A forecast gives a 70% chance of rain for the afternoon. Which plan is most sensible for an outdoor school event?",
+        "secenekler": [
+          "Plan a covered option and check the forecast again.",
+          "Assume rain is impossible and ignore the forecast.",
+          "Move the event beside a stream.",
+          "Cancel every activity for the whole week."
+        ],
+        "dogru": 0,
+        "aciklama": "A high chance of rain makes a backup plan useful, while updated forecasts can refine the decision.",
+        "kazanim": "E8.9.R1",
+        "beceri": "veri-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-009",
+        "soru": "A: “The river is rising, but our house is uphill.” B: “We should still follow the local warning and stay away from the river.” What is B’s main point?",
+        "secenekler": [
+          "Follow the warning even if you feel safe uphill.",
+          "The house should be moved beside the river.",
+          "Warnings are useful only for people near the sea.",
+          "The river cannot affect anyone living uphill."
+        ],
+        "dogru": 0,
+        "aciklama": "B argues for following official safety advice rather than assuming there is no risk.",
+        "kazanim": "E8.9.F",
+        "beceri": "diyalog-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-010",
+        "soru": "An emergency kit contains water, a first-aid kit, blankets, and a battery radio. A storm has cut mobile service. Which item can help the family hear official updates?",
+        "secenekler": [
+          "The battery radio.",
+          "The blankets.",
+          "The drinking water.",
+          "The first-aid kit."
+        ],
+        "dogru": 0,
+        "aciklama": "A battery radio can receive announcements when mobile service is unavailable.",
+        "kazanim": "E8.9.R1",
+        "beceri": "bilgi-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-011",
+        "soru": "A news report says, “Rescue workers have reached the village, but the road is still closed.” What can readers conclude?",
+        "secenekler": [
+          "The village has been permanently abandoned.",
+          "Help has arrived, but the road remains closed.",
+          "Rescue workers have not reached the village.",
+          "The road has reopened for all traffic."
+        ],
+        "dogru": 1,
+        "aciklama": "The report confirms that rescue workers arrived while the road remains closed.",
+        "kazanim": "E8.9.R1",
+        "beceri": "haber-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-012",
+        "soru": "Which sentence makes a prediction rather than describing a past event?",
+        "secenekler": [
+          "“The river flooded the lower road yesterday.”",
+          "“The river may rise if the rain continues.”",
+          "“The river is beside the old bridge.”",
+          "“Workers repaired the road last month.”"
+        ],
+        "dogru": 1,
+        "aciklama": "“May rise” predicts a possible future event; the other sentences describe facts or past events.",
+        "kazanim": "E8.9.F",
+        "beceri": "dil-işlev",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-013",
+        "soru": "A notice says, “Do not use the lift during a fire. Take the stairs and follow the exit signs.” Why should people avoid the lift?",
+        "secenekler": [
+          "The exit signs can only be seen from the stairs.",
+          "It may stop working or become unsafe during the fire.",
+          "The stairs are closed whenever a lift is present.",
+          "The lift is reserved for people carrying bags."
+        ],
+        "dogru": 1,
+        "aciklama": "Fire can affect power and safety, so the notice directs people to the stairs and exits.",
+        "kazanim": "E8.9.R1",
+        "beceri": "güvenlik-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-014",
+        "soru": "A weather chart shows temperatures of 18°C on Monday, 21°C on Tuesday, and 25°C on Wednesday. Which statement is supported?",
+        "secenekler": [
+          "The chart proves it will rain on Thursday.",
+          "Wednesday was colder than Monday.",
+          "The temperature rose each day in the chart.",
+          "The temperature stayed at 18°C all week."
+        ],
+        "dogru": 2,
+        "aciklama": "The listed temperature increases from 18 to 21 to 25 degrees.",
+        "kazanim": "E8.9.R1",
+        "beceri": "grafik-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-015",
+        "soru": "A family hears a severe storm warning while driving. What is the safest next step?",
+        "secenekler": [
+          "Stop on the road where visibility is poor.",
+          "Park under a tall tree beside an open field.",
+          "Continue faster so the storm cannot catch up.",
+          "Follow official advice and stop in a safe place."
+        ],
+        "dogru": 3,
+        "aciklama": "Following official advice and stopping in a safe location is safer than speeding or parking near hazards.",
+        "kazanim": "E8.9.R1",
+        "beceri": "güvenlik-kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-016",
+        "soru": "A mountain notice says, “Fresh snow and rising temperatures have made the north route unsafe. Use the lower trail.” Why was the route closed?",
+        "secenekler": [
+          "The north route has no place to stop for lunch.",
+          "The lower trail has too many visitors today.",
+          "The weather has made every mountain path warmer.",
+          "Conditions may make snow slide down the slope."
+        ],
+        "dogru": 3,
+        "aciklama": "Fresh snow and rising temperatures can increase the risk of an avalanche on a mountain route.",
+        "kazanim": "E8.9.R1",
+        "beceri": "uyarı-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-017",
+        "soru": "A: “There may be a drought next summer.” B: “Then we should repair leaking taps and avoid wasting water.” What does B suggest?",
+        "secenekler": [
+          "Taking steps now to use water more carefully.",
+          "Waiting until the drought ends to save water.",
+          "Using more water before next summer.",
+          "Ignoring leaks because they are indoors."
+        ],
+        "dogru": 0,
+        "aciklama": "Repairing leaks and avoiding waste are practical conservation steps before a possible drought.",
+        "kazanim": "E8.9.F",
+        "beceri": "diyalog-öneri",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-018",
+        "soru": "A school sends an alert that the outdoor sports day has moved to the gym because of lightning. What should students do?",
+        "secenekler": [
+          "Go to the gym and follow the updated plan.",
+          "Wait outside until the storm has passed.",
+          "Ignore the new message and stay home.",
+          "Meet on the field to watch the lightning."
+        ],
+        "dogru": 0,
+        "aciklama": "The updated notice moves the event indoors due to lightning.",
+        "kazanim": "E8.9.R1",
+        "beceri": "duyuru-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-019",
+        "soru": "A river level is below the warning line but rising quickly after heavy rain. Which conclusion is most careful?",
+        "secenekler": [
+          "The river has already passed the warning line.",
+          "A flood is impossible because the line is not reached.",
+          "The river is below the warning line but still rising.",
+          "The river will stop rising at exactly the warning line."
+        ],
+        "dogru": 2,
+        "aciklama": "The current level is below the threshold, but the rapid rise means updates matter.",
+        "kazanim": "E8.9.R1",
+        "beceri": "veri-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-9-020",
+        "soru": "A: “People should not leave rubbish in the forest.” B: “Yes, it can increase fire risk, especially in hot, dry weather.” What reason does B give?",
+        "secenekler": [
+          "Forests become safer when people leave more objects.",
+          "Dry weather prevents every forest fire.",
+          "Rubbish makes hot weather cooler.",
+          "Rubbish can raise forest-fire risk in dry weather."
+        ],
+        "dogru": 3,
+        "aciklama": "B links rubbish and hot, dry weather to a higher fire risk.",
+        "kazanim": "E8.9.R1",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

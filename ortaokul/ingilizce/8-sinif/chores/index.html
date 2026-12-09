@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-ingilizce" style="--d:#1d4ed8;--da:#e8effd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🧹</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg></span><h1 data-yer="8. Sınıf İngilizce">Chores</h1></div>
       <p>Evde hangi iş senin görevin? Neyi yapmak zorundasın, neyi yapmaktan hoşlanırsın?</p>
-      <div class="ybas-alt"><span>26 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>26 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -144,9 +145,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -166,7 +178,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -440,6 +452,323 @@
     ],
     "dogru": 2,
     "aciklama": "Bu soru kibar bir uyarıdır: odanı toplaman gerekiyor."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "E8-10-001",
+        "soru": "Read the family chart: “Monday: Arda washes dishes; Mum cooks. Tuesday: Mum washes dishes; Arda cooks.” What changes from Monday to Tuesday?",
+        "secenekler": [
+          "Arda does both jobs on Tuesday.",
+          "Neither person has a job on Tuesday.",
+          "Arda and Mum switch the two jobs.",
+          "Mum does both jobs on Monday."
+        ],
+        "dogru": 2,
+        "aciklama": "The chart assigns each person the other person’s task on Tuesday.",
+        "kazanim": "E8.10.R1",
+        "beceri": "tablo-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-002",
+        "soru": "A: “I have to finish my room before my friends arrive.” B: “I can help you sort the books while you put away your clothes.” What does B offer?",
+        "secenekler": [
+          "To put the clothes in the kitchen.",
+          "To cancel the visit without asking.",
+          "To make A finish the whole room alone.",
+          "To share one part of the task."
+        ],
+        "dogru": 3,
+        "aciklama": "B offers to sort books while A handles clothes, dividing the work.",
+        "kazanim": "E8.10.F",
+        "beceri": "diyalog-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-003",
+        "soru": "A chores list says, “Water the plants every two days. Today is Wednesday, and they were watered yesterday.” When should they next be watered?",
+        "secenekler": [
+          "Next Monday.",
+          "On Friday.",
+          "Today, Wednesday.",
+          "On Thursday."
+        ],
+        "dogru": 3,
+        "aciklama": "They were watered Tuesday; the next watering two days later is Thursday.",
+        "kazanim": "E8.10.R1",
+        "beceri": "zaman-planlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-004",
+        "soru": "A family wants to share chores fairly. One person has a busy exam week, while another has more free time. Which plan is fairest?",
+        "secenekler": [
+          "Give every task to the person with exams.",
+          "Keep the same plan even if it no longer works.",
+          "Let one person choose all tasks for everyone.",
+          "Adjust tasks and review the plan together."
+        ],
+        "dogru": 3,
+        "aciklama": "A fair plan can respond to a busy week and should be discussed by the family.",
+        "kazanim": "E8.10.R1",
+        "beceri": "problem-çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-005",
+        "soru": "A: “Would you mind feeding the cat while I take the rubbish out?” Which reply agrees politely?",
+        "secenekler": [
+          "“Not at all; I can feed the cat now.”",
+          "“I will do it yesterday after dinner.”",
+          "“No, the cat should take the rubbish out.”",
+          "“Yes, I mind, and I already fed the rubbish.”"
+        ],
+        "dogru": 0,
+        "aciklama": "“Not at all” is a polite way to agree to the request.",
+        "kazanim": "E8.10.F",
+        "beceri": "dil-işlev",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-006",
+        "soru": "Read the note: “Please leave the clean towels on the bathroom shelf. Do not put them in the laundry basket.” What should the reader do?",
+        "secenekler": [
+          "Put the clean towels in the laundry basket.",
+          "Put the clean towels on the shelf.",
+          "Wash the clean towels again.",
+          "Leave the towels outside the house."
+        ],
+        "dogru": 1,
+        "aciklama": "The note gives a clear location and says not to use the laundry basket.",
+        "kazanim": "E8.10.R1",
+        "beceri": "talimat-anlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-007",
+        "soru": "A student says, “I’m responsible for setting the table tonight.” Which action matches that responsibility?",
+        "secenekler": [
+          "Wash the car before breakfast.",
+          "Cook tomorrow’s lunch at midnight.",
+          "Set out plates and cutlery.",
+          "Take the rubbish to school."
+        ],
+        "dogru": 2,
+        "aciklama": "Setting the table means preparing it with items such as plates and cutlery.",
+        "kazanim": "E8.10.F",
+        "beceri": "günlük-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-008",
+        "soru": "A: “You did the washing-up yesterday. I’ll do it today.” What is the speaker showing?",
+        "secenekler": [
+          "A complaint that the dishes are clean.",
+          "A willingness to share the work over time.",
+          "A plan to avoid every household task.",
+          "A request to leave the dishes for a week."
+        ],
+        "dogru": 1,
+        "aciklama": "The speaker recognises yesterday’s contribution and takes the task today.",
+        "kazanim": "E8.10.F",
+        "beceri": "diyalog-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-009",
+        "soru": "Read the instructions: “Sort the clothes by colour. Check the labels before washing. Hang delicate items to dry.” What should happen before washing?",
+        "secenekler": [
+          "Hang every item outside before sorting.",
+          "Mix all colours and ignore the labels.",
+          "Check the labels after sorting the clothes.",
+          "Put delicate items in the washing machine twice."
+        ],
+        "dogru": 2,
+        "aciklama": "The instructions place checking labels before washing and after sorting.",
+        "kazanim": "E8.10.R1",
+        "beceri": "sıralama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-010",
+        "soru": "A family has 30 minutes before dinner. Washing the dishes takes 10 minutes and feeding the pet takes 5 minutes. If one person does both chores one after another, how much time remains?",
+        "secenekler": [
+          "Feed the pet for 30 minutes and skip dishes.",
+          "Finish both jobs in 15 minutes, leaving 15.",
+          "Start both tasks after dinner.",
+          "Do the dishes twice; no time remains."
+        ],
+        "dogru": 1,
+        "aciklama": "The two tasks take 10 + 5 = 15 minutes. From the 30 minutes available, 15 minutes remain.",
+        "kazanim": "E8.10.R1",
+        "beceri": "zaman-hesaplama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-011",
+        "soru": "A: “I can’t vacuum now; the baby is sleeping.” B: “You’re right. I’ll choose a quieter job.” What does B understand?",
+        "secenekler": [
+          "Vacuuming could disturb the sleeping baby.",
+          "All chores must be done loudly.",
+          "The house does not need any chores.",
+          "The baby should do the vacuuming later."
+        ],
+        "dogru": 0,
+        "aciklama": "B chooses another job because vacuuming could make noise near the sleeping baby.",
+        "kazanim": "E8.10.F",
+        "beceri": "diyalog-neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-012",
+        "soru": "A chore chart says, “Sam: feed the dog; Lee: water the plants; both: tidy the living room.” Who should tidy the living room?",
+        "secenekler": [
+          "Sam alone.",
+          "Lee alone.",
+          "Neither person.",
+          "Both people."
+        ],
+        "dogru": 3,
+        "aciklama": "The chart labels the living-room task for both people.",
+        "kazanim": "E8.10.R1",
+        "beceri": "tablo-okuma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-013",
+        "soru": "A parent asks, “Could you take your shoes to the rack before you start gaming?” What should the child do first?",
+        "secenekler": [
+          "Put the shoes on the rack.",
+          "Take the rack to the bedroom.",
+          "Ask the parent to put the shoes away.",
+          "Start gaming and leave the shoes by the door."
+        ],
+        "dogru": 0,
+        "aciklama": "The request asks for the shoes to be put away before gaming.",
+        "kazanim": "E8.10.R1",
+        "beceri": "talimat-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-014",
+        "soru": "A: “I’m in charge of feeding the fish, but I’m away this weekend.” What is a responsible next step?",
+        "secenekler": [
+          "Give them a week’s food all at once.",
+          "Ask a stranger online to enter the house.",
+          "Ask a trusted person to cover the task.",
+          "Leave the fish without food and say nothing."
+        ],
+        "dogru": 2,
+        "aciklama": "Someone trusted can cover the task while the student is away.",
+        "kazanim": "E8.10.R1",
+        "beceri": "sorumluluk",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-015",
+        "soru": "Read the reminder: “The recycling goes out on Thursday evening. Rinse the containers first.” When should the containers be prepared?",
+        "secenekler": [
+          "Only when the containers are full of food.",
+          "Before they are put out on Thursday evening.",
+          "On Monday morning, after collection.",
+          "After the collection has passed on Friday."
+        ],
+        "dogru": 1,
+        "aciklama": "The reminder says to rinse containers before putting them out on Thursday evening.",
+        "kazanim": "E8.10.R1",
+        "beceri": "okuma-sıralama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-016",
+        "soru": "A student has finished homework and notices the shared kitchen is untidy. Which offer is most helpful?",
+        "secenekler": [
+          "“Let’s hide the dishes until someone else finds them.”",
+          "“The kitchen is your problem, so I will leave.”",
+          "“You should do everything while I watch.”",
+          "“I can wipe the table while you put the dishes away.”"
+        ],
+        "dogru": 3,
+        "aciklama": "The offer divides two practical tasks and works cooperatively.",
+        "kazanim": "E8.10.F",
+        "beceri": "diyalog-yardım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-017",
+        "soru": "A: “Do I have to iron this shirt?” B: “No, it is already wrinkle-free.” What does B mean?",
+        "secenekler": [
+          "Ironing the shirt is not necessary.",
+          "The shirt must be washed again.",
+          "The shirt is still wet from ironing.",
+          "Only A is allowed to wear the shirt."
+        ],
+        "dogru": 0,
+        "aciklama": "“No” answers the obligation question; the shirt does not need ironing.",
+        "kazanim": "E8.10.F",
+        "beceri": "dil-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-018",
+        "soru": "A family divides chores by preference: Ela likes cooking, Can prefers gardening, and both agree to clean shared spaces. Which plan follows their agreement?",
+        "secenekler": [
+          "Ela cleans alone while Can chooses every task.",
+          "Ela cooks, Can gardens, and they clean shared spaces together.",
+          "They leave shared spaces untidy to avoid choosing.",
+          "Can cooks, Ela gardens, and one person handles cleaning."
+        ],
+        "dogru": 1,
+        "aciklama": "The plan assigns each preferred task and keeps shared cleaning as a joint responsibility.",
+        "kazanim": "E8.10.R1",
+        "beceri": "plan-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-019",
+        "soru": "A: “I forgot to put the clean clothes away.” B: “Could you do it before dinner? I need the basket for the towels.” What does B need?",
+        "secenekler": [
+          "The towels to stay in the basket all week.",
+          "The clothes to be washed again before dinner.",
+          "The basket to be empty before dinner.",
+          "A new basket after the clothes are put away."
+        ],
+        "dogru": 2,
+        "aciklama": "B explains that the basket is needed for towels, so the clothes should be removed before dinner.",
+        "kazanim": "E8.10.F",
+        "beceri": "diyalog-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-10-020",
+        "soru": "A chore list says, “If you finish early, check whether anyone needs help.” What does this instruction encourage?",
+        "secenekler": [
+          "Offering help after completing your own tasks.",
+          "Starting every task before reading the list.",
+          "Stopping work even if others need help.",
+          "Taking another person’s task without asking."
+        ],
+        "dogru": 0,
+        "aciklama": "The instruction encourages checking for others’ needs once your own work is done.",
+        "kazanim": "E8.10.R1",
+        "beceri": "okuma-yorum",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

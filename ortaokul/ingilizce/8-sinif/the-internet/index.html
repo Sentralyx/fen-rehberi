@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-ingilizce" style="--d:#1d4ed8;--da:#e8effd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🌐</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg></span><h1 data-yer="8. Sınıf İngilizce">The Internet</h1></div>
       <p>İnterneti en çok ne için kullanıyorsun? Bir daveti mazeretinle birlikte İngilizce nasıl geri çevirirsin?</p>
-      <div class="ybas-alt"><span>27 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>27 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -145,9 +146,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -167,7 +179,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -441,6 +453,323 @@
     ],
     "dogru": 2,
     "aciklama": "«Revise for an exam» sınav için tekrar yapmaktır."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "E8-5-001",
+        "soru": "Read the school notice: “Use the class forum for project questions. Do not post classmates’ phone numbers or photos.” Which post follows the notice?",
+        "secenekler": [
+          "“I uploaded a classmate’s photo without asking.”",
+          "“Where can I find the project instructions online?”",
+          "“This student missed class; here is their private message.”",
+          "“Here is everyone’s phone number for the group chat.”"
+        ],
+        "dogru": 1,
+        "aciklama": "The notice permits project questions and forbids sharing other people’s private information.",
+        "kazanim": "E8.5.R1",
+        "beceri": "güvenlik-kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-002",
+        "soru": "A search result has no author, no date, and a headline promising a “miracle study cure.” What is the best next step?",
+        "secenekler": [
+          "Check reliable sources before trusting or sharing it.",
+          "Use it as a medical fact because it is online.",
+          "Ignore every other source that disagrees with it.",
+          "Share it quickly because the headline sounds important."
+        ],
+        "dogru": 0,
+        "aciklama": "An unknown author, missing date, and exaggerated claim are reasons to verify the information elsewhere.",
+        "kazanim": "E8.5.R1",
+        "beceri": "bilgi-doğrulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-003",
+        "soru": "Read the message: “The file is too large to send by e-mail. I have put it in the school drive and given you view access.” What should the recipient do?",
+        "secenekler": [
+          "Send the sender a password for a personal account.",
+          "Open the shared file through the school drive.",
+          "Post the file publicly so it becomes smaller.",
+          "Delete the file because view access means it is missing."
+        ],
+        "dogru": 1,
+        "aciklama": "The sender says the file is in the school drive and has granted viewing permission.",
+        "kazanim": "E8.5.R1",
+        "beceri": "okuma-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-004",
+        "soru": "A website asks you to enter your password again after opening a link in an unexpected message. What is the safest action?",
+        "secenekler": [
+          "Enter the password to check whether the link works.",
+          "Send the password to the message sender for help.",
+          "Reuse the same password on a public comment.",
+          "Close it and visit the service’s official site."
+        ],
+        "dogru": 3,
+        "aciklama": "Unexpected login links can be fake; reaching the service through its official address is safer.",
+        "kazanim": "E8.5.R1",
+        "beceri": "siber-güvenlik",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-005",
+        "soru": "Read the group chat: “Aylin: I can send the draft tonight. Kerem: Great. Please keep comments in the document so we can track changes.” What does Kerem want?",
+        "secenekler": [
+          "Comments stay in the shared file for everyone.",
+          "The group to stop making any suggestions.",
+          "The draft to be deleted after it is sent.",
+          "Everyone to send separate versions to Aylin."
+        ],
+        "dogru": 0,
+        "aciklama": "Comments in the shared document make revisions easier for the group to track.",
+        "kazanim": "E8.5.R1",
+        "beceri": "dijital-işbirliği",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-006",
+        "soru": "A post says, “This photo proves the event happened today,” but the same image appears in an older news article. What should you conclude?",
+        "secenekler": [
+          "The old article must have been published today too.",
+          "The reused photo does not confirm today’s event.",
+          "The photo proves the event happened in both years.",
+          "Every post using the image is automatically accurate."
+        ],
+        "dogru": 1,
+        "aciklama": "An older use of the same image means it cannot by itself confirm the date of the new claim.",
+        "kazanim": "E8.5.R1",
+        "beceri": "medya-okuryazarlığı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-007",
+        "soru": "Your classmate sends a link and writes, “I have not checked it yet.” What is a responsible reply?",
+        "secenekler": [
+          "Check its source and date before sharing it.",
+          "“I’ll forward it to every class group right away.”",
+          "“We should add a stronger headline to attract people.”",
+          "“A link is always true if a friend sends it.”"
+        ],
+        "dogru": 0,
+        "aciklama": "Checking the source and date helps assess a link before spreading it.",
+        "kazanim": "E8.5.R1",
+        "beceri": "dijital-karar",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-008",
+        "soru": "Read the account settings: “Profile: private. Location sharing: off. Password: changed last month.” Which detail limits who can see the profile?",
+        "secenekler": [
+          "The use of a new profile picture.",
+          "The month when the password was changed.",
+          "Location sharing is off.",
+          "The private profile setting."
+        ],
+        "dogru": 3,
+        "aciklama": "A private profile restricts the audience for profile content; the other settings address different protections.",
+        "kazanim": "E8.5.R1",
+        "beceri": "ayar-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-009",
+        "soru": "A school website offers an extra sign-in code sent to your phone after you enter your password. Why can this help protect an account?",
+        "secenekler": [
+          "It makes the account name invisible to classmates.",
+          "It prevents the user from forgetting every password.",
+          "It guarantees that every message is accurate.",
+          "A second check can help confirm who is signing in."
+        ],
+        "dogru": 3,
+        "aciklama": "A second verification step can make access harder for someone who only knows the password.",
+        "kazanim": "E8.5.R1",
+        "beceri": "güvenlik-çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-010",
+        "soru": "A teacher shares a project file that opens in view-only mode, but the group needs to leave comments. What is the best next step?",
+        "secenekler": [
+          "Ask the teacher to enable commenting for the group.",
+          "Delete the shared file and start a new class account.",
+          "Use a classmate’s password to change the file settings.",
+          "Copy the text into a private file without telling anyone."
+        ],
+        "dogru": 0,
+        "aciklama": "Requesting the correct access lets students collaborate without using someone else’s account or replacing the shared file.",
+        "kazanim": "E8.5.R1",
+        "beceri": "dijital-işbirliği",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-011",
+        "soru": "A class forum has one message saying “The trip is cancelled” and a teacher’s dated notice saying it will happen as planned. What should a student do?",
+        "secenekler": [
+          "Ignore both messages and arrive on a different day.",
+          "Cancel the trip themselves and tell the class.",
+          "Confirm the dated teacher notice before deciding.",
+          "Assume the first message is true because it came earlier."
+        ],
+        "dogru": 2,
+        "aciklama": "An official, dated notice is more reliable than an unsupported forum claim, and the teacher can clarify it.",
+        "kazanim": "E8.5.R1",
+        "beceri": "kaynak-karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-012",
+        "soru": "You receive a message saying you won a prize, but you must send your home address and a fee first. What is the safest choice?",
+        "secenekler": [
+          "Send your address and ask them to keep it secret.",
+          "Post the offer publicly so strangers can decide.",
+          "Don’t send money or personal details; ask an adult.",
+          "Pay the fee quickly so the prize is not lost."
+        ],
+        "dogru": 2,
+        "aciklama": "An unexpected prize requiring personal details or payment may be a scam; a trusted adult can help assess it.",
+        "kazanim": "E8.5.R1",
+        "beceri": "güvenlik-kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-013",
+        "soru": "Read the post: “I disagree with this idea because the report gives a different result. Here is the report’s title and date.” Why is this comment useful?",
+        "secenekler": [
+          "It explains the disagreement and points to evidence.",
+          "It repeats the claim without adding any reason.",
+          "It asks readers to stop checking the report.",
+          "It attacks the person who wrote the original post."
+        ],
+        "dogru": 0,
+        "aciklama": "A reason and a traceable source make the disagreement more constructive and checkable.",
+        "kazanim": "E8.5.R1",
+        "beceri": "çevrimiçi-iletişim",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-014",
+        "soru": "A student has 15 minutes online for homework research. Which search plan is most efficient?",
+        "secenekler": [
+          "Open every result and read unrelated advertisements.",
+          "Use specific keywords and compare two credible sources.",
+          "Search one broad word and trust the first page.",
+          "Copy a paragraph before checking its author."
+        ],
+        "dogru": 1,
+        "aciklama": "Focused keywords and source comparison make a short research session more useful.",
+        "kazanim": "E8.5.R1",
+        "beceri": "araştırma-stratejisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-015",
+        "soru": "A student wants to include a photograph from an online article in a project. Which step best respects the creator’s work?",
+        "secenekler": [
+          "Share the whole article instead of naming the source.",
+          "Assume every image online is free to use anywhere.",
+          "Credit the source and check whether reuse is allowed.",
+          "Remove the creator’s name so the slide looks cleaner."
+        ],
+        "dogru": 2,
+        "aciklama": "Crediting the source and checking reuse conditions respects authorship and permissions.",
+        "kazanim": "E8.5.R1",
+        "beceri": "dijital-sorumluluk",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-016",
+        "soru": "Read the e-mail subject and message: “Subject: Updated timetable. The attachment is a timetable for next term; please check the date at the top before using it.” What should the reader verify?",
+        "secenekler": [
+          "That the sender included a personal photograph.",
+          "All classes meet at one time.",
+          "Check that the date is for the coming term.",
+          "That the attachment has the brightest colours."
+        ],
+        "dogru": 2,
+        "aciklama": "The message specifically tells the reader to check the date before relying on the timetable.",
+        "kazanim": "E8.5.R1",
+        "beceri": "okuma-bilgi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-017",
+        "soru": "A public comment includes a rude joke about a classmate. What is a responsible action?",
+        "secenekler": [
+          "Copy it into another group to make it more popular.",
+          "Reply with a more personal joke about the classmate.",
+          "Save it and threaten to share it later.",
+          "Don’t spread it; report it or ask for help."
+        ],
+        "dogru": 3,
+        "aciklama": "Not amplifying hurtful content and seeking appropriate help can reduce harm.",
+        "kazanim": "E8.5.R1",
+        "beceri": "dijital-vatandaşlık",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-018",
+        "soru": "A message from an unknown account asks, “Are you home alone? Send a picture of your room.” What should you do?",
+        "secenekler": [
+          "Tell the account when your family will return.",
+          "Ask the account to keep the conversation secret.",
+          "Keep details private and ask a trusted adult.",
+          "Send a picture without showing your face."
+        ],
+        "dogru": 2,
+        "aciklama": "The questions seek private information and may create risk; a trusted adult should be involved.",
+        "kazanim": "E8.5.R1",
+        "beceri": "çocuk-güvenliği",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-019",
+        "soru": "A student posts a draft paragraph and later notices an incorrect date. What should the student do?",
+        "secenekler": [
+          "Leave it unchanged because someone may have copied it.",
+          "Update the date and tell anyone who may rely on it.",
+          "Blame the first person who read the paragraph.",
+          "Delete the whole class account without explanation."
+        ],
+        "dogru": 1,
+        "aciklama": "Correcting the mistake and notifying readers helps prevent the wrong date from spreading.",
+        "kazanim": "E8.5.R1",
+        "beceri": "sorumlu-paylaşım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "E8-5-020",
+        "soru": "You need to choose between two sources for a science project. One gives an author, publication date, and references; the other gives none. Which is the better starting point?",
+        "secenekler": [
+          "Either one, because online sources are equally reliable.",
+          "The source with no details because it is shorter.",
+          "The source with more advertisements around the text.",
+          "The source with an author, date, and references."
+        ],
+        "dogru": 3,
+        "aciklama": "Author, date, and references make it easier to check where information came from.",
+        "kazanim": "E8.5.R1",
+        "beceri": "kaynak-değerlendirme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>
