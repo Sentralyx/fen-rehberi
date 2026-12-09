@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-turkce" style="--d:#be123c;--da:#fdeaee">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🗂️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg></span><h1 data-yer="8. Sınıf Türkçe">Cümle Türleri</h1></div>
       <p>Aynı cümleye dört ayrı pencereden bakılabilir: yüklemin türü, yeri, anlam ve yapı.</p>
-      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -75,9 +76,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -94,7 +106,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -368,6 +380,323 @@
     ],
     "dogru": 1,
     "aciklama": "Aradım ve kapalıydı ayrı yargılardır; aralarındaki işaret noktalı virgüldür."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "T8-CT-001",
+        "soru": "“Sokağın sonundaki dükkân bugün kapalı.” Yüklemin türü ve yeri bakımından cümle nasıldır?",
+        "secenekler": [
+          "Fiil cümlesi ve devrik cümledir.",
+          "İsim cümlesi ve devrik cümledir.",
+          "İsim cümlesi ve kurallı cümledir.",
+          "Fiil cümlesi ve kurallı cümledir."
+        ],
+        "dogru": 2,
+        "aciklama": "“Kapalı” ad soylu yüklemdir ve sonda yer alır.",
+        "kazanim": "T.8.4.19",
+        "beceri": "cümle türü",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-002",
+        "soru": "Hangi cümlede yüklem sonda olmadığı için devrik yapı vardır?",
+        "secenekler": [
+          "Biz yarın erkenden yola çıkacağız.",
+          "Yarın erkenden yola çıkacağız biz.",
+          "Yarın erkenden biz yola çıkacağız.",
+          "Biz erkenden yarın yola çıkacağız."
+        ],
+        "dogru": 1,
+        "aciklama": "“Yarın erkenden yola çıkacağız biz.” cümlesinde özne yüklemden sonra gelmiştir; yüklem sonda olmadığı için cümle devriktir.",
+        "kazanim": "T.8.4.19",
+        "beceri": "söz dizimi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-003",
+        "soru": "“Eski istasyonun önünde…” ifadesi hangi özelliği taşır?",
+        "secenekler": [
+          "Yüklem sonda olduğu için kurallıdır.",
+          "Yüklem ad olduğu için isim cümlesidir.",
+          "Soru anlamı taşıdığı için soru cümlesidir.",
+          "Yüklemi belirtilmediği için eksiltilidir."
+        ],
+        "dogru": 3,
+        "aciklama": "İfade tamamlanmış bir yargı bildirmez; devamı okura bırakılmıştır.",
+        "kazanim": "T.8.4.19",
+        "beceri": "cümle türü",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-004",
+        "soru": "Bir atölye yönergesi şöyle başlıyor: “Önce parçaları hizalayın, ardından köşeleri sabitleyin.” Bu cümlelerin temel işlevi nedir?",
+        "secenekler": [
+          "Atölye işlem basamaklarını emirle veriyor.",
+          "Atölye kişisel beğeniyi gerekçeyle açıklıyor.",
+          "Atölye gerçek bir soru sorup yanıt bekliyor.",
+          "Atölye geçmişte yaşanan bir olayı anlatıyor."
+        ],
+        "dogru": 0,
+        "aciklama": "İki yüklem de öğrenciden yapmasını istediği işlemleri sırayla bildirir.",
+        "kazanim": "T.8.4.19",
+        "beceri": "anlamca olumsuzluk",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-005",
+        "soru": "Biçimce olumsuz, anlamca olumlu olan cümle hangisidir?",
+        "secenekler": [
+          "Bu sergiyi çok kişi gezdi.",
+          "Kimse bu sergiyi görmek istemedi.",
+          "Sergi bugün ziyaretçilere kapalıydı.",
+          "Bu sergiyi görmeyen kaldı mı?"
+        ],
+        "dogru": 3,
+        "aciklama": "Soru, herkesin sergiyi gördüğü anlamını verir.",
+        "kazanim": "T.8.4.19",
+        "beceri": "örtülü anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-006",
+        "soru": "“Kim bu güzel habere sevinmez!” cümlesinde anlatılmak istenen hangisidir?",
+        "secenekler": [
+          "Herkes bu habere sevinir.",
+          "Habere kimse inanmamıştır.",
+          "Haberi duyanlar kararsızdır.",
+          "Haber herkesi üzmüştür."
+        ],
+        "dogru": 0,
+        "aciklama": "Soru biçimi, sevincin yaygın ve beklenen olduğunu vurgular.",
+        "kazanim": "T.8.4.19",
+        "beceri": "sözde soru",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-007",
+        "soru": "“Serginin açılış saati belli mi?” sorusu hangi amaçla sorulmuştur?",
+        "secenekler": [
+          "Sergiyle ilgili kişisel görüşü açıklamak için.",
+          "Sergiyi başkasına dolaylı yoldan önermek için.",
+          "Serginin tam açılış saatini öğrenebilmek için.",
+          "Açılış saatinin değiştiğini varsayarak konuşmak için."
+        ],
+        "dogru": 2,
+        "aciklama": "Soru, serginin açılış saatini öğrenmek için yöneltilmiştir.",
+        "kazanim": "T.8.4.19",
+        "beceri": "soru cümlesi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-008",
+        "soru": "Hangi cümlede bir iş, başka bir eylemin zamanını bildirmektedir?",
+        "secenekler": [
+          "Dosyayı kaydetmek önemlidir.",
+          "Dosyayı kaydedince bilgisayarı kapattı.",
+          "Kaydedilmiş dosyayı klasöre taşıdı.",
+          "Dosya bilgisayarda duruyor."
+        ],
+        "dogru": 1,
+        "aciklama": "“Kaydedince” kapatma eyleminin zamanını bildirir.",
+        "kazanim": "T.8.4.19",
+        "beceri": "yapı ve işlev",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-009",
+        "soru": "Hangi cümlede ayrı çekimli yüklemler virgülle sıralanmıştır?",
+        "secenekler": [
+          "Kapıyı açıp içeri girince ışığı yaktı.",
+          "Kapıyı açtı, içeri girdi, ışıkları yaktı.",
+          "Kapıyı açtı ve içeriye girdi.",
+          "Işıklar yanınca kapıyı açtı."
+        ],
+        "dogru": 1,
+        "aciklama": "Üç çekimli eylem virgülle sıralanmıştır.",
+        "kazanim": "T.8.4.19",
+        "beceri": "cümle yapısı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-010",
+        "soru": "“Sokak sessizdi, oysa meydan hâlâ kalabalıktı.” Cümlelerdeki yargılar nasıl bağlanmıştır?",
+        "secenekler": [
+          "neden-sonuçla",
+          "amaç-sonuçla",
+          "karşıtlıkla",
+          "koşul-sonuçla"
+        ],
+        "dogru": 2,
+        "aciklama": "Sessiz sokak ile kalabalık meydan karşılaştırılarak karşıtlık kurulur.",
+        "kazanim": "T.8.4.19",
+        "beceri": "bağlantı ifadesi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-011",
+        "soru": "“Otobüse yetişmek istiyorsan durağa biraz erken çık.” Otobüse yetişme hangi koşula bağlanmıştır?",
+        "secenekler": [
+          "durağa erken çıkmaya",
+          "otobüsün geç gelmesine",
+          "durağın kalabalık olmasına",
+          "yolun kısa olmasına"
+        ],
+        "dogru": 0,
+        "aciklama": "“İstiyorsan” yapısı hedefi erken çıkma koşuluna bağlar.",
+        "kazanim": "T.8.4.19",
+        "beceri": "koşul",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-012",
+        "soru": "“Eyvah, son vapuru kaçırdık!” cümlesi için hangisi doğrudur?",
+        "secenekler": [
+          "Yalnızca bilgi isteyen gerçek bir soru cümlesidir.",
+          "Yüklemi söylenmediği için eksiltili bir sözdür.",
+          "Yapılacak işi bildiren bir yönerge cümlesidir.",
+          "Olayı ve konuşanın duygusunu bildiren ünlem cümlesidir."
+        ],
+        "dogru": 3,
+        "aciklama": "Cümle “kaçırdık” yüklemiyle tamamlanmış bir yargı verir; “eyvah” üzüntü/şaşkınlık bildirir.",
+        "kazanim": "T.8.4.19",
+        "beceri": "cümle işlevi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-013",
+        "soru": "“Bahçedeki ağaçlar bugün çok canlı.” Cümlesi yüklemin türüne ve yerine göre nasıldır?",
+        "secenekler": [
+          "Fiil cümlesi ve kurallı cümle.",
+          "İsim cümlesi ve devrik cümle.",
+          "Fiil cümlesi ve devrik cümle.",
+          "İsim cümlesi ve kurallı cümle."
+        ],
+        "dogru": 3,
+        "aciklama": "“Canlı” ad soylu yüklemdir ve cümle sonunda bulunur.",
+        "kazanim": "T.8.4.19",
+        "beceri": "cümle türü",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-014",
+        "soru": "“Bu uyarıyı aklından çıkarma.” cümlesi hangi anlam ve yapıyı taşır?",
+        "secenekler": [
+          "Olumsuz biçimli emir cümlesidir.",
+          "Olumlu biçimli soru cümlesidir.",
+          "Duygu bildiren eksiltili cümledir.",
+          "Olumlu biçimli ünlem cümlesidir."
+        ],
+        "dogru": 0,
+        "aciklama": "“Çıkarma” sözü bir işi yapmama yönünde emir verir.",
+        "kazanim": "T.8.4.19",
+        "beceri": "cümle işlevi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-015",
+        "soru": "“Ekip lideri, ‘Önce ölçün, sonra kesin.’ dedi.” Aktarma biçimi hangisidir?",
+        "secenekler": [
+          "Dolaylı aktarma",
+          "İç konuşma",
+          "Doğrudan aktarma",
+          "Eksiltili anlatım"
+        ],
+        "dogru": 2,
+        "aciklama": "Konuşanın sözleri tırnak içinde değiştirilmeden aktarılmıştır.",
+        "kazanim": "T.8.4.19",
+        "beceri": "aktarma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-016",
+        "soru": "“Bu işin gerçekleşmesi mümkün değil.” yargısını soru biçiminde anlatan cümle hangisidir?",
+        "secenekler": [
+          "Bu işi hangi gün tamamlayabiliriz?",
+          "Bu işi tamamlamak için kim görev alacak?",
+          "Bu işin hangi bölümü önce yapılmalı?",
+          "Bu koşullarda bu işi başarabilir miyiz?"
+        ],
+        "dogru": 3,
+        "aciklama": "İlk soru, bağlamdaki olanaksızlık yargısını “başarabilir miyiz?” biçimiyle olumsuz anlamda verir.",
+        "kazanim": "T.8.4.19",
+        "beceri": "anlamca olumsuzluk",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-017",
+        "soru": "“Bu kadar emekten sonra sonucu görmeyecek miyiz?” sorusu bağlamda hangi anlamı taşır?",
+        "secenekler": [
+          "Sonucu görmeyi beklediğimizi vurgular.",
+          "Sonucun daha önce açıklandığını bildirir.",
+          "Emek vermenin gereksiz olduğunu kanıtlar.",
+          "Bir başkasından sonuçları gizlemesini ister."
+        ],
+        "dogru": 0,
+        "aciklama": "Soru biçimi, sonucun görülmeyeceğine ilişkin gerçek bir bilgi talebinden çok beklentiyi vurgular.",
+        "kazanim": "T.8.4.19",
+        "beceri": "örtülü anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-018",
+        "soru": "“Yağmur durdu ve ekip yürüyüşe devam etti.” “Ve” sözü yargılar arasında hangi katkıyı sağlar?",
+        "secenekler": [
+          "İkinci yargıyı ilkine karşıt yapar.",
+          "Birbirini izleyen iki yargıyı bağlar.",
+          "İkinci yargıyı ilkine koşul yapar.",
+          "İlk yargının nedenini açıklar."
+        ],
+        "dogru": 1,
+        "aciklama": "Bağlaç, iki gerçekleşen durumu sıralı biçimde birleştirir.",
+        "kazanim": "T.8.4.19",
+        "beceri": "bağlantı ifadesi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-019",
+        "soru": "“Sunum başladı; salonun ışıkları kısıldı.” Cümle için hangisi söylenebilir?",
+        "secenekler": [
+          "Yüklem söylenmediği için cümle eksiltilidir.",
+          "İki ayrı yargı noktalı virgülle bağlanmıştır.",
+          "İkinci yargı ilkini koşula bağlar.",
+          "Cümle soru anlamı taşır."
+        ],
+        "dogru": 1,
+        "aciklama": "“Başladı” ve “kısıldı” ayrı yüklemlerdir; noktalı virgülle ayrılmıştır.",
+        "kazanim": "T.8.4.19",
+        "beceri": "cümle yapısı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CT-020",
+        "soru": "“Şimdi kapıyı açsak mı?” cümlesinde soru hangi işleve yakındır?",
+        "secenekler": [
+          "Bilgi istemeden birini suçlamaya.",
+          "Geçmişteki bir durumu kesinleştirmeye.",
+          "Bir öneriyi birlikte değerlendirmeye.",
+          "Okura emir vermeye."
+        ],
+        "dogru": 2,
+        "aciklama": "“Açsak mı?” konuşanların birlikte yapacağı eylem için öneri sunar.",
+        "kazanim": "T.8.4.19",
+        "beceri": "cümle işlevi",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

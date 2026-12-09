@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-turkce" style="--d:#be123c;--da:#fdeaee">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">✍️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg></span><h1 data-yer="8. Sınıf Türkçe">Yazım ve Noktalama</h1></div>
       <p>Küçük bir işaret anlamı değiştirebilir. Kuralı örneğiyle birlikte öğren.</p>
-      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -81,9 +82,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -101,7 +113,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -375,6 +387,323 @@
     ],
     "dogru": 1,
     "aciklama": "Kabul sözünden sonra virgül; saatte nokta, eke kesme gelir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "T8-YN-001",
+        "soru": "“Yarın sen de bizimle geliyorsun.” cümlesindeki “de”nin ayrı yazılmasının nedeni hangisidir?",
+        "secenekler": [
+          "Cümleye “dahi” anlamı katan bağlaçtır.",
+          "Bulunma durumu eki olduğu için.",
+          "Birleşik sözcük oluşturduğu için.",
+          "Özel adın aldığı çekim eki olduğu için."
+        ],
+        "dogru": 0,
+        "aciklama": "“Sen de” ifadesinde de, “sen dahi” anlamı veren bağlaçtır.",
+        "kazanim": "T.8.4.16",
+        "beceri": "yazım kuralı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-002",
+        "soru": "“Arkadaşım söyledi ki sergi pazartesi açılacak.” “ki”nin yazımı neden doğrudur?",
+        "secenekler": [
+          "Bulunma eki olduğu için ayrı yazılır.",
+          "Cümleleri bağlayan bağlaç olduğu için ayrı yazılır.",
+          "Zamir görevi taşıdığı için önceki sözcüğe bitişir.",
+          "Her “ki” sözcükten ayrı yazıldığı için."
+        ],
+        "dogru": 1,
+        "aciklama": "Bu kullanımda “ki” iki yargıyı bağlar ve ayrı yazılır.",
+        "kazanim": "T.8.4.16",
+        "beceri": "yazım kuralı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-003",
+        "soru": "Hangi cümlede soru eki ve ardından gelen kişi eki doğru yazılmıştır?",
+        "secenekler": [
+          "Bu akşam bize uğrar mısınız?",
+          "Bu akşam bize uğrarmısınız?",
+          "Bu akşam bize uğrar mı sınız?",
+          "Bu akşam bize uğrar mı-sınız?"
+        ],
+        "dogru": 0,
+        "aciklama": "Soru eki ayrı, ardından gelen kişi eki soru ekine bitişik yazılır.",
+        "kazanim": "T.8.4.16",
+        "beceri": "yazım kuralı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-004",
+        "soru": "Hangi cümlede tarih bildiren ay adı doğru yazılmıştır?",
+        "secenekler": [
+          "Toplantı 6 kasım 2026’da yapılacak.",
+          "Toplantı 6 Kasım 2026’da yapılacak.",
+          "Toplantı altı Kasım 2026’da yapılacak.",
+          "Toplantı 6 KASIM 2026’da yapılacak."
+        ],
+        "dogru": 1,
+        "aciklama": "Belirli bir tarihte ay adı büyük harfle başlar.",
+        "kazanim": "T.8.4.16",
+        "beceri": "büyük harf",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-005",
+        "soru": "Hangi cümlede yön adı yalnız yön bildirdiği için doğru biçimde küçük harfle yazılmıştır?",
+        "secenekler": [
+          "Batı Anadolu’da hava serindi.",
+          "Doğu Karadeniz’i yazın gezdik.",
+          "Güneydoğu Anadolu’da kar yağdı.",
+          "Okulun batısında yeni bir park açıldı."
+        ],
+        "dogru": 3,
+        "aciklama": "“Batısında” belirli bir bölgenin adı değil, yön bildirir.",
+        "kazanim": "T.8.4.16",
+        "beceri": "büyük harf",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-006",
+        "soru": "Bir öğretmen her öğrenciye eşit sayıda kalem verdi. Hangi yazım doğrudur?",
+        "secenekler": [
+          "Öğrencilere 4’er kalem dağıtıldı.",
+          "Öğrencilere dört er kalem dağıtıldı.",
+          "Öğrencilere dörder kalem dağıtıldı.",
+          "Öğrencilere dörder-kalem dağıtıldı."
+        ],
+        "dogru": 2,
+        "aciklama": "Üleştirme sayıları yazıyla ve bitişik yazılır.",
+        "kazanim": "T.8.4.16",
+        "beceri": "sayıların yazımı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-007",
+        "soru": "Hangi sıra sayısı yazımı doğrudur?",
+        "secenekler": [
+          "Toplantı 8’nci salonda yapılacak.",
+          "Toplantı 8inci salonda yapılacak.",
+          "Toplantı 8’inci salonda yapılacak.",
+          "Toplantı 8 inci salonda yapılacak."
+        ],
+        "dogru": 2,
+        "aciklama": "Rakamla yazılan sıra sayısına gelen ek kesmeyle ayrılır; ekin yazımı “-inci”dir.",
+        "kazanim": "T.8.4.16",
+        "beceri": "sayıların yazımı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-008",
+        "soru": "Hangi cümlede kurum adına gelen ek doğru yazılmıştır?",
+        "secenekler": [
+          "Başvuruyu Türk Dil Kurumu’na ilettik.",
+          "Başvuruyu Türk Dil Kurumuna’ ilettik.",
+          "Başvuruyu Türk Dil Kurumu na ilettik.",
+          "Başvuruyu Türk Dil Kurumuna ilettik."
+        ],
+        "dogru": 3,
+        "aciklama": "Kurum ve kuruluş adlarına gelen ekler kesme işaretiyle ayrılmaz.",
+        "kazanim": "T.8.4.16",
+        "beceri": "kesme işareti",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-009",
+        "soru": "Hangi seçenekte “şey” sözcüğünün yazımı doğrudur?",
+        "secenekler": [
+          "hiç birşey",
+          "hiçbir şey",
+          "hiçbirşey",
+          "hiç bir şey"
+        ],
+        "dogru": 1,
+        "aciklama": "“Hiçbir” bitişik, “şey” ayrı yazılır.",
+        "kazanim": "T.8.4.16",
+        "beceri": "birleşik sözcük",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-010",
+        "soru": "“Yeni arkadaşım, sınıfımıza bugün katıldı.” cümlesinde virgül neden yanlıştır?",
+        "secenekler": [
+          "Sıralı cümleleri ayırması gerekirken kullanılmamıştır.",
+          "Hitap sözünden sonra kullanılması gerekirken eksiktir.",
+          "Ara sözü ayırdığı için cümleyi tamamlamamıştır.",
+          "Özneyle yüklem arasında gereksiz yere kullanılmıştır."
+        ],
+        "dogru": 3,
+        "aciklama": "“Arkadaşım” özne ile yüklem arasına virgül konmaz.",
+        "kazanim": "T.8.4.16",
+        "beceri": "virgül",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-011",
+        "soru": "Virgülle ayrılmış kişi adları gruplarını birbirinden ayırmak için hangi noktalama işareti uygundur?",
+        "secenekler": [
+          "Kızlar; Ece, Nehir, erkekler; Efe, Arda.",
+          "Kızlar, Ece; Nehir, erkekler, Efe; Arda.",
+          "Kızlar: Ece, Nehir; erkekler: Efe, Arda.",
+          "Kızlar: Ece; Nehir: Efe, Arda."
+        ],
+        "dogru": 2,
+        "aciklama": "Her gruptaki adlar virgülle ayrıldığı için iki grup noktalı virgülle ayrılır.",
+        "kazanim": "T.8.4.16",
+        "beceri": "noktalı virgül",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-012",
+        "soru": "“Çantamda şu araçlar var ( ) makas ( ) yapıştırıcı ve cetvel.” Boşluklara hangi işaretler gelmelidir?",
+        "secenekler": [
+          "virgül, noktalı virgül",
+          "iki nokta, virgül",
+          "noktalı virgül, iki nokta",
+          "nokta, virgül"
+        ],
+        "dogru": 1,
+        "aciklama": "Örnekler sıralanmadan önce iki nokta, sıralanan eş görevli sözler arasında virgül kullanılır.",
+        "kazanim": "T.8.4.16",
+        "beceri": "iki nokta",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-013",
+        "soru": "Hangi cümlede üç nokta tamamlanmamış bir anlatımı gösterir?",
+        "secenekler": [
+          "Dosyada yaklaşık on yedi… sayfa daha vardı.",
+          "Bu konuyu belki… yarın derste yeniden açalım.",
+          "Sözlükte ara… başlığına bakarak aramayı sürdür.",
+          "“Keşke o gün sana…” dedi, sonra sustu."
+        ],
+        "dogru": 3,
+        "aciklama": "Konuşan, söyleyeceği sözü tamamlamayıp devamını açık bırakmıştır.",
+        "kazanim": "T.8.4.16",
+        "beceri": "üç nokta",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-014",
+        "soru": "Hangi cümlede yay ayraç açıklayıcı ek bilgi vermektedir?",
+        "secenekler": [
+          "Kıyıdaki lagün (deniz kulağı) koruma altına alındı.",
+          "Kıyıdaki (lagün deniz kulağı) koruma altına alındı.",
+          "Kıyıdaki lagün deniz (kulağı koruma altına alındı).",
+          "Kıyıdaki lagün deniz kulağı koruma altına (alındı)."
+        ],
+        "dogru": 0,
+        "aciklama": "Parantez içindeki söz “lagün” terimini açıklar.",
+        "kazanim": "T.8.4.16",
+        "beceri": "yay ayraç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-015",
+        "soru": "Kısaltmaya getirilen ek hangi cümlede doğru yazılmıştır?",
+        "secenekler": [
+          "TÜİK’in raporu bugün yayımlandı.",
+          "TÜİK’in’ raporu bugün yayımlandı.",
+          "TÜİKnin raporu bugün yayımlandı.",
+          "T.Ü.İ.K.’in raporu bugün yayımlandı."
+        ],
+        "dogru": 0,
+        "aciklama": "Büyük harfli kısaltmaya gelen ek, kısaltmanın son harfinin okunuşuna göre kesmeyle ayrılır; nokta kullanılmaz.",
+        "kazanim": "T.8.4.16",
+        "beceri": "kısaltma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-016",
+        "soru": "Ölçü birimi kısaltması hangi cümlede doğru yazılmıştır?",
+        "secenekler": [
+          "Parkur 12 Km uzunluğundadır.",
+          "Parkur 12 KM uzunluğundadır.",
+          "Parkur 12 k.m. uzunluğundadır.",
+          "Parkur 12 km uzunluğundadır."
+        ],
+        "dogru": 3,
+        "aciklama": "Kilometrenin sembolü “km”dir; sembol küçük harfle, noktasız yazılır.",
+        "kazanim": "T.8.4.16",
+        "beceri": "kısaltma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-017",
+        "soru": "Hangi cümlede yazım yanlışı yoktur?",
+        "secenekler": [
+          "Herkes duyurusunu zamanında panoya astı.",
+          "Herkez duyurusunu zamanında panoya astı.",
+          "Herkes duyurusunu zamanında panoya asdı.",
+          "Herkes duyrusunu zamanında panoya astı."
+        ],
+        "dogru": 0,
+        "aciklama": "“Herkes”, “duyuru” ve “astı” doğru yazılmıştır.",
+        "kazanim": "T.8.4.16",
+        "beceri": "yazım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-018",
+        "soru": "Hangi cümlede pekiştirmeli söz doğru yazılmıştır?",
+        "secenekler": [
+          "Güpe gündüz sokakta kimse yoktu.",
+          "Güpe-gündüz sokakta kimse yoktu.",
+          "Güpegündüz sokakta kimse yoktu.",
+          "Güpegün düz sokakta kimse yoktu."
+        ],
+        "dogru": 2,
+        "aciklama": "Pekiştirmeli “güpegündüz” bitişik yazılır.",
+        "kazanim": "T.8.4.16",
+        "beceri": "yazım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-019",
+        "soru": "Hangi cümlede il adı ile cins isim doğru yazılmıştır?",
+        "secenekler": [
+          "Bursa İlinde bahar erken başladı.",
+          "bursa ilinde bahar erken başladı.",
+          "Bursa ilinde bahar erken başladı.",
+          "Bursa İli’nde bahar erken başladı."
+        ],
+        "dogru": 2,
+        "aciklama": "İl adı özel addır ve büyük harfle yazılır; “il” cins adı küçük kalır, ek kesmeyle ayrılmaz.",
+        "kazanim": "T.8.4.16",
+        "beceri": "büyük harf",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-YN-020",
+        "soru": "Hangi cümlede noktalama doğrudur?",
+        "secenekler": [
+          "Peki; buluşma saatini 14:30’da netleştirelim.",
+          "Peki, buluşma saatini 14.30’da netleştirelim.",
+          "Peki buluşma saatini, 14.30 da netleştirelim.",
+          "Peki. buluşma saatini 14,30’da netleştirelim."
+        ],
+        "dogru": 1,
+        "aciklama": "Kabul bildiren “peki”den sonra virgül gelir; saatte nokta, eke kesme kullanılır.",
+        "kazanim": "T.8.4.16",
+        "beceri": "noktalama",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

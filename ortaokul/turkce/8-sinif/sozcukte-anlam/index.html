@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-turkce" style="--d:#be123c;--da:#fdeaee">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🔤</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg></span><h1 data-yer="8. Sınıf Türkçe">Sözcükte Anlam</h1></div>
       <p>Aynı sözcük her cümlede aynı şeyi mi anlatır? Anlamı cümlenin içinde ara.</p>
-      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -81,9 +82,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -101,7 +113,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -375,6 +387,323 @@
     ],
     "dogru": 2,
     "aciklama": "Arkadaşın kırılması sert sözü gösterir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "T8-SA-001",
+        "soru": "Bir ekip “Fidanları diktiğimiz yerin bakımı da bize düşüyor.” der. Bu cümlede “düşüyor” hangi anlamda kullanılmıştır?",
+        "secenekler": [
+          "yukarıdan aşağı inmek",
+          "bir şeyi elinden kaçırmak",
+          "sorumluluk olmak",
+          "miktar olarak azalmak"
+        ],
+        "dogru": 2,
+        "aciklama": "“Bize düşmek” burada üstlenilmesi gereken görevi anlatır.",
+        "kazanim": "T.8.3.5",
+        "beceri": "bağlamdan anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-002",
+        "soru": "“Kıyıdaki taşlar, dalgaların her gelişinde biraz daha aşınıyordu.” Bu cümlede “aşınmak” sözcüğü hangi anlamdadır?",
+        "secenekler": [
+          "Bir düşünceyi açıkça savunmak.",
+          "Bir yerden başka yere taşınmak.",
+          "Sürtünme ve etkiyle yüzeyi yıpranmak.",
+          "Zamanla değer kazanmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Dalgaların tekrarlanan etkisi taşların yüzeyini yıpratır.",
+        "kazanim": "T.8.3.5",
+        "beceri": "bağlamdan anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-003",
+        "soru": "“Yeni düzenleme, kütüphaneye erişimi kolaylaştırdı.” cümlesinde “erişim” yerine anlamı bozmadan hangisi kullanılabilir?",
+        "secenekler": [
+          "alışveriş",
+          "anlatım",
+          "paylaşım",
+          "ulaşma"
+        ],
+        "dogru": 3,
+        "aciklama": "Kütüphaneye ulaşabilme anlamı korunur.",
+        "kazanim": "T.8.3.5",
+        "beceri": "sözcük seçimi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-004",
+        "soru": "“Bu eleştiri, çalışmanın eksiklerini gösterdi; yazar da metnini yeniden gözden geçirdi.” Bu bağlamda “gözden geçirmek” ne demektir?",
+        "secenekler": [
+          "yeniden incelemek",
+          "görmezden gelmek",
+          "görüşünü başkasına aktarmak",
+          "bir şeyi göz önünde tutmak"
+        ],
+        "dogru": 0,
+        "aciklama": "Metnin yeniden ele alınması, tekrar inceleme anlamındadır.",
+        "kazanim": "T.8.3.5",
+        "beceri": "deyim yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-005",
+        "soru": "Bir öğrenci, “Araştırma sorusunu daraltınca kaynakları daha verimli kullandım.” diyor. “Daraltmak” burada neyi anlatır?",
+        "secenekler": [
+          "Yazıyı küçük harflerle yazmak.",
+          "Kapsamı küçültüp konuyu belirginleştirmek.",
+          "Araştırma süresini uzatmak.",
+          "Kaynakların sayısını artırmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Araştırma alanının sınırlandırılması kastedilir.",
+        "kazanim": "T.8.3.5",
+        "beceri": "bağlamdan anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-006",
+        "soru": "“Yazar, eski bir sözcüğü metnin akışına yedirerek kullandı.” Bu cümlede “yedirerek” sözü hangi anlama yakındır?",
+        "secenekler": [
+          "yemek hâline getirmek",
+          "gizlice saklamak",
+          "uyumlu biçimde katıp kullanmak",
+          "başka bir metinden çıkarmak"
+        ],
+        "dogru": 2,
+        "aciklama": "Sözcük, metne doğal biçimde eklenmiştir.",
+        "kazanim": "T.8.3.5",
+        "beceri": "bağlamdan anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-007",
+        "soru": "“Söyledikleri, toplantının yönünü değiştiren bir kıvılcım oldu.” “Kıvılcım” sözü bu cümlede neyi karşılar?",
+        "secenekler": [
+          "Değişimi başlatan küçük etkiyi.",
+          "Yangının tamamını",
+          "Toplantının sona ermesini",
+          "Konuşmacının ses tonunu"
+        ],
+        "dogru": 0,
+        "aciklama": "Kıvılcım, büyük bir değişimi başlatan küçük etki için mecazdır.",
+        "kazanim": "T.8.3.5",
+        "beceri": "mecaz anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-008",
+        "soru": "“Bu romanın dili yalın; olay örgüsü ise okuru sürekli merakta bırakıyor.” “Yalın” sözcüğünün bu bağlamdaki karşılığı hangisidir?",
+        "secenekler": [
+          "eksik",
+          "eski",
+          "şakacı",
+          "sade"
+        ],
+        "dogru": 3,
+        "aciklama": "Dilinin anlaşılır ve gösterişsiz olduğu belirtilmiştir.",
+        "kazanim": "T.8.3.5",
+        "beceri": "bağlamdan anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-009",
+        "soru": "“Kıyı” ve “sahil” sözcüklerinin aynı cümlede kullanımı hangi ilişkiye örnektir?",
+        "secenekler": [
+          "Zıt anlamlılığa",
+          "Eş sesliliğe",
+          "Genelden özele ilişkisine",
+          "Eş anlamlılığa yakın kullanıma."
+        ],
+        "dogru": 3,
+        "aciklama": "Bu bağlamda ikisi de deniz kenarını anlatır.",
+        "kazanim": "T.8.3.5",
+        "beceri": "anlam ilişkisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-010",
+        "soru": "“Gönüllüler, kıyıdaki atıkları topladı.” cümlesinde “atık” sözcüğü hangi sözcükle karşılanabilir?",
+        "secenekler": [
+          "ürün",
+          "çöp",
+          "ödül",
+          "araç"
+        ],
+        "dogru": 1,
+        "aciklama": "Toplanan ve çevreyi kirleten maddeler kastedilir.",
+        "kazanim": "T.8.3.5",
+        "beceri": "bağlamdan anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-011",
+        "soru": "“Öğretmen, metindeki karşıt düşünceleri yan yana getirerek tartışmayı derinleştirdi.” “Karşıt” sözcüğünün anlamca karşıtı hangisidir?",
+        "secenekler": [
+          "benzer",
+          "büyük",
+          "önemli",
+          "belirgin"
+        ],
+        "dogru": 0,
+        "aciklama": "Karşıt, birbirine zıt olanı; benzer ise yakın özellik taşıyanı belirtir.",
+        "kazanim": "T.8.3.5",
+        "beceri": "zıt anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-012",
+        "soru": "“Bir haberin kaynağını sorgulamadan paylaşmak, yanlış bilginin yayılmasına zemin hazırlar.” “Zemin hazırlamak” ne anlama gelir?",
+        "secenekler": [
+          "Olayı kesin olarak engellemek.",
+          "Bir olayın gerçekleşmesini kolaylaştırmak.",
+          "Bir bilgiyi kaynağına ulaştırmak.",
+          "Bir haberi yazılı hâle getirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "İfade, yanlış bilginin yayılmasını kolaylaştıran koşulu anlatır.",
+        "kazanim": "T.8.3.6",
+        "beceri": "deyim yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-013",
+        "soru": "“Söz uçar, yazı kalır.” sözüne uygun davranış hangisidir?",
+        "secenekler": [
+          "Bir duyuruyu yalnız sözlü aktarıp kaydetmemek.",
+          "Notları kimseyle paylaşmamak için saklamak.",
+          "Toplantı kararlarını sonradan başvurmak için not etmek.",
+          "Her konuşmayı olduğu gibi ezberlemeye çalışmak."
+        ],
+        "dogru": 2,
+        "aciklama": "Atasözü, yazılı kaydın kalıcılığına dikkat çeker.",
+        "kazanim": "T.8.3.6",
+        "beceri": "atasözü yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-014",
+        "soru": "“Dosyanın omurgasını oluşturan bölüm, araştırmanın yöntemini açıklar.” “Omurga” burada neyi anlatır?",
+        "secenekler": [
+          "Bir canlının gerçek iskeletini.",
+          "Dosyanın fiziksel kalınlığını.",
+          "Bir yapının temel ve taşıyıcı bölümünü.",
+          "Yöntemin uygulanacağı yeri."
+        ],
+        "dogru": 2,
+        "aciklama": "Sözcük, çalışmanın temelini oluşturan bölümü mecazla anlatır.",
+        "kazanim": "T.8.3.5",
+        "beceri": "mecaz anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-015",
+        "soru": "“Editör, metnin tonunu korumak için yazarın bazı sözcük seçimlerine dokunmadı.” “Ton” hangi anlamda kullanılmıştır?",
+        "secenekler": [
+          "Anlatımın duygu ve söyleyiş havası.",
+          "Bir sesin ölçülen yüksekliği.",
+          "Bir maddenin ağırlık birimi.",
+          "Metnin yazı tipi boyutu."
+        ],
+        "dogru": 0,
+        "aciklama": "Metnin duygusal ve söyleyiş özelliği kastedilir.",
+        "kazanim": "T.8.3.5",
+        "beceri": "bağlamdan anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-016",
+        "soru": "“Öğrenciler dün akım ölçtü.” cümlesinde hangi sözcük alana özgü terim anlamındadır?",
+        "secenekler": [
+          "dün",
+          "Akım",
+          "öğrenciler",
+          "ölçtü"
+        ],
+        "dogru": 1,
+        "aciklama": "“Akım”, elektrik alanında yük hareketini karşılayan terimdir.",
+        "kazanim": "T.8.3.5",
+        "beceri": "terim anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-017",
+        "soru": "“Planı uygulamadan önce olası aksaklıkları öngörmek gerekir.” “Öngörmek” sözcüğü hangi anlama gelir?",
+        "secenekler": [
+          "Geçmişte yaşananları sıralamak.",
+          "Bir işi başkasına devretmek.",
+          "Görüşünü kesin kanıt saymak.",
+          "Olması muhtemel durumu önceden kestirmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Olası sorunların önceden tahmin edilmesi anlatılır.",
+        "kazanim": "T.8.3.5",
+        "beceri": "bağlamdan anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-018",
+        "soru": "“Küçük bir ayrıntı, okurun metni yorumlama biçimini değiştirebilir.” Bu cümlede “ayrıntı” yerine hangisi getirilebilir?",
+        "secenekler": [
+          "ana konu",
+          "kesin sonuç",
+          "genel yargı",
+          "ince nokta"
+        ],
+        "dogru": 3,
+        "aciklama": "Ayrıntı, bütünü oluşturan küçük ve belirleyici noktadır.",
+        "kazanim": "T.8.3.5",
+        "beceri": "yakın anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-019",
+        "soru": "“Aralarındaki gerginliği azaltıp konuşmaya başladılar.” durumunu hangi deyim karşılar?",
+        "secenekler": [
+          "İpe un sermek.",
+          "Buzları eritmek.",
+          "Ağzına bir parmak bal çalmak.",
+          "Dört gözle beklemek."
+        ],
+        "dogru": 1,
+        "aciklama": "“Buzları eritmek”, kişiler arasındaki soğukluğu ve gerginliği azaltmak anlamında kullanılır.",
+        "kazanim": "T.8.3.6",
+        "beceri": "deyim",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-SA-020",
+        "soru": "“Çalışmanın bulguları birbirini destekliyor.” cümlesinde “desteklemek” hangi anlamda kullanılmıştır?",
+        "secenekler": [
+          "Bir düşüncenin doğruluğunu güçlendirmek.",
+          "Bir yükü fiziksel olarak taşımak.",
+          "Bir kişiye para vermek.",
+          "Bir nesneyi alttan tutmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Bulguların birbirini doğruladığı belirtilir.",
+        "kazanim": "T.8.3.5",
+        "beceri": "bağlamdan anlam",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

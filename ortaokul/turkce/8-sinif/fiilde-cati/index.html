@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-turkce" style="--d:#be123c;--da:#fdeaee">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🔁</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg></span><h1 data-yer="8. Sınıf Türkçe">Fiilde Çatı</h1></div>
       <p>Cümle değiştiğinde işi yapan, işten etkilenen ve anlatılan olay nasıl değişiyor?</p>
-      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -80,9 +81,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -100,7 +112,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -374,6 +386,323 @@
     ],
     "dogru": 1,
     "aciklama": "İlkinde rüzgârın etkisi açıktır; ikincisinde nedeni veya yapanı kesinleştiremeyiz."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "T8-FC-001",
+        "soru": "“Kıyıdaki çöpler sabah toplandı.” cümlesinde hangi bilgi öne çıkarılmıştır?",
+        "secenekler": [
+          "Çöpleri kimin kıyıya bıraktığı",
+          "Çöplerin toplanması; toplayanlar belirtilmemiştir.",
+          "Toplama ekibindeki kişi sayısı",
+          "Toplama işinin hangi araçla yapıldığı"
+        ],
+        "dogru": 1,
+        "aciklama": "Yapılan iş ve etkilenmiş nesne bellidir; işi yapan kişi ya da ekip belirtilmez.",
+        "kazanim": "T.8.4.20",
+        "beceri": "anlam ve çatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-002",
+        "soru": "“Öğrenciler sergi panosunu hazırladı.” cümlesinde işi yapan kimdir?",
+        "secenekler": [
+          "sergi panosu",
+          "belirtilmemiştir",
+          "öğrenciler",
+          "ziyaretçiler"
+        ],
+        "dogru": 2,
+        "aciklama": "Özne olan öğrenciler hazırlama eylemini gerçekleştirir.",
+        "kazanim": "T.8.4.20",
+        "beceri": "anlam ve çatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-003",
+        "soru": "“Paketler görevlilerce sınıflara taşındı.” Cümlede işi yapan nasıl belirtilmiştir?",
+        "secenekler": [
+          "“görevlilerce” sözüyle",
+          "paketler özne yapılarak",
+          "işi yapan hiç belirtilmeyerek",
+          "“sınıflara” sözüyle"
+        ],
+        "dogru": 0,
+        "aciklama": "“Görevlilerce” işi yapanları açıkça gösterir.",
+        "kazanim": "T.8.4.20",
+        "beceri": "anlam ve çatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-004",
+        "soru": "“Zeynep raporu iki saatte yazdı.” ile “Zeynep iki saat yazdı.” cümleleri arasındaki anlam farkı nedir?",
+        "secenekler": [
+          "İlkinde işi yapan kişi belirtilmemiş, ikincide belirtilmiştir.",
+          "İkinci cümlede eylemin süresi hakkında bilgi yoktur.",
+          "İlkinde yazılan ürün belirtilmiş, ikincide ne yazıldığı söylenmemiştir.",
+          "Her iki cümlede de raporun tamamlandığı açıkça belirtilir."
+        ],
+        "dogru": 2,
+        "aciklama": "İlk cümlede “raporu” nesnesi vardır; ikincisi yazma süresini söyler ama ürün belirtmez.",
+        "kazanim": "T.8.4.20",
+        "beceri": "nesne anlamı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-005",
+        "soru": "“Köprü geçen ay onarıldı.” cümlesinde onarım işiyle ilgili hangi bilgi eksiktir?",
+        "secenekler": [
+          "Onarımı yapan belirtilmemiştir.",
+          "Onarılan yapının adı verilmemiştir.",
+          "Onarımın zamanı belirtilmemiştir.",
+          "Köprünün değişen durumu açıklanmamıştır."
+        ],
+        "dogru": 0,
+        "aciklama": "Köprü ve zaman söylenmiştir; onarım işini yapan kişi ya da ekip söylenmez.",
+        "kazanim": "T.8.4.20",
+        "beceri": "anlam ve çatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-006",
+        "soru": "“Dedem, eski haritayı torunlarına gösterdi.” Cümle hangi bilgileri açıkça verir?",
+        "secenekler": [
+          "Yalnızca haritanın ne zaman bulunduğunu.",
+          "Gösteren kişiyi, gösterilen şeyi ve kime gösterildiğini.",
+          "Haritayı kimin çizdiğini ve hangi kâğıttan yapıldığını.",
+          "Gösterme işinin nerede gerçekleştiğini."
+        ],
+        "dogru": 1,
+        "aciklama": "Özne dedem, nesne eski harita, gösterilen kişiler torunlarıdır.",
+        "kazanim": "T.8.4.20",
+        "beceri": "cümle yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-007",
+        "soru": "“Piknik alanına akşamüstü yüründü.” cümlesinde hangi bilgi belirtilmemiştir?",
+        "secenekler": [
+          "Ulaşılacak yer",
+          "Eylemin zamanı",
+          "Ulaşım biçimi",
+          "Yürüyen kişi ya da kişiler."
+        ],
+        "dogru": 3,
+        "aciklama": "Yer, zaman ve yürüme biçimi söylenmiştir; yapan söylenmemiştir.",
+        "kazanim": "T.8.4.20",
+        "beceri": "anlam ve çatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-008",
+        "soru": "“Rüzgâr tabelayı devirdi.” ve “Tabela devrildi.” cümleleri arasındaki fark nedir?",
+        "secenekler": [
+          "İlkinde tabela etkilenir; ikincide etkilenme yoktur.",
+          "İkinci cümlede devrilme olayının gerçekleşmediği anlatılır.",
+          "İki cümlede de rüzgâr, devrilmenin açıkça söylenen nedenidir.",
+          "İlk cümle nedeni söyler; ikincisi yalnız sonucu aktarır."
+        ],
+        "dogru": 3,
+        "aciklama": "İlk cümle rüzgârı neden olan olarak belirtir; ikinci cümle yalnız devrilmeyi bildirir.",
+        "kazanim": "T.8.4.20",
+        "beceri": "anlam farkı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-009",
+        "soru": "“Salon sessizce boşaltıldı.” cümlesinde boşaltma eylemini gerçekleştirenle ilgili ne söylenebilir?",
+        "secenekler": [
+          "Yapanların “salon” olduğu açıkça söylenmiştir.",
+          "Yapan kişilerin kimliği belirtilmemiştir.",
+          "Yapanların “sessizce” olduğu açıkça belirtilmiştir.",
+          "Yapanların “boşaltıldı” sözü olduğu anlaşılmaktadır."
+        ],
+        "dogru": 1,
+        "aciklama": "Edilgen yapıda eylem ve etkilenen varlık verilmiştir; yapan kişiler belirtilmemiştir.",
+        "kazanim": "T.8.4.20",
+        "beceri": "anlam ve çatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-010",
+        "soru": "“Görevliler, koridor duvarlarını yeniden boyadı.” cümlesinde önceki ifadeye göre hangi yeni bilgi eklenmiştir: “Koridor duvarları boyandı.”?",
+        "secenekler": [
+          "İşi yapan görevliler açıklanmıştır.",
+          "Duvarların boyanıp boyanmadığı belirsizleşmiştir.",
+          "Eylemin zamanı kesinleşmiştir.",
+          "Koridorun nerede olduğu ilk kez belirtilmiştir."
+        ],
+        "dogru": 0,
+        "aciklama": "İkinci yapıda yapan özne olarak açıkça söylenmiştir.",
+        "kazanim": "T.8.4.20",
+        "beceri": "anlam farkı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-011",
+        "soru": "“Bütün akşam yazdı.” cümlesine göre hangi yorum doğrudur?",
+        "secenekler": [
+          "Yazdığı metnin konusu açıklanmıştır.",
+          "Yazdığı metni kimin okuduğu belirtilmiştir.",
+          "Yazma işine hangi araçla başladığı söylenmiştir.",
+          "Yazma eylemi akşam boyunca sürmüştür."
+        ],
+        "dogru": 3,
+        "aciklama": "“Bütün akşam” sözü eylemin sürdüğü zaman aralığını bildirir.",
+        "kazanim": "T.8.4.20",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-012",
+        "soru": "“Kısa film, izleyicileri güldürdü.” cümlesinde gülen kimdir?",
+        "secenekler": [
+          "kısa film",
+          "belirtilmemiştir",
+          "izleyiciler",
+          "filmi çekenler"
+        ],
+        "dogru": 2,
+        "aciklama": "Film güldürme nedenidir; gülen kişiler izleyicilerdir.",
+        "kazanim": "T.8.4.20",
+        "beceri": "anlam ilişkisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-013",
+        "soru": "Hangi cümle bir işi başkasına yaptırma anlamı taşır?",
+        "secenekler": [
+          "Çırak sandalyeyi zımparaladı.",
+          "Sandalye atölyede zımparalandı.",
+          "Usta sandalyeyi dikkatle inceledi.",
+          "Usta, çırağa sandalyeyi zımparalattı."
+        ],
+        "dogru": 3,
+        "aciklama": "Usta işi kendisi yapmayıp çırağa yaptırmıştır.",
+        "kazanim": "T.8.4.20",
+        "beceri": "anlam ve çatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-014",
+        "soru": "“Parkı gönüllüler temizledi.” cümlesinde işi yapanı öne çıkaran ifade hangisidir?",
+        "secenekler": [
+          "gönüllüler",
+          "parkı",
+          "temizledi",
+          "öge yoktur"
+        ],
+        "dogru": 0,
+        "aciklama": "“Gönüllüler” öznesi temizlik işini yapan kişileri açıklar.",
+        "kazanim": "T.8.4.20",
+        "beceri": "anlam ve çatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-015",
+        "soru": "“Mektup dün postaya verildi.” cümlesinde hangi bilgi açıkça verilmemiştir?",
+        "secenekler": [
+          "Mektubun varlığı",
+          "Eylemin zamanı",
+          "Mektubu postaya veren kişi.",
+          "Mektubun gönderim yeri"
+        ],
+        "dogru": 2,
+        "aciklama": "Mektup ve zaman belirtilmiştir; postaya verme işini kimin yaptığı belirtilmez.",
+        "kazanim": "T.8.4.20",
+        "beceri": "anlam ve çatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-016",
+        "soru": "“Ablam, yeni parçayı piyanoda öğrendi.” Cümlede öğrenilen şey hangisidir?",
+        "secenekler": [
+          "Ablam",
+          "piyanoda",
+          "yeni parça",
+          "öğrendi"
+        ],
+        "dogru": 2,
+        "aciklama": "“Neyi öğrendi?” sorusunun yanıtı “yeni parça”dır.",
+        "kazanim": "T.8.4.20",
+        "beceri": "nesne anlamı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-017",
+        "soru": "“Yeni panoları bakım ekibi koridora astı.” cümlesinde panoların asılmasını yapan kimdir?",
+        "secenekler": [
+          "yeni panolar",
+          "bakım ekibi",
+          "koridor",
+          "belirtilmemiştir"
+        ],
+        "dogru": 1,
+        "aciklama": "Özne olan bakım ekibi asma işini gerçekleştirir.",
+        "kazanim": "T.8.4.20",
+        "beceri": "anlam ve çatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-018",
+        "soru": "“Kapı kendiliğinden açıldı.” ile “Görevli kapıyı açtı.” cümlelerinin farkı nedir?",
+        "secenekler": [
+          "İkincide açma işini yapan görevli açıkça belirtilmiştir.",
+          "İlk cümlede kapının açıldığı anlatılmaz.",
+          "İkinci cümlede kapı açılmamıştır.",
+          "Her iki cümlede de işi yapan belirtilmemiştir."
+        ],
+        "dogru": 0,
+        "aciklama": "İkinci cümlenin öznesi görevli, nesnesi kapıdır; ilkinde açılma anlatılır ama yapan yoktur.",
+        "kazanim": "T.8.4.20",
+        "beceri": "anlam farkı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-019",
+        "soru": "“Davetiyeler hazırlandı.” cümlesinde hangi bilgi açık değildir?",
+        "secenekler": [
+          "Hazırlık işinin tamamlandığı",
+          "Hazırlama işini kimin yaptığı.",
+          "Birden çok davetiye bulunduğu",
+          "Hazırlanan nesnenin ne olduğu"
+        ],
+        "dogru": 1,
+        "aciklama": "Davetiyeler ve işin tamamlandığı anlaşılır; hazırlayan belirtilmez.",
+        "kazanim": "T.8.4.20",
+        "beceri": "anlam ve çatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FC-020",
+        "soru": "“Rüzgâr kapıyı çarptı.” ile “Kapı çarpıldı.” cümleleri nasıl farklılaşır?",
+        "secenekler": [
+          "İlkinde kapının hareket ettiği bilgisi hiç verilmez.",
+          "İkincide kapının kapalı olduğu kesin olarak anlaşılır.",
+          "Her iki cümlede de rüzgâr yapan olarak açıkça belirtilir.",
+          "İlkinde rüzgâr neden, ikincide yapan belirsizdir."
+        ],
+        "dogru": 3,
+        "aciklama": "İlk cümlede rüzgâr özne ve neden olarak yer alır; ikincide yapan belirtilmez.",
+        "kazanim": "T.8.4.20",
+        "beceri": "anlam farkı",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

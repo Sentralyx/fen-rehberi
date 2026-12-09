@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-turkce" style="--d:#be123c;--da:#fdeaee">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🧩</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg></span><h1 data-yer="8. Sınıf Türkçe">Fiilimsiler</h1></div>
       <p>Fiilden gelip fiil gibi çekimlenmeyen sözler cümlede başka görevler üstlenir.</p>
-      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -81,9 +82,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -101,7 +113,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -375,6 +387,323 @@
     ],
     "dogru": 3,
     "aciklama": "«Gelmeyen, gelmeden» olumsuz fiilimsilerdir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "T8-FI-001",
+        "soru": "“Kenti yürüyerek gezmek, dar sokakları fark etmemi sağladı.” Cümlede “gezmek” hangi işlevdedir?",
+        "secenekler": [
+          "Bir adı niteler.",
+          "Eylemin zamanını bildirir.",
+          "Ad görevi üstlenir.",
+          "Temel yargıyı tamamlar."
+        ],
+        "dogru": 2,
+        "aciklama": "“Gezmek” bir eylemi ad olarak karşılar ve cümlede ad görevinde kullanılır.",
+        "kazanim": "T.8.3.9",
+        "beceri": "fiilimsi işlevi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-002",
+        "soru": "“Kıyıda biriken plastikler, kuşların beslenmesini güçleştiriyor.” “Biriken” sözü hangi işlevdedir?",
+        "secenekler": [
+          "beslenme eyleminin zamanını bildirir",
+          "cümlenin yüklemi olarak yargıyı tamamlar",
+          "tek başına bir işi adlandırır",
+          "plastikleri niteleyerek sıfat-fiil görevi yapar"
+        ],
+        "dogru": 3,
+        "aciklama": "“Biriken” hangi plastikler sorusuna yanıt verip adı niteler.",
+        "kazanim": "T.8.3.9",
+        "beceri": "fiilimsi işlevi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-003",
+        "soru": "“Kütüphaneden çıkarken görevliye teşekkür ettik.” Cümlede “çıkarken” neyi bildirir?",
+        "secenekler": [
+          "teşekkür etmenin zamanını",
+          "teşekkür eden kişiyi",
+          "kütüphanenin özelliğini",
+          "teşekkür etmenin nesnesini"
+        ],
+        "dogru": 0,
+        "aciklama": "Çıkma eylemi, teşekkür etmenin gerçekleştiği zamanı belirtir.",
+        "kazanim": "T.8.3.9",
+        "beceri": "zarf-fiil işlevi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-004",
+        "soru": "“Sıradaki durağa yürüyüş” ifadesinde “yürüyüş” neden bu kullanımda fiilimsi değildir?",
+        "secenekler": [
+          "Bir adı niteleyen sıfat-fiil olduğu için.",
+          "Eylem anlamı adlaşarak kalıcı bir ad olmuştur.",
+          "Yargının zamanını bildiren zarf-fiil olduğu için.",
+          "Cümlede çekimli fiil olarak kullanıldığı için."
+        ],
+        "dogru": 1,
+        "aciklama": "“Yürüyüş” burada eylemi değil bir etkinliğin adını karşılar.",
+        "kazanim": "T.8.3.9",
+        "beceri": "bağlamda fiilimsi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-005",
+        "soru": "Hangi cümlede fiilimsi kullanılmamıştır?",
+        "secenekler": [
+          "Güneş batınca sokak lambaları yandı.",
+          "Güneşin batışıyla sokaklar karardı.",
+          "Güneş battı, sokak lambaları yandı.",
+          "Batan güneş ufku kızıl gösterdi."
+        ],
+        "dogru": 2,
+        "aciklama": "Diğer cümlelerde “batınca”, “batışı” ve “batan” fiilimsi görevindedir; ilkinde iki çekimli fiil vardır.",
+        "kazanim": "T.8.3.9",
+        "beceri": "fiilimsi ayırt etme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-006",
+        "soru": "“Onun dikkatle dinleyişi konuşmacıyı rahatlattı.” “Dinleyişi” cümlede nasıl kullanılmıştır?",
+        "secenekler": [
+          "konuşmacıyı niteleyen sıfat-fiil",
+          "rahatlatma zamanını bildiren zarf-fiil",
+          "çekimli yüklem",
+          "dinleme eylemini adlandıran isim-fiil"
+        ],
+        "dogru": 3,
+        "aciklama": "“Dinleyişi” bir eylemi ad olarak karşılar ve özne görevindedir.",
+        "kazanim": "T.8.3.9",
+        "beceri": "isim-fiil işlevi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-007",
+        "soru": "Hangi cümlede “kırılmış” sözü nitelediği varlığın önünde kullanılmıştır?",
+        "secenekler": [
+          "Rüzgârda dal kırılmış, yere düşmüştü.",
+          "Dalın kırılması yolu kapatmıştı.",
+          "Kırılmış dalı dikkatle bahçeden uzaklaştırdık.",
+          "Dalı kırmadan önce ağacı inceledik."
+        ],
+        "dogru": 2,
+        "aciklama": "“Kırılmış”, “dal” adının önünde yer alıp onu niteler.",
+        "kazanim": "T.8.3.9",
+        "beceri": "sıfat-fiil işlevi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-008",
+        "soru": "Hangi cümlede “gelecek” sözü temel yargıyı tamamlayan çekimli fiildir?",
+        "secenekler": [
+          "Ekip, yeni taslağı haftaya getirecek.",
+          "Gelecek hafta taslağı yeniden inceleyeceğiz.",
+          "Gelecek planı henüz kesinleşmedi.",
+          "Gelecek olan konukları salonda karşılayın."
+        ],
+        "dogru": 0,
+        "aciklama": "İlk cümlede “getirecek” kişi ve zaman anlamıyla yargıyı bildirir; diğer kullanımlar ad ya da sıfat görevlidir.",
+        "kazanim": "T.8.3.9",
+        "beceri": "bağlamda fiilimsi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-009",
+        "soru": "“Sunulanlardan birini seçip sıraya geçin.” cümlesinde “sunulanlardan” nasıl kullanılmıştır?",
+        "secenekler": [
+          "Yalnızca eylemin zamanını bildirir.",
+          "Nitelediği “seçenekler” söylenmeden onun yerini tutar.",
+          "Cümlenin yüklemini oluşturan çekimli fiildir.",
+          "“Sıraya” sözcüğünü niteleyen zarftır."
+        ],
+        "dogru": 1,
+        "aciklama": "Sıfat-fiil, “sunulan seçeneklerden” anlamında adın yerini alır.",
+        "kazanim": "T.8.3.9",
+        "beceri": "adlaşmış sıfat-fiil",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-010",
+        "soru": "“Kapıyı kilitleyince anahtarı görevliye bıraktı.” Anahtarı bırakma eyleminin zamanı nasıl belirtilmiştir?",
+        "secenekler": [
+          "Kapı kilitlenmeden önce.",
+          "Kapıyı kilitleme eylemi tamamlandıktan sonra.",
+          "İki eylem aynı anda başlamadan.",
+          "Anahtar görevliye bırakıldığı için kapı açıktır."
+        ],
+        "dogru": 1,
+        "aciklama": "“-ince” yapısı kilitleme eyleminin tamamlanmasını bırakma için zaman ilişkisi yapar.",
+        "kazanim": "T.8.3.9",
+        "beceri": "zaman ilişkisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-011",
+        "soru": "“Köye taşınalı ailemle daha sık görüşüyorum.” cümlesinde “taşınalı” hangi zamanı başlangıç noktası yapar?",
+        "secenekler": [
+          "Köye taşınma anını",
+          "Ailenin köyden ayrılacağı anı",
+          "görüşmenin sona erdiği anı",
+          "köyün kurulma tarihini"
+        ],
+        "dogru": 0,
+        "aciklama": "“Taşınalı” görüşme düzeninin taşınma zamanından beri sürdüğünü gösterir.",
+        "kazanim": "T.8.3.9",
+        "beceri": "zaman ilişkisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-012",
+        "soru": "“Kapıyı açma!” sözünde “açma” hangi işlevdedir?",
+        "secenekler": [
+          "Kapıyı niteleyen sıfattır.",
+          "Olumsuz emir yüklemidir.",
+          "Açma eyleminin adıdır.",
+          "Eylemin zamanını bildirir."
+        ],
+        "dogru": 1,
+        "aciklama": "Ünlemli uyarı, kapının açılmamasını buyurur; “açma” burada isim değil emir biçimidir.",
+        "kazanim": "T.8.3.9",
+        "beceri": "bağlamda fiilimsi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-013",
+        "soru": "“Yürüyerek durağa ulaşan yolcular sıraya girdi.” cümlesinde kaç fiilimsi vardır?",
+        "secenekler": [
+          "2",
+          "1",
+          "3",
+          "4"
+        ],
+        "dogru": 0,
+        "aciklama": "“Yürüyerek” eylemin nasıl yapıldığını, “ulaşan” yolcuları niteler; “girdi” çekimli fiildir.",
+        "kazanim": "T.8.3.9",
+        "beceri": "fiilimsi sayısı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-014",
+        "soru": "Hangi cümlede yalnız sıfat-fiil kullanılmıştır?",
+        "secenekler": [
+          "Kuruyunca yaprakları bahçeye taşıdık.",
+          "Yaprakları toplamak herkese görev oldu.",
+          "Yaprakları toplayıp torbaya koyduk.",
+          "Kuruyan yapraklar kaldırımda birikmişti."
+        ],
+        "dogru": 3,
+        "aciklama": "“Kuruyan” adı niteler; diğerlerinde zarf-fiil ya da isim-fiil yapıları vardır.",
+        "kazanim": "T.8.3.9",
+        "beceri": "fiilimsi türü",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-015",
+        "soru": "“Zil çalınca öğrenciler sessizce sınıfa döndü.” Dönme eyleminin ne zaman başladığını hangi söz bildirir?",
+        "secenekler": [
+          "Zil çalma eylemi gerçekleşince.",
+          "Öğrencilerin sessiz olma biçimi.",
+          "Sınıfın hangi katta olduğu.",
+          "Öğrencilerin dönüş nedenini."
+        ],
+        "dogru": 0,
+        "aciklama": "“Çalınca” dönüşün zamanını bildirir.",
+        "kazanim": "T.8.3.9",
+        "beceri": "zarf-fiil işlevi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-016",
+        "soru": "“Araştırmayı planlamak ve bulguları yazmak zaman aldı.” Cümlede kaç eylem isim olarak kullanılmıştır?",
+        "secenekler": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "dogru": 1,
+        "aciklama": "“Planlamak” ve “yazmak” eylemleri cümlede isim görevindedir.",
+        "kazanim": "T.8.3.9",
+        "beceri": "isim-fiil işlevi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-017",
+        "soru": "“Okunası kitaplar” sözünde “okunası” hangi işlevdedir?",
+        "secenekler": [
+          "okuma eyleminin zamanını bildiren zarf-fiil",
+          "cümlenin yargısını veren çekimli fiil",
+          "okuma eylemini adlandıran isim-fiil",
+          "kitapları niteleyen sıfat-fiil"
+        ],
+        "dogru": 3,
+        "aciklama": "“Okunası” kitapların niteliğini bildirerek adı niteler.",
+        "kazanim": "T.8.3.9",
+        "beceri": "sıfat-fiil işlevi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-018",
+        "soru": "“Oyuncu, yönergeyi okuyup parçaları dikkatle birleştirdi.” “Okuyup” sözü hangi katkıyı sağlar?",
+        "secenekler": [
+          "Parçaların biçimini niteleyen ad olur.",
+          "Cümlenin yüklemi olarak yargıyı tamamlar.",
+          "Birleştirme eyleminden önceki işi ve sıralamayı bildirir.",
+          "Oyuncunun kim olduğunu tek başına belirtir."
+        ],
+        "dogru": 2,
+        "aciklama": "Okuma işi birleştirmeden önce yapılarak eylemler arasında sıra kurar.",
+        "kazanim": "T.8.3.9",
+        "beceri": "zarf-fiil işlevi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-019",
+        "soru": "“Danışmadaki görevli, beklememizi söyledi.” “Beklememizi” cümlede hangi görevdedir?",
+        "secenekler": [
+          "görevliyi niteleyen sıfat-fiil grubu",
+          "söyleme eyleminin zamanını belirten zarf-fiil",
+          "“söyledi” fiilinin nesnesi olan isim-fiil grubu",
+          "cümlenin çekimli yüklemi"
+        ],
+        "dogru": 2,
+        "aciklama": "“Ne söyledi?” sorusunun yanıtı eylem adından ve eklerinden oluşur.",
+        "kazanim": "T.8.3.9",
+        "beceri": "fiilimsi işlevi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-FI-020",
+        "soru": "Fiilimsilerin cümledeki katkısıyla ilgili hangi yargı doğrudur?",
+        "secenekler": [
+          "Fiilimsi varsa cümlede başka bir yüklem bulunamaz.",
+          "Fiilimsi her zaman kişi ve zaman eki alıp yüklem olur.",
+          "Bir sözcüğün eki, cümledeki görevini tek başına belirler.",
+          "Fiilimsi eylem anlamını koruyup cümlede ad, sıfat ya da zarf olur."
+        ],
+        "dogru": 3,
+        "aciklama": "Fiilimsi, eylem anlamını sürdürürken cümlede ad, sıfat veya zarf görevine girebilir.",
+        "kazanim": "T.8.3.9",
+        "beceri": "kuralı uygulama",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

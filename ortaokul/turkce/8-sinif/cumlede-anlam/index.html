@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-turkce" style="--d:#be123c;--da:#fdeaee">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">💭</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg></span><h1 data-yer="8. Sınıf Türkçe">Cümlede Anlam</h1></div>
       <p>Bir cümle bazen söylediğinden fazlasını anlatır. İlişkileri ve gizli anlamı bul.</p>
-      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -81,9 +82,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -101,7 +113,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -375,6 +387,323 @@
     ],
     "dogru": 2,
     "aciklama": "Yitirilen bir şeye üzülme anlatılır."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "T8-CA-001",
+        "soru": "“Saha çalışmasını erken bitirmek için ekipler görev paylaşımı yaptı.” Cümlede hangi anlam ilişkisi vardır?",
+        "secenekler": [
+          "neden-sonuç",
+          "koşul-sonuç",
+          "amaç-sonuç",
+          "karşılaştırma"
+        ],
+        "dogru": 2,
+        "aciklama": "Görev paylaşımı, çalışmayı erken bitirme amacıyla yapılmıştır.",
+        "kazanim": "T.8.3.25",
+        "beceri": "anlam ilişkisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-002",
+        "soru": "“Yağış dinmediği için yürüyüş parkuru çamurla kaplandı.” Hangi ilişki kurulmuştur?",
+        "secenekler": [
+          "amaç-sonuç",
+          "koşul-sonuç",
+          "varsayım",
+          "neden-sonuç"
+        ],
+        "dogru": 3,
+        "aciklama": "Parkurun çamurlu olmasının nedeni yağışın dinmemesidir.",
+        "kazanim": "T.8.3.25",
+        "beceri": "anlam ilişkisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-003",
+        "soru": "“Başvuru formunu bugün tamamlarsan yarın geziye katılabilirsin.” Hangi anlam ilişkisi vardır?",
+        "secenekler": [
+          "amaç-sonuç",
+          "karşılaştırma",
+          "öz eleştiri",
+          "koşul-sonuç"
+        ],
+        "dogru": 3,
+        "aciklama": "Geziye katılmak formu bugün tamamlama koşuluna bağlanmıştır.",
+        "kazanim": "T.8.3.25",
+        "beceri": "anlam ilişkisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-004",
+        "soru": "Hangisi nesnel olarak doğrulanabilir bir yargıdır?",
+        "secenekler": [
+          "Kulübün toplantıları çok keyifli geçiyor.",
+          "Kitap kulübü her ayın ilk cuma günü toplanıyor.",
+          "Kitap seçkisi bu yılın en iyisidir.",
+          "Okuma saati günün en güzel bölümüdür."
+        ],
+        "dogru": 1,
+        "aciklama": "Toplantı günü kayıt veya takvimden doğrulanabilir; diğerleri kişisel değerlendirmedir.",
+        "kazanim": "T.8.3.21",
+        "beceri": "nesnel-öznel",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-005",
+        "soru": "“Yeni uygulama kullanışlı görünse de ilk kez deneyenler için yönergesi karışık.” Cümlede hangi tutum vardır?",
+        "secenekler": [
+          "Uygulama bütünüyle başarısız ilan edilmiştir.",
+          "Olumlu ve eleştirel yönler birlikte değerlendirilmiştir.",
+          "Yalnızca uygulamanın olumlu yönü anlatılmıştır.",
+          "Uygulamayla ilgili hiçbir değerlendirme yapılmamıştır."
+        ],
+        "dogru": 1,
+        "aciklama": "“Kullanışlı” olumlu, “yönergesi karışık” eleştirel değerlendirmedir.",
+        "kazanim": "T.8.3.21",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-006",
+        "soru": "“Harita, yolculukta işimize yarar; ancak bütün kararları bizim yerimize vermez.” Cümlede anlatılmak istenen nedir?",
+        "secenekler": [
+          "Haritalar yalnız uzun yolları göstermek için hazırlanır.",
+          "Yolculukta yön değiştirmekten her zaman kaçınmalıyız.",
+          "Harita yol gösterir ama yolculuğu kullanıcı adına yapmaz.",
+          "Haritanın bütün ayrıntıları göstermesi zorunludur."
+        ],
+        "dogru": 2,
+        "aciklama": "Harita karar vermeyi destekler; yolculuğun tümünü üstlenmez.",
+        "kazanim": "T.8.3.25",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-007",
+        "soru": "“Deniz, bu yıl da okul gazetesinde yazı yayımladı.” cümlesinden kesin olarak hangisi çıkar?",
+        "secenekler": [
+          "Deniz daha önce de okul gazetesinde yazı yayımlamıştır.",
+          "Deniz her hafta yazı yayımlar.",
+          "Deniz’in yazıları bütün öğrencilerce okunur.",
+          "Deniz bu yıl yalnız bir yazı yayımlamıştır."
+        ],
+        "dogru": 0,
+        "aciklama": "“Da” sözü eylemin önceki bir zamanda da gerçekleştiğini gösterir; sıklık ve sayı vermez.",
+        "kazanim": "T.8.3.25",
+        "beceri": "örtülü anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-008",
+        "soru": "“Taslağı aceleyle tamamladım; kaynakları kontrol etmeyi atlamışım.” Hangi yargı vardır?",
+        "secenekler": [
+          "Kişi kaynakların güvenilmez olduğunu kanıtlıyor.",
+          "Kişi işi başkasının hatasına bağlıyor.",
+          "Kişi taslağın kusursuz olduğunu savunuyor.",
+          "Kişi kendi çalışmasındaki eksiği kabul ediyor."
+        ],
+        "dogru": 3,
+        "aciklama": "Konuşan, kaynakları denetlememiş olmasını kendi eksiği olarak belirtir.",
+        "kazanim": "T.8.3.21",
+        "beceri": "öz eleştiri",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-009",
+        "soru": "“Atölye bu hafta da cuma günü açık olacak.” cümlesinden kesin olarak ne anlaşılır?",
+        "secenekler": [
+          "Atölye daha önce de cuma günü açıktı.",
+          "Atölye haftanın her günü açıktır.",
+          "Atölye sonraki hafta kapanacaktır.",
+          "Atölye yalnız cuma günleri açılmaktadır."
+        ],
+        "dogru": 0,
+        "aciklama": "“Da” önceki benzer duruma işaret eder; haftanın diğer günleri hakkında bilgi vermez.",
+        "kazanim": "T.8.3.25",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-010",
+        "soru": "“Ece artık okul servisini kullanmıyor.” cümlesinden kesin çıkarım hangisidir?",
+        "secenekler": [
+          "Ece artık okula yürüyerek gidiyor.",
+          "Ece daha önce okul servisini kullanıyordu.",
+          "Ece servisi bir daha hiç kullanmayacak.",
+          "Ece’nin okula gitmediği anlaşılıyor."
+        ],
+        "dogru": 1,
+        "aciklama": "“Artık” önceki durumun değiştiğini gösterir; yeni ulaşım biçimini belirtmez.",
+        "kazanim": "T.8.3.25",
+        "beceri": "örtülü anlam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-011",
+        "soru": "“Diyelim ki sunum günü internet kesildi; basılı notlarımız hazır.” cümlesinde hangi düşünce vardır?",
+        "secenekler": [
+          "kanıt",
+          "kesinlik",
+          "varsayım",
+          "pişmanlık"
+        ],
+        "dogru": 2,
+        "aciklama": "“Diyelim ki” gerçekleştiği bilinmeyen bir durumun varsayıldığını gösterir.",
+        "kazanim": "T.8.3.25",
+        "beceri": "anlam ilişkisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-012",
+        "soru": "“Bulutlar koyulaştı; dönüş yolunda yağmura yakalanabiliriz.” cümlesinde hangi yargı vardır?",
+        "secenekler": [
+          "kanıtlanmış bilgi",
+          "amaç",
+          "tahmin",
+          "öz eleştiri"
+        ],
+        "dogru": 2,
+        "aciklama": "Bulutlara bakılarak gelecekte olabilecek durum kestiriliyor.",
+        "kazanim": "T.8.3.25",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-013",
+        "soru": "“Anlatıcı, kasabayı ayrıntılı betimliyor; ancak yan kişilerin kararlarını açıklamıyor.” Bu cümlede ne yapılmıştır?",
+        "secenekler": [
+          "Metinle ilgili nesnel ölçüm verilmiştir.",
+          "Yazarın hayatı ile eserinin konusu karşılaştırılmıştır.",
+          "Metnin olay örgüsü baştan sona özetlenmiştir.",
+          "Metnin bir yönü beğenilirken başka bir yönü eleştirilmiştir."
+        ],
+        "dogru": 3,
+        "aciklama": "Betimleme olumlu, yan kişilerin açıklanmaması eleştirel yan olarak sunulur.",
+        "kazanim": "T.8.3.21",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-014",
+        "soru": "“Düzenli tekrar, yeni bir dil öğrenmeyi kolaylaştırır; tıpkı kısa antrenmanların sporcuyu geliştirmesi gibi.” İki durum arasındaki ortaklık nedir?",
+        "secenekler": [
+          "Düzenli çalışmanın gelişimi desteklemesi.",
+          "Başarının yalnız yeteneğe bağlı olması.",
+          "Sporun dil öğrenmekten daha zor olması.",
+          "Kısa çalışmaların her zaman yetersiz kalması."
+        ],
+        "dogru": 0,
+        "aciklama": "Benzetme, düzenli uygulamanın ilerleme sağlaması düşüncesini taşır.",
+        "kazanim": "T.8.3.25",
+        "beceri": "benzetme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-015",
+        "soru": "“Önceki ölçüm 12 dakika sürdü, bugünkü ise 9 dakika.” Bu cümlede hangi anlam vardır?",
+        "secenekler": [
+          "varsayım",
+          "amaç-sonuç",
+          "karşılaştırma",
+          "öznel yargı"
+        ],
+        "dogru": 2,
+        "aciklama": "İki ölçüm süreleri karşılaştırılmıştır.",
+        "kazanim": "T.8.3.25",
+        "beceri": "karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-016",
+        "soru": "“Bu durakta beklemek de ayrı bir sabır sınavı; otobüs yine gecikti.” Cümlede baskın tutum hangisidir?",
+        "secenekler": [
+          "yakınma",
+          "öneri",
+          "sevinç",
+          "öz eleştiri"
+        ],
+        "dogru": 0,
+        "aciklama": "Gecikme nedeniyle duyulan hoşnutsuzluk dile getirilmiştir.",
+        "kazanim": "T.8.3.25",
+        "beceri": "duygu çıkarımı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-017",
+        "soru": "Bir grup, okuma saatinde dikkat dağılıyorsa telefonları sessize almayı öneriyor. Bu öneriyi en iyi destekleyen gerekçe hangisidir?",
+        "secenekler": [
+          "Bildirim sesleri kesilince okur metne daha uzun süre odaklanabilir.",
+          "Telefonların bütün derslerde yasaklanması gerekir.",
+          "Sessiz ortamda her öğrenci aynı kitabı okumalıdır.",
+          "Okuma saatinin süresi mutlaka iki katına çıkarılmalıdır."
+        ],
+        "dogru": 0,
+        "aciklama": "Öneri ile gerekçe arasında doğrudan ilişki vardır; gerekçe odağın artmasını açıklar.",
+        "kazanim": "T.8.3.22",
+        "beceri": "çözüm değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-018",
+        "soru": "“Kılavuzdaki kısa örnekler, ilk kez dikiş dikenlerin adımları gözünde canlandırmasına yardım ediyor.” Kılavuzla ilgili ne söylenmiştir?",
+        "secenekler": [
+          "Kılavuzun yalnız uzmanlara seslendiği.",
+          "Örneklerin uygulamayı anlaşılır kıldığı.",
+          "Örneklerin yönergelerle çeliştiği.",
+          "Kılavuzun bütün hataları önlediği."
+        ],
+        "dogru": 1,
+        "aciklama": "Örneklerin, yeni başlayanların işlemi anlamasını kolaylaştırdığı belirtilir.",
+        "kazanim": "T.8.3.21",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-019",
+        "soru": "“Bahçedeki deney ertelendi, çünkü gece don bekleniyor.” “Çünkü”den sonraki bölüm neyi bildirir?",
+        "secenekler": [
+          "deneyin amacını",
+          "ertelemenin nedenini",
+          "deneyin sonucunu",
+          "ertelemenin koşulunu"
+        ],
+        "dogru": 1,
+        "aciklama": "Gece don beklenmesi deneyin ertelenme sebebidir.",
+        "kazanim": "T.8.3.25",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CA-020",
+        "soru": "“Eski istasyonun yerinde şimdi sessiz bir meydan var; yine de tren seslerini hatırlıyorum.” Cümlede hangi duygu öne çıkmaktadır?",
+        "secenekler": [
+          "öfke",
+          "şaşkınlık",
+          "kaygı",
+          "özlem"
+        ],
+        "dogru": 3,
+        "aciklama": "Geçmişteki istasyon ve tren seslerini anımsama özlem duygusu yaratır.",
+        "kazanim": "T.8.3.25",
+        "beceri": "duygu çıkarımı",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-turkce" style="--d:#be123c;--da:#fdeaee">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🛠️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg></span><h1 data-yer="8. Sınıf Türkçe">Anlatım Bozuklukları</h1></div>
       <p>Bir cümle anlaşılır gibi görünse de aksayabilir. Fazlayı, eksiği ve çelişkiyi yakala.</p>
-      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -76,9 +77,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -95,7 +107,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -369,6 +381,323 @@
     ],
     "dogru": 2,
     "aciklama": "«En büyük etken» ile «payı büyüktür» aynı yargıyı yineleyip yapıyı bozar."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "T8-AB-001",
+        "soru": "“Ekip üyeleri karşılıklı olarak birbirleriyle fikir alışverişinde bulundu.” Bozukluğu en iyi gideren düzeltme hangisidir?",
+        "secenekler": [
+          "Ekip üyeleri karşılıklı görüşünü değişti.",
+          "Ekip üyeleri fikir alışverişinde bulundu.",
+          "Ekip üyeleri fikir alışverişini sundu.",
+          "Ekip üyeleri birbirleriyle düşünce takas etti."
+        ],
+        "dogru": 1,
+        "aciklama": "“Fikir alışverişinde bulunmak” karşılıklılık anlamını zaten içerir; yinelemeler çıkarılır.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "gereksiz sözcük",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-002",
+        "soru": "“Bize yaklaşık on dakika kadar beklememiz söylendi.” “Yaklaşık” sözcüğünü koruyup gereksizliği gideren düzeltme hangisidir?",
+        "secenekler": [
+          "Yaklaşık on dakika beklememiz söylendi.",
+          "Yaklaşık on dakika kadar beklenmesi gerekiyordu.",
+          "Bize yaklaşık on dakika beklememiz söyledi.",
+          "Yaklaşık on dakika kadar beklememiz söylendi."
+        ],
+        "dogru": 0,
+        "aciklama": "“Yaklaşık” ile “kadar” birlikte aynı işlevi yineler; ilk seçenekte “yaklaşık” korunup “kadar” çıkarılır.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "gereksiz sözcük",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-003",
+        "soru": "“Başarılı olmamı sana sayende borçluyum.” cümlesindeki gereksiz kullanımı gideren seçenek hangisidir?",
+        "secenekler": [
+          "Başarılı olmamı senin sayende borçluyum sana.",
+          "Başarılı olmamı sana dolayı borçluyum.",
+          "Başarılı olmamı senin borçluyum sayende.",
+          "Başarılı olmamı sana borçluyum."
+        ],
+        "dogru": 3,
+        "aciklama": "“Sayende” ve “sana borçluyum” aynı katkı ilişkisini birlikte yineler; biri kullanılmalıdır.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "anlamca yanlış sözcük",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-004",
+        "soru": "“Kesinlikle toplantı bitmiş olabilir.” cümlesindeki çelişkiyi gideren seçenek hangisidir?",
+        "secenekler": [
+          "Toplantı bitmiş olabilir kesinlikle.",
+          "Toplantı kesinlikle bitmiş olabilir.",
+          "Kesinlikle bitmiş olabilir toplantı.",
+          "Toplantının bitmiş olma olasılığı var."
+        ],
+        "dogru": 3,
+        "aciklama": "“Kesinlikle” ile “olabilir” farklı kesinlik dereceleri bildirir; biri çıkarılır.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "çelişen sözler",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-005",
+        "soru": "“Üç arkadaşımız da gelmedi değil.” cümlesinin anlatılmak istenen olumlu yargısı hangisidir?",
+        "secenekler": [
+          "Üç arkadaşımızın hiçbiri gelmedi.",
+          "Üç arkadaşımızdan biri gelmedi.",
+          "Üç arkadaşımız da geldi.",
+          "Üç arkadaşımızın gelmesi beklenmiyor."
+        ],
+        "dogru": 2,
+        "aciklama": "“Gelmedi değil” çift olumsuzlukla gelme yargısını bildirir; açık biçim tercih edilir.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "anlam açıklığı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-006",
+        "soru": "“Yeni kitabı dün okudum ki çok etkileyiciydi.” cümlesinde “yeni”nin yanlış yere bağlanmasını önleyen düzenleme hangisidir?",
+        "secenekler": [
+          "Yeni dün kitabı okudum ki çok etkileyiciydi.",
+          "Dün yeni bir kitap okudum; çok etkileyiciydi.",
+          "Kitabı yeni dün okudum, çok etkileyiciydi.",
+          "Dün kitabı okudum yeni ki çok etkileyiciydi."
+        ],
+        "dogru": 1,
+        "aciklama": "“Yeni”, kitabın niteliğini anlatacak biçimde “kitap” sözcüğünün önüne alınır.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "sözcüğün yeri",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-007",
+        "soru": "“Daha önce hiç görülmemiş ilk kez bir yöntem denendi.” cümlesini doğru ve yalın hâle getiren seçenek hangisidir?",
+        "secenekler": [
+          "Öğrenciler yöntemi laboratuvarda daha önceden ilk kez denedi.",
+          "Öğrenciler yöntemi daha önce hiç denemeden yeniden denedi.",
+          "Öğrenciler daha önce kullanılan yöntemi ilk kez denedi.",
+          "Öğrenciler yeni yöntemi ilk kez laboratuvarda denedi."
+        ],
+        "dogru": 3,
+        "aciklama": "“Daha önce hiç görülmemiş” ile “ilk kez” aynı yenilik bilgisini yineler; yalın cümlede bu bilgi bir kez verilir.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "gereksiz sözcük",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-008",
+        "soru": "“Dosyayı kaydedip bilgisayar kapatıldı.” Öznenin iki eylemde de aynı olmasını sağlayan düzeltme hangisidir?",
+        "secenekler": [
+          "Dosya kaydedilip bilgisayar kapatıldı.",
+          "Dosyayı kaydedip bilgisayar kapatıldı.",
+          "Dosya kaydedip bilgisayarı kapatıldı.",
+          "Dosya kaydedilip bilgisayar kapattı."
+        ],
+        "dogru": 0,
+        "aciklama": "Edilgen yapı iki eylemde de uyumlu kurulur; dosya kaydedilir ve bilgisayar kapatılır.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "yapı uyumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-009",
+        "soru": "“Ona inanıyor, her kararında destekliyorum.” Cümlede eksik ögeyi tamamlayan seçenek hangisidir?",
+        "secenekler": [
+          "Ona inanıyor, onu her kararında destekliyorum.",
+          "Ona inanıyor, ona her kararında destekliyorum.",
+          "Onu inanıyor, her kararında ona destekliyorum.",
+          "Ona inanıyor, her kararında destekliyorum."
+        ],
+        "dogru": 0,
+        "aciklama": "“Desteklemek” eylemi kimi sorusuyla nesne ister; “onu” eklenmelidir.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "öge eksikliği",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-010",
+        "soru": "“Müdürle görüştüm ve teşekkür ettim.” İki eylemin gerektirdiği tamlayıcıyı sağlayan düzeltme hangisidir?",
+        "secenekler": [
+          "Müdürü görüştüm ve teşekkür ettim.",
+          "Müdürle görüştüm ve ona teşekkür ettim.",
+          "Müdürle görüştüm ve ona teşekkür ettim ona.",
+          "Müdürle görüştüm ve teşekkür onu ettim."
+        ],
+        "dogru": 1,
+        "aciklama": "Teşekkür etmek kime sorusuna yanıt ister; “ona” tamlayıcısı eklenir.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "öge eksikliği",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-011",
+        "soru": "“Ben belgeseli, kardeşim filmi izledi.” Ortak yüklem eksikliğini gideren seçenek hangisidir?",
+        "secenekler": [
+          "Ben belgeseli, kardeşim filmi izledim.",
+          "Ben belgeseli izledi, kardeşim filmi.",
+          "Ben belgeseli ve kardeşim filmi izledi.",
+          "Ben belgeseli izledim, kardeşim filmi izledi."
+        ],
+        "dogru": 3,
+        "aciklama": "Her özneye uygun çekimli yüklem açıkça verilmelidir.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "yüklem eksikliği",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-012",
+        "soru": "“Sunumda öğretmenin ve öğrenciler görüşleri alındı.” Anlamı koruyarak doğru düzenleme hangisidir?",
+        "secenekler": [
+          "Sunumda öğretmenin ve öğrencilerinin görüşleri alındı.",
+          "Sunumda öğretmen ve öğrenciler görüşleri alındı.",
+          "Sunumda öğretmenlerin ve öğrenciler görüşleri alındı.",
+          "Sunumda öğretmenlerin ve öğrencilerin görüşleri alındı."
+        ],
+        "dogru": 3,
+        "aciklama": "İki farklı grubun görüşleri anlatılır; tamlayan ekleri iki grupta da kullanılmalıdır.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "tamlama uyumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-013",
+        "soru": "“Onun görüşünü beğendim, çünkü çok açıktı.” “Açıktı” sözü kimin görüşünü niteliyor, belli değildir. Belirsizliği gideren seçenek hangisidir?",
+        "secenekler": [
+          "Onun görüşünü beğendim, çünkü açıktı.",
+          "Onun görüşünü beğendim; anlatımı çok açıktı.",
+          "Görüşünü beğendim, onun çünkü çok açıktı.",
+          "Onun görüşü beğendim, anlatımı çok açıktı."
+        ],
+        "dogru": 1,
+        "aciklama": "“Anlatımı” öznesi eklenerek açık olan unsur belirginleştirilir.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "anlam belirsizliği",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-014",
+        "soru": "“Sınava az soruyu boş bıraktım.” Sözcüğün yerini düzelten seçenek hangisidir?",
+        "secenekler": [
+          "Az sınava soruyu boş bıraktım.",
+          "Sınavda soruyu az boş bıraktım sayıda.",
+          "Sınavda az sayıda soruyu boş bıraktım.",
+          "Sınava sorular az boş kaldı."
+        ],
+        "dogru": 2,
+        "aciklama": "Azlık, boş bırakılan soruların sayısını nitelemelidir.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "sözcüğün yeri",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-015",
+        "soru": "“Bırak bisiklet sürmeyi, yürümeyi bile beceremiyor.” Mantık sırasını düzelten seçenek hangisidir?",
+        "secenekler": [
+          "Bisiklet sürmeyi bırak, yürümeyi de başarıyor.",
+          "Yürümeyi bırak, bisikleti bile sürebiliyor.",
+          "Bisiklet sürmek şöyle dursun, yürümeyi bile beceremiyor.",
+          "Bisiklet sürmeyi, yürümeyi bile becerebiliyor."
+        ],
+        "dogru": 2,
+        "aciklama": "Daha zor olan bisiklet sürmeyi yapamama, daha temel olan yürümeyi de yapamama ile tutarlı sıradadır.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "mantık ve sıralama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-016",
+        "soru": "“Çocuk yarışmayı kazanınca etekleri tutuştu, sevinçle arkadaşlarına koştu.” Deyimi bağlama uygun kullanan düzeltme hangisidir?",
+        "secenekler": [
+          "Çocuk yarışmayı kazanınca etekleri zil çaldı, sevinçle arkadaşlarına koştu.",
+          "Çocuk yarışmayı kazanınca eli ayağına dolaştı, sevinçle koştu.",
+          "Çocuk yarışmayı kazanınca başına çorap ördü, sevindi.",
+          "Çocuk yarışmayı kazanınca etekleri tutuştu, korktu."
+        ],
+        "dogru": 0,
+        "aciklama": "“Etekleri zil çalmak” çok sevinmeyi; “etekleri tutuşmak” telaşlanmayı anlatır.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "deyim kullanımı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-017",
+        "soru": "“Müzik ve resim öğretmenleri toplantıya katıldı.” Cümlede iki ayrı branşın öğretmenleri anlatılmak isteniyor. Açık düzenleme hangisidir?",
+        "secenekler": [
+          "Müzik ve resim öğretmenleri ayrı ayrı toplantıya katıldı.",
+          "Müzik öğretmeni ve resim toplantıya katıldı.",
+          "Müzik öğretmenleri ve resim öğretmenleri toplantıya katıldı.",
+          "Müzik ve resim öğretmenleri toplantıya katıldılar."
+        ],
+        "dogru": 2,
+        "aciklama": "İki farklı tamlama açıkça kurularak ortak tamlanan kaynaklı belirsizlik giderilir.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "tamlama açıklığı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-018",
+        "soru": "“Tüm öğrencilerin her biri kitaplarını getirdi.” Cümledeki gereksizliği gideren seçenek hangisidir?",
+        "secenekler": [
+          "Tüm öğrencilerin her biri bütün kitaplarını getirdi.",
+          "Öğrencilerin hepsi her biri kitaplarını getirdi.",
+          "Öğrencilerin her biri kitabını getirdi.",
+          "Tüm öğrencilerinin her biri kitaplarını getirir."
+        ],
+        "dogru": 2,
+        "aciklama": "“Tüm” ve “her biri” birlikte aynı kapsamı yineler; biri çıkarılır.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "gereksiz sözcük",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-019",
+        "soru": "“Bu yaz ne pikniğe gidebildik ne de yüzemedik.” Cümledeki yapısal bozukluğu gideren seçenek hangisidir?",
+        "secenekler": [
+          "Bu yaz ne pikniğe gidemedik ne de yüzebildik.",
+          "Bu yaz ne pikniğe gidebildik ne de yüzebildik.",
+          "Bu yaz pikniğe gidebildik ne yüzemedik de.",
+          "Bu yaz ne pikniğe gidebildik ne de yüzemedik."
+        ],
+        "dogru": 1,
+        "aciklama": "“Ne … ne de” yapısı zaten olumsuz anlam taşır; yüklemler olumlu biçimde kurulur.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "yapı uyumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-AB-020",
+        "soru": "“Başarılı olmasında en büyük etken, düzenli çalışmasının payı büyüktür.” Bu cümleyi “nedeni” sözcüğüyle doğru kuran seçenek hangisidir?",
+        "secenekler": [
+          "Başarılı olmasının asıl nedeni düzenli çalışmasıdır.",
+          "Başarılı olmasının nedeni, düzenli çalışmasının payı büyüktür.",
+          "Başarılı olmasının nedeni düzenli çalışması payı büyüktür.",
+          "Başarılı olmasının nedeni, çalışmasının payı düzenlidir."
+        ],
+        "dogru": 0,
+        "aciklama": "“Nedeni” sözüyle kurulan cümlede yüklem “düzenli çalışmasıdır” olmalıdır; “payı büyüktür” ayrıca eklenince iki yüklem yapısı çakışır.",
+        "kazanim": "T.8.3.8; T.8.4.16",
+        "beceri": "cümle yapısı",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-turkce" style="--d:#be123c;--da:#fdeaee">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">📄</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg></span><h1 data-yer="8. Sınıf Türkçe">Paragraf ve Görsel Okuma</h1></div>
       <p>Uzun parça gözünü korkutmasın: önce ne sorulduğunu bil, sonra kanıtı parçada ara.</p>
-      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -170,9 +171,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -191,7 +203,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -465,6 +477,323 @@
     ],
     "dogru": 3,
     "aciklama": "Cümle harita okuma adımlarını sürdürür."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "T8-PG-001",
+        "soru": "“Okulun yağmur oluğu sık sık tıkanıyordu. Öğrenciler yaprakları topladı, görevli de oluğun önüne kolay temizlenen bir süzgeç yerleştirdi. Sonraki yağmurda su birikmedi.” Parçanın ana fikri hangisidir?",
+        "secenekler": [
+          "Öğrenciler ve görevli birlikte soruna çözüm buldu.",
+          "Bahçedeki yapraklar her mevsim dökülür.",
+          "Oluklar yalnız görevlilerce temizlenmelidir.",
+          "Süzgeçler suyun akışını her durumda durdurur."
+        ],
+        "dogru": 0,
+        "aciklama": "Öğrencilerin ve görevlinin katkısıyla tıkanma sorunu çözülmüştür.",
+        "kazanim": "T.8.3.17",
+        "beceri": "ana fikir",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-002",
+        "soru": "“Okul gazetesi için sınıflardan konu önerileri toplandı. Ekip, en çok istenen üç başlığı seçti.” Parçanın konusu nedir?",
+        "secenekler": [
+          "Gazete ekibinin görev dağılımını yeniden yapması.",
+          "Gazete başlıklarının öğrenci önerileriyle seçilmesi.",
+          "Sınıflardaki öğrencilerin ders başarısını ölçme çalışması.",
+          "Öğrencilerin yazı yayımlama isteğinin zamanla azalması."
+        ],
+        "dogru": 1,
+        "aciklama": "Parça, gazetenin konularının nasıl seçildiğini anlatır.",
+        "kazanim": "T.8.3.16",
+        "beceri": "konu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-003",
+        "soru": "“Kent bostanında yetişen ürünler önce tartılıyor, sonra komşularla paylaşılıyor. Böylece hem hasat kayda geçiyor hem de ürünler ihtiyaç duyanlara ulaşıyor.” En uygun başlık hangisidir?",
+        "secenekler": [
+          "Bir Tarlada Otomatik Sulama",
+          "Pazarda Ürün Fiyatlarının Değişimi",
+          "Kent Bostanında Hasat ve Paylaşım",
+          "Komşular Arasında Yemek Yarışması"
+        ],
+        "dogru": 2,
+        "aciklama": "Başlık tartma, hasat kaydı ve paylaşımın ikisini de kapsar.",
+        "kazanim": "T.8.3.19",
+        "beceri": "başlık",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-004",
+        "soru": "“Atölye çarşamba günü 16.00’da açılır. Katılımcılar kendi kumaş parçalarını getirmelidir. Dikiş makinesi merkezde bulunacaktır.” Metinde hangi bilgiye yer verilmemiştir?",
+        "secenekler": [
+          "Atölyenin açılacağı güne",
+          "Atölye için kayıt ücreti olup olmadığına",
+          "Katılımcıların getireceği malzemeye",
+          "Makinenin nerede bulunacağına"
+        ],
+        "dogru": 1,
+        "aciklama": "Ücretle ilgili bilgi yoktur; diğer üç bilgi açıkça verilir.",
+        "kazanim": "T.8.3.14",
+        "beceri": "metin bilgisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-005",
+        "soru": "“Bisiklet yolları günlük ulaşım alışkanlıklarını da etkiler.” düşüncesini en iyi örnekleyen devam hangisidir?",
+        "secenekler": [
+          "Bisikletin ilk örnekleri geçmiş yüzyıllarda ortaya çıktı.",
+          "Otomobiller farklı renk ve modellerde üretiliyor.",
+          "Bazı kişiler kısa yolculuklarda otomobil yerine bisiklet kullanıyor.",
+          "Kentlerin nüfusu her yıl farklı biçimde değişebiliyor."
+        ],
+        "dogru": 2,
+        "aciklama": "Örnek, bisiklet yolunun günlük ulaşım tercihini değiştirdiğini gösterir.",
+        "kazanim": "T.8.3.17",
+        "beceri": "paragraf tutarlılığı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-006",
+        "soru": "(1) Tohumlar küçük saksılara eşit aralıklarla yerleştirilir. (2) Saksılar aydınlık bir pencere önüne alınır. (3) Fideler büyüyünce daha geniş kaplara aktarılır. (4) Birçok ressam manzara resimlerinde yeşil tonları kullanır. Akışı bozan cümle hangisidir?",
+        "secenekler": [
+          "1. cümle",
+          "2. cümle",
+          "3. cümle",
+          "4. cümle"
+        ],
+        "dogru": 3,
+        "aciklama": "İlk üç cümle tohumdan fideye uzanan işlem sırasını anlatır; dördüncü konu dışıdır.",
+        "kazanim": "T.8.3.14",
+        "beceri": "akışı bozan cümle",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-007",
+        "soru": "(1) Sesli kitap, metni dinleyerek izlemeyi sağlar. (2) Dinleyici yürürken ya da dinlenirken kitabı takip edebilir. (3) Ancak not alınması gereken bölümlerde duraklatmak gerekebilir. (4) Bazı kütüphaneler hafta sonu da açıktır. (5) Bu nedenle sesli kitaplar farklı koşullarda okumaya destek olur. Akışı bozan cümle hangisidir?",
+        "secenekler": [
+          "4. cümle",
+          "1. cümle",
+          "2. cümle",
+          "3. cümle"
+        ],
+        "dogru": 0,
+        "aciklama": "Dördüncü cümle kütüphane saatlerinden söz eder ve sesli kitap fikrini sürdürmez.",
+        "kazanim": "T.8.3.14",
+        "beceri": "akışı bozan cümle",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-008",
+        "soru": "“Gün batarken limanın üstüne ince bir sis çöktü. Direklerin gölgeleri suda uzadı; kıyıdaki lambalar birer birer yandı.” Bu parçada baskın anlatım biçimi hangisidir?",
+        "secenekler": [
+          "betimleme",
+          "açıklama",
+          "tartışma",
+          "öyküleme"
+        ],
+        "dogru": 0,
+        "aciklama": "Renk, ışık ve görünüş ayrıntılarıyla bir manzara canlandırılmıştır.",
+        "kazanim": "T.8.3.11",
+        "beceri": "anlatım biçimi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-009",
+        "soru": "“Zili duyar duymaz dosyayı kapattım, çantamı aldım ve merdivenlerden indim. Bahçe kapısında arkadaşımın beni beklediğini gördüm.” Baskın anlatım biçimi hangisidir?",
+        "secenekler": [
+          "betimleme",
+          "açıklama",
+          "tartışma",
+          "öyküleme"
+        ],
+        "dogru": 3,
+        "aciklama": "Birbiri ardına gerçekleşen olaylar aktarılır.",
+        "kazanim": "T.8.3.11",
+        "beceri": "anlatım biçimi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-010",
+        "soru": "“Bazıları bu kuralın yararlı olduğunu söylüyor. Katılmıyorum: yeni düzenleme, küçük işletmelere ek yük getirebilir.” Parçada baskın anlatım biçimi hangisidir?",
+        "secenekler": [
+          "öyküleme",
+          "tartışma",
+          "betimleme",
+          "açıklama"
+        ],
+        "dogru": 1,
+        "aciklama": "Yazar bir görüşe karşı çıkar ve gerekçeyle kendi savını destekler.",
+        "kazanim": "T.8.3.11",
+        "beceri": "anlatım biçimi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-011",
+        "soru": "Bir sergide ziyaretçi sayıları şöyledir: salı 24, çarşamba 31, perşembe 18, cuma 27. En çok ziyaretçi hangi gün gelmiştir?",
+        "secenekler": [
+          "Salı",
+          "Perşembe",
+          "Çarşamba",
+          "Cuma"
+        ],
+        "dogru": 2,
+        "aciklama": "31 diğer günlerdeki 24, 18 ve 27 değerlerinden büyüktür.",
+        "kazanim": "T.8.3.32",
+        "beceri": "tablo yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-012",
+        "soru": "Kütüphanenin ödünç kitap sayıları pazartesi 18, salı 12, çarşamba 25, perşembe 12’dir. Hangi iki günün toplamı 43’tür?",
+        "secenekler": [
+          "Pazartesi ile salı",
+          "Salı ile perşembe",
+          "Pazartesi ile çarşamba",
+          "Çarşamba ile perşembe"
+        ],
+        "dogru": 2,
+        "aciklama": "Pazartesi ve çarşamba günlerinin toplamı 18+25=43’tür; diğer eşleşmeler bu toplamı vermez.",
+        "kazanim": "T.8.3.32",
+        "beceri": "tablo yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-013",
+        "soru": "Dört öykü kitabı A, B, C ve D soldan sağa dizilecektir. A, C’nin solunda; D, A’nın hemen sağında; B ise C’nin sağındadır. Soldan ikinci kitap hangisidir?",
+        "secenekler": [
+          "A",
+          "D",
+          "B",
+          "C"
+        ],
+        "dogru": 1,
+        "aciklama": "A-D birlikte ve bu sırada bulunmalıdır. B, C’den sonra geldiğinden tek uygun dizilim A-D-C-B’dir; ikinci sırada D olur.",
+        "kazanim": "T.8.3.25",
+        "beceri": "sözel mantık",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-014",
+        "soru": "Pazartesi, salı ve çarşamba günlerinde drama, müzik ve resim kulüpleri birer kez toplanıyor. Resim pazartesi, drama çarşamba değil. Müzik hangi gün toplanır?",
+        "secenekler": [
+          "Çarşamba",
+          "Pazartesi",
+          "Salı",
+          "Bilgi yetersiz"
+        ],
+        "dogru": 0,
+        "aciklama": "Resim pazartesidir. Drama çarşamba olamayacağı için salı, müzik de kalan çarşamba olur.",
+        "kazanim": "T.8.3.25",
+        "beceri": "sözel mantık",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-015",
+        "soru": "Dört öğrenci bir sıraya oturmuştur. Aslı, Bora’nın solunda; Cem, Aslı’nın sağında oturuyor. Bu bilgilerden hangisi kesinlikle doğrudur?",
+        "secenekler": [
+          "Cem, Bora’nın hemen yanında oturur.",
+          "Aslı, Bora’nın sol tarafında oturur.",
+          "Bora, sıranın en sağındaki sandalyededir.",
+          "Cem, Aslı’nın hemen sağındaki sandalyededir."
+        ],
+        "dogru": 1,
+        "aciklama": "Verilen bilgi Aslı ile Bora’nın sırasını kesinleştirir; Cem’in tam yeri ya da aralık bilgisi verilmez.",
+        "kazanim": "T.8.3.25",
+        "beceri": "sözel mantık",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-016",
+        "soru": "“Yazar, eski mahalleyi anlatırken ne yalnızca geçmişi över ne de bugünü küçümser; iki dönemin güçlü ve zayıf yanlarını gösterir.” Yazarın tutumu hangisidir?",
+        "secenekler": [
+          "Geçmişi bütünüyle kusursuz görmektedir.",
+          "Bugünün bütün yeniliklerini reddetmektedir.",
+          "Mahalle yaşamı hakkında bilgi vermekten kaçınmaktadır.",
+          "Dengeli ve karşılaştırmalı bir değerlendirme yapmaktadır."
+        ],
+        "dogru": 3,
+        "aciklama": "Her iki döneme de olumlu ve olumsuz yanlar atfedilir.",
+        "kazanim": "T.8.3.21",
+        "beceri": "yazarın tutumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-017",
+        "soru": "“Bir arşiv, kentin belleği gibidir; belgeler geçmişte alınan kararların izini taşır.” Düşünceyi geliştirme yolu hangisidir?",
+        "secenekler": [
+          "tanık gösterme",
+          "sayısal veriler",
+          "benzetme",
+          "tanımlama"
+        ],
+        "dogru": 2,
+        "aciklama": "Arşiv, belleğe benzetilerek açıklanmıştır.",
+        "kazanim": "T.8.3.34",
+        "beceri": "düşünceyi geliştirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-018",
+        "soru": "“Yol boyunca su şişeni doldurabileceğin çeşmeler var. Bir matarayı alman yeterli.” Bu sonucun gerekçesi hangisidir?",
+        "secenekler": [
+          "Yolculukta su taşımak hiçbir koşulda gerekmez.",
+          "Çeşmeler, boş şişelerin çantada kalmasını sağlar.",
+          "Çantada birkaç dolu şişe bulundurmak daha zorunludur.",
+          "Matarayı yol boyunca yeniden doldurabilirsin."
+        ],
+        "dogru": 3,
+        "aciklama": "Çeşmelerden su alınabildiği için tek matara yeterli görülür.",
+        "kazanim": "T.8.3.17",
+        "beceri": "sonuç çıkarma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-019",
+        "soru": "“Sınıfın ışığı açık kalmış. Kapıdan çıkan son kişi ışıkları kontrol ederse enerji boşa harcanmaz.” Parçadan hangi çıkarım yapılabilir?",
+        "secenekler": [
+          "Bir alışkanlık, sınıftaki gereksiz enerji kullanımını azaltabilir.",
+          "Sınıflarda ışık kullanımı tamamen bırakılmalıdır.",
+          "Enerji tasarrufu yalnız okul yönetiminin sorumluluğudur.",
+          "Kapıdan son çıkan kişi ışığı sürekli açık tutmalıdır."
+        ],
+        "dogru": 0,
+        "aciklama": "Kontrol etme alışkanlığı enerji kaybını önleyebilir.",
+        "kazanim": "T.8.3.25",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-PG-020",
+        "soru": "“Önce kumaşı ölçüp işaretleyin. Ardından çizgi boyunca kesin; son olarak kenarları içe kıvırıp dikin.” Bu metnin amacı nedir?",
+        "secenekler": [
+          "Bir giysiyi estetik yönden değerlendirmek.",
+          "Dikişin tarihsel gelişimini anlatmak.",
+          "Kumaş seçimi hakkında kişisel görüş bildirmek.",
+          "Bir işin işlem basamaklarını açıklamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Sıralı yönergeler bir ürünün nasıl hazırlanacağını gösterir.",
+        "kazanim": "T.8.3.35",
+        "beceri": "işlem basamakları",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

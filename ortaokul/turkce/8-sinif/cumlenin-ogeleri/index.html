@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-turkce" style="--d:#be123c;--da:#fdeaee">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🧱</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg></span><h1 data-yer="8. Sınıf Türkçe">Cümlenin Ögeleri</h1></div>
       <p>Önce yargıyı bul, sonra ona soru sor: cümlenin yapısı adım adım açılır.</p>
-      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -82,9 +83,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -102,7 +114,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -376,6 +388,323 @@
     ],
     "dogru": 0,
     "aciklama": "«Nasıl kokuyordu?» sorusunu yanıtlar."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "T8-CO-001",
+        "soru": "“Kıyıdaki gönüllüler sabah erkenden atıkları topladı.” Cümlenin öznesi hangisidir?",
+        "secenekler": [
+          "Kıyıdaki atıklar",
+          "Sabah ekibindeki görevliler",
+          "Kıyıdaki gönüllüler",
+          "Gönüllülerin ekip lideri"
+        ],
+        "dogru": 2,
+        "aciklama": "“Kim topladı?” sorusunun yanıtı özneyi verir; diğer sözler eylemi yapmaz.",
+        "kazanim": "T.8.4.18",
+        "beceri": "özne",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-002",
+        "soru": "“Görevli, kayıtları akşam arşive taşıdı.” Belirtili nesne hangisidir?",
+        "secenekler": [
+          "görevliyi",
+          "kayıtları",
+          "akşamı",
+          "arşivden"
+        ],
+        "dogru": 1,
+        "aciklama": "“Neyi taşıdı?” sorusunun yanıtı belirtme eki almış nesnedir.",
+        "kazanim": "T.8.4.18",
+        "beceri": "nesne",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-003",
+        "soru": "“Çocuklar okul bahçesine yeni fidanlar dikti.” Belirtisiz nesne hangisidir?",
+        "secenekler": [
+          "yeni fidanlar",
+          "Çocuklar",
+          "okul bahçesine",
+          "dikti"
+        ],
+        "dogru": 0,
+        "aciklama": "“Ne dikti?” sorusu belirtisiz nesneyi buldurur.",
+        "kazanim": "T.8.4.18",
+        "beceri": "nesne",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-004",
+        "soru": "“Mimar, eski çizimleri dikkatle inceledi.” Cümlede yer tamlayıcısı var mıdır?",
+        "secenekler": [
+          "Mimar",
+          "Yoktur.",
+          "eski çizimleri",
+          "dikkatle"
+        ],
+        "dogru": 1,
+        "aciklama": "“İnceledi” yüklemi nereye/nerede/nereden sorularına yanıt veren öge almamıştır.",
+        "kazanim": "T.8.4.18",
+        "beceri": "öge bulma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-005",
+        "soru": "“Kuşlar gün doğarken gölün üstünde süzüldü.” Zarf tamlayıcısı hangisidir?",
+        "secenekler": [
+          "Kuşlar",
+          "gölün üstünde",
+          "süzüldü",
+          "gün doğarken"
+        ],
+        "dogru": 3,
+        "aciklama": "“Ne zaman süzüldü?” sorusunun yanıtı zaman bildiren ögedir.",
+        "kazanim": "T.8.4.18",
+        "beceri": "zarf tamlayıcısı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-006",
+        "soru": "“Yarın sergiye birlikte gideceğiz.” Cümlenin gizli öznesi hangisidir?",
+        "secenekler": [
+          "ben",
+          "biz",
+          "siz",
+          "onlar"
+        ],
+        "dogru": 1,
+        "aciklama": "“Gideceğiz” yüklemindeki kişi eki öznenin “biz” olduğunu gösterir.",
+        "kazanim": "T.8.4.18",
+        "beceri": "gizli özne",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-007",
+        "soru": "“Kırık sandalye atölyede onarıldı.” Cümlede “kırık sandalye” hangi ögedir?",
+        "secenekler": [
+          "gerçek özne",
+          "belirtili nesne",
+          "sözde özne",
+          "zarf tamlayıcısı"
+        ],
+        "dogru": 2,
+        "aciklama": "Onarma işini yapan belirtilmemiştir; işten etkilenen sandalye özne konumundadır.",
+        "kazanim": "T.8.4.18",
+        "beceri": "sözde özne",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-008",
+        "soru": "“Eski taş köprü, köyün girişinde hâlâ duruyor.” Cümlenin öznesi hangisidir?",
+        "secenekler": [
+          "köyün girişinde",
+          "Eski taş köprü",
+          "hâlâ",
+          "duruyor"
+        ],
+        "dogru": 1,
+        "aciklama": "“Ne duruyor?” sorusunun yanıtı özneyi buldurur.",
+        "kazanim": "T.8.4.18",
+        "beceri": "özne",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-009",
+        "soru": "“En zor bölüm, kaynakları karşılaştırmaktı.” Cümlenin yüklemi hangisidir?",
+        "secenekler": [
+          "en zor işi tamamlamaktı",
+          "karşılaştırma yapmaktı",
+          "kaynakları karşılaştırmaktı",
+          "kaynakları değerlendirmektir"
+        ],
+        "dogru": 2,
+        "aciklama": "Cümlenin temel yargısı “kaynakları karşılaştırmaktı” sözündedir.",
+        "kazanim": "T.8.4.18",
+        "beceri": "yüklem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-010",
+        "soru": "“Kütüphaneci yeni kitapları raflara yerleştirdi.” Cümle kaç ögeden oluşur?",
+        "secenekler": [
+          "2",
+          "3",
+          "5",
+          "4"
+        ],
+        "dogru": 3,
+        "aciklama": "Ögeler: kütüphaneci, yeni kitapları, raflara, yerleştirdi.",
+        "kazanim": "T.8.4.18",
+        "beceri": "öge sayısı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-011",
+        "soru": "Hangi cümlede yer tamlayıcısı yoktur?",
+        "secenekler": [
+          "Sporcular yarın düzenli çalıştı.",
+          "Sporcular salona erkenden geldi.",
+          "Sporcular kulüpten ayrıldı.",
+          "Sporcular parkurda çalıştı."
+        ],
+        "dogru": 0,
+        "aciklama": "“Yarın” ve “düzenli” zarf tamlayıcısıdır; ilk cümlede yer tamlayıcısı yoktur.",
+        "kazanim": "T.8.4.18",
+        "beceri": "öge bulma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-012",
+        "soru": "“Gölü, ilçenin en eski doğal alanını, koruma altına aldılar.” Ara söz hangi ögeyi açıklar?",
+        "secenekler": [
+          "özneyi",
+          "yüklemi",
+          "belirtili nesneyi",
+          "zarf tamlayıcısını"
+        ],
+        "dogru": 2,
+        "aciklama": "Ara söz “Neyi koruma altına aldılar?” sorusunun yanıtını açıklar.",
+        "kazanim": "T.8.4.18",
+        "beceri": "ara söz",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-013",
+        "soru": "Kurallı fiil cümlesi “Mektubu dün Ayşe gönderdi.” cümlesinde yüklemden hemen önceki öge hangisidir?",
+        "secenekler": [
+          "özne: Ayşe",
+          "belirtili nesne: Mektubu",
+          "zarf tamlayıcısı: dün",
+          "yer tamlayıcısı: yok"
+        ],
+        "dogru": 0,
+        "aciklama": "Kurallı cümlede yüklemden hemen önceki öge vurgulanır; burada Ayşe’dir.",
+        "kazanim": "T.8.4.18",
+        "beceri": "vurgu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-014",
+        "soru": "“Korkudan elleri titredi.” cümlesinde “korkudan” hangi ögedir?",
+        "secenekler": [
+          "zarf tamlayıcısı",
+          "özne",
+          "nesne",
+          "yüklem"
+        ],
+        "dogru": 0,
+        "aciklama": "“Hangi nedenle titredi?” sorusunu yanıtlayarak nedeni bildirir.",
+        "kazanim": "T.8.4.18",
+        "beceri": "zarf tamlayıcısı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-015",
+        "soru": "Hangi cümle “özne – nesne – yer tamlayıcısı – yüklem” sırasındadır?",
+        "secenekler": [
+          "Görevli – çekmeceye – belgeleri – koydu.",
+          "Belgeleri – görevli – koydu – çekmeceye.",
+          "Görevli – belgeleri – koydu – çekmeceye.",
+          "Görevli – belgeleri – çekmeceye – koydu."
+        ],
+        "dogru": 3,
+        "aciklama": "Özne görevli, nesne belgeleri, yer tamlayıcısı çekmeceye, yüklem koydu’dur.",
+        "kazanim": "T.8.4.18",
+        "beceri": "öge dizilişi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-016",
+        "soru": "“Antrenör, takıma yeni hareket gösterdi.” Cümlede hangi öge yoktur?",
+        "secenekler": [
+          "özne",
+          "yer tamlayıcısı",
+          "belirtili nesne",
+          "yüklem"
+        ],
+        "dogru": 2,
+        "aciklama": "Özne antrenör, belirtisiz nesne yeni hareket, yer tamlayıcısı takıma; belirtili nesne yoktur.",
+        "kazanim": "T.8.4.18",
+        "beceri": "öge bulma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-017",
+        "soru": "“Bahçedeki akasya ağacının dalları gece kırılmış.” Cümlenin öznesi hangisidir?",
+        "secenekler": [
+          "Bahçedeki akasya ağacının dalları",
+          "Bahçedeki yaşlı akasya ağacının kökü",
+          "Bahçedeki akasya ağacının dalları gece",
+          "Bahçedeki yaşlı ağacın dalları kırılmış"
+        ],
+        "dogru": 0,
+        "aciklama": "“Ne kırılmış?” sorusunun yanıtı “dalları”dır; onu belirten tamlama bütünüyle özne olur.",
+        "kazanim": "T.8.4.18",
+        "beceri": "özne",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-018",
+        "soru": "“Sporcu bitiş çizgisine hızla koştu.” “Bitiş çizgisine” hangi ögedir?",
+        "secenekler": [
+          "belirtili nesne",
+          "zarf tamlayıcısı",
+          "özne",
+          "yer tamlayıcısı"
+        ],
+        "dogru": 3,
+        "aciklama": "“Nereye koştu?” sorusu yer tamlayıcısını buldurur.",
+        "kazanim": "T.8.4.18",
+        "beceri": "yer tamlayıcısı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-019",
+        "soru": "Hangi cümlede yüklem olan deyim ögelerine ayrılmadan bütün alınmalıdır?",
+        "secenekler": [
+          "Yeni komşumuz kısa sürede herkesi gördü.",
+          "Yeni komşumuz kısa sürede herkesin gözüne girdi.",
+          "Komşumuz gözünü kapatıp dinlendi.",
+          "Herkes gözünü yeni komşunun penceresine çevirdi."
+        ],
+        "dogru": 1,
+        "aciklama": "“Göze girmek” kalıplaşmış deyimdir; yüklem öbeği olarak birlikte alınır.",
+        "kazanim": "T.8.4.18",
+        "beceri": "deyim ve öge",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-CO-020",
+        "soru": "“Kafile, öğleye doğru yokuşu ağır ağır çıktı.” “Ağır ağır” hangi ögedir?",
+        "secenekler": [
+          "özne",
+          "belirtili nesne",
+          "yer tamlayıcısı",
+          "zarf tamlayıcısı"
+        ],
+        "dogru": 3,
+        "aciklama": "“Nasıl çıktı?” sorusuna yanıt vererek çıkma eyleminin yapılış biçimini bildirir.",
+        "kazanim": "T.8.4.18",
+        "beceri": "zarf tamlayıcısı",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

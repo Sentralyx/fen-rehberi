@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-turkce" style="--d:#be123c;--da:#fdeaee">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🎭</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg></span><h1 data-yer="8. Sınıf Türkçe">Metin Türleri ve Söz Sanatları</h1></div>
       <p>Bir yazı kanıtlamaya mı çalışıyor, söyleşiyor mu, olay mı anlatıyor? Türü ipuçlarından tanı.</p>
-      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -79,9 +80,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -99,7 +111,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -373,6 +385,323 @@
     ],
     "dogru": 2,
     "aciklama": "Güncel olay hakkında görüş geliştiren kısa yorum köşe yazısını düşündürür."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "T8-MT-001",
+        "soru": "“Şehirdeki boş arsalar, yağmur suyunun toprağa ulaşmasına imkân verir. Uzmanlar bu alanların korunmasını, kent taşkınlarını azaltma yollarından biri olarak değerlendiriyor.” Bu metnin türü hangisine daha yakındır?",
+        "secenekler": [
+          "makale",
+          "deneme",
+          "köşe yazısı",
+          "roman"
+        ],
+        "dogru": 0,
+        "aciklama": "Bilgi ve uzman görüşüyle nesnel bir sav destekleniyor.",
+        "kazanim": "T.8.3.26",
+        "beceri": "metin türü",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-002",
+        "soru": "“Bir kitabı bitirince hemen yenisine başlamalı mıyız? Bazen son sayfadan sonra biraz durmak, okuduklarımızın içimizde yer etmesini sağlar.” Bu parçanın türü hangisidir?",
+        "secenekler": [
+          "makale",
+          "deneme",
+          "destan",
+          "kullanım kılavuzu"
+        ],
+        "dogru": 1,
+        "aciklama": "Yazar kişisel düşüncesini soru ve yorumlarla serbest biçimde ele alır.",
+        "kazanim": "T.8.3.26",
+        "beceri": "metin türü",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-003",
+        "soru": "“Bir kentteki sessiz alanların sayısı, o kentin yaşam kalitesini tek başına ölçmez. Yine de parkların planlanmasında dinlenme ihtiyacını göz ardı edemeyiz.” Bu parça hangi türe yakındır?",
+        "secenekler": [
+          "deneme",
+          "roman",
+          "destan",
+          "haber metni"
+        ],
+        "dogru": 0,
+        "aciklama": "Yazar bir düşünceyi kişisel yorumla tartışır; kurmaca olay veya haber aktarımı yoktur.",
+        "kazanim": "T.8.3.26",
+        "beceri": "metin türü",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-004",
+        "soru": "Bir gazete yazarı, yeni açılan bisiklet yolunu değerlendirip belediyeye bakım önerisi sunuyor. Bu yazı hangi türdedir?",
+        "secenekler": [
+          "makale",
+          "destan",
+          "roman",
+          "köşe yazısı (fıkra)"
+        ],
+        "dogru": 3,
+        "aciklama": "Güncel bir konu yazarın kısa kişisel değerlendirmesiyle ele alınır.",
+        "kazanim": "T.8.3.26",
+        "beceri": "metin türü",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-005",
+        "soru": "Bir yazıda “Bu görüşün nedeni yalnızca gözlem değil; üç yıllık ölçüm kayıtları da aynı sonucu gösteriyor.” deniyor. Hangi türün özellikleri ağır basar?",
+        "secenekler": [
+          "deneme",
+          "köşe yazısı",
+          "makale",
+          "roman"
+        ],
+        "dogru": 2,
+        "aciklama": "Görüş, ölçüm verileriyle desteklenmiştir; bu makale yaklaşımına yakındır.",
+        "kazanim": "T.8.3.26",
+        "beceri": "metin türü",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-006",
+        "soru": "Bir romanda ana karakterin yıllar boyunca aldığı kararlar, farklı kişilerle kurduğu ilişkiler ve bu kararların sonuçları birbirine bağlanan uzun bir olay örgüsü oluşturuyor. Bu metin türü hangisidir?",
+        "secenekler": [
+          "roman",
+          "makale",
+          "deneme",
+          "destan"
+        ],
+        "dogru": 0,
+        "aciklama": "Birden çok olayın ve karakter ilişkisinin uzun bir kurmaca örgü içinde geliştirilmesi romanı düşündürür.",
+        "kazanim": "T.8.3.26",
+        "beceri": "metin türü",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-007",
+        "soru": "Bir anlatıda kuşaklar boyunca aktarılan bir kahramanlık, olağanüstü olaylarla ve topluluğun ortak belleği içinde anlatılıyor. Bu anlatı türü hangisidir?",
+        "secenekler": [
+          "makale",
+          "destan",
+          "deneme",
+          "köşe yazısı"
+        ],
+        "dogru": 1,
+        "aciklama": "Toplumsal belleğe yerleşen kahramanlık ve olağanüstülük destan özellikleridir.",
+        "kazanim": "T.8.3.26",
+        "beceri": "metin türü",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-008",
+        "soru": "“Küçük kaplumbağa, denize ulaşınca sevinçle gülümsedi ve dalgalara selam verdi.” Parçada hangi söz sanatı vardır?",
+        "secenekler": [
+          "karşıtlık",
+          "abartma",
+          "tanık gösterme",
+          "kişileştirme"
+        ],
+        "dogru": 3,
+        "aciklama": "Kaplumbağaya insana özgü gülümseme ve selam verme davranışları yüklenmiştir.",
+        "kazanim": "T.8.3.7",
+        "beceri": "söz sanatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-009",
+        "soru": "“Rüzgâr, pencereme sabaha kadar eski bir şarkıyı fısıldadı.” Cümlede baskın söz sanatı hangisidir?",
+        "secenekler": [
+          "kişileştirme",
+          "tanımlama",
+          "karşıtlık",
+          "örneklendirme"
+        ],
+        "dogru": 0,
+        "aciklama": "Rüzgâra insana özgü fısıldama davranışı verilmiştir.",
+        "kazanim": "T.8.3.7",
+        "beceri": "söz sanatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-010",
+        "soru": "“Bulutlar pamuk yığınları gibi dağların üstüne serilmişti.” Hangi söz sanatı kullanılmıştır?",
+        "secenekler": [
+          "kişileştirme",
+          "abartma",
+          "benzetme",
+          "karşıtlık"
+        ],
+        "dogru": 2,
+        "aciklama": "Bulutlar, ortak görünüş yönünden pamuk yığınlarına benzetilir.",
+        "kazanim": "T.8.3.7",
+        "beceri": "söz sanatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-011",
+        "soru": "“Seni beklerken saatler değil, sanki bütün bir ömür geçti.” Cümlede hangi söz sanatı vardır?",
+        "secenekler": [
+          "benzetme",
+          "konuşturma",
+          "karşıtlık",
+          "abartma"
+        ],
+        "dogru": 3,
+        "aciklama": "Bekleme süresi gerçek dışı biçimde büyütülerek anlatılmıştır.",
+        "kazanim": "T.8.3.7",
+        "beceri": "söz sanatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-012",
+        "soru": "“Karanlık sokak aydınlık bir umuda açılıyordu.” Cümlede hangi söz sanatı ağır basar?",
+        "secenekler": [
+          "konuşturma",
+          "abartma",
+          "tanımlama",
+          "karşıtlık"
+        ],
+        "dogru": 3,
+        "aciklama": "Karanlık ve aydınlık karşıt kavramları yan yana kullanılmıştır.",
+        "kazanim": "T.8.3.7",
+        "beceri": "söz sanatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-013",
+        "soru": "“Eski saat, duvardan ‘Geç kalma!’ diye seslendi.” Cümlede ayırt edici söz sanatı hangisidir?",
+        "secenekler": [
+          "benzetme",
+          "karşıtlık",
+          "konuşturma",
+          "abartma"
+        ],
+        "dogru": 2,
+        "aciklama": "Cansız saate insan gibi söz söyleme özelliği verilmiştir.",
+        "kazanim": "T.8.3.7",
+        "beceri": "söz sanatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-014",
+        "soru": "“Dosyalar, masanın üzerinde sessizce sıraya girmişti.” Cümlede hangi anlatım vardır?",
+        "secenekler": [
+          "tanık gösterme",
+          "kişileştirme",
+          "karşıtlık",
+          "terim anlam"
+        ],
+        "dogru": 1,
+        "aciklama": "Dosyalara canlıların yaptığı sıraya girme eylemi aktarılmıştır.",
+        "kazanim": "T.8.3.7",
+        "beceri": "söz sanatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-015",
+        "soru": "“Sabah güneşi altın bir örtü gibi yamaçlara yayıldı.” Cümlede hangi söz sanatı kullanılmıştır?",
+        "secenekler": [
+          "benzetme",
+          "konuşturma",
+          "abartma",
+          "karşıtlık"
+        ],
+        "dogru": 0,
+        "aciklama": "Güneş ışığı örtüye benzetilerek görünüş canlandırılmıştır.",
+        "kazanim": "T.8.3.7",
+        "beceri": "söz sanatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-016",
+        "soru": "“Bir damla yağmur bekleyen bahçeye gökyüzü kovalarca su boşalttı.” Cümlede hangi söz sanatı öne çıkar?",
+        "secenekler": [
+          "karşıtlık",
+          "benzetme",
+          "abartma",
+          "tanımlama"
+        ],
+        "dogru": 2,
+        "aciklama": "Yağış miktarı gerçek ölçüyü aşacak biçimde büyütülmüştür.",
+        "kazanim": "T.8.3.7",
+        "beceri": "söz sanatı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-017",
+        "soru": "Bir romandan uyarlanan filmde mekân değişmiş, ana karakterin temel kararı korunmuştur. Karşılaştırmada hangi yorum daha sağlamdır?",
+        "secenekler": [
+          "Film romandaki her ayrıntıyı aynen aktarmıştır.",
+          "Mekân değiştiği için eserler arasında bağ kalmamıştır.",
+          "Karakterin kararı değişmediğinden iki anlatım özdeştir.",
+          "Uyarlama bazı unsurları değiştirmiş, temel olay çizgisini korumuştur."
+        ],
+        "dogru": 3,
+        "aciklama": "Verilen bilgi mekânın değiştiğini, ana kararın korunduğunu söyler; tüm ayrıntılar hakkında hüküm vermez.",
+        "kazanim": "T.8.3.33",
+        "beceri": "metin-medya karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-018",
+        "soru": "Bir köşe yazısında güncel ulaşım düzenlemesi ele alınıyor; yazar kısa bir değerlendirme ve çözüm önerisi sunuyor. Bu metnin amacı nedir?",
+        "secenekler": [
+          "Bir kurmaca olayın kahramanlarını tanıtmak.",
+          "Güncel bir konuyu yorumlayıp okuru düşündürmek.",
+          "Bir işlemin teknik basamaklarını göstermek.",
+          "Geçmiş bir kahramanlığı olağanüstü biçimde anlatmak."
+        ],
+        "dogru": 1,
+        "aciklama": "Güncel olay değerlendirilip görüş ve öneri sunulmuştur.",
+        "kazanim": "T.8.3.26",
+        "beceri": "metin amacı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-019",
+        "soru": "Bir bilgi yazarı, “Bu sonuç bütün kentlerde geçerli değildir; yalnız incelenen mahalleleri kapsar.” diye uyarıyor. Bu ifade hangi niteliği gösterir?",
+        "secenekler": [
+          "Bulguların tümüyle kurmaca olması.",
+          "Sonucun kapsamını sınırlama ve ölçülü yorumlama.",
+          "Yazarın görüşünü kanıtsız kesinleştirmesi.",
+          "Okuru duygusal bir öyküye yöneltme."
+        ],
+        "dogru": 1,
+        "aciklama": "Kapsam sınırı belirtilerek verinin aşırı genellenmesi önlenmiştir.",
+        "kazanim": "T.8.3.21",
+        "beceri": "metin yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "T8-MT-020",
+        "soru": "“Taş köprü, yıllardır iki yakayı birleştiriyor; şimdiyse onarım için kapatıldı.” Bu cümlede “köprü” hangi anlam katmanında kullanılmıştır?",
+        "secenekler": [
+          "Mecaz anlamıyla; insanlar arasındaki ilişkiyi anlatır.",
+          "Terim anlamıyla; cümledeki yüklemi adlandırır.",
+          "Gerçek anlamıyla; iki yakayı bağlayan yapıdır.",
+          "Söz sanatıyla; köprü konuşturulmuştur."
+        ],
+        "dogru": 2,
+        "aciklama": "Onarım için kapatılan fiziksel yapıdan söz edildiğinden gerçek anlamdadır.",
+        "kazanim": "T.8.3.5",
+        "beceri": "bağlam yorumlama",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>
