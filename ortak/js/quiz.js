@@ -1,10 +1,11 @@
 // Test motoru: sayfadaki TEST_SORULARI dizisini #test alanına çizer.
 (function () {
-  var alan = document.getElementById("test");
-  if (!alan || typeof TEST_SORULARI === "undefined") return;
+  function testiKur(alan, testSorulari, ayarlar) {
+  if (!alan || !testSorulari) return;
+  ayarlar = ayarlar || {};
 
   var harfler = ["A", "B", "C", "D", "E"];
-  var toplam = TEST_SORULARI.length;
+  var toplam = testSorulari.length;
   var cevaplanan, dogruSayisi;
   // Yalnız 8. sınıf Teknoloji testlerinde sorular arası cevap ipucunu önle.
   var topluGeriBildirim = /^\/ortaokul\/teknoloji-ve-tasarim\/8-sinif\//.test(window.location.pathname);
@@ -36,7 +37,7 @@
   var sonuc = document.createElement("div");
   sonuc.className = "sonuc";
   var sonucBaslik = document.createElement("div");
-  sonucBaslik.textContent = "Test Sonucun";
+  sonucBaslik.textContent = ayarlar.baslik ? ayarlar.baslik + " — Sonucun" : "Test Sonucun";
   var puan = document.createElement("div");
   puan.className = "sonuc-puan";
   var mesaj = document.createElement("p");
@@ -78,7 +79,7 @@
     sonuc.style.display = "none";
     guncelle();
 
-    TEST_SORULARI.forEach(function (s, i) {
+    testSorulari.forEach(function (s, i) {
       var kutu = document.createElement("div");
       kutu.className = "soru";
 
@@ -153,4 +154,16 @@
   });
 
   ciz();
+  }
+
+  // Seviye tanımları yalnız 8. sınıf Fen sayfalarında etkinleşir.
+  if (/^\/ortaokul\/fen\/8-sinif\//.test(window.location.pathname) &&
+      typeof TEST_GRUPLARI !== "undefined" && Array.isArray(TEST_GRUPLARI)) {
+    TEST_GRUPLARI.forEach(function (grup) {
+      var sorular = grup.sorular || (typeof TEST_SORULARI !== "undefined" ? TEST_SORULARI : null);
+      testiKur(document.getElementById(grup.alan), sorular, grup);
+    });
+  } else if (typeof TEST_SORULARI !== "undefined") {
+    testiKur(document.getElementById("test"), TEST_SORULARI);
+  }
 })();

@@ -1,0 +1,16 @@
+/* Yalnız 8. sınıf Fen sayfalarındaki seviye testleri. */
+.fen-testler .fen-test-secimi { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0; }
+.fen-testler .fen-test-secimi a { flex: 1 1 210px; min-width: 0; padding: 14px 16px; border: 1px solid var(--cizgi); border-radius: 12px; color: var(--lacivert); background: var(--da, #e8f6ec); text-decoration: none; font-weight: 800; overflow-wrap: anywhere; }
+.fen-testler .fen-test-secimi a span { display: block; font-size: .9rem; font-weight: 500; margin-top: 4px; }
+.fen-testler .fen-test-secimi a:focus-visible { outline: 3px solid var(--d, #15803d); outline-offset: 3px; }
+.fen-testler .fen-test-seviye { min-width: 0; padding-top: 24px; margin-top: 24px; border-top: 1px solid var(--cizgi); scroll-margin-top: 90px; }
+.fen-testler .fen-test-seviye > h3 { margin: 0 0 6px; color: var(--d, #15803d); }
+.fen-testler .fen-test-seviye > p { margin: 0 0 18px; }
+.fen-testler .soru p, .fen-testler .secenek, .fen-testler .aciklama { overflow-wrap: anywhere; white-space: pre-line; }
+.fen-testler .secenek > span:last-child { min-width: 0; }
+.fen-testler .sonuc .btn { white-space: normal; max-width: 100%; }
+@media (max-width: 480px) {
+  .fen-testler .soru { padding: 14px 10px; }
+  .fen-testler .secenek { padding: 10px; gap: 8px; }
+  .fen-testler .test-ilerleme { min-width: 100px; }
+}

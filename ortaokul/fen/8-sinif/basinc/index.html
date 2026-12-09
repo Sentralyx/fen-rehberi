@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="/ortak/css/style.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
   <link rel="canonical" href="https://fen.sentralyx.com/ortaokul/fen/8-sinif/basinc/">
   <link rel="stylesheet" href="/ortak/css/gorsel.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Basınç", "url": "https://fen.sentralyx.com/ortaokul/fen/8-sinif/basinc/", "inLanguage": "tr", "image": [{"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/fen/8-sinif/basinc/basinc-formulu-kuvvet-ve-yuzey-alani.svg", "name": "Basıncı etkileyen değişken: ağırlık", "description": "Aynı temas alanıyla süngere konmuş bir kitap ve üst üste iki kitap", "width": 400, "height": 262}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/fen/8-sinif/basinc/kati-basinci-ayni-tugla-farkli-yuzey.svg", "name": "Katı basıncı ve yüzey alanı", "description": "Aynı tuğlanın geniş, orta ve küçük yüzeyiyle kuma konulduğunda farklı miktarda gömülmesi", "width": 400, "height": 272}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/fen/8-sinif/basinc/gunluk-hayatta-kati-basinci-ornekleri.svg", "name": "Günlük hayatta katı basıncı", "description": "Katı basıncını azaltan kayak ve palet ile artıran çivi ucu ve keskin bıçak örnekleri", "width": 400, "height": 276}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/fen/8-sinif/basinc/sivi-basinci-derinlik-iliskisi.svg", "name": "Çıkışın yerden yüksekliği sabit tutulur; aynı delikte su derinliğinin etkisi karşılaştırılır", "description": "Aynı şişe ve sabit yükseklikteki tek delik; su yüzeyi yükseltilince delikteki sıvı basıncı artar", "width": 400, "height": 240}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/fen/8-sinif/basinc/sivi-basinci-yogunluk-saf-su-tuzlu-su.svg", "name": "Sıvı basıncı ve yoğunluk", "description": "Aynı derinlikte tuzlu suyun basıncı saf sudan büyüktür", "width": 400, "height": 242}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/fen/8-sinif/basinc/pascal-prensibi-hidrolik-sistem.svg", "name": "Hidrolik sistemin çalışması", "description": "Hidrolik sistemde dar pistona uygulanan küçük kuvvetin sıvıyla iletilip geniş pistondaki arabayı kaldırması", "width": 400, "height": 244}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/fen/8-sinif/basinc/gaz-basinci-ve-yukseklikle-acik-hava-basinci.svg", "name": "Gaz basıncı ve açık hava basıncı", "description": "Balonda her yöne eşit gaz basıncı ve dağın zirvesinde azalan açık hava basıncı", "width": 400, "height": 414}, {"@type": "ImageObject", "contentUrl": "https://fen.sentralyx.com/ortak/img/fen/8-sinif/basinc/pipetle-icecek-icme-acik-hava-basinci.svg", "name": "Pipetle içecek içmek", "description": "Pipetteki hava çekilince açık hava basıncının içeceği yukarı itmesi", "width": 400, "height": 244}]}</script>
@@ -47,7 +48,7 @@
       <span class="kapak-simge" aria-hidden="true">🎈</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg></span><h1 data-yer="8. Sınıf Fen Bilimleri">Basınç</h1></div>
       <p>Kar ayakkabısı neden batmaz? Barajların alt kısmı neden kalındır? Pipetle nasıl su içeriz? Hepsinin cevabı basınçta!</p>
-      <div class="ybas-alt"><span>8 dk okuma</span><a href="#test-bolumu">10 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>8 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -212,9 +213,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>10 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>10 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -234,7 +246,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 10 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
         <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
@@ -463,6 +475,322 @@
       "en": 400,
       "boy": 214
     }
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 10
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "F8-BA-001",
+        "soru": "Aynı ağırlıktaki iki dikdörtgen blok yatay zemine farklı yüzeyleri üzerinde konuluyor. Blokların zemine uyguladığı basınçları karşılaştırmak için hangi bilgi gereklidir?",
+        "secenekler": [
+          "Blokların renkleri",
+          "Zemine temas eden yüzey alanları",
+          "Blokların üretildiği yıl",
+          "Odadaki hava sıcaklığı"
+        ],
+        "dogru": 1,
+        "aciklama": "Ağırlıklar aynı olduğunda basınç temas alanına bağlıdır; alan küçüldükçe basınç artar.",
+        "kazanim": "F.8.3.1.1 Katı basıncını etkileyen değişkenleri deneyerek keşfeder.",
+        "beceri": "değişken-belirleme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-002",
+        "soru": "Bir öğrenci, özdeş süngerlerin üzerine farklı sayıda özdeş kitap koyarak batma miktarını inceliyor. Bağımsız değişken hangisidir?",
+        "secenekler": [
+          "Süngerin rengi",
+          "Kitap sayısı, yani uygulanan kuvvet",
+          "Süngerin batma miktarı",
+          "Masanın biçimi"
+        ],
+        "dogru": 1,
+        "aciklama": "Araştırmacının değiştirdiği kitap sayısı ve buna bağlı kuvvet bağımsız değişkendir; batma miktarı gözlenen sonuçtur.",
+        "kazanim": "F.8.3.1.1 Katı basıncını etkileyen değişkenleri deneyerek keşfeder.",
+        "beceri": "deney-değişken",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-003",
+        "soru": "Bir cismin ağırlığı sabit tutulup temas alanı yarıya indirilirse zemine uyguladığı basınç nasıl değişir?",
+        "secenekler": [
+          "Yarıya iner",
+          "İki katına çıkar",
+          "Değişmez",
+          "Sıfır olur"
+        ],
+        "dogru": 1,
+        "aciklama": "Katı basıncı kuvvetle doğru, temas alanıyla ters orantılıdır. Aynı kuvvette alan yarıya inince basınç iki katına çıkar.",
+        "kazanim": "F.8.3.1.1 Katı basıncını etkileyen değişkenleri deneyerek keşfeder.",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-004",
+        "soru": "Bir öğrenci 40 N ağırlığındaki kutuyu 0,2 m² temas alanıyla zemine koyuyor. Basınç kaç Pa’dır?",
+        "secenekler": [
+          "8 Pa",
+          "80 Pa",
+          "200 Pa",
+          "400 Pa"
+        ],
+        "dogru": 2,
+        "aciklama": "P=F/A=40 N÷0,2 m²=200 N/m²=200 Pa.",
+        "kazanim": "F.8.3.1.1 Katı basıncını etkileyen değişkenleri deneyerek keşfeder.",
+        "beceri": "hesaplama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-005",
+        "soru": "Bir cisme 120 N kuvvet uygulanıyor. Temas alanı 0,4 m² iken basıncı kaç Pa olur?",
+        "secenekler": [
+          "30 Pa",
+          "48 Pa",
+          "300 Pa",
+          "480 Pa"
+        ],
+        "dogru": 2,
+        "aciklama": "P=F/A=120÷0,4=300 Pa. Basınç kuvvetin temas alanına bölünmesiyle bulunur.",
+        "kazanim": "F.8.3.1.1 Katı basıncını etkileyen değişkenleri deneyerek keşfeder.",
+        "beceri": "hesaplama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-006",
+        "soru": "Karlı zeminde yürüyen kişinin kar ayakkabısı kullanması hangi etkiyi sağlar?",
+        "secenekler": [
+          "Ağırlığı artırarak basıncı yükseltir",
+          "Temas alanını artırarak kara uygulanan basıncı azaltır",
+          "Karla ayakkabı arasındaki sürtünmeyi sıfırlar",
+          "Kişinin kütlesini azaltır"
+        ],
+        "dogru": 1,
+        "aciklama": "Kar ayakkabısı temas alanını genişletir. Aynı ağırlık daha büyük alana yayıldığı için basınç azalır.",
+        "kazanim": "F.8.3.1.2 Sıvı basıncını etkileyen değişkenleri tahmin eder ve deneyle sınar.",
+        "beceri": "günlük-yasam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-007",
+        "soru": "Bir kabın tabanındaki sıvı basıncını artırmak için, sıvının türü değiştirilmeden hangi işlem yapılabilir?",
+        "secenekler": [
+          "Sıvı yüksekliğini artırmak",
+          "Kabın taban alanını artırmak",
+          "Kabın rengini değiştirmek",
+          "Sıvının üst yüzeyini genişletip yüksekliğini sabit tutmak"
+        ],
+        "dogru": 0,
+        "aciklama": "Sıvı basıncı sıvı derinliği ve yoğunluğuna bağlıdır. Aynı sıvıda derinlik artarsa taban basıncı artar.",
+        "kazanim": "F.8.3.1.2 Sıvı basıncını etkileyen değişkenleri tahmin eder ve deneyle sınar.",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-008",
+        "soru": "Aynı sıvıyla dolu kapta, tabandan 10 cm ve 30 cm yükseklikteki iki noktada basınç karşılaştırılıyor. Hangisi doğrudur?",
+        "secenekler": [
+          "Tabana daha yakın noktanın basıncı büyüktür.",
+          "İki noktadaki basınç eşittir.",
+          "Üst noktadaki basınç büyüktür.",
+          "Basınç yalnız kabın şekline bağlıdır."
+        ],
+        "dogru": 0,
+        "aciklama": "Bir noktadaki sıvı basıncı sıvı yüzeyine olan derinlikle artar. Tabanın yakınındaki nokta daha derindedir.",
+        "kazanim": "F.8.3.1.2 Sıvı basıncını etkileyen değişkenleri tahmin eder ve deneyle sınar.",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-009",
+        "soru": "Aynı derinlikte bulunan su ve yağ noktalarından hangisinde sıvı basıncı daha büyüktür? (Yağın yoğunluğu sudan küçüktür.)",
+        "secenekler": [
+          "Yağda",
+          "Suda",
+          "Eşittir; derinlik aynı",
+          "Sıvının türü basıncı etkilemez"
+        ],
+        "dogru": 1,
+        "aciklama": "Sıvı basıncı yoğunlukla doğru orantılıdır. Aynı derinlikte yoğunluğu daha büyük olan su daha büyük basınç uygular.",
+        "kazanim": "F.8.3.1.2 Sıvı basıncını etkileyen değişkenleri tahmin eder ve deneyle sınar.",
+        "beceri": "karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-010",
+        "soru": "İki farklı biçimli kapta aynı sıvı aynı yüksekliğe kadar dolduruluyor. Kapların tabanındaki sıvı basıncı için ne söylenir?",
+        "secenekler": [
+          "Geniş tabanlı kapta kesinlikle daha büyüktür.",
+          "Dar kapta kesinlikle daha büyüktür.",
+          "Sıvı türü ve yükseklik aynıysa taban basınçları eşittir.",
+          "Kabın biçimi bilinmeden sıvı basıncı hesaplanamaz."
+        ],
+        "dogru": 2,
+        "aciklama": "Hidrostatik basınç sıvının yoğunluğu ve derinliğine bağlıdır; kap şekli tek başına basıncı belirlemez.",
+        "kazanim": "F.8.3.1.2 Sıvı basıncını etkileyen değişkenleri tahmin eder ve deneyle sınar.",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-011",
+        "soru": "Bir su deposunun yan yüzeyinde aynı büyüklükte iki delik açılıyor: biri yüzeyden 15 cm, diğeri 45 cm derinde. Hangi delikten çıkan su daha uzağa ulaşır?",
+        "secenekler": [
+          "Üst delikten; basınç daha azdır.",
+          "Alt delikten; derinlikte basınç daha büyüktür.",
+          "İkisi eşit; delikler aynı kaptadır.",
+          "Uzaklık yalnız delik çapına bağlıdır."
+        ],
+        "dogru": 1,
+        "aciklama": "Daha derindeki delikte sıvı basıncı daha büyüktür; su daha hızlı çıkar ve aynı koşullarda daha uzağa ulaşır.",
+        "kazanim": "F.8.3.1.3 Katı ve sıvı basıncını günlük yaşam örnekleriyle açıklar.",
+        "beceri": "deney-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-012",
+        "soru": "Bir dalgıç su içinde daha derine indikçe kulaklarında daha büyük basınç hissediyor. Bunun nedeni nedir?",
+        "secenekler": [
+          "Daha derinde dalgıcın kütlesi artar.",
+          "Üzerindeki sıvı sütununun yüksekliği arttıkça sıvı basıncı artar.",
+          "Su derinlerde daha az yoğun olur.",
+          "Kabın yüzey alanı azalır."
+        ],
+        "dogru": 1,
+        "aciklama": "Dalgıç derine indikçe üzerindeki su sütunu yükselir ve sıvı basıncı artar.",
+        "kazanim": "F.8.3.1.3 Katı ve sıvı basıncını günlük yaşam örnekleriyle açıklar.",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-013",
+        "soru": "Katı basıncı deneyinde hem ağırlık hem temas alanı aynı anda değiştirilirse hangi sorun ortaya çıkar?",
+        "secenekler": [
+          "Basınç hesaplanamaz, çünkü Pa birimi yoktur.",
+          "Basınçtaki değişimin hangi etkenden kaynaklandığı ayırt edilemez.",
+          "Bağımlı değişken ortadan kalkar.",
+          "Deney kesin olarak sıvı basıncını ölçer."
+        ],
+        "dogru": 1,
+        "aciklama": "Bir deneyde tek değişken değiştirilerek diğerleri sabit tutulmalıdır. İki değişken birlikte değişirse sonuçların nedeni belirlenemez.",
+        "kazanim": "F.8.3.1.3 Katı ve sıvı basıncını günlük yaşam örnekleriyle açıklar.",
+        "beceri": "deney-tasarımı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-014",
+        "soru": "Bir hidrolik düzenekte kapalı sıvının bir pistonuna uygulanan basınç, sıvı aracılığıyla diğer pistona iletiliyor. Bu düzenek hangi ilkeyle açıklanır?",
+        "secenekler": [
+          "Kaldıraçta kuvvet kolu ilkesi",
+          "Kapalı kaptaki sıvıya uygulanan basıncın her yöne iletilmesi",
+          "Sıvı basıncının yalnız tabana iletilmesi",
+          "Açık hava basıncının yükseklikle artması"
+        ],
+        "dogru": 1,
+        "aciklama": "Pascal prensibine göre kapalı sıvıya uygulanan basınç sıvının her noktasına ve kabın yüzeylerine iletilir.",
+        "kazanim": "F.8.3.1.3 Katı ve sıvı basıncını günlük yaşam örnekleriyle açıklar.",
+        "beceri": "ilke-uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-015",
+        "soru": "Hidrolik liftte küçük pistonun alanı 5 cm², büyük pistonun alanı 100 cm²’dir. Küçük pistona 30 N kuvvet uygulanırsa ideal durumda büyük pistondaki kuvvet kaç N olur?",
+        "secenekler": [
+          "1,5 N",
+          "30 N",
+          "600 N",
+          "3000 N"
+        ],
+        "dogru": 2,
+        "aciklama": "Basınçlar eşitlenir: F₁/A₁=F₂/A₂. F₂=30×100/5=600 N. İdeal liftte kuvvet kazancı alan oranına bağlıdır.",
+        "kazanim": "F.8.3.1.3 Katı ve sıvı basıncını günlük yaşam örnekleriyle açıklar.",
+        "beceri": "hesaplama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-016",
+        "soru": "Aynı sıvı, farklı biçimli iki kapta bulunuyor. Her iki kaptaki bir nokta sıvı yüzeyinin 25 cm altındadır. Bu noktalardaki basınçlar için hangi sonuç beklenir?",
+        "secenekler": [
+          "Geniş kapta daha büyüktür.",
+          "Dar kapta daha büyüktür.",
+          "Sıvı yoğunluğu ve derinliği aynı olduğundan eşittir.",
+          "Kapların biçimi bilinmeden sıvı basıncı sıfırdır."
+        ],
+        "dogru": 2,
+        "aciklama": "Sıvı basıncını aynı sıvıda derinlik belirler. Derinlik aynı olduğundan kapların biçimi ve genişliği sonucu değiştirmez.",
+        "kazanim": "F.8.3.1.3 Katı ve sıvı basıncını günlük yaşam örnekleriyle açıklar.",
+        "beceri": "model-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-017",
+        "soru": "Bir kabın içindeki sıvı yüksekliği iki katına çıkarılır, yoğunluk değişmez. Kabın tabanındaki sıvı basıncı nasıl değişir?",
+        "secenekler": [
+          "İki katına çıkar",
+          "Dört katına çıkar",
+          "Yarıya iner",
+          "Değişmez"
+        ],
+        "dogru": 0,
+        "aciklama": "Sıvı basıncı P=h·d·g bağıntısına göre derinlikle doğru orantılıdır; yükseklik iki katına çıkarsa basınç iki katına çıkar.",
+        "kazanim": "F.8.3.1.3 Katı ve sıvı basıncını günlük yaşam örnekleriyle açıklar.",
+        "beceri": "hesaplama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-018",
+        "soru": "Bir su sütununun derinliği 0,5 m, yoğunluğu 1000 kg/m³ ve g=10 N/kg alınırsa tabandaki basınç kaç Pa’dır?",
+        "secenekler": [
+          "500 Pa",
+          "5 000 Pa",
+          "20 000 Pa",
+          "50 000 Pa"
+        ],
+        "dogru": 1,
+        "aciklama": "P=h·d·g=0,5×1000×10=5000 Pa.",
+        "kazanim": "F.8.3.1.3 Katı ve sıvı basıncını günlük yaşam örnekleriyle açıklar.",
+        "beceri": "hesaplama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-019",
+        "soru": "Sıvı basıncının derinlikle değişimini araştıran öğrenci, aynı sıvı ve aynı tip delikler kullanıyor. Deneyde hangi sonuç desteklenir?",
+        "secenekler": [
+          "Delik derinliği arttıkça sıvının çıkış etkisi artar.",
+          "Delik yüksekliği arttıkça kap tabanı basıncı artar.",
+          "Kabın rengi değiştikçe basınç artar.",
+          "Sıvı miktarı değişmese bile delik sayısı basıncı belirler."
+        ],
+        "dogru": 0,
+        "aciklama": "Aynı sıvıda delik derinliği arttıkça o noktadaki sıvı basıncı büyür; delikten çıkan akışın etkisi artar.",
+        "kazanim": "F.8.3.1.3 Katı ve sıvı basıncını günlük yaşam örnekleriyle açıklar.",
+        "beceri": "deney-yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "F8-BA-020",
+        "soru": "Bir kutu düz zeminde 60 N ağırlığıyla 0,3 m² alana basıyor. Kutu yan yatırılarak alan 0,1 m² yapılırsa yeni basınç kaç Pa olur?",
+        "secenekler": [
+          "200 Pa",
+          "300 Pa",
+          "600 Pa",
+          "1800 Pa"
+        ],
+        "dogru": 2,
+        "aciklama": "İlk basınç 60/0,3=200 Pa; yeni temas alanı 0,1 m² olduğunda basınç 60/0,1=600 Pa olur.",
+        "kazanim": "F.8.3.1.3 Katı ve sıvı basıncını günlük yaşam örnekleriyle açıklar.",
+        "beceri": "hesaplama",
+        "zorluk": "orta"
+      }
+    ]
   }
 ];
   </script>
