@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-inkilap" style="--d:#92400e;--da:#f7eee4">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🕊️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg></span><h1 data-yer="8. Sınıf T.C. İnkılap Tarihi ve Atatürkçülük">Atatürk Dönemi Türk Dış Politikası</h1></div>
       <p>Savaştan yeni çıkmış bir ülke, haklarını korurken barışı nasıl sürdürebilir? Atatürk döneminde dış politikanın ilkelerini ve olaylarını inceleyelim.</p>
-      <div class="ybas-alt"><span>22 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>22 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -113,9 +114,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -135,7 +147,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -409,6 +421,323 @@
     ],
     "dogru": 0,
     "aciklama": "Türkiye kendi payını üstlendi, koşulları görüşerek belirledi ve ödemeyi yıllara yaydı."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "ITA8-U6-001",
+        "soru": "Türkiye, Boğazların statüsünü yeniden görüşmek istediğinde Avrupa’daki güvenlik şartları değişiyordu. Bu girişimin dayanağı neydi?",
+        "secenekler": [
+          "Önceki antlaşmayı tek taraflı geçersiz ilan etmek",
+          "Koşullar değişince sözleşmeyi yeniden görüşmek",
+          "Boğazların yönetimini komşu devletlere bırakmak",
+          "Bölgesel ticareti bütün devletlere kapatmak"
+        ],
+        "dogru": 1,
+        "aciklama": "Avrupa’daki güvenlik dengelerinin değişmesi, Boğazların statüsünü yeniden ele alma ihtiyacı doğurdu.",
+        "kazanim": "İTA.8.6.1",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-002",
+        "soru": "Yeni Boğazlar düzenlemesi Türkiye’ye savunma önlemleri alma hakkı verdi. Bu değişiklik hangi sonucu doğurdu?",
+        "secenekler": [
+          "Boğaz güvenliğinde Türkiye’nin karar yetkisini artırdı",
+          "Uluslararası denetimi Türkiye’nin yerine sürekli kıldı",
+          "Geçişleri bütün ticaret gemilerine kapattı",
+          "Boğaz çevresindeki yerleşimleri askerî bölge yaptı"
+        ],
+        "dogru": 0,
+        "aciklama": "Sözleşme Türkiye’nin Boğazlar üzerindeki egemenlik ve savunma yetkisini artırdı.",
+        "kazanim": "İTA.8.6.1",
+        "beceri": "belge yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-003",
+        "soru": "Türkiye’nin uluslararası bir örgüte sonradan davet edilmesi, dış ilişkilerinde hangi yöntemin kullanıldığını gösterir?",
+        "secenekler": [
+          "Davetle örgüte katılıp ortak çalışma yürütmek",
+          "Örgütün kararlarında tek başına belirleyici olmak",
+          "Üyelik karşılığında ülke yetkilerini devretmek",
+          "Sorunları yalnız askerî güç kullanarak çözmek"
+        ],
+        "dogru": 0,
+        "aciklama": "Davet üzerine üyelik uluslararası örgütlerle iş birliğine dayalı yaklaşımı gösterir.",
+        "kazanim": "İTA.8.6.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-004",
+        "soru": "Balkanlardaki bazı devletler sınır değişikliklerine karşı ortak güvenlik sözü veriyor. Böyle bir antlaşmanın başlıca amacı nedir?",
+        "secenekler": [
+          "Balkan topraklarını ortak sömürge alanına çevirmek",
+          "Komşu ülkeler arasında yeni sınırlar çizmek",
+          "Sınırları iş birliğiyle koruyup barışı sürdürmek",
+          "Bölgedeki bütün devletleri tek yönetimde birleştirmek"
+        ],
+        "dogru": 2,
+        "aciklama": "Balkan devletleri bölgesel barış ve güvenliği korumak amacıyla iş birliği yaptı.",
+        "kazanim": "İTA.8.6.1",
+        "beceri": "amaç çıkarımı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-005",
+        "soru": "Komşu ülkelerin saldırmazlık ve sınırlarına saygı sözü vermesi hangi güvenlik yaklaşımına örnektir?",
+        "secenekler": [
+          "Avrupa devletlerine askerî bağımlılık kurmaya",
+          "Sınırları güç kullanarak genişletmeye",
+          "Doğu sınırında güvenlik için ortaklık kurmak",
+          "Uluslararası antlaşmaları tanımamaya"
+        ],
+        "dogru": 2,
+        "aciklama": "Pakt, Türkiye ve komşu ülkeler arasında bölgesel iş birliği niteliğindeydi.",
+        "kazanim": "İTA.8.6.1",
+        "beceri": "coğrafi yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-006",
+        "soru": "Türkiye’nin hem Balkanlarda hem doğu komşularıyla güvenlik anlaşması yapması neyi gösterir?",
+        "secenekler": [
+          "Bütün komşularını aynı askerî blokta toplamayı",
+          "Dış ilişkileri yalnız bir bölgeyle sınırlandırmayı",
+          "Farklı sınır bölgelerinde komşuluk dengesi kurmak",
+          "Sınır güvenliğini tek taraflı genişlemeyle sağlamayı"
+        ],
+        "dogru": 2,
+        "aciklama": "Farklı bölgelerdeki paktlar barışçı ve güvenlik temelli iş birliğine yöneliktir.",
+        "kazanim": "İTA.8.6.1",
+        "beceri": "karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-007",
+        "soru": "Ülkedeki bütün okulların yerel yasalara ve eğitim denetimine uyması hangi devlet yetkisiyle ilgilidir?",
+        "secenekler": [
+          "Okulları başka ülke kurallarıyla yönetmek",
+          "Eğitimi yerel kararlarla bütünüyle serbest bırakmak",
+          "Yabancı okulları kamu denetiminden çıkarmak",
+          "Eğitimi ulusal yasa ve denetim altında tutmak"
+        ],
+        "dogru": 3,
+        "aciklama": "Okulların düzenlenmesi, ülke içindeki eğitim ve hukuk yetkisinin parçasıdır.",
+        "kazanim": "İTA.8.6.2",
+        "beceri": "kavram uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-008",
+        "soru": "Osmanlı’dan kalan borçların paylaştırılıp ödeme takvimine bağlanması hangi diplomatik yaklaşımı yansıtır?",
+        "secenekler": [
+          "Borçları tek taraflı biçimde tümden reddetmek",
+          "Ödeme yükünü yalnız özel şirketlere aktarmak",
+          "Borç paylaşımını görüşüp ödeme planı kurmak",
+          "Ekonomik ilişkileri kalıcı olarak kesmek"
+        ],
+        "dogru": 2,
+        "aciklama": "Borçların paylaşımı, Osmanlı’dan kalan mali konunun görüşmelerle çözümlenmesiydi.",
+        "kazanim": "İTA.8.6.2",
+        "beceri": "belge yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-009",
+        "soru": "Nüfus mübadelesi kararı aileleri farklı ülkelere taşınmaya zorladı. Bu uygulamanın toplumsal etkisi neydi?",
+        "secenekler": [
+          "Göç eden grupların eski yaşamına hiç ara vermemesi",
+          "Nüfus hareketlerinin sınır bölgelerini etkilememesi",
+          "Göç sonrası uyum ve mülkiyet sorunlarının doğması",
+          "Yerel toplumların yeni gelenlerden etkilenmemesi"
+        ],
+        "dogru": 2,
+        "aciklama": "Mübadele, geniş nüfus gruplarının yer değiştirmesine ve uyum sorunlarına yol açtı.",
+        "kazanim": "İTA.8.6.2",
+        "beceri": "sonuç değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-010",
+        "soru": "Bir sınır uyuşmazlığının uluslararası kurula taşınması, ilgili devletin hangi yolla çözüm aradığını gösterir?",
+        "secenekler": [
+          "Bütün görüşmeleri kesip tek taraflı karar verme",
+          "Diplomatik ve kurumsal kanallardan karar arama",
+          "Sorunu yalnız yerel mahkemelerde çözme",
+          "Uluslararası ilişkileri askerî müdahaleyle kesme"
+        ],
+        "dogru": 1,
+        "aciklama": "Türkiye, Musul konusunda uluslararası görüşme ve kurum kanallarını kullandı.",
+        "kazanim": "İTA.8.6.2",
+        "beceri": "süreç yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-011",
+        "soru": "Bir bölgenin geleceği belirlenirken diplomatik görüşmelerin yanında yerel temsilcilerin karar alması neyi güçlendirebilir?",
+        "secenekler": [
+          "Yerel halkı siyasi kararların dışında bırakmak",
+          "Dış devletlerin doğrudan yönetim kurmasını sağlamak",
+          "Sınır kararlarını halktan gizli tutmak",
+          "Bölge halkının seçimini karara yansıtmak"
+        ],
+        "dogru": 3,
+        "aciklama": "Hatay süreci diplomatik adımlar ve bölge halkının iradesiyle ilerledi.",
+        "kazanim": "İTA.8.6.3",
+        "beceri": "tarihsel yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-012",
+        "soru": "Bir bölge önce ayrı siyasi yapı kurup daha sonra başka bir devlete katılıyorsa, kronoloji hangi özelliği gösterir?",
+        "secenekler": [
+          "Sınırın tek bir savaş günü değiştiğini",
+          "Önceki siyasi yapının hiç kurulmadığını",
+          "Katılım kararının bölge halkıyla ilgisiz olduğunu",
+          "Katılımın aşamalı siyasi kararlarla gerçekleşmesi"
+        ],
+        "dogru": 3,
+        "aciklama": "Hatay’ın ayrı yönetim aşaması ve sonraki katılımı sürecin aşamalı olduğunu gösterir.",
+        "kazanim": "İTA.8.6.3",
+        "beceri": "kronoloji",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-013",
+        "soru": "Komşularla sorunları görüşmeyle çözme ve savunmayı güçlü tutma hedefleri birlikte hangi yaklaşımda buluşur?",
+        "secenekler": [
+          "Her anlaşmazlığı silahlı çatışmaya çevirmekte",
+          "Diplomasiyi caydırıcı savunmayla desteklemek",
+          "Savunma ihtiyacını tamamen göz ardı etmekte",
+          "Diplomatik ilişkileri keserek güvenlik aramakta"
+        ],
+        "dogru": 1,
+        "aciklama": "İlke barışçı çözüm ve iş birliğini önceler.",
+        "kazanim": "İTA.8.6.1",
+        "beceri": "ilke uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-014",
+        "soru": "Bir ülke değişen güvenlik dengelerini gösterip uluslararası antlaşmayı yeniden görüşmeye açıyor. Hangi diplomatik ilke uygulanıyor?",
+        "secenekler": [
+          "Değişen koşulları gösterip yeniden görüşme başlatmak",
+          "Görüşme yapmadan hükümlerin tümünü askıya almak",
+          "Karşı tarafın güvenlik kaygılarını hiç dikkate almamak",
+          "Antlaşmayı yalnız iç hukuk kararıyla değiştirmek"
+        ],
+        "dogru": 0,
+        "aciklama": "Değişen güvenlik koşulları, tarafları yeni sözleşme için müzakereye yöneltebilir.",
+        "kazanim": "İTA.8.6.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-015",
+        "soru": "Haritada Türkiye’nin batı ve doğu komşularıyla ayrı güvenlik anlaşmaları görülüyor. Bu dağılım hangi çıkarımı destekler?",
+        "secenekler": [
+          "Birden çok sınırda güvenlik iş birliği yürütmek",
+          "Türkiye’nin yalnız denizaşırı ülkelerle ortaklık kurduğunu",
+          "Her iki anlaşmanın aynı devletleri kapsadığını",
+          "Ülkenin bütün komşularıyla çatışma içinde olduğunu"
+        ],
+        "dogru": 0,
+        "aciklama": "Üye ülkelerin dağılımı Türkiye’nin hem batı hem güneydoğu komşuluk alanlarında iş birliği kurduğunu gösterir.",
+        "kazanim": "İTA.8.6.1",
+        "beceri": "harita yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-016",
+        "soru": "Uluslararası örgüt üyeliğiyle komşu ülkelerle yapılan paktların birlikte yürütülmesi neyi gösterir?",
+        "secenekler": [
+          "Dış politikanın tek bir ittifaka bağlandığını",
+          "Küresel ve bölgesel diplomasiyi birlikte kullanmak",
+          "Uluslararası kurumların tümden reddedildiğini",
+          "Bölgesel güvenliğin dünya siyasetinden koparıldığını"
+        ],
+        "dogru": 1,
+        "aciklama": "Küresel örgüt ve bölgesel pakt üyelikleri barışçı diplomasiyle uyumludur.",
+        "kazanim": "İTA.8.6.1",
+        "beceri": "bütünleştirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-017",
+        "soru": "Bir sınır bölgesinin statüsü değişirken diplomasi, yerel meclis ve halkın tercihi birlikte rol oynuyor. Bu çözüm nasıl nitelenebilir?",
+        "secenekler": [
+          "Bölge halkını seçme ve karar süreçlerinden uzak tutmak",
+          "Dış devletin bölge yönetimini tek başına üstlenmesi",
+          "Sınırı görüşme olmadan askerî güçle değiştirmek",
+          "Diplomatik çözümde yerel halkın iradesini gözetmek"
+        ],
+        "dogru": 3,
+        "aciklama": "Hatay süreci liderlik yanında diplomatik ortam ve yerel iradeyle birlikte değerlendirilmelidir.",
+        "kazanim": "İTA.8.6.3",
+        "beceri": "çoklu neden analizi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-018",
+        "soru": "Yabancı okullara eğitimlerini sürdürme olanağı tanınırken Türk yasalarına uymaları isteniyor. Bu düzenleme hangi dengeyi kurar?",
+        "secenekler": [
+          "Okulları ulusal kurallardan ayrı yönetmek",
+          "Eğitim sürerken ulusal hukuk denetimini de korumak",
+          "Eğitim kurumlarını tümüyle kapatıp faaliyeti durdurmak",
+          "Denetim yetkisini yabancı temsilcilere devretmek"
+        ],
+        "dogru": 1,
+        "aciklama": "Düzenleme eğitim faaliyetini sürdürürken ülke içindeki yasal denetimi korumayı amaçladı.",
+        "kazanim": "İTA.8.6.2",
+        "beceri": "denge yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-019",
+        "soru": "Bir araştırmacı diplomatik nota, antlaşma ve gazete haberlerini aynı olay için karşılaştırıyor. Bu yöntem ne sağlar?",
+        "secenekler": [
+          "Tek bir resmî belgeyi kesin kanıt saymak",
+          "Kaynakların yazarı ve tarihini incelemeden geçmek",
+          "Farklı görüşleri araştırmadan sonuçlandırmak",
+          "Tarafların anlatımlarını kaynaklarla sınamak"
+        ],
+        "dogru": 3,
+        "aciklama": "Farklı kaynaklar, olayın diplomatik seyri ve tarafların tutumlarını karşılaştırmaya yardım eder.",
+        "kazanim": "İTA.8.6.1; İTA.8.6.2",
+        "beceri": "kaynak eleştirisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U6-020",
+        "soru": "Türkiye’nin sınır sorunlarını anlaşmalarla çözmeye çalışması, aynı zamanda savunma gücünü korumasıyla çelişir mi?",
+        "secenekler": [
+          "Barışçı görüşmeyi caydırıcı savunmayla desteklemek",
+          "Savunma kurumlarını tümüyle gereksiz saymak",
+          "Diplomatik görüşmenin güvenliği engellediğini kabul etmek",
+          "Sınır sorunlarını ancak askerî işgalle çözmek"
+        ],
+        "dogru": 0,
+        "aciklama": "Barışçı anlaşmalar, sınır güvenliğini ve bölgesel istikrarı güçlendirmeyi hedefledi.",
+        "kazanim": "İTA.8.6.1; İTA.8.6.3",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

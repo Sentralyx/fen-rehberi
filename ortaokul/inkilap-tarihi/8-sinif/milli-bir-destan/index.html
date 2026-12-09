@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-inkilap" style="--d:#92400e;--da:#f7eee4">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🛡️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg></span><h1 data-yer="8. Sınıf T.C. İnkılap Tarihi ve Atatürkçülük">Millî Bir Destan: Ya İstiklal Ya Ölüm!</h1></div>
       <p>Yıllarca süren savaşlardan yorulmuş bir millet, üç ayrı cephede nasıl mücadele etti? Cephedeki başarılar masada neyi değiştirdi?</p>
-      <div class="ybas-alt"><span>35 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>35 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -136,9 +137,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -160,7 +172,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -434,6 +446,323 @@
     ],
     "dogru": 0,
     "aciklama": "Taşıt sahiplerinin ordu için taşıma yapması, ustaların orduya hizmet etmesi ve mal katkısı emirlerin kapsamındaydı."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "ITA8-U3-001",
+        "soru": "Bir antlaşma TBMM adına imzalanıyor, karşı taraf da onunla doğrudan ilişki kuruyor. Bu gelişme hangi siyasi sonucu taşır?",
+        "secenekler": [
+          "İstanbul yönetiminin tek temsilci sayılması",
+          "Cephe mücadelesinin tümüyle sona ermesi",
+          "TBMM’nin diplomatik muhatap olarak tanınması",
+          "Dış ilişkilerin yalnız komutanlara bırakılması"
+        ],
+        "dogru": 2,
+        "aciklama": "Karşı tarafın TBMM ile doğrudan antlaşma yapması, onu siyasi bir muhatap olarak kabul ettiğini gösterir.",
+        "kazanim": "İTA.8.3.1",
+        "beceri": "sonuç çıkarma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-002",
+        "soru": "Güneyde yerel halk, cephede savaşanların yanında iaşe ve haberleşme desteği de sağlıyor. Bu durum direnişe nasıl katkı verir?",
+        "secenekler": [
+          "Düzenli birliklerin toplum desteği olmadan ilerlemesi",
+          "Cephe ihtiyaçlarının bütünüyle ortadan kalkması",
+          "Sivil dayanışmayla yerel savunmayı sürdürmek",
+          "Halkın savunma görevinden uzak tutulması"
+        ],
+        "dogru": 2,
+        "aciklama": "Sivil destek haberleşme ve iaşe akışını sürdürerek cephedeki direnişin devam etmesine katkı sağlayabilir.",
+        "kazanim": "İTA.8.3.1",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-003",
+        "soru": "Bir askerî başarıdan sonra başka devletler TBMM temsilcilerini görüşmeye çağırıyor. Bu değişimi nasıl yorumlamak gerekir?",
+        "secenekler": [
+          "Konferansın savaş şartlarını bütünüyle bitirmesi",
+          "TBMM’nin siyasi varlığının sona ermesi",
+          "Barış kararlarının cephelerden etkilenmemesi",
+          "Askerî sonucun TBMM’nin görüşme gücünü artırması"
+        ],
+        "dogru": 3,
+        "aciklama": "Askerî başarılar TBMM’nin temsil gücünü artırabilir; konferans çağrısı bu siyasi ağırlığın göstergesidir.",
+        "kazanim": "İTA.8.3.2",
+        "beceri": "siyasi yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-004",
+        "soru": "Lozan’a hem İstanbul hem Ankara yönetiminin çağrılması, Türkiye açısından hangi siyasi sorunu doğurabilirdi?",
+        "secenekler": [
+          "Görüşmelere hiçbir Türk temsilcinin katılamaması",
+          "Aynı devlet adına iki ayrı yönetimin söz söylemesi",
+          "Barış koşullarının yalnız askerî komutanlarca belirlenmesi",
+          "Tarafların antlaşma maddelerini kamuoyuna açıklaması"
+        ],
+        "dogru": 1,
+        "aciklama": "İki ayrı yönetimin temsil iddiası, ülke adına kimin karar vereceği konusunda belirsizlik yaratabilirdi.",
+        "kazanim": "İTA.8.3.2",
+        "beceri": "siyasi çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-005",
+        "soru": "Savaş devam ederken eğitimcilerin ülkenin gelecek eğitim düzenini tartışması hangi devlet yaklaşımını gösterir?",
+        "secenekler": [
+          "Eğitimi yalnız barış yıllarında ele almak",
+          "Toplumsal ihtiyaçları askerî konulardan ayırmak",
+          "Eğitimin geleceğini savaş sürerken de gözetmek",
+          "Okulları özel yönetime bütünüyle bırakmak"
+        ],
+        "dogru": 2,
+        "aciklama": "Kongrenin savaş sürerken toplanması, eğitim konularının geleceğe bırakılmadığını gösterir.",
+        "kazanim": "İTA.8.3.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-006",
+        "soru": "Savaş döneminde farklı bölgelerden malzeme ve hizmet isteniyor. Dağıtım kayıtlarının tutulması hangi sorunu azaltır?",
+        "secenekler": [
+          "Cephe ihtiyaçlarının dönemlere göre değişmesini gözlemek",
+          "Kaynakların alımdan cepheye düzenli aktarılmasını izlemek",
+          "Birliklerin farklı malzeme türlerine gereksinimini belirlemek",
+          "Yurttaşların katkı biçimlerini ayrı ayrı değerlendirmek"
+        ],
+        "dogru": 1,
+        "aciklama": "Kayıtlar, kaynak akışını izlemeyi ve ihtiyaçların karşılanmasını denetlemeyi kolaylaştırır.",
+        "kazanim": "İTA.8.3.3",
+        "beceri": "veri ve amaç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-007",
+        "soru": "Sakarya’da birliklere, savunmanın tek bir çizgiye bağlı kalmaması gerektiği bildiriliyor. Bu karar hangi riski azaltır?",
+        "secenekler": [
+          "Birliklerin bütün yedek kuvvetlerini bırakması",
+          "Savunmayı tek bir hattın gerisinde toplamak",
+          "Savunmayı geniş alana ve derinliğe yaymak",
+          "Arazi koşullarını askerî plandan çıkarmak"
+        ],
+        "dogru": 2,
+        "aciklama": "Geniş alanda savunma, tek bir hattın aşılmasıyla bütün savunmanın çökmesi riskini azaltır.",
+        "kazanim": "İTA.8.3.3",
+        "beceri": "askerî yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-008",
+        "soru": "Büyük Taarruz sonrasında Yunan ordusunun Anadolu’dan çekilmesi ve İzmir’in alınması, Millî Mücadele’nin hangi aşamasını değiştirdi?",
+        "secenekler": [
+          "Doğu sınırındaki bütün sorunların kendiliğinden çözülmesi",
+          "Lozan görüşmelerinin savaş başlamadan sonuçlanması",
+          "Batı’da askerî üstünlüğün TBMM kuvvetlerine geçmesi",
+          "Güney Cephesi’nde yeni bir işgal yönetimi kurulması"
+        ],
+        "dogru": 2,
+        "aciklama": "Büyük Taarruz ve İzmir’in alınması Batı Cephesi’ndeki askerî üstünlüğü TBMM kuvvetlerine geçirdi; ardından barış görüşmeleri yürütüldü.",
+        "kazanim": "İTA.8.3.3",
+        "beceri": "sonuç ve kronoloji",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-009",
+        "soru": "Bir sınır antlaşması tarafların karşılıklı kabulüyle yürürlüğe giriyor. Bu durum sınır güvenliğine nasıl katkı sağlar?",
+        "secenekler": [
+          "Sınır uyuşmazlığı riskini azaltıp istikrar sağlamak",
+          "Sınır hattını belirsiz bırakıp yeni talepler doğurur",
+          "Komşuların diplomatik ilişkilerini kesmesini sağlar",
+          "Bölgede askerî çatışmayı zorunlu hâle getirir"
+        ],
+        "dogru": 0,
+        "aciklama": "Karşılıklı kabul edilen sınır düzeni belirsizliği azaltarak komşulukta istikrara katkı verir.",
+        "kazanim": "İTA.8.3.4",
+        "beceri": "sonuç çıkarma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-010",
+        "soru": "Bir cephede yapılan anlaşma sonrasında birliklerin başka cepheye aktarılması mümkün oluyor. Bu gelişmenin askerî etkisi hangisidir?",
+        "secenekler": [
+          "Açık cepheye asker ve ikmal aktarmak",
+          "Birlikleri tüm cephelerden geri çekmek",
+          "İkmal hatlarını bütünüyle kapatmak",
+          "Askerî kararları siyasi alandan ayırmak"
+        ],
+        "dogru": 0,
+        "aciklama": "Bir cephenin kapanması, asker ve ikmal kaynaklarının mücadelenin sürdüğü başka alanlara aktarılmasını sağlar.",
+        "kazanim": "İTA.8.3.4",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-011",
+        "soru": "Mudanya’da ateşkes görüşmesi yapılması, Lozan’da yürütülecek barış görüşmelerinden hangi yönden ayrılır?",
+        "secenekler": [
+          "Ateşkes çatışmayı durdurur; barış antlaşması daha geniş konuları çözer",
+          "Ateşkes yeni sınırların tamamını kesinleştirir; barış yalnız savaşı durdurur",
+          "İki görüşme de yalnız askerî esirlerin değişimini düzenler",
+          "Barış görüşmesi ateşkes olmadan hiçbir siyasi sonuç taşımaz"
+        ],
+        "dogru": 0,
+        "aciklama": "Mudanya çatışmayı durdurup barış görüşmelerine zemin hazırladı; Lozan ise yeni devletin ilişkilerini ve sorunlarını düzenledi.",
+        "kazanim": "İTA.8.3.4",
+        "beceri": "kavram karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-012",
+        "soru": "Lozan görüşmelerinde Türkiye’nin mali ve hukuki alanlarda kendi karar yetkisini savunması hangi hedefe dayanır?",
+        "secenekler": [
+          "Bağımsız devlet olarak egemenlik alanını kurmaya",
+          "Ticaret kurallarını yabancı kurumlara devretmeye",
+          "Yurttaşların hukuk önünde farklı statülerde kalmasına",
+          "Ekonomik ilişkileri tüm ülkelerle kesmeye"
+        ],
+        "dogru": 0,
+        "aciklama": "Lozan’da egemenliğin yalnız sınırla değil hukuk ve ekonomi kararlarıyla da kurulması hedeflendi.",
+        "kazanim": "İTA.8.3.5",
+        "beceri": "amaç ve belge",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-013",
+        "soru": "Lozan görüşmelerinde bazı konular karara bağlanırken bir uyuşmazlığın sonraya kalması neyi gösterir?",
+        "secenekler": [
+          "Konferansta hiçbir başlığın görüşülmediğini",
+          "Konuların müzakerede farklı sonuçlanabilmesi",
+          "Bir anlaşmanın bütün sorunları otomatik çözdüğünü",
+          "Tarafların görüşmelerden tamamen çekildiğini"
+        ],
+        "dogru": 1,
+        "aciklama": "Lozan’da çözülemeyen başlıkların sonraya kalması, müzakerelerde her konuda aynı anda uzlaşma sağlanamayabileceğini gösterir.",
+        "kazanim": "İTA.8.3.5",
+        "beceri": "tarihsel yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-014",
+        "soru": "Bir araştırmacı romandaki cephe tasvirini dönemin resmî raporuyla karşılaştırıyor. Roman hangi iddia için tek başına yeterli kanıt değildir?",
+        "secenekler": [
+          "Dönemin algı ve duygu dünyasını anlamak",
+          "Yazarın savaşa ilişkin yorumunu incelemek",
+          "Toplumsal hafızadaki anlatıları karşılaştırmak",
+          "Birlik konumunu ve asker sayısını saptamak"
+        ],
+        "dogru": 3,
+        "aciklama": "Roman algı ve deneyimi yansıtabilir; birliğin kesin konumu ve mevcudu için resmî askerî kayıtlar gerekir.",
+        "kazanim": "İTA.8.3.6",
+        "beceri": "kanıt türleri",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-015",
+        "soru": "Bir cephe şiiri, savaşta dayanışma ve kayıp duygusunu anlatıyor. Bu şiiri kullanan tarihçi hangi iddiadan kaçınmalıdır?",
+        "secenekler": [
+          "Dönemin toplumsal duygularına kaynak olarak bakmaktan",
+          "Şiiri askerî ayrıntılar için tarafsız kayıt saymaktan",
+          "Şairin bakış açısını incelemekten",
+          "Metni başka belgelerle karşılaştırmaktan"
+        ],
+        "dogru": 1,
+        "aciklama": "Şiir toplumsal duygu ve hafıza için kaynak olabilir; askerî ayrıntılar ve sayıların doğruluğunu tek başına kanıtlamaz.",
+        "kazanim": "İTA.8.3.6",
+        "beceri": "kaynak sınırı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-016",
+        "soru": "Bir askerî başarıdan sonra karşı taraf görüşme masasına daha düşük beklentiyle geliyor. Bu değişim hangi ilişkiyi gösterir?",
+        "secenekler": [
+          "Diplomasinin savaş sonuçlarından bağımsız kalmasını",
+          "Cephe gücünün müzakere konumunu etkileyebilmesi",
+          "Antlaşmaların sadece ekonomik konuları düzenlemesini",
+          "Savaşın görüşme başlamadan kesin sona ermesini"
+        ],
+        "dogru": 1,
+        "aciklama": "Cephedeki güç dengesi, tarafların görüşme masasındaki beklenti ve pazarlık gücünü etkileyebilir.",
+        "kazanim": "İTA.8.3.5",
+        "beceri": "süreç yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-017",
+        "soru": "Doğu ve güneydeki düzenlemelerle batıdaki askerî harekât birlikte değerlendirildiğinde hangi strateji görülür?",
+        "secenekler": [
+          "Bütün cephelerde aynı tarihte savaşmayı sürdürmek",
+          "Diplomasiyi yalnız zaferden önce kullanmak",
+          "Askerî kaynakları hiçbir cephe arasında aktarmamak",
+          "Askerî ve diplomatik araçları birlikte kullanmak"
+        ],
+        "dogru": 3,
+        "aciklama": "Farklı cephelerdeki askerî sonuçlar ve antlaşmalar birlikte yürütülerek mücadeleye katkı verdi.",
+        "kazanim": "İTA.8.3.1; İTA.8.3.4",
+        "beceri": "bütünleştirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-018",
+        "soru": "Bir kronoloji, doğu sınırının antlaşmayla netleşmesini, batıdaki savaşların sürmesini ve ateşkes görüşmelerini gösteriyor. Hangi çıkarım yapılabilir?",
+        "secenekler": [
+          "Bütün cephelerin tek antlaşmayla aynı anda kapanması",
+          "Doğu düzenlemesinin batı savaşını bitirmesi",
+          "Ateşkes görüşmelerinin savaş başlamadan yapılması",
+          "Cephelerin sırayla kapanıp kaynakların aktarılması"
+        ],
+        "dogru": 3,
+        "aciklama": "Cephelerin farklı tarihlerde kapanması, kaynakların ihtiyaç duyulan alanlara aşamalı aktarılmasını mümkün kıldı.",
+        "kazanim": "İTA.8.3.3; İTA.8.3.4",
+        "beceri": "kronoloji",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-019",
+        "soru": "Bir antlaşma hükmünü incelerken öğrenci, bunun mali ve hukuki karar yetkisine etkisini soruyor. Bu yaklaşım hangi hedefle ilgilidir?",
+        "secenekler": [
+          "Sadece antlaşmanın imzalandığı tarihi ezberlemek",
+          "Görüşmelere katılanların sayısını karşılaştırmak",
+          "Sınır haritasındaki renkleri tanımlamak",
+          "Egemenliğin uygulamadaki etkisini değerlendirmek"
+        ],
+        "dogru": 3,
+        "aciklama": "Antlaşma maddelerini egemenlik yetkilerine göre incelemek, bağımsızlığın uygulamadaki kapsamını anlamayı sağlar.",
+        "kazanim": "İTA.8.3.5",
+        "beceri": "belge analizi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U3-020",
+        "soru": "Cephe haritasında bazı bölgelerde antlaşma, bazılarında ateşkes, bazılarında savaşın sürdüğü gösteriliyor. Bu harita hangi sonucu destekler?",
+        "secenekler": [
+          "Her cephenin farklı yöntem ve zamanda sonuçlanması",
+          "Bütün cephelerin tek komutanlık altında birleşmesi",
+          "Diplomatik görüşmelerin yalnız doğuda yapılması",
+          "Sınırların savaş başlamadan kesinleşmiş olması"
+        ],
+        "dogru": 0,
+        "aciklama": "Harita, her bölgedeki askerî ve diplomatik sürecin farklı yöntem ve tarihlerde sonuçlandığını gösterir.",
+        "kazanim": "İTA.8.3.1; İTA.8.3.4",
+        "beceri": "harita ve veri yorumlama",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

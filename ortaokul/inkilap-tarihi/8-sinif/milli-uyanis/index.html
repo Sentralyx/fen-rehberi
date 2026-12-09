@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-inkilap" style="--d:#92400e;--da:#f7eee4">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">✊</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg></span><h1 data-yer="8. Sınıf T.C. İnkılap Tarihi ve Atatürkçülük">Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar</h1></div>
       <p>Ordusu dağıtılan ve toprakları işgal edilen bir ülkede insanlar ne yapabilir? Dağınık tepkiler nasıl ortak bir mücadeleye ve bir meclise dönüştü?</p>
-      <div class="ybas-alt"><span>35 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>35 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -150,9 +151,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -175,7 +187,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -449,6 +461,323 @@
     ],
     "dogru": 2,
     "aciklama": "Ankara müftüsü Rıfat Efendi’nin öncülüğünde hazırlanan karşı fetva, Millî Mücadele’nin haklılığını halka anlattı. Basın ve Anadolu Ajansı da bu amaçla kullanıldı."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "ITA8-U2-001",
+        "soru": "Bir tarihçi, 1914 öncesi silahlanma harcamalarıyla ittifak anlaşmalarının artışını karşılaştırıyor. Bu veriler hangi riski gösterir?",
+        "secenekler": [
+          "Savunma harcamalarının bütün devletlerde azalması",
+          "Yerel krizin ittifaklarla geniş savaşa dönüşmesi",
+          "İttifakların her anlaşmazlığı barışla çözmesi",
+          "Sömürge rekabetinin Avrupa dışına hiç taşmaması"
+        ],
+        "dogru": 1,
+        "aciklama": "Silahlanma ve bloklaşma, krizlerin yayılma riskini artırdı; tek başına savaşın kaçınılmazlığını kanıtlamaz.",
+        "kazanim": "İTA.8.2.1",
+        "beceri": "veri yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-002",
+        "soru": "Osmanlı yönetimi savaşa girmeden önce ittifak arayışını, güvenlik ve siyasi yalnızlık kaygılarıyla tartışıyor. Bu karar nasıl değerlendirilmelidir?",
+        "secenekler": [
+          "Savaşın ülkeye etkisinin sınırlı kalacağına güvenmek",
+          "Bütün cephelerin aynı anda kapanacağını öngörmek",
+          "Askerî kaynakları korumak için tarafsız kalmak",
+          "İttifakın olası kazancı ile savaş riskini tartmak"
+        ],
+        "dogru": 3,
+        "aciklama": "İttifak arayışında yöneticiler güvenlik ve yalnız kalma kaygılarını olası savaşın maliyetiyle birlikte değerlendirmeliydi.",
+        "kazanim": "İTA.8.2.1",
+        "beceri": "belge yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-003",
+        "soru": "Cephe haritasında birliklerin farklı iklim ve ulaşım koşullarında bulunduğu görülüyor. Planlamacı hangi verileri birlikte değerlendirmelidir?",
+        "secenekler": [
+          "İkmal süresiyle mevsim ve arazi koşullarını",
+          "Sadece cephe adlarıyla birliklerin sayısını",
+          "Yalnız komutanların rütbesiyle şehir nüfusunu",
+          "Antlaşma maddeleriyle okul takvimini"
+        ],
+        "dogru": 0,
+        "aciklama": "Uzak cephelerde ikmal ve iklim, kuvvetlerin hareket ve dayanıklılığını etkiler.",
+        "kazanim": "İTA.8.2.2",
+        "beceri": "harita ve veri yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-004",
+        "soru": "Bir cephedeki savunma, karşı tarafın başka bir müttefikine deniz yoluyla ulaşmasını engelliyor. Bu olayın önemi nasıl açıklanır?",
+        "secenekler": [
+          "Tek cephedeki sonucun tüm savaşı bitirmesi",
+          "Deniz yolunun savaş boyunca önemsiz kalması",
+          "Müttefik devletlerin ilişkilerinin kesilmesi",
+          "Cephe savunmasının müttefik ikmaline etkisi"
+        ],
+        "dogru": 3,
+        "aciklama": "Cephedeki sonuç, müttefikler arası yardım ve genel savaş planını etkileyebilir.",
+        "kazanim": "İTA.8.2.2",
+        "beceri": "stratejik yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-005",
+        "soru": "Bir asker günlüğü zafer haberlerinin yanında hastalık, hava ve ikmal sorunlarını da kaydediyor. Tarihçi bu günlüğü nasıl kullanmalıdır?",
+        "secenekler": [
+          "Cephede kişisel deneyimi, sınırlarını gözeterek incelemek",
+          "Bütün ordunun koşullarını tek başına kanıtlayan kayıt olarak",
+          "Komutan kararlarını kesin biçimde doğrulayan rapor olarak",
+          "Antlaşmaların hükümlerini belirleyen resmî belge olarak"
+        ],
+        "dogru": 0,
+        "aciklama": "Günlük, kişisel deneyimi gösterebilir; tek başına bütün orduyu temsil etmez.",
+        "kazanim": "İTA.8.2.2",
+        "beceri": "kaynak yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-006",
+        "soru": "Ateşkes sonrasında birliklerin terhis edilmesi ve silahların toplanması, ülkenin güvenliğini nasıl etkileyebilir?",
+        "secenekler": [
+          "Ordunun tüm cephelerde daha hızlı toplanmasını sağlar",
+          "Silahsızlanma işgal riskini kendiliğinden sona erdirir",
+          "Savunma gücü azalırken yeni güvenlik boşluğu doğabilir",
+          "Terhis sınır denetimini otomatik biçimde artırır"
+        ],
+        "dogru": 2,
+        "aciklama": "Terhis ve silahların toplanması askerî savunma kapasitesini düşürebilir; güvenlik riskini tek başına ortadan kaldırmaz.",
+        "kazanim": "İTA.8.2.3",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-007",
+        "soru": "Bir araştırmacı savaş dönemine ait asker günlüğüyle resmî iaşe kayıtlarının farklı miktarlar verdiğini görüyor. Ne yapmalıdır?",
+        "secenekler": [
+          "Resmî kaydı her durumda kişisel anlatımdan üstün saymalıdır",
+          "Günlükteki miktarı bütün cepheye genellemelidir",
+          "Kaynakların amacı ve kayıt koşullarını karşılaştırmalıdır",
+          "Fark bulunduğu için iki kaynağı da araştırmadan çıkarmalıdır"
+        ],
+        "dogru": 2,
+        "aciklama": "Günlük kişisel koşulları, resmî kayıtlar ise kurumun dağıtımını yansıtabilir; farklılıklar yazılma amacı ve kayıt koşullarıyla araştırılmalıdır.",
+        "kazanim": "İTA.8.2.3",
+        "beceri": "kaynak karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-008",
+        "soru": "Bir temsilci, işgal iddialarını yabancı gazetecilere belgelerle anlatıyor. Bu girişim hangi mücadele aracını kullanır?",
+        "secenekler": [
+          "Uluslararası kamuoyuna kanıta dayalı bilgi ulaştırmayı",
+          "Cephe birliklerinin komutasını yabancı basına devretmeyi",
+          "Halkın yerel gelişmelerden haber almasını engellemeyi",
+          "İşgal bölgelerindeki idarî düzeni kabul etmeyi"
+        ],
+        "dogru": 0,
+        "aciklama": "Belgeleri yabancı basına ulaştırmak, işgal iddialarını uluslararası kamuoyuna kanıtlarla anlatmayı amaçlar.",
+        "kazanim": "İTA.8.2.4",
+        "beceri": "amaç ve kaynak",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-009",
+        "soru": "Bir nüfus iddiası hem resmî kayıt hem de bağımsız gözlem raporuyla sınanıyor. Bu yöntem hangi sonucu güçlendirir?",
+        "secenekler": [
+          "Siyasi bildiriyi tek başına kesin kanıt kabul etmek",
+          "İddianın tutarlılığını farklı kayıtlarla sınamak",
+          "Kaynağın tarih ve amacını inceleme dışında bırakmak",
+          "Bir tanığı tüm nüfus için temsilci saymak"
+        ],
+        "dogru": 1,
+        "aciklama": "Bağımsız kayıtlar ve gözlem raporları birlikte incelenince nüfus iddiasının dayanağı daha güvenilir biçimde sınanabilir.",
+        "kazanim": "İTA.8.2.4",
+        "beceri": "kanıt değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-010",
+        "soru": "Bir cepheye gönderilen erzak, yerel grupların birbirinden habersiz talepleri yüzünden aynı noktalarda yığılıyor. Hangi planlama bu sorunu azaltır?",
+        "secenekler": [
+          "Her grubun ayrı stok tutup bağlantısız hareket etmesi",
+          "Erzak sevkiyatının cephelerden tamamen kaldırılması",
+          "İhtiyaçla sevkiyatı ortak bir planda eşgüdümlemek",
+          "Dağıtım kararlarının tesadüfî sıraya bırakılması"
+        ],
+        "dogru": 2,
+        "aciklama": "Ortak ihtiyaç kaydı ve dağıtım planı, aynı kaynakların bir yerde yığılmasını ve başka birliklerin eksik kalmasını önler.",
+        "kazanim": "İTA.8.2.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-011",
+        "soru": "Bir genelge farklı şehirlerde toplantılarda okunup tartışılıyor. Bu etkinlik Millî Mücadele’nin hangi yönünü güçlendirebilir?",
+        "secenekler": [
+          "Yerel sorunları ülke gündeminden uzaklaştırmak",
+          "Yurttaşların ortak karar bilincini geliştirmek",
+          "Kararları yalnız yönetim çevresinde tartışmak",
+          "Bölgeler arası haberleşme kanallarını daraltmak"
+        ],
+        "dogru": 1,
+        "aciklama": "Genelgeler bilgi ve ortak amaç oluşturarak örgütlenmeye zemin hazırlar.",
+        "kazanim": "İTA.8.2.5",
+        "beceri": "iletişim ve süreç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-012",
+        "soru": "Bir kongre dış yönetim altında çözüm aramayı reddedip kararların ülke içinde alınmasını savunuyor. Bu yaklaşım hangi siyasi ilkeyi öne çıkarır?",
+        "secenekler": [
+          "Yabancı yönetimin ülke kararlarını üstlenmesini kabul etmek",
+          "Bölgesel kararları ulusal temsil dışında tutmak",
+          "Siyasi temsilin seçim olmadan belirlenmesini savunmak",
+          "Karar yetkisinin ülke içinde ve millî iradede kalması"
+        ],
+        "dogru": 3,
+        "aciklama": "Dış mandayı reddetmek, ülkenin geleceğine ilişkin kararların bağımsız ve millî iradeyle alınmasını savunur.",
+        "kazanim": "İTA.8.2.5",
+        "beceri": "kavram yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-013",
+        "soru": "Kongreye katılanlar kendi bölgelerindeki işgal ve ihtiyaçları ortak oturumda anlatıyor. Bu temsil biçiminin yararı nedir?",
+        "secenekler": [
+          "Bölgeler arasında bilgi akışını kesmek",
+          "Ortak kararların uygulanmasını engellemek",
+          "Her yöreye ayrı siyasi yönetim kurmak",
+          "Yerel bilgiyi ortak ulusal karara taşımak"
+        ],
+        "dogru": 3,
+        "aciklama": "Yerel temsilcilerin deneyimleri ortak oturumda aktarılınca ulusal kararlar farklı bölgelerin koşullarını dikkate alabilir.",
+        "kazanim": "İTA.8.2.5",
+        "beceri": "temsil yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-014",
+        "soru": "Seçimle oluşacak meclisin toplanması konusunda farklı siyasi temsilciler uzlaşıyor. Bu karar hangi yönü güçlendirir?",
+        "secenekler": [
+          "Yürütme kararlarının seçimden bağımsız kalmasını",
+          "Siyasi görüşlerin meclis dışında tutulmasını",
+          "Meşru temsil ve millî iradenin kurumsallaşmasını",
+          "Yönetim yetkisinin yabancı makamlara aktarılmasını"
+        ],
+        "dogru": 2,
+        "aciklama": "Seçimle oluşan meclis, yönetim kararlarını temsilciler ve millî irade temelinde alma olanağı sağlar.",
+        "kazanim": "İTA.8.2.5; İTA.8.2.6",
+        "beceri": "belge yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-015",
+        "soru": "İstanbul’dan gelen bir haber Anadolu’da yeniden yayımlanırken sansür nedeniyle eksik kalan bölümler açıklanıyor. Bu yayın faaliyeti ne sağlar?",
+        "secenekler": [
+          "Haber akışını ve gelişmelerin yorumlanmasını sürdürür",
+          "Cephedeki komuta görevini gazetelere devreder",
+          "İşgal yönetiminin bilgi üzerindeki tekelini güçlendirir",
+          "Farklı şehirlerde kamuoyu oluşmasını engeller"
+        ],
+        "dogru": 0,
+        "aciklama": "Yeniden yayımlama, sansür ve haberleşme engellerine karşı bilgi dolaşımını sürdürür.",
+        "kazanim": "İTA.8.2.5",
+        "beceri": "basın işlevi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-016",
+        "soru": "Bir barış heyeti görüşmelere başlamadan önce ülke çapında alınmış ortak kararları delegelere sunuyor. Bu belge heyete ne sağlar?",
+        "secenekler": [
+          "Her konuda karşı tarafın önerisini kabul etme zorunluluğu",
+          "Askerî birliklere doğrudan emir verme yetkisi",
+          "Görüşmelerde savunacağı talepler için ortak bir yetki zemini",
+          "Görüşmeleri yapmadan sınırları tek taraflı değiştirme olanağı"
+        ],
+        "dogru": 2,
+        "aciklama": "Ortak kararlar, delegelerin halk adına hangi hedefleri savunacağını belirleyen bir dayanak olur.",
+        "kazanim": "İTA.8.2.6",
+        "beceri": "belge işlevi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-017",
+        "soru": "Bir savaş döneminde Meclis hem kanun çıkarıyor hem uygulamayı takip ediyor. Bu yapı hangi yönetsel kolaylığı sağlayabilir?",
+        "secenekler": [
+          "Yerel temsilcilerin bilgi aktarmasını engellemek",
+          "Kararları tek merkezde alıp uygulamayı izlemek",
+          "Yasaları farklı hükûmetlere uygulattırmak",
+          "Meclis kararlarını yalnız tavsiye olarak bırakmak"
+        ],
+        "dogru": 1,
+        "aciklama": "Yetki ve uygulamanın aynı merkezde toplanması, olağanüstü koşullarda kararların izlenmesini kolaylaştırabilir.",
+        "kazanim": "İTA.8.2.6",
+        "beceri": "kurum yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-018",
+        "soru": "Bir ayaklanma, cepheye gönderilecek malzeme konvoylarının geçişini aksatıyor. Bu örnek iç güvenlikle cephe mücadelesi arasındaki hangi bağı gösterir?",
+        "secenekler": [
+          "Cephe gerisi güvenliğinin ikmali etkilemesi",
+          "İç olayların kaynak akışından bağımsız kalması",
+          "Güvenlik önlemlerinin yalnız sınırı ilgilendirmesi",
+          "İkmalin savaş sonucunu hiç etkilememesi"
+        ],
+        "dogru": 0,
+        "aciklama": "Cephe gerisindeki güvenlik ve ulaşım bozulduğunda asker, malzeme ve iaşe cepheye zamanında ulaşamayabilir.",
+        "kazanim": "İTA.8.2.7",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-019",
+        "soru": "Sevr taslağındaki toprak ve yetki hükümleri uygulanırsa yeni devletin hangi temel olanağı en çok sınırlanır?",
+        "secenekler": [
+          "Yönetim ve sınır kararlarını dış denetime bırakmak",
+          "Kendi sınır ve yönetimi için karar verebilmesi",
+          "Uluslararası ticarete katılıp ürün satabilmek",
+          "Yerel kültür etkinliklerini özgürce düzenleyebilmek"
+        ],
+        "dogru": 1,
+        "aciklama": "Sevr hükümleri sınır ve yönetim kararlarını dış denetime açtığından yeni devletin bağımsız karar alanını daraltıyordu.",
+        "kazanim": "İTA.8.2.8",
+        "beceri": "belge ve sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U2-020",
+        "soru": "Hazırlık döneminde toplantıların yerel katılımdan ülke çapındaki temsil yapısına ilerlemesi neyi gösterir?",
+        "secenekler": [
+          "Askerî zaferlerin hazırlık çalışmalarından önce gelmesi",
+          "İşgallerin kongrelerden önce sona ermesi",
+          "Kararların yalnız başkentte alınması",
+          "Yerel tepkileri ulusal temsile dönüştürmek"
+        ],
+        "dogru": 3,
+        "aciklama": "Hazırlık aşamaları yerel tepkileri ortak karar ve ulusal temsile dönüştürdü.",
+        "kazanim": "İTA.8.2.5; İTA.8.2.6",
+        "beceri": "süreç analizi",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

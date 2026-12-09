@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-inkilap" style="--d:#92400e;--da:#f7eee4">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🌅</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg></span><h1 data-yer="8. Sınıf T.C. İnkılap Tarihi ve Atatürkçülük">Bir Kahraman Doğuyor</h1></div>
       <p>Bir insanın kişiliği nasıl oluşur? Doğduğu şehir, ailesi, okulları, okuduğu kitaplar ve yaşadığı çağ ona neler katar? Mustafa Kemal’in yetiştiği dünyayı tanıyalım.</p>
-      <div class="ybas-alt"><span>25 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>25 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -134,9 +135,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -158,7 +170,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -432,6 +444,323 @@
     ],
     "dogru": 0,
     "aciklama": "Sıra Selanik Askerî Rüştiyesi, Manastır Askerî İdadisi, İstanbul Harp Okulu ve Harp Akademisidir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "ITA8-U1-001",
+        "soru": "Bir tarihçi, Avrupa’daki ayrılıkçı hareketlerle devletler arası rekabeti aynı dönemde inceliyor. Osmanlı için bu gelişmelerin ortak etkisi neydi?",
+        "secenekler": [
+          "Yönetim reformları ve ekonomik büyümenin hızla tamamlanması",
+          "İç bütünlük ve dış siyasal konumun birlikte zorlanması",
+          "Sınır anlaşmazlıklarının ve toplumsal ayrılıkların sona ermesi",
+          "Avrupa rekabetinin Osmanlı toprakları dışına çekilmesi"
+        ],
+        "dogru": 1,
+        "aciklama": "Milliyetçilik iç ayrışmayı, güç rekabeti ise dış baskıyı artırdı.",
+        "kazanim": "İTA.8.1.1",
+        "beceri": "çoklu neden",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-002",
+        "soru": "Aynı dönemde yazılmış iki metinden biri ortak vatandaşlığı, diğeri dinî dayanışmayı çözüm olarak sunuyor. Bu iki önerinin ayrıldığı nokta nedir?",
+        "secenekler": [
+          "Birinin ekonomik, diğerinin askerî birlik önermesi",
+          "Siyasi birliği kuracak ortaklığın farklı tanımlanması",
+          "İkisinin de yalnız Avrupa devletleriyle ittifak kurması",
+          "Birinin meclisi, diğerinin sanayiyi kaldırmayı savunması"
+        ],
+        "dogru": 1,
+        "aciklama": "Ortak vatandaşlık, topluluğu din dışı bir yurttaşlık bağıyla birleştirir; dinî dayanışma ise birlik ölçütünü inanç ortaklığı olarak kurar.",
+        "kazanim": "İTA.8.1.1",
+        "beceri": "fikir akımı yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-003",
+        "soru": "Bir reform tasarısı, Avrupa’daki bilim ve yönetim uygulamalarını inceleyip bunlardan yararlanmayı öneriyor. Tasarının temel yönelimi nedir?",
+        "secenekler": [
+          "Eski kurumları hiçbir değişiklik yapmadan sürdürme",
+          "Siyasi birliği yalnız dinî bağlarla kurma",
+          "Yönetimi etnik kimliklere göre bölümlere ayırma",
+          "Batı kurumlarından yararlanarak yenilenme"
+        ],
+        "dogru": 3,
+        "aciklama": "Batıcılık, Batı’daki kurum ve yöntemlerden yararlanarak devleti yenilemeyi savunan yaklaşımdı.",
+        "kazanim": "İTA.8.1.1",
+        "beceri": "fikir akımı yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-004",
+        "soru": "Bir yazar, Müslüman topluluklar arasında dayanışma kurulmasının devlet bağını güçlendireceğini savunuyor. Bu öneri hangi düşünce çizgisine yakındır?",
+        "secenekler": [
+          "Farklı toplulukları ortak vatandaşlıkta birleştirme",
+          "Avrupa kurumlarını örnek alarak yenilenme",
+          "Müslüman topluluklar arasında ortak dayanışma",
+          "Türk kimliğini siyasi birliğin temeli sayma"
+        ],
+        "dogru": 2,
+        "aciklama": "İslamcılık, Müslüman toplulukların birlik ve dayanışmasını öne çıkarıyordu.",
+        "kazanim": "İTA.8.1.1",
+        "beceri": "fikir akımı yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-005",
+        "soru": "Bir kentte fabrika sayısı artarken kırsaldan ücretli iş arayanlar gelmeye başlıyor. Bu değişimin olası toplumsal sonucu hangisidir?",
+        "secenekler": [
+          "Üretimin küçük aile atölyelerine dönerek kentleri küçültmesi",
+          "Sanayi üretiminin kentlerde ücretli emeği artırması",
+          "Tarım işçilerinin fabrikalara geçişinin durması",
+          "Şehirlerde ücretli çalışma ihtiyacının ortadan kalkması"
+        ],
+        "dogru": 1,
+        "aciklama": "Fabrikalar ücretli iş olanağı sundukça kırsaldan kente göç artabilir; bu da sanayi merkezlerinde işçi nüfusunu büyütür.",
+        "kazanim": "İTA.8.1.1",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-006",
+        "soru": "Makineleşmiş üretimin ardından bazı devletler silah ve demir yolu sanayisine yatırım yapıyor. Bu gelişme güç rekabetini nasıl etkiler?",
+        "secenekler": [
+          "Üretim araçlarının savunma ve ulaşımdan ayrılması",
+          "Askerî dengelerin sanayi gelişiminden bağımsız kalması",
+          "Sanayi üretiminin askerî ve ekonomik güce katkısı",
+          "Demir yolu yatırımlarının dış rekabeti sona erdirmesi"
+        ],
+        "dogru": 2,
+        "aciklama": "Makine üretimi ve demir yolu altyapısı ekonomik kaynakları ve askerî kapasiteyi büyütebilir; bu nedenle sanayi gücü devletler arası rekabeti etkiler.",
+        "kazanim": "İTA.8.1.1",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-007",
+        "soru": "Bir belge can ve mal güvenliği, diğeri meclisli yönetime dönüş üzerinde duruyor. Birlikte okunduklarında hangi tarihsel eğilim görülür?",
+        "secenekler": [
+          "Yönetim yetkisini bütünüyle yerel yöneticilere bırakma",
+          "Hukuk güvencesiyle siyasi katılımı artırma arayışı",
+          "Saltanatı kaldırıp cumhuriyet yönetimine geçme",
+          "Toplumsal hakları sınırlayıp meclisi kapatma"
+        ],
+        "dogru": 1,
+        "aciklama": "Tanzimat ve II. Meşrutiyet farklı tarihlerde, farklı yönleri öne çıkaran yenileşme adımlarıdır.",
+        "kazanim": "İTA.8.1.1",
+        "beceri": "belge karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-008",
+        "soru": "Bir ulaşım şeması, limanları demir yollarıyla iç bölgelere bağlıyor; gazeteler de bu hatları izliyor. Bu ağ neyi kolaylaştırır?",
+        "secenekler": [
+          "İç bölgelerin dış ticaret ve haberlerden kopmasını",
+          "Basının yalnız tek bir şehirde okunmasını",
+          "Bölgeler arasında insan, mal ve haber dolaşımını",
+          "Ulaşımın siyasi ve ekonomik etkileşimi azaltmasını"
+        ],
+        "dogru": 2,
+        "aciklama": "Ulaşım ve basın ağları farklı yerlerdeki ekonomik ve düşünsel gelişmelerin dolaşımını hızlandırabilir.",
+        "kazanim": "İTA.8.1.2",
+        "beceri": "harita ve çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-009",
+        "soru": "Bir imparatorlukta bazı okullar farklı ders programlarıyla çalışıyor. Yönetim ortak bir öğretim standardı kurmak isterse hangi güçlükle karşılaşır?",
+        "secenekler": [
+          "Öğrencilerin okul seçimine gereksinim duymaması",
+          "Bütün okulların aynı kurallarla çalıştığını varsaymak",
+          "Eğitimin toplumsal değişimden etkilenmediğini düşünmek",
+          "Program ve yönetim için ortak bir eşgüdüm kurmak"
+        ],
+        "dogru": 3,
+        "aciklama": "Okullar farklı programlarla çalışıyorsa ortak öğretim standardı için yönetim ve programların eşgüdümlenmesi gerekir.",
+        "kazanim": "İTA.8.1.2",
+        "beceri": "sorun ve çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-010",
+        "soru": "Bir biyografi, askerî derslerin yanında tarih ve edebiyat okumalarını da kaydediyor. Bu birikim hangi beceriyi destekleyebilir?",
+        "secenekler": [
+          "Kararları yalnız teknik kurallara göre vermeyi",
+          "Siyasi gelişmeleri incelemeden yorum yapmayı",
+          "Mesleki öğrenimi diğer alanlardan ayırmayı",
+          "Askerî olayları toplumsal bağlamda yorumlamak"
+        ],
+        "dogru": 3,
+        "aciklama": "Farklı ders ve alanlara ilgi duyması, çok yönlü öğrenme çabasına işaret eder.",
+        "kazanim": "İTA.8.1.2",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-011",
+        "soru": "Bir okul karnesi öğrencinin ders başarısını gösteriyor. Tarihçi bu belgeye dayanarak öğrencinin siyasi görüşü hakkında ne söyleyebilir?",
+        "secenekler": [
+          "Notların öğrencinin bütün düşüncelerini gösterdiği",
+          "Ders başarısı siyasi görüş için ek kanıt gerektirir",
+          "Başarının gelecekteki tercihleri kesin biçimde belirlediği",
+          "Okul kayıtlarının siyasi görüşleri doğrudan doğruladığı"
+        ],
+        "dogru": 1,
+        "aciklama": "Okul başarısı akademik durum için kanıttır; siyasi görüşler için mektup, yazı veya başka döneme uygun kaynaklar gerekir.",
+        "kazanim": "İTA.8.1.2",
+        "beceri": "kanıt sınırı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-012",
+        "soru": "Bir araştırmacı, aynı döneme ait iki gazetenin bir olayı farklı yorumladığını görüyor. En uygun sonraki adım hangisidir?",
+        "secenekler": [
+          "Yazarın görüşünü bağımsız kaynaklarla sınamak",
+          "Gazetelerden birini incelemeden doğru kabul etmek",
+          "Farklı anlatımları aynı anda kesin doğru saymak",
+          "Görüş ayrılığında araştırmayı tümden bırakmak"
+        ],
+        "dogru": 0,
+        "aciklama": "Farklı anlatımlar, kaynakların bakış açısını incelemeyi ve bağımsız kanıtlarla karşılaştırmayı gerektirir.",
+        "kazanim": "İTA.8.1.2; İTA.8.1.3",
+        "beceri": "kaynak eleştirisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-013",
+        "soru": "Bir öğrenci, başka dilde yazılmış siyasi bir metni çeviriden okuyor. Metnin tarihsel anlamını değerlendirirken neyi göz önünde tutmalıdır?",
+        "secenekler": [
+          "Çeviri ve dönem bağlamı metnin yorumunu etkileyebilir",
+          "Yabancı dildeki metinlerin her koşulda tarafsız olması",
+          "Çevirinin yazarın düşüncesini eksiksiz aktarması",
+          "Metnin yazıldığı dönemin anlamı değiştirmemesi"
+        ],
+        "dogru": 0,
+        "aciklama": "Çeviri sözcük seçimleri anlamı etkileyebilir; metin dönemi, yazarı ve amacıyla birlikte değerlendirilmelidir.",
+        "kazanim": "İTA.8.1.3",
+        "beceri": "kaynak değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-014",
+        "soru": "Bir genç, çevresindeki toplumsal bir sorunu gözlemleyip çözüm önerisini arkadaşlarıyla tartışıyor. Bu davranış hangi niteliği gösterir?",
+        "secenekler": [
+          "Sorunları yalnız başkalarının çözmesini beklemeyi",
+          "Farklı görüşleri incelemeden reddetmeyi",
+          "Kişisel başarının dışındaki konulara ilgisiz kalmayı",
+          "Toplumsal sorumluluk alıp düşüncesini paylaşmayı"
+        ],
+        "dogru": 3,
+        "aciklama": "Sorunu belirlemek ve çözüm önerisini paylaşmak, kamusal meselelerle ilgilenme ve girişim alma davranışıdır.",
+        "kazanim": "İTA.8.1.3",
+        "beceri": "kanıttan çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-015",
+        "soru": "Bir askerî ataşenin raporu başka ülkedeki parlamento tartışmalarını ve ordu düzenlemelerini anlatıyor. Araştırmacı bu raporu nasıl kullanmalıdır?",
+        "secenekler": [
+          "Raporu ülkedeki bütün görüşlerin doğrudan kanıtı saymak",
+          "Yalnız askerî bölümleri doğru kabul edip diğerlerini atmak",
+          "Raporu başka kayıtlarla doğrulayıp görev bağlamını gözetmek",
+          "Her gözlemi tarafsız ve eksiksiz bilgi olarak değerlendirmek"
+        ],
+        "dogru": 2,
+        "aciklama": "Ataşe raporu gözlem ve görev konumunu yansıtır; tek başına toplumun tümünü temsil etmez ve başka kayıtlarla sınanmalıdır.",
+        "kazanim": "İTA.8.1.4",
+        "beceri": "kaynak eleştirisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-016",
+        "soru": "Uzak bir cephede merkezden asker ve ikmal göndermek zorlaşınca yerel güçlerle iş birliği kuruluyor. Bu kararın temel nedeni nedir?",
+        "secenekler": [
+          "Ulaşım ve kuvvet kısıtlarına göre savunmayı düzenlemek",
+          "Yerel halkı askerî gelişmelerden tamamen uzak tutmak",
+          "Bölgenin ikmal ihtiyacını ortadan kaldırmak",
+          "Düzenli ordunun bütün cephelerde bulunduğunu varsaymak"
+        ],
+        "dogru": 0,
+        "aciklama": "Uzak cephede ulaşım ve kuvvet kısıtları, mevcut yerel kaynaklarla savunmayı düzenlemeyi gerektiriyordu.",
+        "kazanim": "İTA.8.1.4",
+        "beceri": "durum değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-017",
+        "soru": "Siyasi bir kriz sırasında meclis ve anayasa düzeninin geleceği tartışılıyor. Bu olayları inceleyen öğrenci hangi soruya odaklanmalıdır?",
+        "secenekler": [
+          "Dış ticaret vergilerinin ürün fiyatlarına etkisine",
+          "Okul programlarının kentlere göre değişmesine",
+          "Anayasal kurumların siyasi kriz içindeki rolüne",
+          "Sanayi üretiminin ulaşım ağlarını nasıl etkilediğine"
+        ],
+        "dogru": 2,
+        "aciklama": "1909’daki kriz, anayasal kurumların ve siyasi otoritenin işleyişi çevresinde gelişti.",
+        "kazanim": "İTA.8.1.4",
+        "beceri": "tarihsel yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-018",
+        "soru": "Savaş sonrası göç eden ailelerin barınma ve geçim araması hangi tarihsel etkiyi gösterir?",
+        "secenekler": [
+          "Savaşın aileleri yer değiştirmeye zorlaması",
+          "Savaşın yalnız cephedeki askerleri etkilemesi",
+          "Göç eden ailelerin aynı koşullarda yaşaması",
+          "Toprak kaybının kent yaşamına yansımaması"
+        ],
+        "dogru": 0,
+        "aciklama": "Savaş ve toprak kayıpları sivillerin güvenliği ve yerleşimini etkileyerek göç doğurabilir.",
+        "kazanim": "İTA.8.1.4",
+        "beceri": "sonuç çıkarma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-019",
+        "soru": "Bir yaşam öyküsünde okul, farklı şehirlerdeki gözlemler ve askerî görevler birlikte anlatılıyor. Bu kaynak nasıl okunmalıdır?",
+        "secenekler": [
+          "Tek bir olayın bütün yaşamı belirlediğini ileri sürmek",
+          "Bir şehirdeki gözlemi tüm topluma genellemek",
+          "Mesleki deneyimi eğitimden bütünüyle ayırmak",
+          "Kişilik gelişimini biriken deneyimlerle açıklamak"
+        ],
+        "dogru": 3,
+        "aciklama": "Kişilik gelişimi, farklı dönemlerdeki eğitim ve deneyimlerin birlikte değerlendirilmesini gerektirir.",
+        "kazanim": "İTA.8.1.2; İTA.8.1.4",
+        "beceri": "bütünleştirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U1-020",
+        "soru": "Bir tarihçi anı, okul kaydı ve görev belgesini karşılaştırıp kişilik hakkında çıkarım yapıyor. Bu yöntem neden güçlüdür?",
+        "secenekler": [
+          "Farklı kaynaklarla bir iddiayı karşılaştırıp sınamak",
+          "Tek bir anıyı dönem için yeterli kanıt saymak",
+          "Kaynakların tarihini ve yazarını önemsememek",
+          "Her kaynağın aynı bakış açısını taşıdığını varsaymak"
+        ],
+        "dogru": 0,
+        "aciklama": "Farklı türde kaynakların karşılaştırılması yorumu güçlendirir; kaynakların sınırları yine de gözetilmelidir.",
+        "kazanim": "İTA.8.1.2; İTA.8.1.3; İTA.8.1.4",
+        "beceri": "kanıt değerlendirme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

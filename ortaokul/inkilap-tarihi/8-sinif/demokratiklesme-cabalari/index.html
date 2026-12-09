@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-inkilap" style="--d:#92400e;--da:#f7eee4">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🗳️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg></span><h1 data-yer="8. Sınıf T.C. İnkılap Tarihi ve Atatürkçülük">Demokratikleşme Çabaları</h1></div>
       <p>Bir mecliste herkes aynı görüşte olursa hataları kim fark eder? Yeni kurulan Cumhuriyet hem farklı görüşlere yer açmak hem de kendini korumak istedi.</p>
-      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -118,9 +119,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -141,7 +153,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -415,6 +427,323 @@
     ],
     "dogru": 1,
     "aciklama": "Yeni yönetim henüz yerleşirken liderine saldırı, kurulan düzeni ve istikrarı da tehdit eder."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "ITA8-U5-001",
+        "soru": "Mecliste farklı partiler hükûmet kararlarını sorgulayıp alternatif öneriler sunuyor. Bu işleyiş demokratik denetimi nasıl güçlendirir?",
+        "secenekler": [
+          "Yürütmenin temsilciler önünde hesap vermesini",
+          "Seçimlerde farklı adayların yarışmasını önlemek",
+          "Meclis görüşmelerini yalnız hükûmete açmak",
+          "Yurttaşların siyasi tercihlerinden kaçınmak"
+        ],
+        "dogru": 0,
+        "aciklama": "Çok partili girişimler siyasi katılımı ve yönetimin denetlenmesini geliştirmeyi hedefledi.",
+        "kazanim": "İTA.8.5.1",
+        "beceri": "amaç çıkarımı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-002",
+        "soru": "Bir yönetim hem siyasi görüşlerin temsil edilmesini hem de şiddet eylemlerinin önlenmesini istiyor. Hangi yaklaşım bu iki amacı dengeler?",
+        "secenekler": [
+          "Her eleştiriyi güvenlik tehdidi sayıp yasaklamak",
+          "Şiddeti siyasi katılım yöntemi olarak benimsemek",
+          "Yasal muhalefeti korurken şiddeti engellemek",
+          "Seçimleri durdurup tek gruba yönetim vermek"
+        ],
+        "dogru": 2,
+        "aciklama": "Dönemin yönetimi siyasal çoğulculuğu koruma ve güvenlik sorunlarına yanıt verme arasında kaldı.",
+        "kazanim": "İTA.8.5.1; İTA.8.5.2",
+        "beceri": "ikilem değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-003",
+        "soru": "Farklı dönemlerde birden fazla muhalefet girişiminin yapılması, siyasi sistem açısından hangi arayışı gösterir?",
+        "secenekler": [
+          "Seçim ve Meclis çalışmalarını kalıcı biçimde bitirmek",
+          "Siyasi kararları yalnız yerel yönetime devretmek",
+          "Cumhuriyet kurumlarını bütünüyle ortadan kaldırmak",
+          "Farklı görüşlere siyasi temsil ve denetim sağlamak"
+        ],
+        "dogru": 3,
+        "aciklama": "Farklı tarihlerde yeni parti girişimleri yapılması siyasal çoğulculuk arayışının sürdüğünü gösterir.",
+        "kazanim": "İTA.8.5.1",
+        "beceri": "süreç yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-004",
+        "soru": "Bir ayaklanma ülke genelinde güvenliği bozarken olağanüstü yetkiler içeren kanun çıkarılıyor. Bu karar hangi gerilimi gündeme getirir?",
+        "secenekler": [
+          "Kamu güvenliğini sağlarken temel hakları korumak",
+          "Dış borç ve sanayi yatırımlarını aynı anda yönetmek",
+          "Eğitim programlarını yerel kurallara bırakmak",
+          "Sınır güvenliğiyle ticaret vergisini düzenlemek"
+        ],
+        "dogru": 0,
+        "aciklama": "Kanun, isyan ve güvenlik sorunları ortamında kamu düzenini sağlama amacı taşıdı.",
+        "kazanim": "İTA.8.5.2",
+        "beceri": "amaç-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-005",
+        "soru": "Bir suikast girişimi, cumhurbaşkanını hedef alırken yeni yönetimin kurumlarını da sarsmayı amaçlıyor. Bu olay hangi riski gösterir?",
+        "secenekler": [
+          "Siyasi şiddetin rejim istikrarını da tehdit etmesini",
+          "Siyasi şiddetin yalnız ekonomik sonuç doğurmasını",
+          "Yönetim kurumlarının kişisel güvenlikten etkilenmemesini",
+          "Bir suikast girişiminin seçim sürecini başlatmasını"
+        ],
+        "dogru": 0,
+        "aciklama": "Suikast girişimi, siyasal değişimi şiddet yoluyla gerçekleştirme tehdidini gösterdi.",
+        "kazanim": "İTA.8.5.2",
+        "beceri": "olay yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-006",
+        "soru": "Ekonomik sıkıntıların arttığı bir dönemde yeni bir parti farklı toplumsal kesimlerden destek görüyor. Bu ilgi hangi beklentiyi yansıtabilir?",
+        "secenekler": [
+          "Meclis tartışmalarını sona erdirme ve kararları gizleme isteğini",
+          "Ekonomik politikaları eleştirme ve başka çözüm önerme isteğini",
+          "Bütün kamu hizmetlerini özel kuruluşlara bırakma talebini",
+          "Yurttaşların seçimlere katılmaktan vazgeçme beklentisini"
+        ],
+        "dogru": 1,
+        "aciklama": "Hızlı ilgi, farklı ekonomik ve siyasi beklentilerin temsil edilmek istendiğini düşündürür.",
+        "kazanim": "İTA.8.5.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-007",
+        "soru": "Bir siyasi parti, yerel toplantılarda büyüyen gerilimi denetleyemediği gerekçesiyle faaliyetini sonlandırıyor. Bu kararda hangi kaygı etkili olabilir?",
+        "secenekler": [
+          "Meclis tartışmalarının hukuken sona ermesi",
+          "Seçmenlerin farklı adayları desteklemeyi bırakması",
+          "Parti programının başka ülkeye devredilmesi",
+          "Parti içi gerilimin genel krize dönüşmesi kaygısı"
+        ],
+        "dogru": 3,
+        "aciklama": "Partinin feshi, denetlenemeyen gerilimin daha geniş siyasi krize dönüşmesi kaygısıyla ilişkilendirilebilir.",
+        "kazanim": "İTA.8.5.1; İTA.8.5.2",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-008",
+        "soru": "Bir rejim karşıtı kalkışma girişiminin ardından bölgede güvenlik ve eğitim çalışmalarının artırılması hangi amacı destekler?",
+        "secenekler": [
+          "Siyasi kurumları yerel gruplara devretmeyi",
+          "Toplumsal olayları tarih derslerinden çıkarmayı",
+          "Güvenlik birimlerinin görevini kaldırmayı",
+          "Cumhuriyet düzenini koruma bilincini artırmayı"
+        ],
+        "dogru": 3,
+        "aciklama": "Olay, cumhuriyet ve laiklik karşıtı girişimlerin güvenlik boyutunu gündeme taşıdı.",
+        "kazanim": "İTA.8.5.3",
+        "beceri": "olay yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-009",
+        "soru": "Bir öğrenci, hükûmet politikasını eleştiren her grubu ayaklanmacı olarak nitelendiriyor. Bu yorumdaki temel hata nedir?",
+        "secenekler": [
+          "Siyasi görüşlerin zamanla değişebileceğini kabul etmesi",
+          "Farklı kaynak anlatımlarını karşılaştırması",
+          "Yasal eleştiriyle şiddeti birbirine karıştırması",
+          "Olayları tarih sırasına göre yerleştirmesi"
+        ],
+        "dogru": 2,
+        "aciklama": "Yasal muhalefet ve şiddet içeren rejim karşıtı eylemler farklı olgulardır; özdeşleştirilemez.",
+        "kazanim": "İTA.8.5.1; İTA.8.5.2",
+        "beceri": "kavram ayrımı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-010",
+        "soru": "Bir gazete, parti kapanışını yalnız hükûmet baskısıyla açıklar; parti yazışmaları ise güvenlik kaygılarını da anlatır. Tarihçi ne yapmalıdır?",
+        "secenekler": [
+          "Gazete yorumunu ek kanıt aramadan kesin kabul etmek",
+          "Parti yazışmalarını siyasi olduğu için tümden dışlamak",
+          "Farklı kaynakların iddia dayanaklarını karşılaştırmayı",
+          "Olayın tarihini bilmeden nedenleri belirlemek"
+        ],
+        "dogru": 2,
+        "aciklama": "Tek bir haberin yorumunu bağımsız kaynaklar ve belgelerle sınamak gerekir.",
+        "kazanim": "İTA.8.5.1",
+        "beceri": "kaynak eleştirisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-011",
+        "soru": "Güvenlik amacıyla çıkarılan olağanüstü bir düzenlemeyi değerlendiren tarihçi hangi soruyu da sormalıdır?",
+        "secenekler": [
+          "Uygulamanın hangi tarihte ve ne kadar sürdüğünü belirlemek",
+          "Tasarıyı hazırlayan kurumun yetki alanını araştırmak",
+          "Önlemin hak ve katılım üzerindeki etkisini incelemek",
+          "Kararın bütçede kapladığı yeri hesaplamak"
+        ],
+        "dogru": 2,
+        "aciklama": "Güvenlik gerekçeli önlemler hem amaçları hem temel haklara etkileri bakımından değerlendirilmelidir.",
+        "kazanim": "İTA.8.5.2; İTA.8.5.3",
+        "beceri": "eleştirel değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-012",
+        "soru": "Bir zaman çizelgesinde parti girişimleriyle güvenlik olayları art arda yer alıyor. Bu sıralama hangi analize yardımcı olur?",
+        "secenekler": [
+          "Osmanlı cephelerinin coğrafi dağılımını çıkarmak",
+          "Katılım ve güvenlik tartışmalarını karşılaştırmak",
+          "Reform sonuçlarını uygulama öncesinde kesinleştirmek",
+          "Antlaşmaların imzalanma sırasını belirlemek"
+        ],
+        "dogru": 1,
+        "aciklama": "Bu olayların sıralanması, erken Cumhuriyet dönemindeki siyasi deneme ve güvenlik sorunlarını bağlama yerleştirir.",
+        "kazanim": "İTA.8.5.1; İTA.8.5.2; İTA.8.5.3",
+        "beceri": "kronoloji",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-013",
+        "soru": "Bir yerel rapor olayın küçük bir grupta başladığını, merkezî yazışmalar ise ülke çapında önlem alındığını gösteriyor. Kaynaklar birlikte neyi açıklar?",
+        "secenekler": [
+          "Bütün halkın aynı görüşte olduğunu kanıtlamak",
+          "Olayın yalnız dış güçlerce planlandığını göstermek",
+          "Yerel olayın merkezî tepkiye dönüşmesini açıklamak",
+          "Güvenlik önlemlerinin hiç tartışılmadığını varsaymak"
+        ],
+        "dogru": 2,
+        "aciklama": "Farklı kaynaklar olayın yerel boyutunu ve devletin tepkisini birlikte değerlendirmeyi sağlar.",
+        "kazanim": "İTA.8.5.3",
+        "beceri": "kanıt karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-014",
+        "soru": "Bir siyasi girişimin kısa sürmesi, toplumdaki siyasi katılım isteği hakkında tek başına neyi kanıtlamaz?",
+        "secenekler": [
+          "Girişimin uygun siyasi koşulları bulamadığını",
+          "Toplumun siyasi katılıma hiç ilgi duymadığını",
+          "Parti faaliyetinin kısa süre devam ettiğini",
+          "Ekonomik koşulların değişmeden kaldığını"
+        ],
+        "dogru": 1,
+        "aciklama": "Kısa ömürlü olmaları katılım isteğinin hiç bulunmadığını kanıtlamaz; nedenler ayrıca incelenmelidir.",
+        "kazanim": "İTA.8.5.1",
+        "beceri": "çıkarım sınırı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-015",
+        "soru": "Bir parti programı cumhuriyet yönetimini benimserken hükûmetin vergi politikasını eleştiriyor. Bu örnek hangi ayrımı gösterir?",
+        "secenekler": [
+          "Seçime katılmakla dış politika yönetimini eş tutmak",
+          "Kanuna uymakla Meclisi kapatmayı bir saymak",
+          "Siyasi görüşle mahkeme kararını aynı görmek",
+          "Rejimi benimsemekle hükûmeti eleştirmeyi ayırmak"
+        ],
+        "dogru": 3,
+        "aciklama": "Bir siyasi düzeni benimsemek, o düzen içindeki hükûmet politikalarını eleştirmeye engel değildir.",
+        "kazanim": "İTA.8.5.1",
+        "beceri": "kavram analizi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-016",
+        "soru": "Şiddet olayları gerekçe gösterilerek bütün muhalefet kanalları kapatılırsa hangi siyasi sonuç doğabilir?",
+        "secenekler": [
+          "Seçimlerde seçenek sayısının kendiliğinden artması",
+          "Mecliste politika tartışmalarının güçlenmesi",
+          "Yurttaşların farklı önerilere daha çok ulaşması",
+          "Yasal temsil ve denetim imkânlarının daralmasını"
+        ],
+        "dogru": 3,
+        "aciklama": "Muhalefet kanallarının daralması temsil ve denetim imkânlarını azaltabilir.",
+        "kazanim": "İTA.8.5.1; İTA.8.5.2",
+        "beceri": "sonuç değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-017",
+        "soru": "Bir ayaklanmanın nedenini açıklarken yalnız liderin kararını değil, toplumsal ve ekonomik koşulları da incelemek neden gerekir?",
+        "secenekler": [
+          "Lider kararlarını dönemin koşullarından bağımsız incelemek",
+          "Toplumsal ve ekonomik etkenleri birlikte araştırmak",
+          "Olayı tarih sırasından bağımsız ele almak",
+          "Kaynakları neden araştırmasının dışında bırakmak"
+        ],
+        "dogru": 1,
+        "aciklama": "Siyasi olaylar genellikle lider kararları yanında toplumsal ve kurumsal koşullardan etkilenir.",
+        "kazanim": "İTA.8.5.2",
+        "beceri": "çoklu neden analizi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-018",
+        "soru": "İki grup aynı olay için “düzeni koruma” ifadesini kullanıyor, fakat farklı uygulamaları savunuyor. Tarihçi hangi çıkarımı yapmalıdır?",
+        "secenekler": [
+          "Siyasi terimlerin farklı bakışlarla anlam kazanması",
+          "Aynı terimi kullananların aynı hedefi taşıması",
+          "Belgedeki ifadelerin olayı kesin olarak kanıtlaması",
+          "Görüş ayrılıklarının araştırmayı imkânsız kılması"
+        ],
+        "dogru": 0,
+        "aciklama": "Siyasi kavramların kullanımı, metni üretenlerin bakış açısını yansıtabilir.",
+        "kazanim": "İTA.8.5.2",
+        "beceri": "belge yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-019",
+        "soru": "Cumhuriyet kurumlarına yönelik toplumsal eğitim çalışmalarıyla güvenlik önlemlerini birlikte incelemek ne sağlar?",
+        "secenekler": [
+          "Bütün toplumsal sorunları yalnız yasaklarla açıklamak",
+          "Rejimin dayanak ve tehditlerini birlikte incelemek",
+          "Eğitim politikasını siyasi bağlamdan koparmak",
+          "Güvenlik tartışmalarını kanıtsız sonuçlandırmak"
+        ],
+        "dogru": 1,
+        "aciklama": "Kurumsal ve toplumsal önlemlerle güvenlik tepkileri birlikte değerlendirildiğinde dönem daha dengeli anlaşılır.",
+        "kazanim": "İTA.8.5.3",
+        "beceri": "bütünleştirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U5-020",
+        "soru": "Bir tabloda olayların aktör, gerekçe, yöntem ve sonucu karşılaştırılıyor. Bu tablo hangi düşünme becerisini destekler?",
+        "secenekler": [
+          "Olayların benzer ve farklı yönlerini karşılaştırmayı",
+          "Olay adlarını birbirinden bağımsız ezberlemeyi",
+          "Bir olayı bütün dönemlerin tek nedeni saymayı",
+          "Kaynak değerlendirmesini kronolojinin yerine koymayı"
+        ],
+        "dogru": 0,
+        "aciklama": "Karşılaştırma tablosu, farklı olayların ortak ve ayrışan yönlerini görünür kılar.",
+        "kazanim": "İTA.8.5.1; İTA.8.5.2; İTA.8.5.3",
+        "beceri": "tablo yorumlama",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

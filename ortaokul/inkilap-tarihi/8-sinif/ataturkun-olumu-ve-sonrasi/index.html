@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-inkilap" style="--d:#92400e;--da:#f7eee4">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">📜</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg></span><h1 data-yer="8. Sınıf T.C. İnkılap Tarihi ve Atatürkçülük">Atatürk’ün Ölümü ve Sonrası</h1></div>
       <p>10 Kasım 1938’de bir millet büyük bir kayıp yaşadı. Atatürk’ün eserleri ve düşünceleri sonraki yıllarda neye ışık tuttu? Dünya savaşa giderken Türkiye ne yaptı?</p>
-      <div class="ybas-alt"><span>25 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>25 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -115,9 +116,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -137,7 +149,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -411,6 +423,323 @@
     ],
     "dogru": 3,
     "aciklama": "Atatürk 1938’de öldü; savaş 1939’da başladı; Demokrat Parti Ocak 1946’da kuruldu ve seçim aynı yılın temmuzunda yapıldı."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "ITA8-U7-001",
+        "soru": "Atatürk’ün ölüm haberinin farklı ülkelerde geniş yer bulması, uluslararası basının hangi rolünü gösterir?",
+        "secenekler": [
+          "Bütün ülkelerin aynı yönetim modelini benimsemesini",
+          "Bir liderin dünya kamuoyundaki etkisini görünür kılmasını",
+          "Yabancı gazetelerin tek merkezden yönetilmesini",
+          "Basındaki haberlerin diplomatik ilişkileri sona erdirmesini"
+        ],
+        "dogru": 1,
+        "aciklama": "Farklı ülkelerdeki yayınlar Atatürk’ün uluslararası alanda tanındığını düşündürür.",
+        "kazanim": "İTA.8.7.1",
+        "beceri": "kaynak çıkarımı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-002",
+        "soru": "Bir öğrenci yabancı bir gazetede Atatürk için kullanılan övgü ifadesini araştırma kanıtı olarak alacak. İlk olarak neyi incelemelidir?",
+        "secenekler": [
+          "Yalnızca başlığın punto büyüklüğünü ve sayfa rengini",
+          "Haberi başka gazetelerden kopyalayıp kopyalamadığını",
+          "Yazının tarihini, yazarını ve gazetenin çizgisini",
+          "Gazetenin satış fiyatını ve dağıtım sayısını"
+        ],
+        "dogru": 2,
+        "aciklama": "Tarih ve yayın bağlamı, haberin amacı ve bakışını çözümlemeye yardım eder.",
+        "kazanim": "İTA.8.7.1",
+        "beceri": "kaynak eleştirisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-003",
+        "soru": "Atatürk’ün vefatından sonra yeni cumhurbaşkanının Meclisçe seçilmesi hangi sonucu gösterir?",
+        "secenekler": [
+          "Yönetimin anayasal kurumlar aracılığıyla devam etmesi",
+          "Cumhuriyet yönetiminin kişisel kararla sona ermesi",
+          "Yetkinin seçim dışı bir kuruma bırakılması",
+          "Meclisin devlet başkanını belirleme yetkisini kaybetmesi"
+        ],
+        "dogru": 0,
+        "aciklama": "Cumhurbaşkanının seçilmesi, yönetimin anayasal kurumlar yoluyla sürmesini sağladı.",
+        "kazanim": "İTA.8.7.2",
+        "beceri": "kurum yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-004",
+        "soru": "Geometri terimlerinin Türkçe karşılıklarla açıklanması eğitimde hangi ihtiyaca yanıt verir?",
+        "secenekler": [
+          "Matematik derslerinin okul programından çıkarılmasına",
+          "Yabancı dillerdeki tüm kaynakların yasaklanmasına",
+          "Bilimsel terimlerin ortak anlamının ortadan kaldırılmasına",
+          "Bilimsel terimleri öğrenciler için anlaşılır kılmayı"
+        ],
+        "dogru": 3,
+        "aciklama": "Geometri çalışması, terimleri Türkçeleştirip öğretimi anlaşılır kılma çabasını yansıtır.",
+        "kazanim": "İTA.8.7.3",
+        "beceri": "eser yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-005",
+        "soru": "Nutuk’u tarih araştırmasında kullanan öğrenci hem belgeleri hem yazarın konumunu değerlendiriyor. Bu yaklaşım neden gereklidir?",
+        "secenekler": [
+          "Birincil kanıtı yazarın bakış açısıyla birlikte tartmayı",
+          "Yazarın anlattığı her yargıyı tarafsız kabul etmek",
+          "Eserde geçen olayları başka kaynaklarla karşılaştırmamak",
+          "Kaynağın yazıldığı dönemi araştırma dışında bırakmak"
+        ],
+        "dogru": 0,
+        "aciklama": "Nutuk önemli bir birincil kaynaktır; yazarın bakış açısı ve amacı da değerlendirilmelidir.",
+        "kazanim": "İTA.8.7.3",
+        "beceri": "kaynak değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-006",
+        "soru": "II. Dünya Savaşı yaklaşırken Türkiye, farklı büyük devletlerle ilişkilerini sürdürüp savaşa girmemeye çalıştı. Bu siyasetin önceliği neydi?",
+        "secenekler": [
+          "Bir tarafın bütün savaş hedeflerini koşulsuz benimsemek",
+          "Ordunun savunma görevini tamamen sona erdirmek",
+          "Savaşın Türkiye’ye etkisi olmayacağını ilan etmek",
+          "Ülkenin güvenliğini koruyup savaşa katılımı sınırlamak"
+        ],
+        "dogru": 3,
+        "aciklama": "Türkiye, savaşın yıkıcı etkilerinden uzak kalmak için denge ve tarafsızlık siyaseti izledi.",
+        "kazanim": "İTA.8.7.4",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-007",
+        "soru": "Savaş yıllarında ekmek ve bazı temel ürünler karnelerle dağıtılıyor. Bu uygulamanın ortaya çıkmasında hangi koşul etkilidir?",
+        "secenekler": [
+          "Üretim artınca temel malları serbest pazarda dağıtmak",
+          "Temel ürünleri kıtlıkta dengeli biçimde paylaştırmak",
+          "Temel ürünleri yalnız kent merkezlerinde paylaştırmak",
+          "Kıtlıkta malları önce büyük işletmelere ayırmak"
+        ],
+        "dogru": 1,
+        "aciklama": "Savaş koşulları üretim ve tedariki aksatarak kıtlık ve karne uygulamalarına yol açtı.",
+        "kazanim": "İTA.8.7.4",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-008",
+        "soru": "Büyük bir ordunun uzun süre hazır tutulması genç iş gücünü üretimden çekiyor. Bu durum ekonomide neye yol açabilir?",
+        "secenekler": [
+          "Sanayi üretiminin çalışan olmadan kendiliğinden artması",
+          "Savunma harcamalarının bütçeden çıkarılıp ertelenmesi",
+          "İş gücü ve bütçe kaynaklarının üretime baskı yapması",
+          "Üretim maliyetlerinin bütün sektörlerde düşmesi"
+        ],
+        "dogru": 2,
+        "aciklama": "Seferberlik ve savunma hazırlıkları bütçe ve iş gücü üzerinde yük oluşturdu.",
+        "kazanim": "İTA.8.7.4",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-009",
+        "soru": "Bir verginin benzer gelir düzeyindeki yurttaşlara farklı uygulanması hangi ilke bakımından eleştiri doğurur?",
+        "secenekler": [
+          "Vergi yükünü eşitlik bakımından değerlendirmek",
+          "Savunma harcamalarının yalnız orduda kullanılması",
+          "Dış ticaret kurallarının ortak belirlenmesi",
+          "Yerel yönetimlerin okul açma yetkisi"
+        ],
+        "dogru": 0,
+        "aciklama": "Vergi uygulaması, eşitlik ve ayrımcılık iddiaları bakımından tarihsel kanıtlarla incelenmelidir.",
+        "kazanim": "İTA.8.7.4",
+        "beceri": "eleştirel değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-010",
+        "soru": "Türkiye’nin savaş sonunda Birleşmiş Milletlere katılması hangi dış politika hedefiyle uyumludur?",
+        "secenekler": [
+          "Uluslararası örgütlerden bütünüyle uzaklaşmak",
+          "Savaş sonrası uluslararası düzende yer almak",
+          "Savaş sonrasında yeni topraklar ele geçirmek",
+          "Dış ilişkileri yalnız ikili anlaşmalarla yürütmek"
+        ],
+        "dogru": 1,
+        "aciklama": "BM’ye katılım, savaş sonrası uluslararası iş birliği düzenine dahil olma tercihidir.",
+        "kazanim": "İTA.8.7.4",
+        "beceri": "sonuç çıkarma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-011",
+        "soru": "Bir grup milletvekili Mecliste daha açık tartışma ve hakların uygulanmasını talep ediyor. Bu girişimin önemi nedir?",
+        "secenekler": [
+          "Meclis çalışmalarını bitirip yetkisini kaldırmak",
+          "Seçmenlerin temsil hakkını yasal olarak daraltmak",
+          "Kararları yalnız yürütmenin denetimine bırakmak",
+          "Mecliste açık tartışma ve siyasi denetim istemek"
+        ],
+        "dogru": 3,
+        "aciklama": "Takrir, Meclis içinde daha geniş siyasi tartışma ve denetim taleplerini yansıttı.",
+        "kazanim": "İTA.8.7.5",
+        "beceri": "belge yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-012",
+        "soru": "Seçmenin oyunu başkalarının görebildiği, sayımın ise kapalı yapıldığı bir yöntemde hangi güvence eksik kalır?",
+        "secenekler": [
+          "Oyların seçim kurullarınca sayılabilmesi",
+          "Seçmenin baskı görmeden oy kullanma güvencesi",
+          "Farklı partilerin adaylarla yarışabilmesi",
+          "Sonuçların tutanaklarla kayıt altına alınması"
+        ],
+        "dogru": 1,
+        "aciklama": "Açık oy ve gizli sayım, seçmen tercihinin serbestçe kullanılmasını güvenceleyen yöntem değildi.",
+        "kazanim": "İTA.8.7.5",
+        "beceri": "seçim sistemi analizi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-013",
+        "soru": "Muhalefet partisinin ülke çapında seçime katılması hangi dönüşümü destekler?",
+        "secenekler": [
+          "Yönetim kararlarını seçim dışında almak",
+          "Partileri yasama sürecinden çıkarmak",
+          "Seçmenlerin tercih açıklamasını engellemek",
+          "Seçim ve Mecliste rekabeti güçlendirmek"
+        ],
+        "dogru": 3,
+        "aciklama": "Yeni partinin kurulması, çok partili siyasal yaşama geçiş sürecinin parçasıdır.",
+        "kazanim": "İTA.8.7.5",
+        "beceri": "süreç yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-014",
+        "soru": "Savaş döneminde fiyat, üretim ve karne verileri birlikte inceleniyor. Bu karşılaştırma hangi sonucu değerlendirmeye yardım eder?",
+        "secenekler": [
+          "Sadece devlet yöneticilerinin kişisel tercihlerini",
+          "Cephelerin coğrafi sınırlarını ve yönlerini",
+          "Tedbirlerin arz ve tüketici yaşamına etkisini",
+          "Siyasi partilerin kuruluş tarihlerindeki değişimi"
+        ],
+        "dogru": 2,
+        "aciklama": "Birden çok gösterge, ekonomik kararların üretici ve tüketici üzerindeki etkisini birlikte gösterir.",
+        "kazanim": "İTA.8.7.4",
+        "beceri": "veri değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-015",
+        "soru": "Atatürk’ün askerlik, yurttaşlık, tarih ve geometri alanlarında eser vermesi hangi çıkarımı destekler?",
+        "secenekler": [
+          "Bütün eserlerin aynı tür askerî talimat olması",
+          "Bilimsel içeriklerin yalnız çeviri yoluyla hazırlanması",
+          "Eserlerin farklı bilgi ve eğitim alanlarına yayılması",
+          "Siyasi yaşamın kültürel çalışmalardan ayrı kalması"
+        ],
+        "dogru": 2,
+        "aciklama": "Farklı türde eserler, bilim ve kültür alanlarına da zaman ayırdığını gösterir.",
+        "kazanim": "İTA.8.7.3",
+        "beceri": "kanıtla çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-016",
+        "soru": "Savaş dışı kalmaya çalışan bir devletin aynı zamanda diplomatik görüşmeler yürütmesi neyi gösterir?",
+        "secenekler": [
+          "Tarafsızlığın bütün antlaşmaları geçersiz kıldığını",
+          "Tarafsızlık sürerken dış temasları devam ettirmeyi",
+          "Görüşme yapmanın savaşa girmek anlamına geldiğini",
+          "Dış politikanın yalnız kamuoyuna açıklama olduğunu"
+        ],
+        "dogru": 1,
+        "aciklama": "Tarafsızlık, diplomatik temasları ve güvenlik görüşmelerini sona erdirmedi.",
+        "kazanim": "İTA.8.7.4",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-017",
+        "soru": "Türkiye savaşa doğrudan katılmadığı hâlde seferberlik, kıtlık ve fiyat artışları yaşadı. Bu durum hangi çıkarımı destekler?",
+        "secenekler": [
+          "Savaşın yalnız çatışan ülkeleri etkilediğini",
+          "Tarafsız ülkelerde üretimin değişmediğini",
+          "Kıtlığın sadece askerî kararlardan kaynaklandığını",
+          "Savaşın ekonomik ve toplumsal etkiler yaratmasını"
+        ],
+        "dogru": 3,
+        "aciklama": "Savaşa doğrudan girmemek, ekonomik ve toplumsal etkilerin yaşanmadığı anlamına gelmez.",
+        "kazanim": "İTA.8.7.4",
+        "beceri": "kapsam değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-018",
+        "soru": "Cumhurbaşkanlığının ölüm sonrası Meclis seçimiyle yeni kişiye geçmesi hangi kurumun işleyişini gösterir?",
+        "secenekler": [
+          "Devlet yönetimini kalıtsal biçimde devretmek",
+          "Cumhurbaşkanını seçim olmadan göreve getirmek",
+          "Devlet başkanını anayasal seçimle belirlemek",
+          "Meclis kararlarını yürütmece geçersiz saymak"
+        ],
+        "dogru": 2,
+        "aciklama": "Anayasal seçim, yönetim değişiminin kurumlar yoluyla sürdüğünü gösterir.",
+        "kazanim": "İTA.8.7.2",
+        "beceri": "kurumsal süreklilik",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-019",
+        "soru": "Atatürk’ün ölümünden sonra yaşanan liderlik değişimi, savaş yılları ve çok partili hayata geçiş birlikte inceleniyor. Bu kapsam hangi dönüşümü açıklar?",
+        "secenekler": [
+          "Cumhuriyet kurumlarının yeni koşullara uyum göstermesi",
+          "Osmanlı’nın Birinci Dünya Savaşı cephelerini incelemek",
+          "Lozan’da çözülen bütün sınır sorunlarını sıralamak",
+          "İlk yıllardaki eğitim reformlarını tek başına anlatmak"
+        ],
+        "dogru": 0,
+        "aciklama": "Bu olaylar liderlik değişimi, savaş koşulları ve siyasi çoğulculuğa geçişi aynı zaman çerçevesinde inceletir.",
+        "kazanim": "İTA.8.7.1; İTA.8.7.2; İTA.8.7.4; İTA.8.7.5",
+        "beceri": "kronoloji ve bütünleştirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U7-020",
+        "soru": "Resmî kararlar ve yurttaş günlükleri savaş dönemi ekonomisini farklı anlatıyorsa araştırmacı nasıl ilerlemelidir?",
+        "secenekler": [
+          "Resmî belgeleri yurttaş günlükleriyle karşılaştırmak",
+          "Günlükleri kişisel oldukları için tümden dışlamak",
+          "Resmî kararı toplumsal yaşama doğrudan eşitlemek",
+          "Farklı anlatımları araştırmayı durdurma gerekçesi saymak"
+        ],
+        "dogru": 0,
+        "aciklama": "Resmî belgeler amaç ve kuralları, tanıklıklar ise deneyim ve etkileri gösterebilir.",
+        "kazanim": "İTA.8.7.4",
+        "beceri": "kaynak karşılaştırma",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

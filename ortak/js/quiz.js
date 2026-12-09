@@ -156,8 +156,8 @@
   ciz();
   }
 
-  // Seviye tanımları yalnız 8. sınıf Fen, Matematik ve Türkçe sayfalarında etkinleşir.
-  if (/^\/ortaokul\/(?:fen|matematik|turkce)\/8-sinif\//.test(window.location.pathname) &&
+  // Seviye tanımları yalnız ilgili 8. sınıf ders sayfalarında etkinleşir.
+  if (/^\/ortaokul\/(?:fen|matematik|turkce|inkilap-tarihi)\/8-sinif\//.test(window.location.pathname) &&
       typeof TEST_GRUPLARI !== "undefined" && Array.isArray(TEST_GRUPLARI)) {
     TEST_GRUPLARI.forEach(function (grup) {
       var sorular = grup.sorular || (typeof TEST_SORULARI !== "undefined" ? TEST_SORULARI : null);

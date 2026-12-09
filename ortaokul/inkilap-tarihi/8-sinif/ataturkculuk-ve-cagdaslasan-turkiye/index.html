@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-inkilap" style="--d:#92400e;--da:#f7eee4">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">💡</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg></span><h1 data-yer="8. Sınıf T.C. İnkılap Tarihi ve Atatürkçülük">Atatürkçülük ve Çağdaşlaşan Türkiye</h1></div>
       <p>Savaş kazanıldı. Peki bağımsız bir ülke nasıl güçlenir? Yönetim, hukuk, okul, aile, ekonomi ve sağlıkta neler, neden değişti?</p>
-      <div class="ybas-alt"><span>40 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>40 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -149,9 +150,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -175,7 +187,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -449,6 +461,323 @@
     ],
     "dogru": 0,
     "aciklama": "Sanat eğitimi ve sporun desteklenmesi, çağdaş toplum anlayışının çok yönlü olduğunu gösterir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "ITA8-U4-001",
+        "soru": "Saltanatın kaldırılmasıyla egemenlik hanedandan millete geçti; cumhuriyetin ilanı yönetim biçimini belirledi. Bu iki adımın ortak yönü nedir?",
+        "secenekler": [
+          "Egemenliği millete dayalı kurumlarla yerleştirmek",
+          "Ekonomi kararlarını kamu yatırımlarıyla yönlendirmek",
+          "Hukuku din kurallarından bağımsız uygulamak",
+          "Kamu hizmetlerinde ayrıcalıkları kaldırmak"
+        ],
+        "dogru": 0,
+        "aciklama": "Siyasi düzenlemeler egemenliğin kaynağını ve yönetim biçimini dönüştürdü.",
+        "kazanim": "İTA.8.4.1; İTA.8.4.2",
+        "beceri": "süreç yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-002",
+        "soru": "Farklı türde okullar ayrı kurumlarca ve farklı programlarla yönetiliyor. Eğitim birliği bu yapıda hangi değişikliği hedefler?",
+        "secenekler": [
+          "Okulların her birine ayrı hukuk düzeni tanımayı",
+          "Eğitimi yalnız büyük kentlerde sürdürmeyi",
+          "Öğretmen yetiştirmeyi yerel kararlara bırakmayı",
+          "Okulları ortak yönetim ve programa bağlamak"
+        ],
+        "dogru": 3,
+        "aciklama": "Eğitim birliği, farklı kurumların oluşturduğu ikili yapıyı azaltmayı amaçladı.",
+        "kazanim": "İTA.8.4.3",
+        "beceri": "amaç-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-003",
+        "soru": "Aile ve miras uyuşmazlıklarında yurttaşların tek hukuk düzenine bağlanması hangi toplumsal sonucu destekler?",
+        "secenekler": [
+          "Aile uyuşmazlıklarını ayrı mahkemelerde çözmek",
+          "Toplulukların kendi hukuk kurallarını ayrı uygulaması",
+          "Ortak hukuk ve eşit yurttaşlık haklarını sağlamak",
+          "Hakları meslek ve gelire göre farklılaştırmak"
+        ],
+        "dogru": 2,
+        "aciklama": "Yeni hukuk düzeni yurttaşların hak ve sorumluluklarını laik hukuk temelinde yeniden düzenledi.",
+        "kazanim": "İTA.8.4.3",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-004",
+        "soru": "Takvim ve ölçü birimlerinde ortak standart kullanılması günlük hayatta hangi kolaylığı sağlar?",
+        "secenekler": [
+          "Bölgelerin takvim kullanımını ayrı sürdürmesi",
+          "Ticaret, ulaşım ve kamu işlerinde ortak zaman ve ölçü anlayışı kurmak",
+          "Bilimsel ölçülerin ülkeler arasında uyuşmaması",
+          "Ulaşım saatlerinin ortak düzenlenememesi"
+        ],
+        "dogru": 1,
+        "aciklama": "Ortak standartlar ticaret, ulaşım ve uluslararası ilişkilerde karşılaştırmayı kolaylaştırır.",
+        "kazanim": "İTA.8.4.4",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-005",
+        "soru": "Kadınların yerel ve ulusal siyasi süreçlerde seçmen ve temsilci olabilmesi hangi değişimi gösterir?",
+        "secenekler": [
+          "Siyasi temsilin meslek gruplarıyla sınırlandırılmasını",
+          "Siyasi kararlara katılımı daha geniş kesimlere açmak",
+          "Yurttaşların seçim kararlarından çıkarılmasını",
+          "Temsil yetkisinin yalnız yöneticilere verilmesini"
+        ],
+        "dogru": 1,
+        "aciklama": "Hakların aşamalarla tanınması siyasi katılımın zaman içinde genişlediğini gösterir.",
+        "kazanim": "İTA.8.4.4",
+        "beceri": "süreç yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-006",
+        "soru": "Devlet temel altyapıya yatırım yaparken özel işletmelerin üretim yapmasına da izin veriyor. Bu model hangi yaklaşımı yansıtır?",
+        "secenekler": [
+          "Üretim araçlarının tümünü özel kişilere devretmeyi",
+          "Ekonomik kararları yalnız yabancı şirketlere bırakmayı",
+          "Kamu yatırımıyla özel girişimin birlikte işlemesini",
+          "Özel üretimi bütünüyle yasaklayıp ticareti durdurmayı"
+        ],
+        "dogru": 2,
+        "aciklama": "Devlet yatırımı ile özel girişimin birlikte bulunması karma ekonomi anlayışına işaret eder.",
+        "kazanim": "İTA.8.4.5",
+        "beceri": "veri yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-007",
+        "soru": "Ekonomik kararlar için işçi, çiftçi ve tüccarların görüşlerinin aynı kongrede toplanması hangi ihtiyaca yanıt verir?",
+        "secenekler": [
+          "Tek meslek grubunun bütün kararları alması",
+          "Sanayi yatırımlarının kamu gündeminden çıkarılması",
+          "Ekonomi hedeflerini meslek gruplarıyla tartışmak",
+          "Dış ticaretin ülke içinde tümüyle durdurulması"
+        ],
+        "dogru": 2,
+        "aciklama": "Kongre, ekonomik bağımsızlık ve kalkınma hedeflerine ilişkin görüşleri bir araya getirdi.",
+        "kazanim": "İTA.8.4.5",
+        "beceri": "amaç çıkarımı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-008",
+        "soru": "Yeni alfabenin halka öğretilmesi için yetişkinlere kurslar açılması hangi uygulama ilkesini gösterir?",
+        "secenekler": [
+          "Yasal yeniliğin yaygın eğitimle desteklenmesini",
+          "Okuryazarlık öğretiminin yalnız okullara bırakılmasını",
+          "Eğitimin yetişkinlerden uzak tutulmasını",
+          "Kamu kurumlarının öğretimden çekilmesini"
+        ],
+        "dogru": 0,
+        "aciklama": "Millet Mektepleri yeni alfabeyi halka öğretmek için kurumsal destek sağladı.",
+        "kazanim": "İTA.8.4.3; İTA.8.4.4",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-009",
+        "soru": "Dil ve tarih araştırmaları için uzman kurumlar kurulması kültürel alanda hangi katkıyı sağlar?",
+        "secenekler": [
+          "Araştırmaların süreklilik ve uzmanlıkla yürütülmesini",
+          "Bilimsel çalışmaların yalnız kişisel girişime bırakılmasını",
+          "Tarih ve dil çalışmalarının birbirinden koparılmasını",
+          "Kültür araştırmalarının eğitimden çıkarılmasını"
+        ],
+        "dogru": 0,
+        "aciklama": "Bu kurumlar dil ve tarih alanlarında araştırma ve kültür çalışmalarını destekledi.",
+        "kazanim": "İTA.8.4.6",
+        "beceri": "kurum işlevi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-010",
+        "soru": "Bir sağlık programı sıtmayla mücadele için ilaç, ekip ve çevre düzenlemesini birlikte yürütüyor. Bu yaklaşım neyi gösterir?",
+        "secenekler": [
+          "Hastalıklarla yalnız kişisel tercihle mücadele etmek",
+          "Yerel sağlık bilgisini program dışında bırakmak",
+          "Önleyici çalışmaları tedaviden ayırmak",
+          "Halk sağlığını planlı kamu hizmetiyle korumak"
+        ],
+        "dogru": 3,
+        "aciklama": "Sağlık yatırımları toplum sağlığının devlet politikası içinde ele alındığını gösterir.",
+        "kazanim": "İTA.8.4.7",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-011",
+        "soru": "Yurttaşların yöneticileri belirli aralıklarla oy kullanarak seçmesi hangi siyasi ilkeyi uygulamaya taşır?",
+        "secenekler": [
+          "Ekonomik üretimin kamu kurumlarınca yürütülmesini",
+          "Dini kuralların hukukta tek kaynak olmasını",
+          "Toplumsal sınıflara ayrıcalık tanınmasını",
+          "Egemenliğin halkın temsilcileriyle kullanılmasını"
+        ],
+        "dogru": 3,
+        "aciklama": "Cumhuriyetçilik, egemenliğin millete ait olması ve temsil yoluyla kullanılmasıdır.",
+        "kazanim": "İTA.8.4.1",
+        "beceri": "kavram uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-012",
+        "soru": "Kanunların dinî aidiyete göre değil ortak yurttaşlık kurallarına göre uygulanması hangi düzenleme anlayışını yansıtır?",
+        "secenekler": [
+          "Siyasi kararların kalıtsal yolla verilmesini",
+          "Üretimin tek merkezden yönetilmesini",
+          "Hukuku din kurallarından bağımsız uygulamak",
+          "Yurttaşların farklı hukuki statülerde kalmasını"
+        ],
+        "dogru": 2,
+        "aciklama": "Laiklik, devlet düzeni ve hukukta din kurallarından bağımsızlığı ifade eder.",
+        "kazanim": "İTA.8.4.1",
+        "beceri": "kavram uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-013",
+        "soru": "Aynı kamu hizmetine erişimde meslek ve aile kökenine göre ayrıcalık tanınmaması hangi ilkeye yakındır?",
+        "secenekler": [
+          "Kamu hizmetlerine yalnız belirli meslekleri almak",
+          "Yurttaşlar arasında hukuki ayrıcalığı kaldırmak",
+          "Seçimle yöneticileri belirlemek",
+          "Millî kültür araştırmalarına kamu desteği vermek"
+        ],
+        "dogru": 1,
+        "aciklama": "Halkçılık, ayrıcalıksız ve eşit yurttaşlık anlayışını destekler.",
+        "kazanim": "İTA.8.4.1",
+        "beceri": "kavram uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-014",
+        "soru": "Eğitim ve bilim kurumları yeni gereksinimlere göre yenileniyor, toplumsal yaşamda bu yenilikler uygulanıyor. Hangi ilke öne çıkar?",
+        "secenekler": [
+          "Hukuk kurallarını değişmeden koruma zorunluluğu",
+          "Çağdaşlaşmayı değişen koşullarda sürdürmek",
+          "Kamu hizmetlerini özel girişime bırakma tercihi",
+          "Yönetimin seçimle kurulması ilkesi"
+        ],
+        "dogru": 1,
+        "aciklama": "İnkılapçılık, çağdaşlaşma ve yeniliklerin korunup sürdürülmesini anlatır.",
+        "kazanim": "İTA.8.4.1",
+        "beceri": "kavram uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-015",
+        "soru": "Özel sermaye altyapı kurmaya yetmediğinde devlet demir yolu ve fabrika yatırımı yapıyor. Bu kararın gerekçesi nedir?",
+        "secenekler": [
+          "Özel girişimin tüm faaliyetlerini sona erdirmek",
+          "Ekonomik kaynakları tüketimden tamamen çekmek",
+          "Tarım ve ticaretin gelişmesini önlemek",
+          "Gerekli yatırımları başlatıp üretimi artırmak"
+        ],
+        "dogru": 3,
+        "aciklama": "Devlet yatırımları, sermaye ve altyapı yetersizliğinde sanayileşmeyi başlatmaya yardım etti.",
+        "kazanim": "İTA.8.4.5",
+        "beceri": "neden-sonuç",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-016",
+        "soru": "Bir hukuk reformunun etkisini araştıran öğrenci, aile yaşamı ve çalışma hayatındaki değişimleri de inceliyor. Bu kapsam neden gereklidir?",
+        "secenekler": [
+          "Yasa değişiminin günlük haklara etkisini görmek",
+          "Kanunun tarihini toplumsal sonuçlardan ayrı tutmak",
+          "Mahkeme düzenini tek başına yeterli saymak",
+          "Yurttaş deneyimlerini hukuki incelemeden çıkarmak"
+        ],
+        "dogru": 0,
+        "aciklama": "Hukuki değişikliklerin etkisi, yurttaşların günlük yaşamındaki hak ve ilişkilerde görülür.",
+        "kazanim": "İTA.8.4.3; İTA.8.4.4",
+        "beceri": "etki değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-017",
+        "soru": "Okuma kurslarına katılım yıllar içinde artıyor, ancak bazı bölgelerde okuryazarlık oranı düşük kalıyor. Veriler hangi yorumu destekler?",
+        "secenekler": [
+          "Erişim artarken bölgesel farkların sürmesi",
+          "Bütün yurttaşların aynı düzeye ulaştığı",
+          "Kursların okuryazarlığa hiç katkı vermediği",
+          "Eğitim ihtiyacının her bölgede bittiği"
+        ],
+        "dogru": 0,
+        "aciklama": "Artış, eğitim çalışmalarının erişiminin genişlediğini düşündürür; tek başına herkesin okuryazar olduğunu kanıtlamaz.",
+        "kazanim": "İTA.8.4.3; İTA.8.4.4",
+        "beceri": "grafik yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-018",
+        "soru": "Bir reform için kanun çıkarılıyor, kurumlar kuruluyor ve halka uygulama öğretiliyor. Bu adımların birlikte yürütülmesi neyi sağlar?",
+        "secenekler": [
+          "Kanunları toplumsal etkiden bağımsız uygulamak",
+          "Kurumları yasal dayanak olmadan işletmek",
+          "Yeniliğin eğitim ve kurumlarla yaygınlaşması",
+          "Eğitim çalışmalarını reformdan ayrı yürütmek"
+        ],
+        "dogru": 2,
+        "aciklama": "Reformların yerleşmesi için kurumsal uygulama ve toplumsal öğrenme gerekebilir.",
+        "kazanim": "İTA.8.4.8; İTA.8.4.9",
+        "beceri": "süreç yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-019",
+        "soru": "Gençlere bağımsızlık ve cumhuriyet düzenini koruma sorumluluğu verilmesi hangi yurttaşlık anlayışını destekler?",
+        "secenekler": [
+          "Yönetim sorumluluğunu yalnız seçilmişlere bırakmak",
+          "Gençleri kamusal konulardan uzak tutmak",
+          "Bağımsızlığı yalnız geçmiş kuşaklarla sınırlamak",
+          "Cumhuriyeti kuşakların ortak sorumluluğu saymak"
+        ],
+        "dogru": 3,
+        "aciklama": "Metin, genç kuşakların bağımsızlık ve cumhuriyet düzenini koruma sorumluluğunu vurgular.",
+        "kazanim": "İTA.8.4.9",
+        "beceri": "metin yorumu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "ITA8-U4-020",
+        "soru": "Bir tarihçi reformu incelerken önce hedefini, sonra uygulamayı ve toplumsal sonucu karşılaştırıyor. Bu yöntem hangi değerlendirmeyi sağlar?",
+        "secenekler": [
+          "Bir reformun adını tek başına yeterli kanıt saymayı",
+          "Hedeflenen değişimle yaşanan sonucu karşılaştırmak",
+          "Bütün sonuçları uygulama öncesinde kesinleştirmeyi",
+          "Toplumsal koşulları araştırma dışında bırakmayı"
+        ],
+        "dogru": 1,
+        "aciklama": "Amaç ve sonuçları ayırmak, reformların etkisini daha tutarlı değerlendirmeyi sağlar.",
+        "kazanim": "İTA.8.4.8; İTA.8.4.9",
+        "beceri": "kanıt temelli değerlendirme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>
