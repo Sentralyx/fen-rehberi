@@ -11,7 +11,7 @@
   var topluGeriBildirim = /^\/ortaokul\/teknoloji-ve-tasarim\/8-sinif\//.test(window.location.pathname);
   var bekleyenGeriBildirim;
   // Matematik sayfaları kesir ve şekil içeren, üretici tarafından hazırlanmış HTML verir (TEST_HTML)
-  var htmlModu = typeof TEST_HTML !== "undefined" && TEST_HTML;
+  var htmlModu = typeof ayarlar.html === "boolean" ? ayarlar.html : (typeof TEST_HTML !== "undefined" && TEST_HTML);
   function metinYaz(el, deger) { if (htmlModu) el.innerHTML = deger; else el.textContent = deger; }
 
   // Üst kısım: ilerleme çubuğu ve sayaç
@@ -156,8 +156,8 @@
   ciz();
   }
 
-  // Seviye tanımları yalnız 8. sınıf Fen sayfalarında etkinleşir.
-  if (/^\/ortaokul\/fen\/8-sinif\//.test(window.location.pathname) &&
+  // Seviye tanımları yalnız 8. sınıf Fen, Matematik ve Türkçe sayfalarında etkinleşir.
+  if (/^\/ortaokul\/(?:fen|matematik|turkce)\/8-sinif\//.test(window.location.pathname) &&
       typeof TEST_GRUPLARI !== "undefined" && Array.isArray(TEST_GRUPLARI)) {
     TEST_GRUPLARI.forEach(function (grup) {
       var sorular = grup.sorular || (typeof TEST_SORULARI !== "undefined" ? TEST_SORULARI : null);

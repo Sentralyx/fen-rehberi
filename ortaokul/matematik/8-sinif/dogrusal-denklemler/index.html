@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">📈</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf Matematik">Doğrusal Denklemler</h1></div>
       <p>Her hafta aynı miktar para biriktirirsen paran nasıl artar? Bu düzenli değişimi tablo, denklem ve düz bir çizgiyle anlatabilirsin.</p>
-      <div class="ybas-alt"><span>45 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>45 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -141,9 +142,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -163,7 +175,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -437,6 +449,323 @@
     ],
     "dogru": 2,
     "aciklama": "Alçalan doğruların eğimi negatiftir: −5 ve −2. Büyüklüğü |−5| daha büyük olan daha diktir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "M8-DD-001",
+        "soru": "Bir taksi açılış için 45 TL, her kilometre için 18 TL ücret alıyor. Yolculuk ücreti 189 TL ise kaç kilometre gidilmiştir?",
+        "secenekler": [
+          "9",
+          "7",
+          "6",
+          "8"
+        ],
+        "dogru": 3,
+        "aciklama": "18x+45=189 → 18x=144 → x=8 km.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-002",
+        "soru": "3(x−2)=2x+7 denkleminin çözümü kaçtır?",
+        "secenekler": [
+          "11",
+          "13",
+          "15",
+          "9"
+        ],
+        "dogru": 1,
+        "aciklama": "3x−6=2x+7. Her iki taraftan 2x çıkarıp 6 ekleyince x=13 bulunur.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "denklem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-003",
+        "soru": "4x−9=31 denklemini sağlayan x değeri hangisidir?",
+        "secenekler": [
+          "x=9",
+          "x=11",
+          "x=−10",
+          "x=10"
+        ],
+        "dogru": 3,
+        "aciklama": "4x−9=31 → 4x=40 → x=10.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "modelleme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-004",
+        "soru": "Bir doğru (1, 3) ve (4, 9) noktalarından geçiyor. Bu doğrunun eğim değeri kaçtır?",
+        "secenekler": [
+          "1",
+          "6",
+          "2",
+          "3"
+        ],
+        "dogru": 2,
+        "aciklama": "Eğim=(9−3)/(4−1)=6/3=2.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "eğim hesaplama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-005",
+        "soru": "Bir doğrusal ilişkide x=0 iken y=5, x=2 iken y=11 oluyor. İlişki y=mx+b biçimindeyse m ve b kaçtır?",
+        "secenekler": [
+          "m=5, b=3",
+          "m=6, b=5",
+          "m=3, b=11",
+          "m=3, b=5"
+        ],
+        "dogru": 3,
+        "aciklama": "x=0 için b=5. Eğim m=(11−5)/(2−0)=3. Denklem y=3x+5’tir.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "tablo yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-006",
+        "soru": "y=−2x+6 doğrusunun x eksenini kestiği noktada x kaçtır?",
+        "secenekler": [
+          "3",
+          "0",
+          "6",
+          "−3"
+        ],
+        "dogru": 0,
+        "aciklama": "x ekseninde y=0 olur: 0=−2x+6 → 2x=6 → x=3.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "grafik yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-007",
+        "soru": "Bir doğru üzerinde (1, 4) ve (5, 12) noktaları bulunuyor. Doğrunun eğimi kaçtır?",
+        "secenekler": [
+          "8",
+          "2",
+          "4",
+          "1"
+        ],
+        "dogru": 1,
+        "aciklama": "Eğim=(y₂−y₁)/(x₂−x₁)=(12−4)/(5−1)=8/4=2.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "eğim",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-008",
+        "soru": "Bir su deposunda başlangıçta 120 L su vardır ve her dakika 8 L su boşaltılıyor. t dakika sonraki su miktarını veren ifade hangisidir?",
+        "secenekler": [
+          "120+8t",
+          "120−8t",
+          "8−120t",
+          "8t−120"
+        ],
+        "dogru": 1,
+        "aciklama": "Başlangıç miktarı 120 L’dir; her dakika 8 L azaldığı için V=120−8t olur.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "modelleme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-009",
+        "soru": "y=3x−4 doğrusunun eğimi ve y eksenini kestiği değer sırasıyla hangisidir?",
+        "secenekler": [
+          "3 ve −4",
+          "3 ve 4",
+          "−4 ve 3",
+          "−3 ve −4"
+        ],
+        "dogru": 0,
+        "aciklama": "y=mx+b biçiminde eğim m, y ekseni kesişimi b’dir. Burada m=3, b=−4.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "grafik okuma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-010",
+        "soru": "x=4 doğrusu için aşağıdakilerden hangisi doğrudur?",
+        "secenekler": [
+          "Yatay; eğimi sıfırdır.",
+          "Yatay ve y eksenine paraleldir.",
+          "Düşey; eğimi tanımsızdır.",
+          "Düşey ve orijinden geçer."
+        ],
+        "dogru": 2,
+        "aciklama": "x=4 doğrusu tüm noktalarında x koordinatı 4 olan düşey doğrudur ve eğimi tanımsızdır.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "grafik yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-011",
+        "soru": "Bir spor salonunda üyelik 250 TL, her ders için 35 TL’dir. Toplam 495 TL ödeyen kişi kaç ders almıştır?",
+        "secenekler": [
+          "6",
+          "5",
+          "8",
+          "7"
+        ],
+        "dogru": 3,
+        "aciklama": "250+35x=495 → 35x=245 → x=7 ders.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-012",
+        "soru": "2(3x+1)=5x+10 denkleminin çözümü kaçtır?",
+        "secenekler": [
+          "8",
+          "6",
+          "12",
+          "10"
+        ],
+        "dogru": 0,
+        "aciklama": "6x+2=5x+10. Her iki taraftan 5x ve 2 çıkarılır: x=8.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "denklem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-013",
+        "soru": "Aşağıdaki tablodaki x ve y değerleri doğrusal bir ilişki göstermektedir: (0,−2), (2,4), (4,10). y=mx+b denkleminde b kaçtır?",
+        "secenekler": [
+          "b = +6",
+          "b = −2",
+          "b = +2",
+          "b = +3"
+        ],
+        "dogru": 1,
+        "aciklama": "x=0 iken y=b olduğundan b=−2. Artışlar da x başına 3’tür; denklem y=3x−2.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "tablo yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-014",
+        "soru": "y=−3x+2 doğrusu x arttıkça nasıl değişir?",
+        "secenekler": [
+          "Aşağı doğru azalır; eğim negatiftir.",
+          "Düşeydir; eğim tanımsızdır.",
+          "Yataydır; eğim sıfırdır.",
+          "Yukarı doğru yükselir; eğim pozitiftir."
+        ],
+        "dogru": 0,
+        "aciklama": "x katsayısı −3 olduğu için eğim negatiftir; x arttıkça y azalır.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "grafik yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-015",
+        "soru": "Bir doğru orijinden ve (4, 10) noktasından geçiyor. Bu doğrunun denklemi hangisidir?",
+        "secenekler": [
+          "y=4x+10",
+          "y=10x+4",
+          "y=2,5x",
+          "y=x+6"
+        ],
+        "dogru": 2,
+        "aciklama": "Eğim=10/4=2,5 ve doğru orijinden geçtiği için sabit terim 0’dır: y=2,5x.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "denklem kurma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-016",
+        "soru": "Bir baskı makinesi 5 dakikada 32 sayfa, 8 dakikada 50 sayfa basıyor. Sayfa sayısı p ile süre t arasındaki doğrusal ilişkide dakikadaki artış kaç sayfadır?",
+        "secenekler": [
+          "6",
+          "8",
+          "7",
+          "5"
+        ],
+        "dogru": 0,
+        "aciklama": "Değişim oranı (50−32)/(8−5)=18/3=6 sayfa/dakikadır.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "veri yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-017",
+        "soru": "Bir fatura, sabit 40 TL bedel ile kullanılan her m³ su için 12 TL’den oluşuyor. 9 m³ kullanımın bedeli kaç TL’dir?",
+        "secenekler": [
+          "128",
+          "148",
+          "108",
+          "168"
+        ],
+        "dogru": 1,
+        "aciklama": "Toplam=40+12·9=40+108=148 TL.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-018",
+        "soru": "−4x+7=23 denkleminin çözümü kaçtır?",
+        "secenekler": [
+          "4",
+          "−3",
+          "3",
+          "−4"
+        ],
+        "dogru": 3,
+        "aciklama": "−4x+7=23 → −4x=16 → x=−4.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "denklem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-019",
+        "soru": "2x+3y=12 doğrusu üzerinde x=3 olan noktanın y koordinatı kaçtır?",
+        "secenekler": [
+          "1",
+          "4",
+          "2",
+          "3"
+        ],
+        "dogru": 2,
+        "aciklama": "x=3 yazılır: 6+3y=12 → 3y=6 → y=2.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DD-020",
+        "soru": "Aynı doğrusal ilişkide x 2 artınca y 10 azalıyor. Doğrunun eğimi kaçtır?",
+        "secenekler": [
+          "−2",
+          "5",
+          "−5",
+          "2"
+        ],
+        "dogru": 2,
+        "aciklama": "Eğim=Δy/Δx=−10/2=−5.",
+        "kazanim": "M.8.2.2.1–M.8.2.2.6",
+        "beceri": "eğim",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

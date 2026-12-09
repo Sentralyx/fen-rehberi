@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🔁</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf Matematik">Dönüşüm Geometrisi</h1></div>
       <p>Bir halının kenarındaki motif defalarca tekrarlanır; bir kelebeğin iki kanadı ayna görüntüsü gibidir. Bu hareketlerin adı öteleme ve yansımadır.</p>
-      <div class="ybas-alt"><span>25 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>25 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -122,9 +123,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -143,7 +155,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -417,6 +429,323 @@
     ],
     "dogru": 0,
     "aciklama": "Geriye git: 2 aşağı → (−1, 2); x eksenine göre yansıt → (−1, −2)."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "M8-DG-001",
+        "soru": "A(−2, 5) noktası 4 birim sağa ve 3 birim aşağı öteleniyor. Görüntüsü hangisidir?",
+        "secenekler": [
+          "(2,2)",
+          "(2,8)",
+          "(−6,2)",
+          "(−2,2)"
+        ],
+        "dogru": 0,
+        "aciklama": "Sağa 4: x=−2+4=2. Aşağı 3: y=5−3=2. Görüntü (2,2)’dir.",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "koordinat dönüşümü",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-002",
+        "soru": "P(3,−4) noktası y eksenine göre yansıtılıyor. Görüntüsü hangisidir?",
+        "secenekler": [
+          "(−3,+4)",
+          "(+3,−4)",
+          "(+3,+4)",
+          "(−3,−4)"
+        ],
+        "dogru": 3,
+        "aciklama": "Y eksenine göre yansımada x koordinatının işareti değişir, y aynı kalır: (−3,−4).",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "yansıma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-003",
+        "soru": "A(−5, 2) noktası x eksenine göre yansıtılıp sonra 3 birim yukarı öteleniyor. Görüntüsü hangisidir?",
+        "secenekler": [
+          "(−5,5)",
+          "(5,1)",
+          "(−5,1)",
+          "(5,−5)"
+        ],
+        "dogru": 2,
+        "aciklama": "Önce x eksenine yansıma: (−5,−2). Sonra 3 birim yukarı: (−5,1).",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "ardışık dönüşüm",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-004",
+        "soru": "Bir şekil 6 birim sola öteleniyor. Her noktanın koordinatlarında hangi değişiklik yapılır?",
+        "secenekler": [
+          "y’den 6 çıkarılır, x değişmez.",
+          "x’ten 6 çıkarılır, y değişmez.",
+          "x’e 6 eklenir, y değişmez.",
+          "x ve y’den 6 çıkarılır."
+        ],
+        "dogru": 1,
+        "aciklama": "Sola ötelemede x koordinatı 6 azalır; y koordinatı aynı kalır.",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "öteleme kuralı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-005",
+        "soru": "A(4,−1) noktası orijine göre yansıtılıyor. Görüntüsü hangisidir?",
+        "secenekler": [
+          "(−4,1)",
+          "(−4,−1)",
+          "(1,−4)",
+          "(4,1)"
+        ],
+        "dogru": 0,
+        "aciklama": "Orijine göre yansımada her iki koordinatın işareti değişir: (−4,1).",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "yansıma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-006",
+        "soru": "Bir üçgenin tüm köşeleri 2 birim sağa öteleniyor. Üçgenin çevresi nasıl değişir?",
+        "secenekler": [
+          "Kenar uzunlukları kısalır, çevre azalır.",
+          "Kenar uzunlukları artar, çevre büyür.",
+          "Kenar uzunlukları ve çevre aynı kalır.",
+          "Kenarlar aynı kalır ama çevre iki kat olur."
+        ],
+        "dogru": 2,
+        "aciklama": "Öteleme şeklin boyutlarını ve kenar uzunluklarını değiştirmez; yalnız konumunu değiştirir.",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "özellik yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-007",
+        "soru": "Bir motifin A(−2, 3) köşesi önce x eksenine göre yansıtılıyor, ardından 4 birim sağa ve 1 birim yukarı öteleniyor. Son konumu hangisidir?",
+        "secenekler": [
+          "(2,−2)",
+          "(−2,4)",
+          "(−6,−2)",
+          "(2,−4)"
+        ],
+        "dogru": 0,
+        "aciklama": "x eksenine yansıma (−2,−3) verir. 4 sağa ve 1 yukarı: (−2+4,−3+1)=(2,−2).",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "ardışık dönüşüm",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-008",
+        "soru": "Bir motifin K(3,−2) noktası önce y=x doğrusuna göre yansıtılıyor, sonra 1 birim sola öteleniyor. Görüntüsü hangisidir?",
+        "secenekler": [
+          "(2,3)",
+          "(−2,−3)",
+          "(−3,2)",
+          "(−3,3)"
+        ],
+        "dogru": 3,
+        "aciklama": "y=x doğrusuna göre yansımada (3,−2)→(−2,3). Bir birim sola ötelenince (−3,3) olur.",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "ardışık dönüşüm",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-009",
+        "soru": "Bir doğruya göre yansımada şekil için aşağıdakilerden hangisi korunur?",
+        "secenekler": [
+          "Çevresi iki katına çıkar; alan aynı kalır.",
+          "Kenar ve açı ölçüleri değişmeden kalır.",
+          "Alanı sıfıra iner; çevre korunur.",
+          "Kenarlar iki katına çıkar; açılar sabit kalır."
+        ],
+        "dogru": 1,
+        "aciklama": "Yansıma bir izometridir: uzaklıklar, açı ölçüleri, çevre ve alan korunur; şekil doğrunun öteki tarafında ters yönlenir.",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "yansıma özellikleri",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-010",
+        "soru": "Koordinat düzlemindeki bir şekil 3 birim yukarı öteleniyor. Nokta (x,y) hangi görüntüye gider?",
+        "secenekler": [
+          "(x−3,y)",
+          "(x,y+3)",
+          "(x+3,y)",
+          "(x,y−3)"
+        ],
+        "dogru": 1,
+        "aciklama": "Yukarı öteleme y koordinatını 3 artırır; x değişmez.",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "öteleme kuralı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-011",
+        "soru": "C(−2,−6) noktasının y eksenine göre yansıması hangisidir?",
+        "secenekler": [
+          "(2,6)",
+          "(−6,−2)",
+          "(2,−6)",
+          "(−2,6)"
+        ],
+        "dogru": 2,
+        "aciklama": "Y eksenine göre yansımada yalnız x işaret değiştirir: (2,−6).",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "koordinat dönüşümü",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-012",
+        "soru": "Bir şeklin x eksenine göre yansıması ve ardından tekrar x eksenine göre yansıması yapılırsa sonuç ne olur?",
+        "secenekler": [
+          "Şekil 2 birim aşağı ötelenmiş olur.",
+          "Şeklin bütün ölçüleri iki katına çıkar.",
+          "Şekil başlangıç konumuna geri döner.",
+          "Şekil y eksenine göre yansımış olarak kalır."
+        ],
+        "dogru": 2,
+        "aciklama": "Aynı doğruya göre iki kez yansıtma başlangıç konumunu verir; işaret değişikliği ikinci yansımada geri alınır.",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "ardışık dönüşüm",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-013",
+        "soru": "D(5,3) noktasının x eksenine göre yansıması ve sonra 2 birim aşağı ötelenmesiyle ulaşılan nokta hangisidir?",
+        "secenekler": [
+          "(5,−5)",
+          "(5,1)",
+          "(−5,−5)",
+          "(−5,1)"
+        ],
+        "dogru": 0,
+        "aciklama": "x eksenine yansıma (5,−3); 2 aşağı öteleme y’yi 2 azaltır: (5,−5).",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "ardışık dönüşüm",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-014",
+        "soru": "Bir motifte her parça önce 4 birim sağa öteleniyor, sonra y eksenine göre yansıtılıyor. Başlangıç noktası A(−1,2) ise son görüntü nedir?",
+        "secenekler": [
+          "(3,2)",
+          "(5,2)",
+          "(−5,2)",
+          "(−3,2)"
+        ],
+        "dogru": 3,
+        "aciklama": "Önce öteleme: (−1+4,2)=(3,2). Sonra y eksenine yansıma: (−3,2).",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "ardışık dönüşüm",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-015",
+        "soru": "Bir nokta y= x doğrusuna göre yansıtılıyor. (2,−5) noktası hangi koordinata gider?",
+        "secenekler": [
+          "(−2,5)",
+          "(5,−2)",
+          "(2,5)",
+          "(−5,2)"
+        ],
+        "dogru": 3,
+        "aciklama": "y=x doğrusuna göre yansımada koordinatların yeri değişir: (x,y)→(y,x). Sonuç (−5,2).",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "yansıma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-016",
+        "soru": "Bir şekil önce 2 birim sola, sonra 5 birim sağa öteleniyor. Başlangıç noktasına göre net öteleme hangisidir?",
+        "secenekler": [
+          "7 birim sola",
+          "3 birim sağa",
+          "3 birim sola",
+          "7 birim sağa"
+        ],
+        "dogru": 1,
+        "aciklama": "Net yatay değişim −2+5=+3 birimdir; sonuç 3 birim sağa ötelemedir.",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "bileşik öteleme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-017",
+        "soru": "E(−4,1) noktası önce orijine göre yansıtılıyor, sonra 3 birim aşağı öteleniyor. Görüntü hangisidir?",
+        "secenekler": [
+          "(−1,4)",
+          "(4,−4)",
+          "(−4,−2)",
+          "(4,4)"
+        ],
+        "dogru": 1,
+        "aciklama": "Orijine göre yansıma (4,−1); 3 aşağı öteleme (4,−4) verir.",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "ardışık dönüşüm",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-018",
+        "soru": "Yansıma ekseni bir şeklin tam ortasından geçiyor ve şeklin bir parçası eksene göre diğer parçanın görüntüsü oluyor. Şeklin hangi özelliği vardır?",
+        "secenekler": [
+          "Öteleme simetrisi",
+          "Dönme simetrisi zorunludur",
+          "Benzerlik oranı 2’dir",
+          "Yansıma simetrisi"
+        ],
+        "dogru": 3,
+        "aciklama": "Bir doğruya göre iki taraf birbirinin yansımasıysa bu doğru simetri eksenidir; şekil yansıma simetrisine sahiptir.",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "simetri",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-019",
+        "soru": "A(−2,3) noktası önce 4 birim sağa öteleniyor, sonra x eksenine göre yansıtılıyor. Sonuç nedir?",
+        "secenekler": [
+          "(2,−3)",
+          "(−6,−3)",
+          "(2,3)",
+          "(−6,3)"
+        ],
+        "dogru": 0,
+        "aciklama": "Öteleme (2,3) verir. x eksenine yansıtınca y işareti değişir: (2,−3).",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "ardışık dönüşüm",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-DG-020",
+        "soru": "Bir şeklin y eksenine göre yansıması, şeklin alanı A ise görüntünün alanı için ne söylenir?",
+        "secenekler": [
+          "2A olur.",
+          "A/2 olur.",
+          "Aynı A kalır.",
+          "Şekle göre hesaplanamaz."
+        ],
+        "dogru": 2,
+        "aciklama": "Yansıma uzunlukları ve alanı korur; alan değişmeden A kalır.",
+        "kazanim": "M.8.3.2.1–M.8.3.2.3",
+        "beceri": "özellik yorumlama",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

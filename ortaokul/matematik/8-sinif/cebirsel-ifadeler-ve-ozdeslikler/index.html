@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">✖️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf Matematik">Cebirsel İfadeler ve Özdeşlikler</h1></div>
       <p>47 × 53 işlemini zihinden yapabilir misin? Özdeşlikler bu tür hesapları kısaltır ve cebirsel ifadeleri farklı biçimlerde yazmanı sağlar.</p>
-      <div class="ybas-alt"><span>35 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>35 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -136,9 +137,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -158,7 +170,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -432,6 +444,323 @@
     ],
     "dogru": 0,
     "aciklama": "Katsayı, işaretiyle birlikte −6’dır. 2 ise üstür."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "M8-CEB-001",
+        "soru": "Bir dikdörtgenin kenarları x+3 ve 2x cm’dir. Alanını veren cebirsel ifade hangisidir?",
+        "secenekler": [
+          "2x + 6x",
+          "2x² + 6",
+          "2x² + 6x",
+          "2x² + 3x"
+        ],
+        "dogru": 2,
+        "aciklama": "Alan=(x+3)(2x)=2x²+6x.",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "modelleme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-002",
+        "soru": "(x+5)² özdeş açılımı hangisidir?",
+        "secenekler": [
+          "x² + 10x + 25",
+          "x² + 10x + 15",
+          "x² + 5x + 25",
+          "x² + 5x + 15"
+        ],
+        "dogru": 0,
+        "aciklama": "(a+b)²=a²+2ab+b². Burada a=x, b=5: x²+10x+25.",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "özdeşlik",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-003",
+        "soru": "(2a−3)² ifadesinin eşiti hangisidir?",
+        "secenekler": [
+          "2a²−12a+9",
+          "4a²−6a+9",
+          "4a²−12a+9",
+          "4a²−9"
+        ],
+        "dogru": 2,
+        "aciklama": "(u−v)²=u²−2uv+v². (2a)²−2·2a·3+3²=4a²−12a+9.",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "özdeşlik",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-004",
+        "soru": "x²−49 ifadesinin çarpanlara ayrılmış biçimi hangisidir?",
+        "secenekler": [
+          "(x+7)²",
+          "(x−7)(x+7)",
+          "(x−7)²",
+          "(x−49)(x+1)"
+        ],
+        "dogru": 1,
+        "aciklama": "İki kare farkı: x²−7²=(x−7)(x+7).",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "çarpanlara ayırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-005",
+        "soru": "6x²+9x ifadesinde ortak çarpan parantezine alma sonucu hangisidir?",
+        "secenekler": [
+          "9x(2x+1)",
+          "3x(2x+3)",
+          "3(2x²+3x)",
+          "x(6x+9x)"
+        ],
+        "dogru": 1,
+        "aciklama": "6x² ve 9x’in ortak çarpanı 3x’tir. 6x²+9x=3x(2x+3).",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "çarpanlara ayırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-006",
+        "soru": "(x+2)(x+7) çarpımının sonucu hangisidir?",
+        "secenekler": [
+          "x²+9x+14",
+          "x²+14x+9",
+          "x²+5x+14",
+          "x²+9x+9"
+        ],
+        "dogru": 0,
+        "aciklama": "Dağıtma: x·x+x·7+2·x+2·7=x²+9x+14.",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-007",
+        "soru": "Bir karenin bir kenarı x+4 cm ise alanı hangi ifadeyle gösterilir?",
+        "secenekler": [
+          "x²+4x+16",
+          "x²+8x+16",
+          "2x+8",
+          "x²+16"
+        ],
+        "dogru": 1,
+        "aciklama": "Alan=(x+4)²=x²+8x+16.",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "günlük yaşam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-008",
+        "soru": "x²+12x+36 ifadesi hangi çarpan biçiminde yazılır?",
+        "secenekler": [
+          "(x+12)(x+3)",
+          "(x−6)²",
+          "(x+3)²",
+          "(x+6)²"
+        ],
+        "dogru": 3,
+        "aciklama": "x²+12x+36, x²+2·x·6+6² olduğundan (x+6)²’dir.",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "özdeşlik",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-009",
+        "soru": "4y²−25 ifadesinin çarpanlara ayrılmış biçimi hangisidir?",
+        "secenekler": [
+          "(2y−5)(2y−5)",
+          "(2y−5)(2y+5)",
+          "(2y+5)(2y+5)",
+          "(4y−5)(y+5)"
+        ],
+        "dogru": 1,
+        "aciklama": "4y²−25=(2y)²−5² olduğundan iki kare farkı ile (2y−5)(2y+5) olur.",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "çarpanlara ayırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-010",
+        "soru": "Bir etkinliğin bilet fiyatı x TL ve 6 kişilik grup için 6 TL indirim uygulanıyor. Grubun ödeyeceği tutarı veren ifade hangisidir?",
+        "secenekler": [
+          "6(x−6)",
+          "x−6",
+          "6x+6",
+          "6x−6"
+        ],
+        "dogru": 3,
+        "aciklama": "Altı biletin toplamı 6x TL’dir. Toplamdan 6 TL indirim çıkarılınca 6x−6 olur.",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "problem modelleme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-011",
+        "soru": "3a(2a−5)+4a ifadesi sadeleştirilince ne elde edilir?",
+        "secenekler": [
+          "6a²−11a",
+          "6a²−15a+4",
+          "6a²−a",
+          "6a²−5a"
+        ],
+        "dogru": 0,
+        "aciklama": "Önce çarp: 6a²−15a. Sonra 4a ekle: 6a²−11a.",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-012",
+        "soru": "(m−4)(m+4) ifadesinin sonucu hangisidir?",
+        "secenekler": [
+          "m²−8m+16",
+          "m²−16",
+          "m²+16",
+          "m²+8m+16"
+        ],
+        "dogru": 1,
+        "aciklama": "İki kare farkı özdeşliği uygulanır: (m−4)(m+4)=m²−4²=m²−16.",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "özdeşlik",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-013",
+        "soru": "x²−10x+25 ifadesinin çarpanlara ayrılmış biçimi hangisidir?",
+        "secenekler": [
+          "(x−25)(x+1)",
+          "(x−10)²",
+          "(x+5)²",
+          "(x−5)²"
+        ],
+        "dogru": 3,
+        "aciklama": "x²−10x+25=x²−2·x·5+5², bu nedenle (x−5)²’dir.",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "çarpanlara ayırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-014",
+        "soru": "2(x+3)+3(x−1) ifadesinin sadeleşmiş hâli hangisidir?",
+        "secenekler": [
+          "5x−3",
+          "5x+9",
+          "5x+3",
+          "x+3"
+        ],
+        "dogru": 2,
+        "aciklama": "Parantezleri aç: 2x+6+3x−3. Benzer terimler toplanınca 5x+3 olur.",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-015",
+        "soru": "Bir karenin kenarı 2a−1 cm’dir. Alanını gösteren açılım hangisidir?",
+        "secenekler": [
+          "4a²−4a+1",
+          "4a²−1",
+          "4a²+1",
+          "2a²−4a+1"
+        ],
+        "dogru": 0,
+        "aciklama": "Alan=(2a−1)²=4a²−4a+1.",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-016",
+        "soru": "Aşağıdaki eşitliklerden hangisi her x değeri için doğrudur?",
+        "secenekler": [
+          "(x+3)²=x²+9",
+          "(x−3)²=x²−9",
+          "x²−9=(x−9)(x+1)",
+          "(x+3)²=x²+6x+9"
+        ],
+        "dogru": 3,
+        "aciklama": "Tam kare özdeşliği (x+3)²=x²+2·x·3+3²=x²+6x+9’dur.",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "doğrulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-017",
+        "soru": "5x²−15x ifadesinde ortak çarpan dışarı alınırsa hangisi elde edilir?",
+        "secenekler": [
+          "15x(x−5)",
+          "x(5x−15x)",
+          "5(x²−3)",
+          "5x(x−3)"
+        ],
+        "dogru": 3,
+        "aciklama": "İki terimin ortak çarpanı 5x’tir: 5x²−15x=5x(x−3).",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "çarpanlara ayırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-018",
+        "soru": "Bir dikdörtgenin kenarları x−2 ve x+2’dir. Alanı 45 cm² ise x pozitif ve 2’den büyük olduğuna göre x kaçtır?",
+        "secenekler": [
+          "7",
+          "5",
+          "13",
+          "9"
+        ],
+        "dogru": 0,
+        "aciklama": "Alan=(x−2)(x+2)=x²−4=45. x²=49; x>2 olduğundan x=7.",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-019",
+        "soru": "(3x+2)(x−4) çarpımının açılımı hangisidir?",
+        "secenekler": [
+          "3x²−10x+8",
+          "3x²−12x+2",
+          "3x²−10x−8",
+          "3x²−2x−8"
+        ],
+        "dogru": 2,
+        "aciklama": "Çarpımları aç: 3x²−12x+2x−8=3x²−10x−8.",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CEB-020",
+        "soru": "Bir öğrenci (x−6)²=x²−36 yazıyor. Hatasını düzelten doğru açılım hangisidir?",
+        "secenekler": [
+          "x²−36x+6",
+          "x²−6x+36",
+          "x²−12x+36",
+          "x²+12x+36"
+        ],
+        "dogru": 2,
+        "aciklama": "(a−b)²=a²−2ab+b². Orta terim de yazılmalıdır: x²−12x+36.",
+        "kazanim": "M.8.2.1.1–M.8.2.1.4",
+        "beceri": "hata analizi",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

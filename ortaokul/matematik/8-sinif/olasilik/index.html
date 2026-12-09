@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🎲</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf Matematik">Basit Olayların Olma Olasılığı</h1></div>
       <p>Yarın yağmur yağar mı, çektiğin top mavi mi çıkar? Sonucu önceden bilemezsin; ama hangisinin daha olası olduğunu ölçebilirsin.</p>
-      <div class="ybas-alt"><span>25 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>25 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -121,9 +122,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -142,7 +154,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -416,6 +428,323 @@
     ],
     "dogru": 1,
     "aciklama": "Her ad ayrı bir olası durumdur: 1 + 27 = 28. «Öğretmen» ve «öğrenci» yalnız iki grup adıdır."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "M8-OL-001",
+        "soru": "Bir torbada 4 kırmızı, 3 mavi ve 5 yeşil özdeş top vardır. Torbadan rastgele bir top çekildiğinde olası durum sayısı kaçtır?",
+        "secenekler": [
+          "12",
+          "4",
+          "3",
+          "20"
+        ],
+        "dogru": 0,
+        "aciklama": "Olası durumlar torbadaki topların her biridir: 4+3+5=12 durum.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "durum sayma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-002",
+        "soru": "Bir kutuda 6 sarı, 6 mor özdeş kart vardır. Rastgele çekilen kartın sarı ve mor olma olasılıkları için hangisi doğrudur?",
+        "secenekler": [
+          "Sarı ve mor kart çekme olasılıkları birbirine eşittir.",
+          "Sarı kart çekme olasılığı, mor kart çekme olasılığından yüksektir.",
+          "Mor kart çekme olasılığı, sarı kart olasılığının iki katıdır.",
+          "Bu kutudan bu iki renkten birini çekmek imkânsızdır."
+        ],
+        "dogru": 0,
+        "aciklama": "Sarı ve mor kart sayıları eşittir ve tüm kartlar eş olasılıklıdır; iki renk olasılığı eşittir.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-003",
+        "soru": "Bir zar atılıyor. Üst yüze gelen sayının 7 olması olayı için olasılık değeri hangisidir?",
+        "secenekler": [
+          "1/6",
+          "1",
+          "1/2",
+          "0"
+        ],
+        "dogru": 3,
+        "aciklama": "Standart zarın yüzlerinde 1’den 6’ya kadar sayılar vardır; 7 gelmesi imkânsız olaydır ve olasılığı 0’dır.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "imkânsız olay",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-004",
+        "soru": "Bir kutuda 1’den 10’a kadar numaralanmış özdeş kartlar var. Rastgele çekilen kartın çift numaralı olma olasılığı kaçtır?",
+        "secenekler": [
+          "1/5",
+          "2/5",
+          "3/5",
+          "1/2"
+        ],
+        "dogru": 3,
+        "aciklama": "Çift kartlar 2,4,6,8,10 olmak üzere 5 tanedir. Olasılık=5/10=1/2.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "basit olasılık",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-005",
+        "soru": "Bir torbada 3 beyaz ve 9 siyah bilye vardır. Rastgele bir bilyenin beyaz gelme olasılığı kaçtır?",
+        "secenekler": [
+          "1/4",
+          "1/3",
+          "1/9",
+          "3/4"
+        ],
+        "dogru": 0,
+        "aciklama": "Toplam 12 bilye vardır. Beyaz gelme olasılığı 3/12=1/4.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "basit olasılık",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-006",
+        "soru": "Bir çarkın eş büyüklükte 8 diliminden 3’ü mavi, 5’i turuncudur. Çark bir kez çevrildiğinde mavi gelme olasılığı nedir?",
+        "secenekler": [
+          "5/8",
+          "1/3",
+          "3/8",
+          "3/5"
+        ],
+        "dogru": 2,
+        "aciklama": "Eş olasılıklı 8 dilimden 3’ü mavidir; olasılık 3/8’dir.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "basit olasılık",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-007",
+        "soru": "Bir zar atılıyor ve olası sonuçlar 1’den 6’ya kadardır. “Sonucun 6’dan büyük olmaması” olayının olasılığı kaçtır?",
+        "secenekler": [
+          "0/6",
+          "6/6",
+          "1/6",
+          "5/6"
+        ],
+        "dogru": 1,
+        "aciklama": "Zarın altı olası sonucu da 6’dan büyük değildir. Uygun durum sayısı 6, toplam durum sayısı 6’dır; olasılık 6/6=1.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "kavram",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-008",
+        "soru": "Bir torbada 2 kırmızı ve 8 mavi top var. Rastgele çekilen topun mavi olmama olasılığı kaçtır?",
+        "secenekler": [
+          "1/5",
+          "8/10",
+          "2/5",
+          "4/5"
+        ],
+        "dogru": 0,
+        "aciklama": "Mavi olmama, kırmızı çekilmesidir. 2/10=1/5.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "tamamlayıcı olay",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-009",
+        "soru": "Bir sınıfta 18 kız ve 12 erkek öğrenci vardır. Sınıf listesinden rastgele bir öğrenci seçiliyor. Erkek öğrenci seçilme olasılığı kaçtır?",
+        "secenekler": [
+          "2/3",
+          "3/5",
+          "1/2",
+          "2/5"
+        ],
+        "dogru": 3,
+        "aciklama": "Toplam öğrenci 30’dur. Erkek seçilme olasılığı 12/30=2/5.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "günlük yaşam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-010",
+        "soru": "Bir torbada yalnızca beyaz toplar vardır. Rastgele bir top çekildiğinde beyaz gelme olasılığı kaçtır?",
+        "secenekler": [
+          "1/4",
+          "1",
+          "0",
+          "1/2"
+        ],
+        "dogru": 1,
+        "aciklama": "Tüm olası sonuçlar beyaz olduğundan beyaz gelmesi kesin olaydır; olasılık 1’dir.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "kesin olay",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-011",
+        "soru": "Bir zar atılıyor. Üst yüze gelen sayının 4’ten büyük olması olasılığı kaçtır?",
+        "secenekler": [
+          "2/3",
+          "1/2",
+          "1/3",
+          "1/6"
+        ],
+        "dogru": 2,
+        "aciklama": "4’ten büyük zar sonuçları 5 ve 6’dır: 2 uygun sonuç/6 olası sonuç=1/3.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "basit olasılık",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-012",
+        "soru": "Bir torbada 5 yeşil, 3 sarı ve 2 kırmızı top vardır. Sarı gelmeme olasılığı kaçtır?",
+        "secenekler": [
+          "8/10",
+          "3/10",
+          "7/10",
+          "5/10"
+        ],
+        "dogru": 2,
+        "aciklama": "Sarı olmayan toplar 5+2=7, toplam 10’dur; olasılık 7/10.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "tamamlayıcı olay",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-013",
+        "soru": "Bir olayın olma olasılığı 0,35 ise olmama olasılığı kaçtır?",
+        "secenekler": [
+          "0,35",
+          "0,65",
+          "0,55",
+          "1,35"
+        ],
+        "dogru": 1,
+        "aciklama": "Bir olay ile tümleyeninin olasılıkları toplamı 1’dir: 1−0,35=0,65.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "tümleyen",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-014",
+        "soru": "Bir kutudaki 12 özdeş kalemin 4’ü kırmızıdır. Rastgele seçilen kalemin kırmızı olma olasılığını gösteren kesir hangisidir?",
+        "secenekler": [
+          "3/4",
+          "1/4",
+          "1/3",
+          "2/3"
+        ],
+        "dogru": 2,
+        "aciklama": "Kırmızı kalem sayısı/toplam kalem sayısı=4/12=1/3.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "basit olasılık",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-015",
+        "soru": "Bir çarkın 4 eş diliminde A, B, C ve D harfleri vardır. Çark bir kez çevrildiğinde A gelme olasılığı kaçtır?",
+        "secenekler": [
+          "1/2",
+          "1/4",
+          "0",
+          "1"
+        ],
+        "dogru": 1,
+        "aciklama": "Dört eş olasılıklı dilimden yalnızca biri A’dır; olasılık 1/4’tür.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "basit olasılık",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-016",
+        "soru": "Bir torbada 4 siyah ve 6 beyaz özdeş taş vardır. Rastgele çekilen bir taşın beyaz olmama olasılığı kaçtır?",
+        "secenekler": [
+          "1/2",
+          "4/5",
+          "3/5",
+          "2/5"
+        ],
+        "dogru": 3,
+        "aciklama": "Beyaz olmama, siyah taş çekilmesidir. 4 siyah/10 taş=4/10=2/5.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "tümleyen olay",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-017",
+        "soru": "Bir olayın olasılığı 0,8’dir. Bu olayın olma şansı için hangisi doğrudur?",
+        "secenekler": [
+          "Gerçekleşmesi kesindir.",
+          "Gerçekleşmesi gerçekleşmemesinden daha az olasıdır.",
+          "Gerçekleşmesi gerçekleşmemesinden daha olasıdır.",
+          "Gerçekleşmesi imkânsızdır."
+        ],
+        "dogru": 2,
+        "aciklama": "Olmama olasılığı 1−0,8=0,2’dir. 0,8>0,2 olduğundan olayın gerçekleşme şansı daha yüksektir.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-018",
+        "soru": "Bir torbada 2 mavi ve 6 turuncu özdeş bilye vardır. Mavi gelme olasılığı ile turuncu gelme olasılığını karşılaştırın.",
+        "secenekler": [
+          "Mavi ve turuncu gelme olasılıkları eşittir.",
+          "Turuncu gelme olasılığı mavi gelme olasılığından yüksektir.",
+          "Her iki rengin gelme olasılığı da 1’dir.",
+          "Mavi gelme olasılığı turuncu gelme olasılığından yüksektir."
+        ],
+        "dogru": 1,
+        "aciklama": "Mavi olasılığı 2/8, turuncu olasılığı 6/8’dir; 6/8 daha büyüktür.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-019",
+        "soru": "Bir olayın olma olasılığı 3/7 ise olmama olasılığı kaçtır?",
+        "secenekler": [
+          "7/3",
+          "1/7",
+          "3/7",
+          "4/7"
+        ],
+        "dogru": 3,
+        "aciklama": "Tümleyen olasılık=1−3/7=4/7.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "tümleyen",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-OL-020",
+        "soru": "Bir kutuda 7 siyah ve 7 beyaz özdeş taş var. Rastgele çekilen taşın siyah gelme olasılığı nedir?",
+        "secenekler": [
+          "1/2",
+          "0",
+          "1",
+          "1/4"
+        ],
+        "dogru": 0,
+        "aciklama": "Toplam 14 taşın 7’si siyahtır; olasılık 7/14=1/2.",
+        "kazanim": "M.8.5.1.1–M.8.5.1.5",
+        "beceri": "basit olasılık",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

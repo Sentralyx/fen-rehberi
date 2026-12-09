@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">√</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf Matematik">Kareköklü İfadeler</h1></div>
       <p>Alanı 25 birimkare olan karenin kenarı 5 birimdir. Peki alanı 31 birimkare olan karenin kenarı kaçtır? Karekök bu soruyla başlar.</p>
-      <div class="ybas-alt"><span>40 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>40 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -154,9 +155,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -178,7 +190,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -452,6 +464,323 @@
     ],
     "dogru": 3,
     "aciklama": "27 = 9 × 3. Kök içinde tek kalan 3’ü eşlemek için k = 3: √81 = 9."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "M8-KK-001",
+        "soru": "Alanı 288 cm² olan dikdörtgenin bir kenarı 12 cm’dir. Diğer kenar uzunluğu kaç cm’dir?",
+        "secenekler": [
+          "26",
+          "20",
+          "18",
+          "24"
+        ],
+        "dogru": 3,
+        "aciklama": "Dikdörtgende alan=kenarların çarpımıdır. Diğer kenar=288÷12=24 cm.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-002",
+        "soru": "Kare biçimli bir levhanın alanı 70 cm²’dir. Levhanın kenarı hangi aralıktadır?",
+        "secenekler": [
+          "9 cm ile 10 cm arasında",
+          "8 cm ile 9 cm arasında",
+          "10 cm ile 11 cm arasında",
+          "7 cm ile 8 cm arasında"
+        ],
+        "dogru": 1,
+        "aciklama": "Kenar uzunluğu √70’dir. 8²=64 ve 9²=81 olduğundan 8<√70<9; kenar 8 cm ile 9 cm arasındadır.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "alan ve karekök",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-003",
+        "soru": "√180 ifadesinin en sade biçimi hangisidir?",
+        "secenekler": [
+          "6√5",
+          "9√2",
+          "3√20",
+          "10√2"
+        ],
+        "dogru": 0,
+        "aciklama": "180=36·5 olduğundan √180=√36·√5=6√5.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "sadeleştirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-004",
+        "soru": "3√8+2√18 işleminin sonucu kaçtır?",
+        "secenekler": [
+          "7√26",
+          "12√2",
+          "7√2",
+          "10√2"
+        ],
+        "dogru": 1,
+        "aciklama": "√8=2√2 ve √18=3√2. Bu nedenle 3·2√2+2·3√2=12√2.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-005",
+        "soru": "√12·√3 işleminin sonucu kaçtır?",
+        "secenekler": [
+          "6",
+          "12",
+          "√15",
+          "3"
+        ],
+        "dogru": 0,
+        "aciklama": "√12·√3=√36=6.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-006",
+        "soru": "√75÷√3 işleminin sonucu kaçtır?",
+        "secenekler": [
+          "5",
+          "25",
+          "15",
+          "3"
+        ],
+        "dogru": 0,
+        "aciklama": "√75÷√3=√(75÷3)=√25=5.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-007",
+        "soru": "√7 ile çarpıldığında sonuç doğal sayı olan ifade hangisidir?",
+        "secenekler": [
+          "√14",
+          "7",
+          "√2",
+          "√7"
+        ],
+        "dogru": 3,
+        "aciklama": "√7·√7=7 doğal sayı olur. Diğer seçeneklerle çarpımlar  √14, √98=7√2 ve 7√7’dir; doğal sayı değildir.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "akıl yürütme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-008",
+        "soru": "√0,81 sayısının değeri kaçtır?",
+        "secenekler": [
+          "9",
+          "0,45",
+          "0,09",
+          "0,9"
+        ],
+        "dogru": 3,
+        "aciklama": "0,9²=0,81 olduğundan √0,81=0,9.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "ondalık",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-009",
+        "soru": "Bir kare biçimli zemin parçasının köşegeni  √20 m olarak ölçülüyor. Bu köşegen uzunluğu rasyonel midir, irrasyonel midir?",
+        "secenekler": [
+          "İrrasyoneldir; çünkü tüm karekökler irrasyoneldir.",
+          "Rasyoneldir; çünkü 20 tam karedir.",
+          "Rasyoneldir; çünkü köşegen uzunluğu bir ölçüdür.",
+          "İrrasyoneldir; çünkü √20=2√5 ve √5 irrasyoneldir."
+        ],
+        "dogru": 3,
+        "aciklama": "√20=2√5’tir. √5 tam kare olmayan bir sayının karekökü olduğundan irrasyoneldir. Her karekök irrasyonel değildir; örneğin √16=4.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "gerekçelendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-010",
+        "soru": "√45−√20 işleminin sonucu hangisidir?",
+        "secenekler": [
+          "√7",
+          "√10",
+          "√5",
+          "√15"
+        ],
+        "dogru": 2,
+        "aciklama": "√45=3√5, √20=2√5; farkları √5’tir.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-011",
+        "soru": "Kenar uzunluğu √18 cm olan karenin çevresi kaç cm’dir?",
+        "secenekler": [
+          "9√2",
+          "12√2",
+          "18√2",
+          "6√2"
+        ],
+        "dogru": 1,
+        "aciklama": "Çevre=4√18=4·3√2=12√2 cm.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-012",
+        "soru": "√2×√8+√9 işleminin sonucu kaçtır?",
+        "secenekler": [
+          "√26",
+          "7",
+          "11",
+          "9"
+        ],
+        "dogru": 1,
+        "aciklama": "√2×√8=√16=4 ve √9=3; toplam 7’dir.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-013",
+        "soru": "√50 sayısına en yakın doğal sayı hangisidir?",
+        "secenekler": [
+          "6",
+          "8",
+          "7",
+          "9"
+        ],
+        "dogru": 2,
+        "aciklama": "7²=49 ve 8²=64 olduğundan √50, 7’den biraz büyüktür ve 7’ye daha yakındır.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "tahmin",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-014",
+        "soru": "√(0,04) işleminin sonucu kaçtır?",
+        "secenekler": [
+          "2",
+          "0,4",
+          "0,2",
+          "0,02"
+        ],
+        "dogru": 2,
+        "aciklama": "0,2²=0,04 olduğundan karekök 0,2’dir.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "ondalık",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-015",
+        "soru": "Bir dikdörtgenin kenarları 2√3 cm ve √27 cm’dir. Çevresi kaç cm’dir?",
+        "secenekler": [
+          "10√3",
+          "5√3",
+          "18√3",
+          "12√3"
+        ],
+        "dogru": 0,
+        "aciklama": "√27=3√3. Çevre=2(2√3+3√3)=2·5√3=10√3 cm.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "geometri ve köklü ifade",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-016",
+        "soru": "√6×√24 işleminin sonucu hangisidir?",
+        "secenekler": [
+          "30",
+          "12",
+          "6",
+          "√30"
+        ],
+        "dogru": 1,
+        "aciklama": "√6×√24=√144=12.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-017",
+        "soru": "Bir kare bahçenin alanı 200 m²’dir. Bahçenin bir kenarı sadeleştirilmiş hangi ifadeyle gösterilir?",
+        "secenekler": [
+          "10√2 m",
+          "√200 m",
+          "20√2 m",
+          "100√2 m"
+        ],
+        "dogru": 0,
+        "aciklama": "Kenar=√200=√(100·2)=10√2 m.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "günlük yaşam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-018",
+        "soru": "Aşağıdaki sayılardan hangisi rasyonel ve irrasyonel sayıların toplamına örnektir?",
+        "secenekler": [
+          "√9+3",
+          "√16−4",
+          "0,5+1/2",
+          "√2+1"
+        ],
+        "dogru": 3,
+        "aciklama": "√2 irrasyonel, 1 rasyoneldir; irrasyonel sayıya rasyonel sayı eklenince sonuç irrasyonel olur. Diğer seçenekler 0 veya tam sayı/rasyoneldir.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-019",
+        "soru": "(3√5)² işleminin sonucu kaçtır?",
+        "secenekler": [
+          "30",
+          "15",
+          "45",
+          "9√5"
+        ],
+        "dogru": 2,
+        "aciklama": "(3√5)²=3²·(√5)²=9·5=45.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-KK-020",
+        "soru": "√32 sayısını a√2 biçiminde yazan a kaçtır?",
+        "secenekler": [
+          "2",
+          "16",
+          "4",
+          "8"
+        ],
+        "dogru": 2,
+        "aciklama": "32=16·2 olduğundan √32=4√2; a=4’tür.",
+        "kazanim": "M.8.1.3.1–M.8.1.3.8",
+        "beceri": "sadeleştirme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🔼</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf Matematik">Üslü İfadeler</h1></div>
       <p>Bir kum tanesinin kütlesi de bir yıldıza olan uzaklık da sayfaya sığmayacak kadar uzun sayılarla yazılabilir. Üslü ifadeler bu sayıları kısacık yazmanı sağlar.</p>
-      <div class="ybas-alt"><span>30 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>30 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -131,9 +132,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -153,7 +165,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -427,6 +439,323 @@
     ],
     "dogru": 2,
     "aciklama": "Sağ taraf 0,72’dir. 720’den 0,72 elde etmek için 1000’e bölmek gerekir: 10<sup>−3<\/sup>."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "M8-US-001",
+        "soru": "2⁵·2³ ÷ 2⁴ işleminin sonucu kaçtır?",
+        "secenekler": [
+          "4",
+          "16",
+          "8",
+          "32"
+        ],
+        "dogru": 1,
+        "aciklama": "Aynı tabanlı çarpımda üsler toplanır, bölmede çıkarılır: 2⁵⁺³⁻⁴=2⁴=16.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-002",
+        "soru": "Bir bakteri kültüründeki bakteri sayısı her saat iki katına çıkıyor. Başlangıçta 300 bakteri varsa 5 saat sonra kaç bakteri olur?",
+        "secenekler": [
+          "15 000",
+          "2 400",
+          "9 600",
+          "4 800"
+        ],
+        "dogru": 2,
+        "aciklama": "Her saat iki katına çıkması 2⁵ ile çarpmaktır. 300×32=9 600.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "modelleme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-003",
+        "soru": "Aşağıdakilerden hangisi 5⁻² ifadesine eşittir?",
+        "secenekler": [
+          "1/25",
+          "25",
+          "−25",
+          "−1/25"
+        ],
+        "dogru": 0,
+        "aciklama": "Negatif üs, tabanın çarpmaya göre tersini verir: 5⁻²=1/5²=1/25.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "kavram",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-004",
+        "soru": "(3²)⁴ işleminin sonucu hangi üslü ifadeye eşittir?",
+        "secenekler": [
+          "3⁶",
+          "12²",
+          "9⁶",
+          "3⁸"
+        ],
+        "dogru": 3,
+        "aciklama": "Üssün üssü alınırken üsler çarpılır: (3²)⁴=3⁸.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-005",
+        "soru": "8,4×10⁻⁴ ve 7,9×10⁻⁵ sayıları karşılaştırıldığında hangisi büyüktür?",
+        "secenekler": [
+          "8,4×10⁻⁴",
+          "Katsayılar farklı olduğu için karşılaştırılamaz.",
+          "Eşittir.",
+          "7,9×10⁻⁵"
+        ],
+        "dogru": 0,
+        "aciklama": "10⁻⁴, 10⁻⁵’ten 10 kat büyüktür. Katsayılar da birbirine yakındır; 8,4×10⁻⁴=0,00084 ve 7,9×10⁻⁵=0,000079 olduğundan ilk sayı büyüktür.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "bilimsel gösterim yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-006",
+        "soru": "4,8×10⁶ sayısının standart gösterimi kaçtır?",
+        "secenekler": [
+          "48 000 000",
+          "4 800 000",
+          "480 000",
+          "48 000"
+        ],
+        "dogru": 1,
+        "aciklama": "10⁶ ile çarpmak virgülü altı basamak sağa kaydırır: 4 800 000.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-007",
+        "soru": "Aşağıdaki ifadelerden hangisi 2⁷ ile denktir?",
+        "secenekler": [
+          "2¹⁴",
+          "2³·2⁴",
+          "2³+2⁴",
+          "(2²)³"
+        ],
+        "dogru": 1,
+        "aciklama": "Aynı tabanlı çarpımda üsler toplanır: 2³·2⁴=2⁷. (2²)³=2⁶ ve 2¹⁴ farklıdır.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-008",
+        "soru": "Bir dosya 3,2×10⁸ bayt büyüklüğündedir. Bu sayı standart gösterimle kaç bayttır?",
+        "secenekler": [
+          "320 000 000",
+          "3 200 000 000",
+          "0,00000032",
+          "32 000 000"
+        ],
+        "dogru": 0,
+        "aciklama": "3,2×10⁸=320 000 000 bayttır; virgül sekiz basamak sağa kayar.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "günlük yaşam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-009",
+        "soru": "6,4×10⁵ ile 5,9×10⁵ sayıları karşılaştırıldığında hangisi doğrudur?",
+        "secenekler": [
+          "6,4×10⁵ < 5,9×10⁵",
+          "6,4×10⁵ > 5,9×10⁵",
+          "Karşılaştırılamaz",
+          "6,4×10⁵ = 5,9×10⁵"
+        ],
+        "dogru": 1,
+        "aciklama": "10’un kuvvetleri eşit olduğundan katsayılar karşılaştırılır. 6,4>5,9 olduğundan ilk sayı büyüktür.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-010",
+        "soru": "10⁻³ sayısının ondalık gösterimi hangisidir?",
+        "secenekler": [
+          "0,010",
+          "0,100",
+          "0,001",
+          "1 000"
+        ],
+        "dogru": 2,
+        "aciklama": "10⁻³=1/10³=1/1000=0,001.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "dönüştürme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-011",
+        "soru": "Bir dikdörtgenin kenarları 2³ cm ve 2⁴ cm’dir. Alanı hangi üslü ifadeyle gösterilir?",
+        "secenekler": [
+          "2¹² cm²",
+          "2⁷ cm²",
+          "2 cm²",
+          "2⁴ cm²"
+        ],
+        "dogru": 1,
+        "aciklama": "Alan=2³·2⁴=2⁷ cm²; aynı tabanlı kuvvetler çarpılırken üsler toplanır.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-012",
+        "soru": "Aşağıdakilerden hangisi 7⁰ değerini doğru verir?",
+        "secenekler": [
+          "−1",
+          "7",
+          "1",
+          "0"
+        ],
+        "dogru": 2,
+        "aciklama": "Sıfırdan farklı her sayının sıfırıncı kuvveti 1’dir.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "kavram",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-013",
+        "soru": "(−2)⁴ ile −2⁴ ifadelerinin değerleri sırasıyla hangisidir?",
+        "secenekler": [
+          "16 ve 16",
+          "−16 ve −16",
+          "−16 ve 16",
+          "16 ve −16"
+        ],
+        "dogru": 3,
+        "aciklama": "İlkinde parantez içindeki −2 dört kez çarpılır ve sonuç 16’dır. İkincide üs yalnız 2’ye uygulanır, baştaki eksi dışarıda kalır: −16.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "gösterim",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-014",
+        "soru": "(2×10³)(4×10⁵) işleminin bilimsel gösterimi hangisidir?",
+        "secenekler": [
+          "8×10⁸",
+          "6×10⁸",
+          "8×10⁹",
+          "8×10¹⁵"
+        ],
+        "dogru": 0,
+        "aciklama": "Katsayılar çarpılır: 2×4=8. Üsler toplanır: 10³×10⁵=10⁸. Sonuç 8×10⁸’dir.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-015",
+        "soru": "3,06×10⁴ sayısının standart gösteriminde 6 rakamı hangi basamak değerindedir?",
+        "secenekler": [
+          "600",
+          "6000",
+          "60",
+          "6"
+        ],
+        "dogru": 0,
+        "aciklama": "3,06×10⁴=30 600’dür. 6 rakamı yüzler basamağında, basamak değeri 600’dür.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "basamak değeri",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-016",
+        "soru": "Bir mikrometre 0,000001 m’dir. Bu uzunluk bilimsel gösterimle nasıl yazılır?",
+        "secenekler": [
+          "0,1×10⁻⁵ m",
+          "10×10⁻⁵ m",
+          "1×10⁶ m",
+          "1×10⁻⁶ m"
+        ],
+        "dogru": 3,
+        "aciklama": "0,000001’de virgül 6 basamak sağa taşınarak 1 elde edilir; gösterim 1×10⁻⁶’dır.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "günlük yaşam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-017",
+        "soru": "Aşağıdaki ifadelerden hangisi 4³ ile eşittir?",
+        "secenekler": [
+          "2⁷",
+          "2⁸",
+          "2⁶",
+          "2⁵"
+        ],
+        "dogru": 2,
+        "aciklama": "4³=(2²)³=2⁶. Seçeneklerde buna eşdeğer başka gösterim bulunmuyor.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-018",
+        "soru": "5²·5⁻³ işleminin sonucu hangisidir?",
+        "secenekler": [
+          "25",
+          "5",
+          "1/5",
+          "1/25"
+        ],
+        "dogru": 2,
+        "aciklama": "Üsler toplanır: 5²·5⁻³=5⁻¹=1/5.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-019",
+        "soru": "Bir yıldızın uzaklığı yaklaşık 6,3×10¹² km, bir başka yıldızın uzaklığı 5,8×10¹² km’dir. Hangisi daha uzaktır?",
+        "secenekler": [
+          "İkinci yıldızın uzaklığı, ilk yıldızın uzaklığından daha büyüktür.",
+          "İki yıldızın uzaklıkları birbirine eşit büyüklüktedir.",
+          "Üsler aynı, ancak katsayılarla uzaklık karşılaştırması yapılamaz.",
+          "İlk yıldızın uzaklığı, ikinci yıldızın uzaklığından daha büyüktür."
+        ],
+        "dogru": 3,
+        "aciklama": "10’un kuvveti aynı olduğundan katsayılar karşılaştırılır. 6,3>5,8 olduğu için ilk uzaklık daha büyüktür.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "veri yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-US-020",
+        "soru": "2⁻³÷2⁻⁵ işleminin sonucu kaçtır?",
+        "secenekler": [
+          "8",
+          "1/2",
+          "1/4",
+          "4"
+        ],
+        "dogru": 3,
+        "aciklama": "Bölmede üsler çıkarılır: 2⁻³÷2⁻⁵=2⁻³−(−5)=2²=4.",
+        "kazanim": "M.8.1.2.1–M.8.1.2.5",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

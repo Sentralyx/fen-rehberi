@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🔷</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf Matematik">Eşlik ve Benzerlik</h1></div>
       <p>Bir fotoğrafı büyüttüğünde yüz aynı görünür; ama yalnız genişliğini artırırsan bozulur. Fark, benzerliğin koşullarında.</p>
-      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>20 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -109,9 +110,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -129,7 +141,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -403,6 +415,323 @@
     ],
     "dogru": 2,
     "aciklama": "DEF, ABC’nin ters çevrilmiş hâlidir: dik kenarlar yine 3 ve 2 birimdir, aradaki açı 90°’dir; üst üste çakışırlar."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "M8-EB-001",
+        "soru": "İki üçgende karşılıklı kenar uzunlukları 5, 7, 9 cm ve 10, 14, 18 cm’dir. Bu üçgenler için hangisi doğrudur?",
+        "secenekler": [
+          "Benzer değildir; açıları farklıdır.",
+          "Eştir; tüm kenarları eşittir.",
+          "Benzer; kenar oranı 2’dir.",
+          "Benzer; kenar oranı 3’tür."
+        ],
+        "dogru": 2,
+        "aciklama": "Karşılıklı kenar oranları 10/5=14/7=18/9=2 olduğundan üçgenler benzerdir; boyutları farklı olduğu için eş değildir.",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "oran karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-002",
+        "soru": "Benzer iki üçgende küçük üçgenin çevresi 24 cm, benzerlik oranı (büyük/küçük) 1,5’tir. Büyük üçgenin çevresi kaç cm’dir?",
+        "secenekler": [
+          "48",
+          "16",
+          "30",
+          "36"
+        ],
+        "dogru": 3,
+        "aciklama": "Benzer şekillerde çevreler benzerlik oranı kadar değişir: 24×1,5=36 cm.",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "orantı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-003",
+        "soru": "Bir fotoğraf 12 cm genişliğinde ve 18 cm yüksekliğindedir. Oran korunarak genişliği 20 cm’ye çıkarılırsa yeni yükseklik kaç cm olur?",
+        "secenekler": [
+          "24",
+          "27",
+          "30",
+          "36"
+        ],
+        "dogru": 2,
+        "aciklama": "Ölçek katsayısı 20/12=5/3. Yeni yükseklik=18×5/3=30 cm.",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "ölçek uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-004",
+        "soru": "İki üçgende karşılıklı açılar 42°, 63° ve 75°; karşılıklı kenarlar da sırasıyla 5, 7, 9 cm ve 5, 7, 9 cm’dir. Bu üçgenlerin ilişkisi hangisidir?",
+        "secenekler": [
+          "Üçgenler benzerdir, ancak eş değildir; kenar oranları farklıdır.",
+          "Üçgenler eştir; üç kenar ve açı ölçüleri karşılıklı aynıdır.",
+          "Üçgenler benzer değildir; karşılıklı açı ölçüleri uyuşmaz.",
+          "İlişki belirlenemez; karşılıklı kenar uzunlukları verilmemiştir."
+        ],
+        "dogru": 1,
+        "aciklama": "Karşılıklı üç kenar ve açılar eşit olduğundan üçgenler eştir. Eş üçgenler aynı zamanda benzerlik oranı 1 olan benzer üçgenlerdir.",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "kanıt değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-005",
+        "soru": "Benzer iki üçgende küçük üçgenin bir kenarı 8 cm, bu kenara karşılık gelen büyük üçgen kenarı 14 cm’dir. Küçük üçgenin başka bir kenarı 10 cm ise karşılık gelen büyük kenar kaç cm’dir?",
+        "secenekler": [
+          "16,5",
+          "12",
+          "20",
+          "17,5"
+        ],
+        "dogru": 3,
+        "aciklama": "Benzerlik oranı 14/8=7/4’tür. Karşılık gelen kenar=10×7/4=17,5 cm.",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "orantı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-006",
+        "soru": "Bir model uçak, gerçek uçağın 1/50 ölçeğinde yapılmıştır. Gerçek uçağın uzunluğu 15 m ise modelin uzunluğu kaç cm’dir?",
+        "secenekler": [
+          "75",
+          "30",
+          "3",
+          "300"
+        ],
+        "dogru": 1,
+        "aciklama": "15 m=1500 cm. Ölçekli uzunluk=1500÷50=30 cm.",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "ölçek ve birim",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-007",
+        "soru": "İki benzer çokgenin benzerlik oranı 3’tür. Küçük çokgenin alanı 12 cm² ise büyük çokgenin alanı kaç cm²’dir?",
+        "secenekler": [
+          "36",
+          "108",
+          "144",
+          "72"
+        ],
+        "dogru": 1,
+        "aciklama": "Alanlar benzerlik oranının karesiyle değişir: 12×3²=12×9=108 cm².",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "alan oranı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-008",
+        "soru": "İki eş üçgende birinci üçgenin bir açısı 47°’dir. Bu açıya karşılık gelen ikinci üçgenin açısı kaç derecedir?",
+        "secenekler": [
+          "47°",
+          "133°",
+          "43°",
+          "94°"
+        ],
+        "dogru": 0,
+        "aciklama": "Eş üçgenlerin karşılıklı açıları eşittir; ölçü 47° olur.",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "açı eşliği",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-009",
+        "soru": "Benzer iki çokgende küçük şeklin çevresi 36 cm, büyük şeklin çevresi 54 cm’dir. Büyük/küçük benzerlik oranı kaçtır?",
+        "secenekler": [
+          "2/3",
+          "3/2",
+          "2",
+          "1/2"
+        ],
+        "dogru": 1,
+        "aciklama": "Benzer çokgenlerin çevreleri benzerlik oranında değişir: 54/36=3/2.",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "oran",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-010",
+        "soru": "Bir üçgenin kenarları 6, 8, 10 cm’dir. Benzer başka bir üçgenin en kısa kenarı 9 cm ise ikinci üçgenin çevresi kaç cm’dir?",
+        "secenekler": [
+          "30",
+          "24",
+          "36",
+          "48"
+        ],
+        "dogru": 2,
+        "aciklama": "En kısa kenar oranı 9/6=1,5’tir. İlk üçgenin çevresi 24 cm; ikinci çevre 24×1,5=36 cm’dir.",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "orantı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-011",
+        "soru": "Bir haritada 4 cm ile gösterilen yol gerçekte 12 km’dir. Haritada 7 cm olan başka bir yolun gerçek uzunluğu kaç km’dir?",
+        "secenekler": [
+          "21",
+          "24",
+          "18",
+          "28"
+        ],
+        "dogru": 0,
+        "aciklama": "1 cm=3 km’dir. 7 cm×3 km/cm=21 km.",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "ölçek uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-012",
+        "soru": "Bir benzerlik dönüşümünde uzunluklar 2,5 katına çıkarılıyor. Küçük şeklin alanı 16 cm² ise görüntünün alanı kaç cm² olur?",
+        "secenekler": [
+          "100",
+          "40",
+          "64",
+          "160"
+        ],
+        "dogru": 0,
+        "aciklama": "Alan ölçeği uzunluk ölçeğinin karesidir: 16×(2,5)²=16×6,25=100 cm².",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "alan oranı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-013",
+        "soru": "İki dörtgenin karşılıklı açıları eşit, kenar uzunlukları ise farklı oranlarda değişiyor. Bu bilgiyle hangi sonuca ulaşılır?",
+        "secenekler": [
+          "Kenarlar da aynı oranda olmalıdır.",
+          "Benzer; açı eşitliği tek başına yeterlidir.",
+          "Sonuç çıkarılamaz; açı bilgisi yoktur.",
+          "Kesinlikle eştir; açıları eşittir."
+        ],
+        "dogru": 0,
+        "aciklama": "Benzer çokgenlerde karşılıklı açılar eş ve karşılıklı kenarlar orantılıdır. Yalnız açı eşitliği yeterli değildir.",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "koşul değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-014",
+        "soru": "Benzer iki üçgende kenar oranı küçükten büyüğe 2/5’tir. Büyük üçgenin bir kenarı 35 cm ise buna karşılık gelen küçük kenar kaç cm’dir?",
+        "secenekler": [
+          "17,5",
+          "10",
+          "25",
+          "14"
+        ],
+        "dogru": 3,
+        "aciklama": "Küçük/büyük oranı 2/5 olduğundan küçük kenar=35×2/5=14 cm.",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "orantı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-015",
+        "soru": "Bir dikdörtgen 8 cm×12 cm ölçülerinden 10 cm×15 cm ölçülerine büyütülüyor. Dönüşüm benzerlik oluşturur mu?",
+        "secenekler": [
+          "Evet; çünkü alanlar eşittir.",
+          "Hayır; kısa kenar değişmemiştir.",
+          "Hayır; dikdörtgenler benzemez.",
+          "Evet; kenarlar 1,25 oranındadır."
+        ],
+        "dogru": 3,
+        "aciklama": "10/8=1,25 ve 15/12=1,25. Karşılıklı kenarlar aynı oranda değiştiği için şekiller benzerdir.",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "ölçek karşılaştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-016",
+        "soru": "Küçük üçgenin kenarları 4, 5 ve 7 cm’dir. Benzer büyük üçgende 5 cm’lik kenar 15 cm olmuşsa büyük üçgenin çevresi kaç cm’dir?",
+        "secenekler": [
+          "36",
+          "32",
+          "48",
+          "60"
+        ],
+        "dogru": 2,
+        "aciklama": "Benzerlik oranı 15/5=3’tür. Küçük çevre 4+5+7=16 cm; büyük çevre=16×3=48 cm.",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-017",
+        "soru": "Benzer iki şeklin benzerlik oranı 4/3 (büyük/küçük) ise çevrelerinin oranı ve alanlarının oranı hangisidir?",
+        "secenekler": [
+          "16/9 ve 64/27",
+          "4/3 ve 16/9",
+          "16/9 ve 4/3",
+          "4/3 ve 8/3"
+        ],
+        "dogru": 1,
+        "aciklama": "Çevre oranı doğrusal ölçek olan 4/3; alan oranı bunun karesi, (4/3)²=16/9’dur.",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "oran ilişkisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-018",
+        "soru": "Bir üçgende kenarlar 3, 4, 5 cm’dir. Benzer üçgenin karşılık gelen en uzun kenarı 20 cm ise çevresi kaç cm’dir?",
+        "secenekler": [
+          "48",
+          "24",
+          "36",
+          "60"
+        ],
+        "dogru": 0,
+        "aciklama": "Ölçek 20/5=4. Küçük çevre 12 cm olduğundan büyük çevre 12×4=48 cm’dir.",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "orantı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-019",
+        "soru": "Bir eşlik iddiasını doğrulamak için iki üçgende hangi ölçü grubu tek başına yeterlidir?",
+        "secenekler": [
+          "Çevrelerin farklı olması, eşlik için tek başına yeterlidir.",
+          "Yalnız bir açının eşit olması, eşlik için tek başına yeterlidir.",
+          "Bir kenarın iki kat olması, eşlik için tek başına yeterlidir.",
+          "Üç karşılıklı kenar eşitliği, eşlik için tek başına yeterlidir."
+        ],
+        "dogru": 3,
+        "aciklama": "Üç karşılıklı kenar eşitse KKK eşlik koşulu sağlanır ve üçgenler eştir.",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "kanıt seçme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-EB-020",
+        "soru": "Küçük şeklin alanı 20 cm², büyük şeklin alanı 45 cm² olan benzer iki çokgen için büyük/küçük uzunluk oranı kaçtır?",
+        "secenekler": [
+          "3",
+          "2,25",
+          "1,5",
+          "2"
+        ],
+        "dogru": 2,
+        "aciklama": "Alan oranı=45/20=9/4. Uzunluk oranı alan oranının kareköküdür: √(9/4)=3/2=1,5.",
+        "kazanim": "M.8.3.3.1–M.8.3.3.2",
+        "beceri": "alan-uzunluk ilişkisi",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

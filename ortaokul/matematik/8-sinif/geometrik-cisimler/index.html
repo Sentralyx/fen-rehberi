@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🧊</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf Matematik">Geometrik Cisimler</h1></div>
       <p>Bir konserve kutusunun etiketini sökersen bir dikdörtgen elde edersin. Cisimleri açınca yüzeylerinin sırrı ortaya çıkar.</p>
-      <div class="ybas-alt"><span>35 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>35 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -138,9 +139,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -160,7 +172,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -434,6 +446,323 @@
     ],
     "dogru": 2,
     "aciklama": "Dilimin yayı taban çevresine eşittir: açı ÷ 360 = r ÷ a = 3 ÷ 12; açı 90°."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "M8-GC-001",
+        "soru": "Bir dikdörtgenler prizmasının tabanı 5 cm×8 cm ve yüksekliği 12 cm’dir. Hacmi kaç cm³’tür?",
+        "secenekler": [
+          "960",
+          "360",
+          "480",
+          "200"
+        ],
+        "dogru": 2,
+        "aciklama": "Hacim=taban alanı×yükseklik=5×8×12=480 cm³.",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "hacim hesabı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-002",
+        "soru": "Taban ayrıtı 7 cm ve yüksekliği 9 cm olan kare dik prizmanın yanal alanı kaç cm²’dir?",
+        "secenekler": [
+          "252",
+          "315",
+          "441",
+          "567"
+        ],
+        "dogru": 0,
+        "aciklama": "Yanal alan=taban çevresi×yükseklik=(4×7)×9=252 cm².",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "yüzey alanı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-003",
+        "soru": "Yarıçapı 4 cm olan dairesel silindirin taban alanı kaç cm²’dir? (π=3 alınız.)",
+        "secenekler": [
+          "96",
+          "48",
+          "24",
+          "12"
+        ],
+        "dogru": 1,
+        "aciklama": "Taban alanı=πr²=3×4²=48 cm².",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "daire alanı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-004",
+        "soru": "Yarıçapı 3 cm, yüksekliği 10 cm olan dik dairesel silindirin hacmi kaç cm³’tür? (π=3 alınız.)",
+        "secenekler": [
+          "90",
+          "300",
+          "270",
+          "180"
+        ],
+        "dogru": 2,
+        "aciklama": "V=πr²h=3×3²×10=270 cm³.",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "hacim hesabı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-005",
+        "soru": "Silindirin yan yüzü kesilip düzlem üzerine açıldığında oluşan dikdörtgenin bir kenarı silindirin yüksekliğidir. Diğer kenar hangi ölçüye eşittir?",
+        "secenekler": [
+          "Taban dairesinin yarıçapına",
+          "Taban dairesinin çapına",
+          "Taban dairesinin çevresine",
+          "Silindirin yüksekliğinin iki katına"
+        ],
+        "dogru": 2,
+        "aciklama": "Silindirin yan yüzü açıldığında bir kenarı yükseklik, diğer kenarı taban çevresi olan dikdörtgen oluşur.",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "açınım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-006",
+        "soru": "Yarıçapı 5 cm olan silindirin taban çevresi kaç cm’dir? (π=3 alınız.)",
+        "secenekler": [
+          "75",
+          "50",
+          "15",
+          "30"
+        ],
+        "dogru": 3,
+        "aciklama": "Taban çevresi=2πr=2×3×5=30 cm.",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "çevre hesabı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-007",
+        "soru": "Bir dikdörtgenler prizmasının ayrıtları 3, 4 ve 10 cm’dir. Hacmi ve toplam yüzey alanı sırasıyla kaçtır?",
+        "secenekler": [
+          "120 cm³ ve 94 cm²",
+          "120 cm³ ve 188 cm²",
+          "17 cm³ ve 120 cm²",
+          "120 cm³ ve 164 cm²"
+        ],
+        "dogru": 3,
+        "aciklama": "Hacim=3·4·10=120. Yüzey alanı=2(3·4+3·10+4·10)=2(12+30+40)=164 cm².",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "çok adımlı hesap",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-008",
+        "soru": "Bir dik piramidin tabanı kare ve taban ayrıtı 8 cm’dir. Taban alanı kaç cm²’dir?",
+        "secenekler": [
+          "64",
+          "128",
+          "32",
+          "16"
+        ],
+        "dogru": 0,
+        "aciklama": "Kare taban alanı=8²=64 cm².",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "taban alanı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-009",
+        "soru": "Bir dik dairesel silindirin hacmi, yarıçapı sabitken yüksekliği iki katına çıkarılırsa nasıl değişir?",
+        "secenekler": [
+          "Yarıya iner.",
+          "İki katına çıkar.",
+          "Değişmez.",
+          "Dört katına çıkar."
+        ],
+        "dogru": 1,
+        "aciklama": "V=πr²h. r sabit olduğunda hacim h ile doğru orantılıdır; yükseklik iki katına çıkarsa hacim de iki katına çıkar.",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "değişim analizi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-010",
+        "soru": "Yarıçapı 2 cm, yüksekliği 7 cm olan silindirin yanal alanı kaç cm²’dir? (π=3 alınız.)",
+        "secenekler": [
+          "96",
+          "42",
+          "72",
+          "84"
+        ],
+        "dogru": 3,
+        "aciklama": "Yanal alan=taban çevresi×yükseklik=2πr·h=2×3×2×7=84 cm².",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "yüzey alanı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-011",
+        "soru": "Taban ayrıtı 6 cm olan kare dik prizmanın yüksekliği 10 cm’dir. Toplam yüzey alanı kaç cm²’dir?",
+        "secenekler": [
+          "312",
+          "216",
+          "288",
+          "360"
+        ],
+        "dogru": 0,
+        "aciklama": "Toplam alan=2·6²+(4·6)·10=72+240=312 cm².",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "yüzey alanı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-012",
+        "soru": "Bir silindirin taban yarıçapı 3 cm ve yüksekliği 8 cm’dir. Hacmi kaç cm³’tür? (π=3 alınız.)",
+        "secenekler": [
+          "72",
+          "216",
+          "288",
+          "144"
+        ],
+        "dogru": 1,
+        "aciklama": "V=πr²h=3×9×8=216 cm³.",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "hacim hesabı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-013",
+        "soru": "Silindirin yarıçapı 2 katına, yüksekliği aynı kalacak şekilde değiştirilirse hacmi nasıl değişir?",
+        "secenekler": [
+          "2 katına çıkar.",
+          "8 katına çıkar.",
+          "4 katına çıkar.",
+          "6 katına çıkar."
+        ],
+        "dogru": 2,
+        "aciklama": "V=πr²h olduğundan yarıçap 2 kat olursa r² dört katına çıkar; hacim 4 kat olur.",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "değişim analizi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-014",
+        "soru": "Bir koninin taban yarıçapı 4 cm, yüksekliği 9 cm’dir. Hacmi kaç cm³’tür? (π=3 alınız.)",
+        "secenekler": [
+          "48",
+          "144",
+          "36",
+          "432"
+        ],
+        "dogru": 1,
+        "aciklama": "Koninin hacmi V=πr²h/3=3×4²×9÷3=144 cm³.",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "hacim hesabı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-015",
+        "soru": "Bir dik piramidin taban çevresi 28 cm ve yan yüz yüksekliği 6 cm’dir. Tüm yan yüzlerin alanı kaç cm²’dir?",
+        "secenekler": [
+          "56",
+          "168",
+          "84",
+          "42"
+        ],
+        "dogru": 2,
+        "aciklama": "Dik piramidin yanal alanı=(taban çevresi×yan yüz yüksekliği)/2=28×6÷2=84 cm².",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "yüzey alanı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-016",
+        "soru": "Ana doğrusu 10 cm ve taban yarıçapı 5 cm olan dik koninin açınımındaki yan yüz daire diliminin yay uzunluğu kaç cm’dir? (π=3 alınız.)",
+        "secenekler": [
+          "30",
+          "60",
+          "15",
+          "100"
+        ],
+        "dogru": 0,
+        "aciklama": "Daire diliminin yayı, koni tabanının çevresine eşittir: 2πr=2×3×5=30 cm.",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "açınım ve çevre",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-017",
+        "soru": "Taban kenarları 4 cm ve 6 cm olan dikdörtgen tabanlı prizmanın yüksekliği 10 cm’dir. Hacmi kaç cm³’tür?",
+        "secenekler": [
+          "600",
+          "180",
+          "100",
+          "240"
+        ],
+        "dogru": 3,
+        "aciklama": "Taban alanı=4×6=24 cm²; hacim=24×10=240 cm³.",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "hacim hesabı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-018",
+        "soru": "Bir silindirin taban alanı 36 cm², yüksekliği 5 cm’dir. Hacmi kaç cm³’tür?",
+        "secenekler": [
+          "360",
+          "180",
+          "41",
+          "90"
+        ],
+        "dogru": 1,
+        "aciklama": "Silindir hacmi=taban alanı×yükseklik=36×5=180 cm³.",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "hacim hesabı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-019",
+        "soru": "Ayrıt uzunluğu 4 cm olan küpün toplam yüzey alanı kaç cm²’dir?",
+        "secenekler": [
+          "16",
+          "128",
+          "64",
+          "96"
+        ],
+        "dogru": 3,
+        "aciklama": "Küpün 6 eş kare yüzü vardır. Toplam alan=6×4²=96 cm².",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "yüzey alanı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-GC-020",
+        "soru": "Bir silindirin açınımındaki yan dikdörtgenin kenarları 18 cm ve 7 cm’dir. Taban çevresi 18 cm olduğuna göre silindirin yüksekliği kaç cm’dir?",
+        "secenekler": [
+          "7",
+          "9",
+          "25",
+          "18"
+        ],
+        "dogru": 0,
+        "aciklama": "Yan yüz dikdörtgeninde bir kenar taban çevresi, diğer kenar silindirin yüksekliğidir. Yükseklik 7 cm olur.",
+        "kazanim": "M.8.3.4.1–M.8.3.4.6",
+        "beceri": "açınım yorumlama",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

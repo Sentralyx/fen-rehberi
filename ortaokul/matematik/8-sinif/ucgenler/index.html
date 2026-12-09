@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">📐</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf Matematik">Üçgenler</h1></div>
       <p>Her üç çubuk bir üçgen oluşturur mu? Duvara dayalı bir merdiven ne kadar yükseğe ulaşır? Üçgenin kenarları arasında şaşırtıcı derecede düzenli ilişkiler var.</p>
-      <div class="ybas-alt"><span>40 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>40 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -157,9 +158,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -180,7 +192,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -454,6 +466,323 @@
     ],
     "dogru": 1,
     "aciklama": "Kısa kenar AB’nin karşısındaki açı C’dir; uzun kenar BC’nin karşısındaki A açısından küçüktür."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "M8-UC-001",
+        "soru": "Bir üçgende iki iç açının ölçüsü 48° ve 67°’dir. Üçüncü açı kaç derecedir?",
+        "secenekler": [
+          "75°",
+          "65°",
+          "115°",
+          "55°"
+        ],
+        "dogru": 1,
+        "aciklama": "Üçgenin iç açıları toplamı 180°’dir. 180−48−67=65°.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "açı hesaplama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-002",
+        "soru": "Bir üçgende iki kenar 5 cm ve 9 cm’dir. Üçüncü kenar uzunluğu x tam sayı olduğuna göre aşağıdakilerden hangisi olabilir?",
+        "secenekler": [
+          "4",
+          "3",
+          "14",
+          "13"
+        ],
+        "dogru": 3,
+        "aciklama": "Üçgen eşitsizliği: |9−5|<x<9+5, yani 4<x<14. Tam sayı seçeneklerinden 13 uygundur.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "üçgen eşitsizliği",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-003",
+        "soru": "Bir üçgende A açısı 42°, B açısı 76° ise en uzun kenar hangisidir?",
+        "secenekler": [
+          "A ve B karşısındaki kenarlar eşit",
+          "B açısının karşısındaki kenar",
+          "C açısının karşısındaki kenar",
+          "A açısının karşısındaki kenar"
+        ],
+        "dogru": 1,
+        "aciklama": "C açısı 180−42−76=62° olur. En büyük açı B=76° olduğundan karşısındaki kenar en uzundur.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "açı-kenar ilişkisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-004",
+        "soru": "ABC üçgeninde A köşesinden BC kenarına çizilen doğru parçası BC’yi iki eşit parçaya ayırıyor. Bu doğru parçası hangi elemandır?",
+        "secenekler": [
+          "Bu parça kenarortaydır; BC kenarını iki eş parçaya ayırır.",
+          "Bu parça dikmedir; bir kenarı dik keser, köşeden çıkmayabilir.",
+          "Bu parça açıortaydır; A açısını iki eş açıya ayırır.",
+          "Bu parça yüksekliktir; BC kenarına dik olarak çizilir."
+        ],
+        "dogru": 0,
+        "aciklama": "Kenarortay, bir köşeyi karşı kenarın orta noktasına birleştirir; BC’yi iki eş parçaya böler.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "geometrik yorum",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-005",
+        "soru": "Bir dik üçgende dik kenarlar 9 cm ve 12 cm’dir. Hipotenüs kaç cm’dir?",
+        "secenekler": [
+          "21",
+          "13",
+          "18",
+          "15"
+        ],
+        "dogru": 3,
+        "aciklama": "Pisagor bağıntısı: c²=9²+12²=81+144=225. c=15 cm.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "Pisagor",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-006",
+        "soru": "Bir merdivenin tabanı duvardan 5 m uzakta, duvara dayandığı yükseklik 12 m’dir. Merdiven uzunluğu kaç metredir?",
+        "secenekler": [
+          "17",
+          "19",
+          "13",
+          "15"
+        ],
+        "dogru": 2,
+        "aciklama": "Merdiven dik üçgenin hipotenüsüdür: √(5²+12²)=√169=13 m.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "günlük yaşam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-007",
+        "soru": "Kenarları 6 cm, 8 cm ve 10 cm olan üçgenin türü açılarına göre hangisidir?",
+        "secenekler": [
+          "Eşkenar",
+          "Geniş açılı",
+          "Dik açılı",
+          "Dar açılı"
+        ],
+        "dogru": 2,
+        "aciklama": "6²+8²=36+64=100=10² olduğundan Pisagor bağıntısı sağlanır; üçgen dik açılıdır.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "sınıflandırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-008",
+        "soru": "Bir ikizkenar üçgende tepe açısı 38°’dir. Taban açıları kaç derecedir?",
+        "secenekler": [
+          "71°",
+          "38°",
+          "61°",
+          "142°"
+        ],
+        "dogru": 0,
+        "aciklama": "Taban açıları eşittir. Her biri (180−38)÷2=71°’dir.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "açı hesaplama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-009",
+        "soru": "Bir üçgenin iki açısı 90° ve 35° olabilir mi?",
+        "secenekler": [
+          "Hayır, iki açının toplamı 180° olmalıdır.",
+          "Evet, üçüncü açı 55° olur.",
+          "Evet, üçüncü açı 90° olur.",
+          "Hayır, toplamları 180°’yi aşar."
+        ],
+        "dogru": 1,
+        "aciklama": "Üçüncü açı 180−90−35=55° olur; tüm açılar pozitif ve toplamları 180°’dir.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "olabilirlik",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-010",
+        "soru": "Kenar uzunlukları 4 cm, 7 cm ve 12 cm olan çubuklarla üçgen kurulabilir mi?",
+        "secenekler": [
+          "Evet; çevresi 23 cm olur.",
+          "Evet; kısa kenarların toplamı 12 cm’den büyüktür.",
+          "Hayır; 4+7, 12’den küçüktür.",
+          "Hayır; her üçgende kenarlar eşit olmalıdır."
+        ],
+        "dogru": 2,
+        "aciklama": "İki kısa kenarın toplamı 4+7=11 cm, en uzun kenar 12 cm’dir. 11<12 olduğundan üçgen oluşmaz.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "üçgen eşitsizliği",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-011",
+        "soru": "ABC üçgeninde A=40° ve B=60°’dir. A ve B açıları karşısındaki kenarlar a ve b ise hangi ilişki doğrudur?",
+        "secenekler": [
+          "a<b",
+          "Verilenlerle karşılaştırılamaz",
+          "a>b",
+          "a=b"
+        ],
+        "dogru": 0,
+        "aciklama": "Üçgende büyük açının karşısındaki kenar daha uzundur. B=60°>A=40° olduğundan b>a, yani a<b.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "açı-kenar ilişkisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-012",
+        "soru": "Bir dik üçgende hipotenüs 13 cm, dik kenarlardan biri 5 cm’dir. Diğer dik kenar kaç cm’dir?",
+        "secenekler": [
+          "8",
+          "18",
+          "12",
+          "10"
+        ],
+        "dogru": 2,
+        "aciklama": "Diğer dik kenar²=13²−5²=169−25=144; uzunluk 12 cm’dir.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "Pisagor",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-013",
+        "soru": "Bir üçgenin kenar uzunlukları 7, 7 ve 10 cm’dir. Bu üçgen nasıl sınıflandırılır?",
+        "secenekler": [
+          "Eşkenar",
+          "Dik üçgen",
+          "Çeşitkenar",
+          "İkizkenar"
+        ],
+        "dogru": 3,
+        "aciklama": "İki kenar uzunluğu eşit olduğundan üçgen ikizkenardır. 7²+7²≠10² olduğu için dik üçgen değildir.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "sınıflandırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-014",
+        "soru": "Açı ölçüleri 50°, 60° ve 70° olan üçgenin kenarları için hangisi doğrudur?",
+        "secenekler": [
+          "70° karşısındaki kenar en uzundur.",
+          "Üç kenarı eşittir.",
+          "60° ve 70° karşısındaki kenarlar eşittir.",
+          "50° karşısındaki kenar en uzundur."
+        ],
+        "dogru": 0,
+        "aciklama": "En büyük açı 70° olduğundan karşısındaki kenar en uzundur. Tüm açılar farklı olduğu için tüm kenarlar da farklıdır.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "açı-kenar ilişkisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-015",
+        "soru": "Bir üçgenin çevresi 30 cm’dir. Kenarları x, x+2 ve x+4 cm ise en uzun kenar kaç cm’dir?",
+        "secenekler": [
+          "10",
+          "14",
+          "8",
+          "12"
+        ],
+        "dogru": 3,
+        "aciklama": "x+(x+2)+(x+4)=30 → 3x+6=30 → x=8. En uzun kenar x+4=12 cm’dir.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "cebirsel model",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-016",
+        "soru": "Bir dik üçgende hipotenüsün uzunluğu 10 cm’dir. Dik kenarlardan biri 6 cm ise diğer dik kenar kaç cm’dir?",
+        "secenekler": [
+          "16",
+          "6",
+          "4",
+          "8"
+        ],
+        "dogru": 3,
+        "aciklama": "x²+6²=10² → x²=64 → x=8 cm.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "Pisagor",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-017",
+        "soru": "ABC üçgeninde A köşesinden BC’ye indirilen yükseklik, BC’ye dik çizilmiştir. Yükseklik hangi özelliğe sahiptir?",
+        "secenekler": [
+          "İç açıları toplamını iki eş açıya böler.",
+          "Karşı kenara indirilen dik doğru parçasıdır.",
+          "Kenarortaydır; karşı kenarı eş parçalara ayırır.",
+          "Açıortaydır; köşe açısını iki eş açıya böler."
+        ],
+        "dogru": 1,
+        "aciklama": "Yükseklik, bir köşeden karşı kenara ya da gerektiğinde uzantısına indirilen dik doğru parçasıdır.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "kavram",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-018",
+        "soru": "Bir üçgenin iç açıları 2x, 3x ve 4x’tir. En büyük açı kaç derecedir?",
+        "secenekler": [
+          "40°",
+          "100°",
+          "80°",
+          "60°"
+        ],
+        "dogru": 2,
+        "aciklama": "2x+3x+4x=180 → 9x=180 → x=20. En büyük açı 4x=80°’dir.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "denklem kurma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-019",
+        "soru": "Bir dik üçgenin alanı 30 cm², dik kenarlarından biri 5 cm’dir. Diğer dik kenar kaç cm’dir?",
+        "secenekler": [
+          "15",
+          "12",
+          "10",
+          "6"
+        ],
+        "dogru": 1,
+        "aciklama": "Dik üçgen alanı=5·x÷2=30. Buradan 5x=60 ve x=12 cm bulunur.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-UC-020",
+        "soru": "Bir üçgende en uzun kenar 14 cm, diğer iki kenar 6 cm ve x cm’dir. x tam sayı ve üçgen kurulabiliyorsa x için en küçük değer kaçtır?",
+        "secenekler": [
+          "9",
+          "14",
+          "10",
+          "8"
+        ],
+        "dogru": 0,
+        "aciklama": "Üçgen eşitsizliği için 6+x>14, yani x>8. En küçük tam sayı x=9 olur.",
+        "kazanim": "M.8.3.1.1–M.8.3.1.6",
+        "beceri": "üçgen eşitsizliği",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

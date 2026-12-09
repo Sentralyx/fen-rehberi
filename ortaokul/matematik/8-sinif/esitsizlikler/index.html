@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">⚖️</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf Matematik">Eşitsizlikler</h1></div>
       <p>«En az», «en çok», «-den fazla»… Günlük hayattaki sınırların çoğu tek bir sayıyı değil, bir sayı topluluğunu anlatır.</p>
-      <div class="ybas-alt"><span>25 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>25 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -114,9 +115,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -134,7 +146,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -408,6 +420,323 @@
     ],
     "dogru": 1,
     "aciklama": "50 + 15x ≤ 140 → 15x ≤ 90 → x ≤ 6."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "M8-ES-001",
+        "soru": "Bir otoparkta araç yüksekliği en fazla 2,1 m olabilir. Araç yüksekliği h metre ise koşulu gösteren eşitsizlik hangisidir?",
+        "secenekler": [
+          "h≤2,1",
+          "h>2,1",
+          "h≥2,1",
+          "h<2,1"
+        ],
+        "dogru": 0,
+        "aciklama": "“En fazla” üst sınırın dâhil olduğunu gösterir; yükseklik 2,1 m veya daha küçük olmalıdır.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "modelleme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-002",
+        "soru": "5x−7<18 eşitsizliğinin çözümü hangisidir?",
+        "secenekler": [
+          "x>5",
+          "x<5",
+          "x<11/5",
+          "x>11/5"
+        ],
+        "dogru": 1,
+        "aciklama": "5x−7<18 → 5x<25 → x<5. Pozitif sayıya böldüğümüz için yön değişmez.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "eşitsizlik çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-003",
+        "soru": "−3x≥12 eşitsizliğinin çözüm kümesini veren koşul hangisidir?",
+        "secenekler": [
+          "x≤4",
+          "x≥4",
+          "x≤−4",
+          "x≥−4"
+        ],
+        "dogru": 2,
+        "aciklama": "Her iki taraf −3’e bölünürken eşitsizlik yönü değişir: x≤−4.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "işaret yönü",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-004",
+        "soru": "Bir öğrenci 4x+2≤18 eşitsizliğini çözerken x≤4 buluyor. Hangi değer çözüm kümesinde değildir?",
+        "secenekler": [
+          "5",
+          "3",
+          "4",
+          "0"
+        ],
+        "dogru": 0,
+        "aciklama": "4x+2≤18 → 4x≤16 → x≤4. 5 bu koşulu sağlamaz; 0, 3 ve 4 sağlar.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "çözüm kümesi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-005",
+        "soru": "Bir sinema bileti 90 TL, kişinin bütçesi 500 TL’dir. Alabileceği bilet sayısı n için hangi eşitsizlik uygundur?",
+        "secenekler": [
+          "n+90≤500",
+          "90n≤500",
+          "90+n≤500",
+          "90n≥500"
+        ],
+        "dogru": 1,
+        "aciklama": "Toplam ücret 90n TL’dir ve bütçeyi aşmamalıdır: 90n≤500.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "problem modelleme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-006",
+        "soru": "−2(x−3)<10 eşitsizliğinin çözümü hangisidir?",
+        "secenekler": [
+          "x<−2",
+          "x<8",
+          "x>−2",
+          "x>8"
+        ],
+        "dogru": 2,
+        "aciklama": "−2x+6<10 → −2x<4. −2’ye bölünürken yön değişir: x>−2.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-007",
+        "soru": "Sayı doğrusunda −1’den başlayıp sağa doğru açık daireyle gösterilen aralık hangi eşitsizliğe karşılık gelir?",
+        "secenekler": [
+          "x≤−1",
+          "x≥−1",
+          "x<−1",
+          "x>−1"
+        ],
+        "dogru": 3,
+        "aciklama": "Sağa yön büyük değerleri, açık daire ise −1’in dâhil olmadığını gösterir: x>−1.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "sayı doğrusu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-008",
+        "soru": "Bir kargo şirketi paket ağırlığını 2 kg’dan fazla ve 8 kg’ı geçmeyecek biçimde kabul ediyor. Ağırlık x için uygun aralık hangisidir?",
+        "secenekler": [
+          "2<x<8",
+          "2≤x<8",
+          "2<x≤8",
+          "2≤x≤8"
+        ],
+        "dogru": 2,
+        "aciklama": "“2’den fazla” 2’yi dışlar; “8’i geçmeyecek” 8’i dâhil eder: 2<x≤8.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-009",
+        "soru": "7−2x>15 eşitsizliğini sağlayan x değerleri hangileridir?",
+        "secenekler": [
+          "x<−4",
+          "x>4",
+          "x<4",
+          "x>−4"
+        ],
+        "dogru": 0,
+        "aciklama": "−2x>8. −2’ye bölünürken yön değişir; x<−4.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "eşitsizlik çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-010",
+        "soru": "Bir otobüs en çok 42 yolcu taşıyabiliyor. İçeride 17 yolcu varsa yeni binecek yolcu sayısı p için hangi koşul doğrudur?",
+        "secenekler": [
+          "p<25",
+          "p>25",
+          "p≥25",
+          "p≤25"
+        ],
+        "dogru": 3,
+        "aciklama": "17+p≤42 → p≤25. 25 yolcu daha binerse kapasite tam dolar.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "problem modelleme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-011",
+        "soru": "Aşağıdakilerden hangisi x≥3 eşitsizliğinin bir çözümüdür?",
+        "secenekler": [
+          "2,9",
+          "3",
+          "−2",
+          "0"
+        ],
+        "dogru": 1,
+        "aciklama": "x≥3, 3 ve 3’ten büyük değerleri kapsar. Seçeneklerde yalnızca 3 uygundur.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "çözüm kümesi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-012",
+        "soru": "−5x+4≤−11 eşitsizliğinin çözümü hangisidir?",
+        "secenekler": [
+          "x≥3",
+          "x≤3",
+          "x≥−3",
+          "x≤−3"
+        ],
+        "dogru": 0,
+        "aciklama": "−5x≤−15. −5’e bölünürken yön değişir: x≥3.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-013",
+        "soru": "Bir oyun alanına giriş için yaş en az 12, en çok 16 olmalıdır. Tam yaş x ise hangi eşitsizlik sistemi uygundur?",
+        "secenekler": [
+          "12<x<16",
+          "12≤x≤16",
+          "x≤12 veya x≥16",
+          "12≤x<16"
+        ],
+        "dogru": 1,
+        "aciklama": "“En az 12” ve “en çok 16” sınırları içerir; 12≤x≤16.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "aralık modelleme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-014",
+        "soru": "Bir yürüyüş parkurunun uzunluğu x km’dir. Katılımcı en az 7 km yürümeli. Koşulu sağlayan en kısa uzunluğu hangi eşitsizlik ve sınır değeri gösterir?",
+        "secenekler": [
+          "x≥7; 7 km de uygundur.",
+          "x>7; 7 km de uygundur.",
+          "x<7; 7 km de uygundur.",
+          "x≤7; 7 km de uygundur."
+        ],
+        "dogru": 0,
+        "aciklama": "“En az 7” ifadesi 7’ye eşit veya daha büyük demektir: x≥7. En kısa uygun uzunluk 7 km’dir.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "sözel modeli yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-015",
+        "soru": "Bir havuzda başlangıçta 600 L su var ve dakikada 25 L boşalıyor. En az 100 L su kalması için geçen süre t en çok kaç dakika olabilir?",
+        "secenekler": [
+          "t≤16",
+          "t≥16",
+          "t≥20",
+          "t≤20"
+        ],
+        "dogru": 3,
+        "aciklama": "600−25t≥100 → −25t≥−500. −25’e bölünce t≤20 olur.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-016",
+        "soru": "Sayı doğrusunda 2 noktasında dolu daire ve sola doğru tarama hangi eşitsizliği gösterir?",
+        "secenekler": [
+          "x>2",
+          "x<2",
+          "x≤2",
+          "x≥2"
+        ],
+        "dogru": 2,
+        "aciklama": "Dolu daire 2’nin aralığa dâhil olduğunu, sola tarama 2’den küçük değerleri gösterir: x≤2.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "sayı doğrusu",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-017",
+        "soru": "Bir üretim hattında günlük ürün sayısı x, 120’den az olmalı. x doğal sayı olduğuna göre alabileceği en büyük değer kaçtır?",
+        "secenekler": [
+          "0",
+          "119",
+          "120",
+          "121"
+        ],
+        "dogru": 1,
+        "aciklama": "x<120 ve x doğal sayı olduğundan 120’den küçük en büyük doğal sayı 119’dur.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-018",
+        "soru": "−4≤2x+6<10 bileşik eşitsizliğinin çözümü hangisidir?",
+        "secenekler": [
+          "−5<x≤2",
+          "−5≤x≤2",
+          "−1≤x<8",
+          "−5≤x<2"
+        ],
+        "dogru": 3,
+        "aciklama": "−4≤2x+6<10. Her taraftan 6 çıkar: −10≤2x<4. 2’ye böl: −5≤x<2.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "bileşik eşitsizlik",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-019",
+        "soru": "x/3−2>1 eşitsizliğinin çözüm kümesi hangisidir?",
+        "secenekler": [
+          "x<9",
+          "x<−3",
+          "x>9",
+          "x>−9"
+        ],
+        "dogru": 2,
+        "aciklama": "x/3−2>1 → x/3>3. Pozitif 3 ile çarpınca x>9.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-ES-020",
+        "soru": "Bir mağazada kargo 40 TL, ürün başına 75 TL’dir. 400 TL’den fazla harcamamak için en çok kaç ürün alınabilir?",
+        "secenekler": [
+          "7",
+          "5",
+          "6",
+          "4"
+        ],
+        "dogru": 3,
+        "aciklama": "40+75n≤400 → 75n≤360 → n≤4,8. Ürün sayısı tam sayı olduğundan en çok 4 ürün alınır.",
+        "kazanim": "M.8.2.3.1–M.8.2.3.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

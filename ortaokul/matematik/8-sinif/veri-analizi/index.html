@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">📊</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf Matematik">Veri Analizi</h1></div>
       <p>Aynı veriyi sütunla, çizgiyle ya da daireyle gösterebilirsin. Ama her grafik her soruya aynı kolaylıkla cevap vermez.</p>
-      <div class="ybas-alt"><span>25 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>25 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -125,9 +126,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -147,7 +159,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -421,6 +433,323 @@
     ],
     "dogru": 3,
     "aciklama": "X: 200’ün <span class=\"bitisik\"><span class=\"kesir\" role=\"img\" aria-label=\"1 bölü 4\"><span class=\"ks\"><span>1<\/span><span>4<\/span><\/span><\/span>’i<\/span> = 50. Y: 120’nin <span class=\"bitisik\"><span class=\"kesir\" role=\"img\" aria-label=\"1 bölü 3\"><span class=\"ks\"><span>1<\/span><span>3<\/span><\/span><\/span>’i<\/span> = 40. Dilimin büyük olması sayının büyük olduğunu göstermez; toplamlar farklıdır."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "M8-VA-001",
+        "soru": "Bir mağazanın 4 gün boyunca sattığı defter sayısı şöyledir: Pzt 18, Salı 24, Çrş 21, Perş 30. En fazla satış hangi gün yapılmıştır?",
+        "secenekler": [
+          "Perşembe",
+          "Çarşamba",
+          "Pazartesi",
+          "Salı"
+        ],
+        "dogru": 0,
+        "aciklama": "Verileri karşılaştırınca en büyük değer 30’dur; bu değer perşembe gününe aittir.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "tablo okuma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-002",
+        "soru": "A ve B takımlarının aylık puanları zaman içindeki değişimiyle karşılaştırılacak. Her ayın puan değişimini göstermek için en uygun grafik türü hangisidir?",
+        "secenekler": [
+          "Sıklık tablosu",
+          "Kareli kâğıt çizimi",
+          "Çizgi grafiği",
+          "Daire grafiği"
+        ],
+        "dogru": 2,
+        "aciklama": "Zaman içindeki artış ve azalış eğilimlerini göstermek için çizgi grafiği uygundur.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "grafik seçimi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-003",
+        "soru": "Bir sütun grafiğinde y ekseni 80’den başlatılıyor ve sütunlar 82 ile 84 değerlerini gösteriyor. Bu gösterimin olası etkisi nedir?",
+        "secenekler": [
+          "82 ile 84 arasındaki farkı grafikten tamamen kaldırabilir.",
+          "Verileri daire grafiği dilimleri biçiminde gösterebilir.",
+          "Sütun değerlerini 0 ile 1 arasına dönüştürebilir.",
+          "Küçük farkı görsel olarak olduğundan büyük gösterebilir."
+        ],
+        "dogru": 3,
+        "aciklama": "Eksen 0’dan başlamadığında sütun boyları arasındaki küçük fark abartılı görünebilir; eksen ölçeği kontrol edilmelidir.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "yanıltıcı grafik",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-004",
+        "soru": "Bir sınıfın aylara göre kütüphane ziyaret sayısını karşılaştırmak için hangi grafik daha uygundur?",
+        "secenekler": [
+          "Açı ölçüsü olmayan daire",
+          "Çizgi grafiği",
+          "Koordinat gerektirmeyen şekil",
+          "Sadece bir sayının asal çarpan ağacı"
+        ],
+        "dogru": 1,
+        "aciklama": "Aylara göre değişimi göstermek için çizgi grafiği uygun olabilir.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "grafik seçimi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-005",
+        "soru": "Bir grafikte A ürününün satışları 10, 15, 20; B ürününün satışları 8, 14, 22 olarak üç ayda verilmiştir. Hangi çıkarım doğrudur?",
+        "secenekler": [
+          "B’nin satışı her ay artar.",
+          "A’nın satışı her ay azalır.",
+          "A’nın satışı sabit kalır.",
+          "Üçüncü ay iki ürünün satışı eşittir."
+        ],
+        "dogru": 0,
+        "aciklama": "B değerleri 8’den 14’e, sonra 22’ye yükselir; her dönemde artış vardır.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "çok serili veri yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-006",
+        "soru": "Bir okulda öğrenci sayısının sınıf düzeylerine göre dağılımı tek bir zamanda inceleniyor. Bu veriyi göstermede hangi grafik uygundur?",
+        "secenekler": [
+          "Sütun grafiği",
+          "Çizgi grafiği zorunludur.",
+          "Eğim üçgeni",
+          "Zaman serisi grafiği"
+        ],
+        "dogru": 0,
+        "aciklama": "Farklı sınıf düzeylerindeki öğrenci sayıları kategorilere göre karşılaştırılır; sütun grafiği uygundur.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "grafik seçimi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-007",
+        "soru": "Bir grafikte aylık sıcaklıklar için yatay eksene sıcaklık, dikey eksene aylar yazılmış. Grafiği okumada ilk hangi sorunu kontrol etmek gerekir?",
+        "secenekler": [
+          "Başlığın soru cümlesi biçiminde yazılması",
+          "Sayıların yalnızca tek değerlerden oluşması",
+          "Renklerin birbirinden yeterince farklı seçilmesi",
+          "Eksenlerdeki adların değişkenlerle eşleşmesi"
+        ],
+        "dogru": 3,
+        "aciklama": "Grafik yorumundan önce eksen, değişken ve birimler kontrol edilir; eksenlerin değişkenlerle uyumu önemlidir.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "grafik okuryazarlığı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-008",
+        "soru": "Bir çizgi grafiğinde değerler Ocak 12, Şubat 16, Mart 16, Nisan 20’dir. Hangi aralıkta değer değişmemiştir?",
+        "secenekler": [
+          "Şubat-Mart",
+          "Mart-Nisan",
+          "Ocak-Nisan",
+          "Ocak-Şubat"
+        ],
+        "dogru": 0,
+        "aciklama": "Şubat ve mart değerleri 16’dır; bu aralıkta yatay çizgi ve değişmeyen değer görülür.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "grafik yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-009",
+        "soru": "Bir grafikte ölçek 1 kare=5 ürün olarak verilmiş. Sütun yüksekliği 7 kare ise gösterilen ürün sayısı kaçtır?",
+        "secenekler": [
+          "40",
+          "25",
+          "12",
+          "35"
+        ],
+        "dogru": 3,
+        "aciklama": "7 kare×5 ürün/kare=35 ürün.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "ölçek okuma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-010",
+        "soru": "Bir şirket iki ürünün üç aylık üretimini hem tablo hem çizgi grafiğinde sunuyor. Grafik, tablodaki değerleri doğru yansıtıyor mu diye kontrol etmek için ne yapılmalıdır?",
+        "secenekler": [
+          "Başlık ve eksen adlarının uygunluğunu kontrol etmek yeterlidir.",
+          "Grafik noktalarını tablodaki karşılık gelen değerlerle karşılaştırmak gerekir.",
+          "Seri renkleri ve simgeleri aynı biçimde kullanılmış mı diye bakmak yeterlidir.",
+          "Yalnızca tablodaki en yüksek değerleri grafikle karşılaştırmak gerekir."
+        ],
+        "dogru": 1,
+        "aciklama": "Veri doğruluğu için her serinin her dönemdeki grafik değeri tabloyla karşılaştırılmalıdır.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "temsil doğrulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-011",
+        "soru": "Bir daire grafiği, okul kulübü üyelerinin tercihlerini karşılaştırmak için kullanılacak. Daire grafiğinin uygun olabilmesi için veriler nasıl olmalıdır?",
+        "secenekler": [
+          "Her kategori negatif değerle ve ayrı renkle gösterilmelidir.",
+          "Her dilim, bütündeki bir kategorinin payını göstermelidir.",
+          "Veriler zaman sırasına göre düzenli artış göstermelidir.",
+          "Kategoriler alfabetik sırada ve eşit aralıklarla yer almalıdır."
+        ],
+        "dogru": 1,
+        "aciklama": "Daire grafiği kategorilerin toplam içindeki paylarını gösterir; parçaların bütünü oluşturması gerekir.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "grafik seçimi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-012",
+        "soru": "Bir grafikte 2022-2025 arası satış değerleri sırasıyla 40, 48, 44, 56’dır. En büyük yıllık artış hangi iki yıl arasında olmuştur?",
+        "secenekler": [
+          "2023-2024",
+          "2022-2023",
+          "2024-2025",
+          "Artışlar eşittir."
+        ],
+        "dogru": 2,
+        "aciklama": "Değişimler +8, −4 ve +12’dir. En büyük artış 2024’ten 2025’e 12 birimdir.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "değişim hesaplama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-013",
+        "soru": "İki grubun verilerini gösteren çizgi grafiğinde çizgiler kesişiyor. Bu kesişim ne ifade eder?",
+        "secenekler": [
+          "İki serinin değerleri tüm dönemlerde aynıdır.",
+          "Kesişimde her iki serinin değeri sıfırdır.",
+          "Kesişme, serilerin aynı hızla değiştiğini kanıtlar.",
+          "Kesişim anında iki serinin değerleri eşittir."
+        ],
+        "dogru": 3,
+        "aciklama": "Çizgilerin kesiştiği noktada aynı yatay konum için iki serinin y değerleri eşittir.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "grafik yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-014",
+        "soru": "Bir grafikte 0, 10, 20, 30 ölçek etiketleri eşit aralıklarla yazılmış, ancak 10 ile 20 arasındaki aralık diğerlerinden iki kat uzun çizilmiş. Bu gösterim neden sorunludur?",
+        "secenekler": [
+          "Her eksen adımı mutlaka tek sayılarla artmak zorundadır.",
+          "Ölçek aralıklarının uzunluğu yalnızca grafik başlığını etkiler.",
+          "Eşit sayı adımları eksende eşit uzunluklarla gösterilmelidir.",
+          "Sütunların yüksekliği sayısal değerlerden bağımsız belirlenebilir."
+        ],
+        "dogru": 2,
+        "aciklama": "Eşit sayı aralıklarının eksende eşit fiziksel aralıklarla gösterilmesi gerekir; aksi hâlde görsel büyüklükler yanlış algılanabilir.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "grafik eleştirisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-015",
+        "soru": "Bir kentin 5 yıllık nüfus değerlerini zamana göre karşılaştırmak ve eğilimi görmek için hangi gösterim daha uygundur?",
+        "secenekler": [
+          "Çarpan ağacı",
+          "Çizgi grafiği",
+          "Sadece daire grafiği",
+          "Eşlik tablosu"
+        ],
+        "dogru": 1,
+        "aciklama": "Zaman boyunca değişimi ve eğilimi göstermek için çizgi grafiği uygundur.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "grafik seçimi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-016",
+        "soru": "Bir çizgi grafiğinde bir şehrin sıcaklığı pazartesi 18 °C, salı 21 °C, çarşamba 19 °C olarak verilmiştir. Sıcaklığın en çok azaldığı gün aralığı hangisidir?",
+        "secenekler": [
+          "Sıcaklık pazartesiden salıya düşüş göstermiştir.",
+          "İki gün aralığında sıcaklık aynı miktarda azalmıştır.",
+          "En belirgin düşüş salı gününden çarşamba gününe olmuştur.",
+          "Verilen üç günde sıcaklıkta herhangi bir azalma görülmemiştir."
+        ],
+        "dogru": 2,
+        "aciklama": "Pazartesiden salıya 3 °C artış, salıdan çarşambaya 2 °C azalış vardır; azalma salı-çarşamba aralığındadır.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "çizgi grafiği yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-017",
+        "soru": "Bir grafik hazırlanırken değerler 100, 110 ve 120’dir. Y eksenini 0’dan başlatmak yerine 98’den başlatmak hangi amaçla uygun olabilir?",
+        "secenekler": [
+          "Dar bir ölçek farkları vurgulayabilir; eksen kırığı açıkça işaretlenmelidir.",
+          "98’den başlamak grafikteki aralığı genişletir ve farkları gizler.",
+          "98’den başlamak tüm değerleri sıfırlar ve aralarındaki farkı eşitler.",
+          "Bu işlem grafik türünü değiştirerek çizgileri sütunlara dönüştürür."
+        ],
+        "dogru": 0,
+        "aciklama": "Daraltılmış eksen ayrıntıyı görünür kılabilir; ölçek kırılması açıkça işaretlenmezse farkı yanıltıcı biçimde büyütebilir.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "grafik eleştirisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-018",
+        "soru": "Bir okul, 8A ve 8B sınıflarının hafta içindeki günlük kitap okuma dakikalarını karşılaştırıyor. Hem sınıfları hem günlere göre değişimi göstermek için en elverişli gösterim hangisidir?",
+        "secenekler": [
+          "Yalnız daire grafiği",
+          "İki serili çizgi grafiği",
+          "Sıklıkla ilgisiz bir geometrik çizim",
+          "Tek bir toplam sayı"
+        ],
+        "dogru": 1,
+        "aciklama": "İki grubun zaman içindeki eğilimini birlikte karşılaştırmak için iki serili çizgi grafiği kullanılır.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "grafik seçimi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-019",
+        "soru": "Bir grafiğin başlığı “Aylara göre yağış”tır; yatay eksende şehirler, dikey eksende yağış miktarı vardır. Grafikteki temel tutarsızlık nedir?",
+        "secenekler": [
+          "Yağış miktarı yalnızca renk kullanılarak gösterilmelidir.",
+          "Dikey eksende birim varsa yatay kategoriler de grafikten çıkarılmalıdır.",
+          "Başlıktaki ay bilgisi yatay eksendeki şehirlerle uyuşmamaktadır.",
+          "Başlık ve eksenler aynı bilgiyi farklı ifadelerle yeniden sunmalıdır."
+        ],
+        "dogru": 2,
+        "aciklama": "Başlık ve eksenler aynı veri bağlamını anlatmalıdır. Şehir kategorileri varsa başlık da bunu belirtmelidir.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "tutarlılık kontrolü",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-VA-020",
+        "soru": "Bir çizgi grafiğinde iki ay arasındaki doğru parçası yükseliyor. Bu parça tek başına hangi bilgiyi gösterir?",
+        "secenekler": [
+          "Aradaki her gün değerin aynı hızla arttığını kesin olarak",
+          "Ölçüm hatası olmadığını",
+          "İki ayın değerlerinin eşit olduğunu",
+          "İkinci ayda ölçülen değerin ilk aydakinden büyük olduğunu"
+        ],
+        "dogru": 3,
+        "aciklama": "Yükselen çizgi başlangıç ve bitiş değerleri arasında artış olduğunu gösterir; ara zamanlarda artış hızı hakkında ek ölçüm olmadan kesinlik vermez.",
+        "kazanim": "M.8.4.1.1–M.8.4.1.2",
+        "beceri": "grafik yorumlama",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>

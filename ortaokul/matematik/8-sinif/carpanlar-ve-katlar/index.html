@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/ortak/css/matematik.css">
   <link rel="stylesheet" href="/ortak/css/tema.css">
   <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
 </head>
 <body class="y-konu y-canli canli-matematik" style="--d:#6d28d9;--da:#f1ebfd">
   <header class="yust">
@@ -44,7 +45,7 @@
       <span class="kapak-simge" aria-hidden="true">🧩</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf Matematik">Çarpanlar ve Katlar</h1></div>
       <p>İki farklı otobüs aynı anda kalktı; bir daha ne zaman birlikte kalkarlar? İki ipi hiç artırmadan en uzun eş parçalara nasıl bölersin?</p>
-      <div class="ybas-alt"><span>25 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+      <div class="ybas-alt"><span>25 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -129,9 +130,20 @@
           </ul>
         </div>
 
-        <section class="test" id="test-bolumu">
+        <section class="test fen-testler" id="test-bolumu">
           <h2>✅ Kendini Test Et</h2>
-          <div id="test"></div>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
         </section>
       </article>
 
@@ -151,7 +163,7 @@
         </details>
         <div class="yan-kutu yan-test">
           <h3>🎯 Hazır mısın?</h3>
-          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
           <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
         </div>
       </aside>
@@ -425,6 +437,323 @@
     ],
     "dogru": 1,
     "aciklama": "24 = 2<sup>3<\/sup> × 3. 2’ye ve 3’e bölünmeyen, 10’dan büyük ilk sayı 11’dir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "M8-CK-001",
+        "soru": "Bir okul kulübünde 84 öğrenci, her grupta eşit sayıda öğrenci olacak biçimde gruplara ayrılacak. Her grupta en az 6, en çok 14 öğrenci olması isteniyor. Aşağıdakilerden hangisi mümkün bir grup mevcuttur?",
+        "secenekler": [
+          "7",
+          "9",
+          "13",
+          "11"
+        ],
+        "dogru": 0,
+        "aciklama": "84’ün 6 ile 14 arasındaki bölenlerini ararız. 84÷7=12 grup olur; 84÷9 tam sayı değildir, 11 bölmez, 13 bölmez.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-002",
+        "soru": "360 sayısının asal çarpanlarına ayrılmış biçimi hangisidir?",
+        "secenekler": [
+          "2³·3·5²",
+          "2³·3²·5",
+          "2·3³·5",
+          "2²·3²·5"
+        ],
+        "dogru": 1,
+        "aciklama": "360=36·10=(2²·3²)·(2·5)=2³·3²·5.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "asal çarpan",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-003",
+        "soru": "84 ve 126 sayılarının EBOB’u kaçtır?",
+        "secenekler": [
+          "63",
+          "21",
+          "14",
+          "42"
+        ],
+        "dogru": 3,
+        "aciklama": "84=2²·3·7, 126=2·3²·7. Ortak asal çarpanların küçük üsleri alınır: 2·3·7=42.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-004",
+        "soru": "Bir otobüs durağından A hattı 18 dakikada, B hattı 24 dakikada bir kalkıyor. İki otobüs saat 08.00’de birlikte kalktıysa tekrar birlikte kaçta kalkar?",
+        "secenekler": [
+          "08.42",
+          "09.24",
+          "09.12",
+          "09.00"
+        ],
+        "dogru": 2,
+        "aciklama": "EKOK(18,24)=72 dakikadır. 08.00’dan 72 dakika sonra saat 09.12 olur.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "günlük yaşam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-005",
+        "soru": "48 cm ve 60 cm uzunluğundaki iki kurdele artmayacak ve eşit uzunlukta parçalara ayrılacak. Bir parçanın alabileceği en büyük uzunluk kaç cm’dir?",
+        "secenekler": [
+          "12",
+          "24",
+          "6",
+          "15"
+        ],
+        "dogru": 0,
+        "aciklama": "Parça uzunluğu her iki uzunluğu da bölmelidir; en büyük değer EBOB(48,60)=12 cm’dir.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-006",
+        "soru": "Bir etkinlikte 24 kişilik A grubu ile 35 kişilik B grubu ayrı oturumlarda aynı sayıda kişiye göre bölünecek. İki grup için de kişi sayısını kalansız bölen ortak sayı yalnızca 1 ise 24 ve 35 nasıl adlandırılır?",
+        "secenekler": [
+          "Aralarında asaldır.",
+          "Ortak asal çarpanları vardır.",
+          "İkisi de asaldır.",
+          "Eş sayılardır."
+        ],
+        "dogru": 0,
+        "aciklama": "24=2³·3, 35=5·7; ortak asal çarpanları yoktur. EBOB(24,35)=1 olduğundan sayılar aralarında asaldır.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "bağlamda kavram",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-007",
+        "soru": "Bir sayı 2³·3² biçiminde asal çarpanlarına ayrılmıştır. Bu sayının pozitif bölen sayısı kaçtır?",
+        "secenekler": [
+          "9",
+          "5",
+          "18",
+          "12"
+        ],
+        "dogru": 3,
+        "aciklama": "Üslerin bir fazlası çarpılır: (3+1)(2+1)=4·3=12 pozitif bölen.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "akıl yürütme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-008",
+        "soru": "72 ve 90 sayılarının ortak pozitif bölenlerinin en büyüğü kaçtır?",
+        "secenekler": [
+          "18",
+          "9",
+          "30",
+          "6"
+        ],
+        "dogru": 0,
+        "aciklama": "72=2³·3², 90=2·3²·5. Ortak çarpanların küçük üsleri 2·3²=18 verir.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-009",
+        "soru": "Bir zil 12 dakikada, diğeri 20 dakikada bir çalıyor. Saat 10.15’te birlikte çaldılarsa bir sonraki birlikte çalma saati hangisidir?",
+        "secenekler": [
+          "11.15",
+          "10.55",
+          "10.35",
+          "11.35"
+        ],
+        "dogru": 0,
+        "aciklama": "EKOK(12,20)=60 dakika. 10.15’ten bir saat sonra 11.15’te yeniden birlikte çalarlar.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "günlük yaşam",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-010",
+        "soru": "Aşağıdakilerden hangisi 2⁴·3·5 sayısının bir pozitif bölenidir?",
+        "secenekler": [
+          "45",
+          "35",
+          "24",
+          "18"
+        ],
+        "dogru": 2,
+        "aciklama": "2⁴·3·5=240. 240÷24=10 tam sayıdır; 18, 35 ve 45 sayıları 240’ı tam bölmez.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-011",
+        "soru": "İki sayının EBOB’u 8, EKOK’u 120’dir. Sayılardan biri 24 ise diğeri kaçtır?",
+        "secenekler": [
+          "60",
+          "48",
+          "32",
+          "40"
+        ],
+        "dogru": 3,
+        "aciklama": "İki pozitif tam sayıda sayıların çarpımı EBOB×EKOK’tur. Diğer sayı=(8×120)÷24=40.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-012",
+        "soru": "Bir bahçıvan 96 lale ve 72 sümbülü her saksıda eşit sayıda ve tek tür çiçek olacak şekilde, hiç artmayacak biçimde paylaştırıyor. Bir saksıya konabilecek en çok çiçek sayısı kaçtır?",
+        "secenekler": [
+          "12",
+          "24",
+          "18",
+          "36"
+        ],
+        "dogru": 1,
+        "aciklama": "Saksı başına sayı hem 96’yı hem 72’yi bölmelidir. EBOB(96,72)=24’tür.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "modelleme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-013",
+        "soru": "M=2²·3·7 ve N=2·3²·5 olduğuna göre EBOB(M,N) kaçtır?",
+        "secenekler": [
+          "2²·3",
+          "2·3²",
+          "2·3",
+          "2·5"
+        ],
+        "dogru": 2,
+        "aciklama": "Ortak asal çarpanlar 2 ve 3’tür; küçük üsler alınır: 2·3=6.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "asal çarpan",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-014",
+        "soru": "A=2²·3 ve B=2·3²·5 olarak yazılıyor. EKOK(A,B) kaçtır?",
+        "secenekler": [
+          "120",
+          "180",
+          "240",
+          "360"
+        ],
+        "dogru": 1,
+        "aciklama": "EKOK için her asal çarpanın büyük üssü alınır: 2²·3²·5=180.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "asal çarpan",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-015",
+        "soru": "İki sayı 24 ve x’tir. EBOB(24,x)=6, EKOK(24,x)=72 ise x kaçtır?",
+        "secenekler": [
+          "36",
+          "24",
+          "18",
+          "12"
+        ],
+        "dogru": 2,
+        "aciklama": "İki sayı için çarpım=EBOB×EKOK. 24x=6×72=432, buradan x=18.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "EBOB-EKOK ilişkisi",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-016",
+        "soru": "Aşağıdakilerden hangisinin yalnızca iki pozitif tam sayı böleni vardır?",
+        "secenekler": [
+          "1",
+          "17",
+          "15",
+          "21"
+        ],
+        "dogru": 1,
+        "aciklama": "Asal sayıların yalnızca 1 ve kendisi olmak üzere iki pozitif böleni vardır. 17 asaldır.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "kavram",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-017",
+        "soru": "54 ve 72 sayılarının ortak bölenleri arasında en büyük olan hangisidir?",
+        "secenekler": [
+          "9",
+          "6",
+          "27",
+          "18"
+        ],
+        "dogru": 3,
+        "aciklama": "54=2·3³ ve 72=2³·3². EBOB=2·3²=18.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "işlem",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-018",
+        "soru": "Bir kutudaki kalemler 8’erli veya 12’şerli gruplandığında hiç artmıyor. Kalem sayısı 100’den az ve 50’den fazla ise olası sayı kaçtır?",
+        "secenekler": [
+          "72",
+          "80",
+          "60",
+          "84"
+        ],
+        "dogru": 2,
+        "aciklama": "Sayı 8 ve 12’nin ortak katı olmalıdır. EKOK(8,12)=24; 50–100 aralığındaki ortak kat 72’dir. Seçeneklerden yalnız 72 uygundur.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-019",
+        "soru": "40 ve 63 sayılarının aralarında asal olduğu biliniyor. Bu bilgiye göre hangisi kesinlikle doğrudur?",
+        "secenekler": [
+          "En küçük ortak katları 1’dir.",
+          "Ortak bölenleri yalnızca 1’dir.",
+          "En büyük ortak bölenleri 40’tır.",
+          "Her ikisi de asal sayılardır."
+        ],
+        "dogru": 1,
+        "aciklama": "Aralarında asal iki sayının kendileri asal olmak zorunda değildir; ortak pozitif bölenleri yalnızca 1’dir.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "yorumlama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "M8-CK-020",
+        "soru": "Bir etkinlikte 36 erkek ve 48 kız öğrenci, her grupta aynı sayıda erkek ve aynı sayıda kız olacak şekilde en çok sayıda özdeş gruba ayrılacak. Kaç grup oluşturulur?",
+        "secenekler": [
+          "24",
+          "6",
+          "18",
+          "12"
+        ],
+        "dogru": 3,
+        "aciklama": "Grup sayısı hem 36’yı hem 48’i bölmelidir. En büyük grup sayısı EBOB(36,48)=12’dir.",
+        "kazanim": "M.8.1.1.1–M.8.1.1.3",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
   }
 ];
   </script>
