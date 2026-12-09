@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sensörler ve İnternete Bağlı Teknolojiler – 8. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Sensörlü uygulamaların nasıl çalıştığını değerlendirir; internete ve ağlara bağlı araçların günlük kullanımına örnek verir.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>8. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/8-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/8-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/turkce/8-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/8-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/8-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a href="/ortaokul/inkilap-tarihi/8-sinif/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>İnkılap</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">‹ 8. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🖥️</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Sensörler ve İnternete Bağlı Teknolojiler</h1></div>
+      <p>Sensörlü uygulamaların nasıl çalıştığını değerlendirir; internete ve ağlara bağlı araçların günlük kullanımına örnek verir.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Kapıya yaklaşınca açılan kapı, elinizi uzatınca akan musluk, hava kararınca yanan lamba... Bu araçlar çevredeki bir değişikliği <strong>sensör (algılayıcı)</strong> yardımıyla fark eder. Sensör ışık, hareket, sıcaklık, uzaklık, basınç ya da nem gibi bir durumu elektrik sinyaline çevirir.</p>
+<h3>Algıla, karar ver, uygula</h3>
+<p>Sensör tek başına iş yapmaz. Gelen sinyali bir <strong>denetleyici</strong> belirlenmiş kurala göre değerlendirir; <strong>çıkış elemanı</strong> da lambayı yakar, motoru çalıştırır ya da ses çıkarır. Fotoselli musluklarda genellikle kızılötesi bir algılayıcı elin yaklaştığını fark eder ve su vanası açılır; el çekilince kapanır. Merdiven lambasında hareket algılayıcı kullanılır; lamba bir süre sonra söner.</p>
+<h3>Yarar ve sınırları değerlendirme</h3>
+<p>Sensörlü araçlar su ve enerji tasarrufu, temassız kullanım, güvenlik ve kullanım kolaylığı sağlayabilir. Öte yandan yanlış algılayabilir, kirlenince ya da ışık koşulu değişince çalışmayabilir, enerji ve bakım ister. Bir uygulamayı değerlendirirken &quot;Neyi algılıyor? Ne yapıyor? Kime yarar sağlıyor? Bozulursa ne olur?&quot; soruları sorulur.</p>
+<h3>İnternete ve ağlara bağlı araçlar</h3>
+<p>Bazı araçlar bir ağa bağlanarak bilgi gönderir ve alır. <strong>Modem</strong>, ev ya da okuldaki ağı internet hizmetine bağlar. <strong>ATM</strong>'ler banka ağıyla iletişim kurarak para çekme ve bakiye sorgulama işlemlerini yaptırır. <strong>Taşıt tanıma sistemi</strong>, akaryakıt alımında aracı tanıyıp satışı kayıtlı hesaba işler. <strong>Akıllı ev sistemi</strong> ile lamba, priz ya da ısıtma uzaktan izlenip yönetilebilir. <strong>Navigasyon</strong> cihazı konumunu uydu sinyalleriyle bulur; güncel trafik ve harita bilgisi için çoğu uygulama internet de kullanır. İnternete bağlı olup veri toplayan ve yönetilebilen nesneler için <strong>nesnelerin interneti</strong> ifadesi kullanılır.</p>
+<p>Bağlantı kolaylık sağlarken sorumluluk da getirir: güçlü ve paylaşılmayan parola kullanılmalı, güncellemeler yapılmalı, gereksiz kişisel veri paylaşılmamalıdır. Bağlantı kesildiğinde temel işin nasıl sürdürüleceği de düşünülmelidir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/8/tt8-sensor-akis.svg" width="360" height="276" alt="Sensör ölçer, denetleyici karar verir, çıkış elemanı işi yapar." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Algıla, karar ver, uygula <a href="/ortak/img/teknoloji/8/tt8-sensor-akis.svg">Görseli büyük aç</a></figcaption></figure><figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/8/tt8-sensor-turleri.svg" width="360" height="280" alt="Işık, hareket, sıcaklık, uzaklık, duman ve nem sensörleri için örnekler." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Sık kullanılan sensörler <a href="/ortak/img/teknoloji/8/tt8-sensor-turleri.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Otoparkta bariyer, aracın yaklaştığını algılayan sistemle birlikte çalışabilir.</li><li>Duman algılayıcı, yangın belirtisinde sesli uyarı verir.</li><li>Telefondaki ekran parlaklığı ortam ışığına göre kendiliğinden ayarlanabilir.</li><li>Evdeki akıllı priz, uzaktan açılıp kapatılabilir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Uygulama</th><th scope="col">Algılanan ya da iletilen bilgi</th><th scope="col">Gerçekleşen iş</th></tr></thead><tbody><tr><th scope="row">Fotoselli musluk</th><td>Elin yakınlığı</td><td>Suyu açıp kapatma</td></tr><tr><th scope="row">Merdiven lambası</th><td>Hareket</td><td>Lambayı bir süre yakma</td></tr><tr><th scope="row">Sokak lambası</th><td>Ortam ışığı</td><td>Karanlıkta yanma</td></tr><tr><th scope="row">Akıllı ısıtma</th><td>Sıcaklık ve uzaktan komut</td><td>Isıtmayı ayarlama</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Merdiven lambasını değerlendirme</h3><p>Apartman merdiveninde lamba gece boyunca açık kalıyor.</p><ol><li>İhtiyacı belirle: yalnız biri varken ışık</li><li>Hareket algılayıcı ve süre ayarını araştır</li><li>Kimlerin yavaş yürüdüğünü ve sürenin yetip yetmediğini düşün</li><li>Sensör arızasında elle yakma seçeneğini sorgula</li><li>Önce ve sonra yanma süresini karşılaştır</li></ol><p><strong>Sonuç:</strong> Enerji tasarrufu, yeterli yanma süresi ve güvenli yedek seçenek birlikte sağlandığında çözüm uygun kabul edilir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<h3>Sensör avı</h3><p><strong>Malzemeler:</strong> Gözlem kâğıdı, kalem</p><ol><li>Okulda ve evde sensörlü olabileceğini düşündüğün beş araç belirle</li><li>Her biri için algılanan durumu ve yapılan işi yaz</li><li>Yararını ve olası bir aksamasını ekle</li><li>Arkadaşının listesiyle karşılaştır</li><li>Emin olmadığın örneği güvenilir kaynaktan araştır</li></ol><p><strong>Güvenlik:</strong> Elektrikli araçların içini açma; yalnız dışarıdan gözle.</p><p><strong>Ölçüt:</strong> Her örnekte algılama ile yapılan iş ayrılmış ve bir sınır yazılmış mı?</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<h3>Bağlı araçlar haritası</h3><p>Ailende kullanılan internete ya da ağa bağlı üç araç için yarar, toplanan bilgi ve güvenlik önlemini gösteren bir şema hazırla; gerçek parola ve kişisel veri yazma.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Fotoselli musluğun bir yararını, bir sınırını ve sınır için bir önlemi yazın.</p><details><summary>Örnek cevap ve ölçütler</summary><p>El değmeden açılıp el çekilince kapandığı için hijyen ve su tasarrufu sağlayabilir. Pil bitince ya da algılayıcı kirlenince çalışmayabilir. Düzenli temizlik ve pil kontrolü yapılmalı, arıza için uyarı ya da yedek musluk düşünülmelidir.</p><p>Yarar, sınır ve sınırla uyumlu önlem birlikte verilir.</p></details><p>İnternete bağlı bir kapı kamerası kurulurken hangi iki konuya dikkat edilmelidir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Varsayılan parola değiştirilip güçlü parola kullanılmalı ve cihaz güncellenmelidir. Kamera komşuların özel alanını gereksiz görmemeli; kayıtlara yalnız yetkili kişiler erişmeli ve gereğinden uzun saklanmamalıdır.</p><p>Güvenlik ve mahremiyetle ilgili iki uygulanabilir önlem belirtilir.</p></details><p>Navigasyon uygulamasında internet kesilirse hangi özellikler etkilenebilir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Konum uydu sinyaliyle bulunabilse de güncel trafik, yeni harita parçaları ve arama sonuçları gelmeyebilir. Yola çıkmadan haritayı indirmek ve güzergâhı önceden incelemek yararlı olur.</p><p>Konum belirleme ile internet gerektiren bilgiyi ayırır ve bir önlem yazar.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Sensör olan her araç internete bağlıdır. <strong>Doğrusu:</strong> Birçok sensörlü araç ağ bağlantısı olmadan çalışır.</li><li><strong>Yanlış:</strong> Akıllı bir sistem hiç hata yapmaz. <strong>Doğrusu:</strong> Yanlış algılama ve arıza olabilir; yedek yol düşünülür.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 6 kolay, 6 orta, 5 zor ve 3 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/uc-boyutlu-tasarim/">Taslaktan Üç Boyutlu Bilgisayar Modeline</a></li><li aria-current="page">Sensörler ve İnternete Bağlı Teknolojiler</li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/akilli-urun-tasarimi/">Geleceğe Yönelik Akıllı Ürün Tasarlama</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/bilgisayar-destekli-tasarim-ve-akilli-urunler-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/2018124112937511-TEKNOLOJ%C4%B0%20TASARIM%20%C3%96%C4%9ERET%C4%B0M%20PROGRAMI%207-8.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Sensör bir durumu algılar; denetleyici karar verir; çıkış elemanı işi yapar.</li>
+            <li>Sensörlü araçlar yararlarıyla birlikte yanlış algılama, bakım ve enerji açısından değerlendirilir.</li>
+            <li>ATM, taşıt tanıma, akıllı ev, modem ve navigasyon ağ bağlantısından yararlanan örneklerdir; parola ve veri güvenliği önemlidir.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Sensörün temel görevi nedir?",
+    "secenekler": [
+      "Cihazın alacağı bütün kararları tek başına verip işi yapmak",
+      "Elektrik faturasını ödemek",
+      "İnternet hizmetini satmak",
+      "Çevredeki bir durumu algılayıp sinyale dönüştürmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Sensör ışık, hareket, sıcaklık gibi bir durumu sistemin kullanabileceği sinyale çevirir."
+  },
+  {
+    "soru": "Hava kararınca kendiliğinden yanan sokak lambasında temel olarak ne algılanır?",
+    "secenekler": [
+      "Yoldaki sesin yüksekliği",
+      "Ortam ışığı",
+      "Havadaki nem miktarı",
+      "Lambaya uzaklık"
+    ],
+    "dogru": 1,
+    "aciklama": "Lambanın çalışma koşulu ortamın aydınlık ya da karanlık olmasıdır."
+  },
+  {
+    "soru": "Ev ağını internet hizmetine bağlayan cihaz hangisidir?",
+    "secenekler": [
+      "Termostat",
+      "Fotosel",
+      "Modem",
+      "Hoparlör"
+    ],
+    "dogru": 2,
+    "aciklama": "Modem, yerel ağ ile internet hizmeti arasındaki bağlantıyı kurar."
+  },
+  {
+    "soru": "Engele yaklaştıkça daha sık öten park uyarısı hangi bilgiyi kullanır?",
+    "secenekler": [
+      "Ortam ışığı",
+      "Sıcaklık",
+      "Toprak nemi",
+      "Uzaklık"
+    ],
+    "dogru": 3,
+    "aciklama": "Uyarının sıklığı engelle araç arasındaki mesafeye göre değişir."
+  },
+  {
+    "soru": "Aşağıdakilerden hangisi internete ya da bir ağa bağlı kullanım örneğidir?",
+    "secenekler": [
+      "Mekanik kalemtıraşla kalem açmak",
+      "ATM'den hesap bakiyesi sorgulamak",
+      "Cam bardağa su doldurmak",
+      "Zincirli bir bisikletin pedalını çevirmek"
+    ],
+    "dogru": 1,
+    "aciklama": "ATM, bakiye bilgisine banka ağıyla erişir."
+  },
+  {
+    "soru": "Bir sistemde lambayı yakma işini hangi bölüm gerçekleştirir?",
+    "secenekler": [
+      "Yalnız sensör",
+      "Kullanım kılavuzu",
+      "Çıkış elemanı",
+      "Veri parolası"
+    ],
+    "dogru": 2,
+    "aciklama": "Sensör algılar, denetleyici karar verir, çıkış elemanı işi yapar."
+  },
+  {
+    "soru": "Fotoselli musluk elin önünde çalışmıyor. Önce kontrol edilmesi en mantıklı durum hangisidir?",
+    "secenekler": [
+      "Algılayıcının kirli ya da kapalı olup olmadığı ve gücünün bulunup bulunmadığı",
+      "Musluğun renginin banyo karolarıyla uyup uymadığı",
+      "Evdeki modemin açık olup olmadığı ve musluğun internet bağlantısının hızının yeterli olup olmadığı",
+      "Suyun toplandığı lavabonun marka tescili"
+    ],
+    "dogru": 0,
+    "aciklama": "Algılama ve güç, sistemin çalışmasının ön koşuludur."
+  },
+  {
+    "soru": "Hareket algılayıcılı lamba, oturup kitap okuyan kişinin üzerinde sönüyor. En olası neden hangisidir?",
+    "secenekler": [
+      "Algılayıcı karanlığı yeterli bulmadığı için ışığı kitap okunurken kapatmıştır.",
+      "Kitabın sayfaları lambanın gücünü artırmıştır.",
+      "Algılayıcı yalnız yazılı metni anlamlandırmıştır.",
+      "Algılayıcı bir süre hareket fark etmediği için süre dolmuştur."
+    ],
+    "dogru": 3,
+    "aciklama": "Bu sistem hareketi izler; hareketsiz kullanım için süre ya da başka çözüm gerekir."
+  },
+  {
+    "soru": "Akıllı ev sisteminde uzaktan ısıtma açmanın yararı yanında hangi önlem gereklidir?",
+    "secenekler": [
+      "Parolayı herkesin görebileceği yere yazmak",
+      "Güvenlik güncellemelerini kapalı tutmak",
+      "Unutmamak için bütün cihazlarda aynı kolay parolayı kullanmak",
+      "Hesabı güçlü parolayla korumak ve güncellemeleri yapmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Uzaktan erişim yetkisiz erişim riskini de getirir."
+  },
+  {
+    "soru": "Toprak nemi sensörlü sulama sisteminde toprak ıslakken sistem ne yapmalıdır?",
+    "secenekler": [
+      "Daha uzun süre sulamalıdır.",
+      "Sulamayı başlatmamalıdır.",
+      "Işık sensörünü kapatmalıdır.",
+      "İnternet bağlantısı olsun olmasın pompayı sürekli çalıştırmalıdır."
+    ],
+    "dogru": 1,
+    "aciklama": "Amaç gerektiğinde su vermektir; yeterli nem varsa ek sulama israf olur."
+  },
+  {
+    "soru": "Taşıt tanıma sisteminin akaryakıt alımında temel katkısı nedir?",
+    "secenekler": [
+      "Yakıtın yanmasını durdurmak",
+      "Aracın lastiğini kendiliğinden değiştirmek",
+      "Aracı tanıyıp satışı kayıtlı hesaba işlemek",
+      "Sürücünün yerine trafikte karar vermek"
+    ],
+    "dogru": 2,
+    "aciklama": "Sistem araç kimliği ile satış kaydını ilişkilendirir."
+  },
+  {
+    "soru": "Duman algılayıcı için hangi uygulama doğru değerlendirilmiştir?",
+    "secenekler": [
+      "Bir kez takıldıktan sonra yıllarca hiç kontrol edilmemelidir.",
+      "Sesi rahatsız ettiği için pili çıkarılmalıdır.",
+      "Düzenli test edilip gücü kontrol edilmeli, uyarı geldiğinde tahliye planı uygulanmalıdır.",
+      "Alarm varken yangın olup olmadığını anlamak için duman yoğunlaşıncaya kadar beklenmelidir."
+    ],
+    "dogru": 2,
+    "aciklama": "Güvenlik cihazı bakım ister ve uyarısı ciddiye alınır."
+  },
+  {
+    "soru": "Okul koridoru için A: sürekli yanan lamba, B: yalnız hareket algılayıcılı lamba, C: hava aydınlıkken kapalı, karanlıkta hareket olunca yanan lamba öneriliyor. Gereksiz enerji kullanımını en çok azaltması beklenen hangisidir ve neden?",
+    "secenekler": [
+      "A; kimse yokken de yandığı için",
+      "B; güneşli koridorda da her harekette yandığı için",
+      "Üçü de aynıdır; lambanın tükettiği enerji açık kaldığı süreye ve koşullara bağlı değildir",
+      "C; hem ortam ışığını hem hareketi koşul olarak kullandığı için"
+    ],
+    "dogru": 3,
+    "aciklama": "İki koşul birlikte arandığında lamba yalnız gerekli durumda yanar; gerçek sonuç ölçülerek doğrulanır."
+  },
+  {
+    "soru": "Bir otomatik kapı küçük çocukları bazen algılamıyor. En uygun değerlendirme hangisidir?",
+    "secenekler": [
+      "Güvenlik sorunudur; algılama alanı ve yedek güvenlik düzeni yetkili kişilerce incelenmelidir.",
+      "Kapı yetişkinlerde çalıştığı için sorun sayılmamalı; çocukların yanında bir büyük olacağı varsayılmalıdır.",
+      "Çocukların kapıdan daha hızlı koşması önerilmelidir.",
+      "Kapıya parlak bir süs eklemek yeterlidir."
+    ],
+    "dogru": 0,
+    "aciklama": "Sistem bütün olası kullanıcılar için güvenli olmalıdır; çocukla riskli deneme yapılmaz."
+  },
+  {
+    "soru": "Akıllı bileklik adım, uyku ve konum bilgisi topluyor. Sadece adım saymak isteyen kullanıcı için en iyi davranış hangisidir?",
+    "secenekler": [
+      "Bileklik daha doğru saysın diye istenen bütün izinleri verip verileri herkese açık tutmak",
+      "Gereksiz konum ve veri izinlerini kapatıp saklama koşulunu incelemek",
+      "Parolayı sosyal medyada paylaşmak",
+      "Verilerin nereye gittiğini hiç okumamak"
+    ],
+    "dogru": 1,
+    "aciklama": "Amaç için gereken kadar veri paylaşmak mahremiyeti korur."
+  },
+  {
+    "soru": "Sulama sistemi internetten hava tahmini alıyor. Bağlantı kesildiğinde bitkilerin zarar görmemesi için en iyi tasarım hangisidir?",
+    "secenekler": [
+      "Bağlantı gelene kadar bütün sulamayı süresiz durdurması",
+      "Toprak nemine göre yerelde çalışmayı sürdürebilmesi ve elle kontrol seçeneği bulunması",
+      "Bağlantı kesilince pompayı sürekli açık bırakması",
+      "İnternetten en son aldığı sulama komutunu bağlantı gelene kadar kullanıcıya haber vermeden yinelemesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Temel işlev dış bağlantı kesildiğinde de güvenli sürmelidir."
+  },
+  {
+    "soru": "\"Sensörlü her ürün gereklidir\" savı için en güçlü karşı gerekçe hangisidir?",
+    "secenekler": [
+      "İhtiyaç basitse sensör maliyet, enerji ve arıza noktası ekleyip yarardan çok sorun doğurabilir.",
+      "Sensörlü ürünler elektrik kullandığı için hiçbir durumda yarar sağlamaz; her işte elle çalışan araç seçilmelidir.",
+      "Sensörlü ürünlerin hiçbirinde kullanıcı gerekmez.",
+      "Sensör kullanmak her zaman enerji tüketimini sıfırlar."
+    ],
+    "dogru": 0,
+    "aciklama": "Teknoloji, çözdüğü sorun ve getirdiği yükle birlikte değerlendirilir."
+  },
+  {
+    "soru": "Bir sera sistemi sıcaklık 30 °C'yi geçince fan çalıştırıyor. Sensör güneş alan metal direğe bağlandığı için hava serinken de fan açılıyor. En doğru çözüm hangisidir?",
+    "secenekler": [
+      "Fanın rengini açık yapmak ve sensörü yerinde bırakmak",
+      "Sıcaklık sınırını ölçüm yapmadan çok yükseğe çıkarmak",
+      "Sensörü hava sıcaklığını temsil eden gölgeli bir yere alıp ölçümleri termometreyle karşılaştırmak",
+      "Sensör sayısal değer verdiği için ölçümü doğru kabul edip fanın gereksiz açılmasını normal saymak"
+    ],
+    "dogru": 2,
+    "aciklama": "Sensör doğru yeri ölçmüyorsa karar kuralı iyi olsa da sonuç yanlış olur."
+  },
+  {
+    "soru": "Yaşlı bir komşu için ilaç hatırlatıcısı: A sadece telefonla bildirim gönderiyor ve internet istiyor; B belirlenen saatte cihaz üzerinde ışık ve ses veriyor, bağlantı varsa yakınına da haber gönderiyor. Hangisi daha dayanıklı bir tasarımdır?",
+    "secenekler": [
+      "B; internet kesilse de temel uyarıyı verir, bağlantıyı ek yarar olarak kullanır.",
+      "A; tek yol telefon olduğu için arıza olasılığı yoktur.",
+      "A; internet gerektirdiği için her zaman daha akıllıdır.",
+      "İkisi de aynıdır; bağlantı kesilirse her akıllı hatırlatıcı bütün işlevini zorunlu olarak yitirir."
+    ],
+    "dogru": 0,
+    "aciklama": "Temel güvenlik işlevi tek bağlantıya bağlı olmamalıdır; cihaz tıbbi gözetimin yerini tutmaz."
+  },
+  {
+    "soru": "Bir mahallede sokak lambaları araç ve yaya yokken kısık, algılayınca parlak yanacak. Uygulamadan önce hangi deneme en anlamlıdır?",
+    "secenekler": [
+      "Küçük bir bölümde algılama gecikmesi, güvenli aydınlık ve enerji kullanımını ölçmek",
+      "Sistemi bütün şehre birden kurup yalnız bir yıl sonraki elektrik faturasına bakarak karar vermek",
+      "Gündüz lambaların dış görünüşünü oylamak",
+      "Gece yolu tümüyle karartıp yayaların tepkisini beklemek"
+    ],
+    "dogru": 0,
+    "aciklama": "Sınırlı ve güvenli pilot uygulama yarar ile riski birlikte gösterir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

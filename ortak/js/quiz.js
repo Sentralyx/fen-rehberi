@@ -6,6 +6,9 @@
   var harfler = ["A", "B", "C", "D", "E"];
   var toplam = TEST_SORULARI.length;
   var cevaplanan, dogruSayisi;
+  // Yalnız 8. sınıf Teknoloji testlerinde sorular arası cevap ipucunu önle.
+  var topluGeriBildirim = /^\/ortaokul\/teknoloji-ve-tasarim\/8-sinif\//.test(window.location.pathname);
+  var bekleyenGeriBildirim;
   // Matematik sayfaları kesir ve şekil içeren, üretici tarafından hazırlanmış HTML verir (TEST_HTML)
   var htmlModu = typeof TEST_HTML !== "undefined" && TEST_HTML;
   function metinYaz(el, deger) { if (htmlModu) el.innerHTML = deger; else el.textContent = deger; }
@@ -21,6 +24,11 @@
   sayac.className = "test-sayac";
   ust.appendChild(cubuk);
   ust.appendChild(sayac);
+  if (topluGeriBildirim) {
+    var bilgi = document.createElement("p");
+    bilgi.textContent = "Doğru cevaplar ve açıklamalar tüm soruları yanıtladığında gösterilir.";
+    alan.appendChild(bilgi);
+  }
 
   var sorular = document.createElement("div");
 
@@ -52,6 +60,7 @@
   }
 
   function bitir() {
+    bekleyenGeriBildirim.forEach(function (goster) { goster(); });
     puan.textContent = dogruSayisi + " / " + toplam;
     var oran = dogruSayisi / toplam;
     if (oran === 1) mesaj.textContent = "Mükemmel! Hepsini doğru yaptın 🏆";
@@ -64,6 +73,7 @@
   function ciz() {
     cevaplanan = 0;
     dogruSayisi = 0;
+    bekleyenGeriBildirim = [];
     sorular.innerHTML = "";
     sonuc.style.display = "none";
     guncelle();
@@ -106,13 +116,24 @@
         b.appendChild(yazi);
         b.addEventListener("click", function () {
           butonlar.forEach(function (x) { x.disabled = true; });
-          butonlar[s.dogru].classList.add("dogru");
           if (j === s.dogru) {
             dogruSayisi++;
-          } else {
-            b.classList.add("yanlis");
           }
-          aciklama.style.display = "block";
+          function geriBildirimGoster() {
+            b.style.outline = "";
+            b.style.outlineOffset = "";
+            butonlar[s.dogru].classList.add("dogru");
+            if (j !== s.dogru) b.classList.add("yanlis");
+            aciklama.style.display = "block";
+          }
+          if (topluGeriBildirim) {
+            b.setAttribute("aria-pressed", "true");
+            b.style.outline = "2px solid currentColor";
+            b.style.outlineOffset = "-3px";
+            bekleyenGeriBildirim.push(geriBildirimGoster);
+          } else {
+            geriBildirimGoster();
+          }
           cevaplanan++;
           guncelle();
           if (cevaplanan === toplam) bitir();

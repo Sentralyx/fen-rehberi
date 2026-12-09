@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taslaktan Üç Boyutlu Bilgisayar Modeline – 8. Sınıf Teknoloji ve Tasarım | Ders Rehberi</title>
+  <meta name="description" content="Çözüm fikrini kâğıtta üç boyutlu çizer, bilgisayarda modele dönüştürür; görünüşleri ve üç boyutlu yazıcıyı tanır.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+        <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+        <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/fen/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>8. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/8-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/8-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/turkce/8-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/8-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/din-kulturu/8-sinif/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M6 15c0-5 4-6 6-9 2 3 6 4 6 9zM6 15v6h12v-6M10 21v-2a2 2 0 0 1 4 0v2M3 9v12M3 21h18"/></svg><span>Din</span></a><a href="/ortaokul/inkilap-tarihi/8-sinif/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>İnkılap</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">‹ 8. Sınıf Teknoloji ve Tasarım</a>
+      <span class="kapak-simge" aria-hidden="true">🖥️</span>
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Taslaktan Üç Boyutlu Bilgisayar Modeline</h1></div>
+      <p>Çözüm fikrini kâğıtta üç boyutlu çizer, bilgisayarda modele dönüştürür; görünüşleri ve üç boyutlu yazıcıyı tanır.</p>
+      <div class="ybas-alt"><span>4 dk okuma</span><a href="#test-bolumu">20 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Bir sorunu çözecek ürün önce zihinde belirir, sonra kâğıda dökülür. <strong>Taslak çizim</strong>, fikri hızla anlatan ve kolayca değiştirilebilen ön çizimdir. Gerçek hayattaki bir sorun için düşünülen çözümde ürünün yalnız önünü değil derinliğini de göstermek gerekir. Bunun için <strong>üç boyutlu çizim</strong> yapılır: aynı resimde en, derinlik ve yükseklik görülür.</p>
+<h3>Görünüşler ve ölçü</h3>
+<p>Üç boyutlu bir cisim, farklı yönlerden bakılarak da anlatılır. <strong>Ön görünüş</strong> en ile yüksekliği, <strong>yan görünüş</strong> derinlik ile yüksekliği, <strong>üst görünüş</strong> en ile derinliği gösterir. Kareli ya da izometrik kâğıt, paralel kenarları düzgün çizmeyi kolaylaştırır. Ölçü yazılırken birim belirtilir; kullanılacak yer ve nesneler gerçekten ölçülür.</p>
+<h3>Bilgisayar destekli tasarım</h3>
+<p><strong>Bilgisayar destekli tasarım (BDT)</strong>, çizim ve modelin bilgisayar yazılımıyla hazırlanmasıdır. İki boyutlu grafik işleme yazılımları düz görseller üretir; üç boyutlu modelleme yazılımlarında ise cisim döndürülüp her yönden incelenebilir. Başlangıç düzeyindeki programlarda küp, silindir, koni gibi temel cisimler boyutlandırılır, yan yana getirilip birleştirilir ve içlerinden boşluk açılır. Tinkercad ve SketchUp bu tür yazılımlara örnektir; derste okulun uygun gördüğü en az bir yazılım kullanılır.</p>
+<p>Bilgisayar modeli ölçüyü kolay değiştirme, kopyalama, saklama ve paylaşma olanağı verir. Ancak ekranda düzgün görünen bir parça gerçekte sığmayabilir ya da kırılabilir; ölçüler denetlenmeli ve gerekiyorsa maketle sınanmalıdır.</p>
+<h3>Üç boyutlu yazıcı</h3>
+<p><strong>Üç boyutlu (3D) yazıcı</strong>, sayısal modeli malzemeyi katman katman ekleyerek nesneye dönüştürür. Model çoğu kez STL gibi bir biçimde dışa aktarılır; dilimleme yazılımı modeli katmanlara ayırıp yazıcının izleyeceği yolu hazırlar. Eritilen plastik kullanan yazıcılarda uç ve tabla sıcak olabilir; yazıcı yetişkin gözetiminde, havalandırılan bir yerde kullanılır. Yazıcı bulunmaması tasarım yapmaya engel değildir; model ekranda ya da karton maketle incelenebilir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/8/tt8-gorunusler.svg" width="360" height="381" alt="Bir dikdörtgenler prizmasının eş ölçekli çizimi ile ön, yan ve üst görünüşleri." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Üç boyutlu çizim ve görünüşler <a href="/ortak/img/teknoloji/8/tt8-gorunusler.svg">Görseli büyük aç</a></figcaption></figure><figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/8/tt8-bdt-akis.svg" width="360" height="480" alt="Eskiz, ölçülendirme, temel cisimlerle modelleme, kontrol ve baskı hazırlığı adımları." loading="lazy" style="display:block;max-width:100%;width:100%;height:auto;margin:auto"></div><figcaption>Taslaktan üç boyutlu modele <a href="/ortak/img/teknoloji/8/tt8-bdt-akis.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Sınıf penceresine konacak saksılık için pencere önünün derinliği ölçülüp model buna göre hazırlanır.</li><li>Mobilya mağazasında bir dolabın üç boyutlu görseli döndürülerek odaya uyup uymayacağı düşünülür.</li><li>Kırılan bir askı parçasının ölçüleri alınıp bilgisayarda yeniden modellenebilir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Çizim ya da araç</th><th scope="col">Neyi gösterir veya sağlar?</th><th scope="col">Sınırı</th></tr></thead><tbody><tr><th scope="row">Eskiz</th><td>Fikri hızla anlatır</td><td>Ölçüsü yaklaşık olabilir</td></tr><tr><th scope="row">Görünüş çizimi</th><td>Bir yönden gerçek biçim ve ölçüler</td><td>Tek başına derinliğin tümünü göstermez</td></tr><tr><th scope="row">Üç boyutlu model</th><td>Her yönden inceleme ve kolay değişiklik</td><td>Dayanıklılığı kendiliğinden kanıtlamaz</td></tr><tr><th scope="row">3D baskı</th><td>Elde tutulabilen deneme parçası</td><td>Zaman, malzeme ve güvenli kullanım ister</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Masa kenarı kalemlik modeli</h3><p>Kalemler masadan yuvarlanıyor; masa kenarının kalınlığı 25 mm.</p><ol><li>Kalemlerin boyunu ve çapını ölç</li><li>Kâğıtta üç boyutlu eskiz ve üç görünüş çiz</li><li>Programda kutu biçimli hazneyi ölçülendir</li><li>Masaya geçecek kanalı 25 mm&#x27;den biraz geniş boşalt</li><li>Modeli döndürüp kalınlıkları ve keskin köşeleri kontrol et</li></ol><p><strong>Sonuç:</strong> Kanal ölçüsü masaya göre belirlenmiş, denenebilir bir model elde edilir; gerçek uyum maket ya da baskıyla sınanır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<h3>Üç görünüşten modele</h3><p><strong>Malzemeler:</strong> Kareli kâğıt, cetvel, kalem, küçük bir kutu, okulda uygun görülen bir modelleme yazılımı (yoksa karton)</p><ol><li>Küçük bir kutuyu ölç</li><li>Ön, yan ve üst görünüşünü çiz</li><li>Aynı ölçülerle üç boyutlu eskiz yap</li><li>Programda modeli kur ya da kartondan maket hazırla</li><li>Arkadaşın modelin ölçülerini çizimle karşılaştırsın</li></ol><p><strong>Güvenlik:</strong> Yazılım hesabı ve kurulum öğretmen işidir; maket kesiminde yetişkin yönergesine uyulur.</p><p><strong>Ölçüt:</strong> Üç görünüşte aynı ölçüler tutarlı mı; model çizimle uyuşuyor mu?</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<h3>Sınıfa küçük bir çözüm</h3><p>Sınıfta gözlediğin küçük bir sorun için eskiz, üç görünüş, ölçülü model ve iki sürüm arasındaki farkı gösteren bir dosya hazırla.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Üç boyutlu bilgisayar modelinin kâğıt eskize göre bir üstünlüğünü ve bir sınırını yazın.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Üstünlüğü, modelin döndürülerek her yönden incelenebilmesi ve ölçülerin kolayca değiştirilebilmesidir. Sınırı, ekranda düzgün görünmesinin gerçekte sağlam olacağını ya da yerine sığacağını kanıtlamamasıdır; ölçü kontrolü ve deneme gerekir.</p><p>Bir üstünlük ve bir sınır gerekçesiyle belirtilir.</p></details><p>Bir telefon standı modellemeden önce hangi ölçüleri alırsınız? Neden?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Telefonun enini ve kalınlığını, koyulacağı yerin genişliğini ve istenen bakış açısını belirlerim. Yuva telefon kalınlığından dar olursa telefon girmez; çok geniş olursa devrilebilir. Kılıf kullanılıyorsa kalınlığı da eklerim.</p><p>En az iki ilgili ölçü seçilir ve tasarım kararıyla ilişkilendirilir.</p></details><p>Okulda 3D yazıcı yoksa modelinizi nasıl sınarsınız?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Ölçüleri koruyarak kartondan maket yapar, kullanılacağı yere koyup sığma, denge ve kullanım kolaylığını denerim. Bulduğum sorunu not edip bilgisayar modelinde değiştiririm; kartonun dayanımının son malzemeyi temsil etmediğini de belirtirim.</p><p>Uygulanabilir bir sınama yolu ve sınırı birlikte belirtilir.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Ekranda güzel görünen model gerçekte de mutlaka çalışır. <strong>Doğrusu:</strong> Ölçü, sağlamlık ve kullanım denemeyle sınanır.</li><li><strong>Yanlış:</strong> 3D yazıcı olmadan üç boyutlu tasarım yapılamaz. <strong>Doğrusu:</strong> Model ekranda ve maketle de geliştirilebilir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 6 kolay, 6 orta, 5 zor ve 3 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li aria-current="page">Taslaktan Üç Boyutlu Bilgisayar Modeline</li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/sensorler-ve-bagli-teknolojiler/">Sensörler ve İnternete Bağlı Teknolojiler</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/akilli-urun-tasarimi/">Geleceğe Yönelik Akıllı Ürün Tasarlama</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/bilgisayar-destekli-tasarim-ve-akilli-urunler-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/2018124112937511-TEKNOLOJ%C4%B0%20TASARIM%20%C3%96%C4%9ERET%C4%B0M%20PROGRAMI%207-8.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Taslak çizim fikri üç boyutlu ve ölçülü biçimde anlatır; görünüşler aynı cismi farklı yönlerden gösterir.</li>
+            <li>BDT modeli döndürülebilir ve kolay değiştirilir, ama ölçü kontrolü ve deneme yine gerekir.</li>
+            <li>3D yazıcı modeli katman katman üretir ve güvenli kullanım ister.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 20 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa">
+          <span class="logo-ikon" style="background:linear-gradient(135deg, #14b8a6, #0f766e)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.500 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></span>
+          <span class="logo-yazi"><small>Ders</small>Rehberi</span>
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/ortaokul/fen/">Ortaokul Fen Bilimleri</a></li>
+          <li><a href="/ortaokul/matematik/">Ortaokul Matematik</a></li>
+          <li><a href="/ortaokul/sosyal-bilgiler/">Ortaokul Sosyal Bilgiler</a></li>
+          <li><a href="/ortaokul/turkce/">Ortaokul Türkçe</a></li>
+          <li><a href="/ortaokul/ingilizce/">Ortaokul İngilizce</a></li>
+          <li><a href="/ortaokul/din-kulturu/">Ortaokul Din Kültürü ve Ahlak Bilgisi</a></li>
+          <li><a href="/ortaokul/inkilap-tarihi/">Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük</a></li>
+          <li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/">Ortaokul Bilişim Teknolojileri ve Yazılım</a></li>
+          <li><a href="/ortaokul/teknoloji-ve-tasarim/">Ortaokul Teknoloji ve Tasarım</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/fen/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Ders Rehberi</span>
+      <span>Öğrenmenin en kolay hâli 📚</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Bir cismin ön görünüşünde hangi iki boyut görülür?",
+    "secenekler": [
+      "En ve yükseklik",
+      "En ve derinlik",
+      "Derinlik ve yükseklik",
+      "Derinlik ve ağırlık"
+    ],
+    "dogru": 0,
+    "aciklama": "Önden bakıldığında sağa-sola genişlik ile yukarı-aşağı yükseklik görünür."
+  },
+  {
+    "soru": "Aşağıdakilerden hangisi taslak çizimin temel amacıdır?",
+    "secenekler": [
+      "Ürünün satış fiyatını kesin olarak belirlemek",
+      "Fikri hızlıca görünür kılıp üzerinde değişiklik yapabilmek",
+      "Ürünün dayanıklılığını denemeden onaylamak",
+      "Bilgisayar kullanımını tümüyle gereksiz hâle getirmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Taslak düşünmeye ve anlatmaya yarar; deneme ve ayrıntı sonradan yapılır."
+  },
+  {
+    "soru": "BDT kısaltması neyi anlatır?",
+    "secenekler": [
+      "Baskı denetim tablosu",
+      "Bilgi depolama teknolojisi",
+      "Bilgisayar destekli tasarım",
+      "Boyutlu devre tertibatı"
+    ],
+    "dogru": 2,
+    "aciklama": "BDT, çizim ve modelin bilgisayar yazılımıyla hazırlanmasıdır."
+  },
+  {
+    "soru": "3D yazıcının nesneyi oluşturma biçimi hangisidir?",
+    "secenekler": [
+      "Malzemeyi katman katman ekleyerek",
+      "Büyük bir bloktan parça yontarak",
+      "Kâğıdı yalnız mürekkeple boyayarak",
+      "Hazır parçaları vidayla birleştirerek"
+    ],
+    "dogru": 0,
+    "aciklama": "Üç boyutlu yazıcı ekleyerek üretim yapar; yontma ise farklı bir yöntemdir."
+  },
+  {
+    "soru": "Üç boyutlu modelleme yazılımında modeli döndürmenin yararı nedir?",
+    "secenekler": [
+      "Modelin gerçek malzeme ağırlığını azaltmak",
+      "Ölçü girme gereğini ortadan kaldırmak",
+      "Yazıcının ısınmasını engellemek",
+      "Arka, yan ve alt yüzlerdeki hataları görebilmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Her yönden bakmak, tek görünüşte fark edilmeyen sorunları gösterir."
+  },
+  {
+    "soru": "Üstten bakılarak çizilen görünüşte hangi boyutlar yer alır?",
+    "secenekler": [
+      "En ve yükseklik",
+      "En ve derinlik",
+      "Yükseklik ve derinlik",
+      "Yükseklik ve renk"
+    ],
+    "dogru": 1,
+    "aciklama": "Üstten bakınca genişlik ile öne-arkaya uzanan derinlik görülür."
+  },
+  {
+    "soru": "Prizmanın eni 8 cm, derinliği 3 cm, yükseklik 5 cm'dir. Yan görünüş hangi ölçülerde çizilir?",
+    "secenekler": [
+      "8 cm × 5 cm",
+      "3 cm × 5 cm",
+      "8 cm × 3 cm",
+      "3 cm × 8 cm"
+    ],
+    "dogru": 1,
+    "aciklama": "Yan görünüş derinlik ile yüksekliği gösterir."
+  },
+  {
+    "soru": "Masa kalınlığı 25 mm iken modeldeki geçme kanalı 20 mm çizilmiştir. En olası sonuç hangisidir?",
+    "secenekler": [
+      "Parça masaya daha sağlam oturur; değişiklik gerekmez.",
+      "Yalnız modelin rengi bozulur.",
+      "Masa kenarı baskı sırasında kendiliğinden incelir.",
+      "Parça masa kenarına geçmez; kanal ölçüsü düzeltilmelidir."
+    ],
+    "dogru": 3,
+    "aciklama": "Boşluk takılacak kenardan dar olamaz; gerçek ölçü modele aktarılmalıdır."
+  },
+  {
+    "soru": "Bir öğrenci programda kutunun içine kalem gözü açmak istiyor. En uygun işlem hangisidir?",
+    "secenekler": [
+      "Silindir biçimli bir cismi boşluk olarak ayarlayıp kutudan çıkarmak",
+      "Kutunun üst yüzüne göz çapında dolu bir silindir yerleştirip iki cismi birleştirmek",
+      "Kutunun rengini göz olacak yerde değiştirmek",
+      "Görünüşü yakınlaştırıp ölçü vermeden kaydetmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Delik, bir cismin hacminden başka bir biçimi çıkararak oluşturulur."
+  },
+  {
+    "soru": "Modeli dilimleme yazılımına aktarmanın amacı nedir?",
+    "secenekler": [
+      "Eskizi fotoğraf olarak büyütmek",
+      "Modeli katmanlara ayırıp yazıcının izleyeceği yolu hazırlamak",
+      "Modelin telif hakkını tescil etmek",
+      "Modelin rengini ve görünümünü ayarlayıp ekran için yüksek çözünürlüklü bir resim hazırlamak"
+    ],
+    "dogru": 1,
+    "aciklama": "Yazıcı katman katman çalıştığı için modelin buna göre hazırlanması gerekir."
+  },
+  {
+    "soru": "Eritilen plastik kullanan bir 3D yazıcı çalışırken doğru davranış hangisidir?",
+    "secenekler": [
+      "Parça düzgün çıksın diye baskı sürerken ucun yanındaki artığı parmakla temizlemek",
+      "Kapağı açıp hareketli parçaları elle yönlendirmek",
+      "Sıcak uca ve tablaya dokunmamak, yetişkin gözetiminde beklemek",
+      "Koku oluşursa pencereyi kapatıp yaklaşmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Sıcak ve hareketli parçalar yanık ve sıkışma riski taşır."
+  },
+  {
+    "soru": "Aynı kutu için ön görünüş 6 × 4 cm, üst görünüş 6 × 2 cm ise yan görünüş kaç santimetredir?",
+    "secenekler": [
+      "6 × 4",
+      "2 × 4",
+      "6 × 2",
+      "4 × 4"
+    ],
+    "dogru": 1,
+    "aciklama": "Ortak en 6 cm'dir; derinlik 2 cm, yükseklik 4 cm olur."
+  },
+  {
+    "soru": "Bir model ekranda hatasız görünmesine karşın basılan ince askı kırılıyor. En uygun yorum ve adım hangisidir?",
+    "secenekler": [
+      "Model yazılımda hata vermediği için kırılmayı rastlantı sayıp aynı parçayı değiştirmeden yeniden basmak",
+      "Askının rengini değiştirip aynı kalınlıkta yeniden basmak",
+      "Ekran görüntüsü dayanımı göstermez; zayıf bölümü kalınlaştırıp yük koşulunu yeniden sınamak",
+      "Kırılan askıyı kullanıcılara küçük bir uyarıyla vermek"
+    ],
+    "dogru": 2,
+    "aciklama": "Model biçimi gösterir; dayanım gerçek parçayla ya da uygun analizle sınanır."
+  },
+  {
+    "soru": "İki öğrenci aynı saksılığı tasarlıyor. Ece her değişiklikte eski dosyanın üzerine kaydediyor, Can sürümleri ayrı adlandırıyor. Can'ın yönteminin asıl yararı nedir?",
+    "secenekler": [
+      "Eski sürümler saklandığı için saksılığın kendiliğinden daha az malzeme ve sürede basılabilmesi",
+      "Ölçüm yapmadan doğru boyutun bulunabilmesi",
+      "Hangi değişikliğin sorunu çözdüğünü karşılaştırıp gerekirse geri dönebilmek",
+      "Dosyanın başkaları tarafından hiç açılamaması"
+    ],
+    "dogru": 2,
+    "aciklama": "Sürüm kaydı karar izini ve geri dönüş olanağını korur."
+  },
+  {
+    "soru": "Modelde 40 mm girilmesi gereken genişlik yanlışlıkla 40 cm kabul edilirse ne olur?",
+    "secenekler": [
+      "Parça genişlikte 10 kat küçük tasarlanmış olur.",
+      "Ölçü birimi biçimi etkilemediği için sonuç aynı kalır.",
+      "Yalnız parçanın malzemesi değişmiş olur.",
+      "Parça genişlikte 10 kat büyük tasarlanmış olur."
+    ],
+    "dogru": 3,
+    "aciklama": "40 cm, 400 mm'dir; 40 mm'nin on katıdır."
+  },
+  {
+    "soru": "Bir kapı numarası için yalnız ön yüzdeki yazı ve renk tasarlanacaksa, üç boyutlu modelin gerekliliği için en doğru değerlendirme hangisidir?",
+    "secenekler": [
+      "Üç boyutlu model her zaman gereklidir; iki boyutlu çizimle hazırlanan hiçbir tasarım üretime geçemez.",
+      "Yazı içeren hiçbir ürün bilgisayarda tasarlanamaz.",
+      "İki boyutlu çizim seçilirse ölçü belirtmek gerekmez.",
+      "İki boyutlu çizim yetebilir; kalınlık, montaj ya da biçim önemliyse üç boyutlu model eklenir."
+    ],
+    "dogru": 3,
+    "aciklama": "Araç, çözülecek soruya göre seçilir."
+  },
+  {
+    "soru": "Geleceğin okul sırası için fikir kâğıtta güzel, fakat arkadaşın çekmecenin nasıl açıldığını anlayamıyor. En iyi düzeltme hangisidir?",
+    "secenekler": [
+      "Sıranın dış rengini daha parlak boyamak",
+      "Çizimin altına çekmecenin çok kullanışlı olduğunu anlatan uzun bir tanıtım yazısı eklemek",
+      "Açık ve kapalı durumu üç boyutlu çizip hareket yönünü okla göstermek",
+      "Çekmeceyi çizimden silip ürünü aynı adla sunmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Hareketli parça, durumları ve yönü gösterilince anlaşılır."
+  },
+  {
+    "soru": "Zeynep dar bir raf için kutu tasarlıyor. Rafın derinliği 18 cm, yüksekliği 12 cm. Modelleri: A 20×10, B 17×13, C 16×11 (derinlik × yükseklik, cm). Kutunun rafa rahat girmesi için hangisi seçilmeli?",
+    "secenekler": [
+      "C; iki ölçü de raf sınırının altında ve küçük bir boşluk bırakıyor.",
+      "A; yüksekliği küçük olduğu için derinliğin önemi yok.",
+      "B; derinliği uygun olduğu için yükseklik kontrol edilmeyebilir.",
+      "Üçü de; bilgisayarda ölçek küçültülünce raf büyür."
+    ],
+    "dogru": 0,
+    "aciklama": "Her iki boyut birlikte denetlenmelidir; görünüm ölçeği gerçek rafı değiştirmez."
+  },
+  {
+    "soru": "Okulda tek 3D yazıcı var, 24 öğrenci model hazırladı. Her baskı 2 saat sürüyor. En akılcı plan hangisidir?",
+    "secenekler": [
+      "Önce ekranda ve kâğıt/karton maketle hataları ayıklamak, sonra seçilen denemeleri sıraya koymak",
+      "Sıra adil olsun diye hiçbir modeli kontrol etmeden teslim sırasına göre art arda basmak",
+      "Yazıcı gözetimsiz kalsın diye baskıları kimsenin görmediği saate koymak",
+      "Baskı alamayan öğrencilerin tasarımını değerlendirme dışında bırakmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Ucuz ve hızlı denemelerle hata azaltmak zaman ve malzeme tasarrufu sağlar; güvenlik korunur."
+  },
+  {
+    "soru": "Bir öğrenci internetten indirdiği hazır modeli yalnız rengini değiştirip kendi tasarımı olarak sunmak istiyor. En doğru yaklaşım hangisidir?",
+    "secenekler": [
+      "Renk değiştiği için modeli bütünüyle kendi eseri saymak",
+      "Dosya ücretsiz indirildiği için kaynak bilgisini silmek",
+      "Modelin adını ve boyutunu biraz değiştirip kaynağını belirtmeden özgün tasarım olarak teslim etmek",
+      "Lisansını kontrol edip kaynağı belirtmek ve kendi yaptığı değişikliği açıkça ayırmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Hazır model başkasının emeğidir; kullanım koşulu ve katkı ayrımı gerekir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>
