@@ -459,9 +459,9 @@
         "id": "TT8-sensorler-ve-bagli-teknolojiler-001",
         "soru": "Seradaki sulama düzeneği toprak nemi azaldığında su veriyor; ancak sensör saksı kenarını ölçüp kuru gösteriyor. Hangi iyileştirme daha doğrudan sorunu çözer?",
         "secenekler": [
-          "Kişisel veriyi toplama amacını belirtmeden saklamak.",
-          "Güvenlik sınırını kullanıcı deneyiminden ayrı ele almak.",
-          "Denetleyici kuralını sensör ölçümünden bağımsız kurmak.",
+          "Sensörü saksı kenarına sabitleyip farklı derinlikteki nemi yok saymak.",
+          "Eşik değerini düşürüp kök bölgesinin kuru kalıp kalmadığını ölçmemek.",
+          "Her sulamada aynı süreyi verip nem ölçümünü kontrol dışı bırakmak.",
           "Sensörü kök bölgesindeki temsili toprağa yerleştirip ölçümü yeniden sınamak."
         ],
         "dogru": 3,
@@ -472,30 +472,30 @@
       },
       {
         "id": "TT8-sensorler-ve-bagli-teknolojiler-002",
-        "soru": "Koridor lambası hareket sensörüyle yanıyor; güneşli saatlerde de gereksiz çalışıyor. Hangi veri kararını geliştirebilir?",
+        "soru": "Koridor lambası hareket varsa ve aydınlık 40'ın altındaysa yanacak. Kayıtlar K hareket/60, L hareket/30, M hareketsiz/20. Hangisinde yanmalıdır?",
         "secenekler": [
-          "Işık ve hareket ölçümlerini birlikte değerlendirip eşik belirlemek.",
-          "İlk başarılı denemeyi farklı koşullar için yeterli kanıt saymak.",
-          "Ağ ve enerji kesintisini kullanım senaryosu dışında bırakmak.",
-          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek."
+          "L.",
+          "K.",
+          "M.",
+          "K ve M."
         ],
         "dogru": 0,
-        "aciklama": "Birden fazla sensör bilgisi gereksiz çalışmayı azaltabilir.",
+        "aciklama": "İki koşul birlikte gerekir. K yeterince karanlık değildir; M karanlık ama hareket yoktur.",
         "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
         "beceri": "çıkarım",
         "zorluk": "orta"
       },
       {
         "id": "TT8-sensorler-ve-bagli-teknolojiler-003",
-        "soru": "Otomatik musluk kısa el hareketlerinde bazen açılmıyor. Hangi test sensörün algılama alanını anlamaya yarar?",
+        "soru": "Musluk kısa geçişleri kaçırıyor. Uzaklık etkisi incelenecek. Hangi plan uygundur?",
         "secenekler": [
-          "Güvenlik sınırını kullanıcı deneyiminden ayrı ele almak.",
-          "Farklı uzaklık ve yaklaşma yönlerinde açılma oranını ölçmek.",
-          "Kişisel veriyi toplama amacını belirtmeden saklamak.",
-          "Ağ ve enerji kesintisini kullanım senaryosu dışında bırakmak."
+          "Farklı bekleme sürelerinde farklı el uzaklıkları.",
+          "Eşit bekleme süresinde farklı el uzaklıkları.",
+          "Aynı el uzaklığında farklı bekleme süreleri.",
+          "Aynı el uzaklığında farklı su basınçları."
         ],
         "dogru": 1,
-        "aciklama": "Sensörün kapsama alanı farklı kullanım konumlarında sınanmalıdır.",
+        "aciklama": "Uzaklık bağımsız değişkendir; elin alanda kalma süresi kontrol edilir. Diğer planlar süre, basınç veya birden çok etkeni değiştirir.",
         "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
         "beceri": "tasarım kararı",
         "zorluk": "orta"
@@ -504,9 +504,9 @@
         "id": "TT8-sensorler-ve-bagli-teknolojiler-004",
         "soru": "Bir soğuk depoda sıcaklık sensörü sürekli eşik üstü değer gösteriyor. Kontrol kartını değiştirmeden önce ne incelenmeli?",
         "secenekler": [
-          "Bir hatayı düzeltirken sistemin temel işlevini devre dışı bırakmak.",
-          "İlk başarılı denemeyi farklı koşullar için yeterli kanıt saymak.",
-          "Ham ölçümü yorumlamadan her sinyale aynı tepkiyi vermek.",
+          "Soğutucu gücünü düşürüp sıcaklık değerini başka noktadan okumak.",
+          "Sensörü değiştirmeden ekranı sıfırlayıp sapmayı kalibrasyonsuz kabul etmek.",
+          "Kapı açılma süresini kısaltıp sensörün yerini incelememek.",
           "Sensörün kalibrasyonu ve ölçüm noktasının doğru yerleşimi."
         ],
         "dogru": 3,
@@ -517,45 +517,45 @@
       },
       {
         "id": "TT8-sensorler-ve-bagli-teknolojiler-005",
-        "soru": "Akıllı çöp kutusu doluluk sensörü boş kutuyu dolu bildiriyor. Ekip hangi kaydı tutmalıdır?",
+        "soru": "Boş kutuda ölçülen uzaklık 60 cm. Kutu doldukça üst yüzey sensöre yaklaşıyor; dolu sınırı 15 cm. Hangi karar kuralı doğrudur?",
         "secenekler": [
-          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek.",
-          "Güvenlik sınırını kullanıcı deneyiminden ayrı ele almak.",
-          "Gerçek dolulukla sensör bildiriminin aynı andaki karşılaştırmasını.",
-          "Ağ ve enerji kesintisini kullanım senaryosu dışında bırakmak."
+          "Uzaklık 15 cm ve üstündeyse dolu bildir.",
+          "Uzaklık 60 cm ve üstündeyse dolu bildir.",
+          "Uzaklık 15 cm ve altındaysa dolu bildir.",
+          "Uzaklık 60 cm olduğunda yarı dolu bildir."
         ],
         "dogru": 2,
-        "aciklama": "Ölçüm hatası ile gerçek durum arasındaki fark veriye dayanarak bulunur.",
+        "aciklama": "Atık yükseldikçe uzaklık azalır; dolu eşiği küçük uzaklık yönündedir. Boş referansın dolu eşiğiyle karıştırılmaması gerekir.",
         "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
         "beceri": "problem çözme",
         "zorluk": "orta"
       },
       {
         "id": "TT8-sensorler-ve-bagli-teknolojiler-006",
-        "soru": "Okul kapısı sensörlü otomatik açılıyor; elektrik kesilince giriş kapanıyor. Tasarımda hangi özellik düşünülmelidir?",
+        "soru": "Kesintide otomatik kapı motoru çalışmıyor. Zorunlu koşul elektriksiz geçiş. Hangi tasarım bu koşula doğrudan adaydır?",
         "secenekler": [
-          "Kesintide güvenli elle açma veya yedek güç yolu.",
-          "Ham ölçümü yorumlamadan her sinyale aynı tepkiyi vermek.",
-          "İlk başarılı denemeyi farklı koşullar için yeterli kanıt saymak.",
-          "Kişisel veriyi toplama amacını belirtmeden saklamak."
+          "Enerjiden bağımsız, onaylı elle açma yolu.",
+          "Daha yüksek güçlü aynı motor düzeni.",
+          "Aynı devreye eklenmiş ikinci algılayıcı.",
+          "Uzak sunucudan daha sık gönderilen komut."
         ],
         "dogru": 0,
-        "aciklama": "Bağlı sistemlerde enerji kesintisi için güvenli kullanım planlanmalıdır.",
+        "aciklama": "Elektrik gerektirmeyen alternatif yol kesinti koşulunu karşılar. Motor kapasitesi, algılama ve komut sıklığı enerji kaynağı sağlamaz.",
         "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
         "beceri": "uygulama",
         "zorluk": "orta"
       },
       {
         "id": "TT8-sensorler-ve-bagli-teknolojiler-007",
-        "soru": "Öğrenci, sınıf ışıklarının doluluk sensöründen gelen bilgiyle kapanmasını öneriyor. Sistem yanlışlıkla boş sınıfta açık kalırsa ne test edilmelidir?",
+        "soru": "Boş sınıfta sensör “boş”, karar kaydı “kapat”, lamba “açık” gösteriyor. İlk hangi bölüm incelenmelidir?",
         "secenekler": [
-          "Ağ ve enerji kesintisini kullanım senaryosu dışında bırakmak.",
-          "Sensörün farklı oturma bölgelerindeki algılama başarısı.",
-          "Ham ölçümü yorumlamadan her sinyale aynı tepkiyi vermek.",
-          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek."
+          "Sınıf doluluğunu ölçen algılama bölümü.",
+          "Karardan lambaya giden eylem bölümü.",
+          "Boş bilgisini yorumlayan karar eşiği.",
+          "Öğrencilerin günlük yoklama toplamı."
         ],
         "dogru": 1,
-        "aciklama": "Yerleşim, algılanan hareketin güvenilirliğini etkiler.",
+        "aciklama": "Algı ve karar kayıtları koşulla uyumludur; komut uygulanmamıştır. Arıza çıkış/eylem hattında araştırılır; tek kayıt kesin arıza teşhisi değildir.",
         "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
         "beceri": "çıkarım",
         "zorluk": "orta"
@@ -564,10 +564,10 @@
         "id": "TT8-sensorler-ve-bagli-teknolojiler-008",
         "soru": "Bir akıllı sayaç evdeki tüketimi ağa gönderiyor. Kullanıcı verisinin korunması için hangi tercih önemlidir?",
         "secenekler": [
-          "Kişisel veriyi toplama amacını belirtmeden saklamak.",
-          "Bir hatayı düzeltirken sistemin temel işlevini devre dışı bırakmak.",
+          "Veriyi şifreleyip kimlerin erişeceğini ve ne kadar saklanacağını açık bırakmak.",
+          "Tüketim verisini açık paylaşım alanına koyup adları kaldırmakla yetinmek.",
           "Hangi verinin ne süreyle ve kimlerle paylaşılacağını sınırlandırmak.",
-          "Ağ ve enerji kesintisini kullanım senaryosu dışında bırakmak."
+          "Ağ bağlantısını kapatıp sayaç ölçümünü kaydetmeden kullanmak."
         ],
         "dogru": 2,
         "aciklama": "Ağa bağlı araçlarda veri erişimi tasarım kararının parçasıdır.",
@@ -577,15 +577,15 @@
       },
       {
         "id": "TT8-sensorler-ve-bagli-teknolojiler-009",
-        "soru": "Kütüphane kapısındaki sayıcı, iki kişinin art arda geçişini tek kişi sayıyor. Hangi deneme bunu teşhis eder?",
+        "soru": "Bir turnike sayacı arka arkaya hızlı geçen iki kişiyi tek kişi olarak sayıyor. Sensör saniyede bir kez ölçüm alıyor. Sorunun en olası çözümü hangisidir?",
         "secenekler": [
-          "Güvenlik sınırını kullanıcı deneyiminden ayrı ele almak.",
-          "Kişisel veriyi toplama amacını belirtmeden saklamak.",
-          "Farklı geçiş aralıklarında sayım doğruluğunu karşılaştırmak.",
-          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek."
+          "Sensörün ölçümleri daha uzun aralıklarla almasını sağlamak",
+          "Sayacın ekranındaki rakamları daha büyük göstermek",
+          "Sensörün daha kısa aralıklarla ölçüm almasını sağlamak",
+          "Sayılan toplam değeri her saat başında sıfırlamak"
         ],
         "dogru": 2,
-        "aciklama": "Sınama koşulları hata biçiminin ortaya çıkmasına yardım eder.",
+        "aciklama": "İki geçiş arasındaki kısa boşluk, ölçümler seyrek olduğunda kaçar; ölçüm sıklığı artırılmalıdır. Aralığı uzatmak sorunu büyütür; gösterim ve sıfırlama algılamayı değiştirmez.",
         "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
         "beceri": "değerlendirme",
         "zorluk": "orta"
@@ -594,9 +594,9 @@
         "id": "TT8-sensorler-ve-bagli-teknolojiler-010",
         "soru": "Nem sensörü toprağı kuru bildirdiğinde vana su veriyor; vana takılı kalırsa taşma olabilir. Hangi emniyet önlemi uygundur?",
         "secenekler": [
-          "Bir hatayı düzeltirken sistemin temel işlevini devre dışı bırakmak.",
-          "Ağ ve enerji kesintisini kullanım senaryosu dışında bırakmak.",
-          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek.",
+          "Vana kapanma süresini uzatıp taşma riskini artırmak.",
+          "Sensör sinyali kesilince suyu açık tutup hata uyarısı vermek.",
+          "Daha sık ölçüp vananın mekanik olarak takılmasını hesaba katmamak.",
           "Maksimum çalışma süresi koyup akışı ayrıca kontrol etmek."
         ],
         "dogru": 3,
@@ -607,15 +607,15 @@
       },
       {
         "id": "TT8-sensorler-ve-bagli-teknolojiler-011",
-        "soru": "Bir ekip, sensörlü kapının her yaklaşmada açılmasını istiyor fakat küçük çocuklar yaklaştığında sıkışma riski var. Hangi karar önceliklidir?",
+        "soru": "Kapı “yaklaşınca aç” kuralıyla çalışıyor. Kullanıcı alanda durunca süre doluyor. Güvenli kapanma hangi koşula bağlanmalıdır?",
         "secenekler": [
-          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek.",
-          "Güvenlik sınırını kullanıcı deneyiminden ayrı ele almak.",
-          "Kişisel veriyi toplama amacını belirtmeden saklamak.",
-          "Açılma alanını güvenli tutup engel algılamasını sınamak."
+          "İlk yaklaşma sinyalinin gelmesine.",
+          "Kapının açılmaya başlamış olmasına.",
+          "Motorun en yüksek hıza ulaşmasına.",
+          "Geçiş alanında kimse kalmamasına."
         ],
         "dogru": 3,
-        "aciklama": "Akıllı tepki, kullanıcı güvenliğiyle birlikte değerlendirilmelidir.",
+        "aciklama": "Yaklaşma ile geçişin bitmesi farklı olaylardır; alanda varlık sürerken kapanma izni verilmez. Düzenek öğretmen onayıyla değerlendirilir.",
         "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
         "beceri": "uygulama",
         "zorluk": "orta"
@@ -624,10 +624,10 @@
         "id": "TT8-sensorler-ve-bagli-teknolojiler-012",
         "soru": "Bağlı termometre internet yokken veri gönderemiyor. Kullanıcının ölçüm alabilmesi için hangi düzenleme yararlıdır?",
         "secenekler": [
-          "İlk başarılı denemeyi farklı koşullar için yeterli kanıt saymak.",
-          "Kişisel veriyi toplama amacını belirtmeden saklamak.",
+          "Ölçümü yerel ekranda göstermek ama bağlantı gelince veri geçmişini silmek.",
+          "İnternet yokken sensörü durdurup kullanıcıyı ölçümsüz bırakmak.",
           "Ölçümü yerel ekranda saklayıp bağlantı gelince aktarım yapmak.",
-          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek."
+          "Ölçümleri buluta göndermeye devam edip ağ kesintisini yok saymak."
         ],
         "dogru": 2,
         "aciklama": "Ağ bağlantısı kesilse de temel işlevin sürmesi kullanım sürekliliği sağlar.",
@@ -637,105 +637,105 @@
       },
       {
         "id": "TT8-sensorler-ve-bagli-teknolojiler-013",
-        "soru": "Bir öğrenci akıllı bileklikten sağlık bilgilerini sınıf sunumunda gösterecek. Hangi adım mahremiyet açısından uygundur?",
+        "soru": "Sunumda sensör veri akışı anlatılacak; kişi tanınması gerekmiyor. Hangi örnek kişisel veri kullanmadan hedefi karşılar?",
         "secenekler": [
-          "Ham ölçümü yorumlamadan her sinyale aynı tepkiyi vermek.",
-          "Ağ ve enerji kesintisini kullanım senaryosu dışında bırakmak.",
-          "Kişi izni olmadan tanımlayıcı verileri paylaşmamak.",
-          "İlk başarılı denemeyi farklı koşullar için yeterli kanıt saymak."
+          "Gerçek öğrencinin adı baş harfe çevrilmiş seri.",
+          "Gerçek öğrencinin kısa süre ekranda gösterilen serisi.",
+          "Hayalî kişiye ait olduğu açıkça belirtilen örnek seri.",
+          "Gerçek öğrencinin cihaz adı değiştirilmiş serisi."
         ],
         "dogru": 2,
-        "aciklama": "Kişisel ölçüm verisi tanınabilir biçimde sunulmadan önce izin gerekir.",
+        "aciklama": "Hayalî seri gerçek kişiye ait bilgi paylaşmaz. Baş harf, kısa gösterim veya cihaz adı değişikliği gerçek veriyi kendiliğinden anonimleştirmez.",
         "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
         "beceri": "tasarım kararı",
         "zorluk": "orta"
       },
       {
         "id": "TT8-sensorler-ve-bagli-teknolojiler-014",
-        "soru": "Uzaktan kapı kilidi bazen komut gelmeden açılıyor. Ekip hangi bileşen akışını izlemelidir?",
+        "soru": "Kilit kaydında komut 10:00, karar 10:00, açılma 10:03 görünüyor. Komut doğru ve saatler eşlenmiş. Hangi gecikme araştırılır?",
         "secenekler": [
-          "Bir hatayı düzeltirken sistemin temel işlevini devre dışı bırakmak.",
-          "Sensör girdisi, denetleyici kuralı ve kilit komutunu birlikte kaydetmek.",
-          "Ham ölçümü yorumlamadan her sinyale aynı tepkiyi vermek.",
-          "Kişisel veriyi toplama amacını belirtmeden saklamak."
+          "Komut ile kararın ilk kaydı arası.",
+          "Karar ile fiziksel eylem arası.",
+          "Komut öncesi sensör bekleme süresi.",
+          "Gün başıyla ilk kullanıcı kaydı arası."
         ],
         "dogru": 1,
-        "aciklama": "Bütün iş akışının kaydı hatanın hangi aşamada olduğunu ayırır.",
+        "aciklama": "Aynı anda karar üretilmiş, fiziksel eylem üç dakika sonra gerçekleşmiştir. Zaman eşlenince gecikmenin zincirdeki yeri belirlenebilir.",
         "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
         "beceri": "değerlendirme",
         "zorluk": "orta"
       },
       {
         "id": "TT8-sensorler-ve-bagli-teknolojiler-015",
-        "soru": "Güneş ışığıyla çalışan sensörlü sulama sistemi kışın erken kapanıyor. Hangi ölçüm tasarım varsayımını sınar?",
+        "soru": "Kış gününde 30 enerji birimi üretiliyor, 40 tüketiliyor; depoda 20 var. Aynı koşulda dışarıdan enerji gelmezse denge nedir?",
         "secenekler": [
-          "Farklı mevsim ve ışık koşullarında enerji üretimini kaydetmek.",
-          "Güvenlik sınırını kullanıcı deneyiminden ayrı ele almak.",
-          "Ham ölçümü yorumlamadan her sinyale aynı tepkiyi vermek.",
-          "Kişisel veriyi toplama amacını belirtmeden saklamak."
+          "Günlük 10 birim açık; depo azalır.",
+          "Günlük 10 birim fazla; depo artar.",
+          "Günlük 30 birim açık; depo sabit.",
+          "Günlük 40 birim fazla; depo sabit."
         ],
         "dogru": 0,
-        "aciklama": "Enerji bütçesi kullanım ortamındaki değişkenlerle test edilmelidir.",
+        "aciklama": "Üretim tüketimden 10 eksiktir; depolanan enerji bu farkı karşılar. Kapasite, günlük üretim veya tüketimle aynı büyüklük değildir.",
         "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
         "beceri": "problem çözme",
         "zorluk": "orta"
       },
       {
         "id": "TT8-sensorler-ve-bagli-teknolojiler-016",
-        "soru": "Bir depo kapısı sensöründen veri ağa gönderiliyor. Bağlantı sorununda komutlar gecikiyor. Hangi düzenleme tepkiyi hızlandırabilir?",
+        "soru": "İnsan algılayınca açılan bir kapı, her kararı internetteki sunucudan aldığı için 2 saniye gecikiyor. Gecikmeyi gidermek için en uygun değişiklik hangisidir?",
         "secenekler": [
-          "Güvenlik için gereken kararı yerel denetleyicide vermek.",
-          "Güvenlik sınırını kullanıcı deneyiminden ayrı ele almak.",
-          "Denetleyici kuralını sensör ölçümünden bağımsız kurmak.",
-          "Bir hatayı düzeltirken sistemin temel işlevini devre dışı bırakmak."
+          "Açma kararını kapıdaki denetleyicide vermek, kayıtları sonra sunucuya göndermek",
+          "Sensör verisini sunucuya daha sık göndermek, kararı yine sunucuda vermek",
+          "Kapıya daha güçlü motor takmak, kararı yine sunucuda vermek",
+          "Ölçümleri kapıda biriktirip sunucuya toplu hâlde göndermek, açma kararını yine sunucudan beklemek"
         ],
         "dogru": 0,
-        "aciklama": "Her kararın uzak sunucuya bağlı olması gecikme ve kesinti yaratabilir.",
+        "aciklama": "Gecikme ağ üzerinden karar beklemekten kaynaklanır; yerel karar bu yolu ortadan kaldırır. Sık veya toplu gönderim ve güçlü motor sunucu yanıtını beklemeyi bitirmez.",
         "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
         "beceri": "uygulama",
         "zorluk": "orta"
       },
       {
         "id": "TT8-sensorler-ve-bagli-teknolojiler-017",
-        "soru": "Hareket sensörü kedileri de algıladığı için lamba sık açılıyor. Hangi değişiklik hedef kullanıcı ve algılama ölçütünü birlikte gözetir?",
+        "soru": "K ayarında 10 insandan 9'u, 10 kediden 7'si algılanıyor. L'de 8 insan, 1 kedi; M'de 5 insan, 0 kedi. En az 8 insan, en çok 2 kedi koşulunu hangisi sağlar?",
         "secenekler": [
-          "İlk başarılı denemeyi farklı koşullar için yeterli kanıt saymak.",
-          "Algılama yüksekliğini ve eşik ayarını kullanım alanında sınamak.",
-          "Bir hatayı düzeltirken sistemin temel işlevini devre dışı bırakmak.",
-          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek."
+          "K.",
+          "L.",
+          "M.",
+          "K ve M."
         ],
         "dogru": 1,
-        "aciklama": "Yerleşim ve eşik, istenen hareketleri ayırt etmeye yardım eder.",
+        "aciklama": "L hedef kullanıcıyı yakalama ve yanlış tetik koşullarını birlikte sağlar. Kediyi hiç algılamamak insanları da kaçırıyorsa yeterli değildir.",
         "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
         "beceri": "çıkarım",
         "zorluk": "orta"
       },
       {
         "id": "TT8-sensorler-ve-bagli-teknolojiler-018",
-        "soru": "Sınıf hava kalitesi sensörü ekranda sayı gösteriyor ama öğretmen ne yapacağını bilmiyor. Hangi çıktı daha kullanışlıdır?",
+        "soru": "Sınıftaki hava kalitesi cihazı, karbondioksit 1000 ppm'i geçince uyarı verecek şekilde programlanacak. Ölçüm 1150 ppm olduğunda sistemin doğru akışı hangisidir?",
         "secenekler": [
-          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek.",
-          "Ölçüm aralığına bağlı anlaşılır uyarı ve öneri sunmak.",
-          "Güvenlik sınırını kullanıcı deneyiminden ayrı ele almak.",
-          "Denetleyici kuralını sensör ölçümünden bağımsız kurmak."
+          "Uyarı lambası yanar, sensör eşiği belirler, denetleyici havayı ölçer.",
+          "Sensör ölçer, denetleyici eşikle karşılaştırır, uyarı lambası yanar.",
+          "Sensör ölçer, uyarı lambası eşikle karşılaştırır, denetleyici yanar.",
+          "Denetleyici ölçer, sensör uyarı verir, lamba eşik değerini hesaplar."
         ],
         "dogru": 1,
-        "aciklama": "Ham veri, karar için anlaşılır bir gösterime dönüştürülmelidir.",
+        "aciklama": "Sensör veriyi toplar, denetleyici veriyi kurala göre değerlendirir, çıkış elemanı eylemi yapar. Diğer sıralamalar parçaların görevlerini karıştırır.",
         "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
         "beceri": "tasarım kararı",
         "zorluk": "orta"
       },
       {
         "id": "TT8-sensorler-ve-bagli-teknolojiler-019",
-        "soru": "Bir sensörlü cihaz gereğinden sık ölçüm yaptığı için pil çabuk bitiyor. Hangi test uygun örnekleme aralığını bulur?",
+        "soru": "Ölçüm aralığı K 1 sn/10 enerji/%99 olay, L 5 sn/4 enerji/%95 olay, M 20 sn/1 enerji/%60 olay. En az %90 olay, en az enerji hedefinde hangisi uygundur?",
         "secenekler": [
-          "Sensör konumunu kontrol etmeden yazılım eşiğini değiştirmek.",
-          "Ağ ve enerji kesintisini kullanım senaryosu dışında bırakmak.",
-          "Denetleyici kuralını sensör ölçümünden bağımsız kurmak.",
-          "Ölçüm sıklığını değiştirip pil süresi ile tepki hızını karşılaştırmak."
+          "K.",
+          "M.",
+          "K ve M.",
+          "L."
         ],
         "dogru": 3,
-        "aciklama": "Güç kullanımı ve yanıt süresi birlikte değerlendirilmelidir.",
+        "aciklama": "K ve L olay koşulunu sağlar; L bunlar içinde daha az enerji harcar. M düşük tüketimli olsa da hedef olayları kaçırır.",
         "kazanim": "TT.8.B.1.3, TT.8.B.1.4",
         "beceri": "değerlendirme",
         "zorluk": "orta"
@@ -745,9 +745,9 @@
         "soru": "Ağ bağlantılı bir dolap kilidi, yetkisiz denemeleri kaydediyor. Bu bilgiyi kimlerin inceleyebileceği nasıl belirlenmeli?",
         "secenekler": [
           "Görev gereği erişecek kişileri tanımlayıp erişim kayıtlarını tutmak.",
-          "Ağ ve enerji kesintisini kullanım senaryosu dışında bırakmak.",
-          "İlk başarılı denemeyi farklı koşullar için yeterli kanıt saymak.",
-          "Kişisel veriyi toplama amacını belirtmeden saklamak."
+          "Kayıtları tutup yönetici hesabını bütün kullanıcılara açmak.",
+          "Erişim listesini yapıp geçmiş denemelerin kimden geldiğini silmek.",
+          "Yetkiyi daraltıp görev değişince erişim listesini güncellememek."
         ],
         "dogru": 0,
         "aciklama": "Veri güvenliğinde erişim yetkisi ve izlenebilirlik önemlidir.",
