@@ -479,3 +479,50 @@ a.sk:active { transform: scale(.98); }
 }
 @media (prefers-reduced-motion: reduce) { .ap-resim { animation: none !important; } .ap-katman { transition: none; } }
 @media print { .ap-katman { display: none !important; } }
+
+/* ==== TEK KART STANDARDI (hoca notu 2) ====
+   Sitedeki bütün seçim ve konu kartları aynı boy ve düzendedir: solda başlık, sağda aynı büyüklükte görsel.
+   Büyük resmi olmayan kartta simge büyür. Yeni ders ve konular kartlar.py kullandığı için kendiliğinden uyar. */
+.sk-izgara > li, .sk-dersler > .sk-ac { container-type: inline-size; }
+.sk-izgara .sk { height: 180px; min-height: 180px; padding: 8px 14px 8px 18px; overflow: visible; isolation: isolate; }
+.sk-izgara .sk .sk-yazi { position: relative; z-index: 2; max-width: 58%; align-self: center; }
+.sk-izgara .sk .sk-yazi small { font-size: .8rem; line-height: 1.25; }
+.sk-izgara .sk .sk-yazi b { font-size: 1.2rem; line-height: 1.15; text-shadow: 0 2px 8px rgba(0, 0, 0, .4); }
+.sk-izgara .sk .sk-no { display: none; }
+.sk-izgara .sk .sk-simge { min-width: 0; width: 0; margin: 0; }
+.sk-izgara .sk .sk-ok { position: relative; z-index: 3; }
+.sk-izgara .sk .sk-simge > .sk-gorsel, .sk-izgara .sk .sk-simge > .sk-resim,
+.sk-izgara .sk .sk-simge > .sk-emoji, .sk-izgara .sk .sk-simge > .sk-cizgi,
+.sk-izgara .sk .sk-simge > .sk-sinif-resmi {
+  position: absolute; max-height: none; z-index: 1; right: 14px; left: auto; top: 50%; bottom: auto; translate: 0 -50%; margin: 0;
+  width: 40%; max-width: 150px; height: 128px; aspect-ratio: auto; object-fit: contain; pointer-events: none; }
+.sk-izgara .sk .sk-simge > .sk-emoji, .sk-izgara .sk .sk-simge > .sk-cizgi {
+  display: flex; align-items: center; justify-content: center; background: none; border: 0; border-radius: 0; box-shadow: none; color: #fff; line-height: 1; }
+.sk-izgara .sk .sk-simge > .sk-resim { background: none; border: 0; box-shadow: none; padding: 0; border-radius: 16px; }
+.sk-izgara .sk .sk-simge > .sk-emoji { font-size: 5.6rem; }
+.sk-izgara .sk .sk-simge > .sk-emoji img { width: 100%; height: auto; }
+.sk-izgara .sk .sk-simge > .sk-emoji svg, .sk-izgara .sk .sk-simge > .sk-cizgi svg { width: 92px; height: 92px; }
+@container (max-width: 360px) {
+  .sk-izgara .sk { padding-left: 14px; }
+  .sk-izgara .sk .sk-yazi b { font-size: 1rem; }
+  .sk-izgara .sk .sk-yazi small { font-size: .74rem; line-height: 1.2; }
+  .sk-izgara .sk .sk-simge > .sk-gorsel, .sk-izgara .sk .sk-simge > .sk-resim,
+  .sk-izgara .sk .sk-simge > .sk-emoji, .sk-izgara .sk .sk-simge > .sk-cizgi,
+  .sk-izgara .sk .sk-simge > .sk-sinif-resmi { width: 36%; right: 8px; }
+  .sk-izgara .sk .sk-simge > .sk-emoji { font-size: 4rem; }
+  .sk-izgara .sk .sk-simge > .sk-emoji svg, .sk-izgara .sk .sk-simge > .sk-cizgi svg { width: 68px; height: 68px; }
+}
+/* Uzun kart açıklaması üç satırda kesilir (tamamı açılan sayfada) */
+.sk-izgara .sk:not(:has(.sk-sinifli)) .sk-yazi small { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+/* Lise sınıf kartı: büyük sınıf numarası ve ders listesi aynı yüksekliğe sığar */
+.sk-izgara .sk .sk-snf-no { font-size: 2.3rem; }
+.sk-izgara .sk .sk-snf-yazi { font-size: 1.05rem; }
+.sk-izgara .sk:has(.sk-sinifli) .sk-yazi { max-width: 64%; gap: 2px; }
+.sk-izgara .sk:has(.sk-sinifli) .sk-yazi small { font-size: .68rem; line-height: 1.15; margin-top: 2px; }
+/* Açılan dersin üst kartı düz başlıktır; ayrı bir ders kartı gibi görünmez */
+.sk-dersler > .sk-ac[open] > summary.sk { height: auto; min-height: 0; padding: 12px 14px; background: #fff; color: #0c1c4b; border: 0; border-bottom: 4px solid var(--r); border-radius: 12px; box-shadow: none; }
+.sk-ac[open] > summary.sk::before, .sk-ac[open] > summary.sk::after { display: none; }
+.sk-ac[open] > summary.sk .sk-sag { display: none; }
+.sk-ac[open] > summary.sk .sk-yazi { grid-column: 1 / -1; max-width: none; }
+.sk-ac[open] > summary.sk .sk-yazi b, .sk-ac[open] > summary.sk .sk-yazi small { color: #0c1c4b; text-shadow: none; }
+.sk-ac[open] > summary.sk .sk-geri { background: var(--r); color: #fff; }
