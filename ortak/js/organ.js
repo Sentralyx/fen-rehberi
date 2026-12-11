@@ -6,7 +6,7 @@
   var ORGAN = {
     'Sindirim': [['🫃', 'Mide'], ['🌭', 'İnce bağırsak'], ['🟤', 'Karaciğer'], ['〰️', 'Yemek borusu'], ['🧻', 'Kalın bağırsak']],
     'Dolaşım': [['❤️', 'Kalp'], ['🩸', 'Atardamar'], ['💉', 'Toplardamar'], ['🔴', 'Kılcal damar']],
-    'Solunum': [['🫁', 'Akciğer'], ['🌬️', 'Soluk borusu'], ['🌀', 'Bronş'], ['🫧', 'Alveol']],
+    'Solunum': [['💨', 'Akciğer'], ['🌬️', 'Soluk borusu'], ['🌀', 'Bronş'], ['🫧', 'Alveol']],
     'Boşaltım': [['🫘', 'Böbrek'], ['💧', 'İdrar kesesi'], ['🧪', 'Üreter']],
     'Destek ve hareket': [['🦴', 'Kemik'], ['💪', 'Kas'], ['🦵', 'Eklem']],
     'Sinir': [['🧠', 'Beyin'], ['🧵', 'Omurilik'], ['⚡', 'Sinir']]
