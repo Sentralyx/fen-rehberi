@@ -4,13 +4,6 @@ body.y-kampus { background: #e1e0f0; }
 .y-kampus a:focus-visible { outline: 3px solid #f59e0b; outline-offset: 3px; }
 
 /* --- Üst menü: sayfayla birlikte kayar, görselin üstünü kapatmaz --- */
-.y-kampus .yust { position: relative; background: #07204d; }
-.y-kampus .yust .kap, .y-kampus .alt .kap { max-width: 1480px; }
-.y-kampus .yust-ic { height: 64px; }
-.y-kampus .yust .logo-ikon { width: 44px; height: 44px; border-radius: 12px; }
-.y-kampus .yust .logo-ikon svg { width: 30px; height: 30px; }
-.y-kampus .yust .logo-yazi { font-size: 1.35rem; }
-.y-kampus .yust .logo-yazi small { color: #2dd4bf; font-size: 1rem; }
 .a-menu { display: none; flex: 1; justify-content: center; gap: 4px; margin: 0 12px; }
 .a-menu a { padding: 8px 16px; border-radius: 99px; color: #fff; text-decoration: none; font-weight: 800; font-size: .95rem; white-space: nowrap; }
 .a-menu a:hover { background: rgba(255, 255, 255, .12); }
@@ -78,9 +71,6 @@ body.y-kampus { background: #e1e0f0; }
 .a-baslik::before { content: ""; width: 7px; height: 22px; border-radius: 6px; background: #ffc21a; }
 .y-kampus .ason { display: grid; grid-template-columns: 1fr; gap: 10px; }
 .y-kampus .ason a { box-shadow: 0 5px 14px rgba(24, 45, 100, .12); }
-.y-kampus .alt { margin-top: 0; position: relative; background: #07204d; }
-.y-kampus .alt a { color: #e2e8f8; }
-.y-kampus .alt p { color: #cbd5ee; }
 
 /* --- Tablet ve üstü: yazı solda, kampüs sağda --- */
 @media (min-width: 700px) {
@@ -119,9 +109,6 @@ body.y-kampus { background: #e1e0f0; }
   .a-hizli img { width: 54px; height: 48px; }
   .a-hizli a { padding: 10px 22px; gap: 18px; }
   .a-hizli b { font-size: 1.2rem; }
-  .y-kampus .alt-izgara { grid-template-columns: 1.1fr 1.5fr 1.2fr; }
-  .y-kampus .alt ul { columns: 2; column-gap: 24px; }
-  .y-kampus .alt li { break-inside: avoid; }
 }
 @media (min-width: 1280px) { .y-kampus .a-menu { display: flex; } }
 @media (max-width: 1279px) { .y-kampus .secici { margin-left: auto; } }
