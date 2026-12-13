@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Denklem Dengesi – Matematik Oyunu | Ders Rehberi</title>
+  <meta name="description" content="Eşitliğin iki tarafını dengeleyerek bilinmeyeni bul. Denklem çözme oyunu.">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/ortak/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/oyun.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <style>
+    .sb-matematik { background: radial-gradient(circle at 85% 10%, #7c3aed 0%, #0f172a 60%, #172554 100%); padding-bottom: 42px; }
+    .denge-gorsel { display:flex; align-items:center; justify-content:center; gap:clamp(10px,3vw,28px); padding:24px 12px; margin:10px 0; border:1px solid var(--cizgi); border-radius:16px; background:linear-gradient(135deg,#f5f3ff,#eff6ff); }
+    .denge-taraf { min-width:100px; max-width:44%; padding:14px 18px; border:2px solid #c4b5fd; border-radius:14px; background:#fff; text-align:center; color:#312e81; font-size:clamp(1.2rem,4vw,2rem); font-weight:900; }
+    .denge-esit { color:#7c3aed; font-size:2rem; font-weight:900; }
+    .denge-ipucu { color:var(--soluk); font-size:.95rem; }
+    @media(max-width:480px){.denge-taraf{min-width:0;padding:12px 10px}.denge-gorsel{gap:8px}}
+  </style>
+  <link rel="canonical" href="https://fen.sentralyx.com/ortaokul/matematik/oyunlar/denklem-dengesi/">
+</head>
+<body>
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Ders Rehberi ana sayfa"><span class="logo-ikon" style="background:linear-gradient(135deg,#7c3aed,#4c1d95)">＝</span><span class="logo-yazi"><small>Ders</small>Rehberi</span></a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></nav>
+    </div>
+  </header>
+  <section class="sayfa-bas sb-matematik">
+    <div class="kap">
+      <div class="ekmek"><a href="/ortaokul/matematik/">Matematik</a> › Oyun önizlemesi</div>
+      <h1>⚖️ Denklem Dengesi</h1>
+      <p>Eşitliğin iki tarafını dengede tut ve bilinmeyeni bul.</p>
+      <div class="konu-meta"><span>📚 Ortaokul Matematik</span><span>🎮 Bulmaca · 4 görev</span></div>
+    </div>
+  </section>
+  <main class="kap">
+    <div class="oyun-duzen">
+      <section class="oyun-kutu" id="oyun-kutu" aria-label="Denklem Dengesi oyunu">
+        <div id="oyun"><noscript>Bu oyun için JavaScript gerekir.</noscript></div>
+      </section>
+      <aside class="oyun-yan">
+        <div class="ogr-kutu"><h3>Oyunun mantığı</h3><p>Oyuncu her denklemde bilinmeyeni bulur. Doğru yanıttan sonra çözüm adımları gösterilir.</p></div>
+        <div class="ogr-kutu"><h3>Öğrenme hedefi</h3><ul><li>Eşitliğin iki tarafında aynı işlemi yapma</li><li>Tek ve iki adımlı denklemleri çözme</li></ul></div>
+      </aside>
+    </div>
+  </main>
+  <script src="/ortak/js/oyunlib.js"></script>
+  <script src="/ortak/js/denklem-dengesi.js"></script>
+</body>
+</html>
