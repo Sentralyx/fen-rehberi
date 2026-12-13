@@ -1,25 +1,40 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE svg
-  PUBLIC '-//W3C//DTD SVG 1.0//EN'
-  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
-<svg width="1000" height="500" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink"><title>Alternatif Enerji Kaynakları: kavramları birlikte okuma</title><desc>Paneller konuya ait ayrı bağlantıları gösterir; tek bir ardışık reaksiyon olarak okunmaz.</desc>
-	<title>...</title>
-	<desc>...</desc>
-	<clipPath id="clip">
-		<rect x="0" y="0" width="1000" height="500"/>
-	</clipPath>
-	<g id="group" transform="scale(1,-1) translate(0,-500)" style="clip-path: url(#clip)">
-		<g transform="">
-			<rect x="0" y="0" width="1000" height="500" rx="14" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
-			<text x="30" y="458" style="font-family: Arial; font-size: 26px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,916) scale(1,-1)">Alternatif Enerji Kaynakları: kavramları birlikte okuma</text>
-			<rect x="30" y="320" width="940" height="70" rx="10" ry="0" style="stroke: rgb(3%,46%,41%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="52" y="352" style="font-family: Arial; font-size: 23px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,704) scale(1,-1)">1. Kaynak: güneş, rüzgâr, su vb.</text>
-			<rect x="30" y="235" width="940" height="70" rx="10" ry="0" style="stroke: rgb(3%,46%,41%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="52" y="267" style="font-family: Arial; font-size: 23px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,534) scale(1,-1)">2. Taşıyıcı: elektrik ve hidrojen</text>
-			<rect x="30" y="150" width="940" height="70" rx="10" ry="0" style="stroke: rgb(3%,46%,41%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="52" y="182" style="font-family: Arial; font-size: 23px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,364) scale(1,-1)">3. Dönüştürücü: panel, türbin, hücre</text>
-			<rect x="30" y="65" width="940" height="70" rx="10" ry="0" style="stroke: rgb(3%,46%,41%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="52" y="97" style="font-family: Arial; font-size: 23px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,194) scale(1,-1)">4. Karşılaştırma: eşit hizmet ve sınır</text>
-		</g>
-	</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="430" viewBox="0 0 400 430" role="img" aria-labelledby="t d" font-family="Segoe UI,Arial,sans-serif">
+<title id="t">Elektrik–hidrojen dönüşüm zinciri</title><desc id="d">Güneş veya rüzgârdan elde edilen elektrik elektrolizle hidrojen üretir. H₂ yakıt hücresine O₂ ile beslenir; elektrik işi ve su oluşur. Hidrojen bir enerji taşıyıcısıdır.</desc>
+<rect width="400" height="430" rx="12" fill="#fafcfb"/>
+<text x="15" y="28" font-size="16" font-weight="700" fill="#263e4b" text-anchor="start">Elektrik–hidrojen dönüşüm zinciri</text>
+<circle cx="57" cy="83" r="22" fill="#f3e4b6" stroke="#ad8533" stroke-width="1.4"/>
+<text x="57" y="126" font-size="12" font-weight="400" fill="#263e4b" text-anchor="middle">Güneş</text>
+<line x1="87" y1="83" x2="147" y2="83" stroke="#ad8533" stroke-width="2"/>
+<path d="M140.70 86.04 L147 83 L140.70 79.96" fill="none" stroke="#ad8533" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M155 60 L226 60 L214 105 L143 105 Z" fill="#d9e7f1" stroke="#3d78a0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="164" y1="61" x2="154" y2="104" stroke="#3d78a0" stroke-width="1"/>
+<line x1="185" y1="61" x2="175" y2="104" stroke="#3d78a0" stroke-width="1"/>
+<line x1="206" y1="61" x2="196" y2="104" stroke="#3d78a0" stroke-width="1"/>
+<text x="188" y="129" font-size="12" font-weight="400" fill="#263e4b" text-anchor="middle">Panel</text>
+<line x1="244" y1="82" x2="303" y2="82" stroke="#3d78a0" stroke-width="2"/>
+<path d="M296.70 85.04 L303 82 L296.70 78.96" fill="none" stroke="#3d78a0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="280" y="69" font-size="11" font-weight="400" fill="#3d78a0" text-anchor="middle">Elektrik</text>
+<rect x="303" y="64" width="72" height="55" rx="6" fill="#e6f1f5" stroke="#3d78a0" stroke-width="1.4"/>
+<text x="338" y="145" font-size="12" font-weight="400" fill="#263e4b" text-anchor="middle">Elektroliz</text>
+<line x1="338" y1="158" x2="338" y2="194" stroke="#4b876b" stroke-width="2"/>
+<path d="M334.96 187.70 L338 194 L341.04 187.70" fill="none" stroke="#4b876b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="338" cy="225" r="24" fill="#e7efdf" stroke="#4b876b" stroke-width="1.4"/>
+<text x="338" y="231" font-size="17" font-weight="700" fill="#263e4b" text-anchor="middle">H₂</text>
+<line x1="305" y1="225" x2="242" y2="225" stroke="#4b876b" stroke-width="2"/>
+<path d="M248.30 221.96 L242 225 L248.30 228.04" fill="none" stroke="#4b876b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="137" y="204" width="100" height="55" rx="7" fill="#e2ebf0" stroke="#3d78a0" stroke-width="1.4"/>
+<text x="187" y="228" font-size="13" font-weight="400" fill="#263e4b" text-anchor="middle">Yakıt</text>
+<text x="187" y="246" font-size="13" font-weight="400" fill="#263e4b" text-anchor="middle">hücresi</text>
+<text x="187" y="182" font-size="14" font-weight="400" fill="#3d78a0" text-anchor="middle">O₂</text>
+<line x1="187" y1="186" x2="187" y2="203" stroke="#3d78a0" stroke-width="2"/>
+<path d="M183.96 196.70 L187 203 L190.04 196.70" fill="none" stroke="#3d78a0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="128" y1="229" x2="83" y2="229" stroke="#3d78a0" stroke-width="2"/>
+<path d="M89.30 225.96 L83 229 L89.30 232.04" fill="none" stroke="#3d78a0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="57" cy="229" r="20" fill="#f6e8b6" stroke="#ad8533" stroke-width="1.4"/>
+<text x="57" y="277" font-size="12" font-weight="400" fill="#263e4b" text-anchor="middle">Elektrik işi</text>
+<line x1="187" y1="264" x2="187" y2="296" stroke="#3d78a0" stroke-width="2"/>
+<path d="M183.96 289.70 L187 296 L190.04 289.70" fill="none" stroke="#3d78a0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="187" y="321" font-size="15" font-weight="400" fill="#3d78a0" text-anchor="middle">H₂O</text>
+<text x="200" y="372" font-size="16" font-weight="400" fill="#263e4b" text-anchor="middle">2 H₂ + O₂ → 2 H₂O</text>
+<text x="15" y="416" font-size="11" font-weight="400" fill="#61737d" text-anchor="start">Dönüşümler kayıpsız değildir; kaynak–taşıyıcı ayrılır.</text>
 </svg>

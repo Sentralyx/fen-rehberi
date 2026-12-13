@@ -1,26 +1,29 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE svg
-  PUBLIC '-//W3C//DTD SVG 1.0//EN'
-  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
-<svg width="1000" height="500" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink"><title>İndirgenme-Yükseltgenme Tepkimelerinde Elektrik Akımı: kavramları birlikte okuma</title><desc>Paneller konuya ait ayrı bağlantıları gösterir; tek bir ardışık reaksiyon olarak okunmaz.</desc>
-	<title>...</title>
-	<desc>...</desc>
-	<clipPath id="clip">
-		<rect x="0" y="0" width="1000" height="500"/>
-	</clipPath>
-	<g id="group" transform="scale(1,-1) translate(0,-500)" style="clip-path: url(#clip)">
-		<g transform="">
-			<rect x="0" y="0" width="1000" height="500" rx="14" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
-			<text x="30" y="458" style="font-family: Arial; font-size: 26px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,916) scale(1,-1)">İndirgenme-Yükseltgenme Tepkimelerinde Elektrik Akımı: kavramları</text>
-			<text x="30" y="425" style="font-family: Arial; font-size: 26px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,850) scale(1,-1)">birlikte okuma</text>
-			<rect x="30" y="320" width="940" height="70" rx="10" ry="0" style="stroke: rgb(3%,46%,41%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="52" y="352" style="font-family: Arial; font-size: 23px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,704) scale(1,-1)">1. Basamak değişimi: elektron hesabı</text>
-			<rect x="30" y="235" width="940" height="70" rx="10" ry="0" style="stroke: rgb(3%,46%,41%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="52" y="267" style="font-family: Arial; font-size: 23px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,534) scale(1,-1)">2. Yükseltgenme → elektron verme</text>
-			<rect x="30" y="150" width="940" height="70" rx="10" ry="0" style="stroke: rgb(3%,46%,41%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="52" y="182" style="font-family: Arial; font-size: 23px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,364) scale(1,-1)">3. İndirgenme → elektron alma</text>
-			<rect x="30" y="65" width="940" height="70" rx="10" ry="0" style="stroke: rgb(3%,46%,41%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="52" y="97" style="font-family: Arial; font-size: 23px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,194) scale(1,-1)">4. Net denklem: atom + yük dengesi</text>
-		</g>
-	</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="350" viewBox="0 0 400 350" role="img" aria-labelledby="t d" font-family="Segoe UI,Arial,sans-serif">
+<title id="t">Elektron aktarımı: Mg ve H⁺</title><desc id="d">Mg atomu iki elektron verir ve Mg²⁺ olur. İki H⁺ toplam iki elektron alarak H₂ oluşturur. Net tepkimede atomlar ve toplam yük korunur.</desc>
+<rect width="400" height="350" rx="12" fill="#fafcfb"/>
+<text x="15" y="28" font-size="16" font-weight="700" fill="#263e4b" text-anchor="start">Elektron aktarımı: Mg ve H⁺</text>
+<circle cx="73" cy="107" r="27" fill="#dce6ed" stroke="#3d78a0" stroke-width="1.4"/>
+<text x="73" y="112" font-size="18" font-weight="700" fill="#263e4b" text-anchor="middle">Mg</text>
+<circle cx="296" cy="82" r="16" fill="#f1d9cf" stroke="#b45643" stroke-width="1.4"/>
+<text x="296" y="87" font-size="14" font-weight="400" fill="#263e4b" text-anchor="middle">H⁺</text>
+<circle cx="296" cy="132" r="16" fill="#f1d9cf" stroke="#b45643" stroke-width="1.4"/>
+<text x="296" y="137" font-size="14" font-weight="400" fill="#263e4b" text-anchor="middle">H⁺</text>
+<line x1="111" y1="89" x2="268" y2="89" stroke="#3d78a0" stroke-width="2"/>
+<path d="M261.70 92.04 L268 89 L261.70 85.96" fill="none" stroke="#3d78a0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="81" font-size="12" font-weight="400" fill="#3d78a0" text-anchor="middle">e⁻</text>
+<line x1="111" y1="123" x2="268" y2="123" stroke="#3d78a0" stroke-width="2"/>
+<path d="M261.70 126.04 L268 123 L261.70 119.96" fill="none" stroke="#3d78a0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="115" font-size="12" font-weight="400" fill="#3d78a0" text-anchor="middle">e⁻</text>
+<line x1="75" y1="151" x2="75" y2="198" stroke="#3d78a0" stroke-width="2"/>
+<path d="M71.96 191.70 L75 198 L78.04 191.70" fill="none" stroke="#3d78a0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="296" y1="158" x2="296" y2="198" stroke="#b45643" stroke-width="2"/>
+<path d="M292.96 191.70 L296 198 L299.04 191.70" fill="none" stroke="#b45643" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="75" y="230" font-size="18" font-weight="700" fill="#3d78a0" text-anchor="middle">Mg²⁺</text>
+<line x1="288.75" y1="223.0" x2="312.25" y2="223.0" stroke="#263e4b" stroke-width="1.6"/>
+<text x="278" y="228" font-size="15" font-weight="700" fill="#263e4b" text-anchor="middle">H</text>
+<text x="323" y="228" font-size="15" font-weight="700" fill="#263e4b" text-anchor="middle">H</text>
+<text x="75" y="270" font-size="13" font-weight="400" fill="#263e4b" text-anchor="middle">Yükseltgenme</text>
+<text x="295" y="270" font-size="13" font-weight="400" fill="#263e4b" text-anchor="middle">İndirgenme</text>
+<text x="200" y="310" font-size="15" font-weight="700" fill="#263e4b" text-anchor="middle">Mg + 2 H⁺ → Mg²⁺ + H₂</text>
+<text x="15" y="336" font-size="11" font-weight="400" fill="#61737d" text-anchor="start">Elektron çizimleri birer aktarım simgesidir.</text>
 </svg>

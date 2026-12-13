@@ -1,25 +1,149 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 670" role="img" aria-labelledby="baslik aciklama">
-<title id="baslik">Oksijen yokluğunda iki farklı yol</title>
-<desc id="aciklama">Fermantasyon: Organik alıcı; solunum ETS&#x27;si yok; Fermantasyonun katkısı: NAD⁺ yenilenir; glikoliz sürer; Oksijensiz solunum: ETS ve O₂ dışı son elektron alıcısı; Karşılaştırma ölçütü: Yalnız O₂ yokluğu yolları ayırmaz</desc>
-<rect width="1000" height="670" rx="20" fill="#f4f8fc"/>
-<g font-family="Arial, sans-serif">
-<text x="34" y="45" font-size="25" fill="#17324d">Oksijen yokluğunda iki farklı yol</text>
-<text x="34" y="83" font-size="18" fill="#3c5368">Birlikte değerlendirilecek kavramlar</text>
-<rect x="32" y="108" width="936" height="108" rx="12" fill="white" stroke="#829bb0" stroke-width="2"/>
-<rect x="32" y="108" width="9" height="108" rx="4" fill="#0b6b64"/>
-<text x="60" y="141" font-size="23" fill="#17324d">1. Fermantasyon</text>
-<text x="62" y="177" font-size="20" fill="#17324d">Organik alıcı; solunum ETS&#x27;si yok</text>
-<rect x="32" y="236" width="936" height="108" rx="12" fill="white" stroke="#829bb0" stroke-width="2"/>
-<rect x="32" y="236" width="9" height="108" rx="4" fill="#0b6b64"/>
-<text x="60" y="269" font-size="23" fill="#17324d">2. Fermantasyonun katkısı</text>
-<text x="62" y="305" font-size="20" fill="#17324d">NAD⁺ yenilenir; glikoliz sürer</text>
-<rect x="32" y="364" width="936" height="108" rx="12" fill="white" stroke="#829bb0" stroke-width="2"/>
-<rect x="32" y="364" width="9" height="108" rx="4" fill="#0b6b64"/>
-<text x="60" y="397" font-size="23" fill="#17324d">3. Oksijensiz solunum</text>
-<text x="62" y="433" font-size="20" fill="#17324d">ETS ve O₂ dışı son elektron alıcısı</text>
-<rect x="32" y="492" width="936" height="108" rx="12" fill="white" stroke="#829bb0" stroke-width="2"/>
-<rect x="32" y="492" width="9" height="108" rx="4" fill="#0b6b64"/>
-<text x="60" y="525" font-size="23" fill="#17324d">4. Karşılaştırma ölçütü</text>
-<text x="62" y="561" font-size="20" fill="#17324d">Yalnız O₂ yokluğu yolları ayırmaz</text>
-<text x="34" y="650" font-size="16" fill="#3c5368">Özgün teknik şema • Anatomik veya ölçekli canlı çizimi değildir.</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="440" viewBox="0 0 400 440" role="img" aria-labelledby="t d" font-family="Segoe UI,Arial,sans-serif">
+<title id="t">O₂ olmadan iki farklı metabolik yol</title><desc id="d">Fermantasyonda glikolizin NADH’ı organik alıcıya elektron verir ve NAD⁺ yenilenir. Oksijensiz solunumda ise zar ETS’si ve O₂ dışındaki son alıcı bulunur.</desc>
+<rect width="400" height="440" rx="12" fill="#fafcfb"/>
+<text x="16" y="28" font-size="16" font-weight="700" fill="#243d4b" text-anchor="start">O₂ olmadan iki farklı metabolik yol</text>
+<text x="16" y="63" font-size="15" font-weight="700" fill="#243d4b" text-anchor="start">Fermantasyon</text>
+<text x="28" y="101" font-size="13" font-weight="400" fill="#243d4b" text-anchor="start">Glikoz</text>
+<line x1="96" y1="97" x2="159" y2="97" stroke="#b68b38" stroke-width="2"/>
+<path d="M152.70,100.04 L159,97 L152.70,93.96" fill="none" stroke="#b68b38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="174" y="101" font-size="13" font-weight="400" fill="#243d4b" text-anchor="start">Piruvat</text>
+<line x1="202" y1="116" x2="202" y2="154" stroke="#b8674d" stroke-width="2"/>
+<path d="M198.96,147.70 L202,154 L205.04,147.70" fill="none" stroke="#b8674d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="225" y="146" font-size="12" font-weight="400" fill="#3e79a2" text-anchor="start">NADH → NAD⁺</text>
+<text x="137" y="180" font-size="13" font-weight="400" fill="#243d4b" text-anchor="start">Laktat veya etanol</text>
+<path d="M334 144 L365 144 L365 211 L35 211 L35 126" fill="none" stroke="#3e79a2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="35" y1="126" x2="35" y2="114" stroke="#3e79a2" stroke-width="2"/>
+<path d="M38.04,120.30 L35,114 L31.96,120.30" fill="none" stroke="#3e79a2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="55" y="204" font-size="11" font-weight="400" fill="#3e79a2" text-anchor="start">NAD⁺ glikolize geri döner</text>
+<text x="16" y="253" font-size="15" font-weight="700" fill="#243d4b" text-anchor="start">Oksijensiz solunum</text>
+<ellipse cx="30" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="30" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="29" y1="306" x2="29" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="32" y1="306" x2="32" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="42" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="42" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="41" y1="306" x2="41" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="44" y1="306" x2="44" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="54" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="54" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="53" y1="306" x2="53" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="56" y1="306" x2="56" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="66" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="66" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="65" y1="306" x2="65" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="68" y1="306" x2="68" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="78" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="78" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="77" y1="306" x2="77" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="80" y1="306" x2="80" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="90" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="90" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="89" y1="306" x2="89" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="92" y1="306" x2="92" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="102" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="102" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="101" y1="306" x2="101" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="104" y1="306" x2="104" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="114" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="114" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="113" y1="306" x2="113" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="116" y1="306" x2="116" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="126" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="126" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="125" y1="306" x2="125" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="128" y1="306" x2="128" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="138" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="138" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="137" y1="306" x2="137" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="140" y1="306" x2="140" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="150" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="150" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="149" y1="306" x2="149" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="152" y1="306" x2="152" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="162" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="162" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="161" y1="306" x2="161" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="164" y1="306" x2="164" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="174" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="174" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="173" y1="306" x2="173" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="176" y1="306" x2="176" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="186" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="186" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="185" y1="306" x2="185" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="188" y1="306" x2="188" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="198" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="198" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="197" y1="306" x2="197" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="200" y1="306" x2="200" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="210" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="210" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="209" y1="306" x2="209" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="212" y1="306" x2="212" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="222" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="222" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="221" y1="306" x2="221" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="224" y1="306" x2="224" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="234" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="234" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="233" y1="306" x2="233" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="236" y1="306" x2="236" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="246" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="246" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="245" y1="306" x2="245" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="248" y1="306" x2="248" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="258" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="258" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="257" y1="306" x2="257" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="260" y1="306" x2="260" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="270" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="270" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="269" y1="306" x2="269" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="272" y1="306" x2="272" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="282" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="282" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="281" y1="306" x2="281" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="284" y1="306" x2="284" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="294" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="294" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="293" y1="306" x2="293" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="296" y1="306" x2="296" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="306" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="306" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="305" y1="306" x2="305" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="308" y1="306" x2="308" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="318" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="318" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="317" y1="306" x2="317" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="320" y1="306" x2="320" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="330" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="330" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="329" y1="306" x2="329" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="332" y1="306" x2="332" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="342" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="342" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="341" y1="306" x2="341" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="344" y1="306" x2="344" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="354" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="354" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="353" y1="306" x2="353" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="356" y1="306" x2="356" y2="317" stroke="#418768" stroke-width="0.8"/>
+<ellipse cx="366" cy="303" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<ellipse cx="366" cy="320" rx="3" ry="3" fill="#c7ddd3" stroke="#418768" stroke-width="1.6"/>
+<line x1="365" y1="306" x2="365" y2="317" stroke="#418768" stroke-width="0.8"/>
+<line x1="368" y1="306" x2="368" y2="317" stroke="#418768" stroke-width="0.8"/>
+<rect x="88" y="288" width="77" height="45" rx="8" fill="#d4e5ef" stroke="#3e79a2" stroke-width="1.4"/>
+<text x="127" y="315" font-size="13" font-weight="400" fill="#243d4b" text-anchor="middle">ETS</text>
+<line x1="175" y1="310" x2="232" y2="310" stroke="#3e79a2" stroke-width="2"/>
+<path d="M225.70,313.04 L232,310 L225.70,306.96" fill="none" stroke="#3e79a2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="235" y="278" font-size="12" font-weight="400" fill="#243d4b" text-anchor="start">Son alıcı:</text>
+<text x="235" y="295" font-size="12" font-weight="700" fill="#243d4b" text-anchor="start">örn. nitrat</text>
+<text x="45" y="282" font-size="13" font-weight="400" fill="#3e79a2" text-anchor="start">e⁻</text>
+<line x1="52" y1="284" x2="86" y2="300" stroke="#3e79a2" stroke-width="2"/>
+<path d="M79.00,300.07 L86,300 L81.59,294.56" fill="none" stroke="#3e79a2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="320" y="289" width="21" height="44" rx="6" fill="#dbe9e0" stroke="#418768" stroke-width="1.4"/>
+<line x1="331" y1="267" x2="331" y2="353" stroke="#418768" stroke-width="2"/>
+<path d="M327.96,346.70 L331,353 L334.04,346.70" fill="none" stroke="#418768" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="255" y="377" font-size="12" font-weight="400" fill="#418768" text-anchor="start">ATP sentezi</text>
+<text x="16" y="427" font-size="11" font-weight="400" fill="#60737c" text-anchor="start">O₂ yokluğu, ETS’nin de bulunmadığını göstermez.</text>
+</svg>

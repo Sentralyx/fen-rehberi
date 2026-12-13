@@ -1,27 +1,36 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE svg
-  PUBLIC '-//W3C//DTD SVG 1.0//EN'
-  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
-<svg width="1000" height="500" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink"><title>Nernst modeli: E ve log Q</title><desc>25 °C, n=2 ve E°=1,10 V. Öğretici ideal model.</desc>
-	<title>...</title>
-	<desc>...</desc>
-	<clipPath id="clip">
-		<rect x="0" y="0" width="1000" height="500"/>
-	</clipPath>
-	<g id="group" transform="scale(1,-1) translate(0,-500)" style="clip-path: url(#clip)">
-		<g transform="">
-			<rect x="0" y="0" width="1000" height="500" rx="14" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
-			<text x="30" y="458" style="font-family: Arial; font-size: 26px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,916) scale(1,-1)">Nernst modeli: E ve log Q</text>
-			<text x="35" y="340" style="font-family: Arial; font-size: 20px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,680) scale(1,-1)">log Q = −2</text>
-			<rect x="340" y="328" width="480.0" height="35" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,46%,41%); fill-rule: evenodd;"/>
-			<text x="830.0" y="335" style="font-family: Arial; font-size: 20px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,670) scale(1,-1)">1,1592 V</text>
-			<text x="35" y="250" style="font-family: Arial; font-size: 20px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,500) scale(1,-1)">log Q = 0</text>
-			<rect x="340" y="238" width="455.4865424430642" height="35" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,34%,64%); fill-rule: evenodd;"/>
-			<text x="805.4865424430642" y="245" style="font-family: Arial; font-size: 20px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,490) scale(1,-1)">1,1 V</text>
-			<text x="35" y="160" style="font-family: Arial; font-size: 20px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,320) scale(1,-1)">log Q = 2</text>
-			<rect x="340" y="148" width="430.9730848861284" height="35" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,46%,41%); fill-rule: evenodd;"/>
-			<text x="780.9730848861284" y="155" style="font-family: Arial; font-size: 20px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,310) scale(1,-1)">1,0408 V</text>
-			<text x="35" y="70" style="font-family: Arial; font-size: 20px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,140) scale(1,-1)">25 °C, n=2 ve E°=1,10 V. Öğretici ideal model.</text>
-		</g>
-	</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="390" viewBox="0 0 400 390" role="img" aria-labelledby="t d" font-family="Segoe UI,Arial,sans-serif">
+<title id="t">Nernst: E ile log Q ilişkisi</title><desc id="d">25 °C, n=2 ve E°=1,10 V için E=1,10−0,0296 log Q. Mevcut üç değer: log Q −2’de 1,1592 V, 0’da 1,1000 V, 2’de 1,0408 V.</desc>
+<rect width="400" height="390" rx="12" fill="#fafcfb"/>
+<text x="15" y="28" font-size="16" font-weight="700" fill="#263e4b" text-anchor="start">Nernst: E ile log Q ilişkisi</text>
+<text x="59" y="62" font-size="13" font-weight="700" fill="#263e4b" text-anchor="start">E / V</text>
+<line x1="65" y1="284" x2="65" y2="74" stroke="#263e4b" stroke-width="2"/>
+<path d="M68.04 80.30 L65 74 L61.96 80.30" fill="none" stroke="#263e4b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="65" y1="280" x2="371" y2="280" stroke="#263e4b" stroke-width="2"/>
+<path d="M364.70 283.04 L371 280 L364.70 276.96" fill="none" stroke="#263e4b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="60" y1="279.99999999999994" x2="65" y2="279.99999999999994" stroke="#263e4b" stroke-width="1.6"/>
+<text x="54" y="283.99999999999994" font-size="11" font-weight="400" fill="#263e4b" text-anchor="end">1,00</text>
+<line x1="60" y1="229.99999999999991" x2="65" y2="229.99999999999991" stroke="#263e4b" stroke-width="1.6"/>
+<text x="54" y="233.99999999999991" font-size="11" font-weight="400" fill="#263e4b" text-anchor="end">1,05</text>
+<line x1="60" y1="179.9999999999999" x2="65" y2="179.9999999999999" stroke="#263e4b" stroke-width="1.6"/>
+<text x="54" y="183.9999999999999" font-size="11" font-weight="400" fill="#263e4b" text-anchor="end">1,10</text>
+<line x1="60" y1="130.00000000000006" x2="65" y2="130.00000000000006" stroke="#263e4b" stroke-width="1.6"/>
+<text x="54" y="134.00000000000006" font-size="11" font-weight="400" fill="#263e4b" text-anchor="end">1,15</text>
+<line x1="60" y1="80.0" x2="65" y2="80.0" stroke="#263e4b" stroke-width="1.6"/>
+<text x="54" y="84.0" font-size="11" font-weight="400" fill="#263e4b" text-anchor="end">1,20</text>
+<path d="M90 120.8 L210 180 L330 239.2" fill="none" stroke="#3d78a0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="90" cy="120.79999999999995" r="4" fill="#3d78a0" stroke="#3d78a0" stroke-width="1.4"/>
+<line x1="90" y1="280" x2="90" y2="120.79999999999995" stroke="#bac6cc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="90" y="306" font-size="12" font-weight="400" fill="#263e4b" text-anchor="middle">-2</text>
+<text x="90" y="107.79999999999995" font-size="12" font-weight="400" fill="#3d78a0" text-anchor="middle">1,1592</text>
+<circle cx="210" cy="179.9999999999999" r="4" fill="#3d78a0" stroke="#3d78a0" stroke-width="1.4"/>
+<line x1="210" y1="280" x2="210" y2="179.9999999999999" stroke="#bac6cc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="210" y="306" font-size="12" font-weight="400" fill="#263e4b" text-anchor="middle">0</text>
+<text x="210" y="166.9999999999999" font-size="12" font-weight="400" fill="#3d78a0" text-anchor="middle">1,1000</text>
+<circle cx="330" cy="239.20000000000002" r="4" fill="#3d78a0" stroke="#3d78a0" stroke-width="1.4"/>
+<line x1="330" y1="280" x2="330" y2="239.20000000000002" stroke="#bac6cc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="330" y="306" font-size="12" font-weight="400" fill="#263e4b" text-anchor="middle">2</text>
+<text x="330" y="226.20000000000002" font-size="12" font-weight="400" fill="#3d78a0" text-anchor="middle">1,0408</text>
+<text x="350" y="340" font-size="12" font-weight="400" fill="#263e4b" text-anchor="middle">log Q</text>
+<text x="200" y="361" font-size="14" font-weight="700" fill="#263e4b" text-anchor="middle">E = 1,10 − 0,0296 log Q</text>
+<text x="15" y="376" font-size="11" font-weight="400" fill="#61737d" text-anchor="start">25 °C · n = 2 · log Q boyutsuzdur.</text>
 </svg>

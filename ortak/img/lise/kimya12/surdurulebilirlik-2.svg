@@ -1,24 +1,19 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE svg
-  PUBLIC '-//W3C//DTD SVG 1.0//EN'
-  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
-<svg width="1000" height="500" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink"><title>Aynı modelde iki farklı oran</title><desc>200 g girdiden 120 g teorik ürün, 90 g gerçek ürün: paydalar farklıdır.</desc>
-	<title>...</title>
-	<desc>...</desc>
-	<clipPath id="clip">
-		<rect x="0" y="0" width="1000" height="500"/>
-	</clipPath>
-	<g id="group" transform="scale(1,-1) translate(0,-500)" style="clip-path: url(#clip)">
-		<g transform="">
-			<rect x="0" y="0" width="1000" height="500" rx="14" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
-			<text x="30" y="458" style="font-family: Arial; font-size: 26px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,916) scale(1,-1)">Aynı modelde iki farklı oran</text>
-			<text x="35" y="340" style="font-family: Arial; font-size: 20px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,680) scale(1,-1)">Atom ekonomisi</text>
-			<rect x="340" y="328" width="384.0" height="35" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,46%,41%); fill-rule: evenodd;"/>
-			<text x="734.0" y="335" style="font-family: Arial; font-size: 20px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,670) scale(1,-1)">60 %</text>
-			<text x="35" y="250" style="font-family: Arial; font-size: 20px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,500) scale(1,-1)">Yüzde verim</text>
-			<rect x="340" y="238" width="480.0" height="35" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,34%,64%); fill-rule: evenodd;"/>
-			<text x="830.0" y="245" style="font-family: Arial; font-size: 20px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,490) scale(1,-1)">75 %</text>
-			<text x="35" y="70" style="font-family: Arial; font-size: 20px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,140) scale(1,-1)">200 g girdiden 120 g teorik ürün, 90 g gerçek ürün: paydalar farklıdır.</text>
-		</g>
-	</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="370" viewBox="0 0 400 370" role="img" aria-labelledby="t d" font-family="Segoe UI,Arial,sans-serif">
+<title id="t">Atom ekonomisi ile verimin paydaları</title><desc id="d">Mevcut modelde 200 g stoikiometrik girdiden 120 g teorik hedef ürün, 90 g gerçek hedef ürün elde edilir. Atom ekonomisi 120/200=%60, verim 90/120=%75’tir.</desc>
+<rect width="400" height="370" rx="12" fill="#fafcfb"/>
+<text x="15" y="28" font-size="16" font-weight="700" fill="#263e4b" text-anchor="start">Atom ekonomisi ile verimin paydaları</text>
+<rect x="32" y="87" width="320" height="36" rx="0" fill="#d7e3eb" stroke="#3d78a0" stroke-width="1.4"/>
+<text x="192" y="77" font-size="14" font-weight="700" fill="#263e4b" text-anchor="middle">200 g stoikiometrik giren</text>
+<line x1="128" y1="130" x2="128" y2="163" stroke="#3d78a0" stroke-width="2"/>
+<path d="M124.96 156.70 L128 163 L131.04 156.70" fill="none" stroke="#3d78a0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="287" y1="130" x2="287" y2="163" stroke="#b45643" stroke-width="2"/>
+<path d="M283.96 156.70 L287 163 L290.04 156.70" fill="none" stroke="#b45643" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="180" width="192" height="36" rx="0" fill="#dce9dc" stroke="#4b876b" stroke-width="1.4"/>
+<rect x="224" y="180" width="128" height="36" rx="0" fill="#ecd9cd" stroke="#b45643" stroke-width="1.4"/>
+<text x="128" y="240" font-size="12" font-weight="400" fill="#263e4b" text-anchor="middle">120 g hedef ürün</text>
+<text x="290" y="263" font-size="12" font-weight="400" fill="#263e4b" text-anchor="middle">80 g diğer ürün</text>
+<rect x="32" y="284" width="144" height="24" rx="0" fill="#a6c6aa" stroke="#4b876b" stroke-width="1.4"/>
+<text x="205" y="302" font-size="12" font-weight="400" fill="#263e4b" text-anchor="start">90 g gerçek ürün</text>
+<text x="200" y="334" font-size="14" font-weight="700" fill="#263e4b" text-anchor="middle">120/200 = %60  ·  90/120 = %75</text>
+<text x="15" y="356" font-size="11" font-weight="400" fill="#61737d" text-anchor="start">Şerit uzunlukları aynı kütle ölçeğinde: 1,6 px/g.</text>
 </svg>

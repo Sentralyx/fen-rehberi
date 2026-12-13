@@ -1,25 +1,32 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE svg
-  PUBLIC '-//W3C//DTD SVG 1.0//EN'
-  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
-<svg width="1000" height="500" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink"><title>Kimyasallardan Elektrik Üretimi: kavramları birlikte okuma</title><desc>Paneller konuya ait ayrı bağlantıları gösterir; tek bir ardışık reaksiyon olarak okunmaz.</desc>
-	<title>...</title>
-	<desc>...</desc>
-	<clipPath id="clip">
-		<rect x="0" y="0" width="1000" height="500"/>
-	</clipPath>
-	<g id="group" transform="scale(1,-1) translate(0,-500)" style="clip-path: url(#clip)">
-		<g transform="">
-			<rect x="0" y="0" width="1000" height="500" rx="14" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
-			<text x="30" y="458" style="font-family: Arial; font-size: 26px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,916) scale(1,-1)">Kimyasallardan Elektrik Üretimi: kavramları birlikte okuma</text>
-			<rect x="30" y="320" width="940" height="70" rx="10" ry="0" style="stroke: rgb(3%,46%,41%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="52" y="352" style="font-family: Arial; font-size: 23px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,704) scale(1,-1)">1. Gerilim V: enerji / yük</text>
-			<rect x="30" y="235" width="940" height="70" rx="10" ry="0" style="stroke: rgb(3%,46%,41%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="52" y="267" style="font-family: Arial; font-size: 23px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,534) scale(1,-1)">2. Kapasite Ah: toplam yük</text>
-			<rect x="30" y="150" width="940" height="70" rx="10" ry="0" style="stroke: rgb(3%,46%,41%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="52" y="182" style="font-family: Arial; font-size: 23px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,364) scale(1,-1)">3. Enerji Wh ≈ V × Ah</text>
-			<rect x="30" y="65" width="940" height="70" rx="10" ry="0" style="stroke: rgb(3%,46%,41%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="52" y="97" style="font-family: Arial; font-size: 23px;fill: rgb(9%,19%,30%); stroke:none;" transform="translate(0,194) scale(1,-1)">4. Süre h ≈ Ah / akım A</text>
-		</g>
-	</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="375" viewBox="0 0 400 375" role="img" aria-labelledby="t d" font-family="Segoe UI,Arial,sans-serif">
+<title id="t">Pilde seri ve paralel bağlantı</title><desc id="d">İki özdeş ideal hücre seri bağlandığında gerilimler toplanır, kapasite tek hücre kadardır. Paralelde gerilim değişmez, kapasiteler toplanır.</desc>
+<rect width="400" height="375" rx="12" fill="#fafcfb"/>
+<text x="15" y="28" font-size="16" font-weight="700" fill="#263e4b" text-anchor="start">Pilde seri ve paralel bağlantı</text>
+<text x="20" y="64" font-size="14" font-weight="700" fill="#263e4b" text-anchor="start">Seri</text>
+<rect x="55" y="88" width="62" height="36" rx="5" fill="#e5edf1" stroke="#3d78a0" stroke-width="1.4"/>
+<rect x="117" y="99" width="5" height="13" rx="0" fill="#3d78a0" stroke="#3d78a0" stroke-width="1.4"/>
+<text x="66" y="112" font-size="15" font-weight="400" fill="#263e4b" text-anchor="start">−</text>
+<text x="100" y="112" font-size="15" font-weight="400" fill="#263e4b" text-anchor="start">+</text>
+<rect x="228" y="88" width="62" height="36" rx="5" fill="#e5edf1" stroke="#3d78a0" stroke-width="1.4"/>
+<rect x="290" y="99" width="5" height="13" rx="0" fill="#3d78a0" stroke="#3d78a0" stroke-width="1.4"/>
+<text x="239" y="112" font-size="15" font-weight="400" fill="#263e4b" text-anchor="start">−</text>
+<text x="273" y="112" font-size="15" font-weight="400" fill="#263e4b" text-anchor="start">+</text>
+<line x1="122" y1="106" x2="228" y2="106" stroke="#263e4b" stroke-width="1.6"/>
+<line x1="55" y1="106" x2="25" y2="106" stroke="#263e4b" stroke-width="1.6"/>
+<line x1="295" y1="106" x2="374" y2="106" stroke="#263e4b" stroke-width="1.6"/>
+<text x="200" y="153" font-size="14" font-weight="400" fill="#263e4b" text-anchor="middle">Gerilim: 2V · kapasite: Q</text>
+<text x="20" y="202" font-size="14" font-weight="700" fill="#263e4b" text-anchor="start">Paralel</text>
+<rect x="162" y="218" width="62" height="36" rx="5" fill="#e5edf1" stroke="#3d78a0" stroke-width="1.4"/>
+<rect x="224" y="229" width="5" height="13" rx="0" fill="#3d78a0" stroke="#3d78a0" stroke-width="1.4"/>
+<text x="173" y="242" font-size="15" font-weight="400" fill="#263e4b" text-anchor="start">−</text>
+<text x="207" y="242" font-size="15" font-weight="400" fill="#263e4b" text-anchor="start">+</text>
+<rect x="162" y="286" width="62" height="36" rx="5" fill="#e5edf1" stroke="#3d78a0" stroke-width="1.4"/>
+<rect x="224" y="297" width="5" height="13" rx="0" fill="#3d78a0" stroke="#3d78a0" stroke-width="1.4"/>
+<text x="173" y="310" font-size="15" font-weight="400" fill="#263e4b" text-anchor="start">−</text>
+<text x="207" y="310" font-size="15" font-weight="400" fill="#263e4b" text-anchor="start">+</text>
+<path d="M162 236 L90 236 L90 304 L162 304 M229 236 L306 236 L306 304 L229 304" fill="none" stroke="#263e4b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="90" y1="269" x2="40" y2="269" stroke="#263e4b" stroke-width="1.6"/>
+<line x1="306" y1="269" x2="360" y2="269" stroke="#263e4b" stroke-width="1.6"/>
+<text x="200" y="347" font-size="14" font-weight="400" fill="#263e4b" text-anchor="middle">Gerilim: V · kapasite: 2Q</text>
+<text x="15" y="361" font-size="11" font-weight="400" fill="#61737d" text-anchor="start">Her özdeş hücre: V gerilim, Q yük kapasitesi.</text>
 </svg>
