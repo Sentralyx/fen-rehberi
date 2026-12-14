@@ -1,0 +1,24 @@
+/* Only grade-7 din-kulturu topic cards on the two entry pages. */
+.sk-izgara .sk.sk-complete7-din-kulturu {
+  --complete6-gorsel-genislik: min(46cqw, 172.5px);
+}
+
+.sk-izgara .sk.sk-complete7-din-kulturu .sk-yazi {
+  max-width: calc(100cqw - var(--complete6-gorsel-genislik) - 80px);
+}
+
+.sk-izgara .sk.sk-complete7-din-kulturu .sk-simge > img {
+  width: var(--complete6-gorsel-genislik);
+  max-width: none;
+  height: 147.2px;
+  right: 50px;
+  object-fit: contain;
+  border-radius: 0;
+  transform: none;
+}
+
+@container (max-width: 360px) {
+  .sk-izgara .sk.sk-complete7-din-kulturu {
+    --complete6-gorsel-genislik: min(41.4cqw, 172.5px);
+  }
+}
