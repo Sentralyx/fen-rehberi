@@ -156,6 +156,76 @@
   });
 })();
 
+// ARAMA (15.12.2026): sayfa başlıklarında arar; dizin ilk açılışta yüklenir (ortak/js/arama-dizini.json)
+(function () {
+  var dugme = document.querySelector(".ara-dugme");
+  if (!dugme) return;
+  var dizin = null, kutu = null, girdi, liste, secili = -1;
+  function sade(m) {
+    return m.toLocaleLowerCase("tr").replace(/ı/g, "i").replace(/ş/g, "s").replace(/ğ/g, "g")
+      .replace(/ü/g, "u").replace(/ö/g, "o").replace(/ç/g, "c").replace(/[â]/g, "a").replace(/[î]/g, "i").replace(/[û]/g, "u");
+  }
+  function ciz() {
+    var kelimeler = sade(girdi.value).split(/\s+/).filter(Boolean);
+    liste.innerHTML = ""; secili = -1;
+    if (!dizin) { liste.innerHTML = '<li class="ara-bos">Yükleniyor…</li>'; return; }
+    if (!kelimeler.length) return;
+    var bulunan = [];
+    for (var i = 0; i < dizin.length && bulunan.length < 300; i++) {
+      var ad = dizin[i][2], tamam = true, puan = 0;
+      for (var k = 0; k < kelimeler.length; k++) {
+        var yer = ad.indexOf(kelimeler[k]);
+        if (yer < 0) { tamam = false; break; }
+        puan += yer === 0 || ad.charAt(yer - 1) === " " ? 0 : 1;
+      }
+      if (tamam) bulunan.push([puan, dizin[i]]);
+    }
+    bulunan.sort(function (a, b) { return a[0] - b[0]; });
+    if (!bulunan.length) { liste.innerHTML = '<li class="ara-bos">Sonuç bulunamadı.</li>'; return; }
+    bulunan.slice(0, 30).forEach(function (b) {
+      var li = document.createElement("li"), a = document.createElement("a");
+      a.href = b[1][0]; a.textContent = b[1][1]; li.appendChild(a); liste.appendChild(li);
+    });
+  }
+  function isaretle(yon) {
+    var ogeler = liste.querySelectorAll("li:not(.ara-bos)");
+    if (!ogeler.length) return;
+    if (secili >= 0) ogeler[secili].classList.remove("ara-secili");
+    secili = (secili + yon + ogeler.length) % ogeler.length;
+    ogeler[secili].classList.add("ara-secili");
+    ogeler[secili].scrollIntoView({ block: "nearest" });
+  }
+  function ac() {
+    if (!kutu) {
+      kutu = document.createElement("dialog"); kutu.className = "ara-kutu";
+      kutu.setAttribute("aria-label", "Sitede ara");
+      kutu.innerHTML = '<form method="dialog"><input type="search" placeholder="Ders, konu veya test adı yazın" aria-label="Ara" autocomplete="off"><button class="ara-kapat" type="submit">Kapat</button></form><ul></ul>';
+      document.body.appendChild(kutu);
+      girdi = kutu.querySelector("input"); liste = kutu.querySelector("ul");
+      girdi.addEventListener("input", ciz);
+      girdi.addEventListener("keydown", function (o) {
+        if (o.key === "ArrowDown") { o.preventDefault(); isaretle(1); }
+        else if (o.key === "ArrowUp") { o.preventDefault(); isaretle(-1); }
+        else if (o.key === "Enter") {
+          o.preventDefault();
+          var a = liste.querySelector(secili >= 0 ? "li.ara-secili a" : "li a");
+          if (a) window.location.href = a.href;
+        }
+      });
+      kutu.addEventListener("click", function (o) { if (o.target === kutu) kutu.close(); });
+      fetch("/ortak/js/arama-dizini.json").then(function (r) { return r.json(); }).then(function (v) {
+        dizin = v.map(function (s) { return [s[0], s[1], sade(s[1])]; }); ciz();
+      }).catch(function () { liste.innerHTML = '<li class="ara-bos">Arama şu an açılamadı.</li>'; });
+    }
+    kutu.showModal(); girdi.focus(); girdi.select();
+  }
+  dugme.addEventListener("click", ac);
+  document.addEventListener("keydown", function (o) {
+    var h = document.activeElement && document.activeElement.tagName;
+    if (o.key === "/" && h !== "INPUT" && h !== "TEXTAREA") { o.preventDefault(); ac(); }
+  });
+})();
+
 // Merkezi arka plan: sayfanın adresinden en özel tanımı seçer. Kaynak: fen-araclar/arkaplan/
 (function () {
   var TANIM = {"kpss": {"g": {"masaustu": "/ortak/img/arkaplan/kahraman/kpss.webp?v=a4225d71"}, "karartma": 0, "konum": "46% center"}, "lise": {"g": {"masaustu": "/ortak/img/arkaplan/kahraman/lise.webp?v=2aaf79db"}, "karartma": 0, "konum": "42% center"}, "platform": {"g": {"masaustu": "/ortak/img/arkaplan/platform/masaustu.webp?v=15780db7", "mobil": "/ortak/img/arkaplan/platform/mobil.webp?v=ea42328c"}, "karartma": 0, "konum": "12% top"}, "yks": {"g": {"masaustu": "/ortak/img/arkaplan/kahraman/yks.webp?v=929be395"}, "karartma": 0, "konum": "46% center"}};

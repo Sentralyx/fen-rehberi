@@ -504,6 +504,21 @@ body.y-kampus .alt, body.y-ortaokul .alt, body.y-kesif .alt { margin-top: 0; pos
   body .alt li { break-inside: avoid; }
 }
 
+/* ARAMA (15.12.2026): üst çubukta tek düğme; pencere site.js ile açılır */
+.yust .ara-dugme { display: inline-flex; align-items: center; gap: 6px; flex: none; cursor: pointer; background: transparent; color: #fff; border: 1px solid rgba(255, 255, 255, .35); border-radius: 99px; padding: 7px 12px; font: inherit; font-weight: 800; font-size: .88rem; line-height: 1.2; }
+.yust .ara-dugme:hover { background: rgba(255, 255, 255, .14); }
+@media (max-width: 640px) { .yust .ara-dugme span { display: none; } .yust .ara-dugme { padding: 8px; } }
+dialog.ara-kutu { border: 0; border-radius: 16px; padding: 0; width: min(560px, calc(100vw - 24px)); max-height: 80vh; margin: 10vh auto auto; box-shadow: 0 20px 60px rgba(15, 23, 42, .35); color: #1e293b; background: #fff; }
+dialog.ara-kutu::backdrop { background: rgba(15, 23, 42, .55); }
+.ara-kutu form { display: flex; gap: 8px; padding: 14px; border-bottom: 1px solid #e2e8f0; }
+.ara-kutu input[type=search] { flex: 1; min-width: 0; font: inherit; font-size: 1rem; padding: 10px 14px; border: 2px solid #cbd5e1; border-radius: 12px; }
+.ara-kutu input[type=search]:focus { outline: none; border-color: #0e7ea8; }
+.ara-kutu .ara-kapat { cursor: pointer; border: 0; background: #f1f5f9; border-radius: 12px; padding: 0 14px; font: inherit; font-weight: 800; color: #334155; }
+.ara-kutu ul { list-style: none; margin: 0; padding: 6px; overflow-y: auto; max-height: calc(80vh - 80px); }
+.ara-kutu li a { display: block; padding: 10px 12px; border-radius: 10px; color: #1e293b; text-decoration: none; font-weight: 700; }
+.ara-kutu li a:hover, .ara-kutu li a:focus, .ara-kutu li.ara-secili a { background: #e8f4fa; outline: none; }
+.ara-kutu .ara-bos { padding: 14px; color: #64748b; font-size: .95rem; }
+
 /* ===== Merkezi arka plan. Kurallar yalnız görsel başarıyla yüklenince (html.ap-var) işler. ===== */
 .ap-katman { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; height: 100lvh; z-index: -1; overflow: hidden; pointer-events: none; transition: opacity .35s; }
 .ap-resim, .ap-ortu { position: absolute; top: 0; right: 0; bottom: 0; left: 0; }
