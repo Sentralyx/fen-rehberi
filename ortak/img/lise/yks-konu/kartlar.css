@@ -1,0 +1,13 @@
+/* Same placement as the 17 YKS course covers; only approved topic cards. */
+.sk-izgara .sk.sk-yks-konu-kapak {
+  --yks-resim-w:min(46cqw,172.5px);
+  background:linear-gradient(120deg,var(--k1),var(--k2));
+  box-shadow:0 8px 18px rgba(12,28,75,.2),inset 0 0 0 2px rgba(255,255,255,.18);
+}
+.sk-izgara .sk.sk-yks-konu-kapak .sk-yazi { max-width:calc(100cqw - var(--yks-resim-w) - 76px); }
+.sk-izgara .sk.sk-yks-konu-kapak .sk-simge > .sk-yks-konu-resim {
+  width:var(--yks-resim-w);max-width:none;height:147.2px;max-height:none;right:50px;
+  object-fit:contain;border-radius:0;transform:none;filter:none;mix-blend-mode:normal;
+  -webkit-mask-image:none;mask-image:none;
+}
+@container(max-width:360px){.sk-izgara .sk.sk-yks-konu-kapak { --yks-resim-w:min(41.4cqw,172.5px); }}
