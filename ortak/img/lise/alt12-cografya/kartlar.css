@@ -1,0 +1,14 @@
+/* Yalnız 12. sınıf Coğrafya alt konu ve değerlendirme kartları. */
+.sk-izgara .sk.sk-lise12-cografya-alt { --alt12-w:148px;container-type:inline-size; }
+.sk-izgara .sk.sk-lise12-cografya-alt .sk-yazi { max-width:calc(100cqw - var(--alt12-w) - 44px); }
+.sk-izgara .sk.sk-lise12-cografya-alt .sk-simge > .sk-alt12-resim { width:var(--alt12-w);max-width:none;height:140px;max-height:none;right:48px;object-fit:contain;border-radius:0;transform:none;filter:none;mix-blend-mode:normal; }
+@media(max-width:600px){
+  .sk-izgara .sk.sk-lise12-cografya-alt { --alt12-w:108px; }
+  .sk-izgara .sk.sk-lise12-cografya-alt .sk-yazi { max-width:calc(100cqw - var(--alt12-w) - 32px); }
+  .sk-izgara .sk.sk-lise12-cografya-alt .sk-yazi b { font-size:1rem;line-height:1.18; }
+  .sk-izgara .sk.sk-lise12-cografya-alt .sk-simge > .sk-alt12-resim { right:36px;height:130px; }
+}
+
+@media(min-width:1100px){
+  .k-panel .sk-izgara.sk-konu:not(.sk-dersler):has(> li:nth-child(4):last-child):has(.sk-lise12-cografya-alt) { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
