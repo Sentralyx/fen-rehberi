@@ -50,7 +50,7 @@
   var DERSLER = { fen: "Fen", matematik: "Matematik", "sosyal-bilgiler": "Sosyal Bilgiler", turkce: "Türkçe",
     ingilizce: "İngilizce", "din-kulturu": "Din Kültürü", "inkilap-tarihi": "İnkılap Tarihi" };
   try {
-    if (baslik && document.getElementById("test")) {
+    if (baslik && document.body.classList.contains("y-konu")) {   // bütün bölümlerin konu sayfaları
       window.localStorage.setItem(ANAHTAR, JSON.stringify(
         { yol: yol, ad: baslik.textContent.trim(), yer: baslik.getAttribute("data-yer") || "" }));
     }

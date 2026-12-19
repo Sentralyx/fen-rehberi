@@ -43,6 +43,12 @@ body main.k-sahne { max-width: none; width: auto; margin: 0; padding: 0 0 26px; 
 .k-etiket::before { content: ""; width: 7px; height: 21px; border-radius: 6px; background: var(--k-vurgu); }
 .k-aciklama { margin: -6px 4px 10px; font-size: .9rem; font-weight: 700; color: #475569; }
 .k-sahne .os-grup { margin: 18px 4px 10px; color: var(--k-yazi); }
+/* Ara başlıklar sırayla farklı renk alır */
+.k-sahne .os-grup:nth-of-type(4n+1) { color: #1d4ed8; }
+.k-sahne .os-grup:nth-of-type(4n+2) { color: #b45309; }
+.k-sahne .os-grup:nth-of-type(4n+3) { color: #0f766e; }
+.k-sahne .os-grup:nth-of-type(4n+4) { color: #7c3aed; }
+.k-sahne .os-grup::before { background: currentColor; }
 
 /* --- Kart yerleşimi: bütün bölümlerde aynı sütun düzeni (ders kartları ayrıca sinif5.css'te) --- */
 .k-panel .sk-izgara:not(.sk-dersler) { grid-template-columns: minmax(0, 1fr); }
@@ -74,6 +80,9 @@ body main.k-sahne { max-width: none; width: auto; margin: 0; padding: 0 0 26px; 
 @media (min-width: 980px) {
   .k-panel .sk-izgara:not(.sk-dersler) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .k-panel .sk-izgara:not(.sk-dersler):has(> li:nth-child(4):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .k-panel .sk-izgara:not(.sk-dersler):has(> li:only-child) { grid-template-columns: calc((100% - 32px) / 3); justify-content: center; }
+  /* İki kartlık grup ortada durur; kart genişliği üç sütunluk düzendekiyle aynı */
+  .k-panel .sk-izgara:not(.sk-dersler):has(> li:nth-child(2):last-child) { grid-template-columns: repeat(2, calc((100% - 32px) / 3)); justify-content: center; }
 }
 @media (min-width: 1100px) {
   .k-sahne .k-karsilama { margin-right: 18%; }
