@@ -1,4 +1,4 @@
-// Takım Yarışması ve Çarkıfelek – akıllı tahtada 2-4 takımlı soru yarışması (ortaokul ünite soruları)
+// Takım Yarışması ve Çarkıfelek – akıllı tahtada 2-4 takımlı soru yarışması (5-8. sınıf, bütün dersler)
 // Kip sayfa adresinden belirlenir: /carkifelek/ -> çark, diğerleri -> takım yarışması
 (function () {
   'use strict';
@@ -15,26 +15,41 @@
     { t: 'puan', v: 250, renk: '#b45309' }
   ];
 
-  var ayar = { sinif: '5', uniteler: [], takim: 2, adlar: RENKLER.map(function (r) { return r.ad; }), adet: 5, sure: 30, calma: true, ses: true, surpriz: true };
+  // [kimlik, ad, sınıflar] — kimlikler oyun_yarisma.py DIGER_DERSLER ile aynı olmalı
+  var DERSLER = [
+    ['fen', '🔬 Fen Bilimleri', '5678'], ['matematik', '🔢 Matematik', '5678'], ['turkce', '📖 Türkçe', '5678'],
+    ['ingilizce', '🔤 İngilizce', '5678'], ['sosyal-bilgiler', '🌍 Sosyal Bilgiler', '567'], ['inkilap-tarihi', '🏛️ İnkılap Tarihi', '8'],
+    ['din-kulturu', '🕌 Din Kültürü', '5678'], ['bilisim-teknolojileri-ve-yazilim', '💻 Bilişim', '56'], ['teknoloji-ve-tasarim', '🛠️ Teknoloji ve Tasarım', '78']
+  ];
+  function dersBul(k) { return DERSLER.filter(function (d) { return d[0] === k; })[0]; }
+  function dersDuzelt() {
+    var d = dersBul(ayar.ders);
+    if (!d) { d = DERSLER[0]; ayar.ders = d[0]; ayar.uniteler = []; }
+    if (d[2].indexOf(ayar.sinif) < 0) { ayar.sinif = d[2].charAt(0); ayar.uniteler = []; }
+  }
+
+  var ayar = { ders: 'fen', sinif: '5', uniteler: [], takim: 2, adlar: RENKLER.map(function (r) { return r.ad; }), adet: 5, sure: 30, calma: true, ses: true, surpriz: true };
   try {
     var eski = JSON.parse(localStorage.getItem(KAYIT) || 'null');
     if (eski) Object.keys(ayar).forEach(function (k) { if (eski[k] !== undefined) ayar[k] = eski[k]; });
   } catch (x) {}
-  // Bağlantıyla ön seçim: ?sinif=7&unite=2,3
+  // Bağlantıyla ön seçim: ?ders=matematik&sinif=7&unite=2,3 (ders yoksa Fen)
   var adres = new URLSearchParams(window.location.search);
   if (['5', '6', '7', '8'].indexOf(adres.get('sinif')) >= 0) {
+    ayar.ders = adres.get('ders') || 'fen';
     ayar.sinif = adres.get('sinif');
     ayar.uniteler = (adres.get('unite') || '').split(',').map(Number).filter(Boolean);
   }
   function kaydet() { try { localStorage.setItem(KAYIT, JSON.stringify(ayar)); } catch (x) {} }
 
   var onbellek = {};
-  function veriAl(sinif) {
-    if (onbellek[sinif]) return Promise.resolve(onbellek[sinif]);
-    return fetch('/ortak/veri/yarisma-' + sinif + '.json').then(function (r) {
+  function veriAl(ders, sinif) {
+    var ad = (ders === 'fen' ? '' : ders + '-') + sinif;
+    if (onbellek[ad]) return Promise.resolve(onbellek[ad]);
+    return fetch('/ortak/veri/yarisma-' + ad + '.json').then(function (r) {
       if (!r.ok) throw new Error('yok');
       return r.json();
-    }).then(function (v) { onbellek[sinif] = v; return v; });
+    }).then(function (v) { onbellek[ad] = v; return v; });
   }
 
   function e(tag, attrs, ic) {
@@ -43,6 +58,8 @@
     if (ic !== undefined) n.textContent = ic;
     return n;
   }
+  // html: sayfalardaki kesir/şekil gibi biçimli sorular (kendi ürettiğimiz içerik)
+  function icerik(n, metin, html) { if (html) n.innerHTML = metin; else n.textContent = metin; return n; }
   function dugme(sinif, metin, is) {
     var b = e('button', { type: 'button', class: sinif }, metin);
     b.addEventListener('click', is);
@@ -85,6 +102,8 @@
   /* ---------- Ayar ekranı ---------- */
   function ayarEkrani() {
     saatDurdur(); oyun = null; tusIsi = {};
+    dersDuzelt();
+    var konuAdi = ayar.ders === 'fen' ? 'Üniteler' : 'Konular';
     kok.innerHTML = '';
     var kutu = e('div', { class: 'ys-ayar' });
     kok.appendChild(kutu);
@@ -104,15 +123,17 @@
     }
     function yenile() { kaydet(); ayarEkrani(); }
 
-    kutu.appendChild(secimSatiri('1. Sınıf', [['5', '5. Sınıf'], ['6', '6. Sınıf'], ['7', '7. Sınıf'], ['8', '8. Sınıf']], ayar.sinif, function (v) { if (v !== ayar.sinif) { ayar.sinif = v; ayar.uniteler = []; } yenile(); }));
+    kutu.appendChild(secimSatiri('1. Ders', DERSLER.map(function (d) { return [d[0], d[1]]; }), ayar.ders, function (v) { if (v !== ayar.ders) { ayar.ders = v; ayar.uniteler = []; } yenile(); }));
+    var siniflar = dersBul(ayar.ders)[2].split('').map(function (n) { return [n, n + '. Sınıf']; });
+    kutu.appendChild(secimSatiri('2. Sınıf', siniflar, ayar.sinif, function (v) { if (v !== ayar.sinif) { ayar.sinif = v; ayar.uniteler = []; } yenile(); }));
 
     var us = e('div', { class: 'ys-satir' });
-    us.appendChild(e('strong', {}, '2. Üniteler (bir ya da daha fazla)'));
-    var uList = e('div', { class: 'ys-uniteler' }, 'Üniteler yükleniyor…');
+    us.appendChild(e('strong', {}, '3. ' + konuAdi + ' (bir ya da daha fazla)'));
+    var uList = e('div', { class: 'ys-uniteler' }, konuAdi + ' yükleniyor…');
     us.appendChild(uList);
     kutu.appendChild(us);
 
-    kutu.appendChild(secimSatiri('3. Takım sayısı', [[2, '2'], [3, '3'], [4, '4']], ayar.takim, function (v) { ayar.takim = v; yenile(); }));
+    kutu.appendChild(secimSatiri('4. Takım sayısı', [[2, '2'], [3, '3'], [4, '4']], ayar.takim, function (v) { ayar.takim = v; yenile(); }));
     var adlar = e('div', { class: 'ys-adlar' });
     for (var i = 0; i < ayar.takim; i++) {
       (function (i) {
@@ -124,9 +145,9 @@
     }
     kutu.appendChild(adlar);
 
-    kutu.appendChild(secimSatiri(CARK ? '4. Her takıma tur (çevirme hakkı)' : '4. Her takıma soru', [[3, '3'], [5, '5'], [8, '8']], ayar.adet, function (v) { ayar.adet = v; yenile(); }));
-    kutu.appendChild(secimSatiri('5. Soru süresi', [[20, '20 sn'], [30, '30 sn'], [45, '45 sn'], [0, 'Süresiz']], ayar.sure, function (v) { ayar.sure = v; yenile(); }));
-    kutu.appendChild(secimSatiri('6. Yanlışta soru sıradaki takıma geçsin mi?', [[true, 'Evet (yarım puan)'], [false, 'Hayır']], ayar.calma, function (v) { ayar.calma = v; yenile(); }));
+    kutu.appendChild(secimSatiri(CARK ? '5. Her takıma tur (çevirme hakkı)' : '5. Her takıma soru', [[3, '3'], [5, '5'], [8, '8']], ayar.adet, function (v) { ayar.adet = v; yenile(); }));
+    kutu.appendChild(secimSatiri('6. Soru süresi', [[20, '20 sn'], [30, '30 sn'], [45, '45 sn'], [0, 'Süresiz']], ayar.sure, function (v) { ayar.sure = v; yenile(); }));
+    kutu.appendChild(secimSatiri('7. Yanlışta soru sıradaki takıma geçsin mi?', [[true, 'Evet (yarım puan)'], [false, 'Hayır']], ayar.calma, function (v) { ayar.calma = v; yenile(); }));
     if (CARK) kutu.appendChild(secimSatiri('Sürpriz dilimler (Pas, Hediye, İflas)', [[true, 'Açık'], [false, 'Kapalı (yalnız puan)']], ayar.surpriz, function (v) { ayar.surpriz = v; yenile(); }));
     kutu.appendChild(secimSatiri('Ses', [[true, '🔊 Açık'], [false, '🔇 Kapalı']], ayar.ses, function (v) { ayar.ses = v; yenile(); }));
 
@@ -136,8 +157,7 @@
     basla.disabled = true;
     kutu.appendChild(basla);
 
-    var sinif = ayar.sinif;
-    veriAl(sinif).then(function (v) {
+    veriAl(ayar.ders, ayar.sinif).then(function (v) {
       if (!uList.isConnected) return;
       uList.textContent = '';
       var mevcut = v.uniteler.map(function (u) { return u.no; });
@@ -145,10 +165,10 @@
       function durumYaz() {
         var havuz = v.uniteler.filter(function (u) { return ayar.uniteler.indexOf(u.no) >= 0; }).reduce(function (t, u) { return t + u.sorular.length; }, 0);
         basla.disabled = !havuz;
-        if (!havuz) not.textContent = 'Başlamak için en az bir ünite seç.';
+        if (!havuz) not.textContent = 'Başlamak için en az bir ' + (ayar.ders === 'fen' ? 'ünite' : 'konu') + ' seç.';
         else {
           var n = Math.min(ayar.adet, Math.floor(havuz / ayar.takim));
-          not.textContent = 'Seçilen ünitelerde ' + havuz + ' soru var. Toplam ' + (n * ayar.takim) + (CARK ? ' tur oynanacak' : ' soru sorulacak') + ' (her takıma ' + n + ').' + (n < ayar.adet ? ' Daha fazlası için ünite ekle.' : '');
+          not.textContent = 'Seçilen ' + (ayar.ders === 'fen' ? 'ünitelerde ' : 'konularda ') + havuz + ' soru var. Toplam ' + (n * ayar.takim) + (CARK ? ' tur oynanacak' : ' soru sorulacak') + ' (her takıma ' + n + ').' + (n < ayar.adet ? ' Daha fazlası için ' + (ayar.ders === 'fen' ? 'ünite' : 'konu') + ' ekle.' : '');
         }
         [].forEach.call(uList.querySelectorAll('button[data-no]'), function (b) {
           var s = ayar.uniteler.indexOf(+b.getAttribute('data-no')) >= 0;
@@ -180,7 +200,7 @@
   function soruHavuzu(v) {
     // Üniteleri dengeli dağıt: her üniteden sırayla birer soru
     var kuyruklar = karistir(v.uniteler.filter(function (u) { return ayar.uniteler.indexOf(u.no) >= 0; }).map(function (u) {
-      return karistir(u.sorular).map(function (s) { return { soru: s[0], sec: s[1], dogru: s[2], acik: s[3], unite: u.ad }; });
+      return karistir(u.sorular).map(function (s) { return { soru: s[0], sec: s[1], dogru: s[2], acik: s[3], html: !!s[4], unite: u.ad }; });
     }));
     var sonuc = [], eklendi = true;
     while (eklendi) {
@@ -191,7 +211,7 @@
   }
 
   function baslat() {
-    veriAl(ayar.sinif).then(function (v) {
+    veriAl(ayar.ders, ayar.sinif).then(function (v) {
       var havuz = soruHavuzu(v);
       var n = Math.min(ayar.adet, Math.floor(havuz.length / ayar.takim));
       if (!n) return;
@@ -199,7 +219,7 @@
       for (var i = 0; i < ayar.takim; i++) takimlar.push({ ad: (ayar.adlar[i] || '').trim() || RENKLER[i].ad, renk: RENKLER[i].sinif, puan: 0, dogru: 0, yari: true, cift: true });
       var sorular = karistir(havuz.slice(0, n * ayar.takim)).map(function (s) {
         var sira = karistir([0, 1, 2, 3]);
-        return { soru: s.soru, sec: sira.map(function (k) { return s.sec[k]; }), dogru: sira.indexOf(s.dogru), acik: s.acik, unite: s.unite };
+        return { soru: s.soru, sec: sira.map(function (k) { return s.sec[k]; }), dogru: sira.indexOf(s.dogru), acik: s.acik, html: s.html, unite: s.unite };
       });
       oyun = { takimlar: takimlar, sorular: sorular, i: 0, qi: 0, tur: sorular.length, deger: 0, aci: 0, yanlislar: [] };
       turAc();
@@ -334,11 +354,11 @@
     sureKutu.appendChild(dur);
     if (ayar.sure) kok.appendChild(sureKutu);
 
-    var soruEl = e('p', { class: 'ys-soru' }, q.soru); kok.appendChild(soruEl);
+    var soruEl = icerik(e('div', { class: 'ys-soru' }), q.soru, q.html); kok.appendChild(soruEl);
     var secKutu = e('div', { class: 'ys-secenekler' });
     var butonlar = q.sec.map(function (m, k) {
       var b = dugme('ys-sec s' + k, '', function () { cevapla(k); });
-      b.appendChild(e('i', {}, HARF[k])); b.appendChild(e('span', {}, m));
+      b.appendChild(e('i', {}, HARF[k])); b.appendChild(icerik(e('span', {}), m, q.html));
       secKutu.appendChild(b);
       return b;
     });
@@ -427,7 +447,7 @@
       var yeni = puanTablosu(cevaplayan); tablo.replaceWith(yeni); tablo = yeni;
       var kutu = e('div', { class: 'oy-basari' });
       kutu.appendChild(e('h3', {}, baslik));
-      kutu.appendChild(e('p', {}, 'Doğru cevap: ' + HARF[q.dogru] + ') ' + q.sec[q.dogru] + ' — ' + q.acik));
+      kutu.appendChild(icerik(e('p'), 'Doğru cevap: ' + HARF[q.dogru] + ') ' + q.sec[q.dogru] + ' — ' + q.acik, q.html));
       var son = oyun.i === oyun.tur - 1;
       var ileri = function () { tusIsi.ileri = null; if (son) sonucEkrani(); else { oyun.i++; oyun.qi++; turAc(); } };
       var b = dugme('btn btn-sari', son ? '🏁 Sonuçları göster' : CARK ? 'Sıradaki takım ▶' : 'Sonraki soru ▶', ileri);
@@ -464,8 +484,8 @@
       var ol = e('ol');
       oyun.yanlislar.forEach(function (q) {
         var li = e('li');
-        li.appendChild(e('strong', {}, q.soru));
-        li.appendChild(e('div', {}, 'Cevap: ' + q.sec[q.dogru] + ' — ' + q.acik));
+        li.appendChild(icerik(e('strong'), q.soru, q.html));
+        li.appendChild(icerik(e('div'), 'Cevap: ' + q.sec[q.dogru] + ' — ' + q.acik, q.html));
         ol.appendChild(li);
       });
       det.appendChild(ol); kutu.appendChild(det);
