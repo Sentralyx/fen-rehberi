@@ -99,3 +99,19 @@ body main.k-sahne { max-width: none; width: auto; margin: 0; padding: 0 0 26px; 
   .k-aciklama { margin-top: -6px; }
 }
 @media print { .k-sahne .k-kahraman { height: auto; } }
+
+/* Oyunlar sayfası: görselli üst alanda başlık solda */
+.y-oyunlar-banner .k-karsilama {
+  margin-right: 0;
+  margin-left: 0;
+  text-align: left;
+  background: transparent;
+  box-shadow: none;
+}
+.y-oyunlar-banner .k-karsilama h1 {
+  padding: 0;
+  background: transparent;
+  color: #fff;
+  transform: none;
+}
+.y-oyunlar-banner .k-karsilama .k-slogan { color: #fff; }

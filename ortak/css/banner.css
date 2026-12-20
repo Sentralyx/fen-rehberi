@@ -1,0 +1,57 @@
+/* Requested page banners: the text stays in HTML and keeps its existing layout. */
+.sayfa-bas.sb-banner > .kap {
+  min-height: 174px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+body .sayfa-bas.sb-banner.sb-hakkimizda > .kap {
+  background: #09224d url('/ortak/img/banner/hakkimizda.webp') center / cover no-repeat;
+  color: #fff;
+}
+body .sayfa-bas.sb-banner.sb-gizlilik > .kap {
+  background: #09224d url('/ortak/img/banner/gizlilik.webp') center / cover no-repeat;
+  color: #fff;
+}
+body .sayfa-bas.sb-banner.sb-iletisim > .kap {
+  background: #09224d url('/ortak/img/banner/iletisim.webp') center / cover no-repeat;
+  color: #fff;
+}
+body .sayfa-bas.sb-banner.sb-hakkimizda > .kap h1,
+body .sayfa-bas.sb-banner.sb-hakkimizda > .kap p,
+body .sayfa-bas.sb-banner.sb-hakkimizda > .kap .ekmek,
+body .sayfa-bas.sb-banner.sb-hakkimizda > .kap .ekmek a,
+body .sayfa-bas.sb-banner.sb-gizlilik > .kap h1,
+body .sayfa-bas.sb-banner.sb-gizlilik > .kap p,
+body .sayfa-bas.sb-banner.sb-gizlilik > .kap .ekmek,
+body .sayfa-bas.sb-banner.sb-gizlilik > .kap .ekmek a,
+body .sayfa-bas.sb-banner.sb-iletisim > .kap h1,
+body .sayfa-bas.sb-banner.sb-iletisim > .kap p,
+body .sayfa-bas.sb-banner.sb-iletisim > .kap .ekmek,
+body .sayfa-bas.sb-banner.sb-iletisim > .kap .ekmek a {
+  color: #fff;
+}
+body .sayfa-bas.sb-banner.sb-deney-liste > .kap {
+  background: #09224d url('/ortak/img/banner/deney.webp') center / cover no-repeat;
+  color: #fff;
+}
+body .sayfa-bas.sb-banner.sb-deney-liste > .kap h1,
+body .sayfa-bas.sb-banner.sb-deney-liste > .kap p,
+body .sayfa-bas.sb-banner.sb-deney-liste > .kap .ekmek,
+body .sayfa-bas.sb-banner.sb-deney-liste > .kap .ekmek a {
+  color: #fff;
+}
+.y-oyunlar-banner .k-kahraman {
+  background: #09224d url('/ortak/img/banner/oyunlar.webp') center / cover no-repeat;
+  justify-content: flex-start;
+  padding-left: 3vw;
+}
+@media (max-width: 700px) {
+  .y-oyunlar-banner .k-kahraman { padding-left: 12px; }
+}
+@media (max-width: 600px) {
+  .sayfa-bas.sb-banner > .kap { min-height: 156px; }
+  .sayfa-bas.sb-banner > .kap { background-position: 58% center; }
+}
