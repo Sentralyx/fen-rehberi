@@ -1,0 +1,57 @@
+/* Hata Avcısı (Bilişim oyunu); ortak parçalar oyun.css'te */
+.sb-hata { background: radial-gradient(circle at 85% 10%, #b45309 0%, #0f172a 60%, #3b0764 100%); padding-bottom: 42px; }
+#oyun-kutu { min-width: 0; }
+.ha-secim { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.ha-no { font: inherit; font-weight: 900; width: 44px; min-height: 44px; padding: 2px 0; line-height: 1.1; border-radius: 10px; border: 2px solid var(--cizgi); background: #fff; color: var(--lacivert); cursor: pointer; }
+.ha-no span, .ha-no small { display: block; }
+.ha-no small { font-size: .65rem; color: #b45309; }
+.ha-no.cozuldu { background: #ecfdf5; border-color: #6ee7b7; }
+.ha-no.aktif { background: #92400e; border-color: #92400e; color: #fff; }
+.ha-no.aktif small { color: #fde68a; }
+.ha-baslik { margin: 14px 0 2px; font-size: 1.2rem; text-align: center; color: var(--lacivert); }
+.ha-not { margin: 0 0 12px; text-align: center; font-size: .92rem; }
+.ha-alan { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+.ha-alan h3 { margin: 0 0 6px; font-size: 1rem; color: var(--lacivert); }
+.ha-kural { margin: 0 0 6px; padding-left: 20px; }
+.ha-girdi { margin: 0 0 14px; font-size: .85rem; color: var(--soluk); }
+
+.ha-program { border: 2px solid var(--cizgi); border-radius: 12px; padding: 8px; background: #f8fafc; }
+.ha-program.acik { border-color: #b45309; }
+.ha-blok { list-style: none; margin: 0; padding: 0; }
+.ha-blok .ha-blok { margin-left: 8px; padding-left: 6px; border-left: 3px solid #cbd5e1; }
+.ha-satir { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; padding: 4px 6px; margin: 3px 0; border-radius: 8px; background: #fff; border: 1px solid var(--cizgi); font-size: .92rem; }
+.ha-eger > .ha-satir { background: #faf5ff; border-color: #e9d5ff; }
+.ha-dongu > .ha-satir { background: #fff7ed; border-color: #fed7aa; }
+.ha-satir.ha-yoksa { border: 0; background: none; font-size: .82rem; font-weight: 800; color: var(--soluk); margin: 0; }
+.ha-ad { color: #1d4ed8; }
+.ha-sec { font: inherit; font-weight: 900; min-height: 36px; min-width: 44px; padding: 2px 4px; border-radius: 8px; border: 2px solid #94a3b8; background: #fff; color: var(--lacivert); cursor: pointer; }
+.ha-sec:disabled { appearance: none; -webkit-appearance: none; min-height: 0; min-width: 0; border-color: transparent; background: #f1f5f9; opacity: 1; cursor: text; text-align: center; }
+.ha-sec.degisti { background: #fef3c7; border-color: #b45309; }
+.ha-tasi { display: inline-flex; gap: 4px; margin-left: auto; }
+.ha-ok { font: inherit; width: 36px; height: 36px; border-radius: 8px; border: 2px solid var(--cizgi); background: #fff; color: var(--lacivert); cursor: pointer; }
+.ha-ok:disabled { opacity: .3; cursor: default; }
+
+.ha-form label { display: block; font-weight: 800; font-size: .88rem; margin-bottom: 8px; }
+.ha-form input { display: block; box-sizing: border-box; width: 100%; font: inherit; font-size: 1.05rem; min-height: 44px; padding: 4px 10px; border-radius: 10px; border: 2px solid #94a3b8; margin-top: 2px; }
+.ha-btn { font: inherit; font-weight: 800; min-height: 44px; padding: 4px 14px; border-radius: 10px; border: 2px solid var(--cizgi); background: #fff; color: var(--lacivert); cursor: pointer; }
+.ha-ana { background: #15803d; border-color: #15803d; color: #fff; }
+.ha-form .ha-btn { width: 100%; }
+.ha-kontrol { display: flex; flex-wrap: wrap; gap: 8px; }
+.ha-hak { font-weight: 800; font-size: .9rem; margin: 8px 0; }
+.ha-durum { border-radius: 12px; padding: 8px 12px; margin-bottom: 10px; text-align: center; }
+.ha-durum:empty { display: none; }
+.ha-durum p { margin: 4px 0; }
+.ha-durum strong { display: block; }
+.ha-durum .ha-btn { margin: 4px; }
+.ha-durum.dogru { background: #f0fdf4; border: 2px solid #86efac; }
+.ha-durum.yanlis { background: #fef2f2; border: 2px solid #fca5a5; }
+.ha-durum.uyari { background: #fffbeb; border: 2px solid #fcd34d; }
+.ha-kaydir { overflow-x: auto; }
+.ha-tablo { width: 100%; border-collapse: collapse; font-size: .8rem; }
+.ha-tablo th, .ha-tablo td { border: 1px solid var(--cizgi); padding: 4px 5px; text-align: left; vertical-align: top; }
+.ha-iz { margin-top: 8px; font-size: .85rem; }
+.ha-iz summary { cursor: pointer; font-weight: 800; min-height: 32px; }
+.ha-iz ol { max-height: 220px; overflow: auto; margin: 4px 0; padding-left: 36px; }
+
+.oyun-kutu:fullscreen .ha-alan { max-width: 1100px; margin: 0 auto; }
+@media (max-width: 760px) { .ha-alan { grid-template-columns: minmax(0, 1fr); } }

@@ -1,0 +1,41 @@
+/* Kalkınma Masası; ortak parçalar oyun.css'te */
+.sb-masa { background: radial-gradient(circle at 85% 10%, #0f766e 0%, #0f172a 60%, #172554 100%); padding-bottom: 42px; }
+#oyun-kutu { min-width: 0; }
+.km-not { font-size: .82rem; color: var(--soluk); margin: 12px 0 0; }
+.km-ust { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; margin: 0 0 8px; font-weight: 800; color: var(--soluk); scroll-margin-top: 80px; }
+.km-hak { color: #be123c; font-size: 1.3rem; letter-spacing: 3px; }
+.km-durumlar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: 10px; }
+.km-durum { background: #fffbeb; border: 2px solid #fcd34d; border-radius: 14px; padding: 6px 4px; text-align: center; line-height: 1.35; }
+.km-durum span, .km-durum small { display: block; font-size: .85rem; font-weight: 800; color: #78350f; }
+.km-durum b { display: block; font-size: 1.45rem; color: var(--lacivert); }
+.km-durum.tamam { background: #f0fdf4; border-color: #86efac; }
+.km-durum.tamam span, .km-durum.tamam small { color: #14532d; }
+.km-dosya { background: #eff6ff; border: 2px solid #bfdbfe; border-radius: 14px; padding: 10px 14px; margin-bottom: 10px; }
+.km-dosya summary { font-weight: 900; cursor: pointer; color: #1e3a8a; }
+.km-dosya ul { margin: 8px 0 0; padding-left: 20px; }
+.km-dosya li { margin-bottom: 4px; }
+.km-rapor { background: #f8fafc; border: 2px solid var(--cizgi); border-radius: 14px; padding: 10px 14px; margin-bottom: 10px; }
+.km-rapor p { margin: 2px 0; }
+.km-rapor ul { margin: 6px 0; padding-left: 20px; color: #991b1b; font-weight: 700; }
+.km-rapor p.km-kaybetti { color: #991b1b; margin-top: 8px; }
+.km-kartlar { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }
+.km-kart { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: start; gap: 4px 8px; font: inherit; text-align: left; padding: 10px 12px; border-radius: 14px; border: 2px solid var(--cizgi); background: #fff; color: var(--lacivert); cursor: pointer; }
+.km-ad { font-weight: 900; }
+.km-bedel { font-weight: 900; white-space: nowrap; }
+.km-acik, .km-kazanc { grid-column: 1 / -1; font-size: .9rem; }
+.km-kazanc { font-weight: 800; color: #0f766e; }
+.km-kart.secili { border-color: #0f766e; background: #ccfbf1; box-shadow: 0 0 0 2px #0f766e inset; }
+.km-kart:disabled { opacity: .5; cursor: default; }
+.km-kart.kurulu:disabled { opacity: 1; background: #f1f5f9; }
+.km-dugmeler { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+.km-dugmeler button { border: 0; font-family: inherit; font-size: 1.05rem; cursor: pointer; min-height: 46px; }
+.km-dugmeler .oy-arac { border: 2px solid var(--cizgi); }
+.km-dugmeler small { color: var(--soluk); font-weight: 700; }
+#oyun-kutu:fullscreen .km { max-width: 1100px; margin: 0 auto; font-size: 1.15rem; }
+@media (max-width: 480px) {
+  .oyun-kutu { padding: 10px; }
+  .km-durumlar { gap: 4px; }
+  .km-durum span, .km-durum small { font-size: .72rem; }
+  .km-durum b { font-size: 1.2rem; }
+  .km-kartlar { grid-template-columns: 1fr; }
+}

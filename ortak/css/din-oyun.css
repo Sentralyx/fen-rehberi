@@ -1,0 +1,34 @@
+/* Din Kültürü oyunları (Bağ Avcısı, Zincir Ustası); deneme hakkı ve bildirim mat-zor.css'te */
+.sb-din { background: radial-gradient(circle at 85% 10%, #128f83 0%, #0f172a 60%, #0a3b36 100%); padding-bottom: 42px; }
+
+/* Bağ Avcısı */
+.bd-izgara { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 8px; margin: 10px 0; }
+.bd-kart { font: inherit; font-size: .95rem; font-weight: 800; min-height: 64px; padding: 6px 8px; border: 2px solid var(--cizgi); border-radius: 12px; background: #fff; color: var(--lacivert); cursor: pointer; overflow-wrap: anywhere; }
+.bd-kart.secili { background: #0a5851; border-color: #0a5851; color: #fff; }
+.bd-grup { border-radius: 12px; padding: 8px 12px; margin: 6px 0; line-height: 1.5; }
+.bd-grup b { display: block; }
+.bd-grup span { font-weight: 700; font-size: .95rem; }
+.bd-renk0 { background: #ccfbf1; color: #134e4a; }
+.bd-renk1 { background: #fef3c7; color: #78350f; }
+.bd-renk2 { background: #dbeafe; color: #1e3a8a; }
+.bd-renk3 { background: #fce7f3; color: #831843; }
+.bd-renk4 { background: #ede9fe; color: #4c1d95; }
+
+/* Zincir Ustası */
+.zu-baslik { font-weight: 900; color: #0a5851; margin: 10px 0 4px; text-align: left; }
+.zu-kutu ol { text-align: left; margin: 0; padding-left: 28px; }
+.zu-kutu li { margin: 6px 0; padding: 7px 10px; border: 2px solid #5eead4; background: #f0fdfa; border-radius: 12px; font-weight: 700; line-height: 1.5; }
+.zu-kutu li.zu-iz { border-color: #047857; background: #d1fae5; }
+.zu-kutu li.zu-bos { padding-top: 1px; padding-bottom: 1px; margin: 4px 0; border-style: dashed; background: #fff; color: var(--soluk); }
+.zu-oklar { display: flex; justify-content: flex-end; gap: 6px; margin-top: 2px; }
+.zu-oklar .oy-arac, .zu-ekle .oy-arac { min-height: 40px; min-width: 40px; justify-content: center; }
+.zu-kart { display: block; box-sizing: border-box; width: 100%; font: inherit; font-weight: 700; text-align: left; line-height: 1.5; margin: 6px 0; padding: 9px 12px; border: 2px solid var(--cizgi); border-radius: 12px; background: #fff; color: var(--lacivert); }
+button.zu-kart { cursor: pointer; }
+.zu-ekle { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.zu-cozum { text-align: left; }
+
+#oyun-kutu:fullscreen .ba-din, #oyun-kutu:fullscreen .zu { max-width: 1000px; }
+@media (max-width: 480px) {
+  .bd-izgara { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .bd-kart { font-size: .82rem; min-height: 58px; padding: 4px; }
+}

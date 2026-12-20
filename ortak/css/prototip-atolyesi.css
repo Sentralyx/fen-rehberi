@@ -1,0 +1,21 @@
+/* Prototip Atölyesi (Teknoloji ve Tasarım); deneme hakkı ve bildirim mat-zor.css'te */
+.sb-teknoloji { background: radial-gradient(circle at 85% 10%, #c2531c 0%, #0f172a 60%, #431407 100%); padding-bottom: 42px; }
+.pa-brif { text-align: left; }
+.pa-brif ul { margin: 6px 0; padding-left: 20px; font-weight: 700; line-height: 1.55; }
+.pa-brif li.pa-sinir { color: #7c2a0c; font-weight: 900; }
+.pa-degisim { background: #fee2e2; border: 2px solid #fca5a5; border-radius: 12px; padding: 8px 12px; }
+.pa-yuva { border: 2px solid var(--cizgi); border-radius: 14px; margin: 8px 0; padding: 4px 8px 8px; min-width: 0; }
+.pa-yuva legend { font-weight: 900; color: #7c2a0c; padding: 0 6px; }
+.pa-parcalar { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; }
+.pa-parca { display: flex; flex-direction: column; justify-content: space-between; gap: 4px; font: inherit; min-height: 68px; padding: 6px 8px; border: 2px solid var(--cizgi); border-radius: 12px; background: #fff; color: var(--lacivert); cursor: pointer; }
+.pa-parca b { font-size: .92rem; line-height: 1.25; overflow-wrap: anywhere; }
+.pa-parca span { font-size: .82rem; font-weight: 800; white-space: nowrap; }
+.pa-parca.secili { background: #7c2a0c; border-color: #7c2a0c; color: #fff; }
+.pa-toplam { font-weight: 900; color: #7c2a0c; margin: 8px 0 4px; }
+.pa-neden, .pa-cozum { text-align: left; }
+.pa-gunluk p { text-align: left; font-size: .85rem; font-weight: 700; color: var(--soluk); margin: 6px 0; }
+#oyun-kutu:fullscreen .pa { max-width: 1000px; }
+@media (max-width: 480px) {
+  .pa-parcalar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  .pa-parca span { font-size: .74rem; white-space: normal; }
+}
