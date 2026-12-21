@@ -157,3 +157,15 @@ body.y-lise.y-canli .yazi details.lcozum[open] > .lcozum-ic { margin-top: 8px; }
 
 /* KaTeX vektör oku vb. iç SVG ölçüleri genel «svg{max-width:100%}» kuralından etkilenmesin */
 .katex svg { max-width: none; }
+
+/* Sesli diyalog (lise-sesli.js): okuma düğmeleri ve konuşma satırları */
+.ls-bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.ls-btn { font: inherit; font-weight: 800; border: 2px solid #c7d6f5; border-radius: 12px; background: #fff; color: #1e2f6b; padding: 6px 12px; cursor: pointer; }
+.ls-btn:hover, .ls-btn:focus-visible { background: #eef3ff; border-color: #6c8be0; }
+.ls-btn[aria-pressed="true"] { background: #1e2f6b; color: #fff; border-color: #1e2f6b; }
+.ls-diyalog { border-left: 4px solid #c7d6f5; padding: 4px 0 4px 12px; margin: 0 0 16px; }
+.ls-satir { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 6px 8px; border-radius: 10px; }
+.ls-satir .ls-btn { padding: 2px 8px; }
+.ls-aktif { background: #fff6cf; }
+.ls-kelime { padding: 3px 10px; }
+.ls-not { margin: 0 0 12px; padding: 10px 12px; border-radius: 10px; background: #fff6cf; font-weight: 700; }
