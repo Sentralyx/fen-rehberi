@@ -156,6 +156,50 @@
   ciz();
   }
 
+  // Konu içine serpiştirilen tek soruluk çoktan seçmeli kutular: <div class="ara-soru" data-soru='{JSON}'></div>
+  // Sayfa testine ve puanına katılmaz; cevap verilince doğru şık ve açıklama hemen gösterilir.
+  Array.prototype.forEach.call(document.querySelectorAll(".ara-soru[data-soru]"), function (alan) {
+    var s;
+    try { s = JSON.parse(alan.getAttribute("data-soru")); } catch (e) { return; }
+    var harfler = ["A", "B", "C", "D", "E"];
+    alan.removeAttribute("data-soru");
+    var etiket = document.createElement("div");
+    etiket.className = "ara-soru-etiket";
+    etiket.textContent = "🎯 Hemen dene";
+    var kutu = document.createElement("div");
+    kutu.className = "soru";
+    var metin = document.createElement("p");
+    metin.textContent = s.soru;
+    kutu.appendChild(metin);
+    var aciklama = document.createElement("div");
+    aciklama.className = "aciklama";
+    aciklama.textContent = "💡 " + s.aciklama;
+    var butonlar = [];
+    s.secenekler.forEach(function (secenek, j) {
+      var b = document.createElement("button");
+      b.className = "secenek";
+      b.type = "button";
+      var harf = document.createElement("span");
+      harf.className = "harf";
+      harf.textContent = harfler[j];
+      var yazi = document.createElement("span");
+      yazi.textContent = secenek;
+      b.appendChild(harf);
+      b.appendChild(yazi);
+      b.addEventListener("click", function () {
+        butonlar.forEach(function (x) { x.disabled = true; });
+        butonlar[s.dogru].classList.add("dogru");
+        if (j !== s.dogru) b.classList.add("yanlis");
+        aciklama.style.display = "block";
+      });
+      butonlar.push(b);
+      kutu.appendChild(b);
+    });
+    kutu.appendChild(aciklama);
+    alan.appendChild(etiket);
+    alan.appendChild(kutu);
+  });
+
   // Seviye tanımları yalnız ilgili 8. sınıf ders sayfalarında etkinleşir.
   if (/^\/ortaokul\/(?:fen|matematik|turkce|inkilap-tarihi|ingilizce|din-kulturu|teknoloji-ve-tasarim)\/8-sinif\//.test(window.location.pathname) &&
       typeof TEST_GRUPLARI !== "undefined" && Array.isArray(TEST_GRUPLARI)) {
