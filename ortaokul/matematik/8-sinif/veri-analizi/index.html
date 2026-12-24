@@ -46,7 +46,7 @@
       <span class="kapak-simge" aria-hidden="true">📊</span>
       <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg></span><h1 data-yer="8. Sınıf Matematik">Veri Analizi</h1></div>
       <p>Aynı veriyi sütunla, çizgiyle ya da daireyle gösterebilirsin. Ama her grafik her soruya aynı kolaylıkla cevap vermez.</p>
-      <div class="ybas-alt"><span>25 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
+      <div class="ybas-alt"><span>29 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
     </div>
   </section>
 
@@ -59,6 +59,16 @@
 <p>Soruya geçmeden dört şeye bak:</p>
 <ol><li><strong>Başlık:</strong> Neyin verisi, hangi birimle?</li><li><strong>Eksenler:</strong> Yatay eksende ne var? Dikey eksen kaçtan başlıyor, kaçar kaçar artıyor?</li><li><strong>Açıklama (lejant):</strong> Hangi renk, çizgi ve işaret hangi veri grubunu gösteriyor?</li><li><strong>Soru:</strong> Tek bir değer mi, fark mı, toplam mı, değişim mi isteniyor?</li></ol>
 <p>Aynı grafikte birden çok veri grubu (bu sınıfta en çok üç) yan yana karşılaştırılabilir.</p>
+<div class="tablo-kap"><table>
+<tr><th>Neye bakılır?</th><th>Neden önemli?</th><th>Gözden kaçarsa</th></tr>
+<tr><td>Başlık ve birim</td><td>Verinin ne olduğunu ve ölçüsünü söyler</td><td>«×10» yazan eksende 35’i 35 sanmak (aslında 350)</td></tr>
+<tr><td>Eksenler</td><td>Başlangıç ve aralık büyüklüğünü verir</td><td>Dikey eksen 0’dan başlamıyorsa farkı yanlış yorumlamak</td></tr>
+<tr><td>Açıklama (lejant)</td><td>Hangi renk hangi veri grubu</td><td>İki grubun yerini karıştırmak</td></tr>
+<tr><td>Soru</td><td>Tek değer mi, fark mı, toplam mı, değişim mi?</td><td>Doğru okunmuş veriyle yanlış işlem yapmak</td></tr>
+</table></div>
+<p class="kutu kutu-ornek"><strong>Birim değişince okunan sayı nasıl değişir?</strong> Aynı sütun 35’e ulaşsa bile eksen «sayfa (×10)» diyorsa 350 sayfa, «sayfa» diyorsa 35 sayfa demektir. Eksendeki aralık 5’er 5’er mi 10’ar 10’ar mı artıyor? Sütunun ucu iki çizginin arasındaysa değeri aralığa göre tahmin et.</p>
+<div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir sütun grafiğinin dikey ekseninde «okunan sayfa (×10)» yazıyor ve bir sütun 35’e ulaşıyor. Bu sütun kaç sayfayı gösterir?&quot;, &quot;secenekler&quot;: [&quot;3500&quot;, &quot;3,5&quot;, &quot;350&quot;, &quot;35&quot;], &quot;dogru&quot;: 2, &quot;aciklama&quot;: &quot;×10 birimi, eksendeki sayının 10 ile çarpılması gerektiğini söyler: 35 × 10 = 350 sayfa.&quot;}"></div>
+<div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir grafikte açıklamaya (lejanta) neden bakılır?&quot;, &quot;secenekler&quot;: [&quot;Grafiğin hangi yıl çizildiğini öğrenmek için&quot;, &quot;Hangi rengin hangi veri grubu olduğunu öğrenmek için&quot;, &quot;Sütunları daha kalın ve belirgin göstermek için&quot;, &quot;Eksenin ölçeğini ve birimini değiştirmek için&quot;], &quot;dogru&quot;: 1, &quot;aciklama&quot;: &quot;Lejant, her rengin ya da işaretin hangi gruba ait olduğunu söyler. Bakmazsan iki grubu karıştırabilirsin.&quot;}"></div>
         </section>
 
         <section class="bolum">
@@ -70,6 +80,15 @@
 <p class="kutu kutu-dikkat"><strong>Dikkat:</strong> Grafik, sayfaların <em>neden</em> arttığını ya da azaldığını söylemez. Grafikte olmayan bir nedeni kesin bilgi gibi yazma.</p>
 <p class="kutu kutu-dene"><strong>Sen çöz:</strong> Grafiğe göre Mart’ta ikisinin toplamı kaç sayfadır?</p>
 <details><summary>Çözümü göster</summary><p>30 + 40 = 70 birim, yani 700 sayfa.</p></details>
+<div class="tablo-kap"><table>
+<tr><th>Soru (Ada: 20, 35, 30; Efe: 25, 15, 40; birim ×10 sayfa)</th><th>İşlem</th><th>Cevap</th></tr>
+<tr><td>Ocak’ta ikisi toplam kaç sayfa okumuş?</td><td>(20 + 25) × 10</td><td>450 sayfa</td></tr>
+<tr><td>Şubat’ta Ada Efe’den kaç sayfa fazla?</td><td>(35 − 15) × 10</td><td>200 sayfa</td></tr>
+<tr><td>Efe’nin okuması Şubat’tan Mart’a ne kadar değişmiş?</td><td>(40 − 15) × 10</td><td>250 sayfa artmış</td></tr>
+</table></div>
+<p class="kutu kutu-ornek"><strong>Bir değer değişince sonuç nasıl değişir?</strong> Efe’nin Şubat değeri 15 yerine 35 olsaydı toplamı 25 + 35 + 40 = 100 olurdu ve Ada’nın toplamını (85) geçerdi. Tek bir sütunun değişmesi toplamı ve karşılaştırmayı değiştirir; bu yüzden değerleri tek tek oku.</p>
+<div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir gruplu sütun grafiğinde Efe’nin okuduğu sayfa miktarı Şubat’ta 15, Mart’ta 40 birimdir (birim: ×10 sayfa). Efe’nin okuması Şubat’tan Mart’a kaç sayfa artmıştır?&quot;, &quot;secenekler&quot;: [&quot;25&quot;, &quot;55&quot;, &quot;250&quot;, &quot;550&quot;], &quot;dogru&quot;: 2, &quot;aciklama&quot;: &quot;Fark 40 − 15 = 25 birimdir. Birim ×10 sayfa olduğundan artış 25 × 10 = 250 sayfadır.&quot;}"></div>
+<div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Aynı grafikte Ada’nın değerleri 20, 35, 30 birimdir (×10 sayfa). Üç ayın toplamında Ada kaç sayfa okumuştur?&quot;, &quot;secenekler&quot;: [&quot;85&quot;, &quot;350&quot;, &quot;850&quot;, &quot;1 000&quot;], &quot;dogru&quot;: 2, &quot;aciklama&quot;: &quot;20 + 35 + 30 = 85 birim. 85 × 10 = 850 sayfa. 85 yalnız birimdir; sayfa için 10 ile çarpılmalıdır.&quot;}"></div>
         </section>
 
         <section class="bolum">
@@ -81,6 +100,15 @@
 <p class="kutu kutu-dikkat"><strong>Dikkat:</strong> Noktaları birleştiren çizgi değişimin yönünü gösterir; yıllar arasındaki bir anda ölçüm yapıldığı anlamına gelmez. Çizginin eğimine bakarken eksenin eşit aralıklı olduğunu denetle.</p>
 <p class="kutu kutu-dene"><strong>Sen çöz:</strong> Dört yılın toplamında hangi fidan daha çok satılmıştır, fark kaçtır?</p>
 <details><summary>Çözümü göster</summary><p>Çam: 150, meşe: 160. Meşe 10 fazladır.</p></details>
+<div class="tablo-kap"><table>
+<tr><th>Yıl aralığı</th><th>Çam satışındaki değişim</th><th>Meşe satışındaki değişim</th></tr>
+<tr><td>2023 → 2024</td><td>+10</td><td>−10</td></tr>
+<tr><td>2024 → 2025</td><td>+10</td><td>0 (çizgi yatay)</td></tr>
+<tr><td>2025 → 2026</td><td>+20</td><td>−10</td></tr>
+</table></div>
+<p class="kutu kutu-ornek"><strong>Bir değer değişince grafik nasıl değişir?</strong> Çam’ın 2026 satışı 60 yerine 45 olsaydı son parça daha az dik çıkardı ve 2025–2026 artışı 5 olurdu; en büyük artış artık 10’luk ilk iki aralık olurdu. Çizginin dikliği, iki nokta arasındaki değişimin büyüklüğünü gösterir.</p>
+<div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir fidanlıkta çam satışı yıllara göre 20, 30, 40 ve 60’tır. En büyük artış hangi yıllar arasındadır?&quot;, &quot;secenekler&quot;: [&quot;İlk iki yıl arasında&quot;, &quot;Son iki yıl arasında&quot;, &quot;İkinci ve üçüncü yıl arasında&quot;, &quot;Hiçbirinde artış yoktur&quot;], &quot;dogru&quot;: 1, &quot;aciklama&quot;: &quot;Yıllık değişimler: +10, +10, +20. En büyük artış son iki yıl arasındadır (40’tan 60’a).&quot;}"></div>
+<div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Çok serili bir çizgi grafiğinde bir serinin iki yıl arasındaki çizgi parçası yataydır. Bu ne anlama gelir?&quot;, &quot;secenekler&quot;: [&quot;Satış o iki yıl arasında hızla artmıştır&quot;, &quot;Satış (değer) o iki yıl arasında değişmemiştir&quot;, &quot;O iki yılda ölçüm yapılmamıştır&quot;, &quot;Satış o iki yılda sıfıra inmiştir&quot;], &quot;dogru&quot;: 1, &quot;aciklama&quot;: &quot;Yatay parça, iki nokta arasında değerin değişmediğini gösterir. Eksiltme ya da artış olsaydı çizgi yukarı ya da aşağı eğilirdi.&quot;}"></div>
         </section>
 
         <section class="bolum">
@@ -90,6 +118,16 @@
 <p>Doğru grafik, <strong>cevaplamak istediğin soruya</strong> göre seçilir. Daire grafiği için verilerin <strong>tek bir bütünün parçaları</strong> olması gerekir.</p>
 <p class="kutu kutu-dene"><strong>Sen çöz:</strong> Bir bebeğin 12 ay boyunca aylık kütle ölçümü için hangi grafiği seçersin? Neden?</p>
 <details><summary>Çözümü göster</summary><p>Çizgi grafiği: aynı büyüklüğün zaman içindeki değişimi izlenir.</p></details>
+<div class="tablo-kap"><table>
+<tr><th>Soru ya da veri</th><th>En uygun grafik</th><th>Neden?</th></tr>
+<tr><td>Bir kentin 12 ay boyunca sıcaklık değişimi</td><td>Çizgi grafiği</td><td>Zaman içindeki değişimi gösterir</td></tr>
+<tr><td>Beş sınıfın okuduğu kitap sayılarının karşılaştırılması</td><td>Sütun grafiği</td><td>Kategorileri yan yana karşılaştırır</td></tr>
+<tr><td>Aylık harcamanın kalemlere dağılımı</td><td>Daire grafiği</td><td>Parçaların bütün içindeki payını gösterir</td></tr>
+<tr><td>İki ilçenin 5 yıllık nüfusu</td><td>Çok serili çizgi grafiği</td><td>Birden çok grubun zamanla değişimini karşılaştırır</td></tr>
+</table></div>
+<p class="kutu kutu-ornek"><strong>Veri türü değişince grafik nasıl değişir?</strong> Aynı kentin sıcaklığını bu kez <strong>dört mevsim için ortalama</strong> olarak karşılaştırmak istersen sütun grafiği de işini görür. Ama 12 aylık değişimi izlemek istersen çizgi daha iyidir. Grafiği, cevaplamak istediğin soruya göre seç.</p>
+<div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir ailenin aylık gelirinin kira, gıda ve fatura gibi kalemlere dağılımını yüzde olarak göstermek için en uygun grafik hangisidir?&quot;, &quot;secenekler&quot;: [&quot;Çizgi grafiği&quot;, &quot;Gruplu sütun grafiği&quot;, &quot;Daire grafiği&quot;, &quot;Hiçbiri&quot;], &quot;dogru&quot;: 2, &quot;aciklama&quot;: &quot;Parçaların bütün içindeki payını göstermek için daire grafiği kullanılır. Çizgi grafiği zaman içindeki değişimi gösterir.&quot;}"></div>
+<div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir şehirde iki ilçenin beş yıl boyunca her yıl nüfusunu, değişimi karşılaştırarak göstermek için en uygun grafik hangisidir?&quot;, &quot;secenekler&quot;: [&quot;Çok serili çizgi grafiği&quot;, &quot;Daire grafiği&quot;, &quot;Tek serili sütun grafiği&quot;, &quot;Sıklık tablosu&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;Hem zaman içindeki değişim hem de iki grubun karşılaştırması gerekir: çok serili (iki çizgili) çizgi grafiği.&quot;}"></div>
         </section>
 
         <section class="bolum">
@@ -103,6 +141,16 @@
 <p class="kutu kutu-dene"><strong>Kontrol:</strong> Açıların toplamı 360°, kişi sayılarının toplamı 60 olmalıdır. (Yuvarlanmış yüzdelerin toplamı tam 100 çıkmayabilir.)</p>
 <p class="kutu kutu-dene"><strong>Sen çöz:</strong> Aynı grupta 12 kişi tenis seçseydi (toplam yine 60), tenis diliminin açısı kaç olurdu?</p>
 <details><summary>Çözümü göster</summary><p><span class="bitisik"><span class="kesir" role="img" aria-label="12 bölü 60"><span class="ks"><span>12</span><span>60</span></span></span></span> × 360° = 72°.</p></details>
+<div class="tablo-kap"><table>
+<tr><th>Kitap türü (40 öğrenci)</th><th>Kişi</th><th>Merkez açısı (kişi ÷ 40 × 360°)</th></tr>
+<tr><td>Roman</td><td>20</td><td>180°</td></tr>
+<tr><td>Hikâye</td><td>10</td><td>90°</td></tr>
+<tr><td>Şiir</td><td>6</td><td>54°</td></tr>
+<tr><td>Diğer</td><td>4</td><td>36°</td></tr>
+</table></div>
+<p class="kutu kutu-ornek"><strong>Toplam değişince açı nasıl değişir?</strong> Aynı 10 kişilik grup 40 öğrencili sınıfta 90°, 60 öğrencili sınıfta 60° dilim olur: toplam büyüdükçe aynı kişi sayısı daha küçük dilim kaplar. Dilimlerin açıları toplamı her zaman 360°’dir (180 + 90 + 54 + 36 = 360).</p>
+<div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;72 öğrenciden 18’i bir seçeneği işaretlemiştir. Daire grafiğinde bu dilimin merkez açısı kaç derecedir?&quot;, &quot;secenekler&quot;: [&quot;54°&quot;, &quot;72°&quot;, &quot;90°&quot;, &quot;108°&quot;], &quot;dogru&quot;: 2, &quot;aciklama&quot;: &quot;Açı = 18 ÷ 72 × 360° = 90°.&quot;}"></div>
+<div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir daire grafiğinde 135° dilim, toplam 80 kişiyi gösteren verinin kaç kişisine karşılık gelir?&quot;, &quot;secenekler&quot;: [&quot;20&quot;, &quot;30&quot;, &quot;45&quot;, &quot;135&quot;], &quot;dogru&quot;: 1, &quot;aciklama&quot;: &quot;Kişi = 135 ÷ 360 × 80 = 30.&quot;}"></div>
         </section>
 
         <section class="bolum">
@@ -114,6 +162,16 @@
 <p>Ayrıca eksendeki aralıkların eşit olmasını, birimin yazılmasını ve açıklamanın doğru olmasını denetle.</p>
 <p class="kutu kutu-dene"><strong>Sen çöz:</strong> Aynı veriler dikey ekseni 0’dan başlayan bir grafikte nasıl görünür?</p>
 <details><summary>Çözümü göster</summary><p>İki sütunun boyu birbirine yakın görünür.</p></details>
+<div class="tablo-kap"><table>
+<tr><th>Yanıltma biçimi</th><th>Nasıl yanıltır?</th><th>Nasıl denetlenir?</th></tr>
+<tr><td>Dikey eksenin 0’dan başlamaması</td><td>Küçük fark büyük görünür (42 ile 46: 3 kat uzunluk)</td><td>Eksenin başlangıç değerine bak</td></tr>
+<tr><td>Eksen aralıklarının eşit olmaması</td><td>Artış ya da azalış olduğundan farklı görünür</td><td>Eksendeki sayıların farkını sırayla bul</td></tr>
+<tr><td>Birimin yazılmaması</td><td>Sayılar neyi gösterdiği bilinmeden okunur</td><td>Başlık ve eksen adlarını oku</td></tr>
+<tr><td>Eksik ya da yanlış açıklama</td><td>Renkler karıştırılır</td><td>Lejantı veriyle karşılaştır</td></tr>
+</table></div>
+<p class="kutu kutu-ornek"><strong>Eksenin başlangıcı değişince ne olur?</strong> Cuma 42 ve Cumartesi 46 ziyaretçi, gerçek fark 4’tür. Eksen 40’tan başlarsa sütunlar 2 ve 6 birim uzunlukta çizilir (3 kat). Eksen 0’dan başlarsa 42 ve 46 birim uzunlukta çizilir; sütunlar neredeyse aynı boyda görünür ve gerçek duruma uyar.</p>
+<div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Dikey ekseni 40’tan başlayan bir sütun grafiğinde Cuma 42, Cumartesi 46 gösteriliyor. Bu grafik için ne söylenebilir?&quot;, &quot;secenekler&quot;: [&quot;Sütunlar gerçekten 3 kat farklıdır&quot;, &quot;Grafik hiçbir zaman yanıltıcı olamaz&quot;, &quot;Sütun boyu verinin değeriyle ilgisizdir&quot;, &quot;Sütun boyları farkı olduğundan büyük gösterir&quot;], &quot;dogru&quot;: 3, &quot;aciklama&quot;: &quot;Eksen 40’tan başladığı için sütunlar 2 ve 6 birim görünür; gerçek oran 42’ye 46’dır. Başlangıcı 0 olmayan eksen farkı abartır.&quot;}"></div>
+<div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir grafiğin yanıltıcı olup olmadığını denetlerken aşağıdakilerden hangisine bakılmaz?&quot;, &quot;secenekler&quot;: [&quot;Grafiğin renklerinin güzel olup olmadığına&quot;, &quot;Dikey eksenin nereden başladığına&quot;, &quot;Eksen aralıklarının eşit olup olmadığına&quot;, &quot;Birimin yazılıp yazılmadığına&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;Renklerin güzel olması verinin doğruluğunu etkilemez; yanıltıcılığı eksenin başlangıcı, aralıklar ve birim belirler.&quot;}"></div>
         </section>
 
         <div class="ozet" id="ozet">
