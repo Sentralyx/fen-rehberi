@@ -556,6 +556,28 @@ dialog.ara-kutu::backdrop { background: rgba(15, 23, 42, .55); }
 .konu-video-cerceve iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .konu-video-baslik { margin: 8px 0 0; font-size: 15px; color: #33415c; text-align: center; }
 
+/* Video kütüphanesi (31.12.2026): /videolar/ — kartlar sayfa içeriğinden otomatik üretilir (video_kutuphane.py) */
+.vk-arac { display: grid; gap: 12px; margin: 0 0 18px; }
+.vk-duzey { display: flex; flex-wrap: wrap; gap: 8px; }
+.vk-duzey button { cursor: pointer; padding: 8px 16px; border: 1px solid rgba(11, 28, 64, .2); border-radius: 999px; background: #fff; color: #0b1c40; font: inherit; font-weight: 600; }
+.vk-duzey button[aria-pressed="true"] { background: #0b1c40; color: #fff; }
+.vk-suz { display: flex; flex-wrap: wrap; gap: 12px; }
+.vk-alan { display: grid; gap: 4px; font-size: 14px; color: #33415c; font-weight: 600; }
+.vk-alan select, .vk-alan input { min-height: 40px; padding: 6px 10px; border: 1px solid rgba(11, 28, 64, .25); border-radius: 10px; background: #fff; font: inherit; }
+.vk-ara { flex: 1 1 220px; }
+.vk-sayac { margin: 0; font-size: 14px; color: #33415c; }
+.vk-izgara { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+.vk-kart { display: flex; flex-direction: column; gap: 6px; padding: 10px; border-radius: 14px; background: #fff; box-shadow: 0 2px 10px rgba(11, 28, 64, .12); }
+.vk-kart[hidden] { display: none; }
+.vk-oynat { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 0; border-radius: 10px; overflow: hidden; background: #0b1c40; cursor: pointer; }
+.vk-oynat img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.vk-bos { display: grid; place-items: center; width: 100%; height: 100%; font-size: 40px; color: #fff; opacity: .35; }
+.vk-ok { position: absolute; inset: 0; margin: auto; width: 52px; height: 52px; display: grid; place-items: center; border-radius: 50%; background: rgba(11, 28, 64, .78); color: #fff; font-size: 20px; }
+.vk-kart iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; }
+.vk-baslik { margin: 4px 0 0; font-size: 16px; line-height: 1.3; color: #0b1c40; }
+.vk-alt { margin: 0; font-size: 14px; color: #33415c; }
+.vk-git { margin-top: auto; font-weight: 700; color: #1d3a7a; }
+
 /* ===== Merkezi arka plan. Kurallar yalnız görsel başarıyla yüklenince (html.ap-var) işler. ===== */
 .ap-katman { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; height: 100lvh; z-index: -1; overflow: hidden; pointer-events: none; transition: opacity .35s; }
 .ap-resim, .ap-ortu { position: absolute; top: 0; right: 0; bottom: 0; left: 0; }
