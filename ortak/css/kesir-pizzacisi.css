@@ -1,0 +1,42 @@
+/* Kesir Pizzacısı (matematik oyunu); ortak parçalar oyun.css'te */
+.sb-matematik { background: radial-gradient(circle at 85% 10%, #7c3aed 0%, #0f172a 60%, #172554 100%); padding-bottom: 42px; }
+#oyun-kutu { min-width: 0; }
+.kp { text-align: center; font-size: 1.05rem; }
+.kp-siparis { background: #fffbeb; border: 2px solid #fcd34d; border-radius: 16px; padding: 10px 14px; margin-bottom: 10px; }
+.kp-siparis p { margin: 4px 0; font-weight: 800; font-size: clamp(1.1rem, 2.6vw, 1.4rem); line-height: 2.1; }
+.kp-sira { font-size: .85rem; font-weight: 800; color: #92400e; }
+.kp-istek > span:last-child b { color: #92400e; }
+.kp-kesir { display: inline-flex; flex-direction: column; vertical-align: middle; line-height: 1.15; font-weight: 900; margin: 0 2px; min-width: 1.1em; text-align: center; }
+.kp-kesir span:first-child { border-bottom: 2px solid currentColor; padding: 0 3px; }
+.kp-tam { font-size: 1.3em; margin-right: 2px; vertical-align: middle; }
+.kp-kesimler, .kp-tepsi, .kp-dugmeler { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; margin: 8px 0; }
+.kp-etiket { font-weight: 800; color: var(--soluk); }
+.kp-kes { font: inherit; font-weight: 900; width: 46px; height: 46px; border-radius: 12px; border: 2px solid var(--cizgi); background: #fff; color: var(--lacivert); cursor: pointer; }
+.kp-kes.aktif { background: #6d28d9; border-color: #6d28d9; color: #fff; }
+.kp-malzeme { font: inherit; font-weight: 800; display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; min-height: 46px; border-radius: 12px; border: 2px solid var(--cizgi); background: #fff; color: var(--lacivert); cursor: grab; touch-action: none; user-select: none; }
+.kp-malzeme svg { width: 30px; height: 30px; }
+.kp-malzeme.aktif { border-color: #6d28d9; background: #f5f3ff; box-shadow: 0 0 0 2px #ddd6fe; }
+.kp-tezgah { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 10px 0; }
+.kp-pizza { width: min(100%, 380px, 62vh); height: auto; aspect-ratio: 1; display: block; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.kp-tezgah.cok .kp-pizza { width: min(47%, 300px); }
+.kp-dilim { cursor: pointer; outline: none; }
+.kp-dilim > path { fill: #ffe7a3; stroke: #b4641e; stroke-width: 2; stroke-linejoin: round; }
+.kp-dilim.dolu > path { fill: #ffd27a; }
+.kp-dilim:focus-visible > path { stroke: #6d28d9; stroke-width: 4; }
+@media (hover: hover) { .kp-dilim:hover > path { fill: #fff3cd; } .kp-dilim.dolu:hover > path { fill: #ffc85c; } }
+.kp-sus { pointer-events: none; }
+.kp-dugmeler .btn { border: 0; font-family: inherit; font-size: 1.05rem; cursor: pointer; min-height: 46px; }
+.kp-dugmeler .oy-arac { min-height: 46px; }
+.kp-bildirim:empty { display: none; }
+.kp-bildirim { margin-top: 10px; padding: 12px 14px; border-radius: 14px; font-weight: 700; line-height: 2.3; }
+.kp-bildirim.dogru { background: #f0fdf4; border: 2px solid #86efac; color: #14532d; }
+.kp-bildirim.yanlis { background: #fef2f2; border: 2px solid #fecaca; color: #991b1b; }
+.kp-bildirim.aciklama { background: #eff6ff; border: 2px solid #bfdbfe; color: #1e3a8a; }
+#oyun-kutu:fullscreen .kp { max-width: 900px; margin: 0 auto; font-size: 1.3rem; }
+#oyun-kutu:fullscreen .kp-pizza { width: min(100%, 52vh); }
+#oyun-kutu:fullscreen .kp-tezgah.cok .kp-pizza { width: min(32%, 40vh); }
+@media (max-width: 480px) {
+  .oyun-kutu { padding: 10px; }
+  .kp-kes { width: 40px; height: 42px; }
+  .kp-malzeme { padding: 4px 9px; }
+}

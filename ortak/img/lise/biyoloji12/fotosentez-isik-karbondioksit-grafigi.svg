@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" role="img" aria-labelledby="baslik aciklama">
+<title id="baslik">Fotosentez: ışık ve CO₂ kısıtını ayırma</title><desc id="aciklama">Öğretici model grafiğinde ışık 100, 200, 400 iken düşük CO₂ koşulunda hız 4, 8, 8; yüksek CO₂ koşulunda 4, 9, 12 birimdir. Gerçek deney verisi değildir.</desc>
+<rect width="1000" height="600" rx="20" fill="#f5f8fc"/>
+<defs><marker id="ok" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#17324d" stroke-width="1.5"/></marker></defs>
+<g font-family="Arial, sans-serif" fill="#17324d">
+<text x="35" y="45" font-size="25" fill="#17324d">Fotosentez: ışık ve CO₂ kısıtını ayırma</text>
+<path d="M130 455 L900 455" stroke="#17324d" stroke-width="2.5" fill="none" marker-end="url(#ok)"/>
+<path d="M130 455 L130 100" stroke="#17324d" stroke-width="2.5" fill="none" marker-end="url(#ok)"/>
+<text x="420" y="510" font-size="21">Işık şiddeti (model birimi)</text>
+<text x="155" y="100" font-size="20">Fotosentez hızı (model birimi)</text>
+<path d="M130 455 H870" stroke="#c4d0dc"/>
+<text x="85" y="462" font-size="18">0</text>
+<path d="M130 355 H870" stroke="#c4d0dc"/>
+<text x="85" y="362" font-size="18">4</text>
+<path d="M130 255 H870" stroke="#c4d0dc"/>
+<text x="85" y="262" font-size="18">8</text>
+<path d="M130 155 H870" stroke="#c4d0dc"/>
+<text x="85" y="162" font-size="18">12</text>
+<text x="285" y="485" font-size="18">100</text>
+<text x="475" y="485" font-size="18">200</text>
+<text x="855" y="485" font-size="18">400</text>
+<polyline points="300,355 490,255 870,255" stroke="#0b6b64" stroke-width="4" fill="none" stroke-dasharray=""/>
+<circle cx="300" cy="355" r="6" fill="#0b6b64"/>
+<circle cx="490" cy="255" r="6" fill="#0b6b64"/>
+<circle cx="870" cy="255" r="6" fill="#0b6b64"/>
+<polyline points="300,355 490,230 870,155" stroke="#3457a2" stroke-width="4" fill="none" stroke-dasharray="8 5"/>
+<circle cx="300" cy="355" r="6" fill="#3457a2"/>
+<circle cx="490" cy="230" r="6" fill="#3457a2"/>
+<circle cx="870" cy="155" r="6" fill="#3457a2"/>
+<text x="190" y="550" font-size="19">Sürekli çizgi: düşük CO₂</text>
+<text x="540" y="550" font-size="19">Kesikli çizgi: yüksek CO₂</text>
+<text x="130" y="585" font-size="17">Eğriler verilen üç model noktasını birleştirir; evrensel ölçüm değildir.</text>
+</g></svg>

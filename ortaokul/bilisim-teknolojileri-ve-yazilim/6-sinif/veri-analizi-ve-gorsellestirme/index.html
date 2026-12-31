@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veri Analizi ve Görselleştirme – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Us Ders</title>
+  <meta name="description" content="Analiz, araştırma sorusuna göre veriyi karşılaştırma veya özetlemedir.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" type="image/png" href="/ortak/img/favicon.png">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="canonical" href="https://fen.sentralyx.com/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/veri-analizi-ve-gorsellestirme/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Us Ders">
+  <meta property="og:title" content="Veri Analizi ve Görselleştirme – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Us Ders">
+  <meta property="og:description" content="Analiz, araştırma sorusuna göre veriyi karşılaştırma veya özetlemedir.">
+  <meta property="og:url" content="https://fen.sentralyx.com/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/veri-analizi-ve-gorsellestirme/">
+  <meta property="og:image" content="https://fen.sentralyx.com/ortak/img/usders-logo.png">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="133">
+  <meta name="twitter:card" content="summary">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+        <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+      <button class="ara-dugme" type="button" aria-label="Sitede ara" title="Sitede ara"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Ara</span></button>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">‹ 6. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <img class="kapak-simge" src="/ortak/img/ortaokul/kapak-simge/6/bilisim-teknolojileri-ve-yazilim/6-bilisim-teknolojileri-ve-yazilim-veri-analizi-ve-gorsellestirme-3d.webp" width="72" height="72" alt="" loading="lazy">
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="6. Sınıf Bilişim Teknolojileri ve Yazılım">Veri Analizi ve Görselleştirme</h1></div>
+      <p>Analiz, araştırma sorusuna göre veriyi karşılaştırma veya özetlemedir.</p>
+      <div class="ybas-alt"><span>8 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Analiz, araştırma sorusuna göre veriyi karşılaştırma veya özetlemedir. Toplamı bulmak için toplama, tipik değeri görmek için ortalama, en sık görüleni bulmak için tepe değer kullanılabilir. Grafik, verideki farkı görmeyi kolaylaştırır; kategorileri karşılaştırmada sütun, zaman içindeki değişimde çizgi grafiği uygun olabilir. Başlık ve açıklayıcı etiketler bulunmalıdır; eksenli grafiklerde eksen adı ve birim de yazılır. Dikey ekseni sıfırdan başlatmamak farkı olduğundan büyük gösterebilir. Grafik tek başına neden-sonuç kanıtlamaz; sonuç yalnız toplanan verinin sınırlarında yorumlanır.</p><p>Günlük yaşam: Sınıfın üç haftada topladığı atık kâğıt miktarları 4, 6 ve 8 kg ise çizgi grafiği artışı gösterir. Bu artışın nedenini açıklamak için yalnız grafik yetmez; toplama günü veya öğrenci sayısı gibi ek bilgi gerekir.</p><h3>Toplam, ortalama ve tepe değer: hangisi hangi soruya cevap verir?</h3><p>Bu üç kavram da veriyi özetler, ama farklı soruları yanıtlar. Üç haftanın atık kâğıtları 4, 6 ve 8 kg olsun. Toplam 18 kg’dır ve ‘hepsi birlikte ne kadar?’ sorusunu yanıtlar. Ortalama 18 ÷ 3 = 6 kg’dır ve ‘tipik bir hafta ne kadar?’ sorusunu yanıtlar. Tepe değer, en çok tekrar eden değerdir; bu veride hiçbir değer tekrar etmediği için tepe değer yoktur.</p><figure class="msekil"><svg viewBox="0 0 600 650" width="600" height="650" style="max-width:100%;height:auto" role="img" aria-label="Üç mini grafik: sütun grafiği kategorileri karşılaştırır, çizgi grafiği zamanla değişimi gösterir, daire grafiği bütünün payını gösterir. Her grafikte başlık ve eksen adı yazılıdır."><rect width="600" height="650" rx="16" fill="#eef5fd"/><g font-family="Segoe UI,Arial,sans-serif"><text x="300" y="30" font-size="24" text-anchor="middle" fill="#193649" font-weight="700">Soruya göre grafik seçimi</text><text x="155" y="66" font-size="19" text-anchor="middle" fill="#193649" font-weight="700">Sınıf kâğıt toplama (kg)</text><path d="M50 85V190H260" stroke="#193649" stroke-width="2" fill="none"/><rect x="75" y="130" width="40" height="60" fill="#19586e"/><text x="95" y="212" font-size="18" text-anchor="middle" fill="#193649">A</text><rect x="137" y="100" width="40" height="90" fill="#19586e"/><text x="157" y="212" font-size="18" text-anchor="middle" fill="#193649">B</text><rect x="199" y="150" width="40" height="40" fill="#19586e"/><text x="219" y="212" font-size="18" text-anchor="middle" fill="#193649">C</text><text x="155" y="233" font-size="18" text-anchor="middle" fill="#193649">Sınıf</text><text x="30" y="140" font-size="18" text-anchor="end" fill="#193649">kg</text><text x="430" y="120" font-size="22" text-anchor="middle" fill="#19586e" font-weight="700">Kategorileri</text><text x="430" y="148" font-size="22" text-anchor="middle" fill="#19586e" font-weight="700">karşılaştır</text><text x="155" y="276" font-size="19" text-anchor="middle" fill="#193649" font-weight="700">Haftalık kâğıt (kg)</text><path d="M50 295V400H260" stroke="#193649" stroke-width="2" fill="none"/><polyline points="85,375 140,345 200,325 245,310" fill="none" stroke="#504273" stroke-width="4"/><circle cx="85" cy="375" r="5" fill="#504273"/><circle cx="140" cy="345" r="5" fill="#504273"/><circle cx="200" cy="325" r="5" fill="#504273"/><circle cx="245" cy="310" r="5" fill="#504273"/><text x="155" y="428" font-size="18" text-anchor="middle" fill="#193649">Hafta</text><text x="30" y="350" font-size="18" text-anchor="end" fill="#193649">kg</text><text x="430" y="340" font-size="22" text-anchor="middle" fill="#504273" font-weight="700">Zamanla değişimi</text><text x="430" y="368" font-size="22" text-anchor="middle" fill="#504273" font-weight="700">göster</text><text x="155" y="486" font-size="19" text-anchor="middle" fill="#193649" font-weight="700">Atık türleri (%)</text><circle cx="155" cy="560" r="55" fill="#19586e"/><path d="M155 560L155.0 615.0A55 55 0 0 1 102.7 543.0Z" fill="#e2b23c"/><path d="M155 560L102.7 543.0A55 55 0 0 1 155.0 505.0Z" fill="#b4540a"/><text x="155" y="635" font-size="17" text-anchor="middle" fill="#193649">Kâğıt 50 · Plastik 30 · Cam 20</text><text x="430" y="556" font-size="22" text-anchor="middle" fill="#b4540a" font-weight="700">Bütünün payını</text><text x="430" y="584" font-size="22" text-anchor="middle" fill="#b4540a" font-weight="700">göster</text><path d="M20 255H580" stroke="#b9cbe0" stroke-dasharray="6 6"/><path d="M20 465H580" stroke="#b9cbe0" stroke-dasharray="6 6"/></g></svg><figcaption style="padding:8px 14px 0;font-size:.9rem;text-align:center">Soruya göre grafik seçimi. Sütun grafiği kategorileri karşılaştırır, çizgi grafiği zamanla değişimi, daire grafiği bütünün payını gösterir.</figcaption></figure><div class="tablo-kap"><table><caption>Özet ölçüleri karşılaştır</caption><thead><tr><th scope="col">Ölçü</th><th scope="col">Cevapladığı soru</th><th scope="col">4, 6, 8 için sonuç</th><th scope="col">Ne zaman uygun?</th></tr></thead><tbody><tr><th scope="row">Toplam</th><td>Hepsi birlikte ne kadar?</td><td>18</td><td>Toplam miktar önemliyse.</td></tr><tr><th scope="row">Ortalama</th><td>Tipik değer nedir?</td><td>6</td><td>Farklı dönemleri tek sayıyla özetlemek için.</td></tr><tr><th scope="row">Tepe değer</th><td>En sık hangi değer çıkıyor?</td><td>Yok (hiçbiri tekrar etmiyor)</td><td>Kategoriler ya da tekrar eden değerler varsa.</td></tr></tbody></table></div><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir sınıfta öğrencilerin ayakkabı numaraları 36, 37, 37, 38, 37 şeklindedir. Bu verinin tepe değeri kaçtır?&quot;, &quot;secenekler&quot;: [&quot;36&quot;, &quot;37&quot;, &quot;38&quot;, &quot;Tepe değer yoktur&quot;], &quot;dogru&quot;: 1, &quot;aciklama&quot;: &quot;37 üç kez tekrar ediyor, diğerleri daha az. En sık görülen değer olan 37 tepe değerdir.&quot;}"></div><h3>Hangi grafik ne zaman?</h3><p>Grafik türü sorunun cinsine göre değişir. Farklı kategorileri yan yana karşılaştırmak için sütun grafiği uygundur. Zamanla değişimi göstermek için çizgi grafiği daha iyi çalışır, çünkü noktaları birleştiren çizgi artışı ya da azalışı gösterir. Hangisini seçersen seç başlık, eksen adı ve birimi yazmalısın.</p><div class="tablo-kap"><table><caption>Soruya göre grafik seçimi</caption><thead><tr><th scope="col">Soru</th><th scope="col">Uygun grafik</th><th scope="col">Neden?</th></tr></thead><tbody><tr><th scope="row">Hangi sınıf en çok kâğıt topladı?</th><td>Sütun grafiği</td><td>Sınıflar ayrı kategoridir, karşılaştırma yapılır.</td></tr><tr><th scope="row">Kâğıt miktarı haftadan haftaya nasıl değişti?</th><td>Çizgi grafiği</td><td>Zamanla değişim görülür.</td></tr><tr><th scope="row">Bir öğrencinin üç kitabının sayfa sayısı?</th><td>Sütun grafiği</td><td>Üç ayrı kategori yan yana karşılaştırılır.</td></tr></tbody></table></div><p class="kutu kutu-dikkat"><strong>Unutma:</strong> Dikey ekseni sıfırdan başlatmazsan küçük fark çok büyük görünebilir. Ayrıca grafik bir farkı gösterir ama nedenini tek başına kanıtlamaz.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir sınıfın üç haftalık atık kâğıt miktarındaki değişimi göstermek isteyen öğrenci hangi grafiği seçmelidir?&quot;, &quot;secenekler&quot;: [&quot;Çizgi grafiği&quot;, &quot;Yalnız toplam yazmak&quot;, &quot;Eksensiz serbest çizim&quot;, &quot;Hiç grafik kullanmamak&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;Zaman içindeki değişim çizgi grafiğiyle en iyi görülür. Hangi grafik olursa olsun başlık ve eksen adı yazılmalıdır.&quot;}"></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 494" width="360" height="494" style="max-width:100%;height:auto" font-family="Nunito, Segoe UI, Arial, sans-serif" role="img" aria-label="Veri Analizi ve Görselleştirme. 1. adım: Soruya uygun karşılaştırmayı seç. · 2. adım: Birimleri ve kategorileri kontrol et. · 3. adım: Uygun grafiği çiz; başlık, eksen ve birimleri yaz. · 4. adım: Grafikten çıkan sonucu söyle; verinin göstermediği nedeni ekleme."><rect width="360" height="494" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="20" font-weight="700">Veri Analizi ve Görselleştirme</text><rect x="16" y="62" width="328" height="72" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="87" fill="#19586e" font-size="17" font-weight="700">1. adım</text><text x="29" y="113" fill="#193649" font-size="17">Soruya uygun karşılaştırmayı seç.</text><path d="M180 138v17m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="160" width="328" height="72" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="185" fill="#504273" font-size="17" font-weight="700">2. adım</text><text x="29" y="211" fill="#193649" font-size="17">Birimleri ve kategorileri kontrol et.</text><path d="M180 236v17m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="258" width="328" height="96" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="283" fill="#19586e" font-size="17" font-weight="700">3. adım</text><text x="29" y="309" fill="#193649" font-size="17">Uygun grafiği çiz; başlık, eksen ve</text><text x="29" y="333" fill="#193649" font-size="17">birimleri yaz.</text><path d="M180 358v17m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="380" width="328" height="96" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="405" fill="#504273" font-size="17" font-weight="700">4. adım</text><text x="29" y="431" fill="#193649" font-size="17">Grafikten çıkan sonucu söyle; verinin</text><text x="29" y="455" fill="#193649" font-size="17">göstermediği nedeni ekleme.</text></svg><figcaption style="padding:8px 14px 0;font-size:.9rem;text-align:center">Veri Analizi ve Görselleştirme. 1. adım: Soruya uygun karşılaştırmayı seç. · 2. adım: Birimleri ve kategorileri kontrol et. · 3. adım: Uygun grafiği çiz; başlık, eksen ve birimleri yaz. · 4. adım: Grafikten çıkan sonucu söyle; verinin göstermediği nedeni ekleme.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<div class="tablo-kap"><table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Toplam</th><td>Değerleri bir araya getirerek genel miktarı verir.</td></tr><tr><th scope='row'>Ortalama</th><td>Değerlerin toplamının, sayısal değerlerin sayısına bölünmesidir.</td></tr><tr><th scope='row'>Tepe değer</th><td>Bir veri kümesinde en sık görülen değerdir.</td></tr><tr><th scope='row'>Sütun grafiği</th><td>Kategoriler arasındaki miktarları karşılaştırır.</td></tr><tr><th scope='row'>Çizgi grafiği</th><td>Zaman içindeki değişimi göstermeye uygundur.</td></tr><tr><th scope='row'>Eksen etiketi</th><td>Grafikte ölçülen özelliği ve birimi bildirir.</td></tr><tr><th scope='row'>Ölçek</th><td>Grafikte değer aralıklarının nasıl gösterildiğini belirtir.</td></tr><tr><th scope='row'>Nedensellik</th><td>İki değişimin birlikte görülmesinden tek başına kanıtlanamaz.</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Örnek 1</h3><p>Araştırma sorusuna uygun karşılaştırmayı seç.</p><p>Bu adımın gerekçesi: Soru, toplam mı, değişim mi, kategori farkı mı aranacağını belirler.</p><h3>Örnek 2</h3><p>Verileri birim ve kategori bakımından kontrol et.</p><p>Bu adımın gerekçesi: Farklı birim veya yinelenen kategori adları karşılaştırmayı bozar.</p><h3>Örnek 3</h3><p>Uygun grafik türünü seç; başlık ve eksenleri adlandır.</p><p>Bu adımın gerekçesi: Doğru grafik türü ve etiketler, okurun veriyi yanlış anlamasını önler.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<p>Üç haftalık atık kâğıt verisini çizgi grafiğine aktar. Uygulama: Seçtiğin tablolama programında yeni dosya aç. A1 hücresine Hafta, B1 hücresine Atık kâğıt (kg) yaz; 1, 2, 3. hafta için 4, 6, 8 değerlerini ayrı satırlara gir. Programın formül araçlarıyla toplamı, ortalamayı ve ardışık haftalar arasındaki farkları hesapla; toplamın 18 kg, ortalamanın 6 kg ve iki farkın da 2 kg olduğunu elle kontrol et. Hafta ve miktar hücrelerini seçerek programın grafik aracıyla çizgi grafiği oluştur; toplam/ortalama sonuçlarını veri serisine katma. Başlık, eksen adları ve birimleri ekle; eşit ölçek ve sıfırdan başlayan dikey eksen kullan. Hesap ve grafiğin araştırma sorusunu nasıl yanıtladığını iki cümleyle açıkla; neden-sonuç iddiası için hangi ek veriye ihtiyaç duyduğunu belirt. Formülleri ve grafiği içeren dosyanı kaydet.</p><details><summary>Örnek çözüm ve kontrol</summary><p>Haftalar yatay eksende, kilogram dikey eksende olsun.</p><p>Artış gözlenir; neden hakkında karar vermek için ek kanıt gerektiğini not et.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Bir tablo sorusuna uygun grafik türünü gerekçesiyle seç.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Soru «Bir haftada sıcaklık nasıl değişti?» ise çizgi grafiği seçerim, çünkü zaman içindeki değişimi gösterir. Soru «Hangi kulübe kaç kişi katıldı?» olsaydı kategorileri karşılaştıran sütun grafiği uygun olurdu.</p><p>Değerlendirme: Grafik türü sorunun yapısıyla gerekçelendirilmiş mi?</p></details><p>Bir grafiğin yanıltıcı olabileceği iki özelliği belirt.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Birincisi, dikey eksenin sıfırdan başlamaması küçük farkı büyük gösterebilir. İkincisi, eksen etiketi veya birimin yazılmaması okurun sayıların neyi gösterdiğini yanlış anlamasına yol açar.</p><p>Değerlendirme: İki özellik ve her birinin nasıl yanılttığı açıklanmış mı?</p></details><p>Veri artışı ile artışın nedenini ayıran örnek ver.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Kütüphaneye gelen öğrenci sayısı bir ayda arttı; bu, verinin gösterdiği artıştır. «Yeni raflar yüzünden arttı» demek nedendir ve yalnız sayılarla kanıtlanamaz; sınav haftası gibi başka etkenler de araştırılmalıdır.</p><p>Değerlendirme: Gözlenen artış ile öne sürülen neden ayrılmış ve başka olası etken belirtilmiş mi?</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li>Grafikten tek başına neden-sonuç çıkarmak.</li><li>Başlıksız grafik veya uygun olmayan ölçek kullanmak.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/tablolama-programlarina-giris/">Tablolama Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/gercek-yasam-problemleri-ile-tablolama/">Gerçek Yaşam Problemleri ile Tablolama</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/veri-toplama-ve-duzenleme/">Veri Toplama ve Düzenleme</a></li><li aria-current="page">Veri Analizi ve Görselleştirme</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-duzenleme-programlarina-giris/">Ses Düzenleme Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-dosyasi-icin-kurgu-olusturma/">Ses Dosyası İçin Kurgu Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-dosyasi-gelistirme/">Ses Dosyası Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-duzenleme-programlarina-giris/">Video Düzenleme Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-dosyasi-icin-kurgu-olusturma/">Video Dosyası İçin Kurgu Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-dosyasi-gelistirme/">Video Dosyası Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/dijital-urun-tasarimi-ve-gelistirme-degerlendirmesi/">Tema değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/683">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 72–85</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Analiz, araştırma sorusuna göre veriyi karşılaştırma veya özetlemedir.</li>
+            <li>Uygulama sırası: Araştırma sorusuna uygun karşılaştırmayı seç. Verileri birim ve kategori bakımından kontrol et.</li>
+            <li>Sık yapılan hata: Grafikten tek başına neden-sonuç çıkarmak.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+          <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Us Ders</span>
+      <span>Öğrenmenin Her Aşamasında Yanındayız</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "“Değerleri bir araya getirerek genel miktarı verir.” tanımı hangi kavramı anlatır?",
+    "secenekler": [
+      "Çizgi grafiği",
+      "Toplam",
+      "Tepe değer",
+      "Sütun grafiği"
+    ],
+    "dogru": 1,
+    "aciklama": "Toplam, değerleri bir araya getirerek genel miktarı verir."
+  },
+  {
+    "soru": "Bir kavram kartında şu açıklama yazıyor: Değerlerin toplamının, sayısal değerlerin sayısına bölünmesidir. Kartın başlığı hangisi olmalıdır?",
+    "secenekler": [
+      "Çizgi grafiği",
+      "Eksen etiketi",
+      "Sütun grafiği",
+      "Ortalama"
+    ],
+    "dogru": 3,
+    "aciklama": "Ortalama, değerlerin toplamının kayıt sayısına bölünmesidir."
+  },
+  {
+    "soru": "Ders notundaki “Bir veri kümesinde en sık görülen değerdir.” cümlesi hangi terimle tamamlanır?",
+    "secenekler": [
+      "Tepe değer",
+      "Çizgi grafiği",
+      "Eksen etiketi",
+      "Ölçek"
+    ],
+    "dogru": 0,
+    "aciklama": "Tepe değer, bir veri kümesinde en sık görülen değerdir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme konusunda şu özelliğe sahip kavram hangisidir: Kategoriler arasındaki miktarları karşılaştırır.",
+    "secenekler": [
+      "Sütun grafiği",
+      "Nedensellik",
+      "Ölçek",
+      "Eksen etiketi"
+    ],
+    "dogru": 0,
+    "aciklama": "Sütun grafiği, kategoriler arasındaki miktarları karşılaştırır."
+  },
+  {
+    "soru": "Aşağıdaki seçeneklerden hangisi şu açıklamaya karşılık gelir: Zaman içindeki değişimi göstermeye uygundur.",
+    "secenekler": [
+      "Nedensellik",
+      "Çizgi grafiği",
+      "Ölçek",
+      "Toplam"
+    ],
+    "dogru": 1,
+    "aciklama": "Çizgi grafiği, zaman içindeki değişimi göstermeye uygundur."
+  },
+  {
+    "soru": "Bir öğrenci kavramı “Grafikte ölçülen özelliği ve birimi bildirir.” diye tanımlıyor. Hangi terimi anlatıyor?",
+    "secenekler": [
+      "Ortalama",
+      "Nedensellik",
+      "Toplam",
+      "Eksen etiketi"
+    ],
+    "dogru": 3,
+    "aciklama": "Eksen etiketi, grafikte ölçülen özelliği ve birimi bildirir."
+  },
+  {
+    "soru": "Sözlükte “Grafikte değer aralıklarının nasıl gösterildiğini belirtir.” yazıyor. Bu tanımın karşılığı nedir?",
+    "secenekler": [
+      "Ortalama",
+      "Toplam",
+      "Ölçek",
+      "Tepe değer"
+    ],
+    "dogru": 2,
+    "aciklama": "Ölçek, grafikte değer aralıklarının nasıl gösterildiğini belirtir."
+  },
+  {
+    "soru": "Veri Analizi ve Görselleştirme çalışma kartında «İki değişimin birlikte görülmesinden tek başına kanıtlanamaz.» bilgisi hangi başlığın altına yazılır?",
+    "secenekler": [
+      "Sütun grafiği",
+      "Tepe değer",
+      "Ortalama",
+      "Nedensellik"
+    ],
+    "dogru": 3,
+    "aciklama": "Nedensellik, iki değişimin birlikte görülmesinden tek başına kanıtlanamaz."
+  },
+  {
+    "soru": "Üç sınıf sırasıyla 24, 31 ve 25 kg atık kâğıt toplamış. Okulun hedefi 75 kg ise hangisi doğrudur?",
+    "secenekler": [
+      "Toplam 70 kg olduğu için hedefe 5 kg kalmıştır",
+      "Toplam 75 kg olduğu için hedef tam tutmuştur",
+      "Toplam 80 kg olduğu için hedef 5 kg aşılmıştır",
+      "En büyük değer 31 kg olduğu için hedef tutmamıştır"
+    ],
+    "dogru": 2,
+    "aciklama": "24 + 31 + 25 = 80 kg eder."
+  },
+  {
+    "soru": "Bir öğrencinin dört denemedeki süreleri 14, 12, 16 ve 18 saniyedir. Ortalama süre kaç saniyedir?",
+    "secenekler": [
+      "14",
+      "16",
+      "60",
+      "15"
+    ],
+    "dogru": 3,
+    "aciklama": "Toplam 60'tır; 4'e bölünür."
+  },
+  {
+    "soru": "Sınıfta tutulan evcil hayvan listesi: kedi, kuş, kedi, balık, kuş, kedi. Tepe değer hangisidir?",
+    "secenekler": [
+      "Kuş",
+      "Balık",
+      "Kedi",
+      "6"
+    ],
+    "dogru": 2,
+    "aciklama": "En sık yazılan değer üç kez geçen “kedi”dir."
+  },
+  {
+    "soru": "Sütun grafiğinde elma 8, armut 5, muz 12 birimdir. En çok ve en az tercih edilen arasındaki fark kaçtır?",
+    "secenekler": [
+      "7",
+      "4",
+      "3",
+      "12"
+    ],
+    "dogru": 0,
+    "aciklama": "En çok 12, en az 5'tir: 12 − 5 = 7."
+  },
+  {
+    "soru": "Çizgi grafiğinde sıcaklık pazartesiden perşembeye 10, 14, 14, 9 derece görünüyor. Hangi iki gün arasında değişim olmamıştır?",
+    "secenekler": [
+      "Pazartesi ile salı",
+      "Salı ile çarşamba",
+      "Çarşamba ile perşembe",
+      "Pazartesi ile perşembe"
+    ],
+    "dogru": 1,
+    "aciklama": "Salı ve çarşamba değerleri 14'tür."
+  },
+  {
+    "soru": "Günlere göre içilen su miktarını gösteren grafikte dikey eksene en uygun etiket hangisidir?",
+    "secenekler": [
+      "İçilen su (litre)",
+      "Günlerin adı",
+      "Sayılar",
+      "Grafiğim"
+    ],
+    "dogru": 0,
+    "aciklama": "Etiket ölçülen özelliği ve birimi bildirir."
+  },
+  {
+    "soru": "Dikey eksen 0, 10, 20, 30 diye ilerliyor. 10 ile 20 çizgisinin tam ortasında biten sütun kaç gösterir?",
+    "secenekler": [
+      "10",
+      "20",
+      "15",
+      "25"
+    ],
+    "dogru": 2,
+    "aciklama": "İki eşit aralığın ortasındaki değer 15'tir."
+  },
+  {
+    "soru": "Bir haftada toplanan plastik kapak sayıları 10, 15 ve 25. Haftanın tamamında kaç kapak toplandığını veren işlem hangisidir?",
+    "secenekler": [
+      "Ortalama",
+      "Toplam",
+      "Tepe değer",
+      "Ölçek"
+    ],
+    "dogru": 1,
+    "aciklama": "Toplam, değerleri bir araya getirerek genel miktarı verir."
+  },
+  {
+    "soru": "Üç günde 6, 8 ve 10 kitap ödünç alınmış. Günlük ortalama kaçtır?",
+    "secenekler": [
+      "8",
+      "24",
+      "10",
+      "3"
+    ],
+    "dogru": 0,
+    "aciklama": "Toplam 24'tür; 3 güne bölününce 8 bulunur."
+  },
+  {
+    "soru": "Ayakkabı numaraları 36, 37, 37, 38, 37, 39. Tepe değer hangisidir?",
+    "secenekler": [
+      "36",
+      "38",
+      "39",
+      "37"
+    ],
+    "dogru": 3,
+    "aciklama": "En sık görülen değer 37'dir."
+  },
+  {
+    "soru": "Beş farklı kulübün üye sayılarını yan yana karşılaştırmak için en uygun grafik hangisidir?",
+    "secenekler": [
+      "Çizgi grafiği",
+      "Yalnız başlık",
+      "Sütun grafiği",
+      "Boş tablo"
+    ],
+    "dogru": 2,
+    "aciklama": "Sütun grafiği kategoriler arasındaki miktarları karşılaştırır."
+  },
+  {
+    "soru": "Bir fidanın altı hafta boyunca boyunun nasıl değiştiğini göstermek için hangi grafik daha uygundur?",
+    "secenekler": [
+      "Sınıf listesi",
+      "Tek sütunlu metin",
+      "Çizgi grafiği",
+      "Haftaları gizleyen resim"
+    ],
+    "dogru": 2,
+    "aciklama": "Zaman içindeki değişimi çizgi grafiği iyi gösterir."
+  },
+  {
+    "soru": "Grafikte dikey eksende yalnız sayılar var; neyin ölçüldüğü anlaşılmıyor. Ne eksiktir?",
+    "secenekler": [
+      "Daha çok renk",
+      "Üç boyut",
+      "Eksen etiketi",
+      "Animasyon"
+    ],
+    "dogru": 2,
+    "aciklama": "Eksen etiketi ölçülen özelliği ve birimi bildirir."
+  },
+  {
+    "soru": "Dikey eksende 0, 5, 10, 15 diye eşit aralıklarla ilerlenmesi neyi düzenler?",
+    "secenekler": [
+      "Dosya türünü",
+      "Veri kaynağını",
+      "Tepe değeri",
+      "Ölçeği"
+    ],
+    "dogru": 3,
+    "aciklama": "Ölçek, grafikte değer aralıklarının nasıl gösterildiğini belirtir."
+  },
+  {
+    "soru": "“En çok tercih edilen meyve hangisi?” sorusu için meyve adlarından oluşan verilerde hangi özet kullanılır?",
+    "secenekler": [
+      "Tepe değer",
+      "Ortalama",
+      "Toplam uzunluk",
+      "Eksen birimi"
+    ],
+    "dogru": 0,
+    "aciklama": "En sık görülen kategori tepe değerdir; meyve adlarının ortalaması alınamaz."
+  },
+  {
+    "soru": "Dört sınıfın topladığı pil sayıları sütun grafiğinde verilmiş. En uzun sütun neyi gösterir?",
+    "secenekler": [
+      "En kalabalık sınıfı",
+      "En yaşlı sınıfı",
+      "En çok pil toplayan sınıfı",
+      "En kısa sürede toplayan sınıfı"
+    ],
+    "dogru": 2,
+    "aciklama": "Sütun boyu yalnız grafikte ölçülen miktarı gösterir."
+  },
+  {
+    "soru": "Aşağıdaki grafik başlıklarından hangisi en açıklayıcıdır?",
+    "secenekler": [
+      "Grafik 1",
+      "Güzel sonuçlar",
+      "Sınıfımızın bu yıl yaptığı bütün güzel çalışmalar",
+      "6-A sınıfının haftalara göre topladığı atık kâğıt (kg)"
+    ],
+    "dogru": 3,
+    "aciklama": "Başlık neyin, kimin ve hangi birimle gösterildiğini anlatmalıdır."
+  },
+  {
+    "soru": "Bir ayda her gün ölçülen hava sıcaklığındaki yükseliş ve düşüşleri izlemek isteyen öğrenci neyi seçmelidir?",
+    "secenekler": [
+      "Yalnız toplam",
+      "Çizgi grafiği",
+      "Yalnız tepe değer",
+      "Alfabetik liste"
+    ],
+    "dogru": 1,
+    "aciklama": "Sıralı zaman verisinde değişim çizgi grafiğiyle izlenir."
+  },
+  {
+    "soru": "Notlar: 60, 70, 80, 90. Ortalama için hangi işlem yapılır?",
+    "secenekler": [
+      "En büyükten en küçüğü çıkarmak",
+      "En sık notu yazmak",
+      "Notları toplayıp 4'e bölmek",
+      "Notları 100 ile çarpmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Ortalama, toplamın kayıt sayısına bölünmesidir."
+  },
+  {
+    "soru": "“Sınıfça toplam kaç sayfa okuduk?” sorusuna hangi analiz doğrudan yanıt verir?",
+    "secenekler": [
+      "En sık değeri bulmak",
+      "Grafiğin rengini seçmek",
+      "Sayfaları alfabetik sıralamak",
+      "Sayfa sayılarını toplamak"
+    ],
+    "dogru": 3,
+    "aciklama": "Soru genel miktarı sorduğu için toplam gerekir."
+  },
+  {
+    "soru": "Bir sınıf atık kâğıt toplamıştır: 1. hafta 4 kg, 2. hafta 6 kg, 3. hafta 8 kg. Hangisi bu verilere dayanan doğru bir bulgu cümlesidir?",
+    "secenekler": [
+      "Kâğıt toplayan sınıf derslerinde de daha başarılıdır.",
+      "Gelecek hafta kesinlikle 10 kg kâğıt toplanacaktır.",
+      "En çok kâğıt 8 kg ile 3. haftada toplanmıştır.",
+      "En çok kâğıt 6 kg ile 2. haftada toplanmıştır."
+    ],
+    "dogru": 2,
+    "aciklama": "Verilen değerler içinde en büyüğü 3. haftadaki 8 kg'dır."
+  },
+  {
+    "soru": "Kayıtlarda “kg” ve “g” birlikte kullanılmış. Grafik çizmeden önce ne yapılmalıdır?",
+    "secenekler": [
+      "Büyük sayıları ayrı renge boyamak",
+      "Bütün değerleri aynı birime dönüştürmek",
+      "Birim yazmamak",
+      "Gram değerlerini silmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Farklı birimler dönüştürülmeden karşılaştırılamaz."
+  },
+  {
+    "soru": "Satışlar 50 ve 55 iken dikey eksen 49'dan başlatılıyor; ikinci sütun birkaç kat uzun görünüyor. Sorun nedir?",
+    "secenekler": [
+      "Sütun grafiği sayı gösteremez",
+      "Ortalama yanlış hesaplanmış",
+      "Ölçek farkı olduğundan büyük gösteriyor",
+      "Eksen etiketi çok doğru"
+    ],
+    "dogru": 2,
+    "aciklama": "Sütun grafiğinde ekseni sıfırdan başlatmamak farkı abartabilir."
+  },
+  {
+    "soru": "Dondurma satışı ile güneş çarpması sayısı aynı aylarda artıyor. Hangi sonuç doğrudur?",
+    "secenekler": [
+      "Dondurma güneş çarpmasına neden olur",
+      "İki sayı birlikte arttığına göre dondurma satışı yasaklanırsa güneş çarpması da aynı oranda mutlaka azalır",
+      "İki artış birlikte görülüyor; biri diğerine neden oluyor denemez, sıcak hava gibi başka etken olabilir",
+      "Verilerin ikisi de yanlıştır"
+    ],
+    "dogru": 2,
+    "aciklama": "Birlikte değişim tek başına neden-sonuç kanıtlamaz."
+  },
+  {
+    "soru": "Bir bitkinin boyu dört hafta boyunca 3, 5, 8, 12 cm ölçülmüştür. Zaman içindeki değişimi göstermek için en uygun grafik hangisidir?",
+    "secenekler": [
+      "Haftaları yatay eksende gösteren çizgi grafiği",
+      "Haftaları dilim yapan daire grafiği",
+      "Yalnız en uzun boyu gösteren tek sütun",
+      "Ekseni ve başlığı olmayan şekil listesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Çizgi grafiği zamana bağlı değişimi gösterir."
+  },
+  {
+    "soru": "Beş ölçüm: 2, 3, 3, 4, 38. “Tipik değer ortalama olan 10'dur” diyen öğrenciye hangi itiraz uygundur?",
+    "secenekler": [
+      "Ortalama her zaman en küçük ve en büyük sayının toplamıdır; bu yüzden sonuç 40 olmalıdır",
+      "38 en sık görülen değerdir",
+      "Beş sayının ortalaması bulunamaz",
+      "Tek bir çok büyük değer ortalamayı yukarı çekmiş; verilerin çoğu 10'dan küçük"
+    ],
+    "dogru": 3,
+    "aciklama": "Aşırı değer ortalamayı etkiler; sonuç verinin dağılımıyla birlikte yorumlanır."
+  },
+  {
+    "soru": "Aynı veriyi gösteren iki grafikten birinde başlık, eksen adı ve birim yok. Bu grafiğin temel kusuru nedir?",
+    "secenekler": [
+      "Veriler otomatik silinir",
+      "Çubukların boyları kendiliğinden birbirine eşit hâle gelir",
+      "Okuyan kişi neyin ne kadar olduğunu güvenle anlayamaz",
+      "Tepe değer yok olur"
+    ],
+    "dogru": 2,
+    "aciklama": "Başlık, eksen adı ve birim yorum için gereklidir."
+  },
+  {
+    "soru": "Kulüp üyeleri: satranç 12, müzik 18, spor 30. Çizgi grafiği yerine sütun grafiği önerilmesinin gerekçesi nedir?",
+    "secenekler": [
+      "Sayılar çift olduğu için",
+      "Çizgi grafiği yalnız metin gösterir",
+      "Sütun grafiği toplamı kendiliğinden artırır",
+      "Kulüpler zaman sırası olmayan ayrı kategorilerdir"
+    ],
+    "dogru": 3,
+    "aciklama": "Ayrı kategorilerin miktarı sütunla karşılaştırılır; aralarındaki çizgi anlamlı değildir."
+  },
+  {
+    "soru": "Haftalık okuma: 20, 25, boş, 35 dakika. Boş haftayı çizgi grafiğinde 0 göstermenin etkisi nedir?",
+    "secenekler": [
+      "Olmayan bir düşüş varmış gibi görünür",
+      "Ortalama kesin olarak büyür",
+      "Grafik daha doğru olur",
+      "Birim değişir"
+    ],
+    "dogru": 0,
+    "aciklama": "Eksik değer sıfır değildir; ayrıca belirtilmelidir."
+  },
+  {
+    "soru": "Bir öğrenci sınav sonuçlarını özetlemek için yalnız toplam puanı veriyor. 20 ve 35 kişilik iki sınıfı karşılaştırmak için ne daha uygundur?",
+    "secenekler": [
+      "Toplam puanı daha büyük yazmak",
+      "Yalnız kalabalık sınıfı seçmek",
+      "Sınıfların puan ortalamasını karşılaştırmak",
+      "En yüksek bir öğrencinin puanını sınıf puanı saymak"
+    ],
+    "dogru": 2,
+    "aciklama": "Kişi sayıları farklıyken ortalama daha adil karşılaştırma verir."
+  },
+  {
+    "soru": "“Bitki büyüme grafiğine göre su miktarı artınca boy da arttı, demek ki sebep yalnız sudur.” Bu yargıyı sınamak için ne gerekir?",
+    "secenekler": [
+      "Grafiği üç boyutlu yapmak",
+      "Başlığa “kanıtlandı” yazmak",
+      "Işık, toprak ve sıcaklık gibi diğer koşulları aynı tutan bir deneme",
+      "Aynı bitkinin boyunu daha sık ölçüp grafiği yeniden renklendiren bir sunum"
+    ],
+    "dogru": 2,
+    "aciklama": "Neden hakkında karar için diğer etkenler kontrol edilmelidir."
+  },
+  {
+    "soru": "Grafikte haftalar 1, 4, 2, 3 sırasıyla dizilmiş çizgi grafiği zikzak görünüyor. Düzeltme hangisidir?",
+    "secenekler": [
+      "Çizgiyi daha kalın yapmak",
+      "Haftaları silmek",
+      "Değerleri alfabetik yazmak",
+      "Haftaları zaman sırasına koymak"
+    ],
+    "dogru": 3,
+    "aciklama": "Zaman içindeki değişim ancak doğru sırayla okunur."
+  },
+  {
+    "soru": "Aşağıdaki sorulardan hangisi tepe değerle, hangisi toplamla yanıtlanır? 1) En sık seçilen etkinlik 2) Toplanan bütün kitap sayısı",
+    "secenekler": [
+      "1 toplamla, 2 tepe değerle",
+      "1 tepe değerle, 2 toplamla",
+      "İkisi de yalnız ortalamayla",
+      "İkisi de yalnız grafiğin başlığıyla"
+    ],
+    "dogru": 1,
+    "aciklama": "En sık görülen tepe değer, genel miktar toplamdır."
+  },
+  {
+    "soru": "Bir grafikte iki sütun eşit görünüyor; ama eksen birimi birinde “kişi”, diğerinde “yüzde”. Hangi yorum doğrudur?",
+    "secenekler": [
+      "Sütunlar eşitse veriler aynıdır",
+      "Yüzde her zaman kişi sayısıdır",
+      "Farklı birimler olduğu için doğrudan eşit sayılamaz",
+      "Sütun boyu aynıysa iki grafikteki kişi sayısı da aynıdır"
+    ],
+    "dogru": 2,
+    "aciklama": "Karşılaştırma aynı birimle yapılmalıdır."
+  },
+  {
+    "soru": "Yalnız kendi sınıfının verisinden “6. sınıfların hepsi en çok futbolu seviyor” sonucu çıkarılıyor. Eksik nedir?",
+    "secenekler": [
+      "Futbol sayıyla gösterilemez",
+      "Sonuç toplanan verinin sınırını aşıyor; diğer sınıflardan veri yok",
+      "Grafik türü her zaman çizgi olmalı",
+      "Anket yüz yüze yapıldığı için sonuç hiçbir sınıfa, kendi sınıfına bile uygulanamaz"
+    ],
+    "dogru": 1,
+    "aciklama": "Bulgu yalnız ölçülen grup için söylenebilir."
+  },
+  {
+    "soru": "Formülle hesaplanan ortalama, veriler 4, 6, 8 iken 18 çıkıyor. En olası hata nedir?",
+    "secenekler": [
+      "Veriler küçükten büyüğe sıralanmadan formüle yazılmış",
+      "Toplam bulunmuş ama kayıt sayısına bölünmemiş",
+      "Eksen etiketi unutulmuş",
+      "Veriler grafiğe aktarılmış"
+    ],
+    "dogru": 1,
+    "aciklama": "4+6+8=18'dir; ortalama 18÷3=6 olmalıdır."
+  },
+  {
+    "soru": "“Grafik ikna edici olsun diye en düşük haftayı çıkaralım.” önerisine en doğru yanıt hangisidir?",
+    "secenekler": [
+      "Veriyi gizlemek yanıltır; tüm haftalar gösterilip düşüşün olası nedeni not edilmeli",
+      "En düşük hafta çıkarılabilir, yeter ki grafiğin başlığı olumlu bir ifadeyle yazılsın",
+      "Çıkarılan hafta yerine en yüksek değer yazılmalı",
+      "Yalnız renk değiştirilerek veri çıkarılabilir"
+    ],
+    "dogru": 0,
+    "aciklama": "Analiz soruya dürüst yanıt vermelidir."
+  },
+  {
+    "soru": "Atık kâğıt: 1. hafta 4 kg, 2. hafta 6 kg, 3. hafta 8 kg. Hangi yorum veriye tam olarak dayanır?",
+    "secenekler": [
+      "Dördüncü hafta kesinlikle 10 kg olacaktır.",
+      "Artışın nedeni öğrencilerin daha çok ders çalışmasıdır.",
+      "Üç haftada haftalık miktar her seferinde 2 kg artmıştır.",
+      "Okulun tamamı daha az kâğıt kullanmaktadır."
+    ],
+    "dogru": 2,
+    "aciklama": "4→6→8 farkları 2 kg'dır; neden ve gelecek bu veriden bilinemez."
+  },
+  {
+    "soru": "Aynı veride üç haftanın toplamı ve haftalık ortalaması sırasıyla kaçtır?",
+    "secenekler": [
+      "18 kg ve 6 kg",
+      "18 kg ve 8 kg",
+      "8 kg ve 6 kg",
+      "12 kg ve 4 kg"
+    ],
+    "dogru": 0,
+    "aciklama": "4+6+8=18; 18÷3=6."
+  },
+  {
+    "soru": "Artışın nedenini merak eden grup grafiğe ek olarak hangi veriyi toplamalıdır?",
+    "secenekler": [
+      "Her hafta katılan öğrenci sayısı ve toplama gün sayısı",
+      "Grafiğin çizildiği programın sürümü",
+      "Kâğıt kutusunun rengi dışında hiçbir şey",
+      "Öğrencilerin ev adresleri"
+    ],
+    "dogru": 0,
+    "aciklama": "Katılım ve süre miktarı etkileyebilecek bilgilerdir."
+  },
+  {
+    "soru": "Kantinde bir haftada ayran 120, su 150, meyve suyu 90 satılmış. Müdür hangisinden daha çok sipariş gerektiğini görsel olarak görmek istiyor. En uygun sunum hangisidir?",
+    "secenekler": [
+      "Ürün adlarını zaman sırası gibi birleştiren çizgi grafiği",
+      "Yalnız toplam 360 sayısını yazmak",
+      "Satış adetlerini yalnız dikey ekseni 85'ten başlayan ve farkları büyüten sütun grafiği",
+      "Ürünleri yatay, satış adedini sıfırdan başlayan dikey eksende gösteren sütun grafiği"
+    ],
+    "dogru": 3,
+    "aciklama": "Kategoriler adil ölçekle ve açık eksenlerle karşılaştırılır."
+  },
+  {
+    "soru": "İki sınıfın kitap sayıları: A sınıfı 20 öğrenci 100 kitap, B sınıfı 40 öğrenci 160 kitap. Hangi ifade doğrudur?",
+    "secenekler": [
+      "Toplamda da ortalamada da B öndedir",
+      "Toplamda A, ortalamada B öndedir",
+      "İki sınıf her ölçüde eşittir",
+      "Toplamda B, kişi başı ortalamada A öndedir"
+    ],
+    "dogru": 3,
+    "aciklama": "A: 100÷20=5; B: 160÷40=4. Toplam ise B'de büyüktür."
+  },
+  {
+    "soru": "Grafikte dondurma satışı ile yüzme havuzuna gelen kişi sayısı aynı aylarda artıyor. “Dondurma insanları havuza getiriyor” yorumu neden kabul edilemez?",
+    "secenekler": [
+      "Grafikler iki farklı olaya ait sayıları aynı aylar üzerinde hiçbir zaman birlikte gösteremez",
+      "Birlikte artış neden-sonuç kanıtı değildir; sıcak hava ikisini de etkileyebilir",
+      "Satış sayıları grafiğe aktarılınca gerçek değerlerini yitirir",
+      "Artan veriler yalnız tabloyla yorumlanabilir, grafikle yorumlanamaz"
+    ],
+    "dogru": 1,
+    "aciklama": "İki değişimin birlikte görülmesi tek başına nedensellik göstermez."
+  },
+  {
+    "soru": "Ankette ulaşım yanıtları: yürüyerek 14, servis 9, otobüs 14, araba 3. Tepe değer için hangisi söylenir?",
+    "secenekler": [
+      "Yalnız yürüyerek en sık yanıttır",
+      "Servis tepe değerdir çünkü ortadadır",
+      "Tepe değer 40'tır",
+      "Yürüyerek ve otobüs birlikte en sık yanıtlardır"
+    ],
+    "dogru": 3,
+    "aciklama": "İki yanıt da 14 ile en yüksek sıklıktadır."
+  },
+  {
+    "soru": "Üç günde kütüphaneye gelen kişi sayıları 12, 18 ve 15'tir. Günlük ortalama kaçtır?",
+    "secenekler": [
+      "18",
+      "45",
+      "12",
+      "15"
+    ],
+    "dogru": 3,
+    "aciklama": "Toplam 45'tir; 3'e bölününce 15 bulunur."
+  },
+  {
+    "soru": "Bir sunumda sıcaklık grafiğinin dikey ekseni “10, 11, 25, 26” diye eşit boşluklarla yazılmış. Bu ölçek neden yanıltır?",
+    "secenekler": [
+      "Dikey eksende sayılar yazıldığında boşlukların uzunluğu hiçbir zaman yorumu etkilemez",
+      "Dört sayı fazla azdır diye eksen silinmelidir",
+      "Eşit boşluklar farklı büyüklükte değer farklarını aynıymış gibi gösterir",
+      "Yalnız çift sayılar kullanılabilir"
+    ],
+    "dogru": 2,
+    "aciklama": "Ölçekte eşit aralıklar eşit değer farkını temsil etmelidir."
+  },
+  {
+    "soru": "Grafikte 2. haftada beklenmedik biçimde 60 kg görünüyor; diğer haftalar 4–8 kg. Yorumdan önce ne yapılmalıdır?",
+    "secenekler": [
+      "Kaynak kayda bakıp değerin ve biriminin doğru girildiğini kontrol etmek",
+      "60 kg'ı büyük başarı diye hemen duyurmak",
+      "Eksen ölçeğini gizleyerek farkı küçültmek",
+      "Değer yüksek olduğu için o haftayı grafikten not düşmeden tamamen çıkarmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Olağan dışı değer yorumlanmadan önce doğrulanır."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

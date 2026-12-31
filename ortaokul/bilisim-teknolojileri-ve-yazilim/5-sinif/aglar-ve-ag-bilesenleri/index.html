@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bilgisayar Ağları ve Ağ Bileşenleri – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Us Ders</title>
+  <meta name="description" content="Ağ, cihazların veri ve kaynak paylaşmasını sağlar. Yerel ağ, internet ve ağ bileşenleri farklı işlevler taşır.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" type="image/png" href="/ortak/img/favicon.png">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="canonical" href="https://fen.sentralyx.com/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/aglar-ve-ag-bilesenleri/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Us Ders">
+  <meta property="og:title" content="Bilgisayar Ağları ve Ağ Bileşenleri – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Us Ders">
+  <meta property="og:description" content="Ağ, cihazların veri ve kaynak paylaşmasını sağlar. Yerel ağ, internet ve ağ bileşenleri farklı işlevler taşır.">
+  <meta property="og:url" content="https://fen.sentralyx.com/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/aglar-ve-ag-bilesenleri/">
+  <meta property="og:image" content="https://fen.sentralyx.com/ortak/img/usders-logo.png">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="133">
+  <meta name="twitter:card" content="summary">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+        <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>5. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/5-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/5-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/5-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/5-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/5-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+      <button class="ara-dugme" type="button" aria-label="Sitede ara" title="Sitede ara"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Ara</span></button>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">‹ 5. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <img class="kapak-simge" src="/ortak/img/ortaokul/kapak-simge/5/bilisim-teknolojileri-ve-yazilim/5-bilisim-teknolojileri-ve-yazilim-aglar-ve-ag-bilesenleri-3d.webp" width="72" height="72" alt="" loading="lazy">
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="5. Sınıf Bilişim Teknolojileri ve Yazılım">Bilgisayar Ağları ve Ağ Bileşenleri</h1></div>
+      <p>Ağ, cihazların veri ve kaynak paylaşmasını sağlar. Yerel ağ, internet ve ağ bileşenleri farklı işlevler taşır.</p>
+      <div class="ybas-alt"><span>8 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Bir ağ, iki veya daha fazla cihazın veri paylaşmak üzere bağlantı kurduğu düzendir. Okuldaki bilgisayarlar aynı yazıcıya ağ yoluyla çıktı gönderebilir. Yazıcı doğrudan bir sınıf bilgisayarına bağlıysa ve paylaşıma açılmadıysa yalnız o cihazdan kullanılabilir; ağa ve izne bağlı bir yazıcıya birden çok cihaz erişebilir. Yerel ağın çalışması için her zaman internet gerekmez. Okul içindeki bir cihaz başka bir cihazla haberleşebilir, ancak dış dünyadaki web sitelerine ulaşamayabilir.</p><figure class="msekil"><img src="/ortak/img/5sinif-bty-gorsel/ag-bilesenleri-okul-agi.webp" alt="Okul sınıfında bir yönlendirici internete bağlı. Yönlendirici bir anahtara, anahtar da kablolu bilgisayarlara ve bir erişim noktasına bağlanıyor. Dizüstü bilgisayarlar ve tablet kablosuz bağlanıyor." width="768" height="512" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;max-width:560px;margin:0 auto"><figcaption style="font-size:.9rem;line-height:1.5;margin-top:8px">Okul ağı: yönlendirici dış ağa bağlanır; anahtar kablolu bilgisayarları ve erişim noktasını birbirine bağlar; erişim noktası dizüstü ve tableti kablosuz bağlar.</figcaption></figure><p>Bir ağda telefon veya bilgisayar gibi uç cihazlar vardır. Anahtar (switch), yerel ağdaki kablolu cihazları birbirine bağlayabilir. Yönlendirici ayrı ağlar arasında veri trafiğini yöneltir. Erişim noktası kablosuz cihazı ağa bağlamaya yardım eder. Modem, kullanılan erişim hattı için sinyali uygun biçime dönüştüren cihazdır. Evde bu görevlerin birkaçını aynı kutu üstlenebilir. Sunucu bir hizmet veya dosya sunar, istemci ise ondan bir istek yapar. Bir bilgisayar bağlama göre iki rolden birini üstlenebilir.</p><p>Ağ konusunda merak ettiğin bir soruyu yaz. Örneğin “İnternet kesilince okul yazıcısından neden hâlâ çıktı alabiliyoruz?” Çizimde hangi bağlantıların okul içinde, hangilerinin dışarıda olduğunu ayır. Okulun yetkili kişisinden veya güvenilir eğitim kaynağından bilgi al. Yalnız gözlem ve kâğıt modeli kullan; yönetici ayarlarını değiştirmek veya başkasının hesabını kullanmak gerekmez.</p><p>Ağ hakkında topladığımız her cümleyi doğru kabul etmeyiz. İddianın tam olarak ne söylediğini yazar, ders kaynağı ve yetkili kişinin açıklaması gibi kanıtlarla karşılaştırırız. Sonucu “destekleniyor”, “yanlış” veya “henüz doğrulanamadı” diye kaydeder ve nedenini belirtiriz. Bir kaynağın güvenilir olması, bizim o kaynaktan çıkardığımız her sonucun doğru olacağını garanti etmez.</p><h3>Ağ bileşenleri ve görevleri</h3><p>Bir ağda her cihazın ayrı bir görevi vardır. Evde bu görevlerin birkaçını aynı kutu üstlenebilir; bu yüzden bir cihazın adından çok o anda yaptığı işe bak.</p><div class="tablo-kap"><table><caption>Ağ bileşenlerini karşılaştır</caption><thead><tr><th scope="col">Bileşen</th><th scope="col">Görevi</th></tr></thead><tbody><tr><th scope="row">Uç cihaz</th><td>Telefon ya da bilgisayar gibi ağı kullanan cihazdır.</td></tr><tr><th scope="row">Anahtar (switch)</th><td>Yerel ağdaki kablolu cihazları birbirine bağlar.</td></tr><tr><th scope="row">Yönlendirici</th><td>Ayrı ağlar arasında veri trafiğini yöneltir.</td></tr><tr><th scope="row">Erişim noktası</th><td>Kablosuz cihazı ağa bağlamaya yardım eder.</td></tr><tr><th scope="row">Modem</th><td>Erişim hattı için sinyali uygun biçime dönüştürür.</td></tr><tr><th scope="row">Sunucu ve istemci</th><td>Sunucu hizmet ya da dosya sunar; istemci ondan istekte bulunur.</td></tr></tbody></table></div><p class="kutu kutu-ornek"><strong>Okul yazıcısı:</strong> Yazıcı doğrudan tek bir bilgisayara bağlıysa ve paylaşıma açılmadıysa yalnız o bilgisayardan kullanılır. Yazıcı ağa bağlıysa ve izin verilmişse birden çok cihaz çıktı gönderebilir. Yerel ağ için her zaman internet gerekmez; bu yüzden internet kesilse de okul içindeki yazıcıdan çıktı alınabilir.</p><p class="kutu kutu-dikkat"><strong>Unutma:</strong> Bir kutunun tek işi olduğunu varsayma. İnternetin kesilmesi, yerel cihazların bozulduğu anlamına gelmez.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;İnternet bağlantısı kesildiği hâlde okuldaki bir bilgisayar aynı ağdaki yazıcıdan çıktı alabiliyor. Bunun nedeni aşağıdakilerden hangisidir?&quot;, &quot;secenekler&quot;: [&quot;Yerel ağın çalışması için her zaman internet gerekmez&quot;, &quot;Yazıcı internet olmadan da web sitesi açar&quot;, &quot;Bilgisayar sunucuya dönüşmüştür&quot;, &quot;Modem yazıcıya dönüşmüştür&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;Yerel ağdaki cihazlar internet olmadan da birbirleriyle haberleşebilir. Dış dünyadaki web siteleri ise internet gerektirir.&quot;}"></div><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Kablosuz bir tabletin ağa bağlanmasına yardım eden bileşen aşağıdakilerden hangisidir?&quot;, &quot;secenekler&quot;: [&quot;Erişim noktası&quot;, &quot;Anahtar kablosu&quot;, &quot;Sunucu&quot;, &quot;Yazıcı&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;Erişim noktası kablosuz cihazın ağa bağlanmasına yardım eder.&quot;}"></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure class="msekil"><img src="/ortak/img/5sinif-bty-tamamlama/aglar-ve-ag-bilesenleri/ogretici-sema.svg" alt="Okul ağında iletim. Dizüstü ve tablet: Bağlanan uç cihazlar. · Anahtar veya erişim noktası: Uç cihazları yerel ağa bağlar. · Yönlendirici: Yerel ağ ile diğer ağları bağlar. · Sunucu ve yazıcı: Yerel ağda paylaşılan hizmetler." width="360" height="489" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;max-width:360px;margin:0 auto"><figcaption style="font-size:.9rem;line-height:1.5;margin-top:8px">Okul ağında iletim. Dizüstü ve tablet: Bağlanan uç cihazlar. · Anahtar veya erişim noktası: Uç cihazları yerel ağa bağlar. · Yönlendirici: Yerel ağ ile diğer ağları bağlar. · Sunucu ve yazıcı: Yerel ağda paylaşılan hizmetler.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<div class="tablo-kap"><table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Bilgisayar ağı</th><td>Veri veya kaynak paylaşan bağlı cihazlar bütünü</td></tr><tr><th scope='row'>Uç cihaz</th><td>Ağdan veri alan veya ağa veri gönderen kullanıcı cihazı</td></tr><tr><th scope='row'>Yerel ağ</th><td>Ev, sınıf veya bina gibi sınırlı alandaki ağ</td></tr><tr><th scope='row'>İnternet</th><td>Birçok ayrı ağı dünya çapında birbirine bağlayan sistem</td></tr><tr><th scope='row'>Ağ anahtarı</th><td>Yerel ağdaki kablolu cihazları bağlayan ağ bileşeni</td></tr><tr><th scope='row'>Yönlendirici</th><td>Verinin farklı ağlara giden yolunu belirleyen bileşen</td></tr><tr><th scope='row'>Erişim noktası</th><td>Kablosuz cihazların bir yerel ağa katılmasına yardım eden bileşen</td></tr><tr><th scope='row'>Modem</th><td>Erişim hattındaki sinyali uygun biçime dönüştüren bileşen</td></tr><tr><th scope='row'>Sunucu</th><td>Bağlantıdaki cihazlara veri veya hizmet sunan sistem</td></tr><tr><th scope='row'>İstemci</th><td>Sunucudan hizmet veya veri isteyen sistem</td></tr><tr><th scope='row'>Ortak kaynak</th><td>Ağ üzerinden birden fazla yetkili cihazın kullandığı hizmet</td></tr><tr><th scope='row'>Ağ izni</th><td>Hangi cihazın veya hesabın kaynağı kullanabileceğini belirleme</td></tr><tr><th scope='row'>Bağlantı şeması</th><td>Cihaz ve ağ bileşenleri arasındaki yolların çizimi</td></tr><tr><th scope='row'>Yerel servis</th><td>İnternet olmadan da iç ağda erişilebilen hizmet</td></tr><tr><th scope='row'>Bileşik ev ağ cihazı</th><td>Modem, yönlendirici veya erişim noktası görevlerini tek kutuda üstlenebilen aygıt</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Uygulama 1</h3><p>Kâğıttan okul ağı kur</p><ol><li>İki bilgisayar, anahtar ve yazıcı kartı çiz</li><li>Kablolu bağlantıları çiz</li><li>Bir çıktı isteğini okla göster</li></ol><p><strong>Sonuç</strong> Yazıcı, iki cihaz için ortak bir kaynak olabilir.</p><h3>Uygulama 2</h3><p>İstemci ve sunucuyu canlandır</p><ol><li>Bir kişi kitap adı istesin</li><li>Diğeri katalogdan yanıt versin</li><li>İstek ve yanıtı ayrı okla göster</li></ol><p><strong>Sonuç</strong> İsteği başlatan istemci, yanıtı veren sunucudur.</p><h3>Uygulama 3</h3><p>İç ve dış kaynağı ayır</p><ol><li>Kütüphane dosyasını ve dış siteyi yaz</li><li>Ağ çiziminde ayır</li><li>İnternet kesilirse hangisinin etkilenebileceğini belirt</li></ol><p><strong>Sonuç</strong> İç kaynak aynı ağdaysa dış bağlantı olmadan çalışabilir.</p><h3>Uygulama 4</h3><p>Ağ bilgisini kanıtla değerlendir ve kaydet</p><ol><li>“İnternet kesilirse aynı yerel ağdaki yazıcıya da hiçbir koşulda erişilemez” iddiasını yaz</li><li>Öğretmenin seçtiği MEB/EBA ağ açıklamasında yerel ağ ve internet ayrımını bul; kaynak adı, ilgili bilgi ve erişim tarihini not et</li><li>Okulun yetkili bilişim sorumlusundan kişisel bilgi veya ağ şifresi istemeden yerel yazıcının nasıl bağlandığını öğren; öğretmen onaylı açıklamayı kaydet</li><li>İki kanıtı iddiayla karşılaştır; okulda gerçekten gözlenmeyen durumu gözlenmiş gibi yazma, bağlantı ayarını değiştirme</li><li>“İddia / kanıt ve kaynak / sonuç / gerekçe” başlıklarıyla kısa kayıt oluştur; kanıt yetmiyorsa neyi doğrulayamadığını belirt</li></ol><p><strong>Sonuç</strong> Beklenen sonuç: “Hiçbir koşulda” ifadesi genelleyicidir; aynı yerel ağa bağlı, gerekli izin ve ayarları bulunan yazıcıya dış internet olmadan da erişilebilir. Okuldaki gerçek bağlantı doğrulanmadıysa o okul için ayrıca “doğrulanamadı” yazılır. Değerlendirme ölçütleri: açık iddia, kaynakla ilişkili kanıt, karşılaştırma, koşullu ve gerekçeli sonuç, doğrulanmayanı ayırma; şifre/özel ağ bilgisi toplamama.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<h3>Problemi çöz</h3><p>Okul ağının niçin yalnızca bir kutudan ibaret olmadığını göster.</p><ol><li>Güvenilir eğitim kaynağı bul</li><li>Üç ağ bileşeninin işlevini yaz</li><li>Yerel ve dış ağı ayır</li><li>Bir arkadaşla yolu karşılaştır</li></ol><details><summary>Örnek çözüm ve kontrol</summary><p>Tablet erişim noktasına, erişim noktası yerel ağa bağlanabilir; yönlendirici dış ağa giden trafiği yönlendirir.</p><p>Üç görev, ilişki ve güvenli gözlem.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Bir ev kutusu hem modem hem yönlendirici işi yapabilir mi?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Evet. Bir fiziksel cihaz hat sinyalini dönüştürürken ağlar arası veriyi de yönlendirebilir.</p><p>Birleşik aygıt ve iki işlev.</p></details><p>Sunucu ve istemciyi günlük bir örnekle ayır.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Öğrencinin tarayıcısı kataloğu ister, katalog hizmeti isteği yanıtlar.</p><p>İstek ve yanıt.</p></details><p>İnternet kesilince aynı okul yazıcısı neden çalışabilir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Yazıcı ve bilgisayar aynı yerel ağdaysa internet üzerinden veri göndermeleri gerekmez.</p><p>Yerel ağ ve dış ağ ayrımı.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<p>Bir kutunun tek işlevi olduğunu varsayma. İnternetin kesilmesini bütün yerel cihazların bozulmasıyla karıştırma.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li aria-current="page">Bilgisayar Ağları ve Ağ Bileşenleri</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/ag-turleri-ve-baglanti/">Bilgisayar Ağ Türleri ve Bağlanma Yöntemleri</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/internet-kaynaklari-ve-arama/">İnternette Bilgi Kaynakları ve Arama Yöntemleri</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/bilgisayar-aglari-ve-iletisim-degerlendirme/">Bilgisayar Ağları ve İletişim · Tema Değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/676">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 41–46</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Ağ, cihazların veri ve kaynak paylaşmasını sağlar. Yerel ağ, internet ve ağ bileşenleri farklı işlevler taşır.</li>
+            <li>Bir kutunun tek işlevi olduğunu varsayma. İnternetin kesilmesini bütün yerel cihazların bozulmasıyla karıştırma.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+          <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Us Ders</span>
+      <span>Öğrenmenin Her Aşamasında Yanındayız</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Veri veya kaynak paylaşan bağlı cihazlar bütünü: Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Uç cihaz",
+      "Ağ anahtarı",
+      "Bilgisayar ağı",
+      "Ağ izni"
+    ],
+    "dogru": 2,
+    "aciklama": "Veri veya kaynak paylaşan bağlı cihazlar bütünü. Birden çok cihaz ortak iletişim düzenindedir."
+  },
+  {
+    "soru": "Ağdan veri alan veya ağa veri gönderen kullanıcı cihazı: Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Uç cihaz",
+      "Yerel ağ",
+      "Erişim noktası",
+      "Yönlendirici"
+    ],
+    "dogru": 0,
+    "aciklama": "Ağdan veri alan veya ağa veri gönderen kullanıcı cihazı. Tablet bağlantıdaki uç kullanıcının aygıtıdır."
+  },
+  {
+    "soru": "Ev, sınıf veya bina gibi sınırlı alandaki ağ: Hangi terimle karşılanır?",
+    "secenekler": [
+      "Yönlendirici",
+      "Yerel ağ",
+      "Yerel servis",
+      "İnternet"
+    ],
+    "dogru": 1,
+    "aciklama": "Yerel ağın ayırt edici yanı, yakın cihazları sınırlı bir alanda bağlamasıdır. Bir sınıftaki bilgisayarların ortak yazıcıya bağlanması buna örnektir. Kentler arasına yayılan bir bağlantı ise bu küçük ölçeği aşar."
+  },
+  {
+    "soru": "Birçok ayrı ağı dünya çapında birbirine bağlayan sistem: Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Bilgisayar ağı",
+      "Yönlendirici",
+      "Sunucu",
+      "İnternet"
+    ],
+    "dogru": 3,
+    "aciklama": "Birçok ayrı ağı dünya çapında birbirine bağlayan sistem. Bağlantı yerel ağdan başka ağlara uzanır."
+  },
+  {
+    "soru": "Yerel ağdaki kablolu cihazları bağlayan ağ bileşeni: Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Yönlendirici",
+      "Yerel ağ",
+      "Ağ anahtarı",
+      "Bilgisayar ağı"
+    ],
+    "dogru": 2,
+    "aciklama": "Yerel ağdaki kablolu cihazları bağlayan ağ bileşeni. Anahtar kablolu yerel ağ içinde cihazlar arasında iletimi sağlar."
+  },
+  {
+    "soru": "Verinin farklı ağlara giden yolunu belirleyen bileşen: Hangi terimle karşılanır?",
+    "secenekler": [
+      "Sunucu",
+      "Modem",
+      "Yönlendirici",
+      "Uç cihaz"
+    ],
+    "dogru": 2,
+    "aciklama": "Verinin farklı ağlara giden yolunu belirleyen bileşen. Görev, birden fazla ağı birbirine bağlamaktır."
+  },
+  {
+    "soru": "Kablosuz cihazların bir yerel ağa katılmasına yardım eden bileşen: Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Sunucu",
+      "Ağ kablosu",
+      "Modem",
+      "Erişim noktası"
+    ],
+    "dogru": 3,
+    "aciklama": "Erişim noktası, kablosuz cihazların yerel ağa katıldığı bağlantı noktasıdır. Örneğin tablet, Wi-Fi ile bu bileşene bağlanarak ağdaki hizmetleri kullanabilir. Erişim noktası bir kullanıcı cihazı değil, bağlantıyı sağlayan ağ bileşenidir."
+  },
+  {
+    "soru": "Erişim hattındaki sinyali uygun biçime dönüştüren bileşen: Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Ortak kaynak",
+      "Ağ izni",
+      "Modem",
+      "Bağlantı şeması"
+    ],
+    "dogru": 2,
+    "aciklama": "Erişim hattındaki sinyali uygun biçime dönüştüren bileşen. Modem hat üzerindeki iletim biçimine uyarlama yapar."
+  },
+  {
+    "soru": "Bağlantıdaki cihazlara veri veya hizmet sunan sistem: Hangi terimle karşılanır?",
+    "secenekler": [
+      "Sunucu",
+      "Modem",
+      "Bağlantı şeması",
+      "Yerel servis"
+    ],
+    "dogru": 0,
+    "aciklama": "Sunucu, başka cihazların istediği veri veya hizmeti sağlar. Örneğin bir kütüphane kataloğunu sunan sistem sunucudur; kataloğu açıp arayan öğrencinin tableti hizmeti isteyen taraftır."
+  },
+  {
+    "soru": "Sunucudan hizmet veya veri isteyen sistem: Hangi kavramı tarif eder?",
+    "secenekler": [
+      "İstemci",
+      "Yönlendirici",
+      "Erişim noktası",
+      "Sunucu"
+    ],
+    "dogru": 0,
+    "aciklama": "Sunucudan hizmet veya veri isteyen sistem. İstekte bulunan cihaz veya yazılım istemci rolündedir."
+  },
+  {
+    "soru": "Ağ üzerinden birden fazla yetkili cihazın kullandığı hizmet: Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "İstemci",
+      "Ortak kaynak",
+      "Yerel servis",
+      "Sunucu"
+    ],
+    "dogru": 1,
+    "aciklama": "Ağ üzerinden birden fazla yetkili cihazın kullandığı hizmet. Bir yazıcı farklı kullanıcılara ağ üzerinden sunulmaktadır."
+  },
+  {
+    "soru": "Hangi cihazın veya hesabın kaynağı kullanabileceğini belirleme: Hangi terimle karşılanır?",
+    "secenekler": [
+      "İstemci",
+      "Bilgisayar ağı",
+      "Sunucu",
+      "Ağ izni"
+    ],
+    "dogru": 3,
+    "aciklama": "Hangi cihazın veya hesabın kaynağı kullanabileceğini belirleme. Erişim ve görev izinleri cihaz veya hesaba göre sınırlanabilir."
+  },
+  {
+    "soru": "Cihaz ve ağ bileşenleri arasındaki yolların çizimi: Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Bağlantı şeması",
+      "İstemci",
+      "Bilgisayar ağı",
+      "Bileşik ev ağ cihazı"
+    ],
+    "dogru": 0,
+    "aciklama": "Cihaz ve ağ bileşenleri arasındaki yolların çizimi. Bu görsel, hangi cihazın neyle bağlantı kurduğunu açıklar."
+  },
+  {
+    "soru": "İnternet olmadan da iç ağda erişilebilen hizmet: Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Bilgisayar ağı",
+      "Yerel servis",
+      "Ağ izni",
+      "İnternet"
+    ],
+    "dogru": 1,
+    "aciklama": "İnternet olmadan da iç ağda erişilebilen hizmet. Hizmet aynı ağ içindedir ve dış bağlantı şart olmayabilir."
+  },
+  {
+    "soru": "Modem, yönlendirici veya erişim noktası görevlerini tek kutuda üstlenebilen aygıt: Hangi terimle karşılanır?",
+    "secenekler": [
+      "Ağ anahtarı",
+      "Bileşik ev ağ cihazı",
+      "Ağ izni",
+      "Bağlantı şeması"
+    ],
+    "dogru": 1,
+    "aciklama": "Modem, yönlendirici veya erişim noktası görevlerini tek kutuda üstlenebilen aygıt. Farklı ağ işlevleri aynı fiziksel cihazda bulunabilir."
+  },
+  {
+    "soru": "Sınıftaki beş bilgisayar koridordaki tek yazıcıdan çıktı alacak. Her birine ayrı yazıcı almadan bu nasıl sağlanır?",
+    "secenekler": [
+      "Bilgisayarların ekranlarını eşleştirmek",
+      "Her dosyayı elle yazıcıya yazmak",
+      "Yazıcıyı ağa bağlayıp izin vermek",
+      "Yazıcıyı tek bilgisayara bağlamak"
+    ],
+    "dogru": 2,
+    "aciklama": "Ağa ve izne bağlı yazıcıyı birden çok cihaz kullanabilir."
+  },
+  {
+    "soru": "Aşağıdaki listede hangisi uç cihazdır?\nAğ anahtarı, yönlendirici, öğrenci tableti, erişim noktası",
+    "secenekler": [
+      "Yönlendirici",
+      "Öğrenci tableti",
+      "Erişim noktası",
+      "Ağ anahtarı"
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanıcının veri alıp gönderdiği cihaz uç cihazdır."
+  },
+  {
+    "soru": "Yalnız okul binasındaki cihazları birbirine bağlayan bir ağ kuruldu, dış hat yok. Hangisi mümkündür?",
+    "secenekler": [
+      "İçerideki cihazlar arasında dosya paylaşmak",
+      "Uzak bir ülkedeki haber sitesini açıp okumak",
+      "Başka şehirle görüntülü görüşmek",
+      "Dış adrese e-posta göndermek"
+    ],
+    "dogru": 0,
+    "aciklama": "Yerel ağ internet olmadan da içeride çalışabilir."
+  },
+  {
+    "soru": "Okulda iç ağ çalışıyor ama hiçbir dış web sitesi açılmıyor. Sorun büyük olasılıkla nerededir?",
+    "secenekler": [
+      "Sınıftaki ekranların parlaklık ayarında",
+      "Bir öğrencinin faresinde",
+      "Okulun internete çıkan bağlantısında",
+      "Yazıcının mürekkebinde"
+    ],
+    "dogru": 2,
+    "aciklama": "İç haberleşme sürerken dış erişim yoksa dışarıya giden yol incelenir."
+  },
+  {
+    "soru": "Dört kablolu bilgisayar aynı odada birbirine bağlanacak. Kablolar hangi bileşende toplanır?",
+    "secenekler": [
+      "Yazıcıda",
+      "Ağ anahtarında",
+      "Erişim noktasında",
+      "Hoparlörde"
+    ],
+    "dogru": 1,
+    "aciklama": "Anahtar, yerel ağdaki kablolu cihazları bağlar."
+  },
+  {
+    "soru": "Okul ağından başka bir ağa gidecek verinin yolunu hangi bileşen belirler?",
+    "secenekler": [
+      "Klavye",
+      "Tarayıcı cihazı",
+      "Ağ kablosunun fişi",
+      "Yönlendirici"
+    ],
+    "dogru": 3,
+    "aciklama": "Yönlendirici ayrı ağlar arasındaki trafiği yöneltir."
+  },
+  {
+    "soru": "Bahçede ders yapılırken tabletler ağa kablosuz katılamıyor, içeride sorun yok. Bahçeye ne eklemek işe yarayabilir?",
+    "secenekler": [
+      "Erişim noktası",
+      "Yeni bir klavye",
+      "Daha uzun fare kablosu",
+      "İkinci bir yazıcı"
+    ],
+    "dogru": 0,
+    "aciklama": "Erişim noktası kablosuz cihazların ağa katılmasını sağlar."
+  },
+  {
+    "soru": "Eve gelen hattaki sinyal, evdeki cihazların anlayacağı biçime çevrilecek. Bu iş hangi bileşenindir?",
+    "secenekler": [
+      "Ağ anahtarı",
+      "Kamera",
+      "Modem",
+      "Yazıcı"
+    ],
+    "dogru": 2,
+    "aciklama": "Modem erişim hattındaki sinyali dönüştürür."
+  },
+  {
+    "soru": "Öğretmen bilgisayarı ders notlarını tutuyor; öğrenciler notu ondan istiyor. Öğretmen bilgisayarının rolü nedir?",
+    "secenekler": [
+      "Modem",
+      "Sunucu",
+      "İstemci",
+      "Anahtar"
+    ],
+    "dogru": 1,
+    "aciklama": "Dosya veya hizmet sunan sistem sunucudur."
+  },
+  {
+    "soru": "Bir bilgisayar sabah kendi dosyasını paylaşıyor, öğlen başka bilgisayardan dosya istiyor. Öğlen hangi roldedir?",
+    "secenekler": [
+      "Sunucu",
+      "Yönlendirici",
+      "Erişim noktası",
+      "İstemci"
+    ],
+    "dogru": 3,
+    "aciklama": "İstekte bulunan sistem o durumda istemcidir."
+  },
+  {
+    "soru": "Aşağıdakilerden hangisi ağ üzerinden ortak kullanılan kaynağa örnek değildir?",
+    "secenekler": [
+      "Sınıfların birlikte kullandığı yazıcı",
+      "Okulun ortak ders klasörü",
+      "Kütüphanenin katalog hizmeti",
+      "Yalnız bir kişinin taktığı kulaklık"
+    ],
+    "dogru": 3,
+    "aciklama": "Ortak kaynağı birden fazla yetkili cihaz kullanır."
+  },
+  {
+    "soru": "Misafir tableti okul ağına katıldı ama not klasörünü açamıyor; öğretmen tableti açabiliyor. En olası açıklama nedir?",
+    "secenekler": [
+      "Misafire o klasör için izin verilmemiş",
+      "Klasörün adı çok kısa yazılmış",
+      "Misafir tabletin ekranı küçük kalmış",
+      "Ağda aynı anda tek tablet çalışırmış"
+    ],
+    "dogru": 0,
+    "aciklama": "Kaynağı kimin kullanacağı izinle belirlenir."
+  },
+  {
+    "soru": "İnternetin kesildiği gün yazıcıya çıktı gidip gitmeyeceğini anlamak isteyen biri şemada neye bakmalıdır?",
+    "secenekler": [
+      "Cihazların hangi renk çizildiğine",
+      "Yolun okul dışına çıkıp çıkmadığına",
+      "Şemanın kaç sayfa olduğuna",
+      "Yazıcının markasının uzunluğuna"
+    ],
+    "dogru": 1,
+    "aciklama": "Yol tamamen iç ağdaysa dış bağlantı gerekmeyebilir."
+  },
+  {
+    "soru": "Kütüphane kataloğu okuldaki bir bilgisayarda duruyor ve dış bağlantı olmadan da açılıyor. Bu neyin örneğidir?",
+    "secenekler": [
+      "Bulut oyununun",
+      "Mobil verinin",
+      "Yerel servisin",
+      "Arama motorunun"
+    ],
+    "dogru": 2,
+    "aciklama": "İç ağda internet olmadan erişilen hizmet yerel servistir."
+  },
+  {
+    "soru": "Evde tek kutudan hem kablolu bilgisayar hem Wi-Fi’lı telefon internete çıkıyor. Kablosuz yayın kapatılırsa ne beklenir?",
+    "secenekler": [
+      "Telefon Wi-Fi’dan ayrılır, kablolu cihaz sürer",
+      "Kablolu bilgisayarın da internet bağlantısı hemen kopar",
+      "Telefon kabloluya dönüşüp bağlı kalır",
+      "Dış hat kendiliğinden iptal edilir"
+    ],
+    "dogru": 0,
+    "aciklama": "Aynı kutunun erişim noktası görevi kapanınca yalnız kablosuz bağlantı etkilenir."
+  },
+  {
+    "soru": "Okul ağı çiziminde bilgisayarlar anahtara, anahtar yönlendiriciye bağlı. Dış hat çalışmıyor ama anahtar ve yazıcı açık. Hangisi hâlâ mümkün olabilir?",
+    "secenekler": [
+      "Bütün dış sitelerden dosya indirmek",
+      "Yetki varsa iç ağ yazıcısına çıktı göndermek",
+      "Uzak web sunucusuna veri yollamak",
+      "İnternet servis sağlayıcısının kaydını yerel anahtarda okumak"
+    ],
+    "dogru": 1,
+    "aciklama": "İç ağ yazıcısı aynı yerel ağda olabilir. Dış ağ işlerinde dış bağlantı gerekir."
+  },
+  {
+    "soru": "Okul kataloğuna iki öğrenci giriyor, bir öğrenci ad değişikliği yapabiliyor. Diğeri yalnız okuyabiliyor. İki cihaz aynı ağa bağlı. Farkın açıklaması nedir?",
+    "secenekler": [
+      "İstemci dosyayı görüyorsa sunucu ayarına da erişebilmelidir",
+      "İstekler aynı ağa ulaşır ancak hesaplara verilen izinler farklıdır",
+      "Yalnız cihaz ekran büyüklüğü değiştirme yetkisini belirler",
+      "Bir cihaz kesinlikle interneti kullanır ve diğeri LAN dışındadır"
+    ],
+    "dogru": 1,
+    "aciklama": "Ağa bağlı olmak kaynağı değiştirmeye izin vermez; yetki hesap veya role bağlı olabilir."
+  },
+  {
+    "soru": "Ağ afişi internetin kesilmesini otomatik olarak erişim noktası arızası sayıyor. Tahtada sınıf tableti yerel dosyayı açıyor. Hangi çıkarım desteklenir?",
+    "secenekler": [
+      "Erişim noktası çalışmadığı için tablet, dosyayı kesin dış ağdan açmıştır",
+      "Okulda çalışan dosya, her uzak sayfanın çalıştığını doğrular",
+      "Kablosuz simge yerel bağlantıyı ortadan kaldırmıştır",
+      "Kablosuz yerel erişim çalışabilir; dış bağlantı ayrıca incelenmelidir"
+    ],
+    "dogru": 3,
+    "aciklama": "Yerel servis çalıştığı için dış hat ayrı sorundur. Bir belirti bütün bileşenlerin arızasını kanıtlamaz."
+  },
+  {
+    "soru": "I. Sınıftaki cihaz başka ülkedeki bir eğitim sitesine ulaşıyor.\nII. Kütüphane kataloğunu okul cihazlarının isteklerine cevap veren bir bilgisayar tutuyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Sunucu. II — İnternet.",
+      "I — İnternet. II — Sunucu.",
+      "I — İnternet. II — Bilgisayar ağı.",
+      "I — Yönlendirici. II — Sunucu."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Bağlantı yerel ağdan başka ağlara uzanır. II. Kataloğu sunan taraf sunucudur."
+  },
+  {
+    "soru": "I. Laboratuvar bilgisayarlarından gelen ağ kabloları aynı yerel bağlantı kutusunda birleşiyor.\nII. Öğrenci dosyayı okuyabiliyor ama yazıcının ayarını değiştiremiyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Ağ anahtarı. II — Ağ izni.",
+      "I — Yerel ağ. II — Bilgisayar ağı.",
+      "I — Bilgisayar ağı. II — Ağ izni.",
+      "I — Ağ anahtarı. II — Yönlendirici."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Anahtar kablolu yerel ağ içinde cihazlar arasında iletimi sağlar. II. Erişim ve görev izinleri cihaz veya hesaba göre sınırlanabilir."
+  },
+  {
+    "soru": "I. Okul ağından dış ağa gidecek trafik uygun bağlantıya gönderiliyor.\nII. Bir tarayıcı kütüphane kataloğuna bakmak için istek gönderiyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Sunucu. II — İstemci.",
+      "I — İstemci. II — Modem.",
+      "I — Yönlendirici. II — Uç cihaz.",
+      "I — Yönlendirici. II — İstemci."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Görev, birden fazla ağı birbirine bağlamaktır. II. İstekte bulunan cihaz veya yazılım istemci rolündedir."
+  },
+  {
+    "soru": "I. Koridora eklenen kablosuz nokta tabletlerin okul ağına ulaşmasını sağlıyor.\nII. Öğrenci dosyayı okuyabiliyor ama yazıcının ayarını değiştiremiyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Ağ izni. II — Erişim noktası.",
+      "I — Erişim noktası. II — Ağ izni.",
+      "I — Erişim noktası. II — Modem.",
+      "I — Sunucu. II — Ağ izni."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Öğrenci cihazı kablo çekmeden yerel ağa bağlanıyor. II. Erişim ve görev izinleri cihaz veya hesaba göre sınırlanabilir."
+  },
+  {
+    "soru": "I. Evde servis sağlayıcıdan gelen bağlantı, yerel ağ kutusunun anlayacağı sinyale dönüştürülüyor.\nII. Evde tek kutu dış hatla bağlantı kuruyor ve Wi-Fi yayıyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Ortak kaynak. II — Ağ izni.",
+      "I — Modem. II — Bileşik ev ağ cihazı.",
+      "I — Modem. II — Bağlantı şeması.",
+      "I — Ağ izni. II — Bileşik ev ağ cihazı."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Modem hat üzerindeki iletim biçimine uyarlama yapar. II. Farklı ağ işlevleri aynı fiziksel cihazda bulunabilir."
+  },
+  {
+    "soru": "I. Kütüphane kataloğunu okul cihazlarının isteklerine cevap veren bir bilgisayar tutuyor.\nII. Öğrenci tablet, erişim noktası ve sunucu arasını çizgilerle gösteriyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Sunucu. II — Ortak kaynak.",
+      "I — Bağlantı şeması. II — Modem.",
+      "I — Sunucu. II — Bağlantı şeması.",
+      "I — Yerel servis. II — Bağlantı şeması."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Kataloğu sunan taraf sunucudur. II. Bu görsel, hangi cihazın neyle bağlantı kurduğunu açıklar."
+  },
+  {
+    "soru": "I. Bir tarayıcı kütüphane kataloğuna bakmak için istek gönderiyor.\nII. Evde tek kutu dış hatla bağlantı kuruyor ve Wi-Fi yayıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — İstemci. II — Bileşik ev ağ cihazı.",
+      "I — Erişim noktası. II — Bileşik ev ağ cihazı.",
+      "I — İstemci. II — Ağ anahtarı.",
+      "I — Bileşik ev ağ cihazı. II — İstemci."
+    ],
+    "dogru": 0,
+    "aciklama": "I. İstekte bulunan cihaz veya yazılım istemci rolündedir. II. Farklı ağ işlevleri aynı fiziksel cihazda bulunabilir."
+  },
+  {
+    "soru": "I. Altı bilgisayar aynı ağ yazıcısından çıktı alabiliyor.\nII. Okulun iki odasındaki bilgisayarlar aynı iç yazıcıya belge gönderiyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Ortak kaynak. II — Sunucu.",
+      "I — İstemci. II — Yerel servis.",
+      "I — Ortak kaynak. II — Yerel ağ.",
+      "I — İstemci. II — Yerel ağ."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Bir yazıcı farklı kullanıcılara ağ üzerinden sunulmaktadır. II. Bağlantı bina içindeki cihazlar arasında kurulmuştur."
+  },
+  {
+    "soru": "I. Öğrenci dosyayı okuyabiliyor ama yazıcının ayarını değiştiremiyor.\nII. Okulda üç bilgisayar aynı dosya alanına erişiyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Ağ izni. II — Bilgisayar ağı.",
+      "I — Sunucu. II — Bilgisayar ağı.",
+      "I — Bilgisayar ağı. II — İstemci.",
+      "I — Ağ izni. II — Modem."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Erişim ve görev izinleri cihaz veya hesaba göre sınırlanabilir. II. Birden çok cihaz ortak iletişim düzenindedir."
+  },
+  {
+    "soru": "I. Öğrenci tablet, erişim noktası ve sunucu arasını çizgilerle gösteriyor.\nII. Okulun iki odasındaki bilgisayarlar aynı iç yazıcıya belge gönderiyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Bağlantı şeması. II — Yerel ağ.",
+      "I — Bağlantı şeması. II — Bileşik ev ağ cihazı.",
+      "I — Yerel ağ. II — Bağlantı şeması.",
+      "I — Bilgisayar ağı. II — Yerel ağ."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Bu görsel, hangi cihazın neyle bağlantı kurduğunu açıklar. II. Bağlantı bina içindeki cihazlar arasında kurulmuştur."
+  },
+  {
+    "soru": "I. İnternet kesiliyor fakat öğretmenin yerel paylaşımdaki dosyası açılabiliyor.\nII. Okul ağından dış ağa gidecek trafik uygun bağlantıya gönderiliyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — İnternet. II — Yönlendirici.",
+      "I — Yerel servis. II — Ağ izni.",
+      "I — İnternet. II — Bilgisayar ağı.",
+      "I — Yerel servis. II — Yönlendirici."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Hizmet aynı ağ içindedir ve dış bağlantı şart olmayabilir. II. Görev, birden fazla ağı birbirine bağlamaktır."
+  },
+  {
+    "soru": "I. Evde tek kutu dış hatla bağlantı kuruyor ve Wi-Fi yayıyor.\nII. Sınıftaki cihaz başka ülkedeki bir eğitim sitesine ulaşıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Bileşik ev ağ cihazı. II — İnternet.",
+      "I — Bağlantı şeması. II — İnternet.",
+      "I — İnternet. II — Ağ izni.",
+      "I — Bileşik ev ağ cihazı. II — Ağ anahtarı."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Farklı ağ işlevleri aynı fiziksel cihazda bulunabilir. II. Bağlantı yerel ağdan başka ağlara uzanır."
+  },
+  {
+    "soru": "Okul interneti kesildi. A bilgisayarı öğretmenin iç ağ dosyasını açtı, dış müze sayfası açılmadı.\nBu sonucu hangi kavram açıklar?",
+    "secenekler": [
+      "Modem",
+      "İstemci",
+      "İnternet",
+      "Yerel servis"
+    ],
+    "dogru": 3,
+    "aciklama": "İç hizmet aynı ağda kalır; dış siteye ulaşmak için ayrı bağlantı gerekir."
+  },
+  {
+    "soru": "Okul interneti kesildi. A bilgisayarı öğretmenin iç ağ dosyasını açtı, dış müze sayfası açılmadı.\nHangi çıkarım yanlıştır?",
+    "secenekler": [
+      "Dış site dış ağa erişim ister",
+      "İç ağa bağlanmak internetin de çalıştığını kanıtlar",
+      "Yerel bağlantı ve internet ayrı denetlenebilir",
+      "Yerel dosya dışarıya gitmeden açılabilir"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir yerel işin çalışması dış bağlantı hakkında tek başına kanıt değildir."
+  },
+  {
+    "soru": "Tabletten okul kataloğu istendi. Kataloğun tutulduğu bilgisayar cevap gönderiyor.\nTablet hangi roldedir?",
+    "secenekler": [
+      "Yönlendirici",
+      "İstemci",
+      "Erişim noktası",
+      "Sunucu"
+    ],
+    "dogru": 1,
+    "aciklama": "İstek gönderen cihaz istemcidir."
+  },
+  {
+    "soru": "Tabletten okul kataloğu istendi. Kataloğun tutulduğu bilgisayar cevap gönderiyor.\nKatalog sağlayan tarafın rolü nedir?",
+    "secenekler": [
+      "Ağ anahtarı",
+      "İstemci",
+      "Modem",
+      "Sunucu"
+    ],
+    "dogru": 3,
+    "aciklama": "İsteğe veriyle cevap veren sistem sunucu rolündedir."
+  },
+  {
+    "soru": "Bir sınıf kablolu bilgisayarlardan, koridorda kablosuz tabletlerden oluşuyor.\nKablolu bilgisayarlar aynı yerel ağda hangi bileşenle birleşebilir?",
+    "secenekler": [
+      "Erişim noktası",
+      "Yazıcı",
+      "Ağ anahtarı",
+      "Sunucu"
+    ],
+    "dogru": 2,
+    "aciklama": "Anahtar kablolu yerel cihazları bağlayabilir."
+  },
+  {
+    "soru": "Bir sınıf kablolu bilgisayarlardan, koridorda kablosuz tabletlerden oluşuyor.\nTabletlerin okul ağına katılması için hangi işlev gerekir?",
+    "secenekler": [
+      "İnternet",
+      "Ağ anahtarı",
+      "Modem",
+      "Erişim noktası"
+    ],
+    "dogru": 3,
+    "aciklama": "Erişim noktası kablosuz cihazların yerel ağa girmesine yardım eder."
+  },
+  {
+    "soru": "Tek kutu evde hem hatla bağlantı kuruyor hem Wi-Fi yayıyor.\nBu durum neyi gösterir?",
+    "secenekler": [
+      "Ortak kaynak",
+      "Ağ anahtarı",
+      "Bağlantı şeması",
+      "Bileşik ev ağ cihazı"
+    ],
+    "dogru": 3,
+    "aciklama": "Modem, yönlendirici ve erişim noktası türü işlevler birleşebilir."
+  },
+  {
+    "soru": "Tek kutu evde hem hatla bağlantı kuruyor hem Wi-Fi yayıyor.\nDış hat sinyaliyle uyum sağlayan işlev hangisidir?",
+    "secenekler": [
+      "İstemci",
+      "Erişim noktası",
+      "Modem",
+      "Yönlendirici"
+    ],
+    "dogru": 2,
+    "aciklama": "Hat sinyalini uygun biçime dönüştürme modem işlevidir."
+  },
+  {
+    "soru": "İki sınıf aynı yazıcıyı kullanıyor; birinde sadece öğretmen ayarlara girebiliyor.\nOrtak kullanım hangi kavramdır?",
+    "secenekler": [
+      "Ortak kaynak",
+      "Ağ izni",
+      "İstemci",
+      "Yerel servis"
+    ],
+    "dogru": 0,
+    "aciklama": "Yazıcının birden fazla cihazca kullanılması ortak kaynaktır."
+  },
+  {
+    "soru": "İki sınıf aynı yazıcıyı kullanıyor; birinde sadece öğretmen ayarlara girebiliyor.\nAyarların sınırlı olması neyle açıklanır?",
+    "secenekler": [
+      "Ağ izni",
+      "Bağlantı şeması",
+      "Ortak kaynak",
+      "Erişim noktası"
+    ],
+    "dogru": 0,
+    "aciklama": "Hesapların görüntüleme ve değiştirme hakları farklı olabilir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

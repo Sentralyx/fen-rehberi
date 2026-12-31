@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kümeler ve Fonksiyonlar – KPSS Matematik | Us Ders</title>
+  <meta name="description" content="KPSS Matematik kümeler ve fonksiyonlar konu anlatımı: küme kavramı, alt küme ve öz alt küme sayısı, birleşim, kesişim, fark, Venn şeması problemleri, fonksiyon değeri, bileşke ve ters fonksiyon. Özet ve 15 soruluk çözümlü test.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" type="image/png" href="/ortak/img/favicon.png">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="canonical" href="https://fen.sentralyx.com/kpss/genel-yetenek/matematik/kumeler-ve-fonksiyonlar/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Us Ders">
+  <meta property="og:title" content="Kümeler ve Fonksiyonlar – KPSS Matematik | Us Ders">
+  <meta property="og:description" content="KPSS Matematik kümeler ve fonksiyonlar konu anlatımı: küme kavramı, alt küme ve öz alt küme sayısı, birleşim, kesişim, fark, Venn şeması problemleri, fonksiyon değeri, bileşke ve ters fonksiyon. Özet ve 15 soruluk çözümlü test.">
+  <meta property="og:url" content="https://fen.sentralyx.com/kpss/genel-yetenek/matematik/kumeler-ve-fonksiyonlar/">
+  <meta property="og:image" content="https://fen.sentralyx.com/ortak/img/usders-logo.png">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="133">
+  <meta name="twitter:card" content="summary">
+</head>
+<body class="y-konu y-canli y-yetiskin" style="--d:#6d28d9;--da:#f1ebfd">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+        <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>KPSS · Matematik</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a class="aktif" aria-current="true" href="/kpss/">KPSS</a></div>
+          <p>KPSS dersi</p>
+          <div class="p-ders"><a href="/kpss/genel-yetenek/turkce/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a class="aktif" aria-current="true" href="/kpss/genel-yetenek/matematik/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/kpss/genel-kultur/tarih/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>Tarih</span></a><a href="/kpss/genel-kultur/cografya/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Coğrafya</span></a><a href="/kpss/genel-kultur/vatandaslik/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M4 7h16M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 0 6 0z"/></svg><span>Vatandaşlık</span></a><a href="/kpss/egitim-bilimleri/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg><span>Eğitim Bilimleri</span></a><a href="/kpss/oabt-fen/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>ÖABT Fen</span></a></div>
+        </nav>
+      </details>
+      <button class="ara-dugme" type="button" aria-label="Sitede ara" title="Sitede ara"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Ara</span></button>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/kpss/genel-yetenek/matematik/">‹ KPSS Matematik</a>
+      <div class="ybas-satir"><span class="ders-sim"><img src="/ortak/img/kpss/konu/kumeler-ve-fonksiyonlar-3d.webp" width="44" height="44" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:inherit" decoding="async"></span><h1 data-yer="KPSS Matematik">Kümeler ve Fonksiyonlar</h1></div>
+      <p>Kümelerde işlemler, Venn şeması problemleri ve fonksiyonlarda değer hesaplama, bileşke ve ters fonksiyon.</p>
+      <div class="ybas-alt"><span>16 dk okuma</span><a href="#test-bolumu">15 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="kume">Küme ve Alt Küme</h2>
+
+        <p>İyi tanımlanmış nesneler topluluğuna <strong>küme</strong> denir. A kümesinin eleman sayısı s(A) ile gösterilir.</p>
+        <div class="formul">n elemanlı bir kümenin alt küme sayısı = 2ⁿ &nbsp;&nbsp;&nbsp; öz alt küme sayısı = 2ⁿ − 1</div>
+        <ul>
+          <li>4 elemanlı bir kümenin 2⁴ = <strong>16</strong> alt kümesi, 15 öz alt kümesi vardır.</li>
+          <li><strong>Boş küme</strong> her kümenin alt kümesidir; boş kümenin alt küme sayısı 2⁰ = <strong>1</strong>'dir.</li>
+          <li>Her küme kendisinin alt kümesidir, ancak öz alt kümesi değildir.</li>
+        </ul>
+        <div class="tablo-kap"><table>
+          <tr><th>Sayılan</th><th>Formül (n elemanlı küme)</th><th>4 elemanlı kümede</th></tr>
+          <tr><td>Alt küme sayısı</td><td>2ⁿ</td><td>16</td></tr>
+          <tr><td>Öz alt küme sayısı</td><td>2ⁿ − 1</td><td>15</td></tr>
+          <tr><td>Boş küme</td><td>Her kümenin alt kümesidir</td><td>Alt küme sayısı 2⁰ = 1</td></tr>
+        </table></div>
+        <p class="kutu kutu-dikkat"><strong>Ayırt et:</strong> Her küme kendisinin alt kümesidir, ancak öz alt kümesi değildir; bu yüzden öz alt küme sayısı alt küme sayısından 1 eksiktir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="islemler">Kümelerde İşlemler</h2>
+
+        <p>A = {1, 2, 3, 4, 5} ve B = {4, 5, 6, 7} olsun:</p>
+        <div class="tablo-kap"><table>
+          <tr><th>İşlem</th><th>Tanım</th><th>Sonuç</th></tr>
+          <tr><td>Birleşim (A ∪ B)</td><td>İki kümedeki bütün elemanlar</td><td>{1, 2, 3, 4, 5, 6, 7}</td></tr>
+          <tr><td>Kesişim (A ∩ B)</td><td>İki kümenin ortak elemanları</td><td>{4, 5}</td></tr>
+          <tr><td>Fark (A \ B)</td><td>A'da olup B'de olmayan elemanlar</td><td>{1, 2, 3}</td></tr>
+          <tr><td>Tümleyen (A′)</td><td>Evrensel kümede olup A'da olmayan elemanlar</td><td>—</td></tr>
+        </table></div>
+        <div class="formul">s(A ∪ B) = s(A) + s(B) − s(A ∩ B)</div>
+        <p>Örnek: s(A) = 7, s(B) = 5, s(A ∩ B) = 3 ise s(A ∪ B) = 7 + 5 − 3 = <strong>9</strong>.</p>
+
+        <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="venn">Venn Şeması Problemleri</h2>
+
+        <p>Örnek: 30 kişilik bir sınıfta 18 öğrenci İngilizce, 15 öğrenci Almanca biliyor; 5 öğrenci bu dillerin hiçbirini bilmiyor.</p>
+        <ul>
+          <li>En az bir dil bilen: 30 − 5 = 25</li>
+          <li>25 = 18 + 15 − x → ikisini de bilen x = <strong>8</strong></li>
+          <li>Yalnız İngilizce bilen: 18 − 8 = <strong>10</strong>; yalnız Almanca bilen: 15 − 8 = 7</li>
+        </ul>
+        <figure class="sekil"><svg viewBox="0 0 340 307" role="img" aria-label="Venn şeması problemi çözüm adımları" style="max-width:420px;margin:0 auto" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="8" width="300" height="49" rx="8" fill="#eaf2ff" stroke="#3b6fc9" stroke-width="1.5"/><text x="170.0" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Hiçbirini bilmeyenleri çıkar</text><text x="170.0" y="45" text-anchor="middle" font-size="13" fill="#1e293b">30 − 5 = 25 kişi en az bir dil biliyor</text><line x1="170" y1="57" x2="170" y2="79" stroke="#475569" stroke-width="2"/><path d="M165 74 L170 82 L175 74 Z" fill="#475569"/><rect x="20" y="83" width="300" height="49" rx="8" fill="#e9f7ef" stroke="#2e8b57" stroke-width="1.5"/><text x="170.0" y="103" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Formülü yaz</text><text x="170.0" y="120" text-anchor="middle" font-size="13" fill="#1e293b">25 = 18 + 15 − x</text><line x1="170" y1="132" x2="170" y2="154" stroke="#475569" stroke-width="2"/><path d="M165 149 L170 157 L175 149 Z" fill="#475569"/><rect x="20" y="158" width="300" height="49" rx="8" fill="#fff4e0" stroke="#c27c0e" stroke-width="1.5"/><text x="170.0" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Kesişimi bul</text><text x="170.0" y="195" text-anchor="middle" font-size="13" fill="#1e293b">İkisini de bilen x = 8</text><line x1="170" y1="207" x2="170" y2="229" stroke="#475569" stroke-width="2"/><path d="M165 224 L170 232 L175 224 Z" fill="#475569"/><rect x="20" y="233" width="300" height="66" rx="8" fill="#f3eafd" stroke="#7c4dbd" stroke-width="1.5"/><text x="170.0" y="253" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Yalnız kısımlar</text><text x="170.0" y="270" text-anchor="middle" font-size="13" fill="#1e293b">Yalnız İngilizce 18 − 8 = 10; yalnız</text><text x="170.0" y="287" text-anchor="middle" font-size="13" fill="#1e293b">Almanca 15 − 8 = 7</text></svg><figcaption>Venn problemi: önce en az birini yapanlar bulunur.</figcaption></figure>
+        <div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;100 kişilik bir grupta 60 kişi futbol, 70 kişi basketbol oynuyor; 10 kişi hiçbirini oynamıyor. İkisini de oynayan kaç kişidir?&quot;, &quot;secenekler&quot;: [&quot;20&quot;, &quot;30&quot;, &quot;40&quot;, &quot;130&quot;], &quot;dogru&quot;: 2, &quot;aciklama&quot;: &quot;En az birini oynayan 100 − 10 = 90 kişidir. s(A ∪ B) = s(A) + s(B) − s(A ∩ B) → 90 = 60 + 70 − x → x = 40.&quot;}"></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="fonksiyon">Fonksiyon ve Değer Hesaplama</h2>
+
+        <p>A kümesinin her elemanını B kümesinin <strong>yalnız bir</strong> elemanıyla eşleyen bağıntıya <strong>fonksiyon</strong>
+          denir. f(x) ifadesinde x yerine verilen değer yazılarak fonksiyonun değeri bulunur.</p>
+        <ul>
+          <li>f(x) = 3x − 2 ise f(4) = 12 − 2 = <strong>10</strong>.</li>
+          <li>f(x) = x² − 1 ise f(−2) = 4 − 1 = <strong>3</strong>.</li>
+          <li>f(x + 1) = 3x + 5 ise f(4) için x + 1 = 4 → x = 3 → f(4) = 9 + 5 = <strong>14</strong>.</li>
+          <li>f(x) = ax + b, f(0) = 3, f(1) = 5 ise b = 3, a = 2 → f(2) = <strong>7</strong>.</li>
+        </ul>
+        <div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;f(x + 3) = 5x + 2 ise f(20) kaçtır?&quot;, &quot;secenekler&quot;: [&quot;102&quot;, &quot;82&quot;, &quot;97&quot;, &quot;87&quot;], &quot;dogru&quot;: 3, &quot;aciklama&quot;: &quot;x + 3 = 20 → x = 17. f(20) = 5 · 17 + 2 = 87. Doğrudan x yerine 20 yazmak (102) yanlıştır.&quot;}"></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="bileske">Bileşke ve Ters Fonksiyon</h2>
+
+        <div class="kavramlar">
+          <div class="kavram"><b>Bileşke fonksiyon</b><span>(f ∘ g)(x) = f(g(x)): önce g, sonra f uygulanır. f(x) = 2x + 1 ve g(x) = x² ise f(g(3)) = f(9) = <strong>19</strong>.</span></div>
+          <div class="kavram"><b>Ters fonksiyon</b><span>y = f(x) ifadesinde x yalnız bırakılır ve x ile y yer değiştirir. f(x) = 2x − 6 ise f⁻¹(x) = (x + 6)/2; f⁻¹(4) = <strong>5</strong>.</span></div>
+          <div class="kavram"><b>Pratik bilgi</b><span>f(a) = b ise f⁻¹(b) = a'dır.</span></div>
+        </div>
+        <p class="kutu kutu-ornek"><strong>Ne değişir?</strong> Bileşkede sıra değişirse sonuç değişir: f(x) = 2x + 1 ve g(x) = x² için f(g(3)) = f(9) = 19 iken g(f(3)) = g(7) = 49'dur.</p>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>n elemanlı kümenin alt küme sayısı 2ⁿ, öz alt küme sayısı 2ⁿ − 1'dir.</li>
+            <li>Boş küme her kümenin alt kümesidir; boş kümenin 1 alt kümesi vardır.</li>
+            <li>s(A ∪ B) = s(A) + s(B) − s(A ∩ B).</li>
+            <li>Venn problemlerinde önce "hiçbiri" çıkarılarak birleşim bulunur, ardından kesişim hesaplanır.</li>
+            <li>f(x) ifadesinde x yerine verilen değer yazılır; f(x + 1) gibi ifadelerde önce x bulunur.</li>
+            <li>f(g(x)) için önce g, sonra f uygulanır; f(a) = b ise f⁻¹(b) = a.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>7 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#kume">Küme ve alt küme</a></li>
+            <li><a href="#islemler">Kümelerde işlemler</a></li>
+            <li><a href="#venn">Venn şeması problemleri</a></li>
+            <li><a href="#fonksiyon">Fonksiyon ve değer hesaplama</a></li>
+            <li><a href="#bileske">Bileşke ve ters fonksiyon</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 15 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+        <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+      </aside>
+    </div>
+
+    <nav class="unite-gecis" aria-label="Konular arası geçiş">
+      <a class="gecis-onceki" href="/kpss/genel-yetenek/matematik/hiz-ve-isci-problemleri/"><small>← Önceki konu</small>🚗 Hız ve İşçi Problemleri</a>
+      <a class="gecis-sonraki" href="/kpss/genel-yetenek/matematik/permutasyon-kombinasyon-olasilik/"><small>Sonraki konu →</small>🎲 Permütasyon, Kombinasyon ve Olasılık</a>
+    </nav>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+          <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Us Ders</span>
+      <span>Öğrenmenin Her Aşamasında Yanındayız</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_SORULARI = [
+  {
+    "soru": "4 elemanlı bir kümenin alt küme sayısı kaçtır?",
+    "secenekler": [
+      "8",
+      "15",
+      "16",
+      "4",
+      "32"
+    ],
+    "dogru": 2,
+    "aciklama": "Alt küme sayısı 2⁴ = 16."
+  },
+  {
+    "soru": "5 elemanlı bir kümenin öz alt küme sayısı kaçtır?",
+    "secenekler": [
+      "31",
+      "32",
+      "25",
+      "10",
+      "15"
+    ],
+    "dogru": 0,
+    "aciklama": "Öz alt küme sayısı 2⁵ − 1 = 31."
+  },
+  {
+    "soru": "A = {1, 2, 3, 4, 5} ve B = {4, 5, 6, 7} olduğuna göre A ∩ B kümesi aşağıdakilerden hangisidir?",
+    "secenekler": [
+      "{1, 2, 3}",
+      "{6, 7}",
+      "{1, 2, 3, 4, 5, 6, 7}",
+      "{4, 5}",
+      "∅"
+    ],
+    "dogru": 3,
+    "aciklama": "Ortak elemanlar 4 ve 5'tir."
+  },
+  {
+    "soru": "A = {1, 2, 3, 4, 5} ve B = {4, 5, 6, 7} olduğuna göre s(A ∪ B) kaçtır?",
+    "secenekler": [
+      "9",
+      "2",
+      "5",
+      "4",
+      "7"
+    ],
+    "dogru": 4,
+    "aciklama": "s(A ∪ B) = 5 + 4 − 2 = 7."
+  },
+  {
+    "soru": "A = {1, 2, 3, 4, 5} ve B = {4, 5, 6, 7} olduğuna göre A \\ B kümesi aşağıdakilerden hangisidir?",
+    "secenekler": [
+      "{1, 2, 3}",
+      "{6, 7}",
+      "{4, 5}",
+      "{1, 2, 3, 6, 7}",
+      "{5}"
+    ],
+    "dogru": 0,
+    "aciklama": "A'da olup B'de olmayan elemanlar 1, 2 ve 3'tür."
+  },
+  {
+    "soru": "30 kişilik bir sınıfta 18 öğrenci İngilizce, 15 öğrenci Almanca bilmektedir. 5 öğrenci bu dillerin hiçbirini bilmediğine göre her iki dili de bilen kaç öğrenci vardır?",
+    "secenekler": [
+      "3",
+      "8",
+      "5",
+      "10",
+      "13"
+    ],
+    "dogru": 1,
+    "aciklama": "En az bir dil bilen 25 kişi; 25 = 18 + 15 − x → x = 8."
+  },
+  {
+    "soru": "30 kişilik bir sınıfta 18 öğrenci İngilizce, 15 öğrenci Almanca bilmektedir. 5 öğrenci bu dillerin hiçbirini bilmediğine göre yalnızca İngilizce bilen kaç öğrenci vardır?",
+    "secenekler": [
+      "18",
+      "13",
+      "7",
+      "10",
+      "8"
+    ],
+    "dogru": 3,
+    "aciklama": "İkisini de bilen 8 kişi; yalnız İngilizce bilen 18 − 8 = 10."
+  },
+  {
+    "soru": "s(A) = 7, s(B) = 5 ve s(A ∩ B) = 3 olduğuna göre s(A ∪ B) kaçtır?",
+    "secenekler": [
+      "12",
+      "15",
+      "9",
+      "8",
+      "10"
+    ],
+    "dogru": 2,
+    "aciklama": "s(A ∪ B) = 7 + 5 − 3 = 9."
+  },
+  {
+    "soru": "f(x) = 3x − 2 olduğuna göre f(4) kaçtır?",
+    "secenekler": [
+      "12",
+      "14",
+      "8",
+      "10",
+      "6"
+    ],
+    "dogru": 3,
+    "aciklama": "f(4) = 3 · 4 − 2 = 10."
+  },
+  {
+    "soru": "f(x) = 2x + 1 ve g(x) = x² olduğuna göre f(g(3)) kaçtır?",
+    "secenekler": [
+      "49",
+      "19",
+      "7",
+      "18",
+      "10"
+    ],
+    "dogru": 1,
+    "aciklama": "g(3) = 9; f(9) = 2 · 9 + 1 = 19."
+  },
+  {
+    "soru": "f(x) = 2x − 6 olduğuna göre f⁻¹(4) kaçtır?",
+    "secenekler": [
+      "2",
+      "−1",
+      "1",
+      "5",
+      "−2"
+    ],
+    "dogru": 3,
+    "aciklama": "f⁻¹(x) = (x + 6)/2 → f⁻¹(4) = 10/2 = 5."
+  },
+  {
+    "soru": "f(x + 1) = 3x + 5 olduğuna göre f(4) kaçtır?",
+    "secenekler": [
+      "17",
+      "14",
+      "11",
+      "20",
+      "12"
+    ],
+    "dogru": 1,
+    "aciklama": "x + 1 = 4 → x = 3; f(4) = 3 · 3 + 5 = 14."
+  },
+  {
+    "soru": "f(x) = x² − 1 olduğuna göre f(−2) kaçtır?",
+    "secenekler": [
+      "−5",
+      "5",
+      "−3",
+      "4",
+      "3"
+    ],
+    "dogru": 4,
+    "aciklama": "f(−2) = (−2)² − 1 = 4 − 1 = 3."
+  },
+  {
+    "soru": "Boş kümenin alt küme sayısı kaçtır?",
+    "secenekler": [
+      "1",
+      "0",
+      "2",
+      "Sonsuz",
+      "Tanımsız"
+    ],
+    "dogru": 0,
+    "aciklama": "Boş kümenin tek alt kümesi kendisidir: 2⁰ = 1."
+  },
+  {
+    "soru": "f(x) = ax + b, f(0) = 3 ve f(1) = 5 olduğuna göre f(2) kaçtır?",
+    "secenekler": [
+      "8",
+      "6",
+      "9",
+      "10",
+      "7"
+    ],
+    "dogru": 4,
+    "aciklama": "f(0) = b = 3; f(1) = a + 3 = 5 → a = 2; f(2) = 4 + 3 = 7."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

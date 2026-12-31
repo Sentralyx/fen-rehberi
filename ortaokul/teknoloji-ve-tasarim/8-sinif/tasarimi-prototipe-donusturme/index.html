@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Model ve Prototip Oluşturma – 8. Sınıf Teknoloji ve Tasarım | Us Ders</title>
+  <meta name="description" content="Güvenlik önlemleriyle fikrini maket ya da çizimle görselleştirir, model veya prototip yapar ve öz değerlendirmeyle geliştirir.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" type="image/png" href="/ortak/img/favicon.png">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
+  <link rel="canonical" href="https://fen.sentralyx.com/ortaokul/teknoloji-ve-tasarim/8-sinif/tasarimi-prototipe-donusturme/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Us Ders">
+  <meta property="og:title" content="Model ve Prototip Oluşturma – 8. Sınıf Teknoloji ve Tasarım | Us Ders">
+  <meta property="og:description" content="Güvenlik önlemleriyle fikrini maket ya da çizimle görselleştirir, model veya prototip yapar ve öz değerlendirmeyle geliştirir.">
+  <meta property="og:url" content="https://fen.sentralyx.com/ortaokul/teknoloji-ve-tasarim/8-sinif/tasarimi-prototipe-donusturme/">
+  <meta property="og:image" content="https://fen.sentralyx.com/ortak/img/usders-logo.png">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="133">
+  <meta name="twitter:card" content="summary">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+        <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>8. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/8-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/8-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/turkce/8-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/8-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/inkilap-tarihi/8-sinif/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>İnkılap</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+      <button class="ara-dugme" type="button" aria-label="Sitede ara" title="Sitede ara"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Ara</span></button>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">‹ 8. Sınıf Teknoloji ve Tasarım</a>
+      <img class="kapak-simge" src="/ortak/img/ortaokul/kapak-simge/8/teknoloji-ve-tasarim/8-teknoloji-ve-tasarim-tasarimi-prototipe-donusturme-3d.webp" width="72" height="72" alt="" loading="lazy">
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Model ve Prototip Oluşturma</h1></div>
+      <p>Güvenlik önlemleriyle fikrini maket ya da çizimle görselleştirir, model veya prototip yapar ve öz değerlendirmeyle geliştirir.</p>
+      <div class="ybas-alt"><span>6 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Bir taslak ürüne dönüşürken fikir üretim planına çevrilir. Tasarıma uygun araç ve gereç; ürünün işlevi, malzeme özellikleri, maliyet, güvenlik ve öğrencinin erişebileceği imkânlar dikkate alınarak seçilir. Kâğıt model, karton maket, dijital model veya çalışan prototip farklı soruları sınar. Seçilen yöntem açıkça belirtilir.</p>
+<p>Üretim adımları mantıklı sırada düzenlenir. Önce ölçme ve işaretleme, sonra kesme/delme, ardından birleştirme ve yüzey düzeni gelebilir; ancak gerçek sıra kullanılan malzemeye bağlıdır. Adım atlamak ölçü hatasını büyütür. Maket için bile kesici araçlar güvenli biçimde, öğretmen yönergesiyle kullanılır; çalışma alanı düzenli tutulur.</p>
+<p>Ürün tamamlanınca tasarım ölçütlerine göre test edilir. Beklenmeyen sonuçlar ürün dosyasına yazılır. Revizyon, ürünü rastgele süslemek değil, testin gösterdiği bir gereksinimi düzeltmektir. Son sunumda kullanılan malzemeler, üretim sırası, güvenlik ve ürünün sınırları açıklanır.</p>
+<h3>Görselleştirme, model ve prototip</h3>
+<p><strong>Çizim</strong> fikrin biçimini ve ölçülerini gösterir. <strong>Maket</strong> ürünün biçimini ve oranlarını üç boyutlu anlatır; çalışması gerekmez. <strong>Prototip</strong> ise seçilen işlevin denenebildiği ilk örnektir. İmkânlar yetmiyorsa her parça gerçek malzemeden yapılmayabilir; neyin temsil edildiği, neyin gerçekten sınandığı açıkça yazılır.</p>
+<h3>Öz değerlendirme</h3>
+<p>Model bitince tasarımcı ölçütlerini tek tek yoklar: “İstediğim işlevi sağladım mı? Güvenli mi? En zayıf nokta neresi?” Yanıtlar kanıtla yazılır ve tasarım bu bulgulara göre yeniden geliştirilir.</p>
+<h3>Çizim, maket ve prototip: hangisi ne sınar?</h3><p>Kâğıt model, karton maket, dijital model veya çalışan prototip farklı soruları sınar. Seçilen yöntem açıkça belirtilir.</p><div class="tablo-kap" tabindex="0"><table><caption>Üç gösterim biçimi</caption><thead><tr><th scope="col">Biçim</th><th scope="col">Neyi gösterir?</th><th scope="col">Çalışması gerekir mi?</th></tr></thead><tbody><tr><th scope="row">Çizim</th><td>Fikrin biçimini ve ölçülerini</td><td>Hayır</td></tr><tr><th scope="row">Maket</th><td>Ürünün biçimini ve oranlarını üç boyutlu olarak</td><td>Hayır</td></tr><tr><th scope="row">Prototip</th><td>Seçilen işlevin denenebildiği ilk örnek</td><td>Seçilen işlev için evet</td></tr></tbody></table></div><p class="kutu kutu-dikkat"><strong>Unutma:</strong> İmkânlar yetmiyorsa her parça gerçek malzemeden yapılmayabilir; neyin temsil edildiği, neyin gerçekten sınandığı açıkça yazılır.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir öğrenci kartondan yaptığı kalemliğin yalnızca biçimini ve oranlarını gösterebiliyor. Bu hangisidir?&quot;, &quot;secenekler&quot;: [&quot;Maket&quot;, &quot;Prototip&quot;, &quot;Çizim&quot;, &quot;Revizyon&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;Maket ürünün biçimini ve oranlarını üç boyutlu anlatır; çalışması gerekmez. Prototip ise seçilen işlevin denenebildiği ilk örnektir.&quot;}"></div><h3>Üretim sırası değişince ne olur?</h3><p>Üretim adımları mantıklı sırada düzenlenir: önce ölçme ve işaretleme, sonra kesme ya da delme, ardından birleştirme ve yüzey düzeni gelebilir. Gerçek sıra kullanılan malzemeye bağlıdır. Adım atlamak ölçü hatasını büyütür.</p><div class="tablo-kap" tabindex="0"><table><caption>Adım atlanırsa</caption><thead><tr><th scope="col">Atlanan adım</th><th scope="col">Olası sonuç</th></tr></thead><tbody><tr><th scope="row">Ölçme ve işaretleme</th><td>Parçalar birbirine uymayabilir; ölçü hatası büyür.</td></tr><tr><th scope="row">Kesim yönteminin öğretmenle netleştirilmesi</th><td>Kesici araç güvenli kullanılmayabilir.</td></tr><tr><th scope="row">Kenar güvenliğinin kontrolü</th><td>Keskin köşeler yaralanma riski taşır.</td></tr></tbody></table></div><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir tasarımcı ölçme ve işaretleme adımını atlayıp doğrudan kesmeye başladı. Büyük olasılıkla ne olur?&quot;, &quot;secenekler&quot;: [&quot;Ürün kendiliğinden daha dayanıklı olur.&quot;, &quot;Hiçbir hata oluşmaz çünkü sıra önemsizdir.&quot;, &quot;Ürün otomatik olarak güvenli hâle gelir.&quot;, &quot;Parçalar uymaz ve ölçü hatası büyür.&quot;], &quot;dogru&quot;: 3, &quot;aciklama&quot;: &quot;Üretim adımları mantıklı sırada yapılmalıdır. Adım atlamak ölçü hatasını büyütür.&quot;}"></div><h3>Test, öz değerlendirme ve revizyon</h3><div class="tablo-kap" tabindex="0"><table><caption>Öz değerlendirme soruları</caption><thead><tr><th scope="col">Soru</th><th scope="col">Neyi yoklar?</th></tr></thead><tbody><tr><th scope="row">İstediğim işlevi sağladım mı?</th><td>İşlevsellik</td></tr><tr><th scope="row">Güvenli mi?</th><td>Güvenlik</td></tr><tr><th scope="row">En zayıf nokta neresi?</th><td>Revizyon gerektiren nokta</td></tr></tbody></table></div><p>Yanıtlar kanıtla yazılır ve tasarım bu bulgulara göre yeniden geliştirilir. Revizyon, ürünü rastgele süslemek değil, testin gösterdiği bir gereksinimi düzeltmektir. Maket için bile kesici araçlar güvenli biçimde, öğretmen yönergesiyle kullanılır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/8/8-7-2.svg" width="760" height="330" alt="Taslak, malzeme, teknik, sıralama, güvenli üretim, test ve iyileştirme basamakları." loading="lazy" style="min-width:600px;display:block;max-width:none;width:100%;height:auto;margin:auto"></div><figcaption>Planlı üretim ve revizyon akışı <a href="/ortak/img/teknoloji/8/8-7-2.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Karton organizerde önce ölçüm, sonra kesim ve katlama yapılır.</li><li>Dijital model farklı ölçüleri üretimden önce karşılaştırmaya yardım eder.</li><li>Maket üzerindeki keskin köşeler sergiden önce güvenli hale getirilir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Plan öğesi</th><th scope="col">Karar örneği</th></tr></thead><tbody><tr><th scope="row">Araç-gereç</th><td>Karton, cetvel, güvenli makas</td></tr><tr><th scope="row">Teknik</th><td>Katlama ve geçmeli birleştirme</td></tr><tr><th scope="row">Sıra</th><td>Ölç → işaretle → kes → birleştir</td></tr><tr><th scope="row">Test</th><td>Devrilme ve erişim</td></tr><tr><th scope="row">Revizyon</th><td>Tabanı genişlet</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Masa üstü kalem düzenleyici</h3><p>Kalemlerin düşmesini azaltan, az malzemeyle yapılabilir ürün gerekiyor.</p><ol><li>Taslağın ölçülerini ve işlevsel ölçütlerini belirle.</li><li>Uygun, güvenli malzeme ve birleştirme tekniğini seç.</li><li>Üretim sırasını işaretle; öğretmenle kesim yöntemini netleştir.</li><li>Parçaları ölç, kes, birleştir ve kenar güvenliğini kontrol et.</li><li>Kalemleri yerleştirip devrilme ve erişimi dene; tabanı gerekirse değiştir.</li></ol><p><strong>Sonuç:</strong> Ürün dosyası taslaktan prototipe hangi kararlarla geçildiğini ve testin hangi revizyonu doğurduğunu gösterir.</p><figure class="msekil"><img src="/ortak/img/teknoloji/8/iyilestirme/tasarimi-prototipe-donusturme.svg" width="360" height="490" alt="Kalem düzenleyicinin parçaları. Ölç → işaretle → kes → birleştir. Çizim parçaların yerleşimini gösterir. Kenarlar ve bağlantılar kontrol edilir. Devrilme ve erişim ayrıca denenir." loading="lazy" style="display:block;max-width:100%;height:auto;margin:auto"><figcaption>Açıklayıcı taslak — Kalem düzenleyicinin parçaları. Ölçekli üretim çizimi değildir.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<p>Aynı ürün fikrini maket ve prototip olarak üretmenin hangi soruları yanıtlayacağını karşılaştırın.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<p>Sınıf için küçük bir masa üstü ürün üretin; taslak, malzeme listesi, üretim akışı, test notu ve revizyon çizimini sergileyin.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Üretim aşamalarını önceden sıralamak ne sağlar?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Sıralama malzeme ve araçların doğru zamanda kullanılmasını, ölçü hatalarının erken fark edilmesini ve güvenli çalışmayı sağlar. İşlev testinden sonra gerektiğinde sıra veya tasarım yeniden düzenlenebilir.</p><p>Hata azaltma, zaman ve güvenlik bağlantısı kurar.</p></details><p>Maket ile prototipi, seçtiğiniz bir ürün üzerinden karşılaştırın.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Bir masa lambasının köpükten maketi boyunu ve görünüşünü gösterir. Işık veren ve başlığı ayarlanabilen basit örneği ise aydınlatma ve ayar işlevini denemeye yarayan prototiptir.</p><p>Ortak ürün üzerinde biçim gösterme ile işlev sınama farkını açıklar.</p></details><p>Model üretirken alacağınız üç güvenlik önlemini ve nedenlerini yazın.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Kesici aracı öğretmen yönergesiyle ve elimden uzağa doğru kullanırım; sıcak yapıştırıcıyı yetişkin gözetiminde kullanırım; çalışma alanını düzenli tutarım. Bunlar kesik, yanık ve takılma riskini azaltır.</p><p>Üç somut önlemi önlediği riskle eşleştirir.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Üretim sırasında plan yapmak gereksizdir. <strong>Doğrusu:</strong> Ön plan malzeme, sıra ve güvenlik hatalarını azaltır.</li><li><strong>Yanlış:</strong> Maket tamamlanınca test ve revizyon gerekmez. <strong>Doğrusu:</strong> Ürün ölçütlerle sınanır ve geliştirilir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 6 kolay, 6 orta, 5 zor ve 3 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/gunluk-yasam-tasarim-problemi/">Tasarım Problemini Belirleme ve Araştırma</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/tasarim-planlama-sureci/">Tasarımı Planlama</a></li><li aria-current="page">Model ve Prototip Oluşturma</li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/urunu-degerlendirme-ve-yeniden-yapilandirma/">Ürünü Değerlendirme ve Yeniden Yapılandırma</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/ozgun-urunumu-tasarliyorum-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/2018124112937511-TEKNOLOJ%C4%B0%20TASARIM%20%C3%96%C4%9ERET%C4%B0M%20PROGRAMI%207-8.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Taslak için malzeme ve yöntemi gerekçeyle seç.</li>
+            <li>Üretim sırası ve güvenlik önlemlerini planla.</li>
+            <li>Test verisine göre revizyon yap; süreci belgeleyip sun.</li>
+            <li>Maket biçimi anlatır; prototip seçilen işlevi denemeye yarar.</li>
+            <li>Öz değerlendirme, geliştirilmesi gereken noktayı kanıta dayanarak bulur.</li>
+          </ul>
+        </div>
+
+        <section class="test fen-testler" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+          <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Us Ders</span>
+      <span>Öğrenmenin Her Aşamasında Yanındayız</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Maket en çok neyi göstermek için kullanılır?",
+    "secenekler": [
+      "Ürünün yıllık satış ve kazanç rakamlarını",
+      "Ürünün üç boyutlu biçimini ve oranlarını",
+      "Kullanılan paranın kurumlar arası aktarımını",
+      "Seri üretimdeki makinelerin ömrünü"
+    ],
+    "dogru": 1,
+    "aciklama": "Maket biçim, büyüklük ve yerleşim hakkında fikir verir."
+  },
+  {
+    "soru": "Prototipi diğerlerinden ayıran temel özellik hangisidir?",
+    "secenekler": [
+      "Seçilen işlevin denenmesine olanak vermesi",
+      "Yalnız kâğıt üzerinde iki boyutlu durması",
+      "Satışa hazır son ürün olarak kabul edilmesi",
+      "Ölçü içermeden serbestçe karalanmış olması"
+    ],
+    "dogru": 0,
+    "aciklama": "Prototip, tasarım kararlarını sınamak için yapılan ilk örnektir."
+  },
+  {
+    "soru": "Kesici araç kullanırken uygun davranış hangisidir?",
+    "secenekler": [
+      "Öğretmen yönergesiyle, elden uzağa doğru kesmek",
+      "Parçayı kucağında tutup kendine doğru kesmek",
+      "Aracı ağzı açık biçimde masanın kenarında bırakmak",
+      "Arkadaşa aracı keskin ucu ona dönük uzatmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Kesme yönü ve gözetim yaralanma riskini azaltır."
+  },
+  {
+    "soru": "Aşağıdakilerden hangisi bir öğrencinin öz değerlendirme yaptığını gösterir?",
+    "secenekler": [
+      "Modeli hakkında arkadaşının doldurduğu formu saklaması",
+      "Kendi modelini ölçütlerle tek tek gözden geçirmesi",
+      "Öğretmeninin verdiği puanı dosyasına aynen yazması",
+      "Modelinin beğendiği yönlerini ölçütsüz biçimde anlatması"
+    ],
+    "dogru": 1,
+    "aciklama": "Öz değerlendirmede kişi kendi çalışmasını ölçütlere göre inceler; başkasının değerlendirmesi akran ya da öğretmen değerlendirmesidir."
+  },
+  {
+    "soru": "Ölçülü taslak üretimde neden yararlıdır?",
+    "secenekler": [
+      "Kesim sırasında alınması gereken güvenlik önlemlerinin sayısını azaltmayı sağlar",
+      "Üretim boyunca tasarımda herhangi bir değişiklik yapılmasını gereksiz hâle getirir",
+      "Parçaların birbirine uygun hazırlanmasına yardım eder",
+      "Seçilen malzemenin yükü taşıyıp taşımayacağını deneme yapmadan gösterir"
+    ],
+    "dogru": 2,
+    "aciklama": "Ölçüler parçaların uyumunu ve malzeme kullanımını yönlendirir."
+  },
+  {
+    "soru": "İmkânlar gerçek malzemeyi sağlamaya yetmiyorsa ne yapılabilir?",
+    "secenekler": [
+      "Temsili parçanın gerçek dayanımı da gösterdiğini yazmak",
+      "Temsili parçayla model yapıp sınırını açıkça belirtmek",
+      "Hiçbir görsel çalışma yapmadan fikri tamamlandı saymak",
+      "Başka bir ekibin prototipini kendi ürünün diye sunmak"
+    ],
+    "dogru": 1,
+    "aciklama": "İmkânlar ölçüsünde model yapılabilir; neyin sınanmadığı dürüstçe belirtilir."
+  },
+  {
+    "soru": "Karton telefon standı modelinde açı denenecek, malzeme dayanımı henüz sınanmayacak. Rapor nasıl yazılmalı?",
+    "secenekler": [
+      "Karton sonucu metal üründe de aynı dayanım diye yazılmalı",
+      "Dayanım sınanmadığı için açı bulgusu da silinmeli",
+      "Standın rengi anlatılıp denemeye yer verilmemeli",
+      "Açı denemesi sonucu ve karton sınırlılığı ayrı belirtilmeli"
+    ],
+    "dogru": 3,
+    "aciklama": "Model yalnız sınadığı soru için kanıt verir."
+  },
+  {
+    "soru": "Prototipte iki parça birbirine geçmiyor. İlk olarak ne incelenmelidir?",
+    "secenekler": [
+      "Taslaktaki ölçüler ile kesilen parçaların ölçüleri",
+      "Sergi posterindeki başlığın rengi ve yazı tipi",
+      "Projeye verilen adın harf sayısı ve akıcılığı",
+      "Ziyaretçilerin hangi saatte sergiye geleceği"
+    ],
+    "dogru": 0,
+    "aciklama": "Uyum sorunu ölçü, işaretleme ya da kesimden kaynaklanabilir."
+  },
+  {
+    "soru": "Sıcak yapıştırıcı kullanımı için en uygun plan hangisidir?",
+    "secenekler": [
+      "Isınan uca parmakla dokunarak sıcaklığı kontrol etmek",
+      "Tabancayı çalışırken kâğıt yığınının üstüne bırakmak",
+      "Yetişkin gözetiminde kullanıp ucu altlıkta bekletmek",
+      "Kablonun geçiş yoluna uzanmasına dikkat etmemek"
+    ],
+    "dogru": 2,
+    "aciklama": "Gözetim, uygun altlık ve düzen yanık ve yangın riskini azaltır."
+  },
+  {
+    "soru": "Öz değerlendirme formundaki en kanıta dayalı ifade hangisidir?",
+    "secenekler": [
+      "Standım bana göre çok güzel ve başarılı görünüyor",
+      "Arkadaşlarımın hepsinin beğeneceğini biliyorum",
+      "Çok uğraştığım için ürünün sağlam olması gerekir",
+      "Üç denemenin birinde 200 g yükte stand arkaya kaydı"
+    ],
+    "dogru": 3,
+    "aciklama": "Deneme koşulu ve gözlenen sonuç doğrulanabilir bilgi verir."
+  },
+  {
+    "soru": "Prototipi geliştirdikten sonra iyileşmeyi anlamak için ne yapılır?",
+    "secenekler": [
+      "Aynı ölçüt ve koşulda yeniden deneme yapılır",
+      "Bu kez daha kolay bir yük seçilip başarı bildirilir",
+      "Yalnız görünüş fotoğrafı yenilenip veri korunur",
+      "Değişiklik anlatılıp tekrar sınamaya gerek duyulmaz"
+    ],
+    "dogru": 0,
+    "aciklama": "Karşılaştırma için denemenin koşulu tutarlı olmalıdır."
+  },
+  {
+    "soru": "Aşağıdakilerden hangisi çizimle görselleştirmenin sunduğu bilgidir?",
+    "secenekler": [
+      "Ürünün gerçek kullanımda kaç yıl dayanacağı",
+      "Malzemenin su altında kalacağı süre",
+      "Kullanıcının denemeden sonra hissedeceği rahatlık",
+      "Parçaların yerleşimi ve yaklaşık ölçüleri"
+    ],
+    "dogru": 3,
+    "aciklama": "Çizim biçim ve ölçü anlatır; dayanım ve rahatlık deneme gerektirir."
+  },
+  {
+    "soru": "Prototip güzel görünüyor ama yük altında eğiliyor. Sergiye yetişmek için hangisi dürüst ve yararlı karardır?",
+    "secenekler": [
+      "Eğilmeyi kaydedip güvenli bir güçlendirmeyi yeniden sınamak",
+      "Yük denemesini rapordan çıkarıp dayanıklı olduğunu yazmak",
+      "Eğilen kısmı dekorla kapatıp aynı iddiayı sürdürmek",
+      "Yalnız hafif fotoğraf nesnesiyle başarı sonucu üretmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Sınama bulgusu tasarımın iyileştirilmesinde kullanılmalı ve gizlenmemelidir."
+  },
+  {
+    "soru": "Elektrikle çalışan fikrin okulda güvenli devresi kurulamıyor. İmkânlar ölçüsünde en uygun çalışma hangisidir?",
+    "secenekler": [
+      "Okuldaki pili hesap yapmadan motora bağlayıp ısınmazsa devreyi güvenli kabul etmek",
+      "Çalışmayı temsil eden maket ve akış çizimiyle sınırı açıklamak",
+      "Devreyi internetteki bir çizimden kopyalayıp denemeden çalışır diye rapora yazmak",
+      "Elektrikli fikri bırakıp problemle ilgisi olmayan ama yapımı kolay bir ürüne geçmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Güvenli temsil yapılabilir; sınanmayan işlev açıkça belirtilir."
+  },
+  {
+    "soru": "Aynı anda taban, yükseklik ve malzeme değiştirildi; ürün artık devrilmiyor. Hangi sonuç kesin değildir?",
+    "secenekler": [
+      "Yeni hâlin bu denemede devrilmemiş olduğu",
+      "Prototipte üç özelliğin değiştirilmiş olduğu",
+      "Devrilmeyi hangi tek değişikliğin azalttığı",
+      "Yeniden deneme yapılmış bir sürüm bulunduğu"
+    ],
+    "dogru": 2,
+    "aciklama": "Birden çok değişkenle tek bir nedenin etkisi ayrılamaz."
+  },
+  {
+    "soru": "Maket kullanıcıya gösterildiğinde boyut beğenildi; fakat içine gerçek eşya konulmadı. Hangi karar doğru olur?",
+    "secenekler": [
+      "Boyut beğenildiğine göre eşyaların da sığacağını varsayıp üretim aşamasına geçmek",
+      "Boyut görüşünü kaydedip gerçek eşyayla uyumu ayrıca sınamak",
+      "Eşya konulmadığı için boyutla ilgili kullanıcı görüşünü de geçersiz saymak",
+      "Aynı maketi daha çok kişiye gösterip beğeni sayısı artarsa uyumu kanıtlanmış saymak"
+    ],
+    "dogru": 1,
+    "aciklama": "Görsel görüş değerlidir ama işlevsel uyum ayrı deneme gerektirir."
+  },
+  {
+    "soru": "Atölyede iki kişi kesim yaparken bir kişi masanın altına artık atıyor. En öncelikli düzenleme hangisidir?",
+    "secenekler": [
+      "İşi hızlandırmak için herkesin daha yakın durması",
+      "Çalışma bitene kadar parçaları yerde biriktirmek",
+      "Artıklar için kutu koyup geçiş ve kesim alanını açmak",
+      "Kesiciyi artıkların arasında açık biçimde bekletmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Düzenli alan takılma ve kesilme riskini azaltır."
+  },
+  {
+    "soru": "Telefon standı denemeleri: 100 g'da sabit, 200 g'da geriye kayıyor; hedef cihaz 180 g. En uygun sonraki sürüm hangisidir?",
+    "secenekler": [
+      "100 g sonucunu hedef cihaz için yeterli kanıt saymak",
+      "Standın rengini değiştirip başarıyı kayda geçirmek",
+      "Kaymayı azaltan taban değişikliğini yapıp 180 g ile sınamak",
+      "Cihazın ağırlığını raporda 100 g olarak değiştirmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Denemeler hedef yükte risk olduğunu düşündürür; ilgili parça geliştirilip hedefte sınanır."
+  },
+  {
+    "soru": "Üç kişilik ekip: biri ölçüyor, biri taslağı kontrol ediyor, biri güvenlik ve kayıttan sorumlu. Kesim sırasında ölçü farkı görüldü. Ne yapılmalı?",
+    "secenekler": [
+      "Süre kaybolmasın diye farkı gizleyip parçaları kesmek",
+      "Taslağı silip herkesin ayrı ölçüyle devam etmesini istemek",
+      "Güvenlik görevlisinin tek başına parçayı rastgele büyütmesi",
+      "Durup taslak ve ölçüyü karşılaştırmak, değişikliği kaydetmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Hata büyümeden ortak taslak doğrulanır ve süreç belgelenir."
+  },
+  {
+    "soru": "Maket A yalnız dış biçimi, prototip B açılır kapağı gösteriyor. “Kapak tek elle açılıyor mu?” sorusunda hangi kanıt kullanılmalı?",
+    "secenekler": [
+      "A'nın fotoğrafında kapağın küçük görünmesi",
+      "A üzerindeki renklerin sınıf oylaması",
+      "B'nin parça listesinde kartonun fiyatı",
+      "B ile hedef kullanıcının güvenli deneme gözlemi"
+    ],
+    "dogru": 3,
+    "aciklama": "İşlev sorusu, kapağı gerçekten açıp kapatabilen prototiple sınanır."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-001",
+        "soru": "Bir fikir çizimde çalışıyor görünüyor; ancak parçaların birleştirileceği yer işaretlenmemiş. Prototipten önce ne eklenmeli?",
+        "secenekler": [
+          "Birleşim noktası, ölçüsü ve kullanılacak bağlantı yöntemi.",
+          "Ürünün rengi, yüzey deseni ve boyama yöntemi.",
+          "Ürünün adı, kullanıcı grubu ve tahmini satış fiyatı.",
+          "Parçaların toplam ağırlığı ve saklama kutusunun ölçüsü."
+        ],
+        "dogru": 0,
+        "aciklama": "Üretim çizimi parçaların nasıl bir araya geleceğini göstermelidir.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-002",
+        "soru": "Şablonla 12 eş parça kesilecek; her parça aynı yuvaya girmeli. Hangi iş düzeni ölçü tutarlılığı sağlar?",
+        "secenekler": [
+          "Her parçada farklı kenardan işaretleyip farkları toplamak.",
+          "Çizimi ekranda büyütüp gerçek boyu görselden almak.",
+          "Son parçaya göre önceki ölçüleri ayrı ayrı değiştirmek.",
+          "Ortak referanstan işaretleyip kesim payını korumak."
+        ],
+        "dogru": 3,
+        "aciklama": "Şablon ve ortak referans üretimde ölçü zincirini korur. İşaretleme ve uygun makas kullanımı öğretmen gözetiminde yapılır.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-003",
+        "soru": "Bir prototip, aynı ölçüde iki parça birleştirilince eğri duruyor. Hangi adım hatayı azaltır?",
+        "secenekler": [
+          "Birleşim yerine daha fazla yapıştırıcı sürüp eğriliği doldurmak.",
+          "Kesimden önce ölçü ve açıları şablonla işaretlemek.",
+          "Parçaları daha kalın kartondan, göz kararıyla yeniden kesmek.",
+          "Eğri duran modelin dış yüzünü boyayıp farkı belirsizleştirmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Ölçme ve işaretleme birleştirme doğruluğunu artırır.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-004",
+        "soru": "Ekip, ürününü kartondan yaptı ancak dış ortamda suya dayanması gerekiyor. Hangi prototip kararı uygundur?",
+        "secenekler": [
+          "Kartonu suya dayanıklı görünen bir renge boyayıp doğrudan kullanmak.",
+          "Önce uygun malzeme numunesini sızdırmazlık koşulunda test etmek.",
+          "Prototipi yalnız kapalı ve kuru sınıfta deneyip suya dayanıklı saymak.",
+          "Kartonu iki kat yapıp kalınlığın suyu engelleyeceğini kabul etmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Model malzemesi ürünün gerçek kullanım gereksinimini karşılamalıdır.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-005",
+        "soru": "Bir maket güzel görünüyor fakat kapağı açılmıyor. Hangi tasarım bilgisi yeniden kontrol edilmeli?",
+        "secenekler": [
+          "Maketin dış yüzeyindeki boyanın rengini ve parlaklığını.",
+          "Gövdenin toplam ağırlığını ve masada kapladığı alanı.",
+          "Kullanılan kartonun fiyatını ve satın alındığı yeri.",
+          "Menteşe boşluğunu ve kapağın hareket yolunu denetlemek."
+        ],
+        "dogru": 3,
+        "aciklama": "Hareketli parçaların açıklığı prototipte sınanmalıdır.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-006",
+        "soru": "Bir öğrenci silikon tabancası kullanırken kabloyu geçiş yolunda bırakıyor. Hangi güvenlik düzeni gerekir?",
+        "secenekler": [
+          "Kabloyu geçiş yolunda bırakıp üzerine renkli bant yapıştırmak.",
+          "Kabloyu arkadaşlarından birinin elinde havada tutmasını istemek.",
+          "Tabancayı kablosu gergin olacak biçimde uzak prize takmak.",
+          "Çalışma alanını ayırıp kabloyu takılma yolundan uzaklaştırmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Çalışma alanı ve kablo düzeni üretim güvenliğinin parçasıdır.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-007",
+        "soru": "Karton ayağın katlanma etkisi incelenecek. Hangi plan tek etkeni değiştirir?",
+        "secenekler": [
+          "Farklı boy/yükte düz ve katlı kesit.",
+          "Aynı boyda farklı yükle iki katlı kesit.",
+          "Aynı boy/yükte düz ve katlı kesit.",
+          "Farklı boyda aynı yükle iki düz kesit."
+        ],
+        "dogru": 2,
+        "aciklama": "Hedef kesit biçimidir; boy ve yük kontrol edilir. Diğer planlarda kesit sabit kalır veya başka etkenler değişir.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-008",
+        "soru": "Ekip önce ürünü tamamlıyor, sonra kullanılabilirliğini test ediyor. Hangi deneme daha erken yapılmalıydı?",
+        "secenekler": [
+          "Ürünün farklı renklerini sınıfta oylamaya sunmak.",
+          "Bitmiş ürünün ambalajının dayanıklılığını denemek.",
+          "Seri üretim için gereken malzeme fiyatlarını karşılaştırmak.",
+          "Kritik işlevi gösteren basit modelle kullanıcı görevini sınamak."
+        ],
+        "dogru": 3,
+        "aciklama": "Erken model büyük üretimden önce işlev sorununu gösterebilir.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-009",
+        "soru": "1:2 karton model gerçek ürünün masaya sığmasını araştıracak. Çizimde en 12 cm, masa boşluğu 25 cm. Hangi sonuç desteklenir?",
+        "secenekler": [
+          "Gerçek dış en 6 cm; yerleşime adaydır.",
+          "Modelin taşıma kapasitesi gerçek ürünle aynıdır.",
+          "Modelin iç hacmi gerçek ürünün iç hacmidir.",
+          "Gerçek dış en 24 cm; yerleşime adaydır."
+        ],
+        "dogru": 3,
+        "aciklama": "Ölçekten gerçek dış en 24 cm bulunur. Geometrik temsil, malzeme dayanımı veya doğrudan hacim eşitliği vermez.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-010",
+        "soru": "Parçalar aynı yuvaya girecek; kesim payı 1 mm. Hangisi üretim planında ortak referansı korur?",
+        "secenekler": [
+          "Her parçayı aynı başlangıç kenarından ölçmek.",
+          "Her parçayı bir öncekinin kesik ucundan ölçmek.",
+          "Her parçayı farklı çizim büyütmesinden ölçmek.",
+          "Her parçayı gözlenen son hata kadar değiştirmek."
+        ],
+        "dogru": 0,
+        "aciklama": "Aynı başlangıç kenarı hata birikimini sınırlar. Kesim payı da ortak yönteme dâhil edilir; rastgele telafi ölçü tutarlılığı sağlamaz.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-011",
+        "soru": "Düğme uzaklığı 70 mm; kullanıcı aralığı 55–65 mm erişiyor. Hangi taslak ortak erişime adaydır?",
+        "secenekler": [
+          "Düğme uzaklığını 65 mm'ye indirmek.",
+          "Düğme uzaklığını 60 mm'ye indirmek.",
+          "Düğme uzaklığını 55 mm'ye indirmek.",
+          "Düğme uzaklığını 75 mm'ye çıkarmak."
+        ],
+        "dogru": 2,
+        "aciklama": "En kısa erişimi 55 mm olan kullanıcı da hedef gruptadır. Daha uzak konumlar bu kullanıcıyı dışarıda bırakır.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-012",
+        "soru": "Bağlantı adayları K sökülemez/10 kg, L sökülebilir/5 kg, M sökülebilir/8 kg. Hedef bakım erişimi ve 7 kg. Hangisi uygundur?",
+        "secenekler": [
+          "K.",
+          "M.",
+          "L.",
+          "K ve L."
+        ],
+        "dogru": 1,
+        "aciklama": "M iki koşulu da sağlar. Sökülemeyen dayanıklı bağlantı veya düşük kapasiteli sökülebilir bağlantı yeterli değildir.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-013",
+        "soru": "Prototipte tek parça hâlinde, defalarca açılıp kapanacak ince bir menteşeli kutu yapılacak. Menteşe bölümü için hangi malzeme en uygundur?",
+        "secenekler": [
+          "İnce ve yüzeyi pürüzsüz, saydam bir cam levha",
+          "Fırında iyice kurutulmuş ince ahşap çıta",
+          "Bükülmeye dayanıklı polipropilen plastik",
+          "Sertleşen alçı"
+        ],
+        "dogru": 2,
+        "aciklama": "Polipropilen tekrar tekrar bükülebildiği için film menteşelerde kullanılır. Cam, kuru ahşap ve alçı bükülünce kırılır.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-014",
+        "soru": "Kesim sonrası küçük parçalar zemine dağılmış, ekip test alanında prototip deneyecek. Hangi adım önce gelmeli?",
+        "secenekler": [
+          "Atıkları toplayıp test alanını temiz ve düzenli hâle getirmek.",
+          "Prototipi parçaların arasında deneyip temizliği test bitince yapmak.",
+          "Küçük parçaları ayakla masanın altına iterek yer açmak.",
+          "Test süresini kısaltıp herkesin dikkatli basmasını istemek."
+        ],
+        "dogru": 0,
+        "aciklama": "Temiz alan takılma ve kesilme riskini azaltır.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-015",
+        "soru": "Bir ürün modeli gerçek üründen çok daha büyük ölçekli yapılmış. Hangi deneme sınırı raporlanmalıdır?",
+        "secenekler": [
+          "Model ölçüsünün gerçek yük ve kullanım performansını temsil etmediği.",
+          "Büyük model çalıştığı için gerçek ürünün de aynı yükü taşıyacağı.",
+          "Model büyük olduğu için gerçek ürünün güvenlik testine gerek kalmadığı.",
+          "Ölçek büyüdükçe ürünün görünüş renklerinin gerçekte değişeceği."
+        ],
+        "dogru": 0,
+        "aciklama": "Ölçekli maket, gerçek ürün güvenlik kanıtı değildir.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-016",
+        "soru": "Köşe kıyafete takılıyor; aynı ürünün kenar yarıçapı etkisi araştırılacak. Hangi plan uygundur?",
+        "secenekler": [
+          "Farklı boy ve malzemede aynı yarıçap.",
+          "Aynı boy ve malzemede farklı yarıçaplar.",
+          "Aynı yarıçapta farklı ürün ağırlıkları.",
+          "Aynı yarıçapta farklı etiket konumları."
+        ],
+        "dogru": 1,
+        "aciklama": "Yarıçap bağımsız değişken olmalıdır. Takılma aynı kullanım yolunda ölçülür; farklı ağırlık veya etiket hedef geometriyi sınamaz.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-017",
+        "soru": "Hedef 2 kg yükte en çok 3 mm eğilme. K 2 kg/4 mm, L 2 kg/2 mm, M 1 kg/1 mm. Hangi kayıt başarıyı gösterir?",
+        "secenekler": [
+          "L.",
+          "K.",
+          "M.",
+          "K ve M."
+        ],
+        "dogru": 0,
+        "aciklama": "L hedef yük altında sınırdan az eğilir. M'deki düşük yük başarısı 2 kg için kanıt değildir; K eğilme sınırını aşar.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-018",
+        "soru": "Bilgisayar modelinde dönen bir kol, tam açılınca kapağa çarpıyor. Kolun uzunluğu değiştirilemiyor. Hangi değişiklik çarpışmayı giderebilir?",
+        "secenekler": [
+          "Kolun dönme hızını düşürmek",
+          "Kapağın yüzeyini daha kaygan malzemeyle kaplamak",
+          "Kolun dönme eksenini kapaktan uzaklaştırmak",
+          "Kolu daha sağlam malzemeden üretmek"
+        ],
+        "dogru": 2,
+        "aciklama": "Çarpışma kolun taradığı alanın kapakla kesişmesinden doğar; eksenin uzaklaşması bu alanı kapaktan ayırır. Hız, kaplama ve sağlamlık geometriyi değiştirmez.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-019",
+        "soru": "Bir prototipte renk ve biçim değişti; ekip çalışma süresini de değiştirdi. Sonuç adil karşılaştırma için nasıl test edilmeli?",
+        "secenekler": [
+          "Renk, biçim ve çalışma süresini birlikte değiştirip sonucu karşılaştırmak.",
+          "Bir değişkeni sabit tutup yeni tasarımı aynı süre koşulunda sınamak.",
+          "Yeni modeli daha uzun çalıştırıp daha çok iş yaptığını göstermek.",
+          "İki modeli farklı kişilere farklı sürelerde denetip beğeni sormak."
+        ],
+        "dogru": 1,
+        "aciklama": "Karşılaştırma koşulları benzer olmalıdır.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-tasarimi-prototipe-donusturme-020",
+        "soru": "Yeni bağlantı 8 kg taşıyor, sökme 40 sn; hedef 7 kg ve en çok 30 sn bakım. Hangi durum doğrudur?",
+        "secenekler": [
+          "Bakım uygun; yük kapasitesi revize edilmeli.",
+          "İkisi uygun; iki değer birbirini dengeler.",
+          "Yük uygun; bakım süresi revize edilmeli.",
+          "İkisi uygunsuz; iki test de silinmeli."
+        ],
+        "dogru": 2,
+        "aciklama": "8 kg kapasite hedefi sağlar, 40 sn süre sınırı aşar. Ayrı ölçütler birbirini telafi etmez; başarılı ölçüm korunur.",
+        "kazanim": "TT.8.D.1.4",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

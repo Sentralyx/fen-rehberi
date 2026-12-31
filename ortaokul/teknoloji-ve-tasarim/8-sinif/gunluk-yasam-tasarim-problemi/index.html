@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tasarım Problemini Belirleme ve Araştırma – 8. Sınıf Teknoloji ve Tasarım | Us Ders</title>
+  <meta name="description" content="Günlük hayattaki tasarım problemlerini tanımlar; veri kaynaklarını ve benzer çözümleri inceleyip özgün fikir geliştirir.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" type="image/png" href="/ortak/img/favicon.png">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
+  <link rel="canonical" href="https://fen.sentralyx.com/ortaokul/teknoloji-ve-tasarim/8-sinif/gunluk-yasam-tasarim-problemi/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Us Ders">
+  <meta property="og:title" content="Tasarım Problemini Belirleme ve Araştırma – 8. Sınıf Teknoloji ve Tasarım | Us Ders">
+  <meta property="og:description" content="Günlük hayattaki tasarım problemlerini tanımlar; veri kaynaklarını ve benzer çözümleri inceleyip özgün fikir geliştirir.">
+  <meta property="og:url" content="https://fen.sentralyx.com/ortaokul/teknoloji-ve-tasarim/8-sinif/gunluk-yasam-tasarim-problemi/">
+  <meta property="og:image" content="https://fen.sentralyx.com/ortak/img/usders-logo.png">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="133">
+  <meta name="twitter:card" content="summary">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+        <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>8. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/8-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/8-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/turkce/8-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/8-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/inkilap-tarihi/8-sinif/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>İnkılap</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+      <button class="ara-dugme" type="button" aria-label="Sitede ara" title="Sitede ara"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Ara</span></button>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">‹ 8. Sınıf Teknoloji ve Tasarım</a>
+      <img class="kapak-simge" src="/ortak/img/ortaokul/kapak-simge/8/teknoloji-ve-tasarim/8-teknoloji-ve-tasarim-gunluk-yasam-tasarim-problemi-3d.webp" width="72" height="72" alt="" loading="lazy">
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Tasarım Problemini Belirleme ve Araştırma</h1></div>
+      <p>Günlük hayattaki tasarım problemlerini tanımlar; veri kaynaklarını ve benzer çözümleri inceleyip özgün fikir geliştirir.</p>
+      <div class="ybas-alt"><span>7 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Tasarım problemi çoğu zaman küçük bir günlük güçlükle başlar: sırada çanta düşmesi, kitap sayfasının kapanması veya duyurunun fark edilmemesi. Problemi doğru yapılandırmak için kullanıcı, kullanım anı, mevcut durum, istenen sonuç ve sınırlar ayrı yazılır. “Daha iyi olsun” çözüm ölçütü değildir; hangi davranışın değişmesi gerektiğini belirtmek gerekir.</p>
+<p>Empati, kullanıcı adına karar vermek değil, onun deneyimini dikkatle anlamaya çalışmaktır. Gözlem ve kısa görüşme varsayımları sınar. Bu verilere dayanarak “kaymaz yüzey çantanın düşmesini azaltabilir” gibi tahmin kurulur. Tahmin kesin sonuç değil, sınanacak beklentidir. Fikirler farklılık, uygulanabilirlik, güvenlik, maliyet ve çevresel etki açısından tartışılır.</p>
+<p>Karar verirken her seçeneğin hangi kanıta dayandığı açıklanır. Prototip veya çizimle fikir görünür hale getirilir; deneme sonrasında güçlü ve zayıf yönler kaydedilir. Kullanıcıya yarar sağlamayan çözüm, tasarımcıya güzel görünse bile yeniden ele alınır. Sorunun çözülüp çözülmediğine ölçüt üzerinden karar verilir.</p>
+<h3>Araştırma basamakları</h3>
+<ul>
+<li><strong>Veri kaynağını seç:</strong> Gözlem, görüşme ve anket birinci elden veri verir; kitap, resmî kurum yayını ve güvenilir internet sayfası daha önce toplanmış bilgiyi sunar.</li>
+<li><strong>Kaynağı sorgula:</strong> Bilgiyi kim, ne zaman ve neye dayanarak yazmış? Önemli bilgi ikinci bir kaynaktan karşılaştırılır.</li>
+<li><strong>Benzer örnekleri incele:</strong> Var olan çözümlerin güçlü ve zayıf yönleri tartışılır.</li>
+<li><strong>Problemi yeniden tanımla:</strong> Araştırma ilk varsayımı değiştirdiyse problem cümlesi güncellenir.</li>
+<li><strong>Özgün fikir geliştir:</strong> Mevcut çözümlerin karşılamadığı ihtiyaca yönelik yeni bir yol aranır.</li>
+</ul>
+<h3>Özgünlük: ihtiyaca yönelik, gerekçeli farklılık</h3>
+<p>Özgünlük, kullanıcı ihtiyacına yönelik geliştirilen tasarım fikrinin mevcut çözümlerden hangi yönlerle ayrıldığının gerekçelendirilmesidir. Farklılık biçimde, işlevde, malzeme seçiminde, kullanım biçiminde veya parçaların düzenlenmesinde ortaya çıkabilir; bunların hepsinin birden değişmesi gerekmez. Örneğin dar geçişte çantaya çarpılmasını azaltmak için sıranın altına katlanabilen bir askı düşünülüyorsa, mevcut askılardan farkı ve geçiş ihtiyacına katkısı açıklanıp denenir. Yalnızca farklı görünmek veya kopya olmamak özgünlüğü açıklamaya yetmez; hangi farkın kullanıcı için ne sağladığı belirtilir. Kopyalamamak ve yararlanılan kaynaklarla esinlenilen örnekleri proje dosyasında belirtmek ise ayrıca uyulması gereken etik kurallardır.</p>
+<h3>Problemi yapılandırma: ne yazılır?</h3><p>Problemi doğru yapılandırmak için kullanıcı, kullanım anı, mevcut durum, istenen sonuç ve sınırlar ayrı yazılır. «Daha iyi olsun» bir çözüm ölçütü değildir; hangi davranışın değişmesi gerektiği belirtilmelidir.</p><div class="tablo-kap" tabindex="0"><table><caption>Sıra altındaki çanta örneği</caption><thead><tr><th scope="col">Yazılacak öğe</th><th scope="col">Örnek</th></tr></thead><tbody><tr><th scope="row">Kullanıcı</th><td>Sırada oturan öğrenci</td></tr><tr><th scope="row">Kullanım anı</th><td>Ders boyunca ve geçiş sırasında</td></tr><tr><th scope="row">Mevcut durum</th><td>Çanta geçiş alanına taşıyor ve bazen yere düşüyor.</td></tr><tr><th scope="row">İstenen sonuç</th><td>Çantanın düşmesinin azalması</td></tr><tr><th scope="row">Sınır</th><td>Geçiş alanı dar; güvenlik ve maliyet gözetilir.</td></tr></tbody></table></div><p class="kutu kutu-dikkat"><strong>Unutma:</strong> Empati, kullanıcı adına karar vermek değil, onun deneyimini dikkatle anlamaya çalışmaktır. «Kaymaz yüzey çantanın düşmesini azaltabilir» gibi bir tahmin kesin sonuç değil, sınanacak beklentidir.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Aşağıdakilerden hangisi iyi yazılmış bir problem cümlesidir?&quot;, &quot;secenekler&quot;: [&quot;Okuldaki sıraların çok daha iyi olması gerekiyor.&quot;, &quot;Hepimiz daha güzel çantalar istiyoruz, bence.&quot;, &quot;Sırada oturan öğrencinin çantası geçişte düşüyor.&quot;, &quot;Çanta sorunu bir şekilde mutlaka çözülmeli artık.&quot;], &quot;dogru&quot;: 2, &quot;aciklama&quot;: &quot;İyi problem cümlesi kullanıcıyı, durumu ve güçlüğü söyler. «Daha iyi olsun» bir çözüm ölçütü değildir.&quot;}"></div><h3>Veri kaynağını seçme ve sorgulama</h3><div class="tablo-kap" tabindex="0"><table><caption>Kaynak türleri</caption><thead><tr><th scope="col">Kaynak</th><th scope="col">Verdiği bilgi</th><th scope="col">Örnek</th></tr></thead><tbody><tr><th scope="row">Gözlem, görüşme, anket</th><td>Birinci elden veri</td><td>Çantanın hangi anda düştüğünü gözlemek</td></tr><tr><th scope="row">Kitap, resmî kurum yayını, güvenilir internet sayfası</th><td>Daha önce toplanmış bilgi</td><td>Benzer askıların tanıtımını okumak</td></tr></tbody></table></div><p>Kaynağı sorgulamak için «Bilgiyi kim, ne zaman ve neye dayanarak yazmış?» diye sorulur. Önemli bilgi ikinci bir kaynaktan karşılaştırılır. Araştırma ilk varsayımı değiştirdiyse problem cümlesi güncellenir.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir öğrenci okulda çantaların hangi anda düştüğünü kendi gözleriyle izliyor. Bu hangi tür veridir?&quot;, &quot;secenekler&quot;: [&quot;Daha önce toplanmış bilgi&quot;, &quot;Tahmine dayanan varsayım&quot;, &quot;Birinci elden veri&quot;, &quot;Reklamdan alınan iddia&quot;], &quot;dogru&quot;: 2, &quot;aciklama&quot;: &quot;Gözlem, görüşme ve anket birinci elden veri verir. Kitap, resmî yayın ve güvenilir internet sayfası daha önce toplanmış bilgiyi sunar.&quot;}"></div><h3>Özgünlük ne demektir?</h3><div class="tablo-kap" tabindex="0"><table><caption>Özgünlük açıklaması</caption><thead><tr><th scope="col">Durum</th><th scope="col">Özgünlüğü açıklar mı?</th><th scope="col">Neden?</th></tr></thead><tbody><tr><th scope="row">«Farklı görünüyor.»</th><td>Hayır</td><td>Yalnız farklı görünmek, farkın kullanıcı için ne sağladığını söylemiyor.</td></tr><tr><th scope="row">«Kopya değil.»</th><td>Hayır</td><td>Kopyalamamak ayrıca uyulacak etik kuraldır; özgünlüğü açıklamaz.</td></tr><tr><th scope="row">«Sıranın altına katlanabilen askı dar geçişte çantaya çarpılmasını azaltıyor.»</th><td>Evet</td><td>Mevcut askılardan farkı ve ihtiyaca katkısı açıklanıyor ve denenebilir.</td></tr></tbody></table></div><p class="kutu kutu-ornek"><strong>Farklılık nerede olabilir?:</strong> Farklılık biçimde, işlevde, malzeme seçiminde, kullanım biçiminde veya parçaların düzenlenmesinde ortaya çıkabilir; bunların hepsinin birden değişmesi gerekmez. Yararlanılan kaynaklar ve esinlenilen örnekler proje dosyasında belirtilir.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir tasarımın özgünlüğünü açıklarken hangisi yeterlidir?&quot;, &quot;secenekler&quot;: [&quot;Yalnız diğerlerinden farklı göründüğünü söylemek ve bırakmak&quot;, &quot;Kopya olmadığını söyleyip başka bir şey yazmamak&quot;, &quot;Mevcut çözümden farkını ve kullanıcıya katkısını açıklamak&quot;, &quot;Rengini ve süsünü farklı seçtiğini belirtmek yeter&quot;], &quot;dogru&quot;: 2, &quot;aciklama&quot;: &quot;Özgünlük, ihtiyaca yönelik geliştirilen fikrin mevcut çözümlerden hangi yönlerle ayrıldığının gerekçelendirilmesidir. Yalnızca farklı görünmek yetmez.&quot;}"></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/8/8-7-1.svg" width="760" height="330" alt="Kullanıcıyı anlama, problem çerçevesi, tahmin, seçenek, gerekçe ve değerlendirme döngüsü." loading="lazy" style="min-width:600px;display:block;max-width:none;width:100%;height:auto;margin:auto"></div><figcaption>Empati ve kanıttan çözüm kararına <a href="/ortak/img/teknoloji/8/8-7-1.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Çantanın sıradan düşmesi gözlenip askı yeri için ihtiyaç yazılabilir.</li><li>Okulda kaybolan eşya sayısı düzenleyici etiket fikrini test etmeye yardım eder.</li><li>Bir öğrencinin sorunu tüm sınıfta aynı yaşanmayabilir; örneklem genişletilir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Aşama</th><th scope="col">Örnek kayıt</th></tr></thead><tbody><tr><th scope="row">Kullanıcı/durum</th><td>Sırada oturan öğrenci</td></tr><tr><th scope="row">Problem</th><td>Çanta yere düşüyor</td></tr><tr><th scope="row">Tahmin</th><td>Askı düşmeyi azaltabilir</td></tr><tr><th scope="row">Ölçüt</th><td>Bir ders boyunca düşme sayısı</td></tr><tr><th scope="row">Değerlendirme</th><td>Önce/sonra gözlemi</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Sıra altındaki çanta sorunu</h3><p>Çantalar geçiş alanına taşıyor ve bazen yere düşüyor.</p><ol><li>Kullanıcıları ve çantanın hangi anda düştüğünü gözle.</li><li>Problemi neden varsayımı eklemeden bir cümleyle tanımla.</li><li>Askı, kaymaz taban ve duvar askısı gibi seçenekler üret.</li><li>Mevcut askılarla karşılaştırıp önerinin biçim, kullanım veya parça düzenindeki farkını ve kullanıcıya katkısını açıkla; güvenlik, geçiş alanı ve maliyet ölçütleriyle değerlendir.</li><li>Bir prototip fikrini sınayıp düşme ve geçiş genişliğini yeniden gözle.</li></ol><p><strong>Sonuç:</strong> Tasarımın mevcut çözümlerden ayrılan yönü ve kullanıcı ihtiyacına katkısı gerekçelendirilir; ilk tahmin deneme bulgusuna göre gözden geçirilebilir.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<p>Okulda gözlediğiniz bir küçük problemi “kullanıcı-ne zaman-güçlük-istenen durum” biçiminde yeniden yazın; sonra iki tahmin önerin.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<p>Gözleme dayalı çözüm dosyası: problem haritası, görüşme/gözlem kaydı, alternatif fikir matrisi, prototip ve değerlendirme.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Tasarım probleminde tahmin ile sonuç arasındaki fark nedir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Tahmin, bir tasarım değişikliğinin ne sağlayacağını test öncesinde öngörür. Sonuç ise denemede toplanan veridir. Sonuç tahmini destekleyebilir veya yeni fikir için değiştirebilir.</p><p>Tahmini test öncesi beklenti, sonucu gözlem sonrası kanıt olarak ayırır.</p></details><p>Bir problemi araştırırken gözlem ve güvenilir yayın taraması neden birlikte kullanılabilir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Gözlem, sorunun kendi ortamımızda nasıl yaşandığını gösterir. Yayın taraması ise daha önce neler öğrenildiğini ve hangi çözümlerin denendiğini sunar. İkisi birlikte eksik ya da yanlış varsayımı fark etmeyi kolaylaştırır.</p><p>İki kaynağın sağladığı bilgiyi ayrı ayrı açıklar ve birlikte yararını belirtir.</p></details><p>Mevcut bir çözümü incelerken hangi soruları sorarsınız? Üç soru yazıp amaçlarını açıklayın.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Kim kullanıyor, hangi durumda zorlanıyor, hangi ihtiyacı karşılamıyor? Bu sorular kullanıcı ihtiyacını ve mevcut çözümün eksik yönünü belirler. Ardından biçim, işlev, malzeme, kullanım veya parça düzeninde önerilen farkın bu ihtiyaca katkısı açıklanır.</p><p>Üç anlamlı soru yazar ve her birinin tasarıma katkısını açıklar.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> İlk görülen çözüm problemin kendisidir. <strong>Doğrusu:</strong> Önce kullanıcının güçlüğü tanımlanır.</li><li><strong>Yanlış:</strong> Tahmin doğrulanmak zorundadır. <strong>Doğrusu:</strong> Tahmin yanlış çıkarsa yeni öğrenme sağlar.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 6 kolay, 6 orta, 5 zor ve 3 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li aria-current="page">Tasarım Problemini Belirleme ve Araştırma</li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/tasarim-planlama-sureci/">Tasarımı Planlama</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/tasarimi-prototipe-donusturme/">Model ve Prototip Oluşturma</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/urunu-degerlendirme-ve-yeniden-yapilandirma/">Ürünü Değerlendirme ve Yeniden Yapılandırma</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/ozgun-urunumu-tasarliyorum-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/2018124112937511-TEKNOLOJ%C4%B0%20TASARIM%20%C3%96%C4%9ERET%C4%B0M%20PROGRAMI%207-8.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Kullanıcı ve durumu gözlemle; problemi ölçülebilir yaz.</li>
+            <li>Tahmini denemeyle sınanacak beklenti olarak kur.</li>
+            <li>Alternatifleri gerekçeyle karşılaştır ve sonucu ölçütle değerlendir.</li>
+            <li>Veri kaynağı güvenilirlik, güncellik ve konuya uygunluk bakımından sorgulanır.</li>
+            <li>Araştırma sonucunda problem tanımı yeniden yapılandırılabilir.</li>
+          </ul>
+        </div>
+
+        <section class="test fen-testler" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+          <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Us Ders</span>
+      <span>Öğrenmenin Her Aşamasında Yanındayız</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Tasarım problemi en iyi nasıl anlatılır?",
+    "secenekler": [
+      "Aklıma gelen ilk ürünün adını ve rengini yazarak",
+      "Kullanılacak malzemenin fiyatını tek başına vererek",
+      "Kimin, hangi durumda, neyde zorlandığını belirterek",
+      "Ürünün satışta kullanılacak sloganını hazırlayarak"
+    ],
+    "dogru": 2,
+    "aciklama": "Problem cümlesi kullanıcıyı, durumu ve güçlüğü gösterir; ürün, malzeme ve slogan sonraki kararlardır."
+  },
+  {
+    "soru": "Aşağıdakilerden hangisi birinci elden veri toplamaktır?",
+    "secenekler": [
+      "Bir ansiklopedide sıra yönetimi maddesini okumak",
+      "Başka okulun yayımladığı anket özetini incelemek",
+      "Bir haber sitesindeki kantin yazısını not almak",
+      "Kantin sırasını bizzat gözleyip süre tutmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Birinci elden veri araştırmacının kendi gözlem, görüşme ya da ölçümünden gelir."
+  },
+  {
+    "soru": "Benzer ürünleri incelemenin temel amacı hangisidir?",
+    "secenekler": [
+      "En çok satılan ürünün biçimini aynen yeniden çizmek",
+      "Kendi fikrimizin daha önce düşünülmediğini varsaymak",
+      "Güçlü ve eksik yönleri görüp daha iyi bir çözüm aramak",
+      "Kullanıcı görüşmesine gerek kalıp kalmadığını anlamak"
+    ],
+    "dogru": 2,
+    "aciklama": "İnceleme, mevcut çözümlerle karşılaştırma yapmayı sağlar. Önerilen biçim, işlev, malzeme veya kullanım farkının kullanıcı ihtiyacına katkısı gerekçelendirilir; kopyalamamak tek başına özgünlük kanıtı değildir."
+  },
+  {
+    "soru": "Empati kurmak tasarımcıya ne sağlar?",
+    "secenekler": [
+      "Kullanıcı yerine hızlıca karar verip onayını varsaymayı",
+      "Kullanıcının yaşadığı güçlüğü onun açısından anlamayı",
+      "Ürünün üretim maliyetini ölçümsüz biçimde bilmeyi",
+      "Kendi beğendiği çözümü kullanıcıya kabul ettirmeyi"
+    ],
+    "dogru": 1,
+    "aciklama": "Empati kullanıcının deneyimini dikkatle anlamaya çalışmaktır; onun yerine karar vermek değildir."
+  },
+  {
+    "soru": "Aşağıdakilerden hangisi günlük hayatta bir tasarım problemidir?",
+    "secenekler": [
+      "Güneşin sabahları doğu yönünden doğuyor olması",
+      "Bir yılın on iki aydan oluşan bir takvimle ölçülmesi",
+      "Suyun deniz seviyesinde yaklaşık 100 °C'de kaynaması",
+      "Yağmurda şemsiyenin sınıf girişinde zemini ıslatması"
+    ],
+    "dogru": 3,
+    "aciklama": "Şemsiye örneğinde insanı etkileyen ve tasarımla iyileştirilebilecek bir durum vardır; diğerleri bilgi ya da doğa olayıdır."
+  },
+  {
+    "soru": "İnternetten bulunan bir bilginin güvenilirliğini sınamak için hangisi uygundur?",
+    "secenekler": [
+      "Aynı sayfayı birkaç gün sonra yeniden açıp içeriğin hâlâ yerinde olduğuna bakmak",
+      "Sayfanın düzenli göründüğünü ve çok sayıda görsel içerdiğini kontrol etmek",
+      "Metnin kendi tahminimizi destekleyip desteklemediğine bakarak karar vermek",
+      "Yazarını ve tarihini inceleyip başka kaynakla karşılaştırmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Kaynağın sahibi, güncelliği ve başka kaynaklarla uyumu denetlenir; sıra ve görünüş güvenilirlik göstermez."
+  },
+  {
+    "soru": "“Daha iyi bir sıra yapılsın” cümlesi problem tanımı olarak neden yetersizdir?",
+    "secenekler": [
+      "Hangi güçlüğün kim için değişeceğini belirtmediği için",
+      "Okul eşyalarıyla ilgili konular tasarlanamadığı için",
+      "Cümlede kullanılacak malzemenin markası olmadığı için",
+      "Problem tanımı soru biçiminde yazılmak zorunda olduğu için"
+    ],
+    "dogru": 0,
+    "aciklama": "“Daha iyi” sözü neyin, kimin için ve hangi ölçütle iyileşeceğini söylemez."
+  },
+  {
+    "soru": "Görüşmede kullanıcıyı yönlendirmeyen soru hangisidir?",
+    "secenekler": [
+      "Bu askı düşünceme göre çok işine yarar, değil mi?",
+      "Çantanı sırada nasıl yerleştirdiğini anlatır mısın?",
+      "Çantan sürekli düştüğü için sinirleniyorsun, değil mi?",
+      "Herkes beğendiğine göre sen de askı istersin, değil mi?"
+    ],
+    "dogru": 1,
+    "aciklama": "Açık uçlu soru kullanıcının deneyimini anlatmasına izin verir; diğerleri cevabı içine yerleştirir."
+  },
+  {
+    "soru": "Araştırmada çantaların askıdan değil, dar geçişte çarpma yüzünden düştüğü görülüyor. Ne yapılmalıdır?",
+    "secenekler": [
+      "İlk tanım korunup askı sayısı artırılmalıdır",
+      "Bulgu beklentiye uymadığı için dosyadan çıkarılmalıdır",
+      "Problem tanımı yeni bulguya göre yeniden yazılmalıdır",
+      "Askının rengi değiştirilip aynı deneme sürdürülmelidir"
+    ],
+    "dogru": 2,
+    "aciklama": "Araştırma sonucu problem tanımını yeniden yapılandırmayı gerektirebilir."
+  },
+  {
+    "soru": "Aşağıdakilerden hangisi tahmin (denence) cümlesidir?",
+    "secenekler": [
+      "Sınıfta yirmi dört öğrenci fırça kullanmaktadır",
+      "Fırça sapının uzunluğu on sekiz santimetredir",
+      "Dün üç öğrenci fırçasını yere düşürdüğünü söyledi",
+      "Geniş saplı fırça, tutmayı kolaylaştırabilir"
+    ],
+    "dogru": 3,
+    "aciklama": "Tahmin sınanacak bir beklentidir; diğer cümleler sayım, ölçüm ve görüşme bulgusudur."
+  },
+  {
+    "soru": "Yaşlı kullanıcıların kavanoz açma güçlüğünü araştıran biri için en yararlı veri hangisidir?",
+    "secenekler": [
+      "Kavanoz üreticisinin reklam filminin izlenmesi",
+      "Genç sınıf arkadaşlarının kapak rengi beğenisi",
+      "Kapağı açarken nerede zorlandıklarının gözlenmesi",
+      "Kavanoz içindeki gıdanın pişirme tarifinin okunması"
+    ],
+    "dogru": 2,
+    "aciklama": "Gerçek kullanıcının eylem sırasında yaşadığı güçlük doğrudan problemle ilgilidir."
+  },
+  {
+    "soru": "İki kaynak aynı konuda farklı sayı veriyorsa en uygun davranış hangisidir?",
+    "secenekler": [
+      "İşimize daha çok yarayan sayıyı seçip diğerini saklamak",
+      "İki sayıyı toplayıp ikiye bölerek sonuç diye yazmak",
+      "Kaynakların tarihini ve yöntemini inceleyip üçüncüye bakmak",
+      "Daha uzun yazılmış kaynağı doğru kabul edip ilerlemek"
+    ],
+    "dogru": 2,
+    "aciklama": "Farkın nedeni araştırılır; ek ve güvenilir kaynakla karşılaştırma yapılır."
+  },
+  {
+    "soru": "Bir öğrenci önce “otomatik kalemlik” fikrine karar verip sonra problem arıyor. Bu yaklaşımın temel riski nedir?",
+    "secenekler": [
+      "Ürünün gerçek bir ihtiyaca karşılık gelmeyebilmesi",
+      "Çizim yapılırken cetvel kullanılmasının zorlaşması",
+      "Fikir erken bulunduğu için maket yapılamaması",
+      "Kalemliğin birden fazla renkte üretilememesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Çözümden yola çıkmak, kullanıcının yaşamadığı bir sorunu çözmeye götürebilir."
+  },
+  {
+    "soru": "Anket yalnız en yakın üç arkadaşa uygulanıp “okulun tamamı böyle düşünüyor” deniyor. Eksiklik nedir?",
+    "secenekler": [
+      "Örneklem küçük ve okulu temsil edecek çeşitlilikte değil",
+      "Anket sorularının kâğıt yerine dijital ortamda sorulması gerektiğinin unutulması",
+      "Görüş bildirmenin veri sayılmaması, yerine ölçüm yapılması gerektiğinin unutulması",
+      "Arkadaşların adlarının sonuç tablosuna yazılmaması nedeniyle yanıtların izlenememesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Az sayıda ve benzer kişiden tüm okula genelleme yapılamaz."
+  },
+  {
+    "soru": "Mevcut bir su ısıtıcılı matara pahalı ve ağır bulunuyor. Özgün fikir geliştirmek için en uygun başlangıç hangisidir?",
+    "secenekler": [
+      "Aynı mataranın dış desenini değiştirip yeni adlandırmak",
+      "Ağırlığı gizlemek için tanıtımda küçük görünen fotoğraf seçmek",
+      "İlk modelin parçalarını ölçüp bire bir aynısını çizmek",
+      "Kullanıcının sıcaklık ihtiyacını ve ağırlık kaynağını incelemek"
+    ],
+    "dogru": 3,
+    "aciklama": "Önce sıcaklık ihtiyacı ve ağırlığın nedeni araştırılır; sonra malzeme, işlev veya kullanım biçimindeki farkın kullanıcıya katkısı gerekçelendirilir. Bu örnekte yalnız dış deseni değiştirmek ağırlık ve maliyet sorununa yanıt vermez; görünüş farklılığı başka bir kullanıcı ihtiyacına katkısıyla ayrıca değerlendirilebilir."
+  },
+  {
+    "soru": "Gözlemde teneffüste lavabo önü ıslanıyor, görüşmede ise “sabunluk uzakta” deniyor. En uygun sonraki adım hangisidir?",
+    "secenekler": [
+      "Görüşme verisi sözlü olduğu için tümüyle yok saymak",
+      "Su damlama yolunu sabunluk konumuyla birlikte gözlemek",
+      "Zemine paspas seçip araştırmayı hemen sonlandırmak",
+      "Sabunluğun rengini değiştirip ıslanmayı çözülmüş saymak"
+    ],
+    "dogru": 1,
+    "aciklama": "İki veri birlikte incelenerek ıslanmanın nedeni sınanır."
+  },
+  {
+    "soru": "Bir kaynakta ürünün “çok başarılı” olduğu yazıyor, fakat yazan satıcının kendisi. Bu bilgi nasıl kullanılmalıdır?",
+    "secenekler": [
+      "Ürünü en iyi tanıyan o olduğu için doğrudan alınmalıdır",
+      "Satıcı çıkarı gözetilip bağımsız verilerle sınanmalıdır",
+      "Satıcı yazdığı için içindeki ölçüler de silinmelidir",
+      "Aynı sayfa iki kez okunup doğrulanmış sayılmalıdır"
+    ],
+    "dogru": 1,
+    "aciklama": "Kaynağın çıkar ilişkisi olabilir; iddia bağımsız bilgiyle karşılaştırılır."
+  },
+  {
+    "soru": "Kütüphanede 20 gözlemin 14'ünde öğrenciler kitabı rafa geri koyarken doğru yeri aradı, 2'sinde rafa yetişemedi, 4'ünde sorun görülmedi. İlk odak ne olmalı?",
+    "secenekler": [
+      "Kitabın yerini bulmayı kolaylaştıran yönlendirme",
+      "Üst raflara erişim için her sıraya yeni basamak",
+      "Kitap kapaklarının tek renge dönüştürülmesi",
+      "Sorunsuz dört gözleme göre mevcut düzenin korunması"
+    ],
+    "dogru": 0,
+    "aciklama": "En sık görülen güçlük yer bulmadır (14/20); erişim sorunu da not edilip ayrıca değerlendirilir."
+  },
+  {
+    "soru": "Bir ekip “bahçedeki atık sorunu” için araştırma yaptı: kutular dolu değil ama oturma alanından uzak. Problem cümlesi nasıl güncellenmeli?",
+    "secenekler": [
+      "Oturan öğrenciler uzak kutuya atığı ulaştırmakta zorlanıyor",
+      "Bahçedeki kutuların hacmi toplanan atığa yetmiyor",
+      "Öğrenciler atığın zararını bilmediği için afiş gerekiyor",
+      "Kutuların rengi beğenilmediği için kullanım azalıyor"
+    ],
+    "dogru": 0,
+    "aciklama": "Bulgu uzaklığı gösteriyor; hacim, bilgi eksikliği ya da renk hakkında veri yoktur."
+  },
+  {
+    "soru": "Bir fikir tablosunda A çok farklı ama okulda üretilemiyor; B bilinen bir çözümün aynısı; C ihtiyacı yeni bir katlama biçimiyle karşılıyor ve denenebiliyor. Hangisi öne alınmalı?",
+    "secenekler": [
+      "A; farklılığı üretilebilirlik ölçütünden önemlidir",
+      "C; özgün yön taşıyor ve imkânlarla sınanabiliyor",
+      "B; daha önce var olduğu için denenmesi gerekmez",
+      "A ve B; ikisi birleştirilince sınama gerekmeden uygulanır"
+    ],
+    "dogru": 1,
+    "aciklama": "C fikrindeki yeni katlama biçimi, mevcut çözümden ayrılan yönü kullanıcı ihtiyacıyla ilişkilendirir ve sınanabilir. Yalnız farklı olmak yeterli değildir; ihtiyaca katkı ve uygulanabilirlik de değerlendirilir."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-001",
+        "soru": "Sınıfta yere düşen çantalar için çözüm arayan ekip, “Daha iyi bir sınıf olsun” diye problem yazıyor. Hangi bilgi tanımı geliştirir?",
+        "secenekler": [
+          "Sınıf eşyaları için satılan askı ve dolap modellerinin fiyatları.",
+          "Çantanın kimde, hangi sırada ve hangi durumda düştüğünü gözlemek.",
+          "Öğrencilerin sınıfı hangi renge boyamak istediklerine dair görüşleri.",
+          "Başka okullardaki sınıfların büyüklüğü ve sıra sayısı."
+        ],
+        "dogru": 1,
+        "aciklama": "Kullanıcı, durum ve güçlük belirginleşince araştırma hedefi kurulur.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-002",
+        "soru": "Okul sızıntı ihtiyacı araştırılacak. Hangi plan hem örneklem çeşitliliği hem kullanım koşulunu kapsar?",
+        "secenekler": [
+          "Farklı kapaklarla gerçek taşıma sonrası sızıntıyı kaydetmek.",
+          "Aynı kapağın tek olayını farklı açılardan çoğaltmak.",
+          "Farklı kapakların boş durumdaki renk tercihlerini kaydetmek.",
+          "Aynı kullanıcının aynı boş şişesini üç gün tartmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Problem taşıma sırasında sızıntıdır; kapak ve kullanım çeşitliliği hedef koşulda gözlenmelidir.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-003",
+        "soru": "Bir ekip \"öğrenciler çantalarını taşırken zorlanıyor\" varsayımından yola çıkıyor. Çözüm üretmeden önce bu problemi doğrulayacak en uygun çalışma hangisidir?",
+        "secenekler": [
+          "Öğrencilerin dolu çantayla yürürken yaşadığı güçlükleri gözlemleyip çanta kütlesini ölçmek",
+          "Öğrencilere hazırlanan yeni çanta çizimlerinden hangisini daha çok beğendiklerini sormak",
+          "Mağazalardaki çantaların fiyat ve renk seçeneklerini karşılaştıran bir tablo yapmak",
+          "Ekip üyelerinin boş çantaları kısa süre takıp kendi görüşlerini yazmasını istemek"
+        ],
+        "dogru": 0,
+        "aciklama": "Problem tanımı gerçek kullanıcıdan gözlem ve ölçümle doğrulanır. Çizim beğenisi çözüme, mağaza taraması pazara aittir; boş çantayla ekip denemesi gerçek koşulu temsil etmez.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-004",
+        "soru": "Duyuruya 80 kişi maruz kaldı; 40'ı gördüğünü, 20'si doğru anladığını bildirdi. Maruz kalanlar içindeki doğru anlama oranı kaçtır?",
+        "secenekler": [
+          "Yüzde 50.",
+          "Yüzde 25.",
+          "Yüzde 75.",
+          "Yüzde 20."
+        ],
+        "dogru": 1,
+        "aciklama": "Doğru anlama oranında pay 20, hedef payda 80'dir. Görenler içindeki oran 50 olsa da kök farklı grubu sorar.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-005",
+        "soru": "Sayfa kapanması kalınlık ve tutuşla ilişkili olabilir. Hangi dört denemelik plan iki etkeni ayrı karşılaştırır?",
+        "secenekler": [
+          "İnce/yatay, ince/yatay, kalın/dik, kalın/dik.",
+          "İnce/yatay, ince/dik, kalın/yatay, kalın/dik.",
+          "İnce/dik, ince/dik, kalın/dik, kalın/dik.",
+          "Kalın/yatay, kalın/yatay, kalın/dik, kalın/dik."
+        ],
+        "dogru": 1,
+        "aciklama": "İki kalınlığın her biri iki tutuş biçimiyle denenirse kalınlığın ve tutuşun etkisi ayrı ayrı görülür. Diğer planlarda iki etken birlikte değişir veya biri hiç değişmez.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-006",
+        "soru": "Bir grup, okulda atık arttığını söylüyor ama hangi atık olduğu belli değil. Araştırma nasıl daraltılmalı?",
+        "secenekler": [
+          "Okuldaki bütün çöp kutularını daha büyük olanlarla değiştirmek.",
+          "Bir haftalık toplam çöp ağırlığını tek bir sayı olarak kaydetmek.",
+          "Öğrencilere çevre temizliğini önemseyip önemsemediklerini sormak.",
+          "Atık türü, kaynak noktası ve yoğun zamanları ayrı ayrı kaydetmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Problem sınırlandırılınca veri toplama ve ölçüt seçimi mümkün olur.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-007",
+        "soru": "Sıra altı açıklık 40×25 cm; dolu çanta 38×28 cm. Çanta döndürülemiyor. Hangi kayıt sorunu doğru tanımlar?",
+        "secenekler": [
+          "Birinci ölçüde 2 cm açıklık eksiği var.",
+          "İki ölçüde toplam 5 cm açıklık eksiği var.",
+          "İkinci ölçüde 3 cm açıklık eksiği var.",
+          "İki alan yakın olduğundan yerleşim uygundur."
+        ],
+        "dogru": 2,
+        "aciklama": "38 cm boyut sığar, 28 cm boyut 25 cm açıklığı 3 cm aşar. Alanların yakınlığı kenar uyumunu sağlamaz.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-008",
+        "soru": "Ekip, benzer ürünleri internetten buldu ancak kullanıcı yorumlarını okumadı. Araştırmaya ne eklemeli?",
+        "secenekler": [
+          "Mevcut çözümlerin hangi kullanım sorunlarını bıraktığını incelemek.",
+          "Bulunan ürünlerin en güzel görünenlerinden bir resim panosu yapmak.",
+          "Her ürünün satış fiyatını ve en çok satan mağazayı listelemek.",
+          "Ürünlerin tanıtım metinlerindeki özellikleri aynen rapora aktarmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Benzer ürün araştırması çözülmemiş gereksinimleri ortaya çıkarabilir.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-009",
+        "soru": "Bir blog numuneyi 5 cm, diğer deney 10 cm destek açıklığında sınamış. Kopma yükleri farklı. Hangi araştırma gerekir?",
+        "secenekler": [
+          "Aynı malzemeyi farklı açıklıklarda karşılaştırmak.",
+          "Aynı açıklıkta farklı kalınlıkları karşılaştırmak.",
+          "Malzemeleri farklı yükleme hızlarında karşılaştırmak.",
+          "Malzemeleri aynı destek açıklığında karşılaştırmak."
+        ],
+        "dogru": 3,
+        "aciklama": "Malzeme etkisi isteniyorsa destek açıklığı ve diğer geometri/yükleme koşulları ortak tutulur. Diğer planlar açıklık, kalınlık veya hızı araştırır.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-010",
+        "soru": "Sıra yüksekliğinin beden uyumu araştırılacak. Hangi soru değişken ve çıktıyı birlikte verir?",
+        "secenekler": [
+          "Sırtlık yüksekliği omuz desteğini nasıl etkiliyor?",
+          "Oturma yüksekliği ayak desteğini nasıl etkiliyor?",
+          "Oturak genişliği yan boşlukları nasıl etkiliyor?",
+          "Kolçak yüksekliği dirsek konumunu nasıl etkiliyor?"
+        ],
+        "dogru": 1,
+        "aciklama": "Kökteki oturma yüksekliği sorusu ayak-diz ilişkisine yöneliktir. Diğer üçü aynı ergonomi alanında farklı parça ve beden ilişkilerini ölçer.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-011",
+        "soru": "Ekip kütüphanede gürültü problemi olduğunu düşünüyor. Hangi veri çözümün kapsamını belirlemeye yardım eder?",
+        "secenekler": [
+          "Kütüphanedeki kitap sayısı, raf yüksekliği ve türlerine göre dağılımı.",
+          "Sessizlik levhalarının rengi, boyutu ve asıldığı yerler.",
+          "Piyasadaki ses yalıtım malzemelerinin fiyatları ve renkleri.",
+          "Gürültü düzeyi, saat ve etkinlik türünü birlikte kaydetmek."
+        ],
+        "dogru": 3,
+        "aciklama": "Zaman ve etkinlik koşulu gürültünün kaynağını ayırabilir.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-012",
+        "soru": "Koridor en az 120 cm açık kalmalı. Düzeneğin kapalı eni 30, kullanımda 55 cm; koridor 170 cm. Hangi sonuç doğrudur?",
+        "secenekler": [
+          "Kapalıyken 140 cm kalır; bütün kullanım uygundur.",
+          "Kullanımda 225 cm olur; koşul sağlanır.",
+          "Kullanımda 115 cm kalır; koşul sağlanmaz.",
+          "Kapalı ve açık ortalaması 127,5 cm; koşul sağlanır."
+        ],
+        "dogru": 2,
+        "aciklama": "Gerçek kullanım açıklığı 170−55=115 cm'dir. Kapalı durum veya iki konumun ortalaması zorunlu geçiş ölçüsünün yerine geçmez.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-013",
+        "soru": "Askılık problemi için ekip üç fikir üretti: üçü de duvara vidayla takılıyor, yalnızca renkleri farklı. Fikir çeşitliliğini artırmak için ne yapılmalıdır?",
+        "secenekler": [
+          "Aynı vidalı modelin daha fazla renk ve desen seçeneğini çizmek",
+          "Üç fikirden birini hemen seçip ayrıntılı teknik çizimine geçmek",
+          "Mevcut vidalı modele farklı müşteri gruplarına seslenen ürün adları ve ambalajlar önermek",
+          "Vantuz, kapı üstü kanca gibi farklı bağlanma ilkeleri üzerine fikir üretmek"
+        ],
+        "dogru": 3,
+        "aciklama": "Çeşitlilik, probleme farklı çalışma ilkeleriyle yaklaşmaktır. Renk, ad veya ambalaj değişimi aynı çözümdür; erken seçim seçenekleri daraltır.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-014",
+        "soru": "Bir problem tanımı çözüm ürününü baştan adlandırıyor: “Sıraya yeni askı takılmalı.” Hangi sorun vardır?",
+        "secenekler": [
+          "Problem cümlesinde askının hangi malzemeden yapılacağı belirtilmemiştir.",
+          "Çözüm için gerekli bütçe ve üretim süresi cümleye eklenmemiştir.",
+          "Cümle yeterince kısa olmadığı için ekip tarafından anlaşılamaz.",
+          "İhtiyaç ve kanıt yerine çözüm seçeneği problem gibi yazılmıştır."
+        ],
+        "dogru": 3,
+        "aciklama": "Problem cümlesi birden çok çözüm olasılığına açık kalmalıdır.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-015",
+        "soru": "Servis bekleyen öğrenciler için okul kapısına yağmur korunağı yapılacak. Korunağın büyüklüğünü belirlemek için en gerekli veri hangisidir?",
+        "secenekler": [
+          "Gün boyunca servis kullanan toplam öğrenci sayısı",
+          "Öğrencilerin ortalama bekleme süresi",
+          "En yoğun saatte aynı anda bekleyen öğrenci sayısı",
+          "Okuldaki toplam öğrenci sayısı"
+        ],
+        "dogru": 2,
+        "aciklama": "Korunak, aynı anda altında duracak kişileri almalıdır. Günlük toplam ve okul mevcudu eşzamanlı sayıyı göstermez; bekleme süresi gerekli alanı belirlemez.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-016",
+        "soru": "Bir ekip, kaynak araştırmasında “tasarımcılar böyle yapmalı” türü görüş buluyor. Hangi ayrımı yapmalıdır?",
+        "secenekler": [
+          "Uzun kaynak ile kısa kaynağı birbirinden ayırmak.",
+          "Yeni tarihli görüşü eski tarihli veriden her durumda üstün tutmak.",
+          "Gözlenmiş veri ile kişisel öneriyi birbirinden ayırmak.",
+          "Ekibin katıldığı görüşü kanıt, katılmadığını yorum saymak."
+        ],
+        "dogru": 2,
+        "aciklama": "Araştırma bulgusu ve yorum aynı tür kanıt değildir.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "araştırma",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-017",
+        "soru": "Okul kantini hakkında 30 öğrenciyle anket yapılmış; hepsi aynı sınıftan. Sonuçları bütün okul için kullanabilmek amacıyla ne yapılmalıdır?",
+        "secenekler": [
+          "Aynı sınıfa anketi bir kez daha uygulayıp sonuçları birleştirmek",
+          "Aynı sınıftaki öğrencilere daha ayrıntılı sorular yöneltmek",
+          "Farklı sınıf düzeylerinden öğrencileri de ankete katmak",
+          "Bu sınıfın sonuçlarını okuldaki öğrenci sayısıyla çarpmak"
+        ],
+        "dogru": 2,
+        "aciklama": "Genelleme için örneklem evrendeki farklı grupları temsil etmelidir. Aynı sınıfı yeniden sormak, soruyu derinleştirmek veya sayıyı çarpmak temsili artırmaz.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-018",
+        "soru": "Okumada yetersiz ışık mı kamaşma mı sorun olduğu araştırılıyor. Hangi plan iki etkeni ayırır?",
+        "secenekler": [
+          "Açı ve aydınlık düzeyini sırayla değiştirip aynı görevi vermek.",
+          "Açı ve aydınlığı birlikte artırıp toplam beğeniyi ölçmek.",
+          "Farklı metinleri farklı kullanıcılara farklı ışıkta okutmak.",
+          "Aydınlık değeri yerine lamba katalog gücünü karşılaştırmak."
+        ],
+        "dogru": 0,
+        "aciklama": "Etkenler ayrı değiştirilir, görev ortak tutulur. Güç değeri kullanıcının yüzeyindeki aydınlık ve kamaşma değildir.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-019",
+        "soru": "Ekip, araştırma sonucunda her kullanıcı için farklı ihtiyaç buldu. Problem nasıl raporlanmalıdır?",
+        "secenekler": [
+          "Farklı istekleri tek bir “genel ihtiyaç” cümlesinde birleştirmek.",
+          "Ortak gereksinimleri ve farklı alt grupları ayrı tanımlamak.",
+          "En kalabalık grubun ihtiyacını bütün kullanıcıların sorunu olarak yazmak.",
+          "Ortak bir sorun çıkmadığı için araştırmayı geçersiz saymak."
+        ],
+        "dogru": 1,
+        "aciklama": "Kullanıcı çeşitliliği birden fazla tasarım ölçütü gerektirebilir.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-gunluk-yasam-tasarim-problemi-020",
+        "soru": "Bir tasarım ekibi “çözüm başarılı oldu” diyor; ancak başlangıç verisi tutulmamış. Hangi eksik vardır?",
+        "secenekler": [
+          "Değişiklik öncesi durumla karşılaştırma yapılabilecek temel ölçüm.",
+          "Çözümden sonra yapılan ölçümün birkaç kişiye daha anlatılması.",
+          "Ürünün üretiminde kullanılan malzemelerin ayrıntılı listesi.",
+          "Ekibin çözümden ne kadar memnun olduğunu gösteren puanlar."
+        ],
+        "dogru": 0,
+        "aciklama": "Başlangıç ölçümü olmadan iyileşmenin miktarı belirlenemez.",
+        "kazanim": "TT.8.D.1.1, TT.8.D.1.2",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

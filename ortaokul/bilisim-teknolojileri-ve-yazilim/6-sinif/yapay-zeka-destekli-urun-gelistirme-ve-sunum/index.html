@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yapay Zekâ Destekli Ürün Geliştirme ve Sunum – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Us Ders</title>
+  <meta name="description" content="Yapay zekâ destekli bir yazılımda blok tabanlı akış ile model özelliği birlikte çalışır.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" type="image/png" href="/ortak/img/favicon.png">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="canonical" href="https://fen.sentralyx.com/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/yapay-zeka-destekli-urun-gelistirme-ve-sunum/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Us Ders">
+  <meta property="og:title" content="Yapay Zekâ Destekli Ürün Geliştirme ve Sunum – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Us Ders">
+  <meta property="og:description" content="Yapay zekâ destekli bir yazılımda blok tabanlı akış ile model özelliği birlikte çalışır.">
+  <meta property="og:url" content="https://fen.sentralyx.com/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/yapay-zeka-destekli-urun-gelistirme-ve-sunum/">
+  <meta property="og:image" content="https://fen.sentralyx.com/ortak/img/usders-logo.png">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="133">
+  <meta name="twitter:card" content="summary">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+        <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+      <button class="ara-dugme" type="button" aria-label="Sitede ara" title="Sitede ara"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Ara</span></button>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">‹ 6. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <img class="kapak-simge" src="/ortak/img/ortaokul/kapak-simge/6/bilisim-teknolojileri-ve-yazilim/6-bilisim-teknolojileri-ve-yazilim-yapay-zeka-destekli-urun-gelistirme-ve-sunum-3d.webp" width="72" height="72" alt="" loading="lazy">
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="6. Sınıf Bilişim Teknolojileri ve Yazılım">Yapay Zekâ Destekli Ürün Geliştirme ve Sunum</h1></div>
+      <p>Yapay zekâ destekli bir yazılımda blok tabanlı akış ile model özelliği birlikte çalışır.</p>
+      <div class="ybas-alt"><span>8 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Yapay zekâ destekli bir yazılımda blok tabanlı akış ile model özelliği birlikte çalışır. Önce kullanıcı ihtiyacı ve ürünün sınırı belirlenir: örneğin işaret tanıma bir yardımcı öneri sunabilir, fakat güvenlik kararını tek başına vermemelidir. Girdi kaynağı, model aracı, çıktı ve hata durumu tasarlanır. Görüntü/ses işleme gerekiyorsa izin ve mahremiyet koşulları gözetilir. Prototip oluşturulur; doğru ve yanlış örneklerle denenir, başarısız durumda kullanıcıya anlaşılır mesaj verir. Sunumda amaç, kullanılan veri, sınırlılık, deneme sonucu ve alınan geri bildirim açıklanır.</p><p>Günlük yaşam: Okul bahçesi işaretlerini tanıyan uygulama, “yaya geçidi” görüntüsünü algıladığında ekranda uyarı gösterebilir. Ürün yanlış tanıdığını kendisi fark etmeyebilir; kullanıcı sonucu kontrol eder, emin değilse öğretmene danışır; gerçek trafik güvenliği kararı uygulamaya bırakılmaz.</p><h3>Yapay zekâ destekli ürünün sınırı</h3><p>Bir yapay zekâ özelliği bir ürüne eklenince ürün güçlenir ama sınırı belirlemek gerekir. Örneğin yaya geçidi işaretini tanıyan bir uygulama kullanıcıya uyarı gösterebilir; fakat güvenlik kararını tek başına vermemelidir. Model yanılabilir, ürün de yanlış tanıdığını kendisi fark etmeyebilir. Bu yüzden son karar insana bırakılır ve ürünün bu sınırı kullanıcıya açıkça söylenir.</p><figure class="msekil"><svg viewBox="0 0 600 440" width="600" height="440" style="max-width:100%;height:auto" role="img" aria-label="Dört kutu yukarıdan aşağıya: girdi (görüntü), model tahmini, çıktı (öneri), insan kararı. Düşük güven için uyarı, ürün akışında ayrıca tasarlanır. Ürünün vermeyeceği karar: güvenlik."><rect width="600" height="440" rx="16" fill="#eef5fd"/><g font-family="Segoe UI,Arial,sans-serif"><text x="300" y="32" font-size="23" text-anchor="middle" fill="#193649" font-weight="700">Yapay zekâ destekli ürün akışı</text><rect x="30" y="60" width="290" height="60" rx="10" fill="#fff" stroke="#19586e" stroke-width="3"/><text x="175.0" y="97.7" font-size="22" text-anchor="middle" fill="#193649" font-weight="700">Girdi (görüntü)</text><path d="M175 122L175 153" stroke="#193649" stroke-width="3" fill="none"/><path d="M175 153L169.8 142.2M175 153L180.2 142.2" stroke="#193649" stroke-width="3" fill="none"/><rect x="30" y="155" width="290" height="60" rx="10" fill="#fff" stroke="#504273" stroke-width="3"/><text x="175.0" y="192.7" font-size="22" text-anchor="middle" fill="#193649" font-weight="700">Model tahmini</text><path d="M175 217L175 248" stroke="#193649" stroke-width="3" fill="none"/><path d="M175 248L169.8 237.2M175 248L180.2 237.2" stroke="#193649" stroke-width="3" fill="none"/><rect x="30" y="250" width="290" height="60" rx="10" fill="#fff" stroke="#19586e" stroke-width="3"/><text x="175.0" y="287.7" font-size="22" text-anchor="middle" fill="#193649" font-weight="700">Çıktı (öneri)</text><path d="M175 312L175 343" stroke="#193649" stroke-width="3" fill="none"/><path d="M175 343L169.8 332.2M175 343L180.2 332.2" stroke="#193649" stroke-width="3" fill="none"/><rect x="30" y="345" width="290" height="60" rx="10" fill="#fff" stroke="#2c7a4b" stroke-width="3"/><text x="175.0" y="382.7" font-size="22" text-anchor="middle" fill="#193649" font-weight="700">İnsan kararı</text><rect x="350" y="118" width="235" height="86" rx="10" fill="#fff4e8" stroke="#b4540a" stroke-width="2"/><text x="467.5" y="155.0" font-size="20" text-anchor="middle" fill="#193649">Model emin değilse:</text><text x="467.5" y="181.0" font-size="20" text-anchor="middle" fill="#193649">hata mesajı</text><path d="M350 160L322 100" stroke="#b4540a" stroke-width="3" fill="none"/><path d="M322 100L331.3 107.6M322 100L321.8 112.0" stroke="#b4540a" stroke-width="3" fill="none"/><rect x="350" y="318" width="235" height="100" rx="10" fill="#fff4e8" stroke="#b4540a" stroke-width="2"/><text x="467.5" y="362.0" font-size="20" text-anchor="middle" fill="#193649">Ürünün vermeyeceği</text><text x="467.5" y="388.0" font-size="20" text-anchor="middle" fill="#193649">karar: güvenlik</text><path d="M350 360L322 355" stroke="#b4540a" stroke-width="3" fill="none"/><path d="M322 355L333.6 351.8M322 355L331.7 362.0" stroke="#b4540a" stroke-width="3" fill="none"/></g></svg><figcaption style="padding:8px 14px 0;font-size:.9rem;text-align:center">Yapay zekâ destekli ürün akışı. Ürün öneri sunar, son kararı insan verir; düşük güvende ürün akışında tasarlanan uyarı devreye girer.</figcaption></figure><div class="tablo-kap"><table><caption>Ürünün yapabildiği ve yapamadığı</caption><thead><tr><th scope="col">Durum</th><th scope="col">Ürün ne yapabilir?</th><th scope="col">İnsan ne yapmalı?</th></tr></thead><tbody><tr><th scope="row">Yaya geçidi görüntüsü algılandı</th><td>Ekranda uyarı gösterir.</td><td>Sonucu kontrol eder, gerçek güvenliği kendi gözüyle denetler.</td></tr><tr><th scope="row">Model emin değil</th><td>‘Emin değilim’ mesajı verir.</td><td>Öğretmene ya da yetişkine danışır.</td></tr><tr><th scope="row">Görüntü bulanık</th><td>Tanımayabilir.</td><td>Daha net görüntü verir.</td></tr></tbody></table></div><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Yaya geçidini tanıyan bir uygulama yanlış tanıma yapabilir. Bu nedenle ürün tasarımında hangisi yapılmalıdır?&quot;, &quot;secenekler&quot;: [&quot;Güvenlik kararını yalnız uygulamaya bırakıp güvenmek&quot;, &quot;İnsan kontrolünü sağlayıp ürünün sınırını açıklamak&quot;, &quot;Hatayı kullanıcıdan gizleyip hiç söylememek&quot;, &quot;Kullanıcıya hiçbir şey söylemeden ürünü vermek&quot;], &quot;dogru&quot;: 1, &quot;aciklama&quot;: &quot;Model yanılabileceği için son karar insanda kalır ve ürünün sınırı kullanıcıya açıkça söylenir.&quot;}"></div><h3>Sunumda neler anlatılır?</h3><p>Ürünü sunarken yalnız ‘ne yaptığını’ anlatmak yetmez. Amacını, hangi veriyi kullandığını, denemelerin sonucunu, ürünün sınırlarını ve aldığın geri bildirimi de anlatırsın. Kamera ya da mikrofon kullanan bir üründe kişilerin izni ve mahremiyet koşulları da söylenir. Başarısız olan denemeleri saklamak yerine, ürünü nasıl iyileştirdiğini göstermek daha güvenilirdir.</p><div class="tablo-kap"><table><caption>Sunum bölümleri</caption><thead><tr><th scope="col">Bölüm</th><th scope="col">Ne anlatılır?</th><th scope="col">Örnek</th></tr></thead><tbody><tr><th scope="row">Amaç</th><td>Ürün neye yarar?</td><td>Yaya geçidi uyarısı</td></tr><tr><th scope="row">Veri</th><td>Hangi örneklerle eğitildi?</td><td>Farklı açı ve ışıkta işaret görüntüleri</td></tr><tr><th scope="row">Deneme</th><td>Sonuç ne oldu?</td><td>Doğru ve yanlış örnekler</td></tr><tr><th scope="row">Sınır</th><td>Nerede çalışmaz?</td><td>Çok bulanık ya da gece görüntüleri</td></tr><tr><th scope="row">Geri bildirim</th><td>Kim ne dedi, ne düzeltildi?</td><td>Uyarı yazısı büyütüldü.</td></tr></tbody></table></div><p class="kutu kutu-dikkat"><strong>Unutma:</strong> Kişi görüntüsü ya da sesi kaydeden üründe izin ve güvenli kullanım sınırı baştan düşünülür. İzin sonradan alınmaz.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Ürün sunumunda hangisi mutlaka anlatılmalıdır?&quot;, &quot;secenekler&quot;: [&quot;Ürünün sınırları ve deneme sonuçları&quot;, &quot;Yalnız ürünün rengi ve dış görünüşünün güzelliği&quot;, &quot;Hiçbir şey anlatılmaz, ürünün kendisi yeterlidir&quot;, &quot;Yalnız beğenilen, başarılı görünen sonuçlar&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;Güvenilir bir sunum, ürünün neyi yapabildiğini ve nerede yetersiz kaldığını da gösterir.&quot;}"></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 568" width="360" height="568" style="max-width:100%;height:auto" font-family="Nunito, Segoe UI, Arial, sans-serif" role="img" aria-label="Yapay Zekâ Destekli Ürün Geliştirme ve Sunum. 1. adım: Kullanıcı ihtiyacını ve ürünün vermeyeceği kararları tanımla. · 2. adım: İhtiyaca uygun yapay zekâ eklentisini ve izinli veriyi seç. · 3. adım: Girdi, tahmin ve çıktı akışını bloklarla kur. · 4. adım: Dene; hata durumunu ve sınırları sunumda açıkla."><rect width="360" height="568" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="20" font-weight="700">Yapay Zekâ Destekli Ürün</text><text x="16" y="55" fill="#123250" font-size="20" font-weight="700">Geliştirme ve Sunum</text><rect x="16" y="88" width="328" height="96" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="113" fill="#19586e" font-size="17" font-weight="700">1. adım</text><text x="29" y="139" fill="#193649" font-size="17">Kullanıcı ihtiyacını ve ürünün</text><text x="29" y="163" fill="#193649" font-size="17">vermeyeceği kararları tanımla.</text><path d="M180 188v17m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="210" width="328" height="96" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="235" fill="#504273" font-size="17" font-weight="700">2. adım</text><text x="29" y="261" fill="#193649" font-size="17">İhtiyaca uygun yapay zekâ eklentisini</text><text x="29" y="285" fill="#193649" font-size="17">ve izinli veriyi seç.</text><path d="M180 310v17m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="332" width="328" height="96" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="357" fill="#19586e" font-size="17" font-weight="700">3. adım</text><text x="29" y="383" fill="#193649" font-size="17">Girdi, tahmin ve çıktı akışını bloklarla</text><text x="29" y="407" fill="#193649" font-size="17">kur.</text><path d="M180 432v17m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="454" width="328" height="96" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="479" fill="#504273" font-size="17" font-weight="700">4. adım</text><text x="29" y="505" fill="#193649" font-size="17">Dene; hata durumunu ve sınırları</text><text x="29" y="529" fill="#193649" font-size="17">sunumda açıkla.</text></svg><figcaption style="padding:8px 14px 0;font-size:.9rem;text-align:center">Yapay Zekâ Destekli Ürün Geliştirme ve Sunum. 1. adım: Kullanıcı ihtiyacını ve ürünün vermeyeceği kararları tanımla. · 2. adım: İhtiyaca uygun yapay zekâ eklentisini ve izinli veriyi seç. · 3. adım: Girdi, tahmin ve çıktı akışını bloklarla kur. · 4. adım: Dene; hata durumunu ve sınırları sunumda açıkla.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<div class="tablo-kap"><table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Gereksinim</th><td>Yapay zekâ özellikli ürünün kullanıcı ihtiyacını tanımlar.</td></tr><tr><th scope='row'>Görüntü tanıma</th><td>Görsel girdideki nesne veya işareti sınıflandırabilir.</td></tr><tr><th scope='row'>Ses tanıma</th><td>Konuşma veya ses örüntüsünü işleyebilir.</td></tr><tr><th scope='row'>Öneri sistemi</th><td>Kullanıcı/bağlam bilgisine göre seçenek sunar.</td></tr><tr><th scope='row'>Veri izni</th><td>Kullanılacak örneklerin uygun ve izinli olmasını sağlar.</td></tr><tr><th scope='row'>Hata mesajı</th><td>Programda tanıma başarısızlığı ya da düşük güven için tasarlanan uyarıyla kullanıcıyı bilgilendirir.</td></tr><tr><th scope='row'>Ürün ölçütü</th><td>İşlev, güvenlik, doğruluk ve kullanım kolaylığını değerlendirir.</td></tr><tr><th scope='row'>Sunum</th><td>Amaç, yöntem, sınırlar, deneme ve geri bildirimi açıklar.</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Örnek 1</h3><p>Kullanıcı ihtiyacını ve ürünün yapmayacağı kararları da tanımla.</p><p>Bu adımın gerekçesi: Sınırlar baştan belli olursa ürün, güvenemeyeceği bir kararı kullanıcı adına vermez.</p><h3>Örnek 2</h3><p>Gerekli yapay zekâ eklentisini ve veri izinlerini seç.</p><p>Bu adımın gerekçesi: Eklenti işe uymalı, kullanılan örnekler de izinli olmalıdır.</p><h3>Örnek 3</h3><p>Blok akışını model girdisi-tahmini-çıktısı şeklinde kur.</p><p>Bu adımın gerekçesi: Bu akış, kullanıcının verdiği bilginin hangi sonuca nasıl dönüştüğünü görmeyi ve denemeyi sağlar.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<p>Kâğıt üstünde işaret tanıma ürünü için girdi, model ve çıktı kutuları çiz. Çalışan ürün uygulaması: Kâğıt şemadan sonra öğretmeninle, görüntü sınıflama modelini kullanabilen yapay zekâ bileşeni bulunan bir blok tabanlı ortam seç. Ortam ile modelin uyumluluğunu başlangıçta öğretmenle kontrol et; uyumsuzsa çalışabilen bir eşleşme seç. Gerçek trafik yerine üç sınıf oluştur: iki hayalî okul işareti ve Diğer. Diğer sınıfına boş kâğıt, karalama, başka çizimler ve yarım ya da bulanık görüntüler koy. Bütün sınıflarda kişisel veri içermeyen, izinli görüntüler kullan. Öğretmen gözetiminde model oluştur/eğit veya bu görev için hazırlanmış, Diğer sınıfı da bulunan uygun modeli içe aktar. Bloklarla Başlat, izinli görüntüyü al, modeli çalıştır, tahmini oku ve sınıfa uygun açıklamayı göster akışını kur. Şu durumlarda kesin güvenlik talimatı vermeyen Tanınamadı; öğretmenine danış mesajını göster: model Diğer sınıfını seçerse; araç güven değeri veriyorsa ve değer öğretmeninle belirlediğin sınırın altındaysa; görüntü alınamaz veya okunamazsa. Diğer sınıfı hataları azaltır ama modelin her zaman doğru karar vereceğini garanti etmez. Uygulamada iki işaret sınıfından yeni görüntüler ile Diğer için eğitimde kullanılmamış karışık veya bozuk bir örnek kullan; beklenen sonuç, gerçekleşen sonuç ve hata mesajını kaydet. Ölçütler: girdi-model-çıktı bağlantısı çalışmalı, iki sınıf için uygun açıklama verilmeli, Diğer, düşük güven veya okunamayan görüntü durumunda güvenli mesaj görünmeli. Karşılanmayan ölçüt için blok/veri düzenlemesi yapıp yeniden dene. Proje dosyasını kaydet; çalışan ürünü, kullandığın veriyi, denemelerini ve modelin sınırlarını sınıfta sun. Gerçek ulaşım veya güvenlik kararını bu ürüne bırakma; kişisel veri yükleme ve herkese açık yayın yapma.</p><details><summary>Örnek çözüm ve kontrol</summary><p>Örnek deneme: Birinci işaretin yeni çiziminde birinci işaretin açıklaması, ikinci işaretin yeni çiziminde ikinci işaretin açıklaması beklenir. İşaret içermeyen bir karalamada modelin Diğer sınıfını seçmesi ve Tanınamadı; öğretmenine danış mesajının görünmesi beklenir.</p><p>Model yine de yanlış sınıfı seçebilir ve program bunu kendiliğinden bilemez. Beklenen ve gerçekleşen sonuçları karşılaştırarak hatayı bul, eğitim görüntülerini veya blokları düzeltip yeniden dene; başarıyı ölçütlerle değerlendir.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Yapay zekâ eklentisi seçerken gereksinim nasıl yön gösterir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Gereksinim, ürünün hangi girdiyi alıp ne yapacağını söyler. Nesne ayırmak gerekiyorsa görüntü tanıma, sözlü komut gerekiyorsa ses tanıma seçilir; ihtiyaç yapay zekâ gerektirmiyorsa sabit kural yeterli olabilir.</p><p>Değerlendirme: İhtiyaç ile eklenti seçimi bir örnekle ilişkilendirilmiş mi?</p></details><p>Yanlış tahminle karşılaşan kullanıcı için güvenli ürün davranışı öner.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Ürün emin olmadığında «Tanıyamadım, tekrar dener misin?» demeli, tahmini kesin bilgi gibi sunmamalı, kullanıcının sonucu düzeltmesine veya bir yetişkine danışmasına izin vermelidir.</p><p>Değerlendirme: Belirsizliği bildirme ve kullanıcıya düzeltme yolu sunma var mı?</p></details><p>Proje sunumunda modelin sınırlarını neden açıklarsın?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Dinleyiciler modelin her zaman doğru sonuç vermediğini ve hangi koşullarda yanılabileceğini bilmelidir. Sınırları açıklamak ürüne gereğinden fazla güvenilmesini önler ve geliştirilecek yönleri gösterir.</p><p>Değerlendirme: Yanlış güveni önleme veya sorumlu kullanım gerekçesi belirtilmiş mi?</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li>Modelin yanlış tahmin edemeyeceğini varsaymak.</li><li>Kişi görüntüsü veya sesi için izin ve güvenli kullanım sınırını unutmak.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/blok-tabanli-programlama-ortamina-giris/">Blok Tabanlı Programlama Ortamına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/blok-tabanli-ortamda-tasarim-ve-programlama/">Blok Tabanlı Ortamda Tasarım ve Programlama</a></li><li aria-current="page">Yapay Zekâ Destekli Ürün Geliştirme ve Sunum</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/yazilim-tasarimi-ve-programlama-degerlendirmesi/">Tema değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/688">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 107–113</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Yapay zekâ destekli bir yazılımda blok tabanlı akış ile model özelliği birlikte çalışır.</li>
+            <li>Uygulama sırası: Kullanıcı ihtiyacını ve ürünün yapmayacağı kararları da tanımla. Gerekli yapay zekâ eklentisini ve veri izinlerini seç.</li>
+            <li>Sık yapılan hata: Modelin yanlış tahmin edemeyeceğini varsaymak.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+          <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Us Ders</span>
+      <span>Öğrenmenin Her Aşamasında Yanındayız</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "“Yapay zekâ özellikli ürünün kullanıcı ihtiyacını tanımlar.” tanımı hangi kavramı anlatır?",
+    "secenekler": [
+      "Veri izni",
+      "Öneri sistemi",
+      "Gereksinim",
+      "Ses tanıma"
+    ],
+    "dogru": 2,
+    "aciklama": "Gereksinim, yapay zekâ özellikli ürünün kullanıcı ihtiyacını tanımlar."
+  },
+  {
+    "soru": "Bir kavram kartında şu açıklama yazıyor: Görsel girdideki nesne veya işareti sınıflandırabilir. Kartın başlığı hangisi olmalıdır?",
+    "secenekler": [
+      "Öneri sistemi",
+      "Veri izni",
+      "Hata mesajı",
+      "Görüntü tanıma"
+    ],
+    "dogru": 3,
+    "aciklama": "Görüntü tanıma, görsel girdideki nesne veya işareti sınıflandırabilir."
+  },
+  {
+    "soru": "Ders notundaki “Konuşma veya ses örüntüsünü işleyebilir.” cümlesi hangi terimle tamamlanır?",
+    "secenekler": [
+      "Hata mesajı",
+      "Ses tanıma",
+      "Ürün ölçütü",
+      "Veri izni"
+    ],
+    "dogru": 1,
+    "aciklama": "Ses tanıma, konuşma veya ses örüntüsünü işleyebilir."
+  },
+  {
+    "soru": "Yapay Zekâ Destekli Ürün Geliştirme ve Sunum konusunda şu özelliğe sahip kavram hangisidir: Kullanıcı/bağlam bilgisine göre seçenek sunar.",
+    "secenekler": [
+      "Hata mesajı",
+      "Sunum",
+      "Öneri sistemi",
+      "Ürün ölçütü"
+    ],
+    "dogru": 2,
+    "aciklama": "Öneri sistemi, kullanıcı/bağlam bilgisine göre seçenek sunar."
+  },
+  {
+    "soru": "Aşağıdaki seçeneklerden hangisi şu açıklamaya karşılık gelir: Kullanılacak örneklerin uygun ve izinli olmasını sağlar.",
+    "secenekler": [
+      "Sunum",
+      "Gereksinim",
+      "Veri izni",
+      "Ürün ölçütü"
+    ],
+    "dogru": 2,
+    "aciklama": "Veri izni, kullanılacak örneklerin uygun ve izinli olmasını sağlar."
+  },
+  {
+    "soru": "Bir öğrenci kavramı “Programda tanıma başarısızlığı ya da düşük güven için tasarlanan uyarıyla kullanıcıyı bilgilendirir.” diye tanımlıyor. Hangi terimi anlatıyor?",
+    "secenekler": [
+      "Gereksinim",
+      "Hata mesajı",
+      "Sunum",
+      "Görüntü tanıma"
+    ],
+    "dogru": 1,
+    "aciklama": "Hata mesajı, model emin olmadığında kullanıcıyı bilgilendirir."
+  },
+  {
+    "soru": "Sözlükte “İşlev, güvenlik, doğruluk ve kullanım kolaylığını değerlendirir.” yazıyor. Bu tanımın karşılığı nedir?",
+    "secenekler": [
+      "Görüntü tanıma",
+      "Ses tanıma",
+      "Ürün ölçütü",
+      "Gereksinim"
+    ],
+    "dogru": 2,
+    "aciklama": "Ürün ölçütü, işlev, güvenlik, doğruluk ve kullanım kolaylığını değerlendirir."
+  },
+  {
+    "soru": "Yapay Zekâ Destekli Ürün Geliştirme ve Sunum çalışma kartında «Amaç, yöntem, sınırlar, deneme ve geri bildirimi açıklar.» bilgisi hangi başlığın altına yazılır?",
+    "secenekler": [
+      "Sunum",
+      "Ses tanıma",
+      "Görüntü tanıma",
+      "Öneri sistemi"
+    ],
+    "dogru": 0,
+    "aciklama": "Sunum, amaç, yöntem, sınırlar, deneme ve geri bildirimi açıklar."
+  },
+  {
+    "soru": "Görme güçlüğü yaşayan kullanıcı için ürün gereksinimine hangisi uygundur?",
+    "secenekler": [
+      "Sonuç yalnız küçük gri yazıyla gösterilmeli",
+      "Uygulamanın simgesi kare olmalı",
+      "Sonuç yazının yanında sesle de bildirilmeli",
+      "Ekip adını en başta uzun uzun okumalı"
+    ],
+    "dogru": 2,
+    "aciklama": "Gereksinim kullanıcı ihtiyacından çıkar."
+  },
+  {
+    "soru": "Görüntü tanıma özelliğini denemek için ürüne ne gösterilmelidir?",
+    "secenekler": [
+      "Nesnelerin adlarını söyleyen ses kaydı",
+      "Tanıyacağı nesnelerin yeni görüntüleri",
+      "Kullanıcının yazdığı bir e-posta",
+      "Ürünün tanıtım afişinin fiyatı"
+    ],
+    "dogru": 1,
+    "aciklama": "Görüntü tanıma görsel girdiyle sınanır."
+  },
+  {
+    "soru": "Ses komutlu ürünü gerçekçi biçimde denemek için hangi plan uygundur?",
+    "secenekler": [
+      "Yalnız programı geliştiren kişinin komutu sessiz bir odada tek bir kez söyleyip bırakması",
+      "Komutu hiç söylemeden ekrana bakmak",
+      "İzinle farklı kişilerin komutu sessiz ve gürültülü ortamda söylemesi",
+      "Yalnız komutun yazılı hâlini okumak"
+    ],
+    "dogru": 2,
+    "aciklama": "Farklı sesler ve koşullar denenmelidir."
+  },
+  {
+    "soru": "Bir film uygulaması, izleyicinin beğendiği türlere bakarak liste sunacaktır. Bu öneri için hangi bilgi işe yarar?",
+    "secenekler": [
+      "Daha önce beğenilen filmlerin türü",
+      "İzleyicinin ev adresinin kapı numarası",
+      "Telefonun kılıfının rengi",
+      "İzleyicinin okul numarası"
+    ],
+    "dogru": 0,
+    "aciklama": "Öneri, ilgili tercih bilgisine dayanır."
+  },
+  {
+    "soru": "Bir arkadaşın ses örneğinin projeden silinmesini istiyor. Doğru davranış hangisidir?",
+    "secenekler": [
+      "İsteğine uyup örneğini silmek",
+      "Bir kez izin verdiği için kullanmaya devam etmek",
+      "Örneği başka adla saklamak",
+      "Örneği sunumda herkese dinletmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Veri sahibinin isteğine saygı gösterilir."
+  },
+  {
+    "soru": "Hangi uyarı metni kullanıcıya ne yapacağını da söyler?",
+    "secenekler": [
+      "“Beklenmeyen bir durum oluştu, işlem şu anda yapılamıyor.”",
+      "“Ses anlaşılamadı. Mikrofona yaklaşıp yeniden söyleyin.”",
+      "“Başarısız.”",
+      "“Kod 504.”"
+    ],
+    "dogru": 1,
+    "aciklama": "Sorun ve çözüm adımı birlikte verilir."
+  },
+  {
+    "soru": "“Ürün kolay kullanılmalı” ölçütünü ölçülebilir yapan hangisidir?",
+    "secenekler": [
+      "5 denemecinin en az 4'ü yardımsız başlatabilmeli",
+      "Ürün onu gören herkese olabildiğince güzel ve ilgi çekici görünmeli",
+      "Ürün olabildiğince iyi olmalı",
+      "Ekip ürünü beğenmeli"
+    ],
+    "dogru": 0,
+    "aciklama": "Sayı ve koşul belirtilince ölçülebilir."
+  },
+  {
+    "soru": "“Görme güçlüğü yaşayan öğrenci kapıdaki tabelayı duyabilmeli.” ifadesi neyi tanımlar?",
+    "secenekler": [
+      "Sunum",
+      "Veri izni",
+      "Öneri sistemi",
+      "Gereksinim"
+    ],
+    "dogru": 3,
+    "aciklama": "Ürünün karşılayacağı kullanıcı ihtiyacıdır."
+  },
+  {
+    "soru": "Fotoğraftaki yaprağın hangi ağaca ait olduğunu tahmin eden özellik hangisidir?",
+    "secenekler": [
+      "Ses tanıma",
+      "Hata mesajı",
+      "Görüntü tanıma",
+      "Veri izni"
+    ],
+    "dogru": 2,
+    "aciklama": "Görsel girdi sınıflandırılır."
+  },
+  {
+    "soru": "Kalem ile silgiyi ayıracak görüntü tanıma ürünü için hangi eğitim örnekleri daha uygundur?",
+    "secenekler": [
+      "Yalnız tek bir kalemin hep aynı açıdan ve aynı masada çekilmiş fotoğraf kopyaları",
+      "Öğrencilerin yüzlerinin yakından çekilmiş fotoğrafları",
+      "Nesne adlarının yalnız yazıyla sıralandığı bir liste",
+      "İki nesnenin farklı açı ve zeminlerde, doğru etiketli fotoğrafları"
+    ],
+    "dogru": 3,
+    "aciklama": "Model, tanıyacağı nesnelerin çeşitli görüntülerinden öğrenir."
+  },
+  {
+    "soru": "“Işığı kapat” sözünü algılayıp işlem yapan özellik hangisidir?",
+    "secenekler": [
+      "Görüntü tanıma",
+      "Sunum",
+      "Ses tanıma",
+      "Ürün ölçütü"
+    ],
+    "dogru": 2,
+    "aciklama": "Konuşma işlenmektedir."
+  },
+  {
+    "soru": "Okunan kitaplara bakıp yeni kitap seçenekleri sunan özellik nedir?",
+    "secenekler": [
+      "Ses tanıma",
+      "Öneri sistemi",
+      "Hata ayıklama",
+      "Veri izni"
+    ],
+    "dogru": 1,
+    "aciklama": "Bağlam bilgisine göre seçenek sunar."
+  },
+  {
+    "soru": "Arkadaşların ses örneklerini kullanmadan önce onaylarını almak neyle ilgilidir?",
+    "secenekler": [
+      "Veri izni",
+      "Hata mesajı",
+      "Öneri sistemi",
+      "Sahne tasarımı"
+    ],
+    "dogru": 0,
+    "aciklama": "Örnekler izinli olmalıdır."
+  },
+  {
+    "soru": "Ürünü işlev, güvenlik, doğruluk ve kullanım kolaylığı açısından puanlamak için ne belirlenir?",
+    "secenekler": [
+      "Gereksinim silme",
+      "Ses tanıma",
+      "Ürün ölçütü",
+      "Karakter"
+    ],
+    "dogru": 2,
+    "aciklama": "Değerlendirme ölçütleri kullanılır."
+  },
+  {
+    "soru": "Projenin amacını, yöntemini, sınırlarını ve deneme sonuçlarını anlatmak hangi aşamadır?",
+    "secenekler": [
+      "Veri toplama",
+      "Sunum",
+      "Eğitim",
+      "Blok sürükleme"
+    ],
+    "dogru": 1,
+    "aciklama": "Sunum bu bilgileri açıklar."
+  },
+  {
+    "soru": "El hareketine göre slayt değiştiren ürün için girdi ve çıktı hangisidir?",
+    "secenekler": [
+      "Girdi slayt, çıktı kameranın alınması",
+      "Girdi el görüntüsü, çıktı slaytın değişmesi",
+      "Girdi parola, çıktı ses kaydı",
+      "Girdi yazıcı, çıktı el hareketi"
+    ],
+    "dogru": 1,
+    "aciklama": "Model girdiyi algılayıp akış çıktıyı üretir."
+  },
+  {
+    "soru": "Model emin olmadığında ekranda “Tanıyamadım, lütfen tekrar deneyin” yazması nedir?",
+    "secenekler": [
+      "Veri izni",
+      "Hata mesajı",
+      "Öneri sistemi",
+      "Gereksinim"
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanıcı bilgilendirilir."
+  },
+  {
+    "soru": "Kütüphane görevlisi “Öğrenciler aradıkları kitabın rafını bulamıyor.” diyor. Ses komutlu ürün için hangi gereksinim bu ihtiyaca uyar?",
+    "secenekler": [
+      "Kitap adı söylenince raf numarasını göstermeli",
+      "Açılışta ekibin adını müzikle duyurmalı",
+      "Her gün farklı bir arka plan rengi seçmeli",
+      "Kullanıcının ev adresini sesle kaydetmeli"
+    ],
+    "dogru": 0,
+    "aciklama": "Gereksinim, belirlenen sorunu çözmelidir."
+  },
+  {
+    "soru": "Alkış sesini duyunca karakteri dans ettiren projede model ile blokların görevi nasıl paylaşılır?",
+    "secenekler": [
+      "Bloklar sesi duyar, model sahneyi çizer",
+      "Model sesi tanır, bloklar buna göre dans komutlarını çalıştırır",
+      "Model yalnız sunumu hazırlar",
+      "Model dans komutlarını sürükler, bloklar ise alkış sesini örneklerden öğrenir"
+    ],
+    "dogru": 1,
+    "aciklama": "İki bölüm birlikte çalışır."
+  },
+  {
+    "soru": "Atık tanıyan üründe kamera nesneyi tanıyamazsa hangi akış güvenlidir?",
+    "secenekler": [
+      "Rastgele bir kutu seçip kesin demek",
+      "En son tanıdığı nesnenin kutusunu yeniden ve kesin diye göstermek",
+      "Uyarı verip kullanıcının kutuyu kendisinin kontrol etmesini istemek",
+      "Kullanıcının fotoğrafını yayımlamak"
+    ],
+    "dogru": 2,
+    "aciklama": "Belirsizlik açıkça bildirilmelidir."
+  },
+  {
+    "soru": "Gürültülü kantinde ses komutu yanlış anlaşılıyor. Hangi tasarım eklemesi yararlıdır?",
+    "secenekler": [
+      "Sesi kaydedip herkese açmak",
+      "Komutu daha uzun yapmak",
+      "Hata mesajını kaldırmak",
+      "Aynı işi yapan bir düğme seçeneği"
+    ],
+    "dogru": 3,
+    "aciklama": "Alternatif giriş kullanılabilirliği artırır."
+  },
+  {
+    "soru": "Müzik önerisi veren okul uygulaması için hangi veri gereksizdir?",
+    "secenekler": [
+      "Sevdiği müzik türü",
+      "Daha önce seçtiği parçalar",
+      "İstediği liste uzunluğu",
+      "Öğrencinin ev adresi"
+    ],
+    "dogru": 3,
+    "aciklama": "Öneri için gerekmeyen kişi bilgisi toplanmaz."
+  },
+  {
+    "soru": "Prototip yalnız doğru örneklerle denenmiş. Eksik olan hangisidir?",
+    "secenekler": [
+      "Yanlış, belirsiz ve beklenmeyen örneklerle de sınama",
+      "Daha parlak arka plan",
+      "Doğru örneklerin aynı sırayla bir kez daha denenmesi",
+      "Aynı doğru örneğin tekrarı"
+    ],
+    "dogru": 0,
+    "aciklama": "Başarısız durumda davranış görülmelidir."
+  },
+  {
+    "soru": "İşaret tanıma uygulaması “yol güvenli, geçebilirsin” diye karar veriyor. Neden sakıncalıdır?",
+    "secenekler": [
+      "Uygulamalar yazı gösteremez",
+      "Trafikte kamera hiç çalışmaz",
+      "Uygulama yalnız ses çıkarabildiği için yazılı karar veremez",
+      "Yanlış tanıma tehlike doğurabilir; güvenlik kararı uygulamaya bırakılmamalı"
+    ],
+    "dogru": 3,
+    "aciklama": "Ürün yardımcıdır, karar insanındır."
+  },
+  {
+    "soru": "Görüntü tanıma ile ses tanımayı doğru ayıran durum hangisidir?",
+    "secenekler": [
+      "Kapıdaki yazıyı okumak ses; “kapı” sözünü söylemek görüntü tanımadır",
+      "İkisi de yalnız mikrofon kullanır",
+      "Kapıdaki yazıyı kameradan okumak görüntü; “kapı” sözünü anlamak ses tanımadır",
+      "İkisi de girdi almaz"
+    ],
+    "dogru": 2,
+    "aciklama": "Girdi türü özelliği belirler."
+  },
+  {
+    "soru": "Sunumda yalnız başarılı denemeler gösteriliyor. Dürüst sunum için ne eklenmelidir?",
+    "secenekler": [
+      "Hata yapılan durumlar ve ürünün sınırları",
+      "Daha fazla animasyon",
+      "Ekip üyelerinin adresleri",
+      "Başka grubun sonuçları"
+    ],
+    "dogru": 0,
+    "aciklama": "Sınırlar açıklanmalıdır."
+  },
+  {
+    "soru": "Yüz kullanan bir yoklama prototipi yerine hangi tasarım daha az mahremiyet riski taşır?",
+    "secenekler": [
+      "Öğrencinin kendi kodunu okutması veya öğretmenin elle işaretlemesi",
+      "Yüz görüntülerini süresiz saklamak",
+      "Yüz görüntülerini ad listesiyle birlikte her gün yeniden kaydetmek",
+      "İzinsiz gizli kamera kullanmak"
+    ],
+    "dogru": 0,
+    "aciklama": "İhtiyaç daha az veriyle karşılanabilir."
+  },
+  {
+    "soru": "Ürün 10 denemede 9 kez doğru tanıyor ama düğmeleri anlaşılmıyor. Değerlendirme nasıl yapılmalıdır?",
+    "secenekler": [
+      "Doğruluk iyi olsa da kullanım kolaylığı geliştirilmelidir",
+      "Ürün her ölçütte tamamdır",
+      "Doğruluk yüksek olduğu için düğmelerin anlaşılması gerekmez",
+      "Kullanım kolaylığı ölçülemez"
+    ],
+    "dogru": 0,
+    "aciklama": "Ürün birden çok ölçütle değerlendirilir."
+  },
+  {
+    "soru": "Kullanıcı ihtiyacı belirlenmeden model aracı seçilirse ne olabilir?",
+    "secenekler": [
+      "Araç çalışsa bile gerçek sorunu çözmeyebilir",
+      "Ürün kesin başarılı olur",
+      "Veri izni gerekmez",
+      "Sınama kendiliğinden yapılır"
+    ],
+    "dogru": 0,
+    "aciklama": "Tasarım ihtiyaçtan başlar."
+  },
+  {
+    "soru": "Test geri bildirimi: “Uyarı çıkıyor ama ne yapacağımı bilmiyorum.” En iyi iyileştirme hangisidir?",
+    "secenekler": [
+      "Mesajı tek harfe indirmek",
+      "Aynı uyarıyı daha büyük ve kırmızı harflerle göstermek",
+      "Mesajı yabancı kodlarla yazmak",
+      "Mesaja nedenini ve atılacak adımı sade biçimde eklemek"
+    ],
+    "dogru": 3,
+    "aciklama": "Hata mesajı anlaşılır ve yönlendirici olmalıdır."
+  },
+  {
+    "soru": "Meyve tanıyan ürünün eğitimine internetten izni belirsiz kişisel fotoğraflar eklenmiş. Ne yapılmalıdır?",
+    "secenekler": [
+      "Fotoğrafları kullanıp yalnız sahiplerinin yüzünü küçültmek",
+      "Fotoğrafları sunumda göstermek",
+      "Daha fazla kişi fotoğrafı eklemek",
+      "İzinsiz görselleri çıkarıp izinli ve uygun örnekler kullanmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Veri izni ve uygunluk gerekir."
+  },
+  {
+    "soru": "Hem ses hem görüntü kullanan bir üründe izin ekranında ne açıkça belirtilmelidir?",
+    "secenekler": [
+      "Ekibin en sevdiği renk",
+      "Programdaki blok sayısı",
+      "Kameranın ve mikrofonun ne için kullanılacağı ve verinin saklanıp saklanmadığı",
+      "Uygulamanın hangi blok renkleriyle hazırlandığı ve kaç karakter içerdiği"
+    ],
+    "dogru": 2,
+    "aciklama": "Kullanıcı neye izin verdiğini bilmelidir."
+  },
+  {
+    "soru": "Prototipin başarısı “güzel oldu” diye bildiriliyor. Ölçülebilir ifade hangisidir?",
+    "secenekler": [
+      "Herkes beğenebilir",
+      "20 yeni görüntünün 17'sini doğru tanıdı ve yanlışlarda uyarı verdi",
+      "Çok teknolojik görünüyor",
+      "Denemelerde genel olarak oldukça başarılı olduğu görüldü"
+    ],
+    "dogru": 1,
+    "aciklama": "Deneme sonucu sayılarla açıklanır."
+  },
+  {
+    "soru": "Öneri sistemi bir öğrenciye hep aynı tür kitabı öneriyor. Hangi geliştirme uygundur?",
+    "secenekler": [
+      "Seçenek sayısını bire indirmek",
+      "Farklı türleri de sunup kullanıcının tercihini değiştirebilmesini sağlamak",
+      "Öğrencinin özel mesajlarını okumak",
+      "Aynı türden daha çok kitap önerip başka türleri listeden tamamen çıkarmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanıcıya çeşitlilik ve denetim tanınır."
+  },
+  {
+    "soru": "Su taşkını uyarı projesi yalnız okul maketiyle denendi. Sunumda hangi sınır söylenmelidir?",
+    "secenekler": [
+      "Her yerde kesin çalıştığı",
+      "Yetkililere gerek bırakmadığı",
+      "Gerçek afet güvenliği için sınanmadığı ve tek başına karar kaynağı olmadığı",
+      "Maket denemesi başarılı olduğu için gerçek taşkınlarda da güvenle karar verebileceği"
+    ],
+    "dogru": 2,
+    "aciklama": "Deneme koşulunun dışına iddia genişletilmez."
+  },
+  {
+    "soru": "Blok akışında “model sonucu = plastik ise” koşulu var; “tanınamadı” durumu için yol yok. Ne eklenmelidir?",
+    "secenekler": [
+      "Plastik koşulunun kopyası",
+      "“Plastik ise” koluna ikinci bir plastik mesajı",
+      "Diğer durumlarda uyarı gösterecek bir “değilse” kolu",
+      "Sonsuz bekleme"
+    ],
+    "dogru": 2,
+    "aciklama": "Her olası sonuç için davranış tanımlanmalıdır."
+  },
+  {
+    "soru": "Sunum sonunda izleyici “Verileri nereden aldınız?” diye soruyor. Hazırlıklı ekip ne gösterir?",
+    "secenekler": [
+      "Yalnız ürünün çalışırken çekilmiş videosunu",
+      "Veri kaynağı, izin ve toplama koşulunun kaydını",
+      "Bilgisayarın faturasını",
+      "Başka ürünün reklamını"
+    ],
+    "dogru": 1,
+    "aciklama": "Veri kullanımı şeffaf anlatılır."
+  },
+  {
+    "soru": "Deneme kaydı: aydınlıkta 18/20, loş ışıkta 7/20 doğru. Ürünün sunumu ve iyileştirmesi için hangisi doğrudur?",
+    "secenekler": [
+      "Yalnız aydınlık sonucu sunmak",
+      "İki sonucu toplayıp sorun yok demek",
+      "Loş ışık sınırını belirtmek, o koşuldan örnek ekleyip yeniden sınamak",
+      "Aydınlık sonucunu öne çıkarıp loş ışık denemelerinden hiç söz etmemek"
+    ],
+    "dogru": 2,
+    "aciklama": "Hata koşulu açıkça raporlanıp giderilir."
+  },
+  {
+    "soru": "Ses komutlu sınıf ürünü, kimse komut vermese de konuşmaları sürekli dinleyip saklıyor. Mahremiyeti koruyan tasarım hangisidir?",
+    "secenekler": [
+      "Yalnız düğmeye basılınca dinlemek ve kaydı saklamamak",
+      "Kayıtları daha uzun süre saklayıp herkese açmak",
+      "Dinleme sürerken uyarı ışığını söndürmek",
+      "Konuşanların adlarını da kayda eklemek"
+    ],
+    "dogru": 0,
+    "aciklama": "Ürün yalnız gereken anda ve gereken kadar veri kullanır."
+  },
+  {
+    "soru": "Yaşlı kullanıcılar için hazırlanan ürün kolay kullanılıyor mu anlaşılmak isteniyor. En uygun deneme hangisidir?",
+    "secenekler": [
+      "Geliştiricinin ürünü kendi başına hızlıca açıp kolay olduğuna karar vermesi",
+      "Ürünün model doğruluğunu hazır fotoğraflarla bilgisayarda hesaplamak",
+      "Kullanıcılara ürünü göstermeden “kolay mı” diye sormak",
+      "Birkaç hedef kullanıcının yardımsız denemesini izleyip zorlandıkları adımı not etmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Kullanım kolaylığı hedef kullanıcının denemesiyle anlaşılır."
+  },
+  {
+    "soru": "Yaşlı komşular için ilaç saatini hatırlatan ses komutlu ürün tasarlanıyor. En güvenli sınır hangisidir?",
+    "secenekler": [
+      "Ürün unutulan dozu kendisi hesaplar ve bir sonraki saatte kaç ilaç alınacağını söyler",
+      "Ürün yalnız kayıtlı saati hatırlatır; ilaç ve doz kararı sağlık uzmanı ile kullanıcıdadır",
+      "Ürün dozu sesine göre artırır",
+      "Ürün doktora gerek olmadığını söyler"
+    ],
+    "dogru": 1,
+    "aciklama": "Önemli sağlık kararı ürüne bırakılmaz."
+  },
+  {
+    "soru": "İki prototip: A %90 doğru, hata olunca sessiz; B %85 doğru, emin değilse uyarıp insan kontrolü istiyor. Güvenliğin önemli olduğu işte hangi yorum uygundur?",
+    "secenekler": [
+      "A daha yüksek yüzdeye sahip olduğu için hata davranışına bakılmadan seçilmelidir",
+      "B daha güvenli davranış sunuyor; yalnız doğruluk yüzdesiyle karar verilmemeli",
+      "Hata davranışı ölçüt değildir",
+      "İki ürün de sınanmamalıdır"
+    ],
+    "dogru": 1,
+    "aciklama": "Güvenlik ve hata durumu ürün ölçütüdür."
+  },
+  {
+    "soru": "Bir ekip ürününü tanıtırken 20 denemenin 17'sinde doğru sonuç aldığını ve loş ışıkta zorlandığını anlatacak. Bu bilgiler ürün geliştirme sürecinin hangi parçasında paylaşılır?",
+    "secenekler": [
+      "Veri izni",
+      "Sunum",
+      "Ses tanıma",
+      "Gereksinim yazımı"
+    ],
+    "dogru": 1,
+    "aciklama": "Sunum, deneme sonuçlarını ve sınırlılıkları açıklar."
+  },
+  {
+    "soru": "Bir ekip kullanıcıların kamera görüntülerini “ileride lazım olur” diye saklıyor. Doğru düzeltme hangisidir?",
+    "secenekler": [
+      "Görüntüleri herkese açmak",
+      "Saklama süresini sınırsız yapmak",
+      "Görev için gerekmeyen görüntüleri saklamamak ve bunu kullanıcıya bildirmek",
+      "Görüntüleri adlarıyla birlikte klasörlere ayırıp süresiz olarak saklamak"
+    ],
+    "dogru": 2,
+    "aciklama": "Veri yalnız gerekli ölçüde işlenmelidir."
+  },
+  {
+    "soru": "Okul bahçesi işaretlerini tanıyan uygulamaya yeni bir “ıslak zemin” işareti de öğretilecek. Hangisi gerekir?",
+    "secenekler": [
+      "İşaretin adını sunuma yazıp modele hiç örnek vermemek",
+      "Eski işaretlerin görüntülerini silip yalnız adını değiştirmek",
+      "Yalnız uygulamanın açılış sesini yenilemek",
+      "Yeni sınıfı oluşturup doğru etiketli çeşitli görüntüler ekleyerek modeli yeniden eğitmek ve ayrı örneklerle sınamak"
+    ],
+    "dogru": 3,
+    "aciklama": "Yeni sınıf için örnek eklenir ve sonuç sınanır."
+  },
+  {
+    "soru": "Geri bildirim: “Yanlış tanıdığında sonucu düzeltemiyorum.” En yararlı yeni özellik hangisidir?",
+    "secenekler": [
+      "Yanlış tanınan sonucun ekranda daha uzun kalması",
+      "Kullanıcının sonucu reddedip doğru seçeneği elle seçebilmesi",
+      "Hata mesajını gizlemek",
+      "Ürünü her hatada kilitlemek"
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanıcı denetimi hatanın etkisini azaltır."
+  },
+  {
+    "soru": "Uygulama gündüz doğru tanıdığı işareti akşam tanıyamıyor ve uyarı veriyor. Sorunun nedenini bulmak için ilk ne yapılmalıdır?",
+    "secenekler": [
+      "Akşamları çıkan uyarı mesajını kapatıp başarısız sonuçları kayıttan tamamen gizlemek",
+      "Ürünün adını ve simgesini değiştirmek",
+      "Aynı işareti farklı ışık düzeylerinde deneyip sonuçları kaydetmek",
+      "Yalnız gündüz denemelerini sunuma koymak"
+    ],
+    "dogru": 2,
+    "aciklama": "Koşul değiştirilerek hatanın nedeni sınanır."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

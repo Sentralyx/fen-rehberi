@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dosya ve Klasör Yönetimi – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Us Ders</title>
+  <meta name="description" content="Anlaşılır ad, doğru klasör, uygun izin ve ayrı yedek dosyaları güvenli yönetmeyi kolaylaştırır.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" type="image/png" href="/ortak/img/favicon.png">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="canonical" href="https://fen.sentralyx.com/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/dosya-ve-klasor-yonetimi/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Us Ders">
+  <meta property="og:title" content="Dosya ve Klasör Yönetimi – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Us Ders">
+  <meta property="og:description" content="Anlaşılır ad, doğru klasör, uygun izin ve ayrı yedek dosyaları güvenli yönetmeyi kolaylaştırır.">
+  <meta property="og:url" content="https://fen.sentralyx.com/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/dosya-ve-klasor-yonetimi/">
+  <meta property="og:image" content="https://fen.sentralyx.com/ortak/img/usders-logo.png">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="133">
+  <meta name="twitter:card" content="summary">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+        <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>5. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/5-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/5-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/5-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/5-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/5-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+      <button class="ara-dugme" type="button" aria-label="Sitede ara" title="Sitede ara"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Ara</span></button>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">‹ 5. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <img class="kapak-simge" src="/ortak/img/ortaokul/kapak-simge/5/bilisim-teknolojileri-ve-yazilim/5-bilisim-teknolojileri-ve-yazilim-dosya-ve-klasor-yonetimi-3d.webp" width="72" height="72" alt="" loading="lazy">
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="5. Sınıf Bilişim Teknolojileri ve Yazılım">Dosya ve Klasör Yönetimi</h1></div>
+      <p>Anlaşılır ad, doğru klasör, uygun izin ve ayrı yedek dosyaları güvenli yönetmeyi kolaylaştırır.</p>
+      <div class="ybas-alt"><span>7 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Dosya bir çizim, yazı, ses veya başka veri bütünüdür. Klasör ise dosya ve alt klasörleri toplar. «Okul &gt; Bilişim &gt; Görseller &gt; afis.png» bir konum tarifidir. Dosya adının sonundaki .png uzantıdır; dosyayı hangi programın açabileceğine dair ipucu verir. Bir dosyanın adını «afis.jpg» yapmak içeriğini JPG’ye dönüştürmez. Dönüştürme için uygun programdaki dışa aktarma işlemi gerekir.</p><p>Yeni klasör oluşturabilir, dosyayı kopyalayabilir, taşıyabilir, yeniden adlandırabilir veya silebilirsin. Kopyalamada ilk dosya kalır, taşımada yeni yere geçer. Bir albümü silmeden önce doğru konumda olduğunu kontrol et. Çöp kutusu bazı yerel dosyaları geri getirmeye yardımcı olabilir; her cihazda, bulutta veya her silme işleminde geri alma garanti değildir. Yedek, asıl dosya kaybolursa açabileceğin ayrı kopyadır. Bulut depolama dosyaları uzaktaki hizmette tutabilir; kullanılan okul hesabı ve paylaşım izinleri önemlidir. Eşitleme tüm dosyalar için bir yedek yerine geçmez.</p><p>Sıkıştırılmış arşiv (örneğin ZIP), birden çok dosyayı tek pakette taşımayı ve bazı dosyalarda boyutu küçültmeyi sağlar. Zaten sıkıştırılmış fotoğraflar çok az küçülebilir. Arşivi açınca içerikleri ve klasörleri karşılaştır. Yalnız öğretmenin verdiği veya bildiğin dosyaları kullan, tanımadığın ekleri açma. Bir karar alırken amaç «kopya kalsın mı, yer mi değişsin, tek paket mi gerekli?» sorusuyla başlar.</p><p>Dosya arama, bir klasörde veya belirlenen konumda adın tamamı ya da bir bölümüyle dosyayı bulmaya yardım eder. Arama sonucunun doğru klasörde olduğuna bak. Türüne göre düzenleme metinleri ve görselleri ayırır; değiştirilme tarihine göre sıralama hangi dosyaların daha yeni olduğunu gösterir. Daha yeni tarih, dosyanın mutlaka doğru son sürüm olduğunu kanıtlamaz; içerik ve ad da kontrol edilir.</p><p>Tarama, kâğıttaki yazı veya çizimin dijital kopyasını oluşturur. Tarayıcı ya da okulun izinli cihazındaki yerel tarama özelliği kullanılabilir. Tarama sonucu görüntü veya PDF olabilir; içindeki yazı her zaman düzenlenebilir metne dönüşmez. Dosyayı uygun ad ve klasörle saklayıp okunurluğunu kontrol ederiz. Kimlik, imza, yüz, özel yazışma veya öğrenci listesi yerine kişisel bilgi içermeyen kendi basit çizimimizi kullanırız.</p><h3>Kopyalama, taşıma ve yedekleme farklı işlerdir</h3><p>Dosyalarla çalışırken önce neyi istediğine karar ver: bir kopya mı gerekli, yer mi değişecek, yoksa kaybolmaya karşı korunma mı gerekli? Cevaba göre işlem değişir.</p><div class="tablo-kap"><table><caption>Dosya işlemlerini karşılaştır</caption><thead><tr><th scope="col">İşlem</th><th scope="col">İlk dosyaya ne olur?</th><th scope="col">Ne zaman kullanılır?</th></tr></thead><tbody><tr><th scope="row">Kopyalama</th><td>Yerinde kalır; yeni bir kopya oluşur.</td><td>Bir kopya daha gerektiğinde.</td></tr><tr><th scope="row">Taşıma</th><td>Yeni konuma geçer; eski yerde kalmaz.</td><td>Dosyanın yerini değiştirmek istediğinde.</td></tr><tr><th scope="row">Yedekleme</th><td>Asıl dosya kalır; ayrı bir yerde kopya durur.</td><td>Asıl dosya kaybolursa açabilmek için.</td></tr><tr><th scope="row">Eşitleme</th><td>Bulutla cihazdaki dosya aynı tutulur.</td><td>Birden çok cihazdan erişmek için; yedek yerine geçmez.</td></tr></tbody></table></div><p class="kutu kutu-ornek"><strong>Konum yolunu oku:</strong> «Okul &gt; Bilişim &gt; Görseller &gt; afis.png» yazısı, dosyanın hangi klasörlerin içinde durduğunu gösterir. Soldan sağa gidersen önce Okul klasörünü, sonra içindeki Bilişim klasörünü, sonra Görseller klasörünü ve en sonunda afis.png dosyasını bulursun.</p><p class="kutu kutu-dikkat"><strong>Unutma:</strong> Dosya adını «afis.jpg» yapmak içeriği JPG’ye dönüştürmez. Dönüştürme için uygun programdaki dışa aktarma işlemi gerekir.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir öğrenci «afis.png» dosyasının adını «afis.jpg» olarak değiştirdi. Dosyaya ne olur?&quot;, &quot;secenekler&quot;: [&quot;İçeriği JPG biçimine dönüşür&quot;, &quot;Yalnız adı ve uzantısı değişir; içerik kendiliğinden dönüşmez&quot;, &quot;Dosya sıkıştırılır&quot;, &quot;Dosya silinir&quot;], &quot;dogru&quot;: 1, &quot;aciklama&quot;: &quot;Uzantıyı elle değiştirmek dosyanın içeriğini dönüştürmez. Dönüştürmek için programın dışa aktarma işlevi gerekir.&quot;}"></div><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir öğrenci dosyayı yeni bir klasöre geçirdi ve eski klasörde dosya kalmadı. Bu hangi işlemdir?&quot;, &quot;secenekler&quot;: [&quot;Kopyalama&quot;, &quot;Yedekleme&quot;, &quot;Taşıma&quot;, &quot;Sıkıştırma&quot;], &quot;dogru&quot;: 2, &quot;aciklama&quot;: &quot;Taşımada dosya yeni konuma geçer, eski yerde kalmaz. Kopyalamada ise ilk dosya yerinde kalır.&quot;}"></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure class="msekil"><img src="/ortak/img/5sinif-bty-tamamlama/dosya-ve-klasor-yonetimi/ogretici-sema.svg" alt="Dosya işini seç. Kopyala: İlk dosya kalır. Bir kopya daha olur. · Taşı: Dosya yeni konuma geçer. · Arşivle: Dosyaları tek pakette topla. · Yedekle: Ayrı bir yerde kurtarma kopyası tut." width="360" height="489" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;max-width:360px;margin:0 auto"><figcaption style="font-size:.9rem;line-height:1.5;margin-top:8px">Dosya işini seç. Kopyala: İlk dosya kalır. Bir kopya daha olur. · Taşı: Dosya yeni konuma geçer. · Arşivle: Dosyaları tek pakette topla. · Yedekle: Ayrı bir yerde kurtarma kopyası tut.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<div class="tablo-kap"><table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Dosya</th><td>Birlikte saklanan bir dijital içerik bütünü</td></tr><tr><th scope='row'>Klasör</th><td>Dosya ve alt klasörleri düzenleyen yapı</td></tr><tr><th scope='row'>Klasör yolu</th><td>Dosyaya ulaşmak için izlenen konum sırası</td></tr><tr><th scope='row'>Uzantı</th><td>Dosya adının türüne dair ipucu veren son bölümü</td></tr><tr><th scope='row'>Yeniden adlandırma</th><td>İçeriği değiştirmeden dosyanın görünen adını değiştirme</td></tr><tr><th scope='row'>Kopyalama</th><td>İlk dosya yerinde dururken bir örneğini başka yerde oluşturma</td></tr><tr><th scope='row'>Taşıma</th><td>Dosyayı eski konumdan yeni konuma geçirme</td></tr><tr><th scope='row'>Silme</th><td>Bir dosyayı çalışma konumundan kaldırma</td></tr><tr><th scope='row'>Geri yükleme</th><td>Kaldırılmış veya kaybolmuş içeriği uygun bir kopyadan yeniden açılabilir hâle getirme</td></tr><tr><th scope='row'>Yedekleme</th><td>Kaybolmaya karşı erişilebilir ayrı kopya oluşturma</td></tr><tr><th scope='row'>Bulut depolama</th><td>Dosyayı internet üzerinden sunulan uzaktaki depolama hizmetinde tutma</td></tr><tr><th scope='row'>Erişim izni</th><td>Dosyayı kimin görebileceğini veya değiştirebileceğini belirleme</td></tr><tr><th scope='row'>Sıkıştırılmış arşiv</th><td>Dosyaları paketleyen ve bazen boyutu küçülten dosya</td></tr><tr><th scope='row'>Arşivden çıkarma</th><td>Arşiv içeriğini açıp dosyaları bir hedef klasöre alma</td></tr><tr><th scope='row'>Dosya dönüştürme</th><td>Bir programla dosyanın iç biçimini değiştirerek başka türde çıktı verme</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Uygulama 1</h3><p>Dosya ağacı yap</p><ol><li>«Okul» klasörünü oluştur</li><li>Altına «Bilişim» ve «Görseller» aç</li><li>Çizimi «Görseller»e kaydet</li></ol><p><strong>Sonuç</strong> Uygun klasör yolu dosyayı aramayı kolaylaştırır.</p><h3>Uygulama 2</h3><p>Kopya ve taşımayı ayır</p><ol><li>Örnek dosyayı yerinde bırak</li><li>Yeni klasöre kopyala</li><li>İki konumda açılıp açılmadığını kontrol et</li></ol><p><strong>Sonuç</strong> İki konum kaydı kopyalama sonucudur.</p><h3>Uygulama 3</h3><p>ZIP paketini kontrol et</p><ol><li>Öğretmenin sağladığı iki örnek dosyayı al</li><li>Tek pakete ekle</li><li>Ayrı klasöre açıp dosya adlarını karşılaştır</li></ol><p><strong>Sonuç</strong> Boyut azalmasa da tek paketle teslim kolaylaşabilir.</p><h3>Uygulama 4</h3><p>Ara, türüne göre düzenle, tarihle karşılaştır</p><ol><li>Öğretmenin deneme klasöründeki kopya dosyaları kullan</li><li>Adında “afis” geçen dosyayı klasörün arama alanında bul</li><li>Sonucun klasör yolunu ve uzantısını kaydet</li><li>Dosyaları türlerine göre sırala veya gruplandır</li><li>Tarih görünümünden yeniden eskiye sırala</li><li>Aynı çalışmanın iki sürümünü içerik ve adla karşılaştırıp hangisinin teslim edileceğini gerekçelendir; asıl dosyaları silme</li></ol><p><strong>Sonuç</strong> Beklenen sonuç: Örneğin afis_v1.png ve afis_v2.png aramada bulunabilir; görseller ve belgeler türle ayrılır. Tarih yeni sürümü bulmaya yardım eder, ancak teslim kararı içerik kontrolüyle verilir. Dosya adları okulun örneklerine göre değişebilir. Değerlendirme: Doğru arama konumu, ad/uzantı/yol kaydı, tür ve tarih düzenlemesi, gerekçeli sürüm seçimi.</p><h3>Uygulama 5</h3><p>Kâğıttan dijital dosyaya aktar</p><ol><li>Kâğıda kişisel bilgi içermeyen bir kitap simgesi ve “Kitapları koru” yazısı çiz</li><li>Öğretmenle tarayıcıda veya okulun izin verdiği yerel tarama aracında kâğıdı dijitale aktar; dış hizmete yükleme</li><li>Önizlemede bütün kâğıdın ve yazının göründüğünü kontrol et</li><li>Örneğin kitap_duyurusu.pdf adıyla Deneme/Tarama klasörüne kaydet</li><li>Kaydedilen dosyayı açıp yönünü, okunurluğunu ve klasör yolunu kontrol et; gerekirse yeniden tara</li></ol><p><strong>Sonuç</strong> Beklenen sonuç: Kâğıdın okunur dijital kopyası belirtilen klasördedir; yalnız dosya oluşturulması değil, yeniden açılması da kontrol edilir. Cihaza göre görüntü biçimi de kullanılabilir. Değerlendirme: Uygun ve kişisel verisiz kâğıt, gerçek tarama adımı, açık ad/konum, doğru yön ve okunurluk. Araç yoksa hazırlık kâğıtta yapılır; dijitale aktarma öğretmenin sağlayacağı uygun cihazda ayrıca tamamlanır.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<h3>Problemi çöz</h3><p>Bir ekibin dağılan proje dosyalarını düzenle.</p><ol><li>Gereken türleri listele</li><li>Ortak ad kuralı belirle</li><li>Kopya ve yedek konumunu ayır</li><li>Teslim paketini açarak kontrol et</li></ol><details><summary>Örnek çözüm ve kontrol</summary><p>Örnek adlar: afis_v1.png, metin_v2.odt. Çalışma kopyası ayrı, teslim ZIP’i açılabilir olmalı.</p><p>Ad kuralı, kayba karşı ayrı kopya ve teslim kontrolü birer puan.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Kopya ve taşıma farkını bir örnekte açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Bir kopya çıkarırsam iki yerde de metin kalır. Taşırsam metin yeni konuma geçer.</p><p>İki işlev ve konum sonucu.</p></details><p>Öğrenci uzantıyı değiştirdiğinde içerik neden aynı kalır?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Bu işlem görünür dosya adını değiştirir. İç biçim ancak uygun programın dönüştürme veya dışa aktarma özelliğiyle değişir.</p><p>Ad, biçim ve çözüm.</p></details><p>İki dosya .zip adı altında toplanınca her zaman yer kazanılır mı?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Hayır. Dosyalar önceden sıkıştırılmış olabilir. Paket yine de tek seferde aktarımı kolaylaştırabilir.</p><p>Boyut koşulu ve paketleme yararı.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<p>Uzantı değiştirmeyi dönüştürme sanma. Eşitlenen dosyanın kaybolmayacağını veya her silmenin geri alınacağını varsayma.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/bilisim-teknolojilerinin-siniflandirilmasi/">Bilişim Teknolojilerinin Sınıflandırılması</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/etkiler-ve-dijital-saglik/">Bilişim Teknolojilerinin Etkileri ve Dijital Sağlık</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/dijital-vatandaslik/">Dijital Vatandaşlık Uygulamaları</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/yapay-zeka-temel-kavramlar/">Yapay Zekâda Temel Kavram ve Özellikler</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/bilgisayar-sistemleri/">Bilgisayar Sistemlerinin Kullanımı</a></li><li aria-current="page">Dosya ve Klasör Yönetimi</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/bilisim-teknolojilerinin-hayatimizdaki-yeri-degerlendirme/">Bilişim Teknolojilerinin Hayatımızdaki Yeri · Tema Değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/674">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 15–27</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Anlaşılır ad, doğru klasör, uygun izin ve ayrı yedek dosyaları güvenli yönetmeyi kolaylaştırır.</li>
+            <li>Uzantı değiştirmeyi dönüştürme sanma. Eşitlenen dosyanın kaybolmayacağını veya her silmenin geri alınacağını varsayma.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+          <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Us Ders</span>
+      <span>Öğrenmenin Her Aşamasında Yanındayız</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Birlikte saklanan bir dijital içerik bütünü: Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Erişim izni",
+      "Dosya",
+      "Dosya dönüştürme",
+      "Sıkıştırılmış arşiv"
+    ],
+    "dogru": 1,
+    "aciklama": "Birlikte saklanan bir dijital içerik bütünü. Çizim dosya olarak saklanan veridir."
+  },
+  {
+    "soru": "Dosya ve alt klasörleri düzenleyen yapı: Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Kopyalama",
+      "Uzantı",
+      "Arşivden çıkarma",
+      "Klasör"
+    ],
+    "dogru": 3,
+    "aciklama": "Dosya ve alt klasörleri düzenleyen yapı. Bir klasör birden çok dosyayı toplar."
+  },
+  {
+    "soru": "Dosyaya ulaşmak için izlenen konum sırası: Hangi terimle karşılanır?",
+    "secenekler": [
+      "Klasör",
+      "Uzantı",
+      "Yeniden adlandırma",
+      "Klasör yolu"
+    ],
+    "dogru": 3,
+    "aciklama": "Dosyaya ulaşmak için izlenen konum sırası. Sıra üst klasörden alt klasöre giden yolu gösterir."
+  },
+  {
+    "soru": "Dosya adının türüne dair ipucu veren son bölümü: Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Silme",
+      "Klasör",
+      "Uzantı",
+      "Yeniden adlandırma"
+    ],
+    "dogru": 2,
+    "aciklama": "Dosya adının türüne dair ipucu veren son bölümü. WAV ses türünü işaret eden uzantıdır."
+  },
+  {
+    "soru": "İçeriği değiştirmeden dosyanın görünen adını değiştirme: Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Yeniden adlandırma",
+      "Kalıcı olarak silme",
+      "Yedekleme",
+      "Taşıma"
+    ],
+    "dogru": 0,
+    "aciklama": "Yeniden adlandırmada dosyayı açıp içindeki metni veya resmi düzenlemeyiz; yalnız dosyanın adını değiştiririz. Örneğin “çizim1.png” adını “orman.png” yapmak, resmin kendisini değiştirmez. Dosya aynı konumda kalabilir."
+  },
+  {
+    "soru": "İlk dosya yerinde dururken bir örneğini başka yerde oluşturma: Hangi terimle karşılanır?",
+    "secenekler": [
+      "Klasör",
+      "Silme",
+      "Kopyalama",
+      "Klasör yolu"
+    ],
+    "dogru": 2,
+    "aciklama": "İlk dosya yerinde dururken bir örneğini başka yerde oluşturma. İki konumda da dosya kalmıştır."
+  },
+  {
+    "soru": "Dosyayı eski konumdan yeni konuma geçirme: Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Kopyalama",
+      "Taşıma",
+      "Uzantı",
+      "Erişim izni"
+    ],
+    "dogru": 1,
+    "aciklama": "Dosyayı eski konumdan yeni konuma geçirme. İşten sonra dosya artık eski konumunda değildir."
+  },
+  {
+    "soru": "Bir dosyayı çalışma konumundan kaldırma: Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Yedekleme",
+      "Erişim izni",
+      "Uzantı",
+      "Silme"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir dosyayı çalışma konumundan kaldırma. Dosya kullanılan konumdan çıkar, geri alma koşulu değişebilir."
+  },
+  {
+    "soru": "Kaldırılmış veya kaybolmuş içeriği uygun bir kopyadan yeniden açılabilir hâle getirme: Hangi terimle karşılanır?",
+    "secenekler": [
+      "Yeniden adlandırma",
+      "Yedekleme",
+      "Geri yükleme",
+      "Sıkıştırılmış arşiv"
+    ],
+    "dogru": 2,
+    "aciklama": "Geri yükleme, kaybolan veya kaldırılan içeriği yeniden kullanılabilir duruma getirmektir. Örneğin silinen ödevi uygun yedek kopyadan geri almak bu işlemdir. Yedeği önceden oluşturmak ile kayıptan sonra yedekten dönmek farklı adımlardır."
+  },
+  {
+    "soru": "Kaybolmaya karşı erişilebilir ayrı kopya oluşturma: Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Bulut depolama",
+      "Arşivden çıkarma",
+      "Sıkıştırılmış arşiv",
+      "Yedekleme"
+    ],
+    "dogru": 3,
+    "aciklama": "Kaybolmaya karşı erişilebilir ayrı kopya oluşturma. Asıl dosya erişilemezse ikincisiyle devam edilebilir."
+  },
+  {
+    "soru": "Dosyayı internet üzerinden sunulan uzaktaki depolama hizmetinde tutma: Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Bulut depolama",
+      "Silme",
+      "Arşivden çıkarma",
+      "Geri yükleme"
+    ],
+    "dogru": 0,
+    "aciklama": "Bulut depolamada dosya yalnız kendi cihazında değil, hizmet sağlayıcının uzaktaki sisteminde tutulur. Örneğin hesabınla başka bir cihazdan aynı dosyaya ulaşabilirsin. Erişim için bağlantı ve paylaşım izinleri gibi koşullar önemlidir."
+  },
+  {
+    "soru": "Dosyayı kimin görebileceğini veya değiştirebileceğini belirleme: Hangi terimle karşılanır?",
+    "secenekler": [
+      "Dosya",
+      "Yedekleme",
+      "Erişim izni",
+      "Silme"
+    ],
+    "dogru": 2,
+    "aciklama": "Dosyayı kimin görebileceğini veya değiştirebileceğini belirleme. Aynı dosyada farklı kişilere farklı izin atanabilir."
+  },
+  {
+    "soru": "Dosyaları paketleyen ve bazen boyutu küçülten dosya: Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Erişim izni",
+      "Sıkıştırılmış arşiv",
+      "Bulut depolama",
+      "Klasör"
+    ],
+    "dogru": 1,
+    "aciklama": "Dosyaları paketleyen ve bazen boyutu küçülten dosya. Tek paket hazırlamak taşımayı kolaylaştırır."
+  },
+  {
+    "soru": "Arşiv içeriğini açıp dosyaları bir hedef klasöre alma: Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Bulut depolama",
+      "Arşivden çıkarma",
+      "Klasör yolu",
+      "Dosya"
+    ],
+    "dogru": 1,
+    "aciklama": "Arşiv içeriğini açıp dosyaları bir hedef klasöre alma. Paketin içindeki dosyalar yeniden ayrı kullanılabilir."
+  },
+  {
+    "soru": "Bir programla dosyanın iç biçimini değiştirerek başka türde çıktı verme: Hangi terimle karşılanır?",
+    "secenekler": [
+      "Klasör",
+      "Arşivden çıkarma",
+      "Dosya dönüştürme",
+      "Bulut depolama"
+    ],
+    "dogru": 2,
+    "aciklama": "Bir programla dosyanın iç biçimini değiştirerek başka türde çıktı verme. İçerik biçimi uygun dışa aktarmayla değişmiştir."
+  },
+  {
+    "soru": "Bilgisayarda «tatil.jpg», «ödev.docx» ve «Fotoğraflar» adlı öğeler var. Hangisi içine başka dosya konabilen yapıdır?",
+    "secenekler": [
+      "ödev.docx dosyası",
+      "tatil.jpg dosyası",
+      "Üçü de dosya içeremez",
+      "Fotoğraflar klasörü"
+    ],
+    "dogru": 3,
+    "aciklama": "Klasör dosyaları ve alt klasörleri toplar."
+  },
+  {
+    "soru": "«Okul &gt; Fen &gt; Deneyler &gt; sonuc.docx» yolunda dosyaya ulaşmak için ilk hangi klasör açılır?",
+    "secenekler": [
+      "Deneyler",
+      "sonuc.docx",
+      "Okul",
+      "Fen"
+    ],
+    "dogru": 2,
+    "aciklama": "Klasör yolu soldan sağa izlenir."
+  },
+  {
+    "soru": "«sarki.mp3», «resim.png», «not.txt» dosyalarından hangisinin resim olduğunu uzantı nasıl düşündürür?",
+    "secenekler": [
+      "sarki.mp3; «.mp3» görsel uzantısıdır",
+      "resim.png; «.png» görsel uzantısıdır",
+      "Uzantılar tür hakkında ipucu vermez",
+      "not.txt; «.txt» görsel uzantısıdır"
+    ],
+    "dogru": 1,
+    "aciklama": "Uzantı dosya türüne dair ipucu verir."
+  },
+  {
+    "soru": "«Belge1» adlı dosyanın içeriğini değiştirmeden ne olduğunun anlaşılmasını istiyorsun. Ne yaparsın?",
+    "secenekler": [
+      "İçine yeni resimler eklerim",
+      "«gezi-raporu» diye yeniden adlandırırım",
+      "Dosyayı silip boş dosya açarım",
+      "Uzantısını rastgele değiştiririm"
+    ],
+    "dogru": 1,
+    "aciklama": "Yeniden adlandırma yalnız görünen adı değiştirir."
+  },
+  {
+    "soru": "Bir fotoğraf «Kamera» klasöründe kalsın, «Albüm»de de bulunsun. Hangi işlem yapılır?",
+    "secenekler": [
+      "Silme",
+      "Taşıma",
+      "Yeniden adlandırma",
+      "Kopyalama"
+    ],
+    "dogru": 3,
+    "aciklama": "Kopyalamada ilk dosya yerinde kalır."
+  },
+  {
+    "soru": "İndirilenler klasöründeki ödev artık yalnız «Okul» klasöründe dursun. Hangi işlem uygundur?",
+    "secenekler": [
+      "Dönüştürme",
+      "Kopyalama",
+      "Sıkıştırma",
+      "Taşıma"
+    ],
+    "dogru": 3,
+    "aciklama": "Taşımada dosya eski konumdan ayrılıp yenisine geçer."
+  },
+  {
+    "soru": "Klasör temizlerken aynı adlı iki «sunum» dosyası gördün. Silmeden önce ne yapmalısın?",
+    "secenekler": [
+      "Adlarını silip öyle bırakmak",
+      "İkisini birden hemen silmek",
+      "Boyutu büyük olanı düşünmeden silmek",
+      "Konumunu ve içeriğini kontrol etmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Silmeden önce doğru dosya olduğundan emin olunmalıdır."
+  },
+  {
+    "soru": "Yanlışlıkla sildiğin yerel dosyayı ararken ilk nereye bakarsın?",
+    "secenekler": [
+      "Ses ayarlarına",
+      "Çöp kutusuna",
+      "Yazıcı ayarlarına",
+      "Ekran çözünürlüğüne"
+    ],
+    "dogru": 1,
+    "aciklama": "Çöp kutusu bazı dosyaları geri getirmeye yardım edebilir; her durumda garanti değildir."
+  },
+  {
+    "soru": "Proje dosyan yalnız bir tablette. Tablet bozulursa kaybetmemek için ne yapmalıydın?",
+    "secenekler": [
+      "Dosyayı yalnız yeniden adlandırmalıydım",
+      "Aynı tablette adını iki kez yazmalıydım",
+      "Ayrı bir yerde yedeğini bulundurmalıydım",
+      "Tabletin parlaklığını azaltmalıydım"
+    ],
+    "dogru": 2,
+    "aciklama": "Yedek, asıl kaybolursa açılabilen ayrı kopyadır."
+  },
+  {
+    "soru": "Okulda başladığın belgeye evden de ulaşacaksın, flaş bellek yok. Hangi seçenek uygundur?",
+    "secenekler": [
+      "Ekranın fotoğraf hafızası",
+      "Okul bilgisayarının çöp kutusu",
+      "Okul hesabındaki bulut depolama",
+      "Yalnız okuldaki masaüstü"
+    ],
+    "dogru": 2,
+    "aciklama": "Bulut depolamaya internet üzerinden başka yerden ulaşılabilir."
+  },
+  {
+    "soru": "Arkadaşın ortak dosyayı okusun ama değiştiremesin. Hangi izin verilir?",
+    "secenekler": [
+      "Yalnız görüntüleme",
+      "Sahiplik devri",
+      "Düzenleme",
+      "Silme yetkisi"
+    ],
+    "dogru": 0,
+    "aciklama": "Erişim izni kimin ne yapabileceğini belirler."
+  },
+  {
+    "soru": "Öğretmene sekiz ayrı resmi tek ek olarak göndereceksin. Ne yapabilirsin?",
+    "secenekler": [
+      "Resimlerin adlarını birleştirmek",
+      "ZIP arşivi oluşturmak",
+      "Yedi resmi silip birini göndermek",
+      "Uzantıları kaldırmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Sıkıştırılmış arşiv dosyaları tek pakette toplar."
+  },
+  {
+    "soru": "Gelen güvenilir ZIP’teki dosyaları düzenlemek istiyorsun. İlk adım nedir?",
+    "secenekler": [
+      "Arşivi bir klasöre çıkarmak",
+      "ZIP’in adını .docx yapmak",
+      "Arşivi çöp kutusuna atmak",
+      "Arşivi yeniden sıkıştırmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Arşivden çıkarma, içeriği hedef klasöre alır."
+  },
+  {
+    "soru": "Yazı belgesini PDF olarak teslim etmen isteniyor. Doğru yöntem hangisidir?",
+    "secenekler": [
+      "Programdan PDF olarak dışa aktarmak",
+      "Dosya adının sonuna elle .pdf yazmak",
+      "Belgeyi başka klasöre taşımak",
+      "Belgeyi .zip uzantısıyla adlandırmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Dönüştürme, programla dosyanın iç biçimini değiştirir."
+  },
+  {
+    "soru": "Zaten sıkıştırılmış 20 fotoğraf ZIP yapıldı ama boyut neredeyse aynı kaldı. En doğru açıklama hangisidir?",
+    "secenekler": [
+      "Her arşiv boyutu yarıya indirmelidir",
+      "ZIP işlemi mutlaka bozulmuştur",
+      "Bu tür dosyalar çok az küçülebilir",
+      "Fotoğrafların hepsi silinmiştir"
+    ],
+    "dogru": 2,
+    "aciklama": "Arşiv her dosyada belirgin küçülme sağlamaz."
+  },
+  {
+    "soru": "Bir ekip dosyayı kendi klasöründe tutup öğretmenine tek paket vermek istiyor. Hangi işlem dizisi iki hedefi sağlar?",
+    "secenekler": [
+      "Aslını bırak, dosyaların kopyasını al ve kopyaları ZIP’e koy",
+      "Aslını öğrenci klasöründen taşı, eski yerini boş bırak",
+      "İki dosyayı aynı adı vererek üst üste kaydet",
+      "Uzantıları zip yapıp dosyaları yeniden adlandır"
+    ],
+    "dogru": 0,
+    "aciklama": "Kopya asılları korur. Arşiv oluşturma birden çok dosyayı gerçek bir pakete ekler."
+  },
+  {
+    "soru": "Yeni afişi herkese açık sitede göstermek, düzenleme yetkisini ise öğretmene vermek istiyorsun. Hangi ayar uygundur?",
+    "secenekler": [
+      "Düzenleme hakkını bütün ziyaretçilere açmak",
+      "Görüntüleme hakkını hedef kitleye, düzenlemeyi yetkili kişiye vermek",
+      "Görüntüleme ve düzenleme için aynı hesabı herkese dağıtmak",
+      "Asıl dosyayı silip yalnız bağlantı adını saklamak"
+    ],
+    "dogru": 1,
+    "aciklama": "Görme ile düzenleme ayrı izinlerdir ve amaçlanan kişilerle sınırlanabilir."
+  },
+  {
+    "soru": "Öğrenci iki JPEG’i sıkıştırıp tek paket yapınca boyutun ancak biraz küçüldüğünü gördü. Bu bir başarısızlık mıdır?",
+    "secenekler": [
+      "Hayır, arşiv ve JPEG mutlaka aynı dosya türüdür",
+      "Evet, her ZIP dosyası boyutu en az yarıya indirmelidir",
+      "Hayır, önceden sıkıştırılmış dosyalar yine az küçülebilir ve tek paket oluşmuştur",
+      "Evet, arşivde JPEG bulunmaması gerekir"
+    ],
+    "dogru": 2,
+    "aciklama": "Paketleme, boyut kazancından bağımsız bir yarar sağlar. JPEG zaten kayıplı sıkıştırma kullanır."
+  },
+  {
+    "soru": "I. Bir kayıtta «parca.wav» adının nokta sonrasını okuyorsun.\nII. Çöp kutusundaki doğru çizim, yanlışlıkla silindiği klasöre geri geliyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Uzantı. II — Geri yükleme.",
+      "I — Silme. II — Geri yükleme.",
+      "I — Uzantı. II — Klasör.",
+      "I — Geri yükleme. II — Uzantı."
+    ],
+    "dogru": 0,
+    "aciklama": "I. WAV ses türünü işaret eden uzantıdır. II. Yazı yeniden kullanılabilir konuma gelir."
+  },
+  {
+    "soru": "I. «adsiz.png» dosyasını «afis.png» yapıyorsun.\nII. Bağlantıda sınıf arkadaşlarına görüntüleme, öğretmene düzenleme hakkı veriliyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Silme. II — Yedekleme.",
+      "I — Yedekleme. II — Erişim izni.",
+      "I — Yeniden adlandırma. II — Taşıma.",
+      "I — Yeniden adlandırma. II — Erişim izni."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Dosyanın yalnız adı değişir. II. Aynı dosyada farklı kişilere farklı izin atanabilir."
+  },
+  {
+    "soru": "I. Sunum hem sınıf klasöründe kalıyor hem öğretmene ayrılan klasöre ekleniyor.\nII. Öğrenci son proje kopyasını okulun izin verdiği ayrı depoda saklıyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Kopyalama. II — Silme.",
+      "I — Kopyalama. II — Yedekleme.",
+      "I — Yedekleme. II — Klasör.",
+      "I — Klasör yolu. II — Yedekleme."
+    ],
+    "dogru": 1,
+    "aciklama": "I. İki konumda da dosya kalmıştır. II. Asıl dosya erişilemezse ikincisiyle devam edilebilir."
+  },
+  {
+    "soru": "I. «İndirilenler»deki çizim oradan alınarak sınıf klasörüne konuyor.\nII. Bağlantıda sınıf arkadaşlarına görüntüleme, öğretmene düzenleme hakkı veriliyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Taşıma. II — Erişim izni.",
+      "I — Erişim izni. II — Taşıma.",
+      "I — Uzantı. II — Erişim izni.",
+      "I — Taşıma. II — Kopyalama."
+    ],
+    "dogru": 0,
+    "aciklama": "I. İşten sonra dosya artık eski konumunda değildir. II. Aynı dosyada farklı kişilere farklı izin atanabilir."
+  },
+  {
+    "soru": "I. Bir öğrenci deneme amacıyla hazırladığı boş kopyayı kaldırıyor.\nII. Çizim aracı projeyi JPEG biçiminde dışa aktarıyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Uzantı. II — Dosya dönüştürme.",
+      "I — Silme. II — Yedekleme.",
+      "I — Erişim izni. II — Uzantı.",
+      "I — Silme. II — Dosya dönüştürme."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Dosya kullanılan konumdan çıkar, geri alma koşulu değişebilir. II. İçerik biçimi uygun dışa aktarmayla değişmiştir."
+  },
+  {
+    "soru": "I. Çöp kutusundaki doğru çizim, yanlışlıkla silindiği klasöre geri geliyor.\nII. On metin tek bir ZIP olarak teslim ediliyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Geri yükleme. II — Sıkıştırılmış arşiv.",
+      "I — Yeniden adlandırma. II — Sıkıştırılmış arşiv.",
+      "I — Sıkıştırılmış arşiv. II — Yedekleme.",
+      "I — Geri yükleme. II — Taşıma."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Yazı yeniden kullanılabilir konuma gelir. II. Tek paket hazırlamak taşımayı kolaylaştırır."
+  },
+  {
+    "soru": "I. Öğrenci son proje kopyasını okulun izin verdiği ayrı depoda saklıyor.\nII. Çizim aracı projeyi JPEG biçiminde dışa aktarıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Yedekleme. II — Dosya dönüştürme.",
+      "I — Arşivden çıkarma. II — Dosya dönüştürme.",
+      "I — Yedekleme. II — Sıkıştırılmış arşiv.",
+      "I — Dosya dönüştürme. II — Yedekleme."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Asıl dosya erişilemezse ikincisiyle devam edilebilir. II. İçerik biçimi uygun dışa aktarmayla değişmiştir."
+  },
+  {
+    "soru": "I. Sınıf okul hesabındaki belgeyi izinli iki cihazdan açıyor.\nII. Öğrenci «Okul &gt; Bilişim &gt; Çizimler» konumuna gidiyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Arşivden çıkarma. II — Geri yükleme.",
+      "I — Bulut depolama. II — Silme.",
+      "I — Bulut depolama. II — Klasör yolu.",
+      "I — Geri yükleme. II — Klasör yolu."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Dosya ağ üzerinden hizmette saklanır. II. Sıra üst klasörden alt klasöre giden yolu gösterir."
+  },
+  {
+    "soru": "I. Bağlantıda sınıf arkadaşlarına görüntüleme, öğretmene düzenleme hakkı veriliyor.\nII. Öğrenci diskte tek bir çizim belgesi açıyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Silme. II — Dosya.",
+      "I — Dosya. II — Yedekleme.",
+      "I — Erişim izni. II — Dosya.",
+      "I — Erişim izni. II — Sıkıştırılmış arşiv."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Aynı dosyada farklı kişilere farklı izin atanabilir. II. Çizim dosya olarak saklanan veridir."
+  },
+  {
+    "soru": "I. On metin tek bir ZIP olarak teslim ediliyor.\nII. Öğrenci «Okul &gt; Bilişim &gt; Çizimler» konumuna gidiyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Sıkıştırılmış arşiv. II — Klasör yolu.",
+      "I — Bulut depolama. II — Klasör yolu.",
+      "I — Sıkıştırılmış arşiv. II — Erişim izni.",
+      "I — Klasör yolu. II — Sıkıştırılmış arşiv."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Tek paket hazırlamak taşımayı kolaylaştırır. II. Sıra üst klasörden alt klasöre giden yolu gösterir."
+  },
+  {
+    "soru": "I. Öğrenci öğretmenin verdiği ZIP’in içindekileri ayrı bir çalışma klasörüne açıyor.\nII. Sunum hem sınıf klasöründe kalıyor hem öğretmene ayrılan klasöre ekleniyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Dosya. II — Kopyalama.",
+      "I — Arşivden çıkarma. II — Kopyalama.",
+      "I — Bulut depolama. II — Dosya.",
+      "I — Arşivden çıkarma. II — Klasör yolu."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Paketin içindeki dosyalar yeniden ayrı kullanılabilir. II. İki konumda da dosya kalmıştır."
+  },
+  {
+    "soru": "I. Çizim aracı projeyi JPEG biçiminde dışa aktarıyor.\nII. Bir kayıtta «parca.wav» adının nokta sonrasını okuyorsun.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Dosya dönüştürme. II — Arşivden çıkarma.",
+      "I — Uzantı. II — Klasör.",
+      "I — Dosya dönüştürme. II — Uzantı.",
+      "I — Bulut depolama. II — Uzantı."
+    ],
+    "dogru": 2,
+    "aciklama": "I. İçerik biçimi uygun dışa aktarmayla değişmiştir. II. WAV ses türünü işaret eden uzantıdır."
+  },
+  {
+    "soru": "Ödev hem «Taslak» hem «Teslim» konumunda kalacak.\nHangi işlem uygundur?",
+    "secenekler": [
+      "Taşıma",
+      "Silme",
+      "Yeniden adlandırma",
+      "Kopyalama"
+    ],
+    "dogru": 3,
+    "aciklama": "İlk dosya dururken diğer yere ayrı örnek eklenmelidir."
+  },
+  {
+    "soru": "Ödev şu an yalnız «Taslak» konumunda.\nYalnız «Teslim» konumunda kalması istenirse hangi işlem uygundur?",
+    "secenekler": [
+      "Kopyalama",
+      "Yedekleme",
+      "Taşıma",
+      "Geri yükleme"
+    ],
+    "dogru": 2,
+    "aciklama": "Taşıma eski dosyayı eski konumda bırakmaz."
+  },
+  {
+    "soru": "Dört resim ZIP olarak geldi. Dosya uzantılarının içeriği aynen açılmalı.\nGüvenilir paketi çalışma klasörüne almak için ne gerekir?",
+    "secenekler": [
+      "Dosya dönüştürme",
+      "Arşivden çıkarma",
+      "Yeniden adlandırma",
+      "Silme"
+    ],
+    "dogru": 1,
+    "aciklama": "Arşivden çıkarma, paket içindeki ayrı dosyaları hedef konuma alır."
+  },
+  {
+    "soru": "Dört resim ZIP olarak geldi. Dosya uzantılarının içeriği aynen açılmalı.\nPaketin her zaman daha küçük olacağını niçin söyleyemezsin?",
+    "secenekler": [
+      "Bazı resimler önceden sıkıştırılmıştır",
+      "Uzantı her zaman gizlenir",
+      "Klasörler sadece ad içerir",
+      "Öğretmenin izni boyutu değiştirir"
+    ],
+    "dogru": 0,
+    "aciklama": "Zaten sıkıştırılmış veri yeniden çok az küçülebilir."
+  },
+  {
+    "soru": "Öğretmen salt okunur bağlantı gönderdi. Öğrencinin kendi düzenlenebilir kopyası gerekiyor.\nBağlantının ayarını hangi kavram açıklar?",
+    "secenekler": [
+      "Erişim izni",
+      "Sıkıştırılmış arşiv",
+      "Uzantı",
+      "Bulut depolama"
+    ],
+    "dogru": 0,
+    "aciklama": "Görüntülemek ile dosyayı değiştirmek ayrı izinlerdir."
+  },
+  {
+    "soru": "Öğretmen salt okunur bağlantı gönderdi. Öğrencinin kendi düzenlenebilir kopyası gerekiyor.\nÖğretmen izin verdiyse hangi işlem şablonu korur?",
+    "secenekler": [
+      "Asıl dosyanın adını değiştirmek",
+      "Asıl dosyayı silmek",
+      "Kopya üzerinde çalışmak",
+      "Şablonu arşivden çıkarmadan düzenlemek"
+    ],
+    "dogru": 2,
+    "aciklama": "Ayrı kopya değişiklikleri asıldan ayırır."
+  },
+  {
+    "soru": "Bir aygıt çevrim içi eşitlemede yanlış silmeyi diğerine de yansıttı.\nHangi önlem bu durumda farklı güvence sağlar?",
+    "secenekler": [
+      "Erişim izni",
+      "Yedekleme",
+      "Bulut depolama",
+      "Taşıma"
+    ],
+    "dogru": 1,
+    "aciklama": "Eşitlemeden ayrı bir kopya kaybı geri alabilmeye yardım eder."
+  },
+  {
+    "soru": "Bir aygıt çevrim içi eşitlemede yanlış silmeyi diğerine de yansıttı.\nÇöp kutusundaki sağlam kopyadan dosyayı getirirsen hangi işlem olur?",
+    "secenekler": [
+      "Sıkıştırılmış arşiv",
+      "Taşıma",
+      "Geri yükleme",
+      "Yeniden adlandırma"
+    ],
+    "dogru": 2,
+    "aciklama": "Silinmiş dosyayı çalışma yerine geri getirmek geri yüklemedir."
+  },
+  {
+    "soru": "«resim.png» adı «resim.jpg» oldu ama program hâlâ PNG olarak görüyor.\nBu durumun nedeni nedir?",
+    "secenekler": [
+      "Ad değişti ama iç biçim değişmedi",
+      "Resim sıkıştırılmış arşiv oldu",
+      "Görüntü biçimini yalnız klasör belirler",
+      "İkinci bir dosya oluşturuldu"
+    ],
+    "dogru": 0,
+    "aciklama": "Yeniden adlandırma biçim dönüşümü değildir."
+  },
+  {
+    "soru": "«resim.png» adı «resim.jpg» oldu ama program hâlâ PNG olarak görüyor.\nGerçek JPEG çıktısı için ne gerekir?",
+    "secenekler": [
+      "Erişim izni",
+      "Geri yükleme",
+      "Yeniden adlandırma",
+      "Dosya dönüştürme"
+    ],
+    "dogru": 3,
+    "aciklama": "Dışa aktarma aracı dosyayı hedef biçimde kodlar."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

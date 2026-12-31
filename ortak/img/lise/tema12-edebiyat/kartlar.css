@@ -1,0 +1,5 @@
+/* Only existing grade-12 edebiyat theme cards. */
+.sk-izgara .sk.sk-lise12-edebiyat-tema { --tema12-w:min(46cqw,172.5px); }
+.sk-izgara .sk.sk-lise12-edebiyat-tema .sk-yazi { max-width:calc(100cqw - var(--tema12-w) - 80px); }
+.sk-izgara .sk.sk-lise12-edebiyat-tema .sk-simge > .sk-tema12-resim { width:var(--tema12-w);max-width:none;height:147.2px;max-height:none;right:50px;object-fit:contain;border-radius:0;transform:none;filter:none;mix-blend-mode:normal; }
+@container(max-width:360px){.sk-izgara .sk.sk-lise12-edebiyat-tema { --tema12-w:min(41.4cqw,172.5px); }}

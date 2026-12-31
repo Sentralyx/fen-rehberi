@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Denklem Çözme – KPSS Matematik | Us Ders</title>
+  <meta name="description" content="KPSS Matematik denklem çözme konu anlatımı: birinci dereceden bir bilinmeyenli denklemler, kesirli denklemler, iki bilinmeyenli denklem sistemleri, yok etme ve yerine koyma yöntemleri, ikinci dereceden denklemler ve özdeşlik. Özet ve 15 soruluk çözümlü test.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" type="image/png" href="/ortak/img/favicon.png">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="canonical" href="https://fen.sentralyx.com/kpss/genel-yetenek/matematik/denklem-cozme/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Us Ders">
+  <meta property="og:title" content="Denklem Çözme – KPSS Matematik | Us Ders">
+  <meta property="og:description" content="KPSS Matematik denklem çözme konu anlatımı: birinci dereceden bir bilinmeyenli denklemler, kesirli denklemler, iki bilinmeyenli denklem sistemleri, yok etme ve yerine koyma yöntemleri, ikinci dereceden denklemler ve özdeşlik. Özet ve 15 soruluk çözümlü test.">
+  <meta property="og:url" content="https://fen.sentralyx.com/kpss/genel-yetenek/matematik/denklem-cozme/">
+  <meta property="og:image" content="https://fen.sentralyx.com/ortak/img/usders-logo.png">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="133">
+  <meta name="twitter:card" content="summary">
+</head>
+<body class="y-konu y-canli y-yetiskin" style="--d:#6d28d9;--da:#f1ebfd">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+        <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>KPSS · Matematik</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a class="aktif" aria-current="true" href="/kpss/">KPSS</a></div>
+          <p>KPSS dersi</p>
+          <div class="p-ders"><a href="/kpss/genel-yetenek/turkce/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a class="aktif" aria-current="true" href="/kpss/genel-yetenek/matematik/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/kpss/genel-kultur/tarih/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>Tarih</span></a><a href="/kpss/genel-kultur/cografya/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Coğrafya</span></a><a href="/kpss/genel-kultur/vatandaslik/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M4 7h16M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 0 6 0z"/></svg><span>Vatandaşlık</span></a><a href="/kpss/egitim-bilimleri/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg><span>Eğitim Bilimleri</span></a><a href="/kpss/oabt-fen/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>ÖABT Fen</span></a></div>
+        </nav>
+      </details>
+      <button class="ara-dugme" type="button" aria-label="Sitede ara" title="Sitede ara"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Ara</span></button>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/kpss/genel-yetenek/matematik/">‹ KPSS Matematik</a>
+      <div class="ybas-satir"><span class="ders-sim"><img src="/ortak/img/kpss/konu/denklem-cozme-3d.webp" width="44" height="44" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:inherit" decoding="async"></span><h1 data-yer="KPSS Matematik">Denklem Çözme</h1></div>
+      <p>Birinci dereceden denklemlerden denklem sistemlerine ve ikinci dereceden denklemlere adım adım çözüm yöntemleri.</p>
+      <div class="ybas-alt"><span>16 dk okuma</span><a href="#test-bolumu">15 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="birinci">Birinci Dereceden Bir Bilinmeyenli Denklemler</h2>
+
+        <p>ax + b = 0 (a ≠ 0) biçimindeki denklemlerdir. Bilinmeyenler bir tarafa, sayılar diğer tarafa toplanır.</p>
+        <ul>
+          <li>3x − 7 = 11 → 3x = 18 → <strong>x = 6</strong></li>
+          <li>2(x + 3) = 5x − 9 → 2x + 6 = 5x − 9 → 15 = 3x → <strong>x = 5</strong></li>
+          <li>4(x − 1) − 2(x + 1) = 0 → 2x − 6 = 0 → <strong>x = 3</strong></li>
+        </ul>
+        <figure class="sekil"><svg viewBox="0 0 340 232" role="img" aria-label="Birinci dereceden denklem çözme adımları" style="max-width:420px;margin:0 auto" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="8" width="300" height="49" rx="8" fill="#eaf2ff" stroke="#3b6fc9" stroke-width="1.5"/><text x="170.0" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Parantezleri aç</text><text x="170.0" y="45" text-anchor="middle" font-size="13" fill="#1e293b">2(x + 3) = 5x − 9 → 2x + 6 = 5x − 9</text><line x1="170" y1="57" x2="170" y2="79" stroke="#475569" stroke-width="2"/><path d="M165 74 L170 82 L175 74 Z" fill="#475569"/><rect x="20" y="83" width="300" height="66" rx="8" fill="#e9f7ef" stroke="#2e8b57" stroke-width="1.5"/><text x="170.0" y="103" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Bilinmeyenleri ve sayıları ayır</text><text x="170.0" y="120" text-anchor="middle" font-size="13" fill="#1e293b">Bilinmeyenler bir tarafa, sayılar</text><text x="170.0" y="137" text-anchor="middle" font-size="13" fill="#1e293b">diğer tarafa: 15 = 3x</text><line x1="170" y1="149" x2="170" y2="171" stroke="#475569" stroke-width="2"/><path d="M165 166 L170 174 L175 166 Z" fill="#475569"/><rect x="20" y="175" width="300" height="49" rx="8" fill="#fff4e0" stroke="#c27c0e" stroke-width="1.5"/><text x="170.0" y="195" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Katsayıya böl</text><text x="170.0" y="212" text-anchor="middle" font-size="13" fill="#1e293b">x = 5</text></svg><figcaption>Birinci dereceden denklem: parantez açılır, terimler ayrılır, katsayıya bölünür.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kesirli">Kesirli Denklemler</h2>
+
+        <p>Paydalar eşitlenir veya her iki taraf paydaların EKOK'u ile çarpılarak paydalardan kurtulunur.</p>
+        <ul>
+          <li>x/3 + x/6 = 5 → (2x + x)/6 = 5 → 3x = 30 → <strong>x = 10</strong></li>
+          <li>(x − 1)/2 = (x + 2)/5 → 5(x − 1) = 2(x + 2) → 3x = 9 → <strong>x = 3</strong></li>
+          <li>1/x + 1/(2x) = 3/4 → 3/(2x) = 3/4 → 2x = 4 → <strong>x = 2</strong> (paydayı sıfır yapan değerler çözüm olamaz)</li>
+        </ul>
+        <div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;x/4 + x/6 = 10 denkleminin çözümü kaçtır?&quot;, &quot;secenekler&quot;: [&quot;12&quot;, &quot;20&quot;, &quot;24&quot;, &quot;120&quot;], &quot;dogru&quot;: 2, &quot;aciklama&quot;: &quot;Paydalar eşitlenir: (3x + 2x) / 12 = 10 → 5x = 120 → x = 24. EKOK olan 12 çözüm değildir; 120 ise 5x&#x27;in değeridir.&quot;}"></div>
+
+        <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sistem">İki Bilinmeyenli Denklem Sistemleri</h2>
+
+        <div class="kavramlar">
+          <div class="kavram"><b>Yok etme yöntemi</b><span>Denklemler taraf tarafa toplanarak veya çıkarılarak bir bilinmeyen yok edilir: x + y = 10 ve x − y = 4 → toplanınca 2x = 14 → x = 7, y = 3.</span></div>
+          <div class="kavram"><b>Yerine koyma yöntemi</b><span>Bir denklemden bilinmeyenlerden biri çekilip diğerine yazılır: x − y = −1 → x = y − 1; 2x + 3y = 13 → 2(y − 1) + 3y = 13 → 5y = 15 → y = 3, x = 2.</span></div>
+        </div>
+        <div class="tablo-kap"><table>
+          <tr><th>Yöntem</th><th>Nasıl yapılır?</th><th>Sayfadaki örnek</th></tr>
+          <tr><td>Yok etme</td><td>Denklemler taraf tarafa toplanarak veya çıkarılarak bir bilinmeyen yok edilir</td><td>x + y = 10 ve x − y = 4 → 2x = 14 → x = 7, y = 3</td></tr>
+          <tr><td>Yerine koyma</td><td>Bir denklemden bilinmeyenlerden biri çekilip diğerine yazılır</td><td>x − y = −1 → x = y − 1; 2(y − 1) + 3y = 13 → y = 3, x = 2</td></tr>
+        </table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="ikinci">İkinci Dereceden Denklemler</h2>
+
+        <p>ax² + bx + c = 0 (a ≠ 0) biçimindeki denklemlerdir. KPSS'de genellikle çarpanlara ayırma ile çözülür.</p>
+        <ul>
+          <li>x² − 5x + 6 = 0 → (x − 2)(x − 3) = 0 → x = 2 veya x = 3</li>
+          <li>x² − 16 = 0 → (x − 4)(x + 4) = 0 → x = 4 veya x = −4</li>
+          <li>x² = 3x → x² − 3x = 0 → x(x − 3) = 0 → x = 0 veya x = 3 (her iki taraf x'e bölünürse x = 0 kökü kaybedilir!)</li>
+        </ul>
+        <div class="formul">Kökler toplamı = −b/a &nbsp;&nbsp;&nbsp; Kökler çarpımı = c/a</div>
+        <p class="kutu kutu-ornek"><strong>Ne değişir?</strong> Denklemin iki tarafı x'e bölünürse x = 0 kökü kaybolur: x² = 3x için x² − 3x = 0 → x(x − 3) = 0 yazılırsa hem x = 0 hem x = 3 bulunur.</p>
+        <div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;x² − 9x + 20 = 0 denkleminin köklerinin çarpımı ile toplamının farkı (çarpım − toplam) kaçtır?&quot;, &quot;secenekler&quot;: [&quot;−11&quot;, &quot;29&quot;, &quot;180&quot;, &quot;11&quot;], &quot;dogru&quot;: 3, &quot;aciklama&quot;: &quot;Kökler toplamı −b/a = 9, kökler çarpımı c/a = 20. Çarpım − toplam = 20 − 9 = 11.&quot;}"></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="ozel">Özel Durumlar</h2>
+
+        <ul>
+          <li><strong>Özdeşlik:</strong> Denklem her x değeri için sağlanıyorsa iki taraftaki katsayılar eşittir: ax + 3 = 2x + b her x için doğruysa a = 2, b = 3.</li>
+          <li><strong>Çözümsüz denklem:</strong> 3x + 2 = 3x + 5 → 2 = 5 (çelişki); çözüm kümesi <strong>boş küme</strong>dir.</li>
+          <li><strong>Sonsuz çözüm:</strong> 2x + 4 = 2(x + 2) her x için doğrudur; çözüm kümesi tüm reel sayılardır.</li>
+        </ul>
+        <p class="kutu kutu-dikkat"><strong>Ayırt et:</strong> Çözümsüz denklem çelişkiye varır (3x + 2 = 3x + 5 → 2 = 5); sonsuz çözümlü denklem her x için doğrudur (2x + 4 = 2(x + 2)); özdeşlik isteniyorsa iki taraftaki katsayılar eşitlenir.</p>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Birinci dereceden denklemlerde bilinmeyenler bir tarafa, sayılar diğer tarafa toplanır.</li>
+            <li>Kesirli denklemlerde paydalar EKOK ile çarpılarak kaldırılır; paydayı sıfır yapan değer çözüm olamaz.</li>
+            <li>Denklem sistemleri yok etme veya yerine koyma yöntemiyle çözülür.</li>
+            <li>İkinci dereceden denklemler çarpanlara ayrılarak çözülür; kökler toplamı −b/a, çarpımı c/a'dır.</li>
+            <li>Bir tarafı x'e bölmek x = 0 kökünü kaybettirebilir.</li>
+            <li>Her x için doğru olan denklemde katsayılar eşittir; çelişkili denklemin çözüm kümesi boştur.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>7 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#birinci">Birinci dereceden denklemler</a></li>
+            <li><a href="#kesirli">Kesirli denklemler</a></li>
+            <li><a href="#sistem">Denklem sistemleri</a></li>
+            <li><a href="#ikinci">İkinci dereceden denklemler</a></li>
+            <li><a href="#ozel">Özel durumlar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 15 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+        <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+      </aside>
+    </div>
+
+    <nav class="unite-gecis" aria-label="Konular arası geçiş">
+      <a class="gecis-onceki" href="/kpss/genel-yetenek/matematik/carpanlara-ayirma-oran-oranti/"><small>← Önceki konu</small>🧮 Çarpanlara Ayırma ve Oran-Orantı</a>
+      <a class="gecis-sonraki" href="/kpss/genel-yetenek/matematik/sayi-ve-kesir-problemleri/"><small>Sonraki konu →</small>📘 Sayı ve Kesir Problemleri</a>
+    </nav>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+          <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Us Ders</span>
+      <span>Öğrenmenin Her Aşamasında Yanındayız</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_SORULARI = [
+  {
+    "soru": "3x − 7 = 11 denkleminin çözümü kaçtır?",
+    "secenekler": [
+      "4",
+      "18",
+      "6",
+      "3",
+      "5"
+    ],
+    "dogru": 2,
+    "aciklama": "3x = 18 → x = 6."
+  },
+  {
+    "soru": "2(x + 3) = 5x − 9 denkleminin çözümü kaçtır?",
+    "secenekler": [
+      "3",
+      "5",
+      "1",
+      "15",
+      "−5"
+    ],
+    "dogru": 1,
+    "aciklama": "2x + 6 = 5x − 9 → 15 = 3x → x = 5."
+  },
+  {
+    "soru": "x/3 + x/6 = 5 denkleminin çözümü kaçtır?",
+    "secenekler": [
+      "15",
+      "5",
+      "30",
+      "9",
+      "10"
+    ],
+    "dogru": 4,
+    "aciklama": "(2x + x)/6 = 5 → 3x = 30 → x = 10."
+  },
+  {
+    "soru": "(x − 1)/2 = (x + 2)/5 denkleminin çözümü kaçtır?",
+    "secenekler": [
+      "3",
+      "1",
+      "2",
+      "−3",
+      "9"
+    ],
+    "dogru": 0,
+    "aciklama": "5(x − 1) = 2(x + 2) → 5x − 5 = 2x + 4 → 3x = 9 → x = 3."
+  },
+  {
+    "soru": "x + y = 10 ve x − y = 4 olduğuna göre x · y kaçtır?",
+    "secenekler": [
+      "24",
+      "40",
+      "16",
+      "21",
+      "28"
+    ],
+    "dogru": 3,
+    "aciklama": "Taraf tarafa toplanırsa 2x = 14 → x = 7, y = 3; x · y = 21."
+  },
+  {
+    "soru": "2x + 3y = 13 ve x − y = −1 olduğuna göre x kaçtır?",
+    "secenekler": [
+      "3",
+      "1",
+      "4",
+      "−1",
+      "2"
+    ],
+    "dogru": 4,
+    "aciklama": "x = y − 1; 2(y − 1) + 3y = 13 → 5y = 15 → y = 3 → x = 2."
+  },
+  {
+    "soru": "x² − 5x + 6 = 0 denkleminin köklerinin toplamı kaçtır?",
+    "secenekler": [
+      "6",
+      "5",
+      "−5",
+      "1",
+      "−6"
+    ],
+    "dogru": 1,
+    "aciklama": "(x − 2)(x − 3) = 0 → kökler 2 ve 3; toplam 5 (−b/a = 5)."
+  },
+  {
+    "soru": "x² − 16 = 0 denkleminin pozitif kökü kaçtır?",
+    "secenekler": [
+      "8",
+      "2",
+      "16",
+      "4",
+      "32"
+    ],
+    "dogru": 3,
+    "aciklama": "x² = 16 → x = ±4; pozitif kök 4'tür."
+  },
+  {
+    "soru": "ax + 3 = 2x + b denklemi her x reel sayısı için sağlandığına göre a + b kaçtır?",
+    "secenekler": [
+      "5",
+      "6",
+      "1",
+      "3",
+      "2"
+    ],
+    "dogru": 0,
+    "aciklama": "Özdeşlikte katsayılar eşittir: a = 2, b = 3; a + b = 5."
+  },
+  {
+    "soru": "x² − 7x + 12 = 0 denkleminin köklerinin çarpımı kaçtır?",
+    "secenekler": [
+      "7",
+      "−7",
+      "12",
+      "−12",
+      "19"
+    ],
+    "dogru": 2,
+    "aciklama": "Kökler 3 ve 4'tür; çarpımları 12'dir (c/a = 12)."
+  },
+  {
+    "soru": "3x + 2 = 3x + 5 denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+    "secenekler": [
+      "{0}",
+      "{3}",
+      "Tüm reel sayılar",
+      "Boş küme",
+      "{1}"
+    ],
+    "dogru": 3,
+    "aciklama": "Sadeleştirince 2 = 5 çelişkisi elde edilir; çözüm kümesi boş kümedir."
+  },
+  {
+    "soru": "4(x − 1) − 2(x + 1) = 0 denkleminin çözümü kaçtır?",
+    "secenekler": [
+      "1",
+      "2",
+      "3",
+      "−3",
+      "6"
+    ],
+    "dogru": 2,
+    "aciklama": "4x − 4 − 2x − 2 = 0 → 2x = 6 → x = 3."
+  },
+  {
+    "soru": "1/x + 1/(2x) = 3/4 denkleminin çözümü kaçtır?",
+    "secenekler": [
+      "2",
+      "4",
+      "1/2",
+      "3",
+      "6"
+    ],
+    "dogru": 0,
+    "aciklama": "3/(2x) = 3/4 → 2x = 4 → x = 2."
+  },
+  {
+    "soru": "x = 2y ve x + y = 18 olduğuna göre y kaçtır?",
+    "secenekler": [
+      "12",
+      "9",
+      "3",
+      "36",
+      "6"
+    ],
+    "dogru": 4,
+    "aciklama": "2y + y = 18 → 3y = 18 → y = 6."
+  },
+  {
+    "soru": "x² = 3x denklemini sağlayan x değerlerinin toplamı kaçtır?",
+    "secenekler": [
+      "0",
+      "3",
+      "6",
+      "9",
+      "−3"
+    ],
+    "dogru": 1,
+    "aciklama": "x² − 3x = 0 → x(x − 3) = 0 → x = 0 veya x = 3; toplam 3."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

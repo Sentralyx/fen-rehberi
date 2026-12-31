@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelime İşlemci Programlarına Giriş – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Us Ders</title>
+  <meta name="description" content="Kelime işlemcide yapısal başlık, liste, metin seçme, hizalama, arama ve kayıt görevlerini ayırt et.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" type="image/png" href="/ortak/img/favicon.png">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="canonical" href="https://fen.sentralyx.com/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/kelime-islemciye-giris/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Us Ders">
+  <meta property="og:title" content="Kelime İşlemci Programlarına Giriş – 5. Sınıf Bilişim Teknolojileri ve Yazılım | Us Ders">
+  <meta property="og:description" content="Kelime işlemcide yapısal başlık, liste, metin seçme, hizalama, arama ve kayıt görevlerini ayırt et.">
+  <meta property="og:url" content="https://fen.sentralyx.com/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/kelime-islemciye-giris/">
+  <meta property="og:image" content="https://fen.sentralyx.com/ortak/img/usders-logo.png">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="133">
+  <meta name="twitter:card" content="summary">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+        <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>5. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/5-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/5-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/5-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/5-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/5-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+      <button class="ara-dugme" type="button" aria-label="Sitede ara" title="Sitede ara"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Ara</span></button>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">‹ 5. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <img class="kapak-simge" src="/ortak/img/ortaokul/kapak-simge/5/bilisim-teknolojileri-ve-yazilim/5-bilisim-teknolojileri-ve-yazilim-kelime-islemciye-giris-3d.webp" width="72" height="72" alt="" loading="lazy">
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="5. Sınıf Bilişim Teknolojileri ve Yazılım">Kelime İşlemci Programlarına Giriş</h1></div>
+      <p>Kelime işlemcide yapısal başlık, liste, metin seçme, hizalama, arama ve kayıt görevlerini ayırt et.</p>
+      <div class="ybas-alt"><span>7 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Kelime işlemci, başlık, paragraf, liste ve tablo gibi bölümlerden oluşan metin belgelerini yazıp düzenlediğin programdır. Basit bir metin düzenleyici kısa not almak için yeterli olabilir. Bir sınıf bülteni veya gezi raporu hazırlıyorsan ortak başlık stilleri, sayfa ayarı, resim ve tablo ekleme gibi özellikleri olan kelime işlemci daha uygundur. Okulun izinli ve cihazda çalışabilen seçeneğini kullan; bağlantı, dosyanın başka programda açılabilirliği ve erişim iznini düşün.</p><p>Belge alanı sayfayı, araç çubuğu sık kullanılan işlemleri, dosya menüsü açma ve kaydetmeyi gösterir. İmleç, yazdığın yerin konumunu işaretler. Seçim, değişikliğin uygulanacağı metni belirtir. Bir başlığı yalnız elle büyütmek yerine başlık stili vermek belge düzenine yardımcı olur. Sıralı listede sıra önemlidir; maddeli liste benzer öğeleri bir arada gösterebilir. Uzun metni elle boşlukla hizalamaya çalışma; hizalama, paragraf aralığı veya tablo araçlarını seç.</p><p>Kaydet mevcut belgeyi günceller; farklı kaydet yeni konum, ad veya biçimde bir kopya üretmeye yarar. Geri al son düzenlemeyi tersine çevirebilir. Bul ve değiştir çok sayıda geçen bir terimi düzenlemeye yardım eder, fakat tüm değişiklikleri körlemesine uygulamak başka sözcükleri bozabilir. Yazım denetimi öneri verir; doğru özel adları ve anlamı sen kontrol edersin.</p><p>Kendi yazdığımız metin ile YZ destekli metni aynı amaç ve okuyucu için karşılaştırırız. İçerikte doğruluk ve konuyla ilgiyi; biçimde başlık, paragraf ve liste düzenini; özgünlükte kendi örneklerimizin bulunmasını ve alınan yardımın açıkça belirtilmesini inceleriz. YZ çıktısı kendiliğinden doğru veya özgün kabul edilmez. Aracın yararı, metni üretme hızı kadar yanlışları bulma ve düzeltme emeğiyle de değerlendirilir.</p><p>YZ uygulamasını öğretmen seçer: güncel yaş sınırını, sınıfta kullanım iznini, veri saklama koşullarını ve ücretsiz erişimi önceden kontrol eder. Koşullar öğrenci katılımına izin vermiyorsa öğrenci aracı kullanmaz; öğretmen yalnız kendi kullanımına izin verilen ortamda gösterim yapar. Öğrenci kişisel hesap açmaz, ücret ödemez, öğretmenin şifresini kullanmaz. İsteme ad, okul, adres, fotoğraf, ses, öğrenci çalışması veya başka kişisel veri eklenmez. Yalnız kurgusal ve kişisel veri içermeyen içerik kullanılır. Uygun canlı ortam yoksa öğretmen, aynı güvenlik koşullarıyla önceden ürettiği gerçek YZ çıktısını, araç adı, tarih ve istemiyle sunar; öğrenci bu dosyayı yerel programda düzenler. Kâğıt taslağı tek başına dijital üretim sayılmaz; güvenli araç sağlanamayan uygulama aşaması tamamlandı diye işaretlenmez.</p><h3>Kaydet, farklı kaydet ve geri al</h3><p>Kelime işlemcide sık kullanılan işlemler benzer görünür ama farklı iş yapar. Hangisinin ne zaman kullanılacağını bilirsen belgeni kaybetmezsin.</p><div class="tablo-kap"><table><caption>Sık kullanılan işlemler</caption><thead><tr><th scope="col">İşlem</th><th scope="col">Ne yapar?</th><th scope="col">Dikkat et</th></tr></thead><tbody><tr><th scope="row">Kaydet</th><td>Açık belgeyi günceller.</td><td>Aynı dosyanın üzerine yazar.</td></tr><tr><th scope="row">Farklı kaydet</th><td>Yeni ad, konum ya da biçimde kopya üretir.</td><td>Asıl dosya değişmeden kalır.</td></tr><tr><th scope="row">Geri al</th><td>Son düzenlemeyi tersine çevirir.</td><td>Her işlem geri alınmayabilir.</td></tr><tr><th scope="row">Bul ve değiştir</th><td>Çok geçen bir sözcüğü topluca düzeltir.</td><td>Başka sözcükleri de bozabilir; tek tek kontrol et.</td></tr></tbody></table></div><p class="kutu kutu-ornek"><strong>Başlık için stil kullan:</strong> Bir başlığı yalnız harflerini büyüterek yapmak yerine başlık stili ver. Böylece bütün başlıklar aynı görünür ve belge düzenli olur. Aynı şekilde sıralı liste ve tablo araçları da elle boşluk bırakmaktan daha doğrudur.</p><p class="kutu kutu-dikkat"><strong>Unutma:</strong> Uzun boşluk dizileriyle görünüşü düzeltmeye çalışma. Yazım denetimi öneri verir; özel adların ve anlamın doğruluğunu sen kontrol edersin.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir öğrenci raporunun asıl dosyasını değiştirmeden yeni adla bir kopya oluşturmak istiyor. Hangi işlemi kullanmalıdır?&quot;, &quot;secenekler&quot;: [&quot;Farklı kaydet&quot;, &quot;Geri al&quot;, &quot;Bul ve değiştir&quot;, &quot;Yazım denetimi&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;Farklı kaydet, yeni ad, konum ya da biçimde kopya üretir. Asıl dosya aynen kalır.&quot;}"></div><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir belgede başlıkların hepsi aynı görünsün istiyorsun. En doğru yol hangisidir?&quot;, &quot;secenekler&quot;: [&quot;Her başlığa başlık stili vermek&quot;, &quot;Başlıkların önüne boşluk eklemek&quot;, &quot;Başlıkları elle büyütmek&quot;, &quot;Başlıkları listeye çevirmek&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;Başlık stili tüm başlıkları aynı biçime getirir ve belge düzenini korur.&quot;}"></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure class="msekil"><img src="/ortak/img/5sinif-bty-tamamlama/kelime-islemciye-giris/ogretici-sema.svg" alt="Kelime işlemciyi tanı. Belge alanı: Metni yaz ve imleci gör. · Araç çubuğu: Biçim, liste ve öge ekleme. · Dosya menüsü: Aç, Kaydet, Farklı Kaydet. · Önizleme: Sayfanın bütününü incele." width="360" height="441" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;max-width:360px;margin:0 auto"><figcaption style="font-size:.9rem;line-height:1.5;margin-top:8px">Kelime işlemciyi tanı. Belge alanı: Metni yaz ve imleci gör. · Araç çubuğu: Biçim, liste ve öge ekleme. · Dosya menüsü: Aç, Kaydet, Farklı Kaydet. · Önizleme: Sayfanın bütününü incele.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<div class="tablo-kap"><table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Kelime işlemci</th><td>Biçim, başlık, tablo ve görsel içerebilen metin belgesi hazırlama aracı</td></tr><tr><th scope='row'>Belge alanı</th><td>Sayfanın yazılıp düzenlendiği ekran bölümü</td></tr><tr><th scope='row'>İmleç</th><td>Yazının ekleneceği konumu gösteren işaret</td></tr><tr><th scope='row'>Metin seçimi</th><td>Bir işlemin uygulanacağı sözcük veya paragrafı belirleme</td></tr><tr><th scope='row'>Araç çubuğu</th><td>Sık kullanılan yazı ve düzenleme işlemlerini gösteren komut alanı</td></tr><tr><th scope='row'>Dosya menüsü</th><td>Aç, yeni belge, kaydet ve dışa aktar gibi işlemlerin toplandığı yer</td></tr><tr><th scope='row'>Başlık stili</th><td>Bölüm başlığını yapısal olarak tanımlayan hazır biçim</td></tr><tr><th scope='row'>Numaralı liste</th><td>Sırası önemli maddeleri rakamlarla gösterme</td></tr><tr><th scope='row'>Maddeli liste</th><td>Sırası temel olmayan benzer öğeleri işaretlerle gruplama</td></tr><tr><th scope='row'>Paragraf hizalama</th><td>Yazıyı sol, sağ veya merkez gibi bir düzenle yerleştirme</td></tr><tr><th scope='row'>Geri alma</th><td>Yanlış bir düzenlemeyi önceki duruma döndürme</td></tr><tr><th scope='row'>Bul ve değiştir</th><td>Belgedeki belirli yazıyı arayıp yenisiyle değiştirme</td></tr><tr><th scope='row'>Yazım denetimi</th><td>Yazım için olası hata veya önerileri gösteren özellik</td></tr><tr><th scope='row'>Kaydet</th><td>Çalışılan belgenin değişikliklerini aynı dosyaya yazma</td></tr><tr><th scope='row'>Farklı kaydet</th><td>Belgeyi yeni ad, biçim veya konumda kayda alma</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Uygulama 1</h3><p>Bir başlık ve paragraf biçimlendir</p><ol><li>Yeni belge aç</li><li>Başlığa stil seç</li><li>Altına iki cümle ekle</li></ol><p><strong>Sonuç</strong> Başlık ve gövde ayrılır.</p><h3>Uygulama 2</h3><p>İki listeyi yan yana düşün</p><ol><li>Üç malzemeyi maddeli yaz</li><li>Üç uygulama adımını numaralı yaz</li><li>Sıra nedenini açıkla</li></ol><p><strong>Sonuç</strong> Malzeme listesi ile uygulanış sırası aynı görevi görmez.</p><h3>Uygulama 3</h3><p>Taslak kopyası oluştur</p><ol><li>Dosyayı aç</li><li>Farklı kaydet ile deneme adı ver</li><li>Taslak ve denemeyi ayrı bul</li></ol><p><strong>Sonuç</strong> Asıl belgeyi değiştirmeden deneme yapılabilir.</p><h3>Uygulama 4</h3><p>Kendi metninle YZ metnini karşılaştır ve düzenle</p><ol><li>“Kitapları korumak” konusunda arkadaşlarına yönelik bir başlık ve dört cümlelik kendi metnini yerel kelime işlemcide yaz; ilk sürümü sakla</li><li>Öğretmen gözetiminde izin verilen YZ aracına, kendi metnini yüklemeden “5. sınıf öğrencilerine kitapları koruma konusunda başlıklı dört cümlelik öneri metni yaz; kişi veya okul adı kullanma” istemini ver ve çıktıyı ayrı dosyaya al</li><li>İki metni içerik doğruluğu/konuyla ilgisi, başlık-paragraf biçimi ve kullanılan özgün örnekler bakımından karşılaştır; her başlığa iki metinden kanıt yaz</li><li>YZ önerilerini öğretmenin seçtiği kitap bakım yönergesiyle kontrol et; uygun olmayan öneriyi çıkar veya düzelt</li><li>Kendi metnini iyi bulduğun önerilerden yararlanarak yeniden yaz; başlık stilini ve paragraf düzenini uygula, hangi cümleyi neden değiştirdiğini ve YZ yardımını belirt</li><li>Son dosyayı kaydet; aracın bir avantajını, bir sınırlılığını ve kontrol/düzeltme emeğinin verimliliğe etkisini kendi çalışmandan örnekle açıkla</li></ol><p><strong>Sonuç</strong> Beklenen sonuç: öğrenci taslağı, kaynağı ve istemi belirtilen YZ metni, üç başlıklı karşılaştırma notu ve düzenlenmiş son metin. Kabul edilebilir değerlendirme: “YZ farklı öneri sundu; ama bir öneriyi kaynakla kontrol edip değiştirdim. Bu yüzden yalnız hızlı yazması yeterli değildi.” Değerlendirme ölçütleri: iki ayrı metin, içerik/biçim/özgünlük için kanıt, gerekçeli düzeltme, yardımın açıklanması, okunaklı kayıt ve kullanım sonrası avantaj/sınırlılık/verimlilik değerlendirmesi.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<h3>Problemi çöz</h3><p>Sınıf belgesi hazırlama aracı seç.</p><ol><li>Cihazı ve bağlantıyı kontrol et</li><li>Gerekli özellikleri yaz</li><li>Uygun programı seç</li><li>Kısa belge hazırlayıp kaydet</li></ol><details><summary>Örnek çözüm ve kontrol</summary><p>Bir kısa not için basit düzenleyici; tablo ve başlıklı rapor için kelime işlemci uygun olabilir.</p><p>Gerekli özellik, erişim ve seçim gerekçesi.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>İmleç ve metin seçimi farkını yaz.</p><details><summary>Örnek cevap ve ölçütler</summary><p>İmleç yeni yazının ekleneceği yer, seçim biçim veya değişiklikten etkilenen bölümdür.</p><p>İki işlev ayrı açıklanmalı.</p></details><p>Bir adın yazım denetimi uyarısı neden kesin hata değildir?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Program özel adı tanımayabilir. Adı doğru kaynaktan karşılaştırırım.</p><p>Programın sınırı ve doğruluk kontrolü.</p></details><p>Bir belgeyi kaydetmek ile başka adla kaydetmeyi karşılaştır.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Kaydet aynı dosyayı günceller. Farklı kaydet yeni ad veya konumda bir dosya oluşturabilir.</p><p>İki kayıt sonucu.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<p>Uzun boşluk dizileriyle görünüşü düzeltmeye çalışma. Düzeltme önerilerini anlamı kontrol ederek uygula.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/gorsel-duzenlemeye-giris/">Görsel Düzenleme Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/gorsel-icin-kurgu/">Görsel Tasarıma Yönelik Kurgu Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/gorsel-urun-gelistirme/">Görsel Ürün Geliştirme</a></li><li aria-current="page">Kelime İşlemci Programlarına Giriş</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/kelime-islemci-dosyasi/">Kelime İşlemci Dosyası Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/sunum-programlarina-giris/">Sunum Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/sunum-dosyasi-olusturma/">Sunum Dosyası Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/dijital-urun-tasarimi-ve-gelistirme-degerlendirme/">Dijital Ürün Tasarımı ve Geliştirme · Tema Değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/675">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 28–40</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Kelime işlemcide yapısal başlık, liste, metin seçme, hizalama, arama ve kayıt görevlerini ayırt et.</li>
+            <li>Uzun boşluk dizileriyle görünüşü düzeltmeye çalışma. Düzeltme önerilerini anlamı kontrol ederek uygula.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+          <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Us Ders</span>
+      <span>Öğrenmenin Her Aşamasında Yanındayız</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Biçim, başlık, tablo ve görsel içerebilen metin belgesi hazırlama aracı: Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Kelime işlemci",
+      "Yazım denetimi",
+      "Farklı kaydet",
+      "Belge alanı"
+    ],
+    "dogru": 0,
+    "aciklama": "Kelime işlemci, metin yazarken başlıkları, paragrafları, tabloları ve görselleri bir belge içinde düzenlemeye yarar. Örneğin resimli bir gezi raporu hazırlanabilir. Sunum programından farklı olarak çalışma, slaytlardan çok belge sayfaları üzerinden yürür."
+  },
+  {
+    "soru": "Sayfanın yazılıp düzenlendiği ekran bölümü: Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Araç çubuğu",
+      "Yazım denetimi",
+      "Belge alanı",
+      "Dosya menüsü"
+    ],
+    "dogru": 2,
+    "aciklama": "Sayfanın yazılıp düzenlendiği ekran bölümü. Düzenleme işlemi belge içeriğinin görüldüğü alanda yapılır."
+  },
+  {
+    "soru": "Yazının ekleneceği konumu gösteren işaret: Hangi terimle karşılanır?",
+    "secenekler": [
+      "İmleç",
+      "Belge alanı",
+      "Numaralı liste",
+      "Dosya menüsü"
+    ],
+    "dogru": 0,
+    "aciklama": "Yazının ekleneceği konumu gösteren işaret. Yeni karakterler konum işaretinin olduğu yerde görünür."
+  },
+  {
+    "soru": "Bir işlemin uygulanacağı sözcük veya paragrafı belirleme: Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Metin seçimi",
+      "Kelime işlemci",
+      "Dosya menüsü",
+      "İmleç"
+    ],
+    "dogru": 0,
+    "aciklama": "Bir işlemin uygulanacağı sözcük veya paragrafı belirleme. Seçim, sonraki işlemden etkilenecek metni sınırlar."
+  },
+  {
+    "soru": "Sık kullanılan yazı ve düzenleme işlemlerini gösteren komut alanı: Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "İmleç",
+      "Metin seçimi",
+      "Araç çubuğu",
+      "Kelime işlemci"
+    ],
+    "dogru": 2,
+    "aciklama": "Sık kullanılan yazı ve düzenleme işlemlerini gösteren komut alanı. Şerit biçimlendirme işlemlerine hızlı erişim sağlar."
+  },
+  {
+    "soru": "Aç, yeni belge, kaydet ve dışa aktar gibi işlemlerin toplandığı yer: Hangi terimle karşılanır?",
+    "secenekler": [
+      "Maddeli liste",
+      "İmleç",
+      "Belge alanı",
+      "Dosya menüsü"
+    ],
+    "dogru": 3,
+    "aciklama": "Aç, yeni belge, kaydet ve dışa aktar gibi işlemlerin toplandığı yer. Belge açma ve kaydetme dosya düzeyindeki işlemlerdir."
+  },
+  {
+    "soru": "Bölüm başlığını yapısal olarak tanımlayan hazır biçim: Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Dosya menüsü",
+      "İmleç",
+      "Bul ve değiştir",
+      "Başlık stili"
+    ],
+    "dogru": 3,
+    "aciklama": "Bölüm başlığını yapısal olarak tanımlayan hazır biçim. Ortak stil başlık düzeyini ve biçimini tutarlı tutar."
+  },
+  {
+    "soru": "Sırası önemli maddeleri rakamlarla gösterme: Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Başlık stili",
+      "Numaralı liste",
+      "Dosya menüsü",
+      "Maddeli liste"
+    ],
+    "dogru": 1,
+    "aciklama": "Sırası önemli maddeleri rakamlarla gösterme. Numaralar uygulanış sırasını görünür kılar."
+  },
+  {
+    "soru": "Sırası temel olmayan benzer öğeleri işaretlerle gruplama: Hangi terimle karşılanır?",
+    "secenekler": [
+      "Dosya menüsü",
+      "Maddeli liste",
+      "Geri alma",
+      "Kaydet"
+    ],
+    "dogru": 1,
+    "aciklama": "Sırası temel olmayan benzer öğeleri işaretlerle gruplama. Malzemelerin belirtilen sıra ile kullanılmaları gerekmiyor."
+  },
+  {
+    "soru": "Yazıyı sol, sağ veya merkez gibi bir düzenle yerleştirme: Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Başlık stili",
+      "Kaydet",
+      "Paragraf hizalama",
+      "Geri alma"
+    ],
+    "dogru": 2,
+    "aciklama": "Paragraf hizalama, satırların sayfada hangi kenara veya ortaya göre yerleşeceğini belirler. Örneğin başlığı ortalamak bu işlemdir. Yazının harflerini büyütmek ise yazı boyutunu değiştirir; hizalama değildir."
+  },
+  {
+    "soru": "Yanlış bir düzenlemeyi önceki duruma döndürme: Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Paragraf hizalama",
+      "Farklı kaydet",
+      "Numaralı liste",
+      "Geri alma"
+    ],
+    "dogru": 3,
+    "aciklama": "Yanlış bir düzenlemeyi önceki duruma döndürme. Son değişiklik tersine alınır."
+  },
+  {
+    "soru": "Belgedeki belirli yazıyı arayıp yenisiyle değiştirme: Hangi terimle karşılanır?",
+    "secenekler": [
+      "Kelime işlemci",
+      "Bul ve değiştir",
+      "Numaralı liste",
+      "Kaydet"
+    ],
+    "dogru": 1,
+    "aciklama": "Belgedeki belirli yazıyı arayıp yenisiyle değiştirme. Arama, ilgili değişiklikleri bulmaya ve gözden geçirmeye yarar."
+  },
+  {
+    "soru": "Yazım için olası hata veya önerileri gösteren özellik: Hangi kavramı tarif eder?",
+    "secenekler": [
+      "Geri alma",
+      "Yazım denetimi",
+      "Belge alanı",
+      "Maddeli liste"
+    ],
+    "dogru": 1,
+    "aciklama": "Yazım için olası hata veya önerileri gösteren özellik. Öneri kesin karar değildir; özel adlarda insan denetimi gerekir."
+  },
+  {
+    "soru": "Çalışılan belgenin değişikliklerini aynı dosyaya yazma: Rehberde hangi başlık altında yer alır?",
+    "secenekler": [
+      "Belge alanı",
+      "Kelime işlemci",
+      "Kaydet",
+      "Bul ve değiştir"
+    ],
+    "dogru": 2,
+    "aciklama": "Çalışılan belgenin değişikliklerini aynı dosyaya yazma. Kaydet değişiklikleri açık dosyada kalıcılaştırır."
+  },
+  {
+    "soru": "Belgeyi yeni ad, biçim veya konumda kayda alma: Hangi terimle karşılanır?",
+    "secenekler": [
+      "Araç çubuğu",
+      "Farklı kaydet",
+      "Belge alanı",
+      "Kelime işlemci"
+    ],
+    "dogru": 1,
+    "aciklama": "Belgeyi yeni ad, biçim veya konumda kayda alma. Yeni kayıt hedefi eski şablonu ayrı tutmaya yarar."
+  },
+  {
+    "soru": "Gezi raporunda başlık, tablo ve fotoğraf olacak. Hangi araç seçilmelidir?",
+    "secenekler": [
+      "Müzik çalar",
+      "Basit alarm uygulaması",
+      "Hesap makinesi",
+      "Kelime işlemci"
+    ],
+    "dogru": 3,
+    "aciklama": "Biçim, tablo ve görsel içeren belge kelime işlemciyle hazırlanır."
+  },
+  {
+    "soru": "Yazdığın harfler paragrafın ortasında beliriyor, oysa sona eklemek istiyorsun. Ne yapmalısın?",
+    "secenekler": [
+      "Sondaki yazının rengini değiştirmek",
+      "İmleci metnin sonuna taşımak",
+      "Belgeyi farklı kaydetmek",
+      "Sayfayı yakınlaştırmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Yazı imlecin bulunduğu yere eklenir."
+  },
+  {
+    "soru": "Üç paragraftan yalnız ikincisinin yazı tipi değişecek. Komuttan önce ne yapılır?",
+    "secenekler": [
+      "Bütün belge seçilir",
+      "İkinci paragraf seçilir",
+      "İmleç belge sonuna konur",
+      "Dosya kapatılıp açılır"
+    ],
+    "dogru": 1,
+    "aciklama": "İşlem seçili metne uygulanır."
+  },
+  {
+    "soru": "Zeynep sayfayı büyüterek yazıyı daha rahat görmek istiyor, belgenin yazı boyutu değişmesin. Ne kullanmalıdır?",
+    "secenekler": [
+      "Yakınlaştırma ayarını",
+      "Bul ve değiştir’i",
+      "Başlık stilini",
+      "Yazı boyutu kutusunu"
+    ],
+    "dogru": 0,
+    "aciklama": "Yakınlaştırma yalnız görünümü değiştirir."
+  },
+  {
+    "soru": "Belgeyi yazıcıya veya PDF’ye göndermek istiyorsun. Komutu ilk olarak nerede ararsın?",
+    "secenekler": [
+      "Paragraf hizalama düğmelerinde",
+      "Yazım denetimi listesinde",
+      "Dosya menüsünde",
+      "Yazı rengi düğmesinde"
+    ],
+    "dogru": 2,
+    "aciklama": "Açma, kaydetme ve dışa aktarma dosya menüsünde toplanır."
+  },
+  {
+    "soru": "Beş bölüm başlığını tek tek büyütüp koyulaştıran Efe, içindekiler listesi oluşturamıyor. Ne kullanmalıydı?",
+    "secenekler": [
+      "Büyük harf tuşu",
+      "Daha büyük yazı boyutu",
+      "Alt çizgi biçimi",
+      "Başlık stili"
+    ],
+    "dogru": 3,
+    "aciklama": "Stil, bölümü yapısal olarak başlık diye tanımlar."
+  },
+  {
+    "soru": "Bir deneyin adımları sırayla uygulanmalı. Hangi biçim uygundur?",
+    "secenekler": [
+      "Ortalanmış paragraf",
+      "Koyu tek satır",
+      "Maddeli liste",
+      "Numaralı liste"
+    ],
+    "dogru": 3,
+    "aciklama": "Sıra önemli olduğunda numaralı liste kullanılır."
+  },
+  {
+    "soru": "Başlığı ortalamak için boşluk tuşuna 20 kez basan öğrencinin metni başka cihazda kaydı. Doğru yöntem hangisidir?",
+    "secenekler": [
+      "Ortaya hizalama komutu",
+      "Her satıra sekme koymak",
+      "30 kez boşluk bırakmak",
+      "Başlığı ikiye bölmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Hizalama aracı, düzeni boşluklara bağlı kalmadan korur."
+  },
+  {
+    "soru": "Yanlışlıkla bir sayfa metni silip hemen fark ettin. İlk deneyeceğin işlem nedir?",
+    "secenekler": [
+      "Yeni belge aç",
+      "Geri al",
+      "Farklı kaydet",
+      "Yazım denetimi"
+    ],
+    "dogru": 1,
+    "aciklama": "Geri al son düzenlemeyi tersine çevirir."
+  },
+  {
+    "soru": "Belgede «dergi» sözcüğü «bülten» yapılacak; «dergilik» sözcüğü ise aynı kalmalı. En güvenli yol hangisidir?",
+    "secenekler": [
+      "Her bulunanı tek tek onaylamak",
+      "«d» harflerini silmek",
+      "Belgeyi baştan yazmak",
+      "Tümünü değiştir’e hemen basmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Körlemesine toplu değiştirme benzer sözcükleri bozabilir."
+  },
+  {
+    "soru": "Yazım denetimi, arkadaşının «Işınsu» adının altını çizdi. Ne yapmalısın?",
+    "secenekler": [
+      "Önerilen ilk sözcüğü kabul etmek",
+      "Adı belgeden tamamen silmek",
+      "Bütün denetim önerilerini uygulamak",
+      "Adın doğruluğunu kontrol edip korumak"
+    ],
+    "dogru": 3,
+    "aciklama": "Denetim öneri verir; özel adları kullanıcı doğrular."
+  },
+  {
+    "soru": "«Yalnız yaptığım değişiklikler aynı rapora işlensin, yeni dosya oluşmasın.» Hangi komut uygundur?",
+    "secenekler": [
+      "Dışa aktar",
+      "Farklı kaydet",
+      "Kaydet",
+      "Yeni belge"
+    ],
+    "dogru": 2,
+    "aciklama": "Kaydet mevcut dosyayı günceller."
+  },
+  {
+    "soru": "Rapor.docx dosyasını değiştirmeden «rapor-deneme» adlı bir sürümde yeni düzen deneyeceksin. İlk adım nedir?",
+    "secenekler": [
+      "Belgeyi yalnız yazdırmak",
+      "Kaydet’e basıp denemeye başlamak",
+      "Farklı kaydet ile yeni ad vermek",
+      "Eski dosyayı silmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Farklı kaydet yeni adla ayrı kopya üretir."
+  },
+  {
+    "soru": "Yan yana iki boş yer gerekiyor: solda kitap adı, sağda sayfa sayısı. Hangi yapı en düzenlisidir?",
+    "secenekler": [
+      "Tek uzun paragraf",
+      "Boşluklarla ayrılmış satırlar",
+      "İki sütunlu tablo",
+      "Her bilgiyi ayrı belge yapmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Sütunlu bilgiler için tablo aracı seçilir."
+  },
+  {
+    "soru": "Kütüphanede hazırlanan belge evdeki farklı programda da açılacak. Teslimden önce ne yapılmalıdır?",
+    "secenekler": [
+      "Biçimin orada açıldığını denemek",
+      "Başlık stillerini kaldırmak",
+      "Yalnız ekranın fotoğrafını çekip saklamak",
+      "Dosya adını çok uzun yapmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Dosyanın başka programda açılabilirliği kontrol edilir."
+  },
+  {
+    "soru": "Belgedeki ana ve alt başlıkları elle büyütüp küçülttün. Daha sonra tüm ana başlıkları aynı hâle getirmek istiyorsun. Hangi yaklaşım işlevsel?",
+    "secenekler": [
+      "Her başlığın önüne aynı sayıda boşluk koymak",
+      "Ana başlıkları ortak stile bağlayıp stili bir kez düzenlemek",
+      "Bütün metni tek bir resim olarak dışa aktarmak",
+      "Ana ve alt başlıkları aynı sınıfta toplamak"
+    ],
+    "dogru": 1,
+    "aciklama": "Ortak yapısal stil birden çok başlığı tutarlı biçimde değiştirmeye yardım eder."
+  },
+  {
+    "soru": "Etkinlik «Gül Parkı» yerine «Çınar Parkı»na taşındı. Belgede kişi adı olarak da «Gül» geçiyor. Hangi değiştirme uygundur?",
+    "secenekler": [
+      "Tam yer adını arayıp bulunan kullanımları kontrol etmek",
+      "Gül geçen bütün sözcükleri tek işlemde değiştirmek",
+      "Etkinlik yerini yalnız dosya adına yazmak",
+      "Belgedeki bütün kişi adlarını ortalamak"
+    ],
+    "dogru": 0,
+    "aciklama": "Tam ifadeyi aramak kişi adının yanlışlıkla değiştirilme riskini azaltır."
+  },
+  {
+    "soru": "Bir bilgisayar okulda çevrim dışı. Proje biçimli başlık, tablo ve resim gerektiriyor. Hangi araç en uygun seçenektir?",
+    "secenekler": [
+      "Bu nitelikleri destekleyen kurulu kelime işlemci",
+      "Sadece ham metin tutan araç",
+      "İnternet gerektiren çevrim içi not sayfası",
+      "Resim kırpma uygulaması"
+    ],
+    "dogru": 0,
+    "aciklama": "Hem erişilebilme hem proje gereksinimleri karşılanmalıdır."
+  },
+  {
+    "soru": "I. Öğrenci yalnız bir cümlenin altını çizeceği için o cümleyi işaretliyor.\nII. Etkinlikte gerekli üç malzeme küçük noktalarla listeleniyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Metin seçimi. II — İmleç.",
+      "I — Dosya menüsü. II — Maddeli liste.",
+      "I — Maddeli liste. II — Metin seçimi.",
+      "I — Metin seçimi. II — Maddeli liste."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Seçim, sonraki işlemden etkilenecek metni sınırlar. II. Malzemelerin belirtilen sıra ile kullanılmaları gerekmiyor."
+  },
+  {
+    "soru": "I. Öğrenci liste ve koyu yazı düğmelerini bir şeritte buluyor.\nII. Uzun duyuruda «Perşembe» sözcüğü bulunuyor ve ilgili yerlerde «Cuma» yapılıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Metin seçimi. II — Bul ve değiştir.",
+      "I — İmleç. II — Metin seçimi.",
+      "I — Araç çubuğu. II — Bul ve değiştir.",
+      "I — Araç çubuğu. II — Kelime işlemci."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Şerit biçimlendirme işlemlerine hızlı erişim sağlar. II. Arama, ilgili değişiklikleri bulmaya ve gözden geçirmeye yarar."
+  },
+  {
+    "soru": "I. Daha önce oluşturulan raporu bilgisayardan yeniden açıyor.\nII. Öğrenci başlığı çok sayıda boşluk eklemeden ortalıyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Dosya menüsü. II — Paragraf hizalama.",
+      "I — Dosya menüsü. II — Belge alanı.",
+      "I — İmleç. II — Paragraf hizalama.",
+      "I — Paragraf hizalama. II — Maddeli liste."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Belge açma ve kaydetme dosya düzeyindeki işlemlerdir. II. Hizalama komutu konumu düzenler."
+  },
+  {
+    "soru": "I. İki ana bölüme aynı düzey başlık veriliyor.\nII. Uzun duyuruda «Perşembe» sözcüğü bulunuyor ve ilgili yerlerde «Cuma» yapılıyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Başlık stili. II — Bul ve değiştir.",
+      "I — Bul ve değiştir. II — Başlık stili.",
+      "I — Başlık stili. II — Dosya menüsü.",
+      "I — İmleç. II — Bul ve değiştir."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Ortak stil başlık düzeyini ve biçimini tutarlı tutar. II. Arama, ilgili değişiklikleri bulmaya ve gözden geçirmeye yarar."
+  },
+  {
+    "soru": "I. Bir deney planındaki üç adım 1, 2 ve 3 ile gösteriliyor.\nII. Öğrenci şablonu koruyup yeni adla çalışmaya başlıyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Dosya menüsü. II — Farklı kaydet.",
+      "I — Numaralı liste. II — Maddeli liste.",
+      "I — Başlık stili. II — Dosya menüsü.",
+      "I — Numaralı liste. II — Farklı kaydet."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Numaralar uygulanış sırasını görünür kılar. II. Yeni kayıt hedefi eski şablonu ayrı tutmaya yarar."
+  },
+  {
+    "soru": "I. Etkinlikte gerekli üç malzeme küçük noktalarla listeleniyor.\nII. Program gerçek bir soyadı için kırmızı çizgi gösteriyor, öğrenci metni kontrol ediyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Kaydet. II — Yazım denetimi.",
+      "I — Maddeli liste. II — Geri alma.",
+      "I — Yazım denetimi. II — Dosya menüsü.",
+      "I — Maddeli liste. II — Yazım denetimi."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Malzemelerin belirtilen sıra ile kullanılmaları gerekmiyor. II. Öneri kesin karar değildir; özel adlarda insan denetimi gerekir."
+  },
+  {
+    "soru": "I. Öğrenci başlığı çok sayıda boşluk eklemeden ortalıyor.\nII. Öğrenci şablonu koruyup yeni adla çalışmaya başlıyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Farklı kaydet. II — Paragraf hizalama.",
+      "I — Paragraf hizalama. II — Farklı kaydet.",
+      "I — Paragraf hizalama. II — Başlık stili.",
+      "I — Geri alma. II — Farklı kaydet."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Hizalama komutu konumu düzenler. II. Yeni kayıt hedefi eski şablonu ayrı tutmaya yarar."
+  },
+  {
+    "soru": "I. Bir sözcüğü yanlışlıkla sildikten hemen sonra önceki metne geri dönüyorsun.\nII. Yanıp sönen çizgi cümlenin ortasına taşınıyor.\nHer iki durumu kendi bağlamında doğru sınıflandıran seçenek hangisi?",
+    "secenekler": [
+      "I — Geri alma. II — Farklı kaydet.",
+      "I — Numaralı liste. II — Paragraf hizalama.",
+      "I — Geri alma. II — İmleç.",
+      "I — Paragraf hizalama. II — İmleç."
+    ],
+    "dogru": 2,
+    "aciklama": "I. Son değişiklik tersine alınır. II. Yeni karakterler konum işaretinin olduğu yerde görünür."
+  },
+  {
+    "soru": "I. Uzun duyuruda «Perşembe» sözcüğü bulunuyor ve ilgili yerlerde «Cuma» yapılıyor.\nII. Okul gazetesi birden fazla başlık ve fotoğrafla hazırlanıyor.\nİki öğrenci hangi iki işlemi birbirine karıştırmamalı?",
+    "secenekler": [
+      "I — Kaydet. II — Kelime işlemci.",
+      "I — Kelime işlemci. II — Numaralı liste.",
+      "I — Bul ve değiştir. II — Maddeli liste.",
+      "I — Bul ve değiştir. II — Kelime işlemci."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Arama, ilgili değişiklikleri bulmaya ve gözden geçirmeye yarar. II. Araç düzenli sayfalı metin ve öğelerle çalışır."
+  },
+  {
+    "soru": "I. Program gerçek bir soyadı için kırmızı çizgi gösteriyor, öğrenci metni kontrol ediyor.\nII. Yanıp sönen çizgi cümlenin ortasına taşınıyor.\nDoğru kayıt, sırasıyla hangi iki seçeneği yan yana getirir?",
+    "secenekler": [
+      "I — Maddeli liste. II — İmleç.",
+      "I — Yazım denetimi. II — Belge alanı.",
+      "I — İmleç. II — Yazım denetimi.",
+      "I — Yazım denetimi. II — İmleç."
+    ],
+    "dogru": 3,
+    "aciklama": "I. Öneri kesin karar değildir; özel adlarda insan denetimi gerekir. II. Yeni karakterler konum işaretinin olduğu yerde görünür."
+  },
+  {
+    "soru": "I. Öğrenci açtığı raporda düzeltme yapıp aynı dosyayı güncelliyor.\nII. Daha önce oluşturulan raporu bilgisayardan yeniden açıyor.\nİki örnek için hazırlanacak etiket çifti hangisidir?",
+    "secenekler": [
+      "I — Kaydet. II — Dosya menüsü.",
+      "I — Bul ve değiştir. II — Dosya menüsü.",
+      "I — Kaydet. II — Belge alanı.",
+      "I — Kelime işlemci. II — Bul ve değiştir."
+    ],
+    "dogru": 0,
+    "aciklama": "I. Kaydet değişiklikleri açık dosyada kalıcılaştırır. II. Belge açma ve kaydetme dosya düzeyindeki işlemlerdir."
+  },
+  {
+    "soru": "I. Öğrenci şablonu koruyup yeni adla çalışmaya başlıyor.\nII. Öğrenci yalnız bir cümlenin altını çizeceği için o cümleyi işaretliyor.\nBirinci durumda ve ikinci durumda hangi işlevler öne çıkıyor?",
+    "secenekler": [
+      "I — Kelime işlemci. II — Metin seçimi.",
+      "I — Farklı kaydet. II — Metin seçimi.",
+      "I — Metin seçimi. II — Araç çubuğu.",
+      "I — Farklı kaydet. II — Belge alanı."
+    ],
+    "dogru": 1,
+    "aciklama": "I. Yeni kayıt hedefi eski şablonu ayrı tutmaya yarar. II. Seçim, sonraki işlemden etkilenecek metni sınırlar."
+  },
+  {
+    "soru": "Bir metnin ana başlığı ortak görünmeli ve bir cümle koyu yazılmalı.\nAna başlığa hangi işlem uygundur?",
+    "secenekler": [
+      "Kaydet",
+      "Metin seçimi",
+      "Başlık stili",
+      "Paragraf hizalama"
+    ],
+    "dogru": 2,
+    "aciklama": "Başlık stili metnin yapısal bölümünü belirtir."
+  },
+  {
+    "soru": "Bir metnin ana başlığı ortak görünmeli ve bir cümle koyu yazılmalı.\nBir cümleyi koyu yapmadan önce ne gerekir?",
+    "secenekler": [
+      "Geri alma",
+      "Paragraf hizalama",
+      "Yazım denetimi",
+      "Metin seçimi"
+    ],
+    "dogru": 3,
+    "aciklama": "Biçimi yalnız ilgili cümleye uygulamak için cümle seçilir."
+  },
+  {
+    "soru": "Bir tarif sırasıyla doğra, karıştır, servis et diyor. Malzemeler ayrı yerde sadece tanıtılıyor.\nTarif için uygun biçim hangisidir?",
+    "secenekler": [
+      "Paragraf hizalama",
+      "Maddeli liste",
+      "Numaralı liste",
+      "Araç çubuğu"
+    ],
+    "dogru": 2,
+    "aciklama": "Sıranın önemli olması numaralı listeyi uygun kılar."
+  },
+  {
+    "soru": "Bir tarif sırasıyla doğra, karıştır, servis et diyor. Malzemeler ayrı yerde sadece tanıtılıyor.\nMalzemeleri hangi biçim gösterir?",
+    "secenekler": [
+      "Numaralı liste",
+      "İmleç",
+      "Maddeli liste",
+      "Başlık stili"
+    ],
+    "dogru": 2,
+    "aciklama": "Malzemelerin listelenme sırası işlem sırası değildir."
+  },
+  {
+    "soru": "Taslak dosyayı başka adla teslim edeceksin ve taslak duracak.\nHangi işlem yapılır?",
+    "secenekler": [
+      "Farklı kaydet",
+      "Kaydet",
+      "Yazım denetimi",
+      "Geri alma"
+    ],
+    "dogru": 0,
+    "aciklama": "Farklı kaydet yeni dosya oluşturup önceki adı koruyabilir."
+  },
+  {
+    "soru": "Taslak dosyayı başka adla teslim edeceksin ve taslak duracak.\nYanlış bir son düzenleme hemen nasıl geri çevrilir?",
+    "secenekler": [
+      "Geri alma",
+      "Bul ve değiştir",
+      "Farklı kaydet",
+      "Kaydet"
+    ],
+    "dogru": 0,
+    "aciklama": "Geri al son işlemi iptal eder."
+  },
+  {
+    "soru": "İki sayfa boyunca etkinlik adı değiştirilmiş. Bazı sözcükler benzer yazıma sahip.\nDoğru yerleri bulmak için hangi araç uygundur?",
+    "secenekler": [
+      "Yazım denetimi",
+      "Başlık stili",
+      "Metin seçimi",
+      "Bul ve değiştir"
+    ],
+    "dogru": 3,
+    "aciklama": "Bul ve değiştir bütün adayları hızlı bulur."
+  },
+  {
+    "soru": "İki sayfa boyunca etkinlik adı değiştirilmiş. Bazı sözcükler benzer yazıma sahip.\nYanlış değişikliğe karşı ne yapılmalı?",
+    "secenekler": [
+      "Sadece ilk değişikliğe bakıp kalanları kabul etmek",
+      "Belgenin başlığını tamamen silmek",
+      "Her eşleşmeyi bağlamıyla gözden geçirmek",
+      "Tüm harfleri aynı biçime çevirmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Bazı eşleşmeler aranan adı kullanmayabilir; bağlamı kontrol etmek gerekir."
+  },
+  {
+    "soru": "Okul cihazında internet yok. Bir araç kurulu ve belgeyi açıyor, öteki çevrim içi çalışıyor.\nSeçim için belirleyici ölçüt nedir?",
+    "secenekler": [
+      "Program adının uzunluğu",
+      "Reklamın görünümü",
+      "Düğmelerin rengi",
+      "Erişim ve çevrim dışı çalışabilme"
+    ],
+    "dogru": 3,
+    "aciklama": "Bağlantısız cihazda kurulu araç işe başlayabilmeyi sağlar."
+  },
+  {
+    "soru": "Okul cihazında internet yok. Bir araç kurulu ve belgeyi açıyor, öteki çevrim içi çalışıyor.\nKurulu araçta eski raporu açacağın bölüm neresidir?",
+    "secenekler": [
+      "Belge alanı",
+      "Dosya menüsü",
+      "İmleç",
+      "Araç çubuğu"
+    ],
+    "dogru": 1,
+    "aciklama": "Eski dosyayı açmak dosya menüsündeki işlemdir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

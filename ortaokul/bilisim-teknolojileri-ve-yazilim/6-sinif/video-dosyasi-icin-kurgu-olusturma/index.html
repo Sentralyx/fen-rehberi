@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Dosyası İçin Kurgu Oluşturma – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Us Ders</title>
+  <meta name="description" content="Video kurgusu, çekilecek sahneleri ve mesajın akışını önceden belirler.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" type="image/png" href="/ortak/img/favicon.png">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="canonical" href="https://fen.sentralyx.com/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-dosyasi-icin-kurgu-olusturma/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Us Ders">
+  <meta property="og:title" content="Video Dosyası İçin Kurgu Oluşturma – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Us Ders">
+  <meta property="og:description" content="Video kurgusu, çekilecek sahneleri ve mesajın akışını önceden belirler.">
+  <meta property="og:url" content="https://fen.sentralyx.com/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-dosyasi-icin-kurgu-olusturma/">
+  <meta property="og:image" content="https://fen.sentralyx.com/ortak/img/usders-logo.png">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="133">
+  <meta name="twitter:card" content="summary">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+        <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+      <button class="ara-dugme" type="button" aria-label="Sitede ara" title="Sitede ara"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Ara</span></button>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">‹ 6. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <img class="kapak-simge" src="/ortak/img/ortaokul/kapak-simge/6/bilisim-teknolojileri-ve-yazilim/6-bilisim-teknolojileri-ve-yazilim-video-dosyasi-icin-kurgu-olusturma-3d.webp" width="72" height="72" alt="" loading="lazy">
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="6. Sınıf Bilişim Teknolojileri ve Yazılım">Video Dosyası İçin Kurgu Oluşturma</h1></div>
+      <p>Video kurgusu, çekilecek sahneleri ve mesajın akışını önceden belirler.</p>
+      <div class="ybas-alt"><span>8 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Video kurgusu, çekilecek sahneleri ve mesajın akışını önceden belirler. İyi bir taslakta amaç, izleyici, sahne sırası, görüntü, anlatım veya altyazı, süre ve kapanış bulunur. Her sahne ana mesajı desteklemeli; gereksiz tekrarlar çıkarılmalıdır. Kamera karşısındaki kişilerin izni ve kullanılacak görsel/müziğin lisansı daha çekimden önce belirlenir. Sahne listesi, çekimde unutulacak görüntüleri azaltır. Bir arkadaşın taslağı izleyici gözüyle incelemesi, anlaşılmayan geçişleri fark etmeyi sağlar.</p><p>Günlük yaşam: Okulda atık ayrıştırma videosu önce sorunu gösterir, sonra kutuları tanıtır, en sonda doğru seçimi örnekler. Kişilerin yüzü yerine elleri veya kutu etiketleri çekilerek mahremiyet korunabilir.</p><h3>Storyboard: sahneleri çekmeden önce çiz ve yaz</h3><p>Storyboard, videonun sahnelerini sırayla gösteren plandır. Her sahne için kısa bir çizim ya da açıklama yazılır: ne görünecek, ne söylenecek, ne kadar sürecek. Böylece çekimde hangi görüntülerin gerektiği önceden bilinir, unutulan sahne azalır. Planı bir arkadaşa gösterip izleyici gözüyle yorum istemek, anlaşılmayan yerleri çekimden önce düzeltmeni sağlar.</p><figure class="msekil"><svg viewBox="0 0 600 495" width="600" height="495" style="max-width:100%;height:auto" role="img" aria-label="Dört sahneli storyboard: 1 Sorun, karışık atıklar; 2 Kutular, renkli atık kutuları; 3 Doğru seçim, atık kutuya giriyor; 4 Kapanış, temiz masa ve onay işareti. Her sahne için görüntü, anlatım ve süre planlanır."><rect width="600" height="495" rx="16" fill="#eef5fd"/><g font-family="Segoe UI,Arial,sans-serif"><text x="300" y="32" font-size="23" text-anchor="middle" fill="#193649" font-weight="700">Storyboard: atık ayrıştırma videosu</text><rect x="15" y="55" width="278" height="140" rx="10" fill="#fff" stroke="#19586e" stroke-width="2.5"/><circle cx="39" cy="79" r="16" fill="#504273"/><text x="39" y="86" font-size="20" text-anchor="middle" fill="#fff" font-weight="700">1</text><circle cx="94" cy="135" r="18" fill="#e2b23c"/><circle cx="134" cy="155" r="15" fill="#b4540a"/><circle cx="179" cy="125" r="20" fill="#19586e"/><circle cx="219" cy="153" r="14" fill="#2c7a4b"/><circle cx="154" cy="170" r="12" fill="#504273"/><text x="154" y="223" font-size="22" text-anchor="middle" fill="#193649" font-weight="700">Sorun</text><rect x="307" y="55" width="278" height="140" rx="10" fill="#fff" stroke="#19586e" stroke-width="2.5"/><circle cx="331" cy="79" r="16" fill="#504273"/><text x="331" y="86" font-size="20" text-anchor="middle" fill="#fff" font-weight="700">2</text><rect x="350" y="113" width="48" height="60" rx="5" fill="#e2b23c"/><rect x="402" y="113" width="48" height="60" rx="5" fill="#19586e"/><rect x="454" y="113" width="48" height="60" rx="5" fill="#2c7a4b"/><text x="446" y="223" font-size="22" text-anchor="middle" fill="#193649" font-weight="700">Kutular</text><rect x="15" y="260" width="278" height="140" rx="10" fill="#fff" stroke="#19586e" stroke-width="2.5"/><circle cx="39" cy="284" r="16" fill="#504273"/><text x="39" y="291" font-size="20" text-anchor="middle" fill="#fff" font-weight="700">3</text><rect x="164" y="330" width="60" height="55" rx="5" fill="#19586e"/><circle cx="104" cy="325" r="16" fill="#e2b23c"/><path d="M124 335L162 348" stroke="#193649" stroke-width="3" fill="none"/><path d="M162 348L150.1 349.4M162 348L153.5 339.6" stroke="#193649" stroke-width="3" fill="none"/><text x="154" y="428" font-size="22" text-anchor="middle" fill="#193649" font-weight="700">Doğru seçim</text><rect x="307" y="260" width="278" height="140" rx="10" fill="#fff" stroke="#19586e" stroke-width="2.5"/><circle cx="331" cy="284" r="16" fill="#504273"/><text x="331" y="291" font-size="20" text-anchor="middle" fill="#fff" font-weight="700">4</text><rect x="376" y="350" width="140" height="14" rx="4" fill="#c9d6e3"/><path d="M424 328l16 18 32-38" fill="none" stroke="#2c7a4b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><text x="446" y="428" font-size="22" text-anchor="middle" fill="#193649" font-weight="700">Kapanış</text><text x="300" y="475" font-size="20" text-anchor="middle" fill="#504273" font-weight="700">Her sahne için planla: Görüntü · Anlatım · Süre</text></g></svg><figcaption style="padding:8px 14px 0;font-size:.9rem;text-align:center">Storyboard örneği. Sahneler sırayla planlanır: sorun, kutular, doğru seçim, kapanış; her sahne için görüntü, anlatım ve süre yazılır.</figcaption></figure><div class="tablo-kap"><table><caption>Bir sahne kartı</caption><thead><tr><th scope="col">Alan</th><th scope="col">Ne yazılır?</th><th scope="col">Atık ayrıştırma videosu örneği</th></tr></thead><tbody><tr><th scope="row">Sahne no</th><td>Sıra</td><td>1</td></tr><tr><th scope="row">Görüntü</th><td>Ne gösterilir?</td><td>Taşan çöp kutusu</td></tr><tr><th scope="row">Anlatım/altyazı</th><td>Ne söylenir?</td><td>‘Bu kutu neden taşıyor?’</td></tr><tr><th scope="row">Süre</th><td>Kaç saniye?</td><td>5 saniye</td></tr><tr><th scope="row">İzin/lisans</th><td>Kimden izin, hangi kaynak?</td><td>Görüntüde yüz yok; müzik izinli</td></tr></tbody></table></div><p class="kutu kutu-dikkat"><strong>Unutma:</strong> İzin ve lisans planı çekimden önce yapılır. Çekimden sonra izin istemek, görüntünün kullanılamamasına yol açabilir.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Sahne listesi hazırlamanın en önemli yararı hangisidir?&quot;, &quot;secenekler&quot;: [&quot;Çekimde unutulacak görüntüleri azaltmak&quot;, &quot;Videoyu bilgisayarın otomatik oluşturması&quot;, &quot;Telif hakkını ortadan tamamen kaldırması&quot;, &quot;Dosya boyutunu kendiliğinden küçültmesi&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;Sahne listesi çekimde neyin çekileceğini gösterir. Bu yüzden eksik sahne ihtimali azalır.&quot;}"></div><h3>Kişinin görünmesi gerekiyor mu?</h3><p>Videoda bir kişinin yüzünü göstermek zorunlu değildir. Amaç kutuların nasıl kullanılacağını göstermekse eller, kutu etiketleri ve çöp parçaları yeterli olur. Yüz görünmediğinde hem izin sorunu azalır hem de kişinin mahremiyeti korunur. Kurguyu yazarken ‘bu görüntü mesaj için gerekli mi?’ diye sorarız.</p><p class="kutu kutu-ornek"><strong>Mahremiyeti koruyan çekim:</strong> Atık ayrıştırma videosunda öğrencinin yüzü yerine eli ve atık kutusunun etiketi çekilir. Mesaj aynı kalır, kişinin tanınma riski azalır; el, ortam gibi diğer tanıtıcı öğeler de kontrol edilir.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Hangi çekim, mesajı bozmadan kişinin mahremiyetini en iyi korur?&quot;, &quot;secenekler&quot;: [&quot;Kişinin yüzünü yakın plan çekmek&quot;, &quot;Kutu etiketini ve eli gösteren çekim&quot;, &quot;Adres bilgisinin sesli okunduğu çekim&quot;, &quot;Tüm sınıfın yüzünün çekildiği geniş plan&quot;], &quot;dogru&quot;: 1, &quot;aciklama&quot;: &quot;Ellerin ve etiketin gösterilmesi kişinin yüzünü saklar. Mesaj aynı şekilde aktarılır.&quot;}"></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 544" width="360" height="544" style="max-width:100%;height:auto" font-family="Nunito, Segoe UI, Arial, sans-serif" role="img" aria-label="Video Dosyası İçin Kurgu Oluşturma. 1. adım: Hedef izleyiciyi ve tek ana mesajı yaz. · 2. adım: Mesajı 3–5 sahneye bölüp görüntü ve sesi planla. · 3. adım: Süreyi, altyazıyı ve izin gereken malzemeleri belirle. · 4. adım: Taslağı (storyboard) gözden geçir, sonra çekime başla."><rect width="360" height="544" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="20" font-weight="700">Video Dosyası İçin Kurgu</text><text x="16" y="55" fill="#123250" font-size="20" font-weight="700">Oluşturma</text><rect x="16" y="88" width="328" height="72" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="113" fill="#19586e" font-size="17" font-weight="700">1. adım</text><text x="29" y="139" fill="#193649" font-size="17">Hedef izleyiciyi ve tek ana mesajı yaz.</text><path d="M180 164v17m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="186" width="328" height="96" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="211" fill="#504273" font-size="17" font-weight="700">2. adım</text><text x="29" y="237" fill="#193649" font-size="17">Mesajı 3–5 sahneye bölüp görüntü ve</text><text x="29" y="261" fill="#193649" font-size="17">sesi planla.</text><path d="M180 286v17m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="308" width="328" height="96" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="333" fill="#19586e" font-size="17" font-weight="700">3. adım</text><text x="29" y="359" fill="#193649" font-size="17">Süreyi, altyazıyı ve izin gereken</text><text x="29" y="383" fill="#193649" font-size="17">malzemeleri belirle.</text><path d="M180 408v17m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="430" width="328" height="96" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="455" fill="#504273" font-size="17" font-weight="700">4. adım</text><text x="29" y="481" fill="#193649" font-size="17">Taslağı (storyboard) gözden geçir,</text><text x="29" y="505" fill="#193649" font-size="17">sonra çekime başla.</text></svg><figcaption style="padding:8px 14px 0;font-size:.9rem;text-align:center">Video Dosyası İçin Kurgu Oluşturma. 1. adım: Hedef izleyiciyi ve tek ana mesajı yaz. · 2. adım: Mesajı 3–5 sahneye bölüp görüntü ve sesi planla. · 3. adım: Süreyi, altyazıyı ve izin gereken malzemeleri belirle. · 4. adım: Taslağı (storyboard) gözden geçir, sonra çekime başla.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<div class="tablo-kap"><table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Storyboard</th><td>Sahneleri ve sıralarını görsel olarak planlar.</td></tr><tr><th scope='row'>Sahne</th><td>Videoda tek bir olay veya görüntü bölümüdür.</td></tr><tr><th scope='row'>Hedef izleyici</th><td>Video mesajının kime göre düzenleneceğini belirler.</td></tr><tr><th scope='row'>Görsel sıra</th><td>Bilginin izleyiciye hangi sırayla gösterileceğidir.</td></tr><tr><th scope='row'>Geçiş</th><td>Bir sahneden diğerine geçiş biçimidir.</td></tr><tr><th scope='row'>Altyazı planı</th><td>Yazının nerede, ne kadar süreyle görüneceğini belirler.</td></tr><tr><th scope='row'>İzin planı</th><td>Görüntü, müzik ve kişilerin kullanım hakkını önceden inceler.</td></tr><tr><th scope='row'>Süre taslağı</th><td>Her sahne için yaklaşık gösterim zamanını ayırır.</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Örnek 1</h3><p>İzleyici ve tek ana mesajı yaz.</p><p>Bu adımın gerekçesi: İzleyici ve mesaj belli olmadan hangi sahnenin gerekli olduğuna karar verilemez.</p><h3>Örnek 2</h3><p>Mesajı 3–5 sahneye böl; her sahnenin görüntü ve sesini belirle.</p><p>Bu adımın gerekçesi: Sahnelere bölmek, anlatım sırasını ve çekimde nelerin gerektiğini görünür kılar.</p><h3>Örnek 3</h3><p>Süre, altyazı ve lisanslı malzemeleri planla.</p><p>Bu adımın gerekçesi: Çekimden önce planlamak, süre aşımını ve izinsiz malzeme kullanımını önler.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<p>Atık ayrıştırma için dört karelik storyboard hazırla.</p><details><summary>Örnek çözüm ve kontrol</summary><p>Her kareye görüntü, kısa anlatım ve tahmini süre ekle.</p><p>Kişi görüntüsü veya müzik gerekiyorsa izin/lisans şartını not et.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Storyboard çekim sırasında hangi sorunu önler?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Storyboard, çekimde bir sahnenin unutulmasını, sıranın karışmasını ve gereksiz görüntü çekilmesini önler; herkes neyin hangi sırayla çekileceğini baştan görür.</p><p>Değerlendirme: En az bir somut sorun ve storyboard’un onu nasıl önlediği yazılmış mı?</p></details><p>Bir videoda mesaj sırasını izleyiciye göre nasıl düzenlersin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Küçük sınıflara el yıkamayı anlatırken önce neden önemli olduğunu kısa bir olayla gösterir, sonra adımları tek tek ve yavaş verir, sonda hepsini tekrar ederim. Öğretmenlere yönelik olsaydı önce amacı ve uygulama planını söylerdim.</p><p>Değerlendirme: Sıra, belirtilen izleyiciye göre gerekçelendirilmiş mi?</p></details><p>Kurgunda hangi sahneyi çıkarırdın; neden?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Geri dönüşüm videosunda okul bahçesinin uzun genel görüntüsünü çıkarırım; atığın hangi kutuya atılacağı mesajına katkı vermiyor ve süreyi uzatıyor.</p><p>Değerlendirme: Çıkarılacak sahne ve ana mesaja göre nedeni belirtilmiş mi?</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li>Sahneleri ana mesajla bağlantısız sıralamak.</li><li>Görüntü, müzik veya kişi iznini çekimden sonra düşünmek.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/tablolama-programlarina-giris/">Tablolama Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/gercek-yasam-problemleri-ile-tablolama/">Gerçek Yaşam Problemleri ile Tablolama</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/veri-toplama-ve-duzenleme/">Veri Toplama ve Düzenleme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/veri-analizi-ve-gorsellestirme/">Veri Analizi ve Görselleştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-duzenleme-programlarina-giris/">Ses Düzenleme Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-dosyasi-icin-kurgu-olusturma/">Ses Dosyası İçin Kurgu Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-dosyasi-gelistirme/">Ses Dosyası Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-duzenleme-programlarina-giris/">Video Düzenleme Programlarına Giriş</a></li><li aria-current="page">Video Dosyası İçin Kurgu Oluşturma</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-dosyasi-gelistirme/">Video Dosyası Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/dijital-urun-tasarimi-ve-gelistirme-degerlendirmesi/">Tema değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/683">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 72–85</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Video kurgusu, çekilecek sahneleri ve mesajın akışını önceden belirler.</li>
+            <li>Uygulama sırası: İzleyici ve tek ana mesajı yaz. Mesajı 3–5 sahneye böl; her sahnenin görüntü ve sesini belirle.</li>
+            <li>Sık yapılan hata: Sahneleri ana mesajla bağlantısız sıralamak.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+          <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Us Ders</span>
+      <span>Öğrenmenin Her Aşamasında Yanındayız</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "“Sahneleri ve sıralarını görsel olarak planlar.” tanımı hangi kavramı anlatır?",
+    "secenekler": [
+      "Geçiş",
+      "Görsel sıra",
+      "Hedef izleyici",
+      "Storyboard"
+    ],
+    "dogru": 3,
+    "aciklama": "Storyboard, sahneleri ve sıralarını görsel olarak planlar."
+  },
+  {
+    "soru": "Bir kavram kartında şu açıklama yazıyor: Videoda tek bir olay veya görüntü bölümüdür. Kartın başlığı hangisi olmalıdır?",
+    "secenekler": [
+      "Altyazı planı",
+      "Geçiş",
+      "Sahne",
+      "Görsel sıra"
+    ],
+    "dogru": 2,
+    "aciklama": "Sahne, videoda tek bir olay veya görüntü bölümüdür."
+  },
+  {
+    "soru": "Ders notundaki “Video mesajının kime göre düzenleneceğini belirler.” cümlesi hangi terimle tamamlanır?",
+    "secenekler": [
+      "İzin planı",
+      "Hedef izleyici",
+      "Altyazı planı",
+      "Geçiş"
+    ],
+    "dogru": 1,
+    "aciklama": "Hedef izleyici, video mesajının kime göre düzenleneceğini belirler."
+  },
+  {
+    "soru": "Video Dosyası İçin Kurgu Oluşturma konusunda şu özelliğe sahip kavram hangisidir: Bilginin izleyiciye hangi sırayla gösterileceğidir.",
+    "secenekler": [
+      "Süre taslağı",
+      "Altyazı planı",
+      "İzin planı",
+      "Görsel sıra"
+    ],
+    "dogru": 3,
+    "aciklama": "Görsel sıra, bilginin izleyiciye hangi sırayla gösterileceğidir."
+  },
+  {
+    "soru": "Aşağıdaki seçeneklerden hangisi şu açıklamaya karşılık gelir: Bir sahneden diğerine geçiş biçimidir.",
+    "secenekler": [
+      "Geçiş",
+      "Storyboard",
+      "Süre taslağı",
+      "İzin planı"
+    ],
+    "dogru": 0,
+    "aciklama": "Geçiş, bir sahneden diğerine geçiş biçimidir."
+  },
+  {
+    "soru": "Bir öğrenci kavramı “Yazının nerede, ne kadar süreyle görüneceğini belirler.” diye tanımlıyor. Hangi terimi anlatıyor?",
+    "secenekler": [
+      "Storyboard",
+      "Sahne",
+      "Süre taslağı",
+      "Altyazı planı"
+    ],
+    "dogru": 3,
+    "aciklama": "Altyazı planı, yazının nerede, ne kadar süreyle görüneceğini belirler."
+  },
+  {
+    "soru": "Sözlükte “Görüntü, müzik ve kişilerin kullanım hakkını önceden inceler.” yazıyor. Bu tanımın karşılığı nedir?",
+    "secenekler": [
+      "Storyboard",
+      "Hedef izleyici",
+      "İzin planı",
+      "Sahne"
+    ],
+    "dogru": 2,
+    "aciklama": "İzin planı, görüntü, müzik ve kişilerin kullanım hakkını önceden inceler."
+  },
+  {
+    "soru": "Video Dosyası İçin Kurgu Oluşturma çalışma kartında «Her sahne için yaklaşık gösterim zamanını ayırır.» bilgisi hangi başlığın altına yazılır?",
+    "secenekler": [
+      "Süre taslağı",
+      "Hedef izleyici",
+      "Görsel sıra",
+      "Sahne"
+    ],
+    "dogru": 0,
+    "aciklama": "Süre taslağı, her sahne için yaklaşık gösterim zamanını ayırır."
+  },
+  {
+    "soru": "Dört kareli storyboard'da “malzemeler” karesi en sonda çizilmiş. Çekimden önce ne yapılmalıdır?",
+    "secenekler": [
+      "Çizim güzel olduğu için olduğu gibi bırakılmalı",
+      "Storyboard bırakılıp rastgele çekim yapılmalı",
+      "Kare, anlatım sırasındaki doğru yere alınmalı",
+      "Malzemeler videodan tamamen çıkarılmalı"
+    ],
+    "dogru": 2,
+    "aciklama": "Storyboard sırayı çekimden önce düzeltmeye yarar."
+  },
+  {
+    "soru": "Hangisi tek bir sahne olarak çekilebilecek kadar belirlidir?",
+    "secenekler": [
+      "“Okuldaki her şey baştan sona anlatılır.”",
+      "“Videomuz çok güzel ve ilginç olacak.”",
+      "“Nöbetçi öğrenci sınıfın penceresini açar.”",
+      "“İzleyiciler konuyu sonradan anlayacak.”"
+    ],
+    "dogru": 2,
+    "aciklama": "Sahne belirli bir olay gösterir."
+  },
+  {
+    "soru": "Okulu ilk kez görecek velilere tanıtım videosu planlanıyor. Hangi sahne en gereklidir?",
+    "secenekler": [
+      "6-C sınıfının kendi arasındaki şakaları",
+      "Okul girişinden kayıt odasına giden yol",
+      "Bir öğrencinin evde oynadığı oyun",
+      "Program ayar menüsünün ekranı"
+    ],
+    "dogru": 1,
+    "aciklama": "İçerik izleyicinin ihtiyacına göre seçilir."
+  },
+  {
+    "soru": "Fidan dikme videosunda hangi görsel sıra izleyicinin uygulamasını sağlar?",
+    "secenekler": [
+      "Sula, toprağı kapat, çukur aç, fidanı yerleştir",
+      "Toprağı kapat, çukur aç, sula, fidanı yerleştir",
+      "Çukur aç, fidanı yerleştir, toprağı kapat, sula",
+      "Fidanı yerleştir, sula, çukur aç, toprağı kapat"
+    ],
+    "dogru": 2,
+    "aciklama": "Görseller işlem sırasını izlemelidir."
+  },
+  {
+    "soru": "Storyboard'da “yağmurlu gün” sahnesinden “iki hafta sonra” sahnesine geçilecek. Hangi geçiş notu izleyicinin zaman atladığını anlamasına yardım eder?",
+    "secenekler": [
+      "İki görüntü uyarı vermeden art arda hızla değişsin",
+      "Sahneler arasında renkli yıldızlar uzun süre dönsün",
+      "İkinci sahne birinciyle aynı karede üst üste kalsın",
+      "Ekran kararırken “İki hafta sonra” yazısı görünsün"
+    ],
+    "dogru": 3,
+    "aciklama": "Yazılı geçiş aradan zaman geçtiğini açıkça bildirir."
+  },
+  {
+    "soru": "Konuşmacı bir sahnede 20 sözcük söylüyor. Altyazı planında hangisi okunabilirliği artırır?",
+    "secenekler": [
+      "Metnin tamamını tek parça hâlinde yalnız yarım saniye göstermek",
+      "Metni iki kısa parça hâlinde art arda göstermek",
+      "Yazıyı ekran dışına taşacak boyda yazmak",
+      "Metni görüntüyle aynı renkte yazmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Kısa parçalar rahat okunur."
+  },
+  {
+    "soru": "Planlanan müzik için kullanım izni alınamıyor. Çekim planında ne yapılmalıdır?",
+    "secenekler": [
+      "Aynı müzik izinsiz ama kısık sesle eklenmeli",
+      "Kullanımına izin verilen başka bir müzik seçilmeli",
+      "Müziğin adı değiştirilip kendi üretimi denmeli",
+      "Video yayımlanana kadar konu gizlenmeli"
+    ],
+    "dogru": 1,
+    "aciklama": "İzinsiz içerik plandan çıkarılır."
+  },
+  {
+    "soru": "Çekimden önce her sahnenin kabaca resmini kutular hâlinde sırayla çizen grup ne hazırlıyor?",
+    "secenekler": [
+      "Storyboard",
+      "Dışa aktarma ayarı",
+      "Lisans belgesi",
+      "Ses dalga biçimi"
+    ],
+    "dogru": 0,
+    "aciklama": "Storyboard sahneleri ve sıralarını görsel olarak planlar."
+  },
+  {
+    "soru": "“Öğrenci şişeyi mavi kutuya atar.” görüntüsünden oluşan tek olaylık bölüme ne denir?",
+    "secenekler": [
+      "Sahne",
+      "Geçiş",
+      "Hedef izleyici",
+      "Süre taslağı"
+    ],
+    "dogru": 0,
+    "aciklama": "Sahne videoda tek bir olay veya görüntü bölümüdür."
+  },
+  {
+    "soru": "Videonun 1. sınıflara hazırlanacağını belirleyen grup hangi öğeyi netleştirmiştir?",
+    "secenekler": [
+      "Görsel sıra",
+      "Hedef izleyici",
+      "Geçiş",
+      "İzin planı"
+    ],
+    "dogru": 1,
+    "aciklama": "Hedef izleyici mesajın kime göre düzenleneceğini belirler."
+  },
+  {
+    "soru": "Bir yemek videosunda önce malzemeler, sonra karıştırma, sonra sunum gösterilecek. Bu karar neyi belirler?",
+    "secenekler": [
+      "Dosya biçimini",
+      "Görsel sırayı",
+      "Altyazı rengini",
+      "Kamera markasını"
+    ],
+    "dogru": 1,
+    "aciklama": "Görsel sıra bilginin hangi sırayla gösterileceğidir."
+  },
+  {
+    "soru": "Bir sahne kararıp diğeri yavaşça açılıyor. Bu ne olarak planlanır?",
+    "secenekler": [
+      "Storyboard",
+      "Hedef izleyici",
+      "Geçiş",
+      "Süre sınırı"
+    ],
+    "dogru": 2,
+    "aciklama": "Geçiş bir sahneden diğerine geçme biçimidir."
+  },
+  {
+    "soru": "“2. sahnede alt kısımda, 4 saniye: Pilleri çöpe atma!” notu neyin parçasıdır?",
+    "secenekler": [
+      "İzin planının",
+      "Süre sınırının tamamının",
+      "Hedef izleyici tanımının",
+      "Altyazı planının"
+    ],
+    "dogru": 3,
+    "aciklama": "Altyazı planı yazının yerini ve süresini belirler."
+  },
+  {
+    "soru": "Çekilecek kişilerden onay alınacağını ve müziğin kullanım hakkının inceleneceğini yazan bölüm hangisidir?",
+    "secenekler": [
+      "İzin planı",
+      "Süre taslağı",
+      "Görsel sıra",
+      "Sahne adı"
+    ],
+    "dogru": 0,
+    "aciklama": "İzin planı kullanım haklarını önceden inceler."
+  },
+  {
+    "soru": "“Giriş 5 sn, anlatım 30 sn, kapanış 5 sn” çizelgesi nedir?",
+    "secenekler": [
+      "Storyboard çizimi",
+      "Altyazı metni",
+      "Geçiş efekti",
+      "Süre taslağı"
+    ],
+    "dogru": 3,
+    "aciklama": "Süre taslağı her sahneye yaklaşık zaman ayırır."
+  },
+  {
+    "soru": "Sahne listesi hazırlamanın çekim günündeki en belirgin yararı nedir?",
+    "secenekler": [
+      "Kameranın pilini doldurması",
+      "İzinleri kendiliğinden sağlaması",
+      "Videoyu otomatik dışa aktarması",
+      "Gerekli görüntülerin unutulmasını azaltması"
+    ],
+    "dogru": 3,
+    "aciklama": "Liste hangi görüntülerin çekileceğini gösterir."
+  },
+  {
+    "soru": "Aşağıdakilerden hangisi videonun amacını açıkça belirtir?",
+    "secenekler": [
+      "Güzel bir video yapmak",
+      "İzleyiciye yemekhanede tepsi bırakma kuralını öğretmek",
+      "Okulumuzda çekilmiş görüntülerden güzel bir derleme hazırlamak",
+      "Biraz görüntü toplamak"
+    ],
+    "dogru": 1,
+    "aciklama": "Amaç, izleyicide beklenen bilgi veya davranışı söyler."
+  },
+  {
+    "soru": "Okul kurallarını anlatan videoda “kedim oyun oynuyor” sahnesi var. Ne yapılmalıdır?",
+    "secenekler": [
+      "Sona iki kez eklenmeli",
+      "Ana mesajı desteklemediği için çıkarılmalı",
+      "Dikkat çeksin diye en başa alınmalı",
+      "Altyazıyla uzatılmalı"
+    ],
+    "dogru": 1,
+    "aciklama": "Her sahne ana mesaja hizmet etmelidir."
+  },
+  {
+    "soru": "Videonun sonunda izleyiciye ne yapacağını hatırlatan sahne hangi bölümdür?",
+    "secenekler": [
+      "Giriş",
+      "Kapanış",
+      "Geçiş efekti",
+      "İzin formu"
+    ],
+    "dogru": 1,
+    "aciklama": "Kapanış mesajı tamamlar ve yönlendirir."
+  },
+  {
+    "soru": "Bir storyboard karesine çizimle birlikte hangi bilgi yazılırsa çekim kolaylaşır?",
+    "secenekler": [
+      "Görüntüde ne olacağı, söylenecek söz ve süre",
+      "Çizenin en sevdiği renk",
+      "Bilgisayarın seri numarası",
+      "Karelerin hangi kalemle ve ne kadar özenli çizildiği"
+    ],
+    "dogru": 0,
+    "aciklama": "Kare, sahnenin görüntü, anlatım ve zaman bilgisini taşır."
+  },
+  {
+    "soru": "Sessiz izlenecek koridor ekranı için kurguda neye özellikle yer verilmelidir?",
+    "secenekler": [
+      "Okunabilir altyazı ve açık görsellere",
+      "Yalnız sözlü anlatıma",
+      "Yüksek sesli müziğe",
+      "Fısıltıyla söylenen bilgilere"
+    ],
+    "dogru": 0,
+    "aciklama": "Ses duyulmayacağı için mesaj görüntü ve yazıyla verilmelidir."
+  },
+  {
+    "soru": "Kişilerin görünmesini istemeyen bir grup el yıkama adımlarını nasıl çekebilir?",
+    "secenekler": [
+      "Yalnız elleri ve lavaboyu kadraja alarak",
+      "Yüzleri yakından göstererek",
+      "Ad listesini ekranda tutarak",
+      "Arkadaşlarını habersiz kaydederek"
+    ],
+    "dogru": 0,
+    "aciklama": "Kadraj seçimi mahremiyeti korur."
+  },
+  {
+    "soru": "Storyboard'da sıra “doğru kutuyu göster → sorunu göster → kutuları tanıt” biçiminde. İzleyici açısından en mantıklı düzeltme hangisidir?",
+    "secenekler": [
+      "Kutuları tanıt → kapanış → sorunu göster",
+      "Doğru kutu → doğru kutu → doğru kutu",
+      "Sırayı rastgele seçmek",
+      "Sorunu göster → kutuları tanıt → doğru kutuyu göster"
+    ],
+    "dogru": 3,
+    "aciklama": "Sorun, bilgi ve çözüm sırası mesajı anlaşılır kılar."
+  },
+  {
+    "soru": "İki dakikalık sınır için 6 sahne × 25 saniye planlanıyor. Hangi değerlendirme doğrudur?",
+    "secenekler": [
+      "Toplam 120 saniye; plan uygundur",
+      "Toplam 31 saniye; sahne eklenmeli",
+      "Süre ancak yayımdan sonra bilinebilir",
+      "Toplam 150 saniye; 30 saniye azaltılmalı"
+    ],
+    "dogru": 3,
+    "aciklama": "6×25=150 saniyedir, sınır 120 saniyedir."
+  },
+  {
+    "soru": "Deneme okuyuşunda 5 saniyelik sahneye 40 sözcüklük anlatım yazıldığı görülüyor. En uygun çözüm hangisidir?",
+    "secenekler": [
+      "Anlatımı kısaltmak veya sahne süresini artırmak",
+      "Konuşmacıdan anlaşılmayacak hızda okumasını istemek",
+      "Altyazıyı yarım saniye göstermek",
+      "Sahneyi silip anlatımı boş ekrana bırakmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Anlatım ve süre birbirine uygun olmalıdır."
+  },
+  {
+    "soru": "Videoda kullanılacak şarkının lisansını çekim bittikten sonra araştırmanın riski nedir?",
+    "secenekler": [
+      "Şarkı kendiliğinden izinli olur",
+      "Kullanılamazsa kurgu ve zamanlama yeniden yapılmak zorunda kalabilir",
+      "Kamera görüntüyü siler",
+      "Şarkı videoya eklendiği anda lisansı kendiliğinden okul kullanımına döner"
+    ],
+    "dogru": 1,
+    "aciklama": "İzinler baştan belirlenirse emek boşa gitmez."
+  },
+  {
+    "soru": "Arkadaşı storyboard'u inceleyip “2. sahneden 3.'ye neden geçtiğimizi anlamadım” diyor. Bu geri bildirim nasıl kullanılmalıdır?",
+    "secenekler": [
+      "Araya bağlantı kuran bir sahne veya cümle eklenerek",
+      "Arkadaşın görüşü silinerek",
+      "Geçiş efekti hızlandırılıp aynen bırakılarak",
+      "Bütün sahne numaraları kaldırılarak"
+    ],
+    "dogru": 0,
+    "aciklama": "İzleyici gözüyle inceleme kopuk geçişleri gösterir."
+  },
+  {
+    "soru": "Her sahne arasında farklı ve dönen geçiş efekti planlanıyor. En uygun eleştiri hangisidir?",
+    "secenekler": [
+      "Geçiş sayısı arttıkça mesaj kesin güçlenir",
+      "Geçişler sahnelerin yerine geçebilir",
+      "Efektler dikkati mesajdan uzaklaştırabilir; sade ve tutarlı geçiş seçilmeli",
+      "Her sahneye başka efekt koymak, izleyicinin mesajı daha iyi hatırlamasını kesin olarak sağlar"
+    ],
+    "dogru": 2,
+    "aciklama": "Geçiş anlatımı desteklemelidir."
+  },
+  {
+    "soru": "“Videoda herkese seslenelim” diyen grup için neden tek bir hedef izleyici belirlemek yararlıdır?",
+    "secenekler": [
+      "Diğer herkesin izlemesi engellenir",
+      "Hedef belirlenince videonun süresi kendiliğinden kısalır",
+      "Kamera daha net çeker",
+      "Dil, örnek ve süre o gruba göre tutarlı seçilebilir"
+    ],
+    "dogru": 3,
+    "aciklama": "Hedef izleyici kurgu kararlarına yön verir."
+  },
+  {
+    "soru": "Atık videosunda geri dönüşüm kuralı yalnız konuşmayla veriliyor. İşitme güçlüğü olanlar için planlama değişikliği hangisidir?",
+    "secenekler": [
+      "Aynı bilgiyi okunacak süre kadar altyazıyla vermek",
+      "Konuşmayı fon müziğine karıştırmak",
+      "Altyazıyı tek harflik göstermek",
+      "Sahne süresini yarıya indirmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Altyazı planı bilgiyi yazıyla da ulaştırır."
+  },
+  {
+    "soru": "Aşağıdaki iki plandan hangisi uygulanabilirdir? A: “Güzel görüntüler çekeceğiz.” B: “3 sahne: sorun, çözüm, hatırlatma; toplam 40 sn.”",
+    "secenekler": [
+      "A; ayrıntı olmadığı için daha açık",
+      "A; çekim sırasında her şey kendiliğinden netleşir",
+      "B; sahne, sıra ve süre belli",
+      "B; yalnız harfi nedeniyle"
+    ],
+    "dogru": 2,
+    "aciklama": "Taslakta sahneler ve süre belirtilmelidir."
+  },
+  {
+    "soru": "Röportaj için sorular çekimden önce konuğa gösteriliyor ve paylaşım yeri söyleniyor. Bu uygulama neden doğrudur?",
+    "secenekler": [
+      "Soruların sorulmasına gerek kalmaz",
+      "Video daha yüksek çözünürlüklü olur",
+      "Konuk neye izin verdiğini bilerek karar verebilir",
+      "Müzik lisansı yerine geçer"
+    ],
+    "dogru": 2,
+    "aciklama": "Bilgilendirilmiş izin kurgunun parçasıdır."
+  },
+  {
+    "soru": "Süre taslağında kapanışa 1 saniye ayrılmış ve içinde web adresi yazıyor. Sorun nedir?",
+    "secenekler": [
+      "İzleyici yazıyı okuyamaz; süre artırılmalı",
+      "Adres videoda gösterilemez",
+      "Kapanış videonun başında olmalıdır",
+      "1 saniye çok uzundur"
+    ],
+    "dogru": 0,
+    "aciklama": "Ekrandaki bilgi okunacak kadar kalmalıdır."
+  },
+  {
+    "soru": "Aynı mesaj iki ayrı sahnede aynı görüntü ve sözlerle tekrar ediyor; video sınırı aşıyor. Hangi karar uygundur?",
+    "secenekler": [
+      "İkinci tekrarı da ekleyip üç kez göstermek",
+      "Sahne adlarını silmek",
+      "Hedef izleyiciyi değiştirmek",
+      "Gereksiz tekrarı çıkarmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Gereksiz tekrarlar kurgudan çıkarılır."
+  },
+  {
+    "soru": "Çekim yeri yağmurda kullanılamayabilir. İyi bir taslakta ne bulunmalıdır?",
+    "secenekler": [
+      "Yağmur yağarsa videodan vazgeçileceği notu",
+      "Aynı sahne için kapalı alanda yedek çekim planı",
+      "Sahnenin rastgele silinmesi",
+      "İzin planının kaldırılması"
+    ],
+    "dogru": 1,
+    "aciklama": "Ön planlama olası engelleri hesaba katar."
+  },
+  {
+    "soru": "Okul bahçesi videosunda tanınan kişiler arka planda olacak. Çekimden önce en uygun plan hangisidir?",
+    "secenekler": [
+      "Herkesi çekip yüzlerini küçük göründükleri gerekçesiyle aynen kullanmak",
+      "Boş saatte çekmek veya görünecek kişilerden izin almak",
+      "Videoda adlarını da yazmak",
+      "Yayımdan sonra isteyeni silmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Mahremiyet çekim planlanırken gözetilir."
+  },
+  {
+    "soru": "Bir sahnede ekranda uzun paragraf, aynı anda farklı sözlü anlatım planlanıyor. Neden değiştirilmelidir?",
+    "secenekler": [
+      "İzleyici iki farklı bilgiyi aynı anda takip etmekte zorlanır",
+      "Uzun paragraf, sözlü anlatımın süresini kendiliğinden yarıya indirir",
+      "Sözlü anlatım yalnız müzikle olur",
+      "Paragraf dosyayı açılmaz yapar"
+    ],
+    "dogru": 0,
+    "aciklama": "Görüntü, yazı ve ses aynı mesajı desteklemelidir."
+  },
+  {
+    "soru": "Planlanan sahneler: S1 sorun (8 sn), S2 kutular (20 sn), S3 yanlış örnek (15 sn), S4 doğru örnek (15 sn), S5 hatırlatma (7 sn). Sınır 60 sn. Mesajı en az bozan düzenleme hangisidir?",
+    "secenekler": [
+      "S5'i ve S4'ü tamamen silmek",
+      "Bütün sahneleri hiç değiştirmeden daha hızlı oynatmak",
+      "S2, S3 ve S4'ten tekrarları kısaltarak 5 sn azaltmak",
+      "Sırayı tersine çevirmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Toplam 65 saniyedir; küçük kısaltmalar akışı korur."
+  },
+  {
+    "soru": "Aynı videoda S3 (yanlış örnek) en sona alınırsa hangi risk doğar?",
+    "secenekler": [
+      "İzleyicinin aklında doğru davranış yerine yanlış örnek kalabilir",
+      "Videonun süresi artar",
+      "Kutuların rengi değişir",
+      "Sona alınan sahne videoda kendiliğinden görünmez olur ve atlanır"
+    ],
+    "dogru": 0,
+    "aciklama": "Son görülen sahne mesajı güçlü biçimde etkiler."
+  },
+  {
+    "soru": "Bir ekip, kütüphane tanıtımı için çekimden önce şu listeyi yazıyor: amaç, izleyici, sahneler, süre. Hangi eksik, yayın engeline yol açabilir?",
+    "secenekler": [
+      "Sahnelerin numaralandırılması",
+      "Kişi ve müzik izin planı",
+      "Grup üyelerinin boyu",
+      "Kamera çantasının rengi"
+    ],
+    "dogru": 1,
+    "aciklama": "İzin alınmamış görüntü veya müzik yayımlanamaz."
+  },
+  {
+    "soru": "Geri dönüşüm videosunda atıkları ayıran öğrencinin yüzünün görünmesine gerek yoktur. Mahremiyeti koruyan çekim planı hangisidir?",
+    "secenekler": [
+      "Yüzü yakından gösterip altına yalnız adını yazan çekim",
+      "Yüzü habersiz kaydedip yayından sonra soran çekim",
+      "Bütün sınıfı arkadan değil tam karşıdan gösteren çekim",
+      "Yalnız ellerin ve kutu etiketlerinin göründüğü yakın çekim"
+    ],
+    "dogru": 3,
+    "aciklama": "Kimliği göstermeden de eylem anlatılabilir."
+  },
+  {
+    "soru": "1. sınıflar için “güvenli merdiven kullanımı” videosunda hangi taslak en uygundur?",
+    "secenekler": [
+      "Uzun yönetmelik metni ve hızlı geçişler",
+      "Tek uzun çekim, birçok kural bir arada ve altta küçük açıklama yazıları",
+      "Konuyla ilgisiz komik sahneler",
+      "Kısa sahneler, tek davranış, büyük görsel işaret ve yavaş anlatım"
+    ],
+    "dogru": 3,
+    "aciklama": "Kurgu hedef izleyicinin yaşına uygun olmalıdır."
+  },
+  {
+    "soru": "Storyboard'da 4 kare var ama çekimde 6 farklı görüntü gerektiği anlaşılıyor. En doğru adım hangisidir?",
+    "secenekler": [
+      "Eksik görüntüleri unutmak",
+      "Kareleri küçülterek iki görüntüyü yok saymak",
+      "Taslağı ve süre planını güncellemek",
+      "Plansız devam edip sonra karar vermek"
+    ],
+    "dogru": 2,
+    "aciklama": "Kurgu değişikliği taslağa ve süreye yansıtılır."
+  },
+  {
+    "soru": "Videoda internetten bulunan bir harita kullanılacak. İzin planına hangi satır yazılmalıdır?",
+    "secenekler": [
+      "Haritanın boyutu yeterlidir",
+      "İnternette olduğu için serbesttir",
+      "Kaynak yazılmadan kullanılacaktır",
+      "Haritanın kaynağı, lisansı ve atıf gereği"
+    ],
+    "dogru": 3,
+    "aciklama": "Kullanım hakkı ve atıf koşulu önceden not edilir."
+  },
+  {
+    "soru": "Bir grup sahneleri güzel görüntü sırasına göre dizmiş; izleyici deneyin adımlarını karıştırıyor. Sıra neye göre kurulmalıydı?",
+    "secenekler": [
+      "Görüntülerin parlaklığına",
+      "Klip dosyalarının boyutuna",
+      "Deneyin gerçek işlem sırasına",
+      "Grup üyelerinin adlarına"
+    ],
+    "dogru": 2,
+    "aciklama": "Görsel sıra bilginin mantığını izlemelidir."
+  },
+  {
+    "soru": "Ön görüşte öğretmen “video neden izlenecek anlaşılmıyor” diyor. Hangi sahne güçlendirilmelidir?",
+    "secenekler": [
+      "Dosya adının yazıldığı klasör",
+      "Kapanıştaki ekip fotoğrafı",
+      "Sorunu ve amacı gösteren açılış",
+      "Geçiş efekti listesi"
+    ],
+    "dogru": 2,
+    "aciklama": "Açılış izleyiciye neden izlediğini göstermelidir."
+  },
+  {
+    "soru": "Çekimler bitince videonun planlanandan iki kat uzun olduğu görülüyor. Planlama aşamasında hangi kontrol atlanmış olabilir?",
+    "secenekler": [
+      "Sahne sürelerinin toplanıp provayla denenmesi",
+      "Dosyanın ikinci kopyasının alınması",
+      "Başlık renginin seçilmesi",
+      "Kamera ekranının silinmesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Süre taslağı ve prova uzunluğu önceden gösterir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+/* Sözel Mantık Dedektifi ve Paragraf Yapbozu; deneme hakkı ve bildirim mat-zor.css'te */
+.sb-turkce-zor { background: radial-gradient(circle at 85% 10%, #be123c 0%, #0f172a 60%, #4c0519 100%); padding-bottom: 42px; }
+
+/* Sözel Mantık Dedektifi */
+.md-ipucu { text-align: left; margin: 10px 0; padding-left: 28px; font-weight: 800; }
+.md-ipucu li { margin: 5px 0; }
+.md-satir { font: inherit; font-weight: 700; text-align: left; width: 100%; border: 2px solid var(--cizgi); background: #fff; color: var(--lacivert); border-radius: 10px; padding: 7px 10px; min-height: 44px; cursor: pointer; }
+.md-satir.isaretli { background: #f1f5f9; color: #475569; border-style: dashed; }
+.md-satir.isaretli::before { content: '✓ '; }
+.md-tablo { display: grid; grid-template-columns: repeat(var(--gun), minmax(0, 1fr)); gap: 8px; margin: 10px 0; }
+.md-gun { border: 2px solid var(--cizgi); border-radius: 12px; padding: 4px 6px 8px; margin: 0; min-width: 0; }
+.md-gun legend { font-weight: 900; color: #9f1239; padding: 0 4px; }
+.md-gun label { display: block; text-align: left; font-size: .8rem; font-weight: 800; color: var(--soluk); margin-top: 5px; }
+.md-gun select { font: inherit; font-size: .9rem; font-weight: 700; width: 100%; min-height: 44px; border: 2px solid var(--cizgi); border-radius: 8px; background: #fff; color: var(--lacivert); cursor: pointer; }
+
+/* Paragraf Yapbozu */
+.py-baslik { font-weight: 900; color: #9f1239; margin: 10px 0 4px; text-align: left; }
+.py-cumle { display: block; box-sizing: border-box; width: 100%; font: inherit; font-weight: 700; text-align: left; line-height: 1.5; margin: 6px 0; padding: 9px 12px; border: 2px solid var(--cizgi); border-radius: 12px; background: #fff; color: var(--lacivert); }
+button.py-cumle { cursor: pointer; }
+.py-ekle { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.py-ekle .oy-arac, .py-oklar .oy-arac { min-height: 40px; min-width: 40px; justify-content: center; }
+.py-kutu ol { text-align: left; margin: 0; padding-left: 28px; }
+.py-kutu li { margin: 6px 0; padding: 8px 10px; border: 2px solid #fda4af; background: #fff1f2; border-radius: 12px; font-weight: 700; line-height: 1.5; }
+.py-kutu li.py-bos { border-style: dashed; background: #fff; color: var(--soluk); }
+.py-oklar { display: flex; justify-content: flex-end; gap: 6px; margin-top: 4px; }
+.py-cozum { text-align: left; }
+
+#oyun-kutu:fullscreen .md, #oyun-kutu:fullscreen .py { max-width: 1000px; }
+@media (max-width: 700px) {
+  .md-tablo { grid-template-columns: 1fr; }
+  .md-gun label { display: flex; align-items: center; gap: 8px; }
+  .md-gun label span { flex: 0 0 82px; }
+}

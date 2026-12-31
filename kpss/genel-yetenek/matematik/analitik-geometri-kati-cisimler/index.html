@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analitik Geometri ve Katı Cisimler – KPSS Matematik | Us Ders</title>
+  <meta name="description" content="KPSS Matematik analitik geometri ve katı cisimler konu anlatımı: koordinat düzlemi, iki nokta arası uzaklık, orta nokta, eğim, doğru denklemi, paralel ve dik doğrular; küp, prizma, silindir, koni ve kürenin hacim ve alanı. Özet ve 15 soruluk çözümlü test.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" type="image/png" href="/ortak/img/favicon.png">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="canonical" href="https://fen.sentralyx.com/kpss/genel-yetenek/matematik/analitik-geometri-kati-cisimler/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Us Ders">
+  <meta property="og:title" content="Analitik Geometri ve Katı Cisimler – KPSS Matematik | Us Ders">
+  <meta property="og:description" content="KPSS Matematik analitik geometri ve katı cisimler konu anlatımı: koordinat düzlemi, iki nokta arası uzaklık, orta nokta, eğim, doğru denklemi, paralel ve dik doğrular; küp, prizma, silindir, koni ve kürenin hacim ve alanı. Özet ve 15 soruluk çözümlü test.">
+  <meta property="og:url" content="https://fen.sentralyx.com/kpss/genel-yetenek/matematik/analitik-geometri-kati-cisimler/">
+  <meta property="og:image" content="https://fen.sentralyx.com/ortak/img/usders-logo.png">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="133">
+  <meta name="twitter:card" content="summary">
+</head>
+<body class="y-konu y-canli y-yetiskin" style="--d:#6d28d9;--da:#f1ebfd">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+        <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>KPSS · Matematik</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a class="aktif" aria-current="true" href="/kpss/">KPSS</a></div>
+          <p>KPSS dersi</p>
+          <div class="p-ders"><a href="/kpss/genel-yetenek/turkce/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a class="aktif" aria-current="true" href="/kpss/genel-yetenek/matematik/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/kpss/genel-kultur/tarih/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>Tarih</span></a><a href="/kpss/genel-kultur/cografya/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Coğrafya</span></a><a href="/kpss/genel-kultur/vatandaslik/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M4 7h16M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 0 6 0z"/></svg><span>Vatandaşlık</span></a><a href="/kpss/egitim-bilimleri/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg><span>Eğitim Bilimleri</span></a><a href="/kpss/oabt-fen/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>ÖABT Fen</span></a></div>
+        </nav>
+      </details>
+      <button class="ara-dugme" type="button" aria-label="Sitede ara" title="Sitede ara"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Ara</span></button>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/kpss/genel-yetenek/matematik/">‹ KPSS Matematik</a>
+      <div class="ybas-satir"><span class="ders-sim"><img src="/ortak/img/kpss/konu/analitik-geometri-kati-cisimler-3d.webp" width="44" height="44" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:inherit" decoding="async"></span><h1 data-yer="KPSS Matematik">Analitik Geometri ve Katı Cisimler</h1></div>
+      <p>Koordinat düzleminde uzaklık, orta nokta, eğim ve doğru denklemi; katı cisimlerin hacim ve yüzey alanı formülleri.</p>
+      <div class="ybas-alt"><span>16 dk okuma</span><a href="#test-bolumu">15 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="koordinat">Koordinat Düzlemi</h2>
+
+        <p>Koordinat düzlemi, birbirini dik kesen x ve y eksenleriyle dört bölgeye ayrılır:</p>
+        <div class="tablo-kap"><table>
+          <tr><th>Bölge</th><th>x</th><th>y</th></tr>
+          <tr><td>I. bölge</td><td>+</td><td>+</td></tr>
+          <tr><td>II. bölge</td><td>−</td><td>+</td></tr>
+          <tr><td>III. bölge</td><td>−</td><td>−</td></tr>
+          <tr><td>IV. bölge</td><td>+</td><td>−</td></tr>
+        </table></div>
+        <p>(−3, 5) noktası II. bölgededir. Eksenler üzerindeki noktalar hiçbir bölgeye ait değildir.</p>
+        <p class="kutu kutu-ornek"><strong>Ne değişir?</strong> Noktanın bölgesi x ve y'nin işaretine bağlıdır: (−3, 5) II. bölgededir; x'in işareti pozitif olursa (3, 5) noktası I. bölgeye geçer.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uzaklik">İki Nokta Arası Uzaklık ve Orta Nokta</h2>
+
+        <div class="formul">|AB| = √((x₂ − x₁)² + (y₂ − y₁)²) &nbsp;&nbsp;&nbsp; Orta nokta = ((x₁ + x₂)/2, (y₁ + y₂)/2)</div>
+        <ul>
+          <li>A(1, 2) ve B(4, 6) arasındaki uzaklık √(3² + 4²) = <strong>5</strong>.</li>
+          <li>A(2, 3) ve B(6, 7) noktalarının orta noktası <strong>(4, 5)</strong>.</li>
+        </ul>
+        <figure class="sekil"><svg viewBox="0 0 340 215" role="img" aria-label="İki nokta arası uzaklık hesabı adımları" style="max-width:420px;margin:0 auto" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="8" width="300" height="49" rx="8" fill="#eaf2ff" stroke="#3b6fc9" stroke-width="1.5"/><text x="170.0" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Farkları bul</text><text x="170.0" y="45" text-anchor="middle" font-size="13" fill="#1e293b">A(1, 2), B(4, 6): x farkı 3, y farkı 4</text><line x1="170" y1="57" x2="170" y2="79" stroke="#475569" stroke-width="2"/><path d="M165 74 L170 82 L175 74 Z" fill="#475569"/><rect x="20" y="83" width="300" height="49" rx="8" fill="#e9f7ef" stroke="#2e8b57" stroke-width="1.5"/><text x="170.0" y="103" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Karelerini topla</text><text x="170.0" y="120" text-anchor="middle" font-size="13" fill="#1e293b">3² + 4² = 25</text><line x1="170" y1="132" x2="170" y2="154" stroke="#475569" stroke-width="2"/><path d="M165 149 L170 157 L175 149 Z" fill="#475569"/><rect x="20" y="158" width="300" height="49" rx="8" fill="#fff4e0" stroke="#c27c0e" stroke-width="1.5"/><text x="170.0" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Karekökünü al</text><text x="170.0" y="195" text-anchor="middle" font-size="13" fill="#1e293b">|AB| = 5</text></svg><figcaption>İki nokta arası uzaklık: farkların kareleri toplanır, karekök alınır.</figcaption></figure>
+        <div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;A(−1, 3) ve B(5, 11) noktaları arasındaki uzaklık kaçtır?&quot;, &quot;secenekler&quot;: [&quot;10&quot;, &quot;14&quot;, &quot;100&quot;, &quot;7&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;|AB| = √((5 − (−1))² + (11 − 3)²) = √(36 + 64) = √100 = 10. 100 kök alınmamış değerdir.&quot;}"></div>
+
+        <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="dogru">Eğim ve Doğru Denklemi</h2>
+
+        <div class="formul">Eğim m = (y₂ − y₁) / (x₂ − x₁) &nbsp;&nbsp;&nbsp; Doğru denklemi: y = mx + n</div>
+        <ul>
+          <li>A(1, 2) ve B(3, 8) noktalarından geçen doğrunun eğimi 6 / 2 = <strong>3</strong>.</li>
+          <li>Eğimi 2 olan ve (0, 3) noktasından geçen doğrunun denklemi <strong>y = 2x + 3</strong>'tür (n, y eksenini kestiği noktadır).</li>
+          <li>Doğrunun x eksenini kestiği nokta için y = 0 yazılır: y = 2x − 4 → x = 2 → <strong>(2, 0)</strong>.</li>
+          <li><strong>Paralel doğruların</strong> eğimleri eşittir; <strong>dik doğruların</strong> eğimleri çarpımı −1'dir. Eğimi 2 olan doğruya dik doğrunun eğimi <strong>−1/2</strong>'dir.</li>
+        </ul>
+        <div class="tablo-kap"><table>
+          <tr><th>Konu</th><th>Kural</th><th>Sayfadaki örnek</th></tr>
+          <tr><td>Eğim</td><td>m = (y₂ − y₁) / (x₂ − x₁)</td><td>A(1, 2), B(3, 8) → m = 3</td></tr>
+          <tr><td>Paralel doğrular</td><td>Eğimleri eşittir</td><td>—</td></tr>
+          <tr><td>Dik doğrular</td><td>Eğimleri çarpımı −1'dir</td><td>Eğimi 2 olan doğruya dik doğrunun eğimi −1/2</td></tr>
+          <tr><td>x eksenini kesme noktası</td><td>y = 0 yazılır</td><td>y = 2x − 4 → x = 2 → (2, 0)</td></tr>
+        </table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="prizma">Küp ve Prizmalar</h2>
+
+        <div class="tablo-kap"><table>
+          <tr><th>Cisim</th><th>Hacim</th><th>Yüzey alanı</th></tr>
+          <tr><td>Küp (kenar a)</td><td>a³</td><td>6a²</td></tr>
+          <tr><td>Dikdörtgenler prizması (a, b, c)</td><td>a · b · c</td><td>2(ab + bc + ac)</td></tr>
+          <tr><td>Prizma (genel)</td><td>Taban alanı · yükseklik</td><td>—</td></tr>
+          <tr><td>Piramit</td><td>Taban alanı · yükseklik / 3</td><td>—</td></tr>
+        </table></div>
+        <ul>
+          <li>Kenarı 3 cm olan küpün hacmi <strong>27 cm³</strong>; kenarı 4 cm olan küpün yüzey alanı 6 · 16 = <strong>96 cm²</strong>.</li>
+          <li>Boyutları 2, 3 ve 5 cm olan dikdörtgenler prizmasının hacmi <strong>30 cm³</strong>.</li>
+        </ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="silindir">Silindir, Koni ve Küre</h2>
+
+        <div class="tablo-kap"><table>
+          <tr><th>Cisim</th><th>Hacim</th><th>Yüzey alanı</th></tr>
+          <tr><td>Silindir</td><td>πr²h</td><td>2πr² + 2πrh</td></tr>
+          <tr><td>Koni</td><td>πr²h / 3</td><td>πr² + πrℓ (ℓ: ana doğru)</td></tr>
+          <tr><td>Küre</td><td>4πr³ / 3</td><td>4πr²</td></tr>
+        </table></div>
+        <ul>
+          <li>Yarıçapı 3, yüksekliği 5 olan silindirin hacmi π · 9 · 5 = <strong>45π</strong>.</li>
+          <li>Yarıçapı 3, yüksekliği 4 olan koninin hacmi π · 9 · 4 / 3 = <strong>12π</strong>.</li>
+          <li>Yarıçapı 3 olan kürenin hacmi 4π · 27 / 3 = <strong>36π</strong>; yarıçapı 2 olan kürenin yüzey alanı 4π · 4 = <strong>16π</strong>.</li>
+        </ul>
+        <p class="kutu kutu-dikkat"><strong>Ayırt et:</strong> Koninin hacmi πr²h / 3, yüzey alanı πr² + πrℓ'dir; ℓ ana doğrudur, yükseklik değildir. Hacim 3'e bölünür, yüzey alanı bölünmez.</p>
+        <div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Yarıçapı 6, yüksekliği 10 olan koninin hacmi kaçtır?&quot;, &quot;secenekler&quot;: [&quot;360π&quot;, &quot;120π&quot;, &quot;1080π&quot;, &quot;240π&quot;], &quot;dogru&quot;: 1, &quot;aciklama&quot;: &quot;Hacim = πr²h / 3 = π · 36 · 10 / 3 = 120π. 3&#x27;e bölmeyi unutmak 360π verir.&quot;}"></div>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>II. bölgede x negatif, y pozitiftir; eksenlerdeki noktalar bölgeye ait değildir.</li>
+            <li>Uzaklık √((x₂ − x₁)² + (y₂ − y₁)²); orta nokta koordinatların ortalamasıdır.</li>
+            <li>Eğim (y₂ − y₁)/(x₂ − x₁); y = mx + n doğrusunda m eğim, n y eksenini kestiği noktadır.</li>
+            <li>Paralel doğruların eğimleri eşit, dik doğruların eğimleri çarpımı −1'dir.</li>
+            <li>Küp a³ ve 6a²; dikdörtgenler prizması abc; piramit ve koni hacmi, prizma ve silindirin üçte biridir.</li>
+            <li>Silindir πr²h; koni πr²h/3; küre hacmi 4πr³/3, yüzey alanı 4πr².</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>7 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#koordinat">Koordinat düzlemi</a></li>
+            <li><a href="#uzaklik">Uzaklık ve orta nokta</a></li>
+            <li><a href="#dogru">Eğim ve doğru denklemi</a></li>
+            <li><a href="#prizma">Küp ve prizmalar</a></li>
+            <li><a href="#silindir">Silindir, koni ve küre</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 15 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+        <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+      </aside>
+    </div>
+
+    <nav class="unite-gecis" aria-label="Konular arası geçiş">
+      <a class="gecis-onceki" href="/kpss/genel-yetenek/matematik/cokgenler-cember-daire/"><small>← Önceki konu</small>🔷 Geometri: Çokgenler, Çember ve Daire</a>
+    </nav>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+          <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Us Ders</span>
+      <span>Öğrenmenin Her Aşamasında Yanındayız</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_SORULARI = [
+  {
+    "soru": "A(1, 2) ve B(4, 6) noktaları arasındaki uzaklık kaç birimdir?",
+    "secenekler": [
+      "7",
+      "5",
+      "4",
+      "3",
+      "25"
+    ],
+    "dogru": 1,
+    "aciklama": "√((4 − 1)² + (6 − 2)²) = √(9 + 16) = 5."
+  },
+  {
+    "soru": "A(2, 3) ve B(6, 7) noktalarının orta noktası aşağıdakilerden hangisidir?",
+    "secenekler": [
+      "(8, 10)",
+      "(2, 2)",
+      "(4, 4)",
+      "(3, 5)",
+      "(4, 5)"
+    ],
+    "dogru": 4,
+    "aciklama": "((2 + 6)/2, (3 + 7)/2) = (4, 5)."
+  },
+  {
+    "soru": "A(1, 2) ve B(3, 8) noktalarından geçen doğrunun eğimi kaçtır?",
+    "secenekler": [
+      "3",
+      "1/3",
+      "2",
+      "6",
+      "−3"
+    ],
+    "dogru": 0,
+    "aciklama": "m = (8 − 2) / (3 − 1) = 6 / 2 = 3."
+  },
+  {
+    "soru": "y = 2x − 4 doğrusunun x eksenini kestiği nokta aşağıdakilerden hangisidir?",
+    "secenekler": [
+      "(0, −4)",
+      "(−2, 0)",
+      "(4, 0)",
+      "(2, 0)",
+      "(0, 2)"
+    ],
+    "dogru": 3,
+    "aciklama": "y = 0 yazılırsa 2x − 4 = 0 → x = 2; nokta (2, 0)."
+  },
+  {
+    "soru": "y = 3x + 1 doğrusuna paralel olan bir doğrunun eğimi kaçtır?",
+    "secenekler": [
+      "1",
+      "−3",
+      "3",
+      "−1/3",
+      "1/3"
+    ],
+    "dogru": 2,
+    "aciklama": "Paralel doğruların eğimleri eşittir: 3."
+  },
+  {
+    "soru": "Eğimi 2 olan bir doğruya dik olan doğrunun eğimi kaçtır?",
+    "secenekler": [
+      "2",
+      "−2",
+      "1/2",
+      "−1/2",
+      "0"
+    ],
+    "dogru": 3,
+    "aciklama": "Dik doğruların eğimleri çarpımı −1'dir: 2 · m = −1 → m = −1/2."
+  },
+  {
+    "soru": "(−3, 5) noktası koordinat düzleminin hangi bölgesindedir?",
+    "secenekler": [
+      "I. bölge",
+      "III. bölge",
+      "IV. bölge",
+      "x ekseni üzerinde",
+      "II. bölge"
+    ],
+    "dogru": 4,
+    "aciklama": "x negatif, y pozitif olduğundan nokta II. bölgededir."
+  },
+  {
+    "soru": "Bir kenarı 3 cm olan küpün hacmi kaç cm³'tür?",
+    "secenekler": [
+      "9",
+      "27",
+      "18",
+      "54",
+      "81"
+    ],
+    "dogru": 1,
+    "aciklama": "Hacim = a³ = 27 cm³."
+  },
+  {
+    "soru": "Bir kenarı 4 cm olan küpün yüzey alanı kaç cm²'dir?",
+    "secenekler": [
+      "96",
+      "64",
+      "48",
+      "16",
+      "24"
+    ],
+    "dogru": 0,
+    "aciklama": "Yüzey alanı = 6a² = 6 · 16 = 96 cm²."
+  },
+  {
+    "soru": "Boyutları 2 cm, 3 cm ve 5 cm olan dikdörtgenler prizmasının hacmi kaç cm³'tür?",
+    "secenekler": [
+      "10",
+      "31",
+      "62",
+      "30",
+      "15"
+    ],
+    "dogru": 3,
+    "aciklama": "Hacim = 2 · 3 · 5 = 30 cm³."
+  },
+  {
+    "soru": "Taban yarıçapı 3 cm, yüksekliği 5 cm olan silindirin hacmi kaç cm³'tür?",
+    "secenekler": [
+      "15π",
+      "30π",
+      "45π",
+      "75π",
+      "90π"
+    ],
+    "dogru": 2,
+    "aciklama": "Hacim = πr²h = π · 9 · 5 = 45π cm³."
+  },
+  {
+    "soru": "Taban yarıçapı 3 cm, yüksekliği 4 cm olan koninin hacmi kaç cm³'tür?",
+    "secenekler": [
+      "36π",
+      "12π",
+      "24π",
+      "9π",
+      "48π"
+    ],
+    "dogru": 1,
+    "aciklama": "Hacim = πr²h / 3 = π · 9 · 4 / 3 = 12π cm³."
+  },
+  {
+    "soru": "Yarıçapı 3 cm olan kürenin hacmi kaç cm³'tür?",
+    "secenekler": [
+      "12π",
+      "27π",
+      "108π",
+      "9π",
+      "36π"
+    ],
+    "dogru": 4,
+    "aciklama": "Hacim = 4πr³ / 3 = 4π · 27 / 3 = 36π cm³."
+  },
+  {
+    "soru": "Yarıçapı 2 cm olan kürenin yüzey alanı kaç cm²'dir?",
+    "secenekler": [
+      "16π",
+      "8π",
+      "4π",
+      "32π/3",
+      "12π"
+    ],
+    "dogru": 0,
+    "aciklama": "Yüzey alanı = 4πr² = 4π · 4 = 16π cm²."
+  },
+  {
+    "soru": "Eğimi 2 olan ve (0, 3) noktasından geçen doğrunun denklemi aşağıdakilerden hangisidir?",
+    "secenekler": [
+      "y = 3x + 2",
+      "y = 2x − 3",
+      "y = 2x + 3",
+      "y = −2x + 3",
+      "y = x + 3"
+    ],
+    "dogru": 2,
+    "aciklama": "y = mx + n; m = 2 ve n = 3 olduğundan y = 2x + 3."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

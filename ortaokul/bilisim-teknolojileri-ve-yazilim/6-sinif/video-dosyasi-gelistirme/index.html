@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Dosyası Geliştirme – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Us Ders</title>
+  <meta name="description" content="Video geliştirme; çekilmiş klipleri kurgudaki sıraya koyma, süreleri düzenleme, yazı ve ses ekleme, ön izleme ve dışa aktarma adımlarından oluşur.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" type="image/png" href="/ortak/img/favicon.png">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="canonical" href="https://fen.sentralyx.com/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-dosyasi-gelistirme/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Us Ders">
+  <meta property="og:title" content="Video Dosyası Geliştirme – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Us Ders">
+  <meta property="og:description" content="Video geliştirme; çekilmiş klipleri kurgudaki sıraya koyma, süreleri düzenleme, yazı ve ses ekleme, ön izleme ve dışa aktarma adımlarından oluşur.">
+  <meta property="og:url" content="https://fen.sentralyx.com/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-dosyasi-gelistirme/">
+  <meta property="og:image" content="https://fen.sentralyx.com/ortak/img/usders-logo.png">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="133">
+  <meta name="twitter:card" content="summary">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+        <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+      <button class="ara-dugme" type="button" aria-label="Sitede ara" title="Sitede ara"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Ara</span></button>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">‹ 6. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <img class="kapak-simge" src="/ortak/img/ortaokul/kapak-simge/6/bilisim-teknolojileri-ve-yazilim/6-bilisim-teknolojileri-ve-yazilim-video-dosyasi-gelistirme-3d.webp" width="72" height="72" alt="" loading="lazy">
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="6. Sınıf Bilişim Teknolojileri ve Yazılım">Video Dosyası Geliştirme</h1></div>
+      <p>Video geliştirme; çekilmiş klipleri kurgudaki sıraya koyma, süreleri düzenleme, yazı ve ses ekleme, ön izleme ve dışa aktarma adımlarından oluşur.</p>
+      <div class="ybas-alt"><span>10 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Video geliştirme; çekilmiş klipleri kurgudaki sıraya koyma, süreleri düzenleme, yazı ve ses ekleme, ön izleme ve dışa aktarma adımlarından oluşur. Kesme noktaları mesajı bozmayacak biçimde seçilir. Altyazı okunaklı ve ekranda yeterince uzun kalmalı; ses, görüntüyle uyuşmalıdır. Son ürün hedef ekranda izlenir ve dosya boyutu, biçim, süre, kaynak/lisans ve izinler kontrol edilir. Bir ölçüte uymayan bölüm düzeltilip yeniden izlenir; yalnızca dosyanın açılması kaliteli olduğu anlamına gelmez.</p><p>Günlük yaşam: Bahçe tanıtımında klipte rüzgâr sesi anlatımı örtüyorsa o bölüm yeniden kaydedilir veya ses dengelenir. Altyazı taşmışsa kısa cümleye bölünür; dışa aktarılan sürüm telefonda da izlenir.</p><h3>Yalnızca dosyanın açılması yetmez</h3><p>Bir videonun bilgisayarda açılması, kaliteli olduğu anlamına gelmez. Videoyu kurguya göre kontrol etmek gerekir: Altyazı okunuyor mu? Ses görüntüyle uyuşuyor mu? Süre uygun mu? Kaynak ve izinler yazılı mı? Bir ölçüt karşılanmıyorsa o bölüm düzeltilir ve ürün yeniden izlenir. Kontrol bir kez değil, her düzeltmeden sonra tekrarlanır.</p><div class="tablo-kap"><table><caption>Son kontrol listesi</caption><thead><tr><th scope="col">Ölçüt</th><th scope="col">Neye bakılır?</th><th scope="col">Sorun varsa ne yapılır?</th></tr></thead><tbody><tr><th scope="row">Altyazı</th><td>Okunuyor mu, ekranda yeterince kalıyor mu?</td><td>Kısalt, bölüm bölüm göster.</td></tr><tr><th scope="row">Ses-görüntü uyumu</th><td>Anlatım, görüntüyle aynı anda mı?</td><td>Kaydır ya da yeniden kaydet.</td></tr><tr><th scope="row">Ses dengesi</th><td>Rüzgâr ya da müzik konuşmayı örtüyor mu?</td><td>Düzeyi dengele.</td></tr><tr><th scope="row">Hedef cihaz</th><td>Telefonda ve bilgisayarda açılıyor mu?</td><td>Biçimi değiştir.</td></tr><tr><th scope="row">Kaynak ve izin</th><td>Görüntü, müzik, kişi izni var mı?</td><td>İzinsizi çıkar ya da izin al.</td></tr></tbody></table></div><p class="kutu kutu-ornek"><strong>Rüzgâr sesi sorunu:</strong> Bahçe tanıtım videosunda anlatım rüzgâr sesi yüzünden duyulmuyor. Çözüm olarak anlatım yeniden kaydedilebilir ya da klibin sesi kısılabilir. Sorun bulunduğunda tüm videoyu silmek gerekmez; yalnız ilgili bölüm düzeltilir.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Videodaki altyazı ekrandan taşıyor ve okunmuyor. En uygun düzeltme hangisidir?&quot;, &quot;secenekler&quot;: [&quot;Altyazıyı tamamen kaldırıp videoyu olduğu gibi bırakmak&quot;, &quot;Altyazıyı kısa cümlelere bölüp okunur yapmak&quot;, &quot;Yazıyı daha da büyütüp taşmayı artırmak&quot;, &quot;Videoyu hiç paylaşmayıp çalışmayı silmek&quot;], &quot;dogru&quot;: 1, &quot;aciklama&quot;: &quot;Uzun altyazı kısa cümlelere bölününce ekrana sığar ve okunur. Kaldırmak, işitme güçlüğü olan izleyiciyi dışarıda bırakır.&quot;}"></div><h3>Hangi dosya, hangi amaç için?</h3><p>Videoyu nereye göndereceğine göre süre, boyut ve biçim değişebilir. Bazı paylaşım yerleri dosya boyutuna sınır koyar. Büyük dosyayı sıkıştırırsan boyut küçülür ama görüntü kalitesi bir miktar düşebilir. Bu yüzden dışa aktarırken amaç, hedef ve sınır birlikte düşünülür.</p><p class="kutu kutu-dikkat"><strong>Unutma:</strong> Kullandığın görüntü, müzik ya da yazı bir başkasına aitse kaynağını ve izin koşulunu kayda geçir.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Sıkıştırmayla ilgili hangi ifade doğrudur?&quot;, &quot;secenekler&quot;: [&quot;Boyutu küçültür, kaliteyi bir miktar düşürebilir.&quot;, &quot;Dosyayı her zaman daha büyük ve kaliteli yapar.&quot;, &quot;Telif hakkını ortadan kaldırıp serbest bırakır.&quot;, &quot;Her zaman görüntü kalitesini artıran bir işlemdir.&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;Sıkıştırma dosyayı küçültür ama bazı ayrıntıları kaybettirebilir. Bu nedenle hedefe uygun oran seçilir.&quot;}"></div><h3>Videoyu dışa aktarma: MP4, AVI, MOV, MKV</h3><p>Video düzenleme tamamlandığında projeyi bir video dosyası olarak dışa aktarırız. Dosya biçimi, görüntü ve sesin bir kutu gibi birlikte saklandığı kapsayıcıyı belirler. Kutunun içindeki görüntü ve sesin sıkıştırılma yöntemine kodek denir. Aynı kapsayıcı farklı kodeklerle hazırlanabileceği için bir cihazın bir biçimi oynatması, o biçimdeki her dosyayı oynatacağı anlamına gelmez.</p><div class="tablo-kap"><table><caption>Video biçimlerini karşılaştır</caption><thead><tr><th scope="col">Biçim</th><th scope="col">Genel özellik</th><th scope="col">Ne zaman uygun?</th></tr></thead><tbody><tr><th scope="row">MP4</th><td>Boyut ve kalite dengesi iyidir; telefon, bilgisayar ve internet sitelerinde çok yaygın desteklenir.</td><td>Videoyu paylaşmak, okul sistemine yüklemek veya sunuda göstermek için.</td></tr><tr><th scope="row">AVI</th><td>Eski ve yaygın bir biçimdir; dosyaları çoğunlukla büyük olur.</td><td>Eski programlarla uyum gerektiğinde.</td></tr><tr><th scope="row">MOV</th><td>Apple cihazlarında yaygın olan, kalitesi yüksek bir biçimdir; dosyası büyük olabilir.</td><td>Apple cihazlarında düzenleme ve yüksek kalite için.</td></tr><tr><th scope="row">MKV</th><td>Birden çok ses ve altyazı kaydını tek dosyada tutabilir; bazı cihazlarda oynatıcı gerekebilir.</td><td>Çok dilli ya da altyazılı videoları saklamak için.</td></tr></tbody></table></div><p class="kutu kutu-ornek"><strong>Nereye göndereceğine göre seç:</strong> Sınıf grubuna göndereceğin kısa bir videoyu MP4 olarak dışa aktarırsan çoğu cihazda sorunsuz açılır. Süreyi kısa tutup çözünürlüğü düşürürsen dosya daha da küçülür ve daha hızlı yüklenir.</p><p class="kutu kutu-dikkat"><strong>Unutma:</strong> Dosya biçimi, süre ve çözünürlük birlikte dosya boyutunu etkiler. Dışa aktarmadan önce videoyu nereye göndereceğini ve o ortamın boyut sınırını kontrol et.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir öğrenci hazırladığı videoyu çok sayıda farklı cihazda sorunsuz açılması için paylaşacak. Hangi dışa aktarma biçimi daha uygundur?&quot;, &quot;secenekler&quot;: [&quot;MP4&quot;, &quot;Uzantısı olmayan dosya&quot;, &quot;Yalnız ses dosyası biçimi&quot;, &quot;Hiçbiri&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;MP4 boyut ve kalite dengesi iyi olan, pek çok cihazda desteklenen bir biçimdir.&quot;}"></div><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Aynı videoyu birkaç dilde ses ve altyazı seçeneğiyle tek dosyada saklamak için hangi biçim daha uygundur?&quot;, &quot;secenekler&quot;: [&quot;MKV&quot;, &quot;Yalnız WAV&quot;, &quot;Yalnız MP3&quot;, &quot;Hiçbiri&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;MKV birden çok ses ve altyazı kaydını tek dosyada tutabilir.&quot;}"></div><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Video dosyasının büyüklüğünü küçültmek için hangisi yapılabilir?&quot;, &quot;secenekler&quot;: [&quot;Süreyi ya da çözünürlüğü düşürmek&quot;, &quot;Dosya adını uzatmak&quot;, &quot;Sesi daha yüksek yapmak&quot;, &quot;Dosyayı yeniden adlandırmak&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;Süre ve çözünürlük azalınca dosya boyutu da küçülür.&quot;}"></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 518" width="360" height="518" style="max-width:100%;height:auto" font-family="Nunito, Segoe UI, Arial, sans-serif" role="img" aria-label="Video Dosyası Geliştirme. 1. adım: Klipleri storyboard sırasıyla yerleştir. · 2. adım: Başlık, altyazı ve sesleri ekle; geçişleri az kullan. · 3. adım: Ön izlemede ses, yazı ve görüntü hatalarını not edip düzelt. · 4. adım: Dışa aktar, hedef cihazda yeniden izle ve kaynakları belirt."><rect width="360" height="518" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="20" font-weight="700">Video Dosyası Geliştirme</text><rect x="16" y="62" width="328" height="72" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="87" fill="#19586e" font-size="17" font-weight="700">1. adım</text><text x="29" y="113" fill="#193649" font-size="17">Klipleri storyboard sırasıyla yerleştir.</text><path d="M180 138v17m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="160" width="328" height="96" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="185" fill="#504273" font-size="17" font-weight="700">2. adım</text><text x="29" y="211" fill="#193649" font-size="17">Başlık, altyazı ve sesleri ekle; geçişleri</text><text x="29" y="235" fill="#193649" font-size="17">az kullan.</text><path d="M180 260v17m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="282" width="328" height="96" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="307" fill="#19586e" font-size="17" font-weight="700">3. adım</text><text x="29" y="333" fill="#193649" font-size="17">Ön izlemede ses, yazı ve görüntü</text><text x="29" y="357" fill="#193649" font-size="17">hatalarını not edip düzelt.</text><path d="M180 382v17m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="404" width="328" height="96" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="429" fill="#504273" font-size="17" font-weight="700">4. adım</text><text x="29" y="455" fill="#193649" font-size="17">Dışa aktar, hedef cihazda yeniden izle</text><text x="29" y="479" fill="#193649" font-size="17">ve kaynakları belirt.</text></svg><figcaption style="padding:8px 14px 0;font-size:.9rem;text-align:center">Video Dosyası Geliştirme. 1. adım: Klipleri storyboard sırasıyla yerleştir. · 2. adım: Başlık, altyazı ve sesleri ekle; geçişleri az kullan. · 3. adım: Ön izlemede ses, yazı ve görüntü hatalarını not edip düzelt. · 4. adım: Dışa aktar, hedef cihazda yeniden izle ve kaynakları belirt.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<div class="tablo-kap"><table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Montaj</th><td>Çekilen klipleri anlamlı sırada birleştirmektir.</td></tr><tr><th scope='row'>Görüntü-ses uyumu</th><td>Sesin ilgili görüntü ve zamanla örtüşmesidir.</td></tr><tr><th scope='row'>Okunabilirlik</th><td>Başlık ve altyazının rahat seçilebilmesidir.</td></tr><tr><th scope='row'>Ön izleme denetimi</th><td>Kesme, sıra ve geçiş hatalarını dışa aktarmadan bulur.</td></tr><tr><th scope='row'>Hedef cihaz</th><td>Dosyanın izleneceği ekran ve oynatıcıdır.</td></tr><tr><th scope='row'>Sıkıştırma</th><td>Dosya boyutunu azaltırken kaliteyi etkileyebilir.</td></tr><tr><th scope='row'>Kaynak atfı</th><td>Kullanılan izinli içeriğin üreticisini ve lisansını belirtir.</td></tr><tr><th scope='row'>Son sürüm kontrolü</th><td>Dışa aktarılan dosyayı ölçütlerle yeniden izler.</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Örnek 1</h3><p>Klipleri storyboard sırasıyla zaman çizelgesine yerleştir.</p><p>Bu adımın gerekçesi: Planlanan sıra, mesajın izleyiciye anlaşılır biçimde ulaşmasını sağlar.</p><h3>Örnek 2</h3><p>Başlık, altyazı ve gerekli sesleri ekle; geçişleri ölçülü kullan.</p><p>Bu adımın gerekçesi: Yazı ve ses bilgiyi destekler; fazla geçiş ise dikkati içerikten uzaklaştırır.</p><h3>Örnek 3</h3><p>Ön izlemeyi durdurarak ses, yazı ve görüntü hatalarını not et.</p><p>Bu adımın gerekçesi: Durdurup not almak, hatanın yerini kaçırmadan düzeltmeyi sağlar.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<p>Dört sahneli videoyu dışa aktar ve hedef cihazda aç.</p><details><summary>Örnek çözüm ve kontrol</summary><p>Okunurluk, ses uyumu, süre ve izin kontrolünü dört ayrı ölçüt olarak değerlendir.</p><p>Bir kusur bulduysan düzeltmeden önce-sonra kaydını yaz.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Bir videonun başarılı olduğunu hangi ölçütlerle değerlendirirsin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Mesaj anlaşılıyor mu, sahne sırası mantıklı mı, ses ve görüntü uyumlu mu, altyazı okunuyor mu, süre uygun mu ve kullanılan içeriklerin izni ile kaynağı belli mi diye bakarım.</p><p>Değerlendirme: Anlatım, teknik nitelik ve izin ölçütlerinden örnekler var mı?</p></details><p>Dışa aktarılan dosyada fark edilen hatayı nasıl düzeltirsin?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Hatanın zamanını not ederim, düzenlenebilir proje dosyasını açıp o bölümü düzeltirim, ön izlerim ve yeniden dışa aktarırım. Yeni dosyayı baştan sona tekrar izlerim.</p><p>Değerlendirme: Proje dosyasında düzeltme, yeniden dışa aktarma ve kontrol sırası var mı?</p></details><p>Altyazı ve ses dengesinin erişilebilirliğe katkısını anlat.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Altyazı, sesi duyamayan veya sessiz ortamda izleyen kişinin sözleri takip etmesini sağlar. Dengeli ses, konuşmanın müziğin altında kaybolmamasını ve rahat duyulmasını sağlar.</p><p>Değerlendirme: Altyazı ve ses dengesinin her birinin yararı açıklanmış mı?</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li>Altyazı okunurluğu ve ses-görüntü eşleşmesini denetlememek.</li><li>Dosyanın açılmasını ürünün başarılı olması için yeterli görmek.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/tablolama-programlarina-giris/">Tablolama Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/gercek-yasam-problemleri-ile-tablolama/">Gerçek Yaşam Problemleri ile Tablolama</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/veri-toplama-ve-duzenleme/">Veri Toplama ve Düzenleme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/veri-analizi-ve-gorsellestirme/">Veri Analizi ve Görselleştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-duzenleme-programlarina-giris/">Ses Düzenleme Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-dosyasi-icin-kurgu-olusturma/">Ses Dosyası İçin Kurgu Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-dosyasi-gelistirme/">Ses Dosyası Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-duzenleme-programlarina-giris/">Video Düzenleme Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-dosyasi-icin-kurgu-olusturma/">Video Dosyası İçin Kurgu Oluşturma</a></li><li aria-current="page">Video Dosyası Geliştirme</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/dijital-urun-tasarimi-ve-gelistirme-degerlendirmesi/">Tema değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/683">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 72–85</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Video geliştirme; çekilmiş klipleri kurgudaki sıraya koyma, süreleri düzenleme, yazı ve ses ekleme, ön izleme ve dışa aktarma adımlarından oluşur.</li>
+            <li>Uygulama sırası: Klipleri storyboard sırasıyla zaman çizelgesine yerleştir. Başlık, altyazı ve gerekli sesleri ekle; geçişleri ölçülü kullan.</li>
+            <li>Sık yapılan hata: Altyazı okunurluğu ve ses-görüntü eşleşmesini denetlememek.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+          <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Us Ders</span>
+      <span>Öğrenmenin Her Aşamasında Yanındayız</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "“Çekilen klipleri anlamlı sırada birleştirmektir.” tanımı hangi kavramı anlatır?",
+    "secenekler": [
+      "Okunabilirlik",
+      "Montaj",
+      "Ön izleme denetimi",
+      "Hedef cihaz"
+    ],
+    "dogru": 1,
+    "aciklama": "Montaj, çekilen klipleri anlamlı sırada birleştirmektir."
+  },
+  {
+    "soru": "Bir kavram kartında şu açıklama yazıyor: Sesin ilgili görüntü ve zamanla örtüşmesidir. Kartın başlığı hangisi olmalıdır?",
+    "secenekler": [
+      "Görüntü-ses uyumu",
+      "Hedef cihaz",
+      "Sıkıştırma",
+      "Ön izleme denetimi"
+    ],
+    "dogru": 0,
+    "aciklama": "Görüntü-ses uyumu, sesin ilgili görüntü ve zamanla örtüşmesidir."
+  },
+  {
+    "soru": "Ders notundaki “Başlık ve altyazının rahat seçilebilmesidir.” cümlesi hangi terimle tamamlanır?",
+    "secenekler": [
+      "Sıkıştırma",
+      "Kaynak atfı",
+      "Hedef cihaz",
+      "Okunabilirlik"
+    ],
+    "dogru": 3,
+    "aciklama": "Okunabilirlik, başlık ve altyazının rahat seçilebilmesidir."
+  },
+  {
+    "soru": "Video Dosyası Geliştirme konusunda şu özelliğe sahip kavram hangisidir: Kesme, sıra ve geçiş hatalarını dışa aktarmadan bulur.",
+    "secenekler": [
+      "Ön izleme denetimi",
+      "Son sürüm kontrolü",
+      "Sıkıştırma",
+      "Kaynak atfı"
+    ],
+    "dogru": 0,
+    "aciklama": "Ön izleme denetimi, kesme, sıra ve geçiş hatalarını dışa aktarmadan bulur."
+  },
+  {
+    "soru": "Aşağıdaki seçeneklerden hangisi şu açıklamaya karşılık gelir: Dosyanın izleneceği ekran ve oynatıcıdır.",
+    "secenekler": [
+      "Hedef cihaz",
+      "Montaj",
+      "Kaynak atfı",
+      "Son sürüm kontrolü"
+    ],
+    "dogru": 0,
+    "aciklama": "Hedef cihaz, dosyanın izleneceği ekran ve oynatıcıdır."
+  },
+  {
+    "soru": "Bir öğrenci kavramı “Dosya boyutunu azaltırken kaliteyi etkileyebilir.” diye tanımlıyor. Hangi terimi anlatıyor?",
+    "secenekler": [
+      "Son sürüm kontrolü",
+      "Montaj",
+      "Sıkıştırma",
+      "Görüntü-ses uyumu"
+    ],
+    "dogru": 2,
+    "aciklama": "Sıkıştırma, dosya boyutunu azaltırken kaliteyi etkileyebilir."
+  },
+  {
+    "soru": "Sözlükte “Kullanılan izinli içeriğin üreticisini ve lisansını belirtir.” yazıyor. Bu tanımın karşılığı nedir?",
+    "secenekler": [
+      "Montaj",
+      "Görüntü-ses uyumu",
+      "Okunabilirlik",
+      "Kaynak atfı"
+    ],
+    "dogru": 3,
+    "aciklama": "Kaynak atfı, kullanılan izinli içeriğin üreticisini ve lisansını belirtir."
+  },
+  {
+    "soru": "Video Dosyası Geliştirme çalışma kartında «Dışa aktarılan dosyayı ölçütlerle yeniden izler.» bilgisi hangi başlığın altına yazılır?",
+    "secenekler": [
+      "Okunabilirlik",
+      "Görüntü-ses uyumu",
+      "Son sürüm kontrolü",
+      "Ön izleme denetimi"
+    ],
+    "dogru": 2,
+    "aciklama": "Son sürüm kontrolü, dışa aktarılan dosyayı ölçütlerle yeniden izler."
+  },
+  {
+    "soru": "Montajda aynı klip yanlışlıkla iki kez art arda konmuş. Ne yapılmalıdır?",
+    "secenekler": [
+      "Fazla olan kopya zaman çizelgesinden kaldırılmalı",
+      "İki kopya da hızlandırılıp bırakılmalı",
+      "Kopyaların üzerine büyük bir bölüm başlığı yazılmalı",
+      "Videonun dosya adı değiştirilmeli"
+    ],
+    "dogru": 0,
+    "aciklama": "Yinelenen klip anlatımı bozar."
+  },
+  {
+    "soru": "Konuşmacının dudakları oynadıktan 1 saniye sonra sesi geliyor. Hangi düzeltme yapılır?",
+    "secenekler": [
+      "Ses parçası 1 saniye daha geriye kaydırılır",
+      "Görüntü tamamen silinip ses bırakılır",
+      "Altyazı rengi değiştirilir",
+      "Ses parçası 1 saniye öne kaydırılır"
+    ],
+    "dogru": 3,
+    "aciklama": "Geç kalan ses erkene alınınca görüntüyle eşleşir."
+  },
+  {
+    "soru": "Açık renkli ve hareketli bir görüntü üzerindeki yazı için hangi tasarım daha uygundur?",
+    "secenekler": [
+      "Şeritsiz, açık sarı renkte, çok ince ve küçük harflerle yazılmış bir yazı",
+      "Koyu bir şerit üzerinde açık renkli, yeterince büyük yazı",
+      "Görüntüyle aynı renkte süslü yazı",
+      "Ekranda yarım saniye kalan uzun paragraf"
+    ],
+    "dogru": 1,
+    "aciklama": "Karşıtlık ve boyut yazıyı seçilir kılar."
+  },
+  {
+    "soru": "Ön izlemede bakılacaklar listesine hangisi eklenirse yarım kalan cümleler yakalanır?",
+    "secenekler": [
+      "Proje klasörünün adının doğru yazılması",
+      "Her kesme noktasında konuşmanın tamamlanması",
+      "Bilgisayarın pil düzeyinin yüksek olması",
+      "Programın simgesinin ekranda görünmesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Kesme yerleri dinlenerek denetlenir."
+  },
+  {
+    "soru": "Video sesi çalışmayan bir koridor ekranında dönecek. Hangi uyarlama gerekir?",
+    "secenekler": [
+      "Konuşmayı daha yüksek sesle yeniden kaydetmek",
+      "Fon müziğini ikinci bir parçayla zenginleştirmek",
+      "Yazıları kaldırıp yalnız anlatıcıya güvenmek",
+      "Anlatılanları ekranda okunur yazıyla da vermek"
+    ],
+    "dogru": 3,
+    "aciklama": "Hedef cihaz ses vermiyorsa bilgi görsel olarak sunulur."
+  },
+  {
+    "soru": "Sıkıştırılmış videoda tahtadaki yazılar artık okunmuyor. Ne yapılmalıdır?",
+    "secenekler": [
+      "Okunmayan videoyu en küçük ayarla bir daha sıkıştırmak",
+      "Dosya adına “net” sözcüğünü eklemek",
+      "Ekranın ses düzeyini yükseltmek",
+      "Daha az sıkıştırma ayarıyla yeniden dışa aktarmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Aşırı sıkıştırma görüntü ayrıntısını azaltır."
+  },
+  {
+    "soru": "Videoda CC BY lisanslı iki farklı fotoğraf kullanıldı. Kaynak bölümü nasıl olmalıdır?",
+    "secenekler": [
+      "Her fotoğrafın üreticisi ve lisansı ayrı ayrı yazılmalı",
+      "Yalnız videoda ilk görünen fotoğrafın üreticisi yazılmalı",
+      "“Görseller internetten” demek yeterli sayılmalı",
+      "Yalnız videoyu kurgulayanın adı yazılmalı"
+    ],
+    "dogru": 0,
+    "aciklama": "Her eser için atıf verilir."
+  },
+  {
+    "soru": "Çekilen “tanışma, gezi, veda” kliplerini anlamlı sırada birleştiren öğrenci hangi işi yapar?",
+    "secenekler": [
+      "Sıkıştırma",
+      "Montaj",
+      "Kaynak atfı",
+      "Hedef cihaz seçimi"
+    ],
+    "dogru": 1,
+    "aciklama": "Montaj klipleri anlamlı sırada birleştirmektir."
+  },
+  {
+    "soru": "Videoda kapının çarpma sesi, kapı kapanmadan önce duyuluyor. Hangi konuda sorun vardır?",
+    "secenekler": [
+      "Kaynak atfı",
+      "Dosya boyutu",
+      "Görüntü-ses uyumu",
+      "Hedef izleyici"
+    ],
+    "dogru": 2,
+    "aciklama": "Ses ilgili görüntü ve zamanla örtüşmelidir."
+  },
+  {
+    "soru": "Altyazı çok küçük olduğu için arka sıralardan seçilemiyor. Hangi nitelik zayıftır?",
+    "secenekler": [
+      "Montaj sırası",
+      "Sıkıştırma oranı",
+      "Kaynak atfı",
+      "Okunabilirlik"
+    ],
+    "dogru": 3,
+    "aciklama": "Okunabilirlik yazının rahat seçilebilmesidir."
+  },
+  {
+    "soru": "Dışa aktarmadan önce videoyu izleyip yanlış sıradaki klibi fark eden öğrenci ne yapmıştır?",
+    "secenekler": [
+      "Son sürüm paylaşımı",
+      "Sıkıştırma",
+      "Ön izleme denetimi",
+      "Atıf"
+    ],
+    "dogru": 2,
+    "aciklama": "Ön izleme denetimi kesme, sıra ve geçiş hatalarını önceden bulur."
+  },
+  {
+    "soru": "Video okulun koridor ekranında oynatılacak. Bu ekran ve oynatıcı neyi ifade eder?",
+    "secenekler": [
+      "Hedef izleyiciyi",
+      "Kaynak dosyayı",
+      "Hedef cihazı",
+      "Kesme noktasını"
+    ],
+    "dogru": 2,
+    "aciklama": "Hedef cihaz dosyanın izleneceği ekran ve oynatıcıdır."
+  },
+  {
+    "soru": "300 MB'lık videoyu daha küçük dosyaya dönüştürürken görüntüde bulanıklık oluşabiliyor. Yapılan işlem nedir?",
+    "secenekler": [
+      "Montaj",
+      "Atıf",
+      "Altyazı ekleme",
+      "Sıkıştırma"
+    ],
+    "dogru": 3,
+    "aciklama": "Sıkıştırma boyutu azaltırken kaliteyi etkileyebilir."
+  },
+  {
+    "soru": "Videonun sonunda “Müzik: üretici adı, CC BY” yazılmasına ne denir?",
+    "secenekler": [
+      "Son sürüm kontrolü",
+      "Kaynak atfı",
+      "Görüntü-ses uyumu",
+      "Montaj"
+    ],
+    "dogru": 1,
+    "aciklama": "Atıf kullanılan içeriğin üreticisini ve lisansını belirtir."
+  },
+  {
+    "soru": "Dışa aktarılmış dosyayı süre, ses, yazı ve izin maddelerine göre yeniden izlemek hangi adımdır?",
+    "secenekler": [
+      "Ham çekim",
+      "Klip adlandırma",
+      "Senaryo yazımı",
+      "Son sürüm kontrolü"
+    ],
+    "dogru": 3,
+    "aciklama": "Son sürüm kontrolü çıktı dosyasını ölçütlerle denetler."
+  },
+  {
+    "soru": "Konuşmacı cümlesini bitirmeden klip kesilmiş. Nasıl düzeltilmelidir?",
+    "secenekler": [
+      "Klibin başına yeni bir başlık sahnesi eklenerek",
+      "Video sıkıştırılarak",
+      "Başlık büyütülerek",
+      "Kesme noktası cümlenin bittiği ana alınarak"
+    ],
+    "dogru": 3,
+    "aciklama": "Kesme mesajı bozmayacak yerden yapılır."
+  },
+  {
+    "soru": "Altyazı ekranda yalnız yarım saniye kalıyor. Hangi değişiklik gerekir?",
+    "secenekler": [
+      "Yazı rengini zemine yaklaştırmak",
+      "Yazıyı iki katı uzunlukta yazmak",
+      "Süreyi daha da kısaltmak",
+      "Okunabilecek kadar uzun süre göstermek"
+    ],
+    "dogru": 3,
+    "aciklama": "Altyazı ekranda yeterince kalmalıdır."
+  },
+  {
+    "soru": "Rüzgâr sesi anlatımı örtüyorsa aşağıdakilerden hangisi uygun bir çözümdür?",
+    "secenekler": [
+      "Anlatımı yeniden kaydedip görüntüye eklemek",
+      "Rüzgâr sesini bastırması için müziği iyice açmak",
+      "Altyazıyı da kaldırmak",
+      "Dosya adını değiştirmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Anlaşılmayan ses yeniden kaydedilebilir veya dengelenebilir."
+  },
+  {
+    "soru": "Taşan uzun altyazıyı düzeltmenin en uygun yolu hangisidir?",
+    "secenekler": [
+      "Harfleri üst üste bindirmek",
+      "Yazıyı küçültüp tek satırda ekranda daha kısa tutmak",
+      "İki kısa satıra veya art arda iki cümleye bölmek",
+      "Okunmayacak kadar küçültmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Kısa parçalar rahat okunur."
+  },
+  {
+    "soru": "Video telefonda dikey izlenecek. Dışa aktarmadan sonra hangi deneme gereklidir?",
+    "secenekler": [
+      "Yalnız büyük monitörde dosya simgesine bakmak",
+      "Hiç izlemeden göndermek",
+      "Bir telefonda açıp yazı ve görüntünün sığdığını görmek",
+      "Yalnız sesini dinlemek"
+    ],
+    "dogru": 2,
+    "aciklama": "Son ürün hedef ekranda izlenir."
+  },
+  {
+    "soru": "Kurgudaki sıra “sorun, adımlar, sonuç” iken zaman çizelgesinde sonuç klibi ortada. Ne yapılmalıdır?",
+    "secenekler": [
+      "Kurgu unutulmalı",
+      "Sonuç klibi iki kez kullanılmalı",
+      "Klipler kurgudaki sıraya göre yeniden dizilmeli",
+      "Geçiş efekti artırılmalı"
+    ],
+    "dogru": 2,
+    "aciklama": "Geliştirme planlanan sırayı izler."
+  },
+  {
+    "soru": "Dosyanın açılması, videonun kaliteli olduğunu gösterir mi?",
+    "secenekler": [
+      "Evet; açılan her dosya kusursuzdur",
+      "Hayır; ses, yazı, süre ve izinler de kontrol edilmelidir",
+      "Evet; dosya açılıyorsa ses ve yazılar da kendiliğinden doğrudur",
+      "Hayır; çünkü videolar hiç açılmamalıdır"
+    ],
+    "dogru": 1,
+    "aciklama": "Kalite ölçütleri ayrı ayrı denetlenir."
+  },
+  {
+    "soru": "Videoyu çok küçültünce deney düzeneğindeki sayılar okunmaz oldu. En uygun karar hangisidir?",
+    "secenekler": [
+      "En küçük dosyayı göndermek ve sayıların ne olduğunu izleyicilerin tahmin etmesine bırakmak",
+      "Sayıların olduğu sahneyi silmek",
+      "Boyut sınırını karşılayan ama sayıların okunduğu daha az sıkıştırmalı bir ayar denemek",
+      "Dosyayı iki kez sıkıştırmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Boyut ile kalite birlikte dengelenir."
+  },
+  {
+    "soru": "“İnternetten aldığım müziğin sahibini yazdım, artık izin koşuluna bakmama gerek yok.” Bu düşünce neden eksiktir?",
+    "secenekler": [
+      "Atıf yazmak her zaman suçtur",
+      "Sahibinin adı yazılırsa müzik her videoda ve her amaçla serbestçe kullanılabilir",
+      "Sahip adı dosyayı bozar",
+      "Atıf, kullanım izni olmayan bir eseri kendiliğinden serbest yapmaz"
+    ],
+    "dogru": 3,
+    "aciklama": "Lisansın izin verip vermediği ayrıca doğrulanır."
+  },
+  {
+    "soru": "Ön izlemede her şey doğruydu; dışa aktarılan dosyada ise ses gecikmeli. Hangi sonuç çıkar?",
+    "secenekler": [
+      "Ön izleme doğru olduğuna göre dışa aktarılan dosya da doğrudur; gecikme yalnız o cihazdan kaynaklanır",
+      "Çıktı dosyası da ayrıca izlenmelidir; ön izleme yeterli güvence değildir",
+      "Hata izleyicinin kulağındadır",
+      "Dosya yayımlanınca kendiliğinden düzelir"
+    ],
+    "dogru": 1,
+    "aciklama": "Dışa aktarma sırasında yeni sorunlar oluşabilir."
+  },
+  {
+    "soru": "Ölçütler: en çok 90 sn, altyazılı, kaynak belirtilmiş. Video 85 sn, altyazılı, ama kullanılan fotoğrafın üreticisi yazılmamış. Durum nedir?",
+    "secenekler": [
+      "Atıf ölçütü karşılanmadığı için düzeltme gerekir",
+      "Süre uygun olduğundan tamamdır",
+      "Süre ve altyazı uyduğu için üç ölçütten ikisi yeterlidir",
+      "85 saniye sınırı aşmıştır"
+    ],
+    "dogru": 0,
+    "aciklama": "Her ölçüt ayrı ayrı sağlanmalıdır."
+  },
+  {
+    "soru": "Bir klipte görüntü 10 saniye, anlatım 14 saniye sürüyor. Anlamı koruyan çözüm hangisidir?",
+    "secenekler": [
+      "Anlatımın son dört saniyesini cümle ortasında kesmek",
+      "Görüntüyü siyaha çevirip fark etmemek",
+      "Altyazıyı silmek",
+      "Görüntüyü uygun bir görüntüyle uzatmak veya anlatımı kısaltmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Ses ile görüntünün süresi uyumlu hâle getirilir."
+  },
+  {
+    "soru": "Sarı altyazı, güneşli kum görüntüsünün üzerinde kayboluyor. En etkili düzeltme hangisidir?",
+    "secenekler": [
+      "Yazıyı daha açık sarı yapmak",
+      "Aynı sarı yazıyı kum görüntüsünün ortasına taşımak",
+      "Altyazıyı daha hızlı geçirmek",
+      "Yazının arkasına koyu yarı saydam şerit eklemek"
+    ],
+    "dogru": 3,
+    "aciklama": "Karşıtlık okunabilirliği artırır."
+  },
+  {
+    "soru": "Montaj sonrası videoda aynı klip iki kez art arda görünüyor. Hangi denetim bunu dışa aktarmadan yakalar?",
+    "secenekler": [
+      "Dosya boyutuna bakma",
+      "Atıf metnini okuma",
+      "Klasör adını değiştirme",
+      "Baştan sona ön izleme"
+    ],
+    "dogru": 3,
+    "aciklama": "Sıra ve tekrar hataları ön izlemede görülür."
+  },
+  {
+    "soru": "Veliler videoyu mesajla alacak; sınır 50 MB, dışa aktarılan dosya 180 MB. Hangi plan uygundur?",
+    "secenekler": [
+      "Videoyu hiç ayar değiştirmeden aynı biçimde yeniden dışa aktarıp bir daha göndermeyi denemek",
+      "Videonun yarısını rastgele atmak",
+      "Aynı dosyayı üç parça adla kopyalamak",
+      "Çözünürlüğü veya bit hızını düşürüp, sıkıştırmayı uygun ölçüde artırarak yeni dosyayı izleyip kontrol etmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Boyut ayarla küçültülür ve kalite yeniden denetlenir."
+  },
+  {
+    "soru": "Bir geçiş efekti altyazının üzerine denk geliyor ve ilk sözcük görünmüyor. Ne yapılmalıdır?",
+    "secenekler": [
+      "Altyazının tamamını kaldırmak",
+      "Efekti her sözcüğe eklemek",
+      "Altyazının başlangıcını veya geçişin süresini ayarlamak",
+      "Altyazının yazı rengini değiştirip geçişi olduğu gibi bırakmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Zamanlama düzenlenince yazı görünür kalır."
+  },
+  {
+    "soru": "Düzeltme yapıldıktan sonra yalnız değişen 5 saniyeyi izlemek neden yeterli olmayabilir?",
+    "secenekler": [
+      "Videonun geri kalanı her seferinde silinir",
+      "Dışa aktarılan dosyada değişen bölümler her zaman en sona taşınır",
+      "Düzeltmeler yalnız dosya adında olur",
+      "Değişiklik sonraki bölümlerin zamanlamasını kaydırmış olabilir"
+    ],
+    "dogru": 3,
+    "aciklama": "Kesme veya ekleme altyazı ve sesi kaydırabilir."
+  },
+  {
+    "soru": "Aşağıdakilerden hangisi doğru bir sorun–çözüm eşleştirmesidir?",
+    "secenekler": [
+      "Yazı okunmuyor – sıkıştırmayı artırmak",
+      "Dosya çok büyük – çözünürlüğü yükseltmek",
+      "Ses görüntüden geride – ses parçasını zaman çizelgesinde hizalamak",
+      "Altyazı görüntüyü kapatıyor – yazıyı büyütüp ekranın tam ortasına almak"
+    ],
+    "dogru": 2,
+    "aciklama": "Her sorun nedeni hedefleyen işlemle giderilir."
+  },
+  {
+    "soru": "Aynı video iki ölçütle sınanıyor: “telefonda altyazı okunuyor” ve “bilgisayarda açılıyor”. Telefonda denenmeden onay verilirse ne atlanır?",
+    "secenekler": [
+      "Dosyanın adı",
+      "Klip sayısı",
+      "Müziğin türü",
+      "Küçük ekranda okunabilirlik"
+    ],
+    "dogru": 3,
+    "aciklama": "Her hedef cihazdaki koşul ayrıca denenir."
+  },
+  {
+    "soru": "Bir kişi çekimden sonra görüntüsünün kullanılmasını istemediğini söylüyor. Montajda doğru karar hangisidir?",
+    "secenekler": [
+      "Görüntüsünü çıkarmak veya tanınmayacak hâle getirmek",
+      "Zaten çekildiği için kullanmak",
+      "Kişi çekim sırasında kameraya baktığı için görüntüyü kullanmayı sürdürmek",
+      "Adını yazmadan aynen paylaşmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Paylaşım izne bağlıdır."
+  },
+  {
+    "soru": "“son”, “son2”, “gerçekson” adlı üç dışa aktarım var ve yanlış olan gönderilmiş. Hangi uygulama bunu önler?",
+    "secenekler": [
+      "Her dosyaya aynı adı vermek",
+      "Sürümlere tarih/numara verip gönderilecek dosyayı açıp doğrulamak",
+      "Dosyaları yalnız boyutlarına bakarak ayırıp en büyüğünü açmadan göndermek",
+      "En eski dosyayı otomatik göndermek"
+    ],
+    "dogru": 1,
+    "aciklama": "Sürüm düzeni ve son izleme karışıklığı azaltır."
+  },
+  {
+    "soru": "Bahçe videosunda anlatıcı “soldaki çınar” derken ekranda sağdaki havuz görünüyor. Hangi ilke ihlal edilmiştir?",
+    "secenekler": [
+      "Dosya boyutunun küçük olması",
+      "Atıfın sonda yazılması",
+      "Videonun kısa adlandırılması",
+      "Anlatımın ilgili görüntüyle örtüşmesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Görüntü ve ses aynı bilgiyi desteklemelidir."
+  },
+  {
+    "soru": "Son izleme notları: 0:12'de ses 1 sn geride, 0:30'da altyazı taşıyor, jenerikte müzik üreticisi yok. Hangi işlem listesi eksiksizdir?",
+    "secenekler": [
+      "Sesi yükselt, videoyu sıkıştır, yayımla",
+      "Sesi tümüyle kapat, altyazıyı küçült, atfı atla ve hemen yayımla",
+      "Yalnız dosya adını değiştir",
+      "Sesi hizala, altyazıyı böl, atfı ekle, yeniden dışa aktarıp izle"
+    ],
+    "dogru": 3,
+    "aciklama": "Üç sorunun her biri giderilip çıktı yeniden denetlenir."
+  },
+  {
+    "soru": "Üç çıktı var: A 200 MB, yazılar net; B 20 MB, küçük yazılar okunmuyor; C 60 MB, yazılar net. Sınır 80 MB ve yazılar okunmalı. Hangisi seçilir?",
+    "secenekler": [
+      "A",
+      "B",
+      "A ve B",
+      "C"
+    ],
+    "dogru": 3,
+    "aciklama": "C hem boyut sınırını hem okunabilirliği karşılar."
+  },
+  {
+    "soru": "Okul panosundaki video sesi kapalı oynayacak. Yayımlamadan önce hangi kontrol en kritiktir?",
+    "secenekler": [
+      "Sessiz izlendiğinde mesajın yazı ve görüntüyle anlaşılması",
+      "Fon müziğinin çok güçlü duyulması",
+      "Konuşmacının ses tonunun etkileyici olması",
+      "Ses dosyasının ayrı saklanması"
+    ],
+    "dogru": 0,
+    "aciklama": "Kullanım koşulunda ses yoktur; bilgi görsel olarak ulaşmalıdır."
+  },
+  {
+    "soru": "Bir grup, çıktı ölçütlerini montaj bittikten sonra “video neyse ona göre” yazıyor. Bu neden sorunludur?",
+    "secenekler": [
+      "Ölçütler sonradan yazılınca videonun süresi ve ses düzeyi kendiliğinden ölçütlere uyacak biçimde değişir",
+      "Montaj ölçütleri siler",
+      "Ölçütler videonun amacına göre değil mevcut hataları kabul edecek biçimde belirlenmiş olur",
+      "Ölçütler yalnız ses için kullanılır"
+    ],
+    "dogru": 2,
+    "aciklama": "Ölçütler önceden belirlenirse ürün tarafsız denetlenir."
+  },
+  {
+    "soru": "Videoda 8 klip var; her biri ayrı ayrı doğru. Birleştirince ses düzeyleri sürekli değişiyor. Hangi sonuç çıkar?",
+    "secenekler": [
+      "Klipler asla birleştirilmemeli",
+      "Her klip ayrı ayrı doğru olduğuna göre bütün video da doğrudur ve yeniden dinlemeye gerek yoktur",
+      "Sorun hedef izleyiciden kaynaklanır",
+      "Parçaların tek tek iyi olması bütünün uyumlu olduğunu göstermez; düzeyler dengelenmeli"
+    ],
+    "dogru": 3,
+    "aciklama": "Bütün ürün baştan sona denetlenir."
+  },
+  {
+    "soru": "Yemek tarifi videosunun ölçütü “İlk kez izleyen adımları uygulayabilmeli.” En güçlü sınama hangisidir?",
+    "secenekler": [
+      "Videoyu hazırlayan kişinin bir kez daha beğenmesi",
+      "Dosyanın boyutunun küçük olduğunu görmek",
+      "Videoyu görmemiş birine izletip adımları anlattırmak",
+      "Videoda kaç geçiş efekti olduğunu saymak"
+    ],
+    "dogru": 2,
+    "aciklama": "Ölçüt hedef izleyicinin davranışıyla sınanır."
+  },
+  {
+    "soru": "Altyazı iki satır yerine beş satır olup görüntünün yarısını kapatıyor. En uygun düzeltme hangisidir?",
+    "secenekler": [
+      "Yazıyı görünmez renge çevirmek",
+      "Beş satırın yazı tipini büyütüp ekranda daha uzun süre tutmak",
+      "Beş satırı bir saniyede göstermek",
+      "Cümleyi kısaltıp art arda gösterilecek parçalara ayırmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Altyazı hem okunmalı hem görüntüyü gereksiz kapatmamalıdır."
+  },
+  {
+    "soru": "Hedef cihaz eski bir tablet; yeni biçimdeki video açılmıyor. Geliştirici ne yapmalıdır?",
+    "secenekler": [
+      "İzleyicilerden yeni tablet almasını istemeli",
+      "Tabletin desteklediği biçim ve çözünürlükte yeni bir kopya dışa aktarmalı",
+      "Aynı dosyayı yeni bir adla yeniden gönderip tabletin bu kez açmasını beklemeli",
+      "Videoyu proje dosyası olarak göndermeli"
+    ],
+    "dogru": 1,
+    "aciklama": "Çıktı ayarları hedef cihaza göre seçilir."
+  },
+  {
+    "soru": "Bir ölçüte uymayan bölüm düzeltildi. Süreci tamamlayan adım hangisidir?",
+    "secenekler": [
+      "Yalnız proje dosyasını kaydedip eski çıktıyı göndermek",
+      "Ölçütü listeden silmek",
+      "Yeni sürümü dışa aktarıp aynı ölçütlerle yeniden izlemek",
+      "İzlemeden “tamam” işaretlemek"
+    ],
+    "dogru": 2,
+    "aciklama": "Düzeltmenin işe yaradığı yeniden denetimle doğrulanır."
+  },
+  {
+    "soru": "Dışa aktarılan videoda hareketli sahneler karelere ayrılıyor, durağan sahneler iyi. En olası neden hangisidir?",
+    "secenekler": [
+      "Yanlış kaynak atfı",
+      "Aşırı sıkıştırma ayarı",
+      "Altyazının kısa olması",
+      "Kliplerin yanlış adlandırılması"
+    ],
+    "dogru": 1,
+    "aciklama": "Güçlü sıkıştırma özellikle hareketli görüntüde kalite kaybı yaratır."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

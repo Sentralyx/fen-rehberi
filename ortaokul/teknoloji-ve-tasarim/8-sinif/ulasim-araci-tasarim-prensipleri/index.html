@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ulaşım Araçlarının Tasarım İlkeleri – 8. Sınıf Teknoloji ve Tasarım | Us Ders</title>
+  <meta name="description" content="Yakıt tasarrufu, sürtünme, aerodinamik, konfor, ergonomi, güvenlik ve maliyetin ulaşım aracı tasarımına etkisini açıklar.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" type="image/png" href="/ortak/img/favicon.png">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="stylesheet" href="/ortak/css/fen8-testler.css">
+  <link rel="canonical" href="https://fen.sentralyx.com/ortaokul/teknoloji-ve-tasarim/8-sinif/ulasim-araci-tasarim-prensipleri/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Us Ders">
+  <meta property="og:title" content="Ulaşım Araçlarının Tasarım İlkeleri – 8. Sınıf Teknoloji ve Tasarım | Us Ders">
+  <meta property="og:description" content="Yakıt tasarrufu, sürtünme, aerodinamik, konfor, ergonomi, güvenlik ve maliyetin ulaşım aracı tasarımına etkisini açıklar.">
+  <meta property="og:url" content="https://fen.sentralyx.com/ortaokul/teknoloji-ve-tasarim/8-sinif/ulasim-araci-tasarim-prensipleri/">
+  <meta property="og:image" content="https://fen.sentralyx.com/ortak/img/usders-logo.png">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="133">
+  <meta name="twitter:card" content="summary">
+</head>
+<body class="y-konu y-canli canli-teknoloji" style="--d:#9a3412;--da:#fdefe7">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+        <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>8. Sınıf · Teknoloji</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/5-sinif/">5</a><a href="/ortaokul/6-sinif/">6</a><a href="/ortaokul/teknoloji-ve-tasarim/7-sinif/">7</a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/8-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/8-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/turkce/8-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/8-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a href="/ortaokul/inkilap-tarihi/8-sinif/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>İnkılap</span></a><a class="aktif" aria-current="true" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/" style="--d:#9a3412;--da:#fdefe7"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg><span>Teknoloji</span></a></div>
+        </nav>
+      </details>
+      <button class="ara-dugme" type="button" aria-label="Sitede ara" title="Sitede ara"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Ara</span></button>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/teknoloji-ve-tasarim/8-sinif/">‹ 8. Sınıf Teknoloji ve Tasarım</a>
+      <img class="kapak-simge" src="/ortak/img/ortaokul/kapak-simge/8/teknoloji-ve-tasarim/8-teknoloji-ve-tasarim-ulasim-araci-tasarim-prensipleri-3d.webp" width="72" height="72" alt="" loading="lazy">
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.8 1 1.5 1 2.500h6c0-1 .3-1.700 1-2.500A6 6 0 0 0 12 3z"/></svg></span><h1 data-yer="8. Sınıf Teknoloji ve Tasarım">Ulaşım Araçlarının Tasarım İlkeleri</h1></div>
+      <p>Yakıt tasarrufu, sürtünme, aerodinamik, konfor, ergonomi, güvenlik ve maliyetin ulaşım aracı tasarımına etkisini açıklar.</p>
+      <div class="ybas-alt"><span>7 dk okuma</span><a href="#test-bolumu">Seviye testlerine git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Ulaşım aracı tasarımı, kullanıcıları veya yükü bir noktadan başka yere güvenli ve uygun biçimde taşımayı hedefler. Kara, su, hava ve uzay ortamları farklı koşullar getirir; ancak denge, dayanım, enerji kullanımı, yön kontrolü ve kullanıcı güvenliği gibi bazı sorular ortaktır. Araç hangi ortamda hareket edecek, hangi kuvvetlere maruz kalacak, nasıl duracak ve nasıl yön değiştirecek?</p>
+<p>Kara aracında tekerlek-zemin teması ve fren, teknede yüzme ve su direnci, hava aracında kaldırma ve sürüklenme, uzay aracında atmosfer dışı hareket koşulları önemlidir. Bu ayrımlar sınıflandırmayı sağlar; bir ortamın ilkesi diğerine olduğu gibi aktarılamaz. Örneğin kanat biçimi havada kaldırmaya katkı verir; geleneksel teknenin gövdesi yüzdürmeyle taşınır, hidrofoil ise suyun kaldırma kuvvetini dinamik olarak kullanır.</p>
+<p>Tasarımda hız tek başına başarı değildir. Güvenlik, erişilebilirlik, enerji, bakım, çevre etkisi ve kullanım amacı birlikte değerlendirilir. Tasarım önerisi geliştirirken hangi koşulun varsayıldığı açıkça belirtilir; masa üstü maket gerçek araç sertifikası veya güvenlik kanıtı sayılmaz.</p>
+<h3>Tasarımı etkileyen temel etkenler</h3>
+<ul>
+<li><strong>Sürtünme:</strong> Temas eden yüzeylerin birbirine göre kaymasına (ya da kayma eğilimine) karşı koyan etkidir. Lastik ile yol arasındaki sürtünme tutunma ve fren için gereklidir; mil ve yataklardaki gereksiz sürtünme ise enerji kaybettirir.</li>
+<li><strong>Aerodinamik:</strong> Havanın hareket eden cisim çevresinden akışını inceler. Akışa uygun, sivri köşeleri azaltılmış biçim hava direncini düşürebilir. Suda hareket eden gövdelerde benzer biçimde su direnci düşünülür.</li>
+<li><strong>Yakıt (enerji) tasarrufu:</strong> Daha az direnç, daha hafif yapı, verimli motor ve uygun hız enerji tüketimini azaltabilir.</li>
+<li><strong>Konfor ve ergonomi:</strong> Koltuk, görüş, düğmelerin yeri, gürültü, titreşim ve iniş-biniş kolaylığı kullanıcıyı etkiler.</li>
+<li><strong>Maliyet:</strong> Yalnız satın alma değil, enerji, bakım, onarım ve kullanım ömrü de hesaba katılır.</li>
+<li><strong>Güvenlik:</strong> Fren, dayanıklı gövde, görünürlük ve acil çıkış gibi koşullar diğer tercihlerden önce gelir.</li>
+</ul>
+<p>Etkenler birbirini etkiler: gövdeyi kalınlaştırmak dayanımı artırırken ağırlığı ve enerji tüketimini yükseltebilir.</p>
+<h3>Ortam değişince hangi ilke öne çıkar?</h3><p>Kara, su, hava ve uzay ortamları farklı koşullar getirir; ancak denge, dayanım, enerji kullanımı, yön kontrolü ve kullanıcı güvenliği gibi bazı sorular ortaktır. Bir ortamın ilkesi diğerine olduğu gibi aktarılamaz.</p><div class="tablo-kap" tabindex="0"><table><caption>Ortama göre önemli ilkeler</caption><thead><tr><th scope="col">Ortam</th><th scope="col">Önemli ilke</th><th scope="col">Örnek soru</th></tr></thead><tbody><tr><th scope="row">Kara</th><td>Tekerlek-zemin teması, tutunma, fren</td><td>Zemin eğiminde durabilir mi?</td></tr><tr><th scope="row">Su</th><td>Yüzme, denge, su direnci</td><td>Yükte devrilme eğilimi var mı?</td></tr><tr><th scope="row">Hava</th><td>Kaldırma, sürüklenme</td><td>Akış biçimi nasıl etkiler?</td></tr><tr><th scope="row">Uzay</th><td>Atmosfer dışı hareket koşulları; yönelim ve itki</td><td>Atmosfer olmadan hareket nasıl sağlanır?</td></tr></tbody></table></div><p class="kutu kutu-dikkat"><strong>Unutma:</strong> Kanat biçimi havada kaldırmaya katkı verir; geleneksel teknenin gövdesi yüzdürmeyle taşınır, hidrofoil ise suyun kaldırma kuvvetini dinamik olarak kullanır. Hız tek başına başarı değildir; güvenlik, erişilebilirlik, enerji, bakım, çevre etkisi ve kullanım amacı birlikte değerlendirilir.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Kanat biçiminin havada kaldırmaya katkı vermesi, tekne tasarımı için ne anlama gelir?&quot;, &quot;secenekler&quot;: [&quot;Aynı ilke teknede koşullara göre farklı işlev görür; olduğu gibi aktarılamaz.&quot;, &quot;Teknelere de kanat eklemek kaldırmayı mutlaka artırır.&quot;, &quot;Hava ile su ortamında tasarım ilkeleri tamamen aynıdır.&quot;, &quot;Tekne tasarımında hiçbir ilke düşünülmesine gerek yoktur.&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;Bir ortamın ilkesi diğerine olduğu gibi aktarılamaz. Kanat havada kaldırmaya katkı verir; geleneksel teknenin gövdesi yüzdürmeyle taşınır, hidrofoil ise suyun kaldırma kuvvetini dinamik olarak kullanır.&quot;}"></div><h3>Etkenleri tanıma</h3><div class="tablo-kap" tabindex="0"><table><caption>Tasarımı etkileyen temel etkenler</caption><thead><tr><th scope="col">Etken</th><th scope="col">Ne anlatır?</th><th scope="col">Örnek</th></tr></thead><tbody><tr><th scope="row">Sürtünme</th><td>Temas eden yüzeylerin birbirine göre kaymasına (ya da kayma eğilimine) karşı koyan etki</td><td>Lastik–yol sürtünmesi tutunma ve fren için gerekli; mil ve yataklardaki gereksiz sürtünme enerji kaybettirir.</td></tr><tr><th scope="row">Aerodinamik</th><td>Havanın hareket eden cisim çevresinden akışı</td><td>Sivri köşeleri azaltılmış biçim hava direncini düşürebilir.</td></tr><tr><th scope="row">Yakıt (enerji) tasarrufu</th><td>Enerji tüketimini azaltma</td><td>Daha az direnç, daha hafif yapı, verimli motor ve uygun hız</td></tr><tr><th scope="row">Konfor ve ergonomi</th><td>Kullanıcının deneyimi</td><td>Koltuk, görüş, düğme yeri, gürültü, titreşim, iniş-biniş kolaylığı</td></tr><tr><th scope="row">Maliyet</th><td>Toplam gider</td><td>Satın alma, enerji, bakım, onarım ve kullanım ömrü</td></tr><tr><th scope="row">Güvenlik</th><td>Vazgeçilmez koşullar</td><td>Fren, dayanıklı gövde, görünürlük, acil çıkış</td></tr></tbody></table></div><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir araçta gereksiz sürtünme olması hangi sonuca yol açabilir?&quot;, &quot;secenekler&quot;: [&quot;Aracın daha az enerji tüketmesi&quot;, &quot;Enerjinin boşa harcanması&quot;, &quot;Aracın fren yapmasının imkânsızlaşması&quot;, &quot;Aracın ağırlığının sıfıra düşmesi&quot;], &quot;dogru&quot;: 1, &quot;aciklama&quot;: &quot;Lastik ile yol arasındaki sürtünme tutunma ve fren için gereklidir; mil ve yataklardaki gereksiz sürtünme ise enerji kaybettirir.&quot;}"></div><h3>Bir ölçüt değişince diğeri nasıl etkilenir?</h3><p>Etkenler birbirini etkiler. Bir tercihi iyileştirmek çoğu zaman başka bir tercihi zorlaştırır.</p><div class="tablo-kap" tabindex="0"><table><caption>Değişiklik ve olası etkisi</caption><thead><tr><th scope="col">Değişiklik</th><th scope="col">Olumlu etkisi</th><th scope="col">Olası olumsuz etkisi</th></tr></thead><tbody><tr><th scope="row">Gövdeyi kalınlaştırmak</th><td>Dayanım artar.</td><td>Ağırlık ve enerji tüketimi yükselebilir.</td></tr><tr><th scope="row">Daha hafif yapı kurmak</th><td>Enerji tüketimi azalabilir.</td><td>Dayanım ayrıca kontrol edilmelidir.</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici görseller</h2>
+<figure style="margin:1em 0"><div style="overflow-x:auto" tabindex="0"><img src="/ortak/img/teknoloji/8/8-6-1.svg" width="760" height="330" alt="Güvenlik, hareket, enerji, çevre ve kullanıcı ölçütlerinin ulaşım aracı tasarımındaki ilişkisi." loading="lazy" style="min-width:600px;display:block;max-width:none;width:100%;height:auto;margin:auto"></div><figcaption>Ulaşım tasarımında ortak ölçütler <a href="/ortak/img/teknoloji/8/8-6-1.svg">Görseli büyük aç</a></figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="gunluk">Günlük yaşamdan örnekler</h2>
+<ul><li>Bisiklette fren ve reflektör görünürlüğü güvenli ulaşımı destekler.</li><li>Teknede gövde biçimi su içinde denge ve hareketi etkiler.</li><li>Uçakta kanat ve gövde hava akışına göre tasarlanır.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Karşılaştırma tablosu</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Ortam</th><th scope="col">Önemli ilke</th><th scope="col">Örnek soru</th></tr></thead><tbody><tr><th scope="row">Kara</th><td>Tekerlek, tutunma, fren</td><td>Zemin eğiminde durabilir mi?</td></tr><tr><th scope="row">Su</th><td>Yüzme, denge, sürüklenme</td><td>Yükte devrilme eğilimi var mı?</td></tr><tr><th scope="row">Hava</th><td>Kaldırma, sürüklenme</td><td>Akış biçimi nasıl etkiler?</td></tr><tr><th scope="row">Uzay</th><td>Yönelim ve itki</td><td>Atmosfer olmadan hareket nasıl sağlanır?</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Güvenli bisiklet taşıyıcısı</h3><p>Bisiklete küçük bir okul çantası takılacak; denge ve görünürlük korunmalı.</p><ol><li>Taşınacak yükü ve bisikletin kullanım koşulunu tanımla.</li><li>Taşıyıcının ağırlık merkezi ve bağlantı noktalarını incele.</li><li>Görünürlüğü kapatmayan ve tekerleğe yaklaşmayan taslak çiz.</li><li>Küçük maket üzerinde denge ve bağlantı kontrolü yap; gerçek sürüş denemesi yapma.</li><li>Güvenlik risklerini ve daha ileri test gereksinimini not et.</li></ol><p><strong>Sonuç:</strong> Araç tasarım ilkeleri kullanım amacı ve güvenlikle birlikte ele alınır; sınıf maketi gerçek bisiklette güvenli kullanım onayı vermez.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="calisma">Etkinlik</h2>
+<p>Dört ulaşım ortamından bir araç seçin; hangi kuvvet/ortam koşulunun tasarım kararını etkilediğini karşılaştırma tablosuyla açıklayın.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="proje">Proje</h2>
+<p>Ulaşım aracı konsept dosyası: hedef yolcu/yük, ortam, güvenlik ve çevre ölçütleriyle özgün araç taslağı üretin.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Ulaşım aracında yüksek hız neden tek başına iyi tasarım ölçütü olamaz?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Araç güvenli durma ve yön değiştirme, yolcu güvenliği, enerji tüketimi, erişilebilirlik ve çevresel etkilerle birlikte değerlendirilmelidir. Hız bu ölçütlerden yalnız biridir.</p><p>Birden fazla güvenlik ve çevre ölçütü verir.</p></details><p>Bir araçta sürtünmenin istendiği ve azaltılmak istendiği birer yer yazın.</p><details><summary>Örnek cevap ve ölçütler</summary><p>İstendiği yer lastik ile yol arasıdır; araç tutunur, hızlanır ve durabilir. Azaltılmak istendiği yer tekerlek milinin yatağıdır; yağlama ya da bilyalı yatakla enerji kaybı ve aşınma azaltılır.</p><p>İki ayrı yer doğru verilir ve nedeni açıklanır.</p></details><p>Bir okul servisi tasarımında yakıt tasarrufu ile konforu birlikte düşünün.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Hafif koltuk ve uygun gövde biçimi yakıtı azaltabilir; fakat koltuk çok inceltilirse uzun yolculukta rahatsızlık oluşur. Hafif ama sırtı destekleyen koltuk seçilip güvenlik ve ağırlık birlikte sınanabilir.</p><p>İki etken arasındaki ilişki ve dengeli bir çözüm belirtilir.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li><strong>Yanlış:</strong> Her ulaşım aracında aynı hareket ilkesi geçerlidir. <strong>Doğrusu:</strong> Ortam, kaldırma, yüzme, tutunma ve yön kontrolünü değiştirir.</li><li><strong>Yanlış:</strong> En hızlı araç en başarılı tasarımdır. <strong>Doğrusu:</strong> Güvenlik ve çevre etkisi de değerlendirilir.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 6 kolay, 6 orta, 5 zor ve 3 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="unite">Ünitenin konuları</h2>
+<ul><li aria-current="page">Ulaşım Araçlarının Tasarım İlkeleri</li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/ulasim-araclarini-siniflandirma/">Ulaşım Araçlarını Sınıflandırma</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/cok-ortamli-arac-tasarimi/">Farklı Ortamlarda Çalışan Araç Tasarımı</a></li><li><a href="/ortaokul/teknoloji-ve-tasarim/8-sinif/ulasim-teknolojileri-degerlendirmesi/">Ünite değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://mufredat.meb.gov.tr/Dosyalar/2018124112937511-TEKNOLOJ%C4%B0%20TASARIM%20%C3%96%C4%9ERET%C4%B0M%20PROGRAMI%207-8.pdf">MEB öğretim programı ve ünite kaynağı</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Ortam, araç tasarımında farklı fizik koşulları oluşturur.</li>
+            <li>Güvenlik, denge, enerji ve kullanıcı gereksinimi birlikte düşünülür.</li>
+            <li>Maket gerçek araç güvenliğini kanıtlamaz.</li>
+            <li>Sürtünme bazı yerlerde gerekli, bazı yerlerde istenmeyen kayıptır.</li>
+            <li>Aerodinamik, hafiflik, konfor, ergonomi, maliyet ve güvenlik birlikte dengelenir.</li>
+          </ul>
+        </div>
+
+        <section class="test fen-testler" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <p>İstediğin seviyeden başlayabilirsin. Testleri birbirinden bağımsız çözebilir ve tekrar edebilirsin.</p>
+          <nav class="fen-test-secimi" aria-label="Test seviyeleri"><a href="#test-seviye-temel">Temel Seviye Testi <span>20 soru</span></a><a href="#test-seviye-orta">Orta Seviye Testi <span>20 soru</span></a></nav>
+          <section class="fen-test-seviye" id="test-seviye-temel" aria-labelledby="test-baslik-temel">
+            <h3 id="test-baslik-temel">Temel Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test"></div>
+          </section>
+          <section class="fen-test-seviye" id="test-seviye-orta" aria-labelledby="test-baslik-orta">
+            <h3 id="test-baslik-orta">Orta Seviye Testi</h3>
+            <p>20 soru · Bu testin sonucu ayrı hesaplanır.</p>
+            <div id="test-orta"></div>
+          </section>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>14 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici görseller</a></li>
+            <li><a href="#gunluk">Günlük yaşamdan örnekler</a></li>
+            <li><a href="#kavramlar">Karşılaştırma tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#calisma">Etkinlik</a></li>
+            <li><a href="#proje">Proje</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#unite">Ünitenin konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Temel ve Orta Seviye testlerini ayrı ayrı çöz.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+          <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Us Ders</span>
+      <span>Öğrenmenin Her Aşamasında Yanındayız</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "Havanın hareket eden araç çevresindeki akışıyla ilgilenen alan hangisidir?",
+    "secenekler": [
+      "Antropometri",
+      "Aerodinamik",
+      "Tipografi",
+      "Akustik"
+    ],
+    "dogru": 1,
+    "aciklama": "Aerodinamik hava akışı ve etkilerini inceler."
+  },
+  {
+    "soru": "Temas eden iki yüzeyin birbirine göre kaymasına karşı koyan etki hangisidir?",
+    "secenekler": [
+      "Kaldırma",
+      "Yansıma",
+      "Sürtünme",
+      "Genleşme"
+    ],
+    "dogru": 2,
+    "aciklama": "Sürtünme temas yüzeylerinde oluşur."
+  },
+  {
+    "soru": "Araç koltuğunun farklı bedenlere göre ayarlanabilmesi en çok hangi etkenle ilgilidir?",
+    "secenekler": [
+      "Aerodinamik",
+      "Ergonomi",
+      "Marka",
+      "Sınıflandırma"
+    ],
+    "dogru": 1,
+    "aciklama": "Kullanıcıya uyum ergonominin konusudur."
+  },
+  {
+    "soru": "Aşağıdakilerden hangisi hava direncini azaltmaya yöneliktir?",
+    "secenekler": [
+      "Ön yüzeyi akışa uygun biçimlendirmek",
+      "Araca geniş ve düz bir ön levha eklemek",
+      "Tavana açık biçimde yük sepeti takmak",
+      "Lastiklerdeki havayı önerilenin altına indirmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Akışkan biçim direnci azaltabilir."
+  },
+  {
+    "soru": "Bir aracın uzun dönem maliyetine hangisi dahildir?",
+    "secenekler": [
+      "Reklam filminde oynayan kişi sayısı",
+      "Araç adının kaç harften oluştuğu",
+      "Enerji, bakım ve onarım giderleri",
+      "Broşürde kullanılan fotoğraf boyutu"
+    ],
+    "dogru": 2,
+    "aciklama": "Maliyet satın alma fiyatıyla sınırlı değildir."
+  },
+  {
+    "soru": "Frenleme sırasında lastik ile yol arasındaki sürtünme neden önemlidir?",
+    "secenekler": [
+      "Aracın havada daha az direnç görmesini sağlar.",
+      "Yakıt deposunun daha geç boşalmasını sağlar.",
+      "Aracın yavaşlayıp durmasını sağlar.",
+      "Yolcu koltuklarının titreşimini ortadan kaldırır."
+    ],
+    "dogru": 2,
+    "aciklama": "Tutunma olmadan fren kuvveti yola aktarılamaz."
+  },
+  {
+    "soru": "Bisikletçi yarışta öne eğiliyor. Bunun temel yararı nedir?",
+    "secenekler": [
+      "Tekerleklerin yola tutunmasını tamamen ortadan kaldırması",
+      "Bisikletin kütlesini sürüş boyunca azaltması",
+      "Zincirdeki sürtünmeyi sıfıra indirmesi",
+      "Havayla karşılaşan alanı azaltıp direnci düşürmesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Duruş, hava akışına karşı gelen alanı küçültür."
+  },
+  {
+    "soru": "Buzlu yolda aracın kayması en çok neyle açıklanır?",
+    "secenekler": [
+      "Lastik ile yol arasındaki tutunmanın azalması",
+      "Aracın hava direncinin birden yok olması",
+      "Motorun ürettiği enerjinin ağırlığa dönüşmesi",
+      "Gövde renginin soğukta ışığı daha az yansıtması"
+    ],
+    "dogru": 0,
+    "aciklama": "Buz, sürtünmeyi azaltır; durma mesafesi uzar."
+  },
+  {
+    "soru": "Otobüste alçak taban ve rampa kullanılmasının ana amacı nedir?",
+    "secenekler": [
+      "Aracın en yüksek hızını belirgin biçimde artırmak",
+      "İniş ve binişi daha çok yolcu için erişilebilir kılmak",
+      "Yakıt deposunda daha fazla yer açıp menzili uzatmak",
+      "Gövdenin üretiminde kullanılan parça sayısını azaltmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Erişilebilirlik ve ergonomi hedeflenir."
+  },
+  {
+    "soru": "Aynı motorlu iki araçtan biri gereksiz yük taşıyor. Beklenen etki hangisidir?",
+    "secenekler": [
+      "Hava direncinin yük sayesinde kaybolması",
+      "Fren mesafesinin her koşulda kısalması",
+      "Lastik aşınmasının tümüyle durması",
+      "Hızlanmak için daha çok enerji harcaması"
+    ],
+    "dogru": 3,
+    "aciklama": "Artan kütle enerji gereksinimini artırır."
+  },
+  {
+    "soru": "Tekerlek milinde bilyalı yatak kullanmanın amacı nedir?",
+    "secenekler": [
+      "Lastiğin yola tutunmasını azaltıp kaydırmak",
+      "Aracın ön yüzeyindeki hava akışını yönlendirmek",
+      "Frenin devreye girmesini geciktirmek",
+      "Dönme sırasındaki sürtünme kaybını azaltmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Bilyalar kayma yerine yuvarlanma sağlayarak kaybı azaltır."
+  },
+  {
+    "soru": "Sürücü ekranında önemli uyarıların büyük ve göz hizasına yakın olması neyi destekler?",
+    "secenekler": [
+      "Aracın aerodinamik biçimini",
+      "Yakıtın kimyasal enerjisini",
+      "Güvenli ve kolay algılamayı",
+      "Gövdenin darbe dayanımını"
+    ],
+    "dogru": 2,
+    "aciklama": "Ergonomik yerleşim dikkati yoldan az ayırır."
+  },
+  {
+    "soru": "Üretici aracın gövdesini inceltip hafifletmek istiyor. En doğru yaklaşım hangisidir?",
+    "secenekler": [
+      "Hafiflik yakıtı azalttığı için dayanım testini üretim sonrasına bırakmak",
+      "Enerji kazancını dayanım ve çarpışma güvenliği testleriyle birlikte değerlendirmek",
+      "Gövdeyi incelttikçe güvenliğin de aynı oranda artacağını kabul etmek",
+      "Yakıt değerini ölçtükten sonra dayanımı gövde kalınlığına bakarak tahmin etmekle yetinmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Hafiflik ile güvenlik arasında ödünleşim vardır."
+  },
+  {
+    "soru": "Bir kamyonun üstüne rüzgâr yönlendirici takılınca uzun yolda yakıt azalıyor, şehir içinde fark görülmüyor. En uygun açıklama hangisidir?",
+    "secenekler": [
+      "Yönlendirici yalnız güneşli havada yakıtın enerjisini artırır.",
+      "Şehir içinde sürtünme kuvveti hiç bulunmadığı için fark oluşmaz.",
+      "Hava direncinin etkisi yüksek hızda daha belirgindir.",
+      "Uzun yolda araç ağırlığı yönlendirici sayesinde ortadan kalkar."
+    ],
+    "dogru": 2,
+    "aciklama": "Hız arttıkça hava direnci hızla büyür."
+  },
+  {
+    "soru": "A aracı ucuz ama çok yakıt tüketiyor ve sık bakım istiyor; B pahalı ama tutumlu. Karar için ne gerekir?",
+    "secenekler": [
+      "Satın alma fiyatı düşük olanı ek hesap yapmadan seçmek",
+      "Yakıtı az olanı kullanım miktarına bakmadan en ucuz saymak",
+      "İki aracın dış görünüş puanlarını maliyet yerine kullanmak",
+      "Beklenen kullanım süresindeki toplam maliyeti hesaplamak"
+    ],
+    "dogru": 3,
+    "aciklama": "Toplam maliyet kullanım miktarına bağlıdır."
+  },
+  {
+    "soru": "Teknede gövde geniş yapılınca denge artıyor ama ilerlemek için daha çok güç gerekiyor. Bu neyi gösterir?",
+    "secenekler": [
+      "Bir etkeni iyileştirmenin başka etkeni zorlaştırabildiğini",
+      "Geniş gövdenin suda sürtünme ve dirençten etkilenmediğini",
+      "Dengenin teknelerde tasarım ölçütü sayılmaması gerektiğini",
+      "Motor gücünün gövde biçiminden bağımsız olarak sabit kaldığını"
+    ],
+    "dogru": 0,
+    "aciklama": "Denge ile direnç arasında ödünleşim vardır."
+  },
+  {
+    "soru": "Bir aracın koltuğu yumuşak ama bel desteği yok; uzun yolda sürücü yoruluyor. Hangi değerlendirme doğrudur?",
+    "secenekler": [
+      "Konfor yumuşaklıktan ibaret değildir; destek ve duruş da gerekir.",
+      "Yumuşak koltuk ergonomik olduğundan yorgunluk sürücüden kaynaklanır.",
+      "Bel desteği hava direncini artırdığı için koltukta bulunmamalıdır.",
+      "Yorgunluk yolculuk süresine bağlıdır; koltuk tasarımı incelenmez."
+    ],
+    "dogru": 0,
+    "aciklama": "Ergonomi bedeni destekleyen biçim ister."
+  },
+  {
+    "soru": "Okul için elektrikli servis seçilecek: günlük 60 km yol, 14 öğrenci, biri tekerlekli sandalyede, dar sokaklar. Hangi seçim ölçütü seti en uygundur?",
+    "secenekler": [
+      "En yüksek hız, spor görünüm, geniş jant, güçlü ses sistemi ve renk seçeneği",
+      "Satın alma fiyatı, reklam bilinirliği, koltuk deseni, korna sesi ve model yılı",
+      "Motor gücü, araç boyu, tavan yüksekliği, bagaj markası ve cam filmi tonu",
+      "Menzil payı, erişilebilir biniş, emniyet donanımı, dönüş genişliği ve toplam maliyet"
+    ],
+    "dogru": 3,
+    "aciklama": "Ölçütler kullanım senaryosundan çıkar."
+  },
+  {
+    "soru": "Maket araba denemesi: düz önlü gövde rampadan sonra 90 cm, yuvarlatılmış önlü 105 cm gitti; yuvarlatılmış gövde aynı zamanda 30 g daha hafifti. Sonuç nasıl yazılmalı?",
+    "secenekler": [
+      "Yuvarlatılmış ön biçimin hava direncini azalttığı bu deneyle kanıtlanmıştır.",
+      "Fark biçim ya da kütleden gelebilir; kütleler eşitlenip yeniden denenmeli.",
+      "Hafif olan daha uzağa gittiği için kütlenin her araçta artırılması gerekir.",
+      "İki gövde de hareket ettiğinden biçim ve kütlenin etkisi bulunmamaktadır."
+    ],
+    "dogru": 1,
+    "aciklama": "Aynı anda iki değişken farklıdır."
+  },
+  {
+    "soru": "Veri: 100 km'de A aracı 5 L, B aracı 7 L yakıt tüketiyor. Yılda 10.000 km yol için A, B'den kaç litre az yakıt harcar?",
+    "secenekler": [
+      "200 L",
+      "20 L",
+      "100 L",
+      "2000 L"
+    ],
+    "dogru": 0,
+    "aciklama": "100 km'de fark 2 L; 10.000 km, 100 tane 100 km eder: 200 L."
+  }
+];
+    var TEST_GRUPLARI = [
+  {
+    "id": "temel",
+    "alan": "test",
+    "baslik": "Temel Seviye Testi",
+    "soruSayisi": 20
+  },
+  {
+    "id": "orta",
+    "alan": "test-orta",
+    "baslik": "Orta Seviye Testi",
+    "soruSayisi": 20,
+    "sorular": [
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-001",
+        "soru": "Küçük bir elektrikli servis aracı için gövde hafifletildi; fren mesafesi uzadı. Hangi denge yeniden değerlendirilmelidir?",
+        "secenekler": [
+          "Kütle azaltımı ile lastik-yol tutuşu ve durma güvenliği.",
+          "Gövde rengi ile aracın gece fark edilme düzeyi.",
+          "Koltuk sayısı ile araç içi eşya saklama alanı.",
+          "Batarya kapasitesi ile şarj istasyonuna uzaklık."
+        ],
+        "dogru": 0,
+        "aciklama": "Yakıt tasarrufu hedefi fren güvenliğini zayıflatmamalıdır.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-002",
+        "soru": "Bir öğrenci aracı düz yolda hızlı, virajda dengesiz. Hangi tasarım ölçümü gereklidir?",
+        "secenekler": [
+          "Ağırlık merkezi ve dönüş sırasında teker tutuşu.",
+          "Düz yolda ulaşılan en yüksek hız ve süre.",
+          "Motor sesi ve pilin tam dolma süresi.",
+          "Gövde boyasının kalınlığı ve yüzey parlaklığı."
+        ],
+        "dogru": 0,
+        "aciklama": "Viraj kararlılığı hız kadar ağırlık dağılımına bağlıdır.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-003",
+        "soru": "Mil bakımının çabayı azalttığı iddia ediliyor. Hangi deney bakım etkisini ayırır?",
+        "secenekler": [
+          "Farklı yük ve hızda bakım öncesi/sonrası çaba.",
+          "Aynı yük ve hızda bakım öncesi/sonrası çaba.",
+          "Aynı yükte farklı hız ve lastiklerle çaba.",
+          "Farklı yükte aynı bakım ve hızla çaba."
+        ],
+        "dogru": 1,
+        "aciklama": "Bakım bağımsız değişkendir; görev yükü ve hız ortak tutulmalıdır. Diğer planlar başka etkenleri değiştirir.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-004",
+        "soru": "Kargo kutusu büyüyünce yokuşta çaba artıyor. Kütle etkisi hangi planla incelenir?",
+        "secenekler": [
+          "Aynı kutu/eğim/hızda farklı yükler.",
+          "Farklı kutu/eğim/hızda aynı yükler.",
+          "Aynı kutuda farklı eğim ve hızlar.",
+          "Farklı kutuda aynı yük ve hızlar."
+        ],
+        "dogru": 0,
+        "aciklama": "Kütle etkisi için yük değiştirilip kutu geometrisi, yol ve hız kontrol edilir.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-005",
+        "soru": "Sürücünün göz noktası alçak, ön gövde görüşü kesiyor. Hangi revizyon doğrudan görüş hattını değiştirir?",
+        "secenekler": [
+          "Koltuk genişliğiyle yan boşlukları ölçmek.",
+          "Koltuk yüksekliğiyle görülen ön alanı ölçmek.",
+          "Koltuk sertliğiyle oturma baskısını ölçmek.",
+          "Koltuk derinliğiyle diz arkası boşluğunu ölçmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Göz noktasının yüksekliği ön görüş hattını etkiler. Diğer ergonomik ölçüler geçerlidir fakat ön engelin üstünden görüş sorusunu doğrudan araştırmaz.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-006",
+        "soru": "Bir su aracı gövdesi suda dengeli, ancak yüksek hızda su direnci artıyor. Hangi test karşılaştırmalıdır?",
+        "secenekler": [
+          "Farklı renkteki gövdelerin uzaktan görünme mesafesini.",
+          "Aynı gövdenin durgun suda yüksüz bekleme süresini.",
+          "Aynı hız ve yükte farklı gövde biçimlerinin ilerleme direncini.",
+          "Farklı koltuk düzenlerinde yolcuların oturma rahatlığını."
+        ],
+        "dogru": 2,
+        "aciklama": "Gövde biçimi su akışını ve enerji kullanımını etkiler.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-007",
+        "soru": "Kara aracının lastiği düşük sürtünmeli zeminde kayıyor. Tasarım ekibi hangi özelliği test etmelidir?",
+        "secenekler": [
+          "Lastik jantının rengi ve parlaklığının zeminlere uyumu.",
+          "Aracın korna sesinin farklı zeminlerde duyulma mesafesi.",
+          "Lastik deseni ve malzemesinin farklı zeminlerde tutunması.",
+          "Motor gücü artırıldığında aracın ulaştığı en yüksek hız."
+        ],
+        "dogru": 2,
+        "aciklama": "Yol tutuşu lastik ve yüzey etkileşimiyle değerlendirilir.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-008",
+        "soru": "Yaşlıların da kullanacağı bir şehir içi otobüs tasarlanırken hangi seçim hem erişilebilirliği hem enerji verimliliğini destekler?",
+        "secenekler": [
+          "Yüksek basamaklı giriş ve hafif malzemeden gövde",
+          "Alçak tabanlı giriş ve kalın çelikten ağır gövde",
+          "Yüksek basamaklı giriş ve geniş, düz ön yüz",
+          "Alçak tabanlı giriş ve hafif malzemeden gövde"
+        ],
+        "dogru": 3,
+        "aciklama": "Alçak taban binmeyi kolaylaştırır; hafif gövde aynı yol için daha az enerji gerektirir. Diğer seçeneklerde yüksek basamak, fazla kütle veya hava direnci sorun yaratır.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-009",
+        "soru": "Gövde çıkıntısı etkisi hangi rüzgâr deneyiyle ayrılır?",
+        "secenekler": [
+          "Farklı ölçek ve hızda iki gövde biçimi.",
+          "Aynı biçimde farklı ölçek ve hızlar.",
+          "Farklı ölçekte aynı biçim ve hızlar.",
+          "Aynı ölçek ve hızda iki gövde biçimi."
+        ],
+        "dogru": 3,
+        "aciklama": "Biçim bağımsız değişirken hız ve ölçek ortak tutulur; model karşılaştırması gerçek araç iddiasını tek başına tamamlamaz.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-010",
+        "soru": "Gövde adayları K 50 kg/yeterli dayanım, L 40 kg/yetersiz, M 45 kg/yeterli. Kütle azaltılırken dayanım korunacaksa hangi aday öne çıkar?",
+        "secenekler": [
+          "K.",
+          "M.",
+          "L.",
+          "K ve L."
+        ],
+        "dogru": 1,
+        "aciklama": "Dayanımı sağlayan K ve M içinde M daha hafiftir. En hafif adayın zorunlu dayanımı sağlamaması seçim dışı bırakır.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-011",
+        "soru": "Bir otobüste koltuklar rahat, fakat acil çıkışa geçiş dar. Hangi tasarım ölçütü yeniden öncelik kazanır?",
+        "secenekler": [
+          "Yolcu konforuyla koltuk kumaşının renk uyumu.",
+          "Yolcu konforuyla güvenli tahliye alanı.",
+          "Taşınan yolcu sayısıyla bilet gelirinin artırılması.",
+          "Koltuk genişliğiyle bagaj bölümünün büyüklüğü."
+        ],
+        "dogru": 1,
+        "aciklama": "Güvenlik konfor tercihlerinden önce gelmelidir.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-012",
+        "soru": "Hızlı tren tasarımında burnun uzun ve sivri yapılmasının temel mühendislik amacı nedir?",
+        "secenekler": [
+          "Trenin raylara uyguladığı ağırlığı artırmak",
+          "Vagonlardaki yolcu kapasitesini yükseltmek",
+          "Hava direncini azaltarak enerji tüketimini düşürmek",
+          "Frenleme sırasında raylarla sürtünmeyi yok etmek"
+        ],
+        "dogru": 2,
+        "aciklama": "Aerodinamik biçim havanın gövde çevresinden düzgün akmasını sağlayıp direnci azaltır. Burun biçimi kapasite artırmaz, sürtünmeyi yok etmez; amaç ağırlık eklemek de değildir.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-013",
+        "soru": "Frenler K ve L karşılaştırılacak. Hangisi durma mesafesi için ortak koşul planıdır?",
+        "secenekler": [
+          "Farklı hız, yük ve zeminde iki fren.",
+          "Aynı frende farklı hız, yük ve zemin.",
+          "Farklı hızda aynı yük ve aynı fren.",
+          "Aynı hız, yük ve zeminde iki fren."
+        ],
+        "dogru": 3,
+        "aciklama": "Fren etkisini ayırmak için başlangıç hızı, yük ve zemin sabit tutulur; hedef değişken fren düzenidir.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-014",
+        "soru": "Titreşim ray bölümünde artıyor. Hız da aynı anda artmış. Hangi plan ray etkisini ayırır?",
+        "secenekler": [
+          "Farklı hız/yükte iki rayı ölçmek.",
+          "Aynı hız/yükte iki rayı ölçmek.",
+          "Aynı rayda farklı hızı ölçmek.",
+          "Aynı rayda farklı yükü ölçmek."
+        ],
+        "dogru": 1,
+        "aciklama": "Ray etkisi için hız ve yük aynı tutulup iki ray ölçülür. Hız veya yük de değişirse titreşimin nedeni ayrılamaz; tek rayda yapılan ölçüm rayları karşılaştırmaz.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-015",
+        "soru": "Ayar düğmesi koltuk başlangıcından 65 cm uzakta. Kullanıcılar aynı oturuşta 50–60 cm erişiyor. Bütün grup için hangi uzaklık adaydır?",
+        "secenekler": [
+          "55 cm.",
+          "60 cm.",
+          "50 cm.",
+          "65 cm."
+        ],
+        "dogru": 2,
+        "aciklama": "En kısa erişim sınırı da karşılanmalıdır; daha uzak düğme bazı hedef kullanıcıları dışarıda bırakır. Son karar gerçek görevle sınanır.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-016",
+        "soru": "K araç aynı mesafede 400 TL yakıt/200 TL bakım, L 300 TL yakıt/400 TL bakım harcıyor. Toplam kullanım giderine göre hangisi doğrudur?",
+        "secenekler": [
+          "L, 100 TL daha düşük giderlidir.",
+          "İkisi, 700 TL ile eşit giderlidir.",
+          "K, 100 TL daha düşük giderlidir.",
+          "K, 200 TL daha yüksek giderlidir."
+        ],
+        "dogru": 2,
+        "aciklama": "K toplam 600, L 700 TL'dir. Yakıt üstünlüğü bakım farkını tek başına telafi etmez; ortak hizmette bütün kalemler toplanır.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "uygulama",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-017",
+        "soru": "Servis önerileri K 30 dk/uygun durma, L 25 dk/uzun durma, M 35 dk/uygun durma. Güvenli durma zorunlu, süre tercih. Hangisi seçilir?",
+        "secenekler": [
+          "K.",
+          "L.",
+          "M.",
+          "L ve M."
+        ],
+        "dogru": 0,
+        "aciklama": "Güvenlik koşulunu K ve M sağlar; bunlar içinde K daha kısa sürer. En hızlı olmak zorunlu güvenliği karşılamaz.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "çıkarım",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-018",
+        "soru": "Arkasına fazla yük konan bir kargo bisikletinde ön tekerlek yokuşta yerden kesiliyor ve yön vermek zorlaşıyor. En uygun tasarım çözümü hangisidir?",
+        "secenekler": [
+          "Yük kasasını arka tekerleğin daha gerisine taşımak",
+          "Yük kasasını yükseltip sürücünün arkasına yerleştirmek",
+          "Ön tekerleğin çapını küçültüp yük yerini değiştirmemek",
+          "Yük kasasını iki tekerleğin arasına ve alçağa almak"
+        ],
+        "dogru": 3,
+        "aciklama": "Yük tekerleklerin arasında ve alçakta olunca ön tekerleğe yeterli ağırlık biner ve denge artar. Geriye veya yukarı taşımak kalkmayı kolaylaştırır; tekerlek çapı yük dağılımını düzeltmez.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "tasarım kararı",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-019",
+        "soru": "Helikopter modelinin denge kanadı etkisi araştırılacak. Hangi plan uygundur?",
+        "secenekler": [
+          "Farklı akış/yükte farklı kanat düzenleri.",
+          "Aynı kanatta farklı yük ve akışlar.",
+          "Farklı akışta aynı kanat ve yükler.",
+          "Aynı akış/yükte farklı kanat düzenleri."
+        ],
+        "dogru": 3,
+        "aciklama": "Kanat düzeni değişirken akış ve yük ortaklaştırılır; sallanma miktarı veya kararlı kalma süresi karşılaştırılır.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "değerlendirme",
+        "zorluk": "orta"
+      },
+      {
+        "id": "TT8-ulasim-araci-tasarim-prensipleri-020",
+        "soru": "Bir araç için yeni gövde biçimi hem sessiz hem düşük dirençli diye tanıtılıyor. Hangi rapor ikisini doğrular?",
+        "secenekler": [
+          "Aynı test koşullarında ses düzeyi ve hareket direnci ölçümleri.",
+          "Tasarımcıların gövdeyi sessiz ve akıcı bulduğunu belirten görüşler.",
+          "Yeni gövdenin ağırlığını ve boya türünü gösteren teknik tablo.",
+          "Yeni aracı hızlı, eski aracı yavaş sürerek alınan ses ölçümleri."
+        ],
+        "dogru": 0,
+        "aciklama": "İki ayrı iddia iki ölçütle ve karşılaştırılabilir koşulda sınanmalıdır.",
+        "kazanim": "TT.8.Ç.1.1",
+        "beceri": "problem çözme",
+        "zorluk": "orta"
+      }
+    ],
+    "html": false
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

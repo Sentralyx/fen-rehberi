@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Permütasyon, Kombinasyon ve Olasılık – KPSS Matematik | Us Ders</title>
+  <meta name="description" content="KPSS Matematik permütasyon, kombinasyon ve olasılık konu anlatımı: toplama ve çarpma yoluyla sayma, permütasyon, tekrarlı ve dairesel permütasyon, kombinasyon, olasılık hesaplama, zar, para ve torba problemleri. Özet ve 15 soruluk çözümlü test.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" type="image/png" href="/ortak/img/favicon.png">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="canonical" href="https://fen.sentralyx.com/kpss/genel-yetenek/matematik/permutasyon-kombinasyon-olasilik/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Us Ders">
+  <meta property="og:title" content="Permütasyon, Kombinasyon ve Olasılık – KPSS Matematik | Us Ders">
+  <meta property="og:description" content="KPSS Matematik permütasyon, kombinasyon ve olasılık konu anlatımı: toplama ve çarpma yoluyla sayma, permütasyon, tekrarlı ve dairesel permütasyon, kombinasyon, olasılık hesaplama, zar, para ve torba problemleri. Özet ve 15 soruluk çözümlü test.">
+  <meta property="og:url" content="https://fen.sentralyx.com/kpss/genel-yetenek/matematik/permutasyon-kombinasyon-olasilik/">
+  <meta property="og:image" content="https://fen.sentralyx.com/ortak/img/usders-logo.png">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="133">
+  <meta name="twitter:card" content="summary">
+</head>
+<body class="y-konu y-canli y-yetiskin" style="--d:#6d28d9;--da:#f1ebfd">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+        <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/" aria-current="true">KPSS</a><a href="/ortaokul/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>KPSS · Matematik</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a class="aktif" aria-current="true" href="/kpss/">KPSS</a></div>
+          <p>KPSS dersi</p>
+          <div class="p-ders"><a href="/kpss/genel-yetenek/turkce/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a class="aktif" aria-current="true" href="/kpss/genel-yetenek/matematik/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/kpss/genel-kultur/tarih/" style="--d:#92400e;--da:#f7eee4"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 9h16L12 3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><span>Tarih</span></a><a href="/kpss/genel-kultur/cografya/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Coğrafya</span></a><a href="/kpss/genel-kultur/vatandaslik/" style="--d:#0f766e;--da:#e3f5f2"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M4 7h16M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 0 6 0z"/></svg><span>Vatandaşlık</span></a><a href="/kpss/egitim-bilimleri/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg><span>Eğitim Bilimleri</span></a><a href="/kpss/oabt-fen/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>ÖABT Fen</span></a></div>
+        </nav>
+      </details>
+      <button class="ara-dugme" type="button" aria-label="Sitede ara" title="Sitede ara"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Ara</span></button>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/kpss/genel-yetenek/matematik/">‹ KPSS Matematik</a>
+      <div class="ybas-satir"><span class="ders-sim"><img src="/ortak/img/kpss/konu/permutasyon-kombinasyon-olasilik-3d.webp" width="44" height="44" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:inherit" decoding="async"></span><h1 data-yer="KPSS Matematik">Permütasyon, Kombinasyon ve Olasılık</h1></div>
+      <p>Sayma yöntemleri, sıralama (permütasyon), seçme (kombinasyon) ve olasılık hesaplamanın temel kuralları.</p>
+      <div class="ybas-alt"><span>17 dk okuma</span><a href="#test-bolumu">15 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="sayma">Sayma Yöntemleri</h2>
+
+        <ul>
+          <li><strong>Çarpma yoluyla sayma:</strong> Bir iş birinci adımda m, ikinci adımda n farklı yolla yapılabiliyorsa tamamı
+            m · n farklı yolla yapılabilir. 3 gömlek ve 4 pantolonla 3 · 4 = <strong>12</strong> farklı kombin yapılır.</li>
+          <li><strong>Toplama yoluyla sayma:</strong> Ayrık seçeneklerden yalnızca biri seçilecekse seçenek sayıları toplanır.</li>
+          <li><strong>Rakam problemleri:</strong> 1, 2, 3, 4, 5 rakamlarıyla rakamları farklı üç basamaklı 5 · 4 · 3 = <strong>60</strong> sayı yazılabilir.</li>
+        </ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="permutasyon">Permütasyon (Sıralama)</h2>
+
+        <p>Sıranın önemli olduğu durumlarda permütasyon kullanılır.</p>
+        <div class="formul">n farklı nesnenin sıralanması: n! &nbsp;&nbsp;&nbsp; P(n, r) = n! / (n − r)!</div>
+        <ul>
+          <li>5 kişi bir sıraya 5! = <strong>120</strong> farklı şekilde dizilir.</li>
+          <li>P(6, 2) = 6 · 5 = <strong>30</strong>.</li>
+          <li><strong>Tekrarlı permütasyon:</strong> Özdeş nesneler varsa n! / (a! · b! · ...). ANNE kelimesinin harfleri 4! / 2! = <strong>12</strong> farklı şekilde sıralanır.</li>
+          <li><strong>Dairesel permütasyon:</strong> n kişi yuvarlak bir masaya (n − 1)! farklı şekilde oturur: 6 kişi → 5! = <strong>120</strong>.</li>
+        </ul>
+        <p class="kutu kutu-ornek"><strong>Ne değişir?</strong> Özdeş nesne varsa sıralama sayısı n! yerine n! / (a! · b! · ...) olur: ANNE'de 4! yerine 4! / 2! = 12. Yuvarlak masada n! yerine (n − 1)! kullanılır: 6 kişi için 5! = 120.</p>
+        <div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;ANANAS kelimesinin harfleri kaç farklı şekilde sıralanır?&quot;, &quot;secenekler&quot;: [&quot;60&quot;, &quot;120&quot;, &quot;360&quot;, &quot;720&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;Altı harften A üç, N iki kez geçer. Tekrarlı permütasyon: 6! / (3! · 2!) = 720 / 12 = 60.&quot;}"></div>
+
+        <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kombinasyon">Kombinasyon (Seçme)</h2>
+
+        <p>Sıranın önemli olmadığı, yalnızca seçimin yapıldığı durumlarda kombinasyon kullanılır.</p>
+        <div class="formul">C(n, r) = n! / (r! · (n − r)!) &nbsp;&nbsp;&nbsp; C(n, r) = C(n, n − r)</div>
+        <ul>
+          <li>C(6, 2) = 6 · 5 / 2 = <strong>15</strong>.</li>
+          <li>8 kişiden 3 kişilik bir komite C(8, 3) = 8 · 7 · 6 / 6 = <strong>56</strong> farklı şekilde seçilir.</li>
+          <li>C(10, 8) = C(10, 2) = <strong>45</strong>; C(n, 0) = C(n, n) = 1.</li>
+        </ul>
+        <div class="bilgi">
+          <div><strong>Permütasyon mu, kombinasyon mu?</strong> "Sıralama, dizilme, başkan ve yardımcısı seçme" gibi sıranın önemli
+          olduğu durumlarda permütasyon; "grup, komite, takım seçme" gibi sıranın önemsiz olduğu durumlarda kombinasyon kullanılır.</div>
+        </div>
+        <div class="tablo-kap"><table>
+          <tr><th></th><th>Sıra</th><th>Anahtar ifadeler</th><th>Sayfadaki örnek</th></tr>
+          <tr><td>Permütasyon</td><td>Önemli</td><td>Sıralama, dizilme, başkan ve yardımcısı seçme</td><td>P(6, 2) = 30</td></tr>
+          <tr><td>Kombinasyon</td><td>Önemsiz</td><td>Grup, komite, takım seçme</td><td>C(6, 2) = 15</td></tr>
+        </table></div>
+        <div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;10 kişilik bir gruptan 4 kişilik bir takım kaç farklı şekilde seçilir?&quot;, &quot;secenekler&quot;: [&quot;105&quot;, &quot;210&quot;, &quot;420&quot;, &quot;5040&quot;], &quot;dogru&quot;: 1, &quot;aciklama&quot;: &quot;Takım seçiminde sıra önemli değildir; kombinasyon kullanılır: C(10, 4) = 10 · 9 · 8 · 7 / 4! = 5040 / 24 = 210. 5040 sıralı seçimdir (permütasyon).&quot;}"></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="olasilik">Olasılık</h2>
+
+        <div class="formul">P(A) = İstenen durum sayısı / Tüm durumların sayısı &nbsp;&nbsp;&nbsp; 0 ≤ P(A) ≤ 1</div>
+        <ul>
+          <li><strong>Tümleyen:</strong> Bir olayın olmama olasılığı 1 − P(A)'dır. P(A) = 2/5 ise olmama olasılığı 3/5.</li>
+          <li><strong>Zar:</strong> Bir zar atıldığında asal sayı (2, 3, 5) gelme olasılığı 3/6 = <strong>1/2</strong>.</li>
+          <li><strong>İki zar:</strong> Tüm durum 36; toplamın 7 olduğu durumlar (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) → 6/36 = <strong>1/6</strong>.</li>
+          <li><strong>Bağımsız olaylar:</strong> Olasılıklar çarpılır. İki para atıldığında ikisinin de tura gelme olasılığı (1/2) · (1/2) = <strong>1/4</strong>.</li>
+          <li><strong>Torba:</strong> 3 kırmızı ve 5 mavi bilyeden çekilen bir bilyenin kırmızı olma olasılığı <strong>3/8</strong>.</li>
+        </ul>
+        <figure class="sekil"><svg viewBox="0 0 340 267" role="img" aria-label="Olasılık hesabı: istenen durumları ve tüm durumları sayıp oranlama" style="max-width:420px;margin:0 auto" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="8" width="300" height="84" rx="8" fill="#eaf2ff" stroke="#3b6fc9" stroke-width="1.5"/><text x="170.0" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Bir zar atılıyor: asal sayı gelme</text><text x="170.0" y="46" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">olasılığı</text><text x="170.0" y="63" text-anchor="middle" font-size="13" fill="#1e293b">P(A) = istenen durum sayısı / tüm</text><text x="170.0" y="80" text-anchor="middle" font-size="13" fill="#1e293b">durumların sayısı</text><line x1="90" y1="92" x2="90" y2="114" stroke="#475569" stroke-width="2"/><path d="M85 109 L90 117 L95 109 Z" fill="#475569"/><line x1="250" y1="92" x2="250" y2="114" stroke="#475569" stroke-width="2"/><path d="M245 109 L250 117 L255 109 Z" fill="#475569"/><rect x="10" y="118" width="160" height="66" rx="8" fill="#e9f7ef" stroke="#2e8b57" stroke-width="1.5"/><text x="90.0" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">İstenen durum</text><text x="90.0" y="155" text-anchor="middle" font-size="13" fill="#1e293b">Asal sayılar 2,</text><text x="90.0" y="172" text-anchor="middle" font-size="13" fill="#1e293b">3, 5: 3 durum</text><rect x="180" y="118" width="150" height="66" rx="8" fill="#fff4e0" stroke="#c27c0e" stroke-width="1.5"/><text x="255.0" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Tüm durum</text><text x="255.0" y="155" text-anchor="middle" font-size="13" fill="#1e293b">Bir zarın 6</text><text x="255.0" y="172" text-anchor="middle" font-size="13" fill="#1e293b">yüzü: 6 durum</text><line x1="90" y1="184" x2="90" y2="206" stroke="#475569" stroke-width="2"/><path d="M85 201 L90 209 L95 201 Z" fill="#475569"/><line x1="250" y1="184" x2="250" y2="206" stroke="#475569" stroke-width="2"/><path d="M245 201 L250 209 L255 201 Z" fill="#475569"/><rect x="20" y="210" width="300" height="49" rx="8" fill="#f3eafd" stroke="#7c4dbd" stroke-width="1.5"/><text x="170.0" y="230" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Olasılık</text><text x="170.0" y="247" text-anchor="middle" font-size="13" fill="#1e293b">3 / 6 = 1/2</text></svg><figcaption>Olasılık: istenen durum sayısı tüm durum sayısına bölünür.</figcaption></figure>
+        <p class="kutu kutu-dikkat"><strong>Ayırt et:</strong> Sayarken bir işin adımları art arda geliyorsa sayılar çarpılır (m · n), ayrık seçeneklerden yalnızca biri seçilecekse toplanır. Olasılıkta bağımsız olayların olasılıkları çarpılır: iki parada da tura (1/2) · (1/2) = 1/4.</p>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Art arda yapılan işlerde seçenek sayıları çarpılır, ayrık seçeneklerde toplanır.</li>
+            <li>n farklı nesne n! şekilde sıralanır; P(n, r) = n!/(n − r)!.</li>
+            <li>Özdeş nesneler varsa n!/(a!·b!); n kişi yuvarlak masaya (n − 1)! şekilde oturur.</li>
+            <li>C(n, r) = n!/(r!(n − r)!); C(n, r) = C(n, n − r).</li>
+            <li>Sıra önemliyse permütasyon, önemsizse kombinasyon kullanılır.</li>
+            <li>Olasılık istenen / tüm durumdur; olmama olasılığı 1 − P'dir; bağımsız olaylarda olasılıklar çarpılır.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>6 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#sayma">Sayma yöntemleri</a></li>
+            <li><a href="#permutasyon">Permütasyon</a></li>
+            <li><a href="#kombinasyon">Kombinasyon</a></li>
+            <li><a href="#olasilik">Olasılık</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 15 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+        <div class="reklam"><!-- AdSense reklam kodu buraya --></div>
+      </aside>
+    </div>
+
+    <nav class="unite-gecis" aria-label="Konular arası geçiş">
+      <a class="gecis-onceki" href="/kpss/genel-yetenek/matematik/kumeler-ve-fonksiyonlar/"><small>← Önceki konu</small>⭕ Kümeler ve Fonksiyonlar</a>
+      <a class="gecis-sonraki" href="/kpss/genel-yetenek/matematik/sayisal-mantik/"><small>Sonraki konu →</small>📊 Sayısal Mantık, Tablo ve Grafikler</a>
+    </nav>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+          <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Us Ders</span>
+      <span>Öğrenmenin Her Aşamasında Yanındayız</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_SORULARI = [
+  {
+    "soru": "3 farklı gömleği ve 4 farklı pantolonu olan bir kişi, bir gömlek ve bir pantolonu kaç farklı şekilde giyebilir?",
+    "secenekler": [
+      "7",
+      "12",
+      "24",
+      "9",
+      "81"
+    ],
+    "dogru": 1,
+    "aciklama": "Çarpma yoluyla sayma: 3 · 4 = 12."
+  },
+  {
+    "soru": "5 kişi bir sıraya kaç farklı şekilde dizilebilir?",
+    "secenekler": [
+      "25",
+      "60",
+      "24",
+      "120",
+      "720"
+    ],
+    "dogru": 3,
+    "aciklama": "5! = 120."
+  },
+  {
+    "soru": "P(6, 2) kaçtır?",
+    "secenekler": [
+      "30",
+      "15",
+      "12",
+      "36",
+      "720"
+    ],
+    "dogru": 0,
+    "aciklama": "P(6, 2) = 6! / 4! = 6 · 5 = 30."
+  },
+  {
+    "soru": "C(6, 2) kaçtır?",
+    "secenekler": [
+      "30",
+      "12",
+      "36",
+      "20",
+      "15"
+    ],
+    "dogru": 4,
+    "aciklama": "C(6, 2) = 6 · 5 / 2 = 15."
+  },
+  {
+    "soru": "8 kişilik bir gruptan 3 kişilik bir komite kaç farklı şekilde seçilebilir?",
+    "secenekler": [
+      "24",
+      "336",
+      "56",
+      "512",
+      "120"
+    ],
+    "dogru": 2,
+    "aciklama": "Sıra önemli olmadığından C(8, 3) = 8 · 7 · 6 / 6 = 56."
+  },
+  {
+    "soru": "KALEM kelimesinin harfleri kullanılarak anlamlı ya da anlamsız 5 harfli kaç farklı kelime yazılabilir?",
+    "secenekler": [
+      "25",
+      "60",
+      "24",
+      "120",
+      "3125"
+    ],
+    "dogru": 3,
+    "aciklama": "5 farklı harf 5! = 120 farklı şekilde sıralanır."
+  },
+  {
+    "soru": "ANNE kelimesinin harfleri kullanılarak anlamlı ya da anlamsız 4 harfli kaç farklı kelime yazılabilir?",
+    "secenekler": [
+      "12",
+      "24",
+      "6",
+      "8",
+      "16"
+    ],
+    "dogru": 0,
+    "aciklama": "N harfi iki kez tekrar ettiğinden 4! / 2! = 12."
+  },
+  {
+    "soru": "6 kişi yuvarlak bir masa etrafına kaç farklı şekilde oturabilir?",
+    "secenekler": [
+      "720",
+      "36",
+      "60",
+      "24",
+      "120"
+    ],
+    "dogru": 4,
+    "aciklama": "Dairesel permütasyon: (6 − 1)! = 5! = 120."
+  },
+  {
+    "soru": "1, 2, 3, 4 ve 5 rakamları kullanılarak rakamları farklı üç basamaklı kaç doğal sayı yazılabilir?",
+    "secenekler": [
+      "125",
+      "60",
+      "10",
+      "15",
+      "20"
+    ],
+    "dogru": 1,
+    "aciklama": "5 · 4 · 3 = 60."
+  },
+  {
+    "soru": "Bir zar atıldığında üst yüze asal sayı gelme olasılığı kaçtır?",
+    "secenekler": [
+      "1/3",
+      "2/3",
+      "1/2",
+      "1/6",
+      "5/6"
+    ],
+    "dogru": 2,
+    "aciklama": "Asal sayılar 2, 3 ve 5'tir; 3/6 = 1/2."
+  },
+  {
+    "soru": "Hilesiz iki madeni para birlikte atıldığında ikisinin de tura gelme olasılığı kaçtır?",
+    "secenekler": [
+      "1/2",
+      "1/3",
+      "3/4",
+      "1/4",
+      "1"
+    ],
+    "dogru": 3,
+    "aciklama": "Bağımsız olaylar: (1/2) · (1/2) = 1/4."
+  },
+  {
+    "soru": "Bir torbada 3 kırmızı ve 5 mavi bilye vardır. Torbadan rastgele çekilen bir bilyenin kırmızı olma olasılığı kaçtır?",
+    "secenekler": [
+      "3/8",
+      "3/5",
+      "5/8",
+      "1/3",
+      "1/2"
+    ],
+    "dogru": 0,
+    "aciklama": "Kırmızı bilye sayısı 3, toplam 8; olasılık 3/8."
+  },
+  {
+    "soru": "İki zar birlikte atıldığında üst yüzlerdeki sayıların toplamının 7 olma olasılığı kaçtır?",
+    "secenekler": [
+      "7/36",
+      "1/12",
+      "1/9",
+      "1/6",
+      "1/4"
+    ],
+    "dogru": 3,
+    "aciklama": "Toplamı 7 olan 6 durum vardır: 6/36 = 1/6."
+  },
+  {
+    "soru": "Bir olayın gerçekleşme olasılığı 2/5 olduğuna göre bu olayın gerçekleşmeme olasılığı kaçtır?",
+    "secenekler": [
+      "2/5",
+      "1/5",
+      "3/5",
+      "4/5",
+      "1"
+    ],
+    "dogru": 2,
+    "aciklama": "1 − 2/5 = 3/5."
+  },
+  {
+    "soru": "C(10, 8) kaçtır?",
+    "secenekler": [
+      "80",
+      "45",
+      "90",
+      "10",
+      "18"
+    ],
+    "dogru": 1,
+    "aciklama": "C(10, 8) = C(10, 2) = 10 · 9 / 2 = 45."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

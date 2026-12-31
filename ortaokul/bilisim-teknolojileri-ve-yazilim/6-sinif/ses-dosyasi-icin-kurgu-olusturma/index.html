@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ses Dosyası İçin Kurgu Oluşturma – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Us Ders</title>
+  <meta name="description" content="Ses kurgusu, kayıt başlamadan önce mesajın kimlere, hangi sırayla ve ne kadar sürede aktarılacağını planlamaktır.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" type="image/png" href="/ortak/img/favicon.png">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="canonical" href="https://fen.sentralyx.com/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-dosyasi-icin-kurgu-olusturma/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Us Ders">
+  <meta property="og:title" content="Ses Dosyası İçin Kurgu Oluşturma – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Us Ders">
+  <meta property="og:description" content="Ses kurgusu, kayıt başlamadan önce mesajın kimlere, hangi sırayla ve ne kadar sürede aktarılacağını planlamaktır.">
+  <meta property="og:url" content="https://fen.sentralyx.com/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-dosyasi-icin-kurgu-olusturma/">
+  <meta property="og:image" content="https://fen.sentralyx.com/ortak/img/usders-logo.png">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="133">
+  <meta name="twitter:card" content="summary">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+        <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+      <button class="ara-dugme" type="button" aria-label="Sitede ara" title="Sitede ara"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Ara</span></button>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">‹ 6. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <img class="kapak-simge" src="/ortak/img/ortaokul/kapak-simge/6/bilisim-teknolojileri-ve-yazilim/6-bilisim-teknolojileri-ve-yazilim-ses-dosyasi-icin-kurgu-olusturma-3d.webp" width="72" height="72" alt="" loading="lazy">
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="6. Sınıf Bilişim Teknolojileri ve Yazılım">Ses Dosyası İçin Kurgu Oluşturma</h1></div>
+      <p>Ses kurgusu, kayıt başlamadan önce mesajın kimlere, hangi sırayla ve ne kadar sürede aktarılacağını planlamaktır.</p>
+      <div class="ybas-alt"><span>8 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Ses kurgusu, kayıt başlamadan önce mesajın kimlere, hangi sırayla ve ne kadar sürede aktarılacağını planlamaktır. Bir podcast veya okul duyurusu için amaç, hedef dinleyici, başlangıç, ana bilgi, kapanış ve gerekli sesler belirlenir. Senaryoda konuşma, kısa müzik veya sessizlik gibi unsurlar olabilir; bunların her biri mesaja hizmet etmelidir. Süre hedefi gerçekçi olmalı, müzik konuşmayı bastırmamalı ve kullanılacak seslerin izin koşulları bilinmelidir. Kurgu metni prova edilince anlaşılmayan ifade ve gereksiz bölüm düzeltilir.</p><p>Günlük yaşam: Kayıp eşya duyurusunda önce hangi eşyanın nerede teslim edileceği, sonra başvuru yeri söylenir. Öğrencinin adını veya özel telefonunu yayınlamak gerekmez; okulun resmî iletişim kanalı kullanılır.</p><h3>Kurgu: kayıttan önce yapılan plan</h3><p>Ses kurgusu, mikrofona konuşmadan önce yazılır. Önce kime ve neyi anlatacağını belirlersin: hedef dinleyici ve ana mesaj. Sonra başlangıç, ana bilgi ve kapanış sıralanır. Planı olmayan bir kayıtta konular birbirine karışır, süre uzar, gereksiz tekrarlar çoğalır. Planı yazdıktan sonra sesli prova yapmak, anlaşılmayan cümleleri kayıttan önce yakalamanı sağlar.</p><div class="tablo-kap"><table><caption>Kurgu planının parçaları</caption><thead><tr><th scope="col">Parça</th><th scope="col">Ne yazılır?</th><th scope="col">Kayıp eşya duyurusu örneği</th></tr></thead><tbody><tr><th scope="row">Hedef dinleyici</th><td>Kime konuşuluyor?</td><td>Okuldaki tüm öğrenciler</td></tr><tr><th scope="row">Ana mesaj</th><td>Tek cümlelik amaç</td><td>Kayıp mavi çanta idareden alınabilir.</td></tr><tr><th scope="row">Giriş</th><td>Dikkat çeken başlangıç</td><td>‘Dikkat, kayıp eşya duyurusu.’</td></tr><tr><th scope="row">Gelişme</th><td>Gerekli bilgi</td><td>Eşyanın özellikleri, teslim yeri.</td></tr><tr><th scope="row">Kapanış</th><td>Ne yapılacağı</td><td>‘Başvuru için okul idaresine uğrayın.’</td></tr></tbody></table></div><p class="kutu kutu-ornek"><strong>Sıra neden önemli?</strong> Kayıp eşya duyurusunda önce eşya ve nerede teslim edileceği, sonra başvuru yeri söylenir. İlk cümlede dinleyiciyi dağıtacak uzun bir selamlama yerine, doğrudan konuya girmek mesajı güçlendirir.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Ses kurgusu planlanırken ilk belirlenmesi gereken şeyler hangileridir?&quot;, &quot;secenekler&quot;: [&quot;Hangi müziğin kullanılacağı&quot;, &quot;Dosyanın adının ne olacağı&quot;, &quot;Hedef dinleyici ve ana mesaj&quot;, &quot;Mikrofonun hangi renkte olacağı&quot;], &quot;dogru&quot;: 2, &quot;aciklama&quot;: &quot;Müzik, ses sırası ve süre gibi kararlar, mesaj ve dinleyici belli olunca verilebilir.&quot;}"></div><h3>Müzik ve ses efekti: mesaja hizmet etmeli</h3><p>Kısa bir müzik ya da ses efekti dinleyicinin dikkatini çekebilir. Ama müzik konuşmanın önüne geçerse mesaj duyulmaz. Müzik kullanacaksan konuşmayı bastırmayacak kadar kısık tutarsın. Ayrıca her müzik ya da ses izinsiz kullanılamaz; kullanım koşullarını bilmek gerekir.</p><p class="kutu kutu-dikkat"><strong>Unutma:</strong> İnternette bulduğun her müziği duyurunda kullanamazsın. Kullanım izni ve lisans koşulunu kayıttan önce kontrol et.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir duyuruda arka plan müziği konuşmayı bastırıyorsa en uygun düzeltme hangisidir?&quot;, &quot;secenekler&quot;: [&quot;Müziği kısmak ya da konuşmanın altına almak&quot;, &quot;Konuşmayı tamamen bırakıp yalnız müzik çalmak&quot;, &quot;Müziği daha da yükseltip konuşmayı bastırmak&quot;, &quot;Duyuruyu kısaltıp müziği aynı düzeyde tutmak&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;Konuşma ana mesajı taşır. Müzik yalnız destek olmalı; bu yüzden müziğin ses düzeyi konuşmadan düşük tutulur.&quot;}"></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 518" width="360" height="518" style="max-width:100%;height:auto" font-family="Nunito, Segoe UI, Arial, sans-serif" role="img" aria-label="Ses Dosyası İçin Kurgu Oluşturma. 1. adım: Hedef dinleyiciyi ve tek ana mesajı belirle. · 2. adım: Giriş, bilgi sırası ve kapanışı yaz. · 3. adım: Sesli okuyup süreyi ölç; gereksiz ayrıntıyı çıkar. · 4. adım: Prova yap, anlaşılmayan yerleri düzelt ve kayda geç."><rect width="360" height="518" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="20" font-weight="700">Ses Dosyası İçin Kurgu Oluşturma</text><rect x="16" y="62" width="328" height="96" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="87" fill="#19586e" font-size="17" font-weight="700">1. adım</text><text x="29" y="113" fill="#193649" font-size="17">Hedef dinleyiciyi ve tek ana mesajı</text><text x="29" y="137" fill="#193649" font-size="17">belirle.</text><path d="M180 162v17m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="184" width="328" height="72" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="209" fill="#504273" font-size="17" font-weight="700">2. adım</text><text x="29" y="235" fill="#193649" font-size="17">Giriş, bilgi sırası ve kapanışı yaz.</text><path d="M180 260v17m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="282" width="328" height="96" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="307" fill="#19586e" font-size="17" font-weight="700">3. adım</text><text x="29" y="333" fill="#193649" font-size="17">Sesli okuyup süreyi ölç; gereksiz</text><text x="29" y="357" fill="#193649" font-size="17">ayrıntıyı çıkar.</text><path d="M180 382v17m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="404" width="328" height="96" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="429" fill="#504273" font-size="17" font-weight="700">4. adım</text><text x="29" y="455" fill="#193649" font-size="17">Prova yap, anlaşılmayan yerleri düzelt</text><text x="29" y="479" fill="#193649" font-size="17">ve kayda geç.</text></svg><figcaption style="padding:8px 14px 0;font-size:.9rem;text-align:center">Ses Dosyası İçin Kurgu Oluşturma. 1. adım: Hedef dinleyiciyi ve tek ana mesajı belirle. · 2. adım: Giriş, bilgi sırası ve kapanışı yaz. · 3. adım: Sesli okuyup süreyi ölç; gereksiz ayrıntıyı çıkar. · 4. adım: Prova yap, anlaşılmayan yerleri düzelt ve kayda geç.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<div class="tablo-kap"><table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Hedef dinleyici</th><td>Ses ürününün kimler için hazırlandığını belirtir.</td></tr><tr><th scope='row'>Ana mesaj</th><td>Dinleyicinin hatırlaması beklenen temel bilgidir.</td></tr><tr><th scope='row'>Giriş</th><td>Konuyu ve amacı dinleyiciye tanıtır.</td></tr><tr><th scope='row'>Gelişme</th><td>Ana bilgileri anlaşılır bir sırayla aktarır.</td></tr><tr><th scope='row'>Kapanış</th><td>Mesajı tamamlar veya uygun yönlendirme sunar.</td></tr><tr><th scope='row'>Süre planı</th><td>Metnin hedef uzunlukta okunup okunamayacağını kontrol eder.</td></tr><tr><th scope='row'>Ses unsuru</th><td>Konuşma, müzik veya sessizlik gibi kurgudaki bileşendir.</td></tr><tr><th scope='row'>Prova</th><td>Kayıt öncesi anlaşılmayan ve uzun bölümleri fark ettirir.</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Örnek 1</h3><p>Dinleyiciyi ve tek ana mesajı belirle.</p><p>Bu adımın gerekçesi: Dinleyici ve ana mesaj, hangi sözcüklerin ve hangi bilgilerin seçileceğini belirler.</p><h3>Örnek 2</h3><p>Giriş, bilgi sırası ve kapanışı yaz.</p><p>Bu adımın gerekçesi: Belirli bir sıra, dinleyicinin konuyu geri dönüp okuyamadan izleyebilmesini sağlar.</p><h3>Örnek 3</h3><p>Süreyi okuyarak tahmin et; gereksiz ayrıntıları çıkar.</p><p>Bu adımın gerekçesi: Okuyarak denemek gerçek süreyi gösterir; fazla ayrıntı ana mesajı gölgeler.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<p>Kütüphane kapanış duyurusu için 20 saniyelik kurgu taslağı yaz.</p><details><summary>Örnek çözüm ve kontrol</summary><p>Saat bilgisini başa, son ödünç alma gününü ortaya, teşekkür ve yönlendirmeyi sona koy.</p><p>Prova sırasında süreyi tut ve belirsiz cümleyi düzelt.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Ses senaryosunda giriş-ana mesaj-kapanış sırası ne işe yarar?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Giriş dinleyiciye konuyu tanıtır, ana mesaj bölümü hatırlanacak bilgiyi verir, kapanış mesajı toplayıp ne yapılacağını söyler. Dinleyici yazıyı göremediği için bu sıra konuyu kaybetmemesine yardım eder.</p><p>Değerlendirme: Üç bölümün görevi ve dinleyiciye yararı açıklanmış mı?</p></details><p>Hedef dinleyicinin kurguyu nasıl değiştireceğini örnekle.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Su tasarrufu mesajı küçük sınıflara anlatılacaksa kısa cümleler ve günlük örnekler kullanırım. Velilere anlatılacaksa fatura ve ev içi alışkanlık örneklerine yer verir, daha ayrıntılı bilgi eklerim.</p><p>Değerlendirme: İki farklı dinleyici için en az bir somut değişiklik var mı?</p></details><p>Bir ses kurgusunda çıkaracağın ayrıntıyı ve gerekçesini açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Kitap haftası duyurusundan okulun kuruluş öyküsünü çıkarırım; ilgi çekici olsa da etkinliğin yerini ve zamanını hatırlatma amacına katkısı yoktur ve süreyi uzatır.</p><p>Değerlendirme: Çıkarılan ayrıntı ve ana mesaja göre gerekçesi belirtilmiş mi?</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li>Hedef dinleyici ve ana mesajı belirlemeden senaryo yazmak.</li><li>Müziği konuşmanın önüne geçirmek.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/tablolama-programlarina-giris/">Tablolama Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/gercek-yasam-problemleri-ile-tablolama/">Gerçek Yaşam Problemleri ile Tablolama</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/veri-toplama-ve-duzenleme/">Veri Toplama ve Düzenleme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/veri-analizi-ve-gorsellestirme/">Veri Analizi ve Görselleştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-duzenleme-programlarina-giris/">Ses Düzenleme Programlarına Giriş</a></li><li aria-current="page">Ses Dosyası İçin Kurgu Oluşturma</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/ses-dosyasi-gelistirme/">Ses Dosyası Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-duzenleme-programlarina-giris/">Video Düzenleme Programlarına Giriş</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-dosyasi-icin-kurgu-olusturma/">Video Dosyası İçin Kurgu Oluşturma</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/video-dosyasi-gelistirme/">Video Dosyası Geliştirme</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/dijital-urun-tasarimi-ve-gelistirme-degerlendirmesi/">Tema değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/683">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 72–85</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Ses kurgusu, kayıt başlamadan önce mesajın kimlere, hangi sırayla ve ne kadar sürede aktarılacağını planlamaktır.</li>
+            <li>Uygulama sırası: Dinleyiciyi ve tek ana mesajı belirle. Giriş, bilgi sırası ve kapanışı yaz.</li>
+            <li>Sık yapılan hata: Hedef dinleyici ve ana mesajı belirlemeden senaryo yazmak.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+          <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Us Ders</span>
+      <span>Öğrenmenin Her Aşamasında Yanındayız</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "“Ses ürününün kimler için hazırlandığını belirtir.” tanımı hangi kavramı anlatır?",
+    "secenekler": [
+      "Kapanış",
+      "Süre planı",
+      "Gelişme",
+      "Hedef dinleyici"
+    ],
+    "dogru": 3,
+    "aciklama": "Hedef dinleyici, ses ürününün kimler için hazırlandığını belirtir."
+  },
+  {
+    "soru": "Bir kavram kartında şu açıklama yazıyor: Dinleyicinin hatırlaması beklenen temel bilgidir. Kartın başlığı hangisi olmalıdır?",
+    "secenekler": [
+      "Kapanış",
+      "Gelişme",
+      "Süre planı",
+      "Ana mesaj"
+    ],
+    "dogru": 3,
+    "aciklama": "Ana mesaj, dinleyicinin hatırlaması beklenen temel bilgidir."
+  },
+  {
+    "soru": "Ders notundaki “Konuyu ve amacı dinleyiciye tanıtır.” cümlesi hangi terimle tamamlanır?",
+    "secenekler": [
+      "Giriş",
+      "Süre planı",
+      "Ses unsuru",
+      "Kapanış"
+    ],
+    "dogru": 0,
+    "aciklama": "Giriş, konuyu ve amacı dinleyiciye tanıtır."
+  },
+  {
+    "soru": "Ses Dosyası İçin Kurgu Oluşturma konusunda şu özelliğe sahip kavram hangisidir: Ana bilgileri anlaşılır bir sırayla aktarır.",
+    "secenekler": [
+      "Prova",
+      "Ses unsuru",
+      "Süre planı",
+      "Gelişme"
+    ],
+    "dogru": 3,
+    "aciklama": "Gelişme, ana bilgileri anlaşılır bir sırayla aktarır."
+  },
+  {
+    "soru": "Aşağıdaki seçeneklerden hangisi şu açıklamaya karşılık gelir: Mesajı tamamlar veya uygun yönlendirme sunar.",
+    "secenekler": [
+      "Hedef dinleyici",
+      "Kapanış",
+      "Prova",
+      "Ses unsuru"
+    ],
+    "dogru": 1,
+    "aciklama": "Kapanış, mesajı tamamlar veya uygun yönlendirme sunar."
+  },
+  {
+    "soru": "Bir öğrenci kavramı “Bölümlere hedef toplam süreye göre ne kadar zaman ayrılacağını belirler.” diye tanımlıyor. Hangi terimi anlatıyor?",
+    "secenekler": [
+      "Süre planı",
+      "Hedef dinleyici",
+      "Ana mesaj",
+      "Prova"
+    ],
+    "dogru": 0,
+    "aciklama": "Süre planı, bölümlere hedef toplam süreye göre ne kadar zaman ayrılacağını belirler."
+  },
+  {
+    "soru": "Sözlükte “Konuşma, müzik veya sessizlik gibi kurgudaki bileşendir.” yazıyor. Bu tanımın karşılığı nedir?",
+    "secenekler": [
+      "Ana mesaj",
+      "Hedef dinleyici",
+      "Giriş",
+      "Ses unsuru"
+    ],
+    "dogru": 3,
+    "aciklama": "Ses unsuru, konuşma, müzik veya sessizlik gibi kurgudaki bileşendir."
+  },
+  {
+    "soru": "Ses Dosyası İçin Kurgu Oluşturma çalışma kartında «Kayıt öncesi anlaşılmayan ve uzun bölümleri fark ettirir.» bilgisi hangi başlığın altına yazılır?",
+    "secenekler": [
+      "Giriş",
+      "Prova",
+      "Ana mesaj",
+      "Gelişme"
+    ],
+    "dogru": 1,
+    "aciklama": "Prova, kayıt öncesi anlaşılmayan ve uzun bölümleri fark ettirir."
+  },
+  {
+    "soru": "Aynı trafik duyurusu anaokulu çocuklarına uyarlanacak. Hangi değişiklik uygundur?",
+    "secenekler": [
+      "Trafik yasasının maddelerini numaralarıyla birlikte tek tek okumak",
+      "Kısa cümlelerle ve bildikleri sözcüklerle anlatmak",
+      "Sürücü belgesi sınıflarını açıklamak",
+      "Duyuruyu çok hızlı ve uzun okumak"
+    ],
+    "dogru": 1,
+    "aciklama": "Anlatım dinleyicinin yaşına göre kurulur."
+  },
+  {
+    "soru": "“Pil kutusu” duyurusunda dört cümle var. Ana mesajı dağıtan ve çıkarılması gereken hangisidir?",
+    "secenekler": [
+      "“Eski pilleri çöpe atmayın.”",
+      "“Pil kutusu giriş katındadır.”",
+      "“Biriken piller geri dönüşüme gönderilecek.”",
+      "“Dün akşam çok güzel bir film izledim.”"
+    ],
+    "dogru": 3,
+    "aciklama": "Konuyla ilgisiz cümle mesajı dağıtır."
+  },
+  {
+    "soru": "Hangi açılış cümlesi dinleyiciye konunun ne olacağını en açık biçimde söyler?",
+    "secenekler": [
+      "“Bugün okul bahçesindeki yeni atık kutularını tanıtacağız.”",
+      "“Evet arkadaşlar, şimdi hep birlikte bir şeyler konuşmaya başlayalım.”",
+      "“Hoşça kalın, bir sonraki yayında görüşürüz.”",
+      "“Az önce söylediğimiz gibi sakın unutmayın.”"
+    ],
+    "dogru": 0,
+    "aciklama": "Açılışta konu açıkça belirtilir."
+  },
+  {
+    "soru": "El yıkama anlatımında “sabunla, durula, ıslat, kurula” sırası yazılmış. Dinleyici uygulayabilsin diye doğru sıra hangisidir?",
+    "secenekler": [
+      "Sabunla, ıslat, kurula, durula",
+      "Kurula, ıslat, sabunla, durula",
+      "Islat, sabunla, durula, kurula",
+      "Durula, sabunla, kurula, ıslat"
+    ],
+    "dogru": 2,
+    "aciklama": "Bilgiler işlemin gerçek sırasıyla verilir."
+  },
+  {
+    "soru": "Kitap bağışı duyurusu bilgiler verildikten sonra birden kesiliyor. Kapanışa ne eklenmelidir?",
+    "secenekler": [
+      "Konuyu dinleyiciye ilk kez tanıtan uzun ve ayrıntılı bir açılış",
+      "Dinleyicinin ne yapacağını hatırlatan kısa bir çağrı",
+      "Yeni ve ilgisiz bir etkinlik haberi",
+      "Bütün metnin baştan sona tekrarı"
+    ],
+    "dogru": 1,
+    "aciklama": "Kapanış yönlendirme ile bitirir."
+  },
+  {
+    "soru": "Duyuru 60 saniye olacak: giriş 10 sn, kapanış 10 sn. Gelişme bölümüne kaç saniye kalır?",
+    "secenekler": [
+      "50",
+      "40",
+      "60",
+      "20"
+    ],
+    "dogru": 1,
+    "aciklama": "60 − 10 − 10 = 40 saniye."
+  },
+  {
+    "soru": "Hangisi bir ses kurgusunda dinleyiciye yeni bölüme geçildiğini duyurmak için kullanılabilir?",
+    "secenekler": [
+      "Senaryo kâğıdının bölümleri renklendirilmiş yeni çıktısı",
+      "Dosyanın bilgisayardaki klasör adı",
+      "Kısa bir geçiş sesi veya kısa bir duraklama",
+      "Konuşmacının giydiği tişörtün rengi"
+    ],
+    "dogru": 2,
+    "aciklama": "Dinleyici yalnız duyulan unsurları algılar."
+  },
+  {
+    "soru": "“Bu podcasti okula yeni başlayan 5. sınıflar dinleyecek.” cümlesi kurgunun hangi öğesini belirler?",
+    "secenekler": [
+      "Hedef dinleyici",
+      "Ana mesaj",
+      "Kapanış",
+      "Süre planı"
+    ],
+    "dogru": 0,
+    "aciklama": "Hedef dinleyici, ürünün kimler için hazırlandığını belirtir."
+  },
+  {
+    "soru": "Duyuruyu dinleyen herkesin “Kayıp montlar cuma günü rehberlik odasından alınacak” bilgisini hatırlaması isteniyor. Bu bilgi nedir?",
+    "secenekler": [
+      "Ses unsuru",
+      "Prova notu",
+      "Dosya adı",
+      "Ana mesaj"
+    ],
+    "dogru": 3,
+    "aciklama": "Ana mesaj, dinleyicinin hatırlaması beklenen temel bilgidir."
+  },
+  {
+    "soru": "“Merhaba, bugün size kütüphanemizin yeni saatlerini anlatacağız.” cümlesi senaryonun hangi bölümüne aittir?",
+    "secenekler": [
+      "Giriş",
+      "Gelişme",
+      "Kapanış",
+      "Süre planı"
+    ],
+    "dogru": 0,
+    "aciklama": "Giriş, konuyu ve amacı tanıtır."
+  },
+  {
+    "soru": "Kütüphanenin açılış saatleri, ödünç süresi ve iade kuralı sırayla anlatılıyor. Bu bölüm hangisidir?",
+    "secenekler": [
+      "Giriş",
+      "Kapanış",
+      "Gelişme",
+      "Hedef dinleyici"
+    ],
+    "dogru": 2,
+    "aciklama": "Gelişme ana bilgileri anlaşılır bir sırayla aktarır."
+  },
+  {
+    "soru": "“Sorularınız için kütüphane görevlisine başvurabilirsiniz. İyi okumalar!” cümleleri nerede yer almalıdır?",
+    "secenekler": [
+      "Girişte",
+      "Gelişmenin ortasında",
+      "Dosya adında",
+      "Kapanışta"
+    ],
+    "dogru": 3,
+    "aciklama": "Kapanış mesajı tamamlar ve yönlendirme sunar."
+  },
+  {
+    "soru": "Bir dakikalık duyuru için yazılan metin yüksek sesle okununca iki dakika sürüyor. Hangi planlama kontrolü bu sorunu gösterir?",
+    "secenekler": [
+      "Lisans kontrolü",
+      "Dosya biçimi",
+      "Süre planı",
+      "Mikrofon seçimi"
+    ],
+    "dogru": 2,
+    "aciklama": "Süre planı metnin hedef uzunlukta okunup okunamayacağını kontrol eder."
+  },
+  {
+    "soru": "Senaryoda “burada iki saniye sessizlik” notu var. Sessizlik kurguda neyin örneğidir?",
+    "secenekler": [
+      "Hedef dinleyicinin",
+      "Veri kaynağının",
+      "Dosya hatasının",
+      "Ses unsurunun"
+    ],
+    "dogru": 3,
+    "aciklama": "Konuşma, müzik ve sessizlik kurgunun ses unsurlarıdır."
+  },
+  {
+    "soru": "Kayıttan önce metni arkadaşına yüksek sesle okuyan öğrenci ne yapmaktadır?",
+    "secenekler": [
+      "Dışa aktarma",
+      "Montaj",
+      "Prova",
+      "Sıkıştırma"
+    ],
+    "dogru": 2,
+    "aciklama": "Prova anlaşılmayan ve uzun bölümleri kayıttan önce fark ettirir."
+  },
+  {
+    "soru": "Küçük sınıflara yönelik bir güvenlik duyurusu hazırlanıyor. Dil nasıl seçilmelidir?",
+    "secenekler": [
+      "Uzun terimlerle ve çok hızlı",
+      "Yalnız yabancı sözcüklerle",
+      "Hiç örnek vermeden karmaşık biçimde",
+      "Kısa cümleler ve onların bildiği sözcüklerle"
+    ],
+    "dogru": 3,
+    "aciklama": "Anlatım hedef dinleyiciye göre düzenlenir."
+  },
+  {
+    "soru": "Aşağıdakilerden hangisi iyi bir ses kurgusunun doğru sırasıdır?",
+    "secenekler": [
+      "Vedalaşma, konuyu tanıtma, bilgi verme",
+      "Bilgi verme, vedalaşma, selamlama",
+      "Konuyu tanıtma, bilgileri verme, yönlendirip bitirme",
+      "Yalnız müzik, yalnız vedalaşma"
+    ],
+    "dogru": 2,
+    "aciklama": "Giriş, gelişme ve kapanış sırası dinlemeyi kolaylaştırır."
+  },
+  {
+    "soru": "Duyuruya eklenecek zil sesinin kurguda yer almasının uygun gerekçesi hangisidir?",
+    "secenekler": [
+      "Dinleyicinin dikkatini duyurunun başlangıcına çekmesi",
+      "Boş süreyi gelişigüzel doldurması",
+      "Konuşmayı bütünüyle bastırması",
+      "Kayıttaki yanlış okunan sözcükleri kendiliğinden düzeltmesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Her ses unsuru mesaja hizmet etmelidir."
+  },
+  {
+    "soru": "Kayıp eşya duyurusunda hangi bilgi mutlaka bulunmalıdır?",
+    "secenekler": [
+      "Bulan öğrencinin ev adresi",
+      "Bulan öğrencinin özel telefonu",
+      "Eşyanın nereden ve nasıl alınacağı",
+      "Duyuruyu yazanın sevdiği müzik"
+    ],
+    "dogru": 2,
+    "aciklama": "Dinleyicinin işlem yapabilmesi için başvuru yolu söylenmelidir."
+  },
+  {
+    "soru": "Senaryo yazmadan doğrudan kayda başlayan grupta en olası sorun nedir?",
+    "secenekler": [
+      "Mikrofonun kayıt yapamaması",
+      "Dosyanın hiçbir zaman açılmaması",
+      "İzin gerekliliğinin ortadan kalkması",
+      "Konuşmanın dağılması ve önemli bilginin unutulması"
+    ],
+    "dogru": 3,
+    "aciklama": "Kurgu, bilginin sırasını ve kapsamını önceden belirler."
+  },
+  {
+    "soru": "Konuşmanın altında kullanılacak fon müziği için kurgu notuna hangisi yazılmalıdır?",
+    "secenekler": [
+      "Müzik konuşmayla aynı yükseklikte olacak",
+      "Müzik konuşmayı bastırmayacak kadar kısık olacak",
+      "Müziğin kaynağı yazılmayacak",
+      "Müzik konuşmanın yerine geçecek"
+    ],
+    "dogru": 1,
+    "aciklama": "Fon sesi ana mesajın anlaşılmasını engellememelidir."
+  },
+  {
+    "soru": "İnternetten bulunan bir melodi kullanılacaksa planlama aşamasında ne yapılmalıdır?",
+    "secenekler": [
+      "Melodinin adı değiştirilmeli",
+      "Yalnız kısa olduğu için izinsiz eklenmeli",
+      "Kullanım izni veya lisans koşulu incelenmeli",
+      "Yayımlandıktan sonra düşünülmeli"
+    ],
+    "dogru": 2,
+    "aciklama": "Kullanılacak seslerin izin koşulları kayıttan önce bilinmelidir."
+  },
+  {
+    "soru": "Bir senaryoda üç ayrı konu (gezi, sınav, kantin) 30 saniyede anlatılıyor ve dinleyenler hiçbirini hatırlamıyor. En uygun düzeltme hangisidir?",
+    "secenekler": [
+      "Konuşmayı daha da hızlandırmak",
+      "Dördüncü bir konu eklemek",
+      "Duyuruyu tek ana mesaja odaklamak",
+      "Müziği yükseltmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Net bir ana mesaj hatırlanmayı kolaylaştırır."
+  },
+  {
+    "soru": "Aynı etkinlik hem velilere hem 5. sınıflara duyurulacak. Hangi kurgu kararı doğrudur?",
+    "secenekler": [
+      "Her dinleyicinin ihtiyaç duyduğu bilgiyi ayrı ayrı belirleyip dili buna göre uyarlamak",
+      "İki grup için de yalnız öğretmenler odasının iç notunu okumak",
+      "Veliler için gereken tarih bilgisini çıkarmak",
+      "İki gruba da aynı resmî metni aynen okuyup kimin neye ihtiyaç duyduğunu hiç ayırmamak"
+    ],
+    "dogru": 0,
+    "aciklama": "Hedef dinleyici hangi bilginin nasıl verileceğini etkiler."
+  },
+  {
+    "soru": "90 saniyelik sınır var: giriş 15 sn, gelişme 70 sn, kapanış 20 sn planlanmış. Hangi değerlendirme doğrudur?",
+    "secenekler": [
+      "Toplam 90 saniye; değişiklik gerekmez",
+      "Toplam 70 saniye; müzik eklenmelidir",
+      "Süre, kayıttan sonra kendiliğinden kısalır",
+      "Toplam 105 saniye; 15 saniye kısaltılmalıdır"
+    ],
+    "dogru": 3,
+    "aciklama": "15+70+20=105 saniyedir."
+  },
+  {
+    "soru": "Provada dinleyen arkadaş “nereye başvuracağımı anlamadım” diyor. Hangi bölüm güçlendirilmelidir?",
+    "secenekler": [
+      "Fon müziğinin süresi",
+      "Selamlama sesinin yüksekliği",
+      "Girişteki selamlama sözleri ve konuşmacının kendini tanıttığı bölüm",
+      "Yönlendirmenin verildiği kapanış veya ilgili bilgi cümlesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Dinleyicinin yapacağı işlem açıkça söylenmelidir."
+  },
+  {
+    "soru": "Röportaj kurgusunda konuk adını ve sağlık durumunu söyleyecek. Planlamada hangi yaklaşım doğrudur?",
+    "secenekler": [
+      "Gerekmeyen kişisel bilgileri senaryodan çıkarmak ve konuktan izin almak",
+      "Bilgi ilgi çekici diye izinsiz yayımlamak",
+      "Konuğun adını ve hastalığını kaydedip izni yayından sonra istemek",
+      "Sağlık bilgisini girişte vurgulamak"
+    ],
+    "dogru": 0,
+    "aciklama": "Mahremiyet ve izin kurgu aşamasında belirlenir."
+  },
+  {
+    "soru": "Aşağıdaki senaryo parçalarından hangisinde ses unsuru ve işlevi uyumludur?",
+    "secenekler": [
+      "Önemli saat bilgisi söylenirken yüksek davul sesi",
+      "Bölüm değişirken kısa bir geçiş sesi",
+      "Her sözcükten sonra siren",
+      "Kapanış boyunca konuşmayı örten alkış"
+    ],
+    "dogru": 1,
+    "aciklama": "Ses unsuru anlatımı desteklemelidir."
+  },
+  {
+    "soru": "Bir metin provada akıcı ama dinleyen “konunun ne olduğunu ortalara doğru anladım” diyor. Sorun hangi bölümdedir?",
+    "secenekler": [
+      "Giriş",
+      "Kapanış",
+      "Ses dosyasının biçimi",
+      "İzin planı"
+    ],
+    "dogru": 0,
+    "aciklama": "Giriş konuyu ve amacı baştan tanıtmalıdır."
+  },
+  {
+    "soru": "Prova sırasında yapılan hangi değişiklik gereklidir? Metinde “mezkûr husus tebliğ olunur” ifadesi var ve dinleyiciler 6. sınıf öğrencileri.",
+    "secenekler": [
+      "İfadeyi daha yavaş okuyup yanına benzer eski sözcükler eklemek",
+      "Üzerine müzik koyup duyulmaz yapmak",
+      "Aynen bırakıp süreyi uzatmak",
+      "İfadeyi öğrencilerin anlayacağı sade sözcüklerle yeniden yazmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Prova anlaşılmayan ifadeleri düzeltme fırsatı verir."
+  },
+  {
+    "soru": "Bir grup senaryosuna “güzel olsun diye” üç şarkı eklemiş. Kurgu ilkesine göre hangi soru sorulmalıdır?",
+    "secenekler": [
+      "Şarkılar yeterince hareketli ve herkesçe biliniyor mu?",
+      "Grup üyeleri kaç kez dinledi?",
+      "Şarkıların kapağı hangi renk?",
+      "Bu ses mesaja ne katıyor ve kullanım izni var mı?"
+    ],
+    "dogru": 3,
+    "aciklama": "Unsurlar mesaja hizmet etmeli ve izinli olmalıdır."
+  },
+  {
+    "soru": "“Metni prova ettik, 45 saniye sürdü” diyen grup hızlı ve nefessiz okumuş. Bu süre neden güvenilir değildir?",
+    "secenekler": [
+      "45 saniye ses kaydı yapılamaz",
+      "Prova süre ölçmek için kullanılamaz",
+      "Süre yalnız müzikle ölçülür",
+      "Kayıttaki anlaşılır okuma hızıyla ölçülmemiştir"
+    ],
+    "dogru": 3,
+    "aciklama": "Süre planı gerçekçi okuma hızına göre yapılmalıdır."
+  },
+  {
+    "soru": "Dinleyiciden bir eylem beklenen duyuru hangisinde eksiksiz kurgulanmıştır?",
+    "secenekler": [
+      "Kitap bağışı için ne yapılacağı, nereye ve hangi güne kadar getirileceği söyleniyor",
+      "Kitap bağışının çok değerli olduğu uzun uzun anlatılıyor ama yer ve gün söylenmiyor",
+      "Yalnız müzik çalınıp teşekkür ediliyor",
+      "Bağış yapanların adresleri okunuyor"
+    ],
+    "dogru": 0,
+    "aciklama": "Eylem, yer ve zaman bilgisi yönlendirmeyi tamamlar."
+  },
+  {
+    "soru": "İki giriş önerisi: (A) “Selam, şey, bir şeyler anlatacağız.” (B) “Merhaba, bu bölümde okul bahçemizdeki geri dönüşüm noktalarını tanıtıyoruz.” B neden daha iyidir?",
+    "secenekler": [
+      "Daha çok harf içerdiği için",
+      "İçinde müzik olduğu için",
+      "Konuyu ve amacı açıkça bildirdiği için",
+      "Hiç selamlama içermediği için"
+    ],
+    "dogru": 2,
+    "aciklama": "İyi giriş dinleyiciye ne dinleyeceğini söyler."
+  },
+  {
+    "soru": "Gelişme bölümünde adımlar “3. adım, 1. adım, 2. adım” sırasıyla anlatılıyor. Düzeltilmezse ne olur?",
+    "secenekler": [
+      "Kayıt süresi sıfırlanır",
+      "Hedef dinleyici değişir",
+      "Dinleyici adımların sırasını kendiliğinden düzeltir",
+      "Dinleyici işlemi yanlış sırayla yapabilir"
+    ],
+    "dogru": 3,
+    "aciklama": "Bilgiler anlaşılır bir sırayla verilmelidir."
+  },
+  {
+    "soru": "Kurguda hem kısa süre hem erişilebilirlik isteniyor. Hangi ek karar yararlıdır?",
+    "secenekler": [
+      "Konuşmayı çok hızlı yapmak",
+      "Müziği konuşmanın üstüne çıkarmak",
+      "Önemli bilgiyi yalnız ses efektiyle anlatmak",
+      "Duyurunun yazılı metnini de paylaşmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Yazılı metin işitme güçlüğü yaşayanların da bilgiye ulaşmasını sağlar."
+  },
+  {
+    "soru": "Bir senaryo kontrol listesinde hangisi kayıt başlamadan işaretlenemez?",
+    "secenekler": [
+      "Hedef dinleyicinin belirlendiği",
+      "Ana mesajın yazıldığı",
+      "Kullanılacak müziğin izin koşulunun öğrenildiği",
+      "Dışa aktarılan dosyanın telefonda çaldığı"
+    ],
+    "dogru": 3,
+    "aciklama": "Dosya henüz oluşmadığı için bu kontrol üretimden sonra yapılır."
+  },
+  {
+    "soru": "Okul kantini için senaryo: “Giriş 10 sn – yeni saatler 25 sn – ödeme kuralı 20 sn – kapanış 10 sn.” Hedef en çok 60 saniye. En uygun düzenleme hangisidir?",
+    "secenekler": [
+      "Gelişmedeki tekrarları çıkararak toplamı en az 5 saniye kısaltmak",
+      "Girişi ve kapanışı atıp bilgileri karışık okumak",
+      "Konuşmayı anlaşılmayacak kadar hızlandırmak",
+      "Ödeme kuralını bütünüyle atıp yeni saatleri aynı süreyle iki kez tekrar etmek"
+    ],
+    "dogru": 0,
+    "aciklama": "10+25+20+10=65 saniyedir; anlam korunarak kısaltılmalıdır."
+  },
+  {
+    "soru": "Bir sınıf, görme güçlüğü yaşayan ziyaretçiler için müze sesli rehberi planlıyor. Hangi senaryo cümlesi dinleyiciye en uygundur?",
+    "secenekler": [
+      "Az önce gösterdiğim güzel eseri sol taraftaki resimle karşılaştırınız.",
+      "Önünüzde, yaklaşık bir metre yüksekliğinde, iki kulplu bir küp var.",
+      "Resimde gördüğünüz gibi.",
+      "Kırmızı oku takip ediniz."
+    ],
+    "dogru": 1,
+    "aciklama": "Anlatım görsel işarete dayanmadan dinleyicinin ihtiyacını karşılamalıdır."
+  },
+  {
+    "soru": "Podcast planı: hedef 6. sınıflar, konu güvenli parola. Aşağıdakilerden hangisi ana mesaj olmaya en uygundur?",
+    "secenekler": [
+      "Bu podcastte müzik de var.",
+      "Biz üç kişilik bir grubuz.",
+      "Bugün sizlere internetle ilgili pek çok şeyden söz edeceğiz.",
+      "Her hesap için uzun ve farklı bir parola kullan."
+    ],
+    "dogru": 3,
+    "aciklama": "Ana mesaj dinleyicinin hatırlayıp uygulayacağı bilgidir."
+  },
+  {
+    "soru": "Okul duyurusunun senaryosunda anlatıcı bir öğrencinin cep telefonu numarasını okuyacaktır. Kişisel veriyi korumak için hangi değişiklik yapılmalıdır?",
+    "secenekler": [
+      "Numara daha yavaş okunup kapanışta bir kez daha tekrar edilmeli",
+      "Numara fon müziği eşliğinde kısık sesle söylenmeli",
+      "Numara çıkarılıp okulun resmî başvuru yeri söylenmeli",
+      "Numaranın sahibi kayıtta adıyla birlikte tanıtılmalı"
+    ],
+    "dogru": 2,
+    "aciklama": "Yayında gereksiz kişisel bilgi verilmez."
+  },
+  {
+    "soru": "Provada üç sorun bulunuyor: süre uzun, bir terim anlaşılmıyor, müziğin lisansı bilinmiyor. Hangisi yapılmadan kayıt yayımlanmamalıdır?",
+    "secenekler": [
+      "Üçü de giderilmeli: kısaltma, sade açıklama ve lisans kontrolü",
+      "Süre ve terim düzeltilmeli, lisans yayından sonra sorulmalı",
+      "Yalnız müzik yükseltilmeli",
+      "Hiçbiri; dinleyici alışır"
+    ],
+    "dogru": 0,
+    "aciklama": "Süre, anlaşılırlık ve izin ayrı kalite koşullarıdır."
+  },
+  {
+    "soru": "Velilere gezi duyurusu: tarih, ücret, dönüş saati ve izin kâğıdı bilgisi verilecek. Hangi sıralama en işlevseldir?",
+    "secenekler": [
+      "Konuyu söyle, tarih-saat-ücreti ver, izin kâğıdının nereye teslim edileceğiyle bitir",
+      "Teslim yerini söyle, vedalaş, sonra konunun gezi olduğunu açıkla",
+      "Okulun tarihini anlat, geçen yılki geziyi hatırlat, yeni tarih ve ücreti söylemeden teşekkürle bitir",
+      "Müzikle başla ve müzikle bitir, bilgi verme"
+    ],
+    "dogru": 0,
+    "aciklama": "Konu, ayrıntılar ve yapılacak işlem sırayla verilir."
+  },
+  {
+    "soru": "Senaryoda “fon: ünlü bir şarkının tamamı” yazıyor; izin alınmamış. En uygun değişiklik hangisidir?",
+    "secenekler": [
+      "İzinli veya uygun lisanslı bir ses seçmek ya da müziksiz ilerlemek",
+      "Şarkıyı kullanıp kapanışta yalnız “müzik bize ait değildir” demek",
+      "Şarkının adını söylemeden eklemek",
+      "Yalnız nakaratı defalarca kullanmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Kısmak veya adını gizlemek izin yerine geçmez."
+  },
+  {
+    "soru": "Bir röportajın kurgusunda sorular: “Adresin ne?”, “Kütüphanede en çok neyi seviyorsun?”, “Annenin telefonu?”. Hangi soru(lar) kalmalıdır?",
+    "secenekler": [
+      "Yalnız kütüphaneyle ilgili soru",
+      "Yalnız adres sorusu",
+      "Telefon ve adres soruları",
+      "Üçü de"
+    ],
+    "dogru": 0,
+    "aciklama": "Amaçla ilgisiz kişisel bilgiler kurguya alınmaz."
+  },
+  {
+    "soru": "Dinleyici testi: 10 kişiden 8'i etkinliğin gününü hatırlayamıyor. Gün bilgisi yalnız ortada bir kez hızlıca geçiyor. Hangi düzeltme en uygundur?",
+    "secenekler": [
+      "Günü tamamen çıkarmak",
+      "Fon müziğini yükseltmek",
+      "Duyuruyu iki dakika uzatıp başka konular eklemek",
+      "Günü açık söyleyip kapanışta bir kez daha hatırlatmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Temel bilgi vurgulanmalı ve kapanışta tamamlanmalıdır."
+  },
+  {
+    "soru": "Kayıt sırasında konuşmacı sürekli takılıyor; metin tek solukta okunamayan uzun cümlelerden oluşuyor. Sorunun kaynağı hangi aşamada yakalanabilirdi?",
+    "secenekler": [
+      "Dışa aktarma",
+      "Dosya adlandırma",
+      "Prova",
+      "Yayımlama sonrası arşivleme"
+    ],
+    "dogru": 2,
+    "aciklama": "Yüksek sesle prova uzun ve zor cümleleri önceden gösterir."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>

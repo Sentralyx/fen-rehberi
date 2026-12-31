@@ -1,0 +1,90 @@
+/* Ortaokul Matematik: kesir yazımı, model şekilleri */
+.kesir { display: inline-flex; align-items: center; gap: 2px; vertical-align: middle; margin: 0 1px; line-height: 1; white-space: nowrap; }
+.ts-tam { font-size: 1.15em; }
+.ks { display: inline-flex; flex-direction: column; align-items: center; font-size: .86em; }
+.ks > span { padding: 1px 3px; line-height: 1.15; }
+.ks > span:first-child { border-bottom: 2px solid currentColor; align-self: stretch; text-align: center; }
+.bitisik { white-space: nowrap; }
+.msekil { display: block; margin: 14px 0; text-align: center; }
+.msekil svg { display: block; width: 100%; height: auto; margin: 0 auto; background: #fff; border-radius: 8px; }
+figure.msekil { padding: 12px; background: #f5f3ff; border: 1px solid #ddd6fe; border-radius: 14px; }
+.soru .msekil { padding: 8px; background: #fff; border: 1px solid #ddd6fe; border-radius: 12px; }
+.yazi li { line-height: 2; }
+.yazi details { margin: 0 0 18px; border: 1px solid #ddd6fe; border-radius: 12px; padding: 10px 14px; background: #f5f3ff; }
+.yazi summary { cursor: pointer; font-weight: 800; color: #5b21b6; }
+.yazi details p { margin: 10px 0 0; }
+.tablo-kap table { min-width: 0; }
+.as-sinif.yakinda { opacity: .6; cursor: default; }
+
+@media (max-width: 600px) {
+  .yazi .tablo-kap th, .yazi .tablo-kap td { padding: 9px 8px; font-size: .88rem; line-height: 1.45; }
+}
+
+@media (max-width: 360px) {
+  .yazi .tablo-kap th, .yazi .tablo-kap td { padding: 8px 5px; font-size: .8rem; }
+  /* Dar ekranda şekil yazıları küçülmesin diye çerçeve boşluğu azaltılır */
+  .yazi figure.msekil { padding: 4px; }
+}
+
+/* Telefonda şekle daha çok yer: çerçeve, bulunduğu kutunun kenar boşluğuna taşar */
+@media (max-width: 480px) {
+  .yazi figure.msekil { margin-left: -12px; margin-right: -12px; padding: 4px; }
+  .test .soru { padding-left: 12px; padding-right: 12px; }
+  .soru p .msekil { margin-left: -12px; margin-right: -12px; padding: 2px; }
+}
+@media (max-width: 360px) {
+  .yazi .test:has(.soru .msekil) { padding-left: 6px; padding-right: 6px; }
+}
+
+/* Küçültülünce okunmayan çok geniş şekiller (açıölçer) yana kaydırılır */
+.msekil:has(> svg.genis) { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.msekil > svg.genis { min-width: 440px; }
+@media (max-width: 560px) {
+  .msekil:has(> svg.genis)::after { content: "↔ Şekli yana kaydır"; display: block; position: sticky; left: 0; width: 100%; padding: 4px 0 2px; font-size: .78rem; font-weight: 700; color: #5b21b6; text-align: center; white-space: normal; }
+}
+
+/* Türkçe okuma metinleri */
+.yazi .metin { margin: 0 0 20px; padding: 18px 20px; border: 1px solid #e2e8f0; border-left: 6px solid #7c3aed; border-radius: 12px; background: #fffdf7; }
+.yazi .metin h3 { margin: 0 0 12px; }
+.yazi .metin p { margin: 0 0 12px; line-height: 1.9; }
+.yazi .metin p:last-child { margin-bottom: 0; }
+@media (max-width: 600px) { .yazi .metin { padding: 14px 13px; } }
+@media (max-width: 360px) {
+  .soru p .msekil:has(svg[aria-label^="Afiş"]) { margin-left: -14px; margin-right: -14px; padding: 2px; }
+}
+
+/* Şiir dizeleri */
+.siir { display: block; margin: 0; }
+.siir > span { display: block; padding-left: 1.4em; text-indent: -1.4em; line-height: 1.55; margin-bottom: 5px; }
+.yazi .metin > div { margin: 0 0 18px; }
+.yazi .metin > div .msekil { margin: 0; text-align: left; }
+.soru .msekil:has(.siir) { text-align: left; margin: 10px 0 0; }
+@media (max-width: 600px) { .metin .siir > span { font-size: .93rem; } }
+.yazi .metin p.metin-not { margin-top: 14px; padding-top: 8px; border-top: 1px dashed #cbd5e1; font-size: .82rem; font-style: italic; color: #64748b; line-height: 1.5; text-align: right; }
+
+/* İngilizce: «Dinle» düğmeleri */
+.dinle-dugme { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; margin-left: 2px; padding: 0; border: 1px solid #a7f3d0; border-radius: 50%; background: #ecfdf5; font-size: .95rem; line-height: 1; cursor: pointer; vertical-align: middle; }
+.dinle-hepsi { padding: 11px 18px; border: 0; border-radius: 999px; background: #047857; color: #fff; font: inherit; font-weight: 800; cursor: pointer; }
+.dinle-hepsi:disabled { background: #94a3b8; cursor: default; }
+.dinle-dugme:disabled { opacity: .35; cursor: default; }
+.saatler { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; margin: 0 0 20px; }
+.saatler > div { text-align: center; padding: 10px 4px; border: 1px solid #a7f3d0; border-radius: 12px; background: #f0fdf4; font-weight: 800; }
+.saatler svg { display: block; margin: 0 auto 6px; max-width: 100%; height: auto; }
+.ses-uyari { margin: 0 0 18px; padding: 12px 14px; border: 1px solid #f59e0b; border-radius: 12px; background: #fffbeb; line-height: 1.7; }
+.dinle-dugme.caliyor { background: #fde68a; border-color: #d97706; }
+.dinle-hepsi.caliyor { background: #b45309; }
+.dinle-dugme:focus-visible, .dinle-hepsi:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 2px; }
+
+/* Din Kültürü: ayet, meal ve kaynak kutuları */
+.yazi .meal { margin: 0 0 18px; padding: 14px 18px; border-left: 6px solid #0f766e; border-radius: 12px; background: #f0fdfa; }
+.yazi .meal p { margin: 0 0 6px; line-height: 1.8; }
+.yazi .meal footer { font-size: .82rem; color: #475569; }
+.yazi .sure { margin: 0 0 20px; padding: 18px 20px; border: 1px solid #99f6e4; border-radius: 14px; background: #fffdf7; }
+.yazi .sure h3 { margin: 0 0 12px; text-align: center; }
+.yazi .ayet-ar { font-family: 'Amiri Quran', 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif; font-size: 1.75rem; line-height: 2.6; text-align: center; direction: rtl; margin: 0 0 8px; color: #0f172a; }
+.yazi .ayet-ar.besmele { font-size: 1.5rem; }
+.yazi .besmele-tr { text-align: center; font-style: italic; margin: 0 0 14px; }
+.yazi .sure-meal { margin: 14px 0 10px; padding-top: 12px; border-top: 1px dashed #99f6e4; }
+.yazi .sure-meal p { margin: 8px 0 0; line-height: 1.8; }
+.yazi .kaynak { margin: 8px 0 0; font-size: .8rem; color: #64748b; line-height: 1.5; }
+@media (max-width: 600px) { .yazi .sure { padding: 14px 12px; } .yazi .ayet-ar { font-size: 1.55rem; } }

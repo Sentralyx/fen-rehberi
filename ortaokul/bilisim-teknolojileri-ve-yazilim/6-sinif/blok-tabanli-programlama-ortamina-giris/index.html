@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blok Tabanlı Programlama Ortamına Giriş – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Us Ders</title>
+  <meta name="description" content="Blok tabanlı ortam, komutları sürükleyerek bir araya getirip program akışını görmeyi sağlar.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" type="image/png" href="/ortak/img/favicon.png">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/ortak/css/style.css">
+  <link rel="stylesheet" href="/ortak/css/matematik.css">
+  <link rel="stylesheet" href="/ortak/css/tema.css">
+  <link rel="stylesheet" href="/ortak/css/canli.css">
+  <link rel="canonical" href="https://fen.sentralyx.com/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/blok-tabanli-programlama-ortamina-giris/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Us Ders">
+  <meta property="og:title" content="Blok Tabanlı Programlama Ortamına Giriş – 6. Sınıf Bilişim Teknolojileri ve Yazılım | Us Ders">
+  <meta property="og:description" content="Blok tabanlı ortam, komutları sürükleyerek bir araya getirip program akışını görmeyi sağlar.">
+  <meta property="og:url" content="https://fen.sentralyx.com/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/blok-tabanli-programlama-ortamina-giris/">
+  <meta property="og:image" content="https://fen.sentralyx.com/ortak/img/usders-logo.png">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="133">
+  <meta name="twitter:card" content="summary">
+</head>
+<body class="y-konu y-canli canli-bilisim" style="--d:#0e7490;--da:#e2f4f8">
+  <header class="yust">
+    <div class="kap yust-ic">
+      <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+        <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+      </a>
+      <nav class="o-menu o-menu-tam" aria-label="Ana menü"><a href="/">Ana Sayfa</a><a href="/ortaokul/" aria-current="true">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a><a href="/ortaokul/oyunlar/">Oyunlar</a><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></nav>
+      <details class="secici">
+        <summary><span>6. Sınıf · Bilişim</span></summary>
+        <nav class="panel" aria-label="Bölüm, sınıf ve ders seçimi">
+          <p>Bölüm</p>
+          <div class="p-bolum"><a class="aktif" aria-current="true" href="/ortaokul/">Ortaokul</a><a href="/lise/">Lise</a><a href="/yks/">YKS</a><a href="/kpss/">KPSS</a></div>
+          <p>Sınıf</p>
+          <div class="p-sinif"><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/5-sinif/">5</a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">6</a><a href="/ortaokul/7-sinif/">7</a><a href="/ortaokul/8-sinif/">8 · LGS</a></div>
+          <p>Ders</p>
+          <div class="p-ders"><a href="/ortaokul/fen/6-sinif/" style="--d:#15803d;--da:#e8f6ec"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M8 15h8"/></svg><span>Fen</span></a><a href="/ortaokul/matematik/6-sinif/" style="--d:#6d28d9;--da:#f1ebfd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6M7 4v6M14 7h6M4.5 15l5 5M9.5 15l-5 5M14 16h6M14 20h6"/></svg><span>Matematik</span></a><a href="/ortaokul/sosyal-bilgiler/6-sinif/" style="--d:#b45309;--da:#fcf1e3"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Sosyal</span></a><a href="/ortaokul/turkce/6-sinif/" style="--d:#be123c;--da:#fdeaee"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 4 4.500v14c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500v-14C17 4 14 4.500 12 6zM12 6v14"/></svg><span>Türkçe</span></a><a href="/ortaokul/ingilizce/6-sinif/" style="--d:#1d4ed8;--da:#e8effd"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span>İngilizce</span></a><a class="aktif" aria-current="true" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/" style="--d:#0e7490;--da:#e2f4f8"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg><span>Bilişim</span></a></div>
+        </nav>
+      </details>
+      <button class="ara-dugme" type="button" aria-label="Sitede ara" title="Sitede ara"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Ara</span></button>
+    </div>
+  </header>
+
+  <section class="ybas">
+    <div class="kap">
+      <a class="geri" href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/">‹ 6. Sınıf Bilişim Teknolojileri ve Yazılım</a>
+      <img class="kapak-simge" src="/ortak/img/ortaokul/kapak-simge/6/bilisim-teknolojileri-ve-yazilim/6-bilisim-teknolojileri-ve-yazilim-blok-tabanli-programlama-ortamina-giris-3d.webp" width="72" height="72" alt="" loading="lazy">
+      <div class="ybas-satir"><span class="ders-sim"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg></span><h1 data-yer="6. Sınıf Bilişim Teknolojileri ve Yazılım">Blok Tabanlı Programlama Ortamına Giriş</h1></div>
+      <p>Blok tabanlı ortam, komutları sürükleyerek bir araya getirip program akışını görmeyi sağlar.</p>
+      <div class="ybas-alt"><span>10 dk okuma</span><a href="#test-bolumu">55 soruluk teste git ›</a></div>
+    </div>
+  </section>
+
+  <main class="kap">
+    <div class="yazi-duzen">
+      <article class="yazi">
+        <section class="bolum">
+        <h2 id="konu-anlatimi">Konu anlatımı</h2>
+<p>Blok tabanlı ortam, komutları sürükleyerek bir araya getirip program akışını görmeyi sağlar. Sahne ürünün göründüğü alan, karakter veya kukla ekrandaki nesnedir. Olay bloğu başlangıcı belirler; sıralı komutlar hareketi yürütür. Koşul bir duruma göre karar verir, döngü komutları tekrarlar. Fonksiyon, sık kullanılan komutları adlandırılmış bir parçada toplar. Blokların şekilleri ve bağlantıları hangi komutların birlikte kullanılabileceğine dair ipucu verir. Programı çalıştırmadan önce mantığı izlemek ve küçük parçalarla denemek hata bulmayı kolaylaştırır.</p><p>Günlük yaşam: Bir karakter yeşil bayrakla başlayıp üç adım ilerleyip ses çıkarabilir. Aynı dört hareketi birçok kez yazmak yerine tekrar bloğu veya özel fonksiyon kullanılır. Döngünün durma koşulu yoksa karakter sonsuz biçimde çalışabilir.</p><h3>Blok türleri: hangisi ne yapar?</h3><p>Blok tabanlı ortamlarda her blok bir tür iş yapar. Olay bloğu programı başlatır (örneğin yeşil bayrağa tıklanınca). Hareket bloğu karakteri ilerletir. Döngü bloğu aynı komutları tekrarlar. Koşul bloğu bir duruma göre hangi komutun çalışacağını seçer. Bu farkı bilmek hata ararken zaman kazandırır: karakter hiç başlamıyorsa olay bloğuna, sürekli dönüyorsa döngüye bakarsın.</p><figure class="msekil"><svg viewBox="0 0 600 400" width="600" height="400" style="max-width:100%;height:auto" role="img" aria-label="Renk kodlu jenerik blok yığını: Olay başla, Hareket 3 adım ilerle, Tekrar et 4 kez; içinde Hareket 1 adım ve Ses çıkar. Yanda ayrı Koşul eğer ise bloğu ve Fonksiyon bloğu."><rect width="600" height="400" rx="16" fill="#eef5fd"/><g font-family="Segoe UI,Arial,sans-serif"><text x="300" y="32" font-size="24" text-anchor="middle" fill="#193649" font-weight="700">Blok türleri ve bağlantıları</text><rect x="20" y="60" width="270" height="52" rx="12" fill="#b88a00"/><text x="155.0" y="94.0" font-size="22" text-anchor="middle" fill="#fff" font-weight="700">Olay: başla</text><rect x="20" y="116" width="270" height="52" rx="12" fill="#1f5fa8"/><text x="155.0" y="150.0" font-size="22" text-anchor="middle" fill="#fff" font-weight="700">Hareket: 3 adım ilerle</text><path d="M20 172h270v36H80v108h210v32H20z" fill="#b4540a"/><text x="155" y="198" font-size="22" text-anchor="middle" fill="#fff" font-weight="700">Tekrar et: 4 kez</text><rect x="80" y="214" width="210" height="46" rx="12" fill="#1f5fa8"/><text x="185.0" y="245.0" font-size="22" text-anchor="middle" fill="#fff" font-weight="700">Hareket: 1 adım</text><rect x="80" y="264" width="210" height="46" rx="12" fill="#7a4fb0"/><text x="185.0" y="295.0" font-size="22" text-anchor="middle" fill="#fff" font-weight="700">Ses çıkar</text><rect x="320" y="80" width="260" height="70" rx="12" fill="#2c7a4b"/><text x="450.0" y="123.0" font-size="22" text-anchor="middle" fill="#fff" font-weight="700">Koşul: eğer … ise</text><rect x="320" y="200" width="260" height="70" rx="12" fill="#7a4fb0"/><text x="450.0" y="243.0" font-size="22" text-anchor="middle" fill="#fff" font-weight="700">Fonksiyon</text><text x="450" y="180" font-size="19" text-anchor="middle" fill="#193649">Ayrı blok</text><text x="450" y="300" font-size="19" text-anchor="middle" fill="#193649">Sık kullanılan komutlar</text><text x="300" y="380" font-size="19" text-anchor="middle" fill="#504273" font-weight="700">Blokların şekli, hangisinin hangisine takılacağını gösterir</text></g></svg><figcaption style="padding:8px 14px 0;font-size:.9rem;text-align:center">Blok türleri. Olay bloğu başlatır; hareket ve döngü komutları yığın hâlinde takılır; koşul ve fonksiyon ayrı bloklardır.</figcaption></figure><div class="tablo-kap"><table><caption>Blok türlerini karşılaştır</caption><thead><tr><th scope="col">Blok türü</th><th scope="col">Görevi</th><th scope="col">Örnek</th></tr></thead><tbody><tr><th scope="row">Olay</th><td>Programı başlatır.</td><td>Yeşil bayrağa tıklanınca</td></tr><tr><th scope="row">Hareket</th><td>Karakteri hareket ettirir.</td><td>3 adım ilerle</td></tr><tr><th scope="row">Döngü</th><td>Komutu tekrarlar.</td><td>4 kez tekrarla</td></tr><tr><th scope="row">Koşul</th><td>Duruma göre karar verir.</td><td>Eğer kenara değdiyse geri dön</td></tr><tr><th scope="row">Fonksiyon</th><td>Sık kullanılan komutları adlandırıp toplar.</td><td>‘Kare çiz’ bloğu</td></tr></tbody></table></div><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Karakter, bayrağa tıklandığı hâlde hiç hareket etmiyor. Önce hangi bloğa bakılmalıdır?&quot;, &quot;secenekler&quot;: [&quot;Programı başlatan olay bloğuna&quot;, &quot;Karakterin görünen renginin tonuna&quot;, &quot;Arka plandaki müziğin ses düzeyine&quot;, &quot;Ekranın parlaklık ayarının düzeyine&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;Program olay bloğuyla başlar. Olay bloğu yoksa ya da yanlış bağlandıysa komutlar çalışmaz.&quot;}"></div><h3>Tekrar bloğu mu, tek tek yazmak mı?</h3><p>Aynı dört hareketi on kez yazmak yerine döngü kullanılabilir. Döngü hem programı kısaltır hem de hata yapma ihtimalini azaltır. Ama döngünün ne zaman duracağı belli olmalıdır. Durma koşulu olmayan döngü sonsuza kadar çalışabilir. Tekrar sayısı bilinen iş için ‘n kez tekrarla’ bloğu, bir durum olana kadar sürmesi gereken iş için koşullu döngü seçilir.</p><div class="tablo-kap"><table><caption>Döngüyü koşula göre seç</caption><thead><tr><th scope="col">Durum</th><th scope="col">Uygun yapı</th><th scope="col">Neden?</th></tr></thead><tbody><tr><th scope="row">Karakter tam 5 kez zıplayacak.</th><td>5 kez tekrarla</td><td>Tekrar sayısı bellidir.</td></tr><tr><th scope="row">Karakter duvara değene kadar ilerleyecek.</th><td>Koşullu döngü (değene kadar tekrarla)</td><td>Tekrar sayısı bilinmiyor, durum belirleyici.</td></tr><tr><th scope="row">Bir hareket yalnız bir kez yapılacak.</th><td>Döngü gerekmez</td><td>Tekrar yok.</td></tr></tbody></table></div><p class="kutu kutu-dikkat"><strong>Unutma:</strong> Döngü bloğunun içine durma koşulu ya da tekrar sayısı eklemeyi unutursan program sürekli çalışabilir.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir karakterin duvara değene kadar ilerlemesi istenir. Hangi yapı daha uygundur?&quot;, &quot;secenekler&quot;: [&quot;Sabit sayıda tekrar eden döngü kullanmak&quot;, &quot;Duvara değene kadar tekrarlayan döngü&quot;, &quot;Hiç döngü kullanmadan aynı komutları yazmak&quot;, &quot;Karakteri sahneden silip yeniden eklemek&quot;], &quot;dogru&quot;: 1, &quot;aciklama&quot;: &quot;Kaç adım atılacağı bilinmiyor; bir durum gerçekleşene kadar tekrar gerekir. Bunun için koşullu döngü uygundur.&quot;}"></div><h3>Fonksiyon yazma ve çağırma</h3><p>Bir programda aynı komut grubunu birkaç kez yazmak hem uzundur hem de hataya açıktır. Bu gruba bir ad verip tek yerde tanımlarsak fonksiyon elde ederiz. Fonksiyonla çalışmanın üç adımı vardır: önce komutları bir araya getirip tanımlarsın, sonra ona anlaşılır bir ad verirsin, en sonunda programın istediğin yerinde adını çağırarak çalıştırırsın.</p><div class="tablo-kap"><table><caption>Fonksiyonlu ve fonksiyonsuz program</caption><thead><tr><th scope="col">Ölçüt</th><th scope="col">Fonksiyonsuz</th><th scope="col">Fonksiyonlu</th></tr></thead><tbody><tr><th scope="row">Kare çizmek için blok sayısı</th><td>Üç kare için 3 × 4 kez «ilerle» ve «dön» bloğu yazılır (24 blok).</td><td>Kare fonksiyonu bir kez tanımlanır (8 blok), üç kez çağrılır (3 blok).</td></tr><tr><th scope="row">Karenin kenarını değiştirme</th><td>Her karedeki sayıyı tek tek değiştirirsin.</td><td>Tanımdaki sayıyı bir kez değiştirirsin; çağıran bütün yerler güncellenir.</td></tr><tr><th scope="row">Okunabilirlik</th><td>Uzun blok yığını.</td><td>«KareÇiz» gibi anlamlı adlar programı okunur kılar.</td></tr></tbody></table></div><p class="kutu kutu-ornek"><strong>Kare çizen karakter:</strong> Karakter bir kare çizecek. Kare için «10 adım ilerle, 90 derece dön» komutları dört kez tekrarlanır. Bu dört tekrarı «KareÇiz» adlı fonksiyona koyarsan ekranın üç ayrı yerinde üç kare çizmek için yalnız «KareÇiz»i çağırman yeter.</p><p class="kutu kutu-dikkat"><strong>Unutma:</strong> Fonksiyonu yalnız tanımlamak yetmez; çağırmadığın sürece çalışmaz. Adı da yaptığı işi anlatmalıdır.</p><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir öğrenci aynı beş bloğu programın dört yerinde yazmıştır. Bu bloklar için en uygun çözüm hangisidir?&quot;, &quot;secenekler&quot;: [&quot;Blokları silmek&quot;, &quot;Blokları fonksiyon yapıp dört yerde çağırmak&quot;, &quot;Her yerde yeni bir karakter eklemek&quot;, &quot;Programı yeniden adlandırmak&quot;], &quot;dogru&quot;: 1, &quot;aciklama&quot;: &quot;Tekrar eden komut grubu fonksiyon olarak tanımlanır ve gereken yerde çağrılır.&quot;}"></div><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Bir fonksiyon tanımlanmış, ama programda hiçbir yerde çağrılmamıştır. Program çalıştığında ne olur?&quot;, &quot;secenekler&quot;: [&quot;Fonksiyonun komutları çalışmaz.&quot;, &quot;Fonksiyonun komutları kendiliğinden bir kez çalışır.&quot;, &quot;Program hata verip kapanır.&quot;, &quot;Fonksiyonun adı ekrana yazılır.&quot;], &quot;dogru&quot;: 0, &quot;aciklama&quot;: &quot;Fonksiyon çağrılana kadar çalışmaz; yalnızca tanımlanmış olarak bekler.&quot;}"></div><div class="ara-soru" data-soru="{&quot;soru&quot;: &quot;Üç kare çizen bir program, 12 blok yerine bir kez tanımlanan fonksiyon ve üç çağrıyla yazılıyor. Karenin kenar uzunluğu değişirse yalnız bir yerde düzeltme yapılıyor. Bu durum fonksiyonların hangi yararını gösterir?&quot;, &quot;secenekler&quot;: [&quot;Programı yavaşlatması&quot;, &quot;Tekrarı azaltıp değişikliği tek yerde yapmayı sağlaması&quot;, &quot;Karakteri silmesi&quot;, &quot;Sesleri kapatması&quot;], &quot;dogru&quot;: 1, &quot;aciklama&quot;: &quot;Fonksiyon tekrarı azaltır; bir değişiklik tek yerde yapılır, çağıran her yer güncellenir.&quot;}"></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sekil">Öğretici şema</h2>
+<figure><svg viewBox="0 0 360 520" width="360" height="520" style="max-width:100%;height:auto" font-family="Nunito, Segoe UI, Arial, sans-serif" role="img" aria-label="Blok Tabanlı Programlama Ortamına Giriş. 1. adım: Sahneyi ve karakteri seç. · 2. adım: Başlatacak olay bloğunu yerleştir. · 3. adım: Komutları sırayla bağla; gerekiyorsa koşul, döngü veya fonksiyon ekle. · 4. adım: Çalıştır, beklenenle karşılaştır ve hatalı yeri düzelt."><rect width="360" height="520" rx="16" fill="#eef5fd"/><text x="16" y="29" fill="#123250" font-size="20" font-weight="700">Blok Tabanlı Programlama</text><text x="16" y="55" fill="#123250" font-size="20" font-weight="700">Ortamına Giriş</text><rect x="16" y="88" width="328" height="72" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="113" fill="#19586e" font-size="17" font-weight="700">1. adım</text><text x="29" y="139" fill="#193649" font-size="17">Sahneyi ve karakteri seç.</text><path d="M180 164v17m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="186" width="328" height="72" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="211" fill="#504273" font-size="17" font-weight="700">2. adım</text><text x="29" y="237" fill="#193649" font-size="17">Başlatacak olay bloğunu yerleştir.</text><path d="M180 262v17m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="284" width="328" height="96" rx="9" fill="#fff" stroke="#19586e"/><text x="29" y="309" fill="#19586e" font-size="17" font-weight="700">3. adım</text><text x="29" y="335" fill="#193649" font-size="17">Komutları sırayla bağla; gerekiyorsa</text><text x="29" y="359" fill="#193649" font-size="17">koşul, döngü veya fonksiyon ekle.</text><path d="M180 384v17m-5-5 5 5 5-5" fill="none" stroke="#193649" stroke-width="2"/><rect x="16" y="406" width="328" height="96" rx="9" fill="#fff" stroke="#504273"/><text x="29" y="431" fill="#504273" font-size="17" font-weight="700">4. adım</text><text x="29" y="457" fill="#193649" font-size="17">Çalıştır, beklenenle karşılaştır ve hatalı</text><text x="29" y="481" fill="#193649" font-size="17">yeri düzelt.</text></svg><figcaption style="padding:8px 14px 0;font-size:.9rem;text-align:center">Blok Tabanlı Programlama Ortamına Giriş. 1. adım: Sahneyi ve karakteri seç. · 2. adım: Başlatacak olay bloğunu yerleştir. · 3. adım: Komutları sırayla bağla; gerekiyorsa koşul, döngü veya fonksiyon ekle. · 4. adım: Çalıştır, beklenenle karşılaştır ve hatalı yeri düzelt.</figcaption></figure>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kavramlar">Kavram tablosu</h2>
+<div class="tablo-kap"><table><caption>Kavramları karşılaştır</caption><thead><tr><th scope="col">Kavram</th><th scope="col">Anlamı</th></tr></thead><tbody><tr><th scope='row'>Sahne</th><td>Karakter ve olayların göründüğü çalışma alanıdır.</td></tr><tr><th scope='row'>Karakter/kukla</th><td>Programın hareket ettirdiği veya konuşturduğu nesnedir.</td></tr><tr><th scope='row'>Olay bloğu</th><td>Programın hangi olayla başlayacağını belirtir.</td></tr><tr><th scope='row'>Sıralı komut</th><td>İşlemlerin belirlenen sırayla yürütülmesidir.</td></tr><tr><th scope='row'>Koşul</th><td>Bir duruma göre farklı işlem seçer.</td></tr><tr><th scope='row'>Döngü</th><td>Komut grubunu belirli koşul veya sayıda tekrarlar.</td></tr><tr><th scope='row'>Fonksiyon</th><td>Adlandırılmış, yeniden kullanılabilir komut grubudur.</td></tr><tr><th scope='row'>Blok uyumu</th><td>Şekil ve bağlantı kurallarıyla geçerli komut dizisini gösterir.</td></tr></tbody></table></div>
+        </section>
+
+        <section class="bolum">
+        <h2 id="uygulamalar">Adım adım uygulamalar</h2>
+<h3>Örnek 1</h3><p>Sahneyi ve karakteri seç.</p><p>Bu adımın gerekçesi: Komutlar sahnedeki bir karakter üzerinde çalışır; önce neyi yöneteceğin belli olmalıdır.</p><h3>Örnek 2</h3><p>Başlama olayını yerleştir; komutları istenen sırada bağla.</p><p>Bu adımın gerekçesi: Olay bloğu olmadan dizinin ne zaman başlayacağı belli olmaz; sıra sonucu değiştirir.</p><h3>Örnek 3</h3><p>Koşul/döngü/fonksiyon gerekip gerekmediğine karar ver.</p><p>Bu adımın gerekçesi: Doğru yapıyı seçmek tekrar ve seçim gerektiren işleri kısa ve anlaşılır kurmayı sağlar.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="problem">Problem çözme etkinliği</h2>
+<p>Bir karakteri başlat, sağa hareket ettir ve konuşma balonu göster.</p><details><summary>Örnek çözüm ve kontrol</summary><p>Komutları olay bloğunun altına doğru sırayla tak.</p><p>Bir komutu çıkarıp çalıştır; değişen davranışı not et.</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="acik-uclu">Açık uçlu sorular</h2>
+<p>Blokların şekil/bağlantı uyumu program yazmayı nasıl kolaylaştırır?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Blokların şekli, hangi parçanın nereye takılabileceğini gösterir. Böylece yazım hataları azalır ve geçersiz birleştirmeler çoğunlukla yapılamaz. Yine de komutların sırası ve mantığı kontrol edilmelidir.</p><p>Değerlendirme: Uyumun sağladığı kolaylık ve mantık hatasını önlemediği belirtilmiş mi?</p></details><p>Döngü ile fonksiyonun amaç farkını örnekle açıkla.</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Döngü bir işi art arda tekrarlar: kare çizerken «4 kez ilerle ve dön». Fonksiyon bir komut grubuna ad verip gerektiğinde çağırmayı sağlar: «kare_çiz» fonksiyonunu farklı yerlerde yeniden kullanırım.</p><p>Değerlendirme: İki amaç ayrı örneklerle açıklanmış mı?</p></details><p>Bir blok programındaki akış hatasını nasıl ararsın?</p><details><summary>Örnek cevap ve ölçütler</summary><p>Örnek cevap: Beklenen davranışı yazarım, programı küçük parçalar hâlinde çalıştırırım ve hangi blokta farklılaştığını bulurum. Başlama olayını, sırayı, koşulu ve döngü sayısını kontrol edip tek değişiklikle yeniden denerim.</p><p>Değerlendirme: Beklenen davranışla karşılaştırma ve adım adım arama anlatılmış mı?</p></details>
+        </section>
+
+        <section class="bolum">
+        <h2 id="sik-hatalar">Sık yapılan hatalar</h2>
+<ul><li>Koşul bloğunu sıralı komut gibi kullanmak.</li><li>Durdurma koşulu olmayan döngüyü fark etmemek.</li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="soru-duzeyleri">Soru düzeyleri</h2>
+<p>Sorular sırasıyla 15 kolay, 15 orta, 15 zor ve 10 yeni nesil sorudan oluşur.</p>
+        </section>
+
+        <section class="bolum">
+        <h2 id="tema">Temanın konuları</h2>
+<ul><li aria-current="page">Blok Tabanlı Programlama Ortamına Giriş</li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/blok-tabanli-ortamda-tasarim-ve-programlama/">Blok Tabanlı Ortamda Tasarım ve Programlama</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/yapay-zeka-destekli-urun-gelistirme-ve-sunum/">Yapay Zekâ Destekli Ürün Geliştirme ve Sunum</a></li><li><a href="/ortaokul/bilisim-teknolojileri-ve-yazilim/6-sinif/yazilim-tasarimi-ve-programlama-degerlendirmesi/">Tema değerlendirmesi</a></li></ul>
+        </section>
+
+        <section class="bolum">
+        <h2 id="kaynak">Kaynaklar</h2>
+<ul><li><a href="https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/688">MEB öğrenme çıktıları ve süreç bileşenleri</a></li><li><a href="https://tymm.meb.gov.tr/upload/program/bilisim-teknolojileri-ve-yazilim-tegm.pdf">MEB öğretim programı (2025), s. 107–113</a></li></ul>
+        </section>
+
+        <div class="ozet" id="ozet">
+          <ul>
+            <li>Blok tabanlı ortam, komutları sürükleyerek bir araya getirip program akışını görmeyi sağlar.</li>
+            <li>Uygulama sırası: Sahneyi ve karakteri seç. Başlama olayını yerleştir; komutları istenen sırada bağla.</li>
+            <li>Sık yapılan hata: Koşul bloğunu sıralı komut gibi kullanmak.</li>
+          </ul>
+        </div>
+
+        <section class="test" id="test-bolumu">
+          <h2>✅ Kendini Test Et</h2>
+          <div id="test"></div>
+        </section>
+      </article>
+
+      <aside class="yan">
+        <details class="icin">
+          <summary>Bu konuda <small>12 başlık</small></summary>
+          <ol class="icindekiler">
+            <li><a href="#konu-anlatimi">Konu anlatımı</a></li>
+            <li><a href="#sekil">Öğretici şema</a></li>
+            <li><a href="#kavramlar">Kavram tablosu</a></li>
+            <li><a href="#uygulamalar">Adım adım uygulamalar</a></li>
+            <li><a href="#problem">Problem çözme etkinliği</a></li>
+            <li><a href="#acik-uclu">Açık uçlu sorular</a></li>
+            <li><a href="#sik-hatalar">Sık yapılan hatalar</a></li>
+            <li><a href="#soru-duzeyleri">Soru düzeyleri</a></li>
+            <li><a href="#tema">Temanın konuları</a></li>
+            <li><a href="#kaynak">Kaynaklar</a></li>
+            <li><a href="#ozet">Kısa özet</a></li>
+            <li><a href="#test-bolumu">Test</a></li>
+          </ol>
+        </details>
+        <div class="yan-kutu yan-test">
+          <h3>🎯 Hazır mısın?</h3>
+          <p>Konuyu bitirdiysen 55 soruluk testle kendini dene.</p>
+          <a class="btn btn-sari" href="#test-bolumu">Teste Git →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-izgara">
+      <div>
+        <a class="logo" href="/" aria-label="Us Ders ana sayfa">
+          <img class="logo-n" src="/ortak/img/usders-logo.png" alt="" width="400" height="133">
+        </a>
+        <p>Ortaokul, lise ve sınavlara hazırlık için ücretsiz konu anlatımları, özetler ve testler.</p>
+      </div>
+      <div>
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="/ortaokul/">Ortaokul</a></li>
+          <li><a href="/lise/">Lise</a></li>
+          <li><a href="/yks/">YKS</a></li>
+          <li><a href="/kpss/">KPSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/ortaokul/fen/deneyler/">Deney Köşesi</a></li>
+          <li><a href="/ortaokul/oyunlar/">Oyunlar</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/gizlilik/">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Us Ders</span>
+      <span>Öğrenmenin Her Aşamasında Yanındayız</span>
+    </div>
+  </footer>
+
+  <script>
+    var TEST_HTML = true;
+    var TEST_SORULARI = [
+  {
+    "soru": "“Karakter ve olayların göründüğü çalışma alanıdır.” tanımı hangi kavramı anlatır?",
+    "secenekler": [
+      "Koşul",
+      "Sıralı komut",
+      "Sahne",
+      "Olay bloğu"
+    ],
+    "dogru": 2,
+    "aciklama": "Sahne, karakter ve olayların göründüğü çalışma alanıdır."
+  },
+  {
+    "soru": "Bir kavram kartında şu açıklama yazıyor: Programın hareket ettirdiği veya konuşturduğu nesnedir. Kartın başlığı hangisi olmalıdır?",
+    "secenekler": [
+      "Karakter/kukla",
+      "Koşul",
+      "Sıralı komut",
+      "Döngü"
+    ],
+    "dogru": 0,
+    "aciklama": "Karakter/kukla, programın hareket ettirdiği veya konuşturduğu nesnedir."
+  },
+  {
+    "soru": "Ders notundaki “Programın hangi olayla başlayacağını belirtir.” cümlesi hangi terimle tamamlanır?",
+    "secenekler": [
+      "Koşul",
+      "Fonksiyon",
+      "Olay bloğu",
+      "Döngü"
+    ],
+    "dogru": 2,
+    "aciklama": "Olay bloğu, programın hangi olayla başlayacağını belirtir."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş konusunda şu özelliğe sahip kavram hangisidir: İşlemlerin belirlenen sırayla yürütülmesidir.",
+    "secenekler": [
+      "Blok uyumu",
+      "Döngü",
+      "Fonksiyon",
+      "Sıralı komut"
+    ],
+    "dogru": 3,
+    "aciklama": "Sıralı komut, işlemlerin belirlenen sırayla yürütülmesidir."
+  },
+  {
+    "soru": "Aşağıdaki seçeneklerden hangisi şu açıklamaya karşılık gelir: Bir duruma göre farklı işlem seçer.",
+    "secenekler": [
+      "Blok uyumu",
+      "Koşul",
+      "Sahne",
+      "Fonksiyon"
+    ],
+    "dogru": 1,
+    "aciklama": "Koşul, bir duruma göre farklı işlem seçer."
+  },
+  {
+    "soru": "Bir öğrenci kavramı “Komut grubunu belirli koşul veya sayıda tekrarlar.” diye tanımlıyor. Hangi terimi anlatıyor?",
+    "secenekler": [
+      "Blok uyumu",
+      "Döngü",
+      "Karakter/kukla",
+      "Sahne"
+    ],
+    "dogru": 1,
+    "aciklama": "Döngü, komut grubunu belirli koşul veya sayıda tekrarlar."
+  },
+  {
+    "soru": "Sözlükte “Adlandırılmış, yeniden kullanılabilir komut grubudur.” yazıyor. Bu tanımın karşılığı nedir?",
+    "secenekler": [
+      "Olay bloğu",
+      "Sahne",
+      "Karakter/kukla",
+      "Fonksiyon"
+    ],
+    "dogru": 3,
+    "aciklama": "Fonksiyon, adlandırılmış, yeniden kullanılabilir komut grubudur."
+  },
+  {
+    "soru": "Blok Tabanlı Programlama Ortamına Giriş çalışma kartında «Şekil ve bağlantı kurallarıyla geçerli komut dizisini gösterir.» bilgisi hangi başlığın altına yazılır?",
+    "secenekler": [
+      "Karakter/kukla",
+      "Olay bloğu",
+      "Sıralı komut",
+      "Blok uyumu"
+    ],
+    "dogru": 3,
+    "aciklama": "Blok uyumu, şekil ve bağlantı kurallarıyla geçerli komut dizisini gösterir."
+  },
+  {
+    "soru": "Kukla aynı kalırken oyunun ormandan uzaya taşınmış gibi görünmesi isteniyor. Ne değiştirilmelidir?",
+    "secenekler": [
+      "Sahnenin arka planı",
+      "Kuklanın adı",
+      "Döngünün tekrar sayısı",
+      "Olay bloğunun yeri"
+    ],
+    "dogru": 0,
+    "aciklama": "Arka plan sahneye aittir."
+  },
+  {
+    "soru": "Programda yalnız balığın yüzmesi, taşın durması isteniyor. Hareket blokları nereye eklenmelidir?",
+    "secenekler": [
+      "Taş kuklasının kod alanına",
+      "Sahnenin arka plan resmine",
+      "Projenin dosya adına",
+      "Balık kuklasının kod alanına"
+    ],
+    "dogru": 3,
+    "aciklama": "Her kuklanın komutları kendi kod alanındadır."
+  },
+  {
+    "soru": "Üstünde başlatma olayı bloğu bulunmayan bir komut dizisi kendiliğinden başlamıyor. Ne eklenmelidir?",
+    "secenekler": [
+      "Altına ikinci bir hareket bloğu",
+      "Arasına bir ses dosyası adı",
+      "Yanına yeni bir arka plan",
+      "Üstüne bir başlatma olayı bloğu"
+    ],
+    "dogru": 3,
+    "aciklama": "Dizi bir olayla tetiklenir."
+  },
+  {
+    "soru": "Karakter 0 noktasındadır: “10 adım ileri”, “5 adım geri”, “2 adım ileri” çalışırsa kaç adım ileride olur?",
+    "secenekler": [
+      "17",
+      "3",
+      "13",
+      "7"
+    ],
+    "dogru": 3,
+    "aciklama": "10 − 5 + 2 = 7."
+  },
+  {
+    "soru": "“Eğer anahtar varsa kapıyı aç, yoksa ‘Kilitli’ de.” Anahtar yokken program ne yapar?",
+    "secenekler": [
+      "Kapıyı açar",
+      "“Kilitli” der",
+      "İkisini birden yapar",
+      "Anahtar oluşturur"
+    ],
+    "dogru": 1,
+    "aciklama": "Koşul sağlanmayınca “yoksa” kolu çalışır."
+  },
+  {
+    "soru": "“2 kez tekrarla” içinde “alkışla” ve “zıpla” komutları var. Toplam kaç komut çalışır?",
+    "secenekler": [
+      "4",
+      "2",
+      "3",
+      "6"
+    ],
+    "dogru": 0,
+    "aciklama": "İki komut iki kez çalışır."
+  },
+  {
+    "soru": "“selamla” fonksiyonundaki söz “Merhaba”dan “Günaydın”a değiştirilirse onu üç yerde çağıran programda ne olur?",
+    "secenekler": [
+      "Yalnız ilk çağrı değişir",
+      "Hiçbir çağrı çalışmaz",
+      "Üç çağrıda da “Günaydın” denir",
+      "Yalnız son çağrı değişir"
+    ],
+    "dogru": 2,
+    "aciklama": "Çağrılar aynı fonksiyon tanımını kullanır."
+  },
+  {
+    "soru": "Blok tabanlı ortamda karakterlerin göründüğü ve hareket ettiği alana ne denir?",
+    "secenekler": [
+      "Fonksiyon",
+      "Olay bloğu",
+      "Sahne",
+      "Koşul"
+    ],
+    "dogru": 2,
+    "aciklama": "Sahne ürünün göründüğü alandır."
+  },
+  {
+    "soru": "Programda zıplayan kedi figürü neye örnektir?",
+    "secenekler": [
+      "Sahne",
+      "Döngü",
+      "Karakter (kukla)",
+      "Blok uyumu"
+    ],
+    "dogru": 2,
+    "aciklama": "Programın hareket ettirdiği nesne karakterdir."
+  },
+  {
+    "soru": "“Yeşil bayrağa tıklandığında” bloğu ne işe yarar?",
+    "secenekler": [
+      "Programdaki komutları belirlenen sayıda tekrarlar",
+      "Karakteri siler",
+      "Programın hangi olayla başlayacağını belirtir",
+      "Koşulu yanlış yapar"
+    ],
+    "dogru": 2,
+    "aciklama": "Olay bloğu başlangıcı belirler."
+  },
+  {
+    "soru": "“10 adım git, sonra 90 derece dön, sonra ‘Merhaba’ de” dizisi neyi örnekler?",
+    "secenekler": [
+      "Koşul",
+      "Fonksiyon silme",
+      "Sıralı komutlar",
+      "Sahne seçimi"
+    ],
+    "dogru": 2,
+    "aciklama": "İşlemler belirlenen sırayla yürür."
+  },
+  {
+    "soru": "“Eğer kenara değiyorsa geri dön” ifadesinde hangi yapı vardır?",
+    "secenekler": [
+      "Yalnız sıralama",
+      "Karakter ekleme",
+      "Ses kaydı",
+      "Koşul"
+    ],
+    "dogru": 3,
+    "aciklama": "Duruma göre işlem seçilir."
+  },
+  {
+    "soru": "“4 kez tekrarla” bloğu hangi yapıdır?",
+    "secenekler": [
+      "Olay",
+      "Sahne",
+      "Döngü",
+      "Değişken adı"
+    ],
+    "dogru": 2,
+    "aciklama": "Komut grubu belirli sayıda tekrarlanır."
+  },
+  {
+    "soru": "Kare çizen blokları “kare_ciz” adıyla toplayıp gerektiğinde çağırmak nedir?",
+    "secenekler": [
+      "Koşul silmek",
+      "Sahne değiştirmek",
+      "Olay engellemek",
+      "Fonksiyon oluşturmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Adlandırılmış komut grubu yeniden kullanılır."
+  },
+  {
+    "soru": "İki bloğun şekli birbirine oturmuyorsa bu neyi gösterir?",
+    "secenekler": [
+      "O biçimde birlikte kullanılamayacaklarını",
+      "İnternetin kapalı olduğunu",
+      "Karakterin silindiğini",
+      "Programın bittiğini"
+    ],
+    "dogru": 0,
+    "aciklama": "Blok şekilleri geçerli bağlantıya ipucu verir."
+  },
+  {
+    "soru": "Boşluk tuşuna basınca karakterin zıplaması için komutların en üstüne ne konur?",
+    "secenekler": [
+      "“Sürekli tekrarla” bloğu tek başına",
+      "Yeni bir sahne",
+      "“Boşluk tuşuna basıldığında” olay bloğu",
+      "“Dur” bloğu"
+    ],
+    "dogru": 2,
+    "aciklama": "Başlangıç olayını bu blok belirler."
+  },
+  {
+    "soru": "Bir karakter 3 kez “10 adım git” komutunu döngüyle yürütüyor. Toplam kaç adım gider?",
+    "secenekler": [
+      "10",
+      "30",
+      "13",
+      "3"
+    ],
+    "dogru": 1,
+    "aciklama": "3 × 10 = 30 adım eder."
+  },
+  {
+    "soru": "Kare çizmek için “50 adım git, 90 derece dön” kaç kez tekrarlanmalıdır?",
+    "secenekler": [
+      "2",
+      "3",
+      "9",
+      "4"
+    ],
+    "dogru": 3,
+    "aciklama": "Karenin dört kenarı vardır."
+  },
+  {
+    "soru": "Program: x = 0; 5 kez tekrarla: x'i 2 artır. Son değer kaçtır?",
+    "secenekler": [
+      "7",
+      "5",
+      "10",
+      "2"
+    ],
+    "dogru": 2,
+    "aciklama": "Her turda 2 eklenir: 5 × 2."
+  },
+  {
+    "soru": "“Eğer puan 10'dan büyükse ‘Kazandın’ de” koşulunda puan 10 iken ne olur?",
+    "secenekler": [
+      "Mesaj söylenir",
+      "Mesaj söylenmez",
+      "Puan sıfırlanır",
+      "Program silinir"
+    ],
+    "dogru": 1,
+    "aciklama": "10, 10'dan büyük değildir."
+  },
+  {
+    "soru": "Karakter önce konuşup sonra yürümeli ama önce yürüyor. Ne yapılmalıdır?",
+    "secenekler": [
+      "Sahne değiştirilmeli",
+      "Karakterin adı değiştirilmeli",
+      "Konuşma bloğu yürüme bloğundan önceye alınmalı",
+      "Aynı bloklar iki kez eklenmeli"
+    ],
+    "dogru": 2,
+    "aciklama": "Sıralı komutlarda sıra sonucu belirler."
+  },
+  {
+    "soru": "Aynı dans hareketi programın üç ayrı yerinde kullanılacak. En düzenli yol hangisidir?",
+    "secenekler": [
+      "Blokları her seferinde farklı yazmak",
+      "Üç ayrı proje açmak",
+      "Hareketi fonksiyon yapıp üç yerde çağırmak",
+      "Hareketi yalnız sahne adına yazmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Fonksiyon tekrarı azaltır."
+  },
+  {
+    "soru": "Koşul ile döngüyü doğru ayıran hangisidir?",
+    "secenekler": [
+      "Koşul tekrarlar; döngü sahne çizer",
+      "İkisi de yalnız programı başlatır",
+      "Koşul karar verir; döngü komutları tekrarlar",
+      "Döngü karakter ekler; koşul ses siler"
+    ],
+    "dogru": 2,
+    "aciklama": "İki yapının görevi farklıdır."
+  },
+  {
+    "soru": "“Sürekli tekrarla” içinde sadece bir kez söylenmesi gereken “Hoş geldin” bulunuyor. Sorun ve çözüm nedir?",
+    "secenekler": [
+      "Mesaj hiç görünmez; sahne silinmeli",
+      "Mesaj durmadan yinelenir; döngünün dışına alınmalı",
+      "Karakter kaybolur; olay kaldırılmalı",
+      "Sorun yoktur"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir kez yapılacak iş döngü dışında olur."
+  },
+  {
+    "soru": "Olay bloğu olmadan sahneye bırakılan komut dizisi tıklama dışında neden kendiliğinden başlamaz?",
+    "secenekler": [
+      "Programa ne zaman çalışacağı belirtilmemiştir",
+      "Komutlar sahneyi kapatır",
+      "Döngüler yalnız kâğıtta çalışır",
+      "Karakterler komut alamaz"
+    ],
+    "dogru": 0,
+    "aciklama": "Başlangıcı olay belirler."
+  },
+  {
+    "soru": "“Eğer-değilse” bloğu hangi ihtiyaçta tercih edilir?",
+    "secenekler": [
+      "Koşul doğruyken bir iş, yanlışken başka bir iş yapılacaksa",
+      "Aynı komut 10 kez yapılacaksa",
+      "Bir komut grubu koşula bakılmadan sürekli yinelenecekse",
+      "Yalnız karakter adı yazılacaksa"
+    ],
+    "dogru": 0,
+    "aciklama": "İki yollu karar verilir."
+  },
+  {
+    "soru": "Döngü sayısını 4'ten 6'ya çıkarıp dönüş açısını 90 bırakınca kare yerine ne olur?",
+    "secenekler": [
+      "Kare tamamlanır, sonra iki kenar yeniden üstünden geçilir",
+      "Altıgen çizilir",
+      "Hiç çizgi oluşmaz",
+      "Köşe sayısı artar ve düzgün bir altıgen oluşur"
+    ],
+    "dogru": 0,
+    "aciklama": "Dört turda kare kapanır, kalan iki tur aynı kenarlarda sürer."
+  },
+  {
+    "soru": "Programı tümüyle yazıp tek seferde çalıştırmak yerine küçük parçalarla denemenin yararı nedir?",
+    "secenekler": [
+      "Programı kendiliğinden yazar",
+      "Programın bir daha çalıştırılmasına gerek bırakmaz",
+      "Hatanın hangi parçada olduğunu bulmayı kolaylaştırır",
+      "Hata oluşmasını imkânsız kılar"
+    ],
+    "dogru": 2,
+    "aciklama": "Küçük denemeler hata yerini daraltır."
+  },
+  {
+    "soru": "“Eğer engele değerse dur” kontrolü programın başında yalnız bir kez yapılıyor. Neden çalışmayabilir?",
+    "secenekler": [
+      "Karakter ilerledikçe koşul yeniden denetlenmiyor; döngü içine alınmalı",
+      "Koşul bloğu programın başında kullanılamaz; yalnız en sona eklenirse çalışır",
+      "Engel sahnede görünemez",
+      "Dur komutu hiçbir programda yoktur"
+    ],
+    "dogru": 0,
+    "aciklama": "Sürekli izlenecek durum döngüde kontrol edilir."
+  },
+  {
+    "soru": "Fonksiyonun içindeki bir hata düzeltilirse ne olur?",
+    "secenekler": [
+      "Fonksiyonun çağrıldığı her yerde düzeltilmiş hali çalışır",
+      "Yalnız fonksiyonun tanımlandığı ilk çağrı düzelmiş olur",
+      "Çağrılar silinir",
+      "Program başka dile çevrilir"
+    ],
+    "dogru": 0,
+    "aciklama": "Ortak komut grubu tek yerden güncellenir."
+  },
+  {
+    "soru": "İki karakterin aynı anda başlaması için ne yapılabilir?",
+    "secenekler": [
+      "Birini silip diğerini kopyalamamak",
+      "İkisinin komutlarını aynı olay bloğuyla başlatmak",
+      "İki ayrı bilgisayar kullanmak",
+      "Birine olay koymamak"
+    ],
+    "dogru": 1,
+    "aciklama": "Aynı olay iki akışı birlikte tetikler."
+  },
+  {
+    "soru": "Bir programda önce “puan = 0” sonra döngüde “puan 1 artır” var. Sıfırlama döngünün içine taşınırsa ne olur?",
+    "secenekler": [
+      "Puan daha hızlı artar",
+      "Puan her turda sıfırlandığı için birikmez",
+      "Döngü durur ve sahne silinir",
+      "Hiçbir şey değişmez"
+    ],
+    "dogru": 1,
+    "aciklama": "Başlangıç ataması döngü dışında olmalıdır."
+  },
+  {
+    "soru": "Hangi blok dizisi “5 kez zıpla, sonra bitti de” isteğini karşılar?",
+    "secenekler": [
+      "5 kez tekrarla [zıpla; “bitti” de]",
+      "“bitti” de; sonra bir kez zıpla",
+      "Sürekli tekrarla [zıpla]; sonra “bitti” de",
+      "5 kez tekrarla [zıpla]; sonra “bitti” de"
+    ],
+    "dogru": 3,
+    "aciklama": "Mesaj döngü bittikten sonra bir kez söylenmelidir."
+  },
+  {
+    "soru": "Karakter ekran kenarında takılıp titriyor. Önce hangi mantık izlenmelidir?",
+    "secenekler": [
+      "Projeyi silmek",
+      "Sahnedeki arka plan resmini ve karakterin kostümünü sırayla değiştirip bakmak",
+      "Ses düzeyini artırmak",
+      "Kenara değme koşulu ile dönüş ve hareket sırasını adım adım kontrol etmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Mantığı izlemek hatayı bulmaya yardım eder."
+  },
+  {
+    "soru": "Döngü ve fonksiyon birlikte hangi durumda en yararlıdır?",
+    "secenekler": [
+      "Tek bir sözcük bir kez söyleneceğinde",
+      "Birbirinden tamamen farklı komutlar yalnız birer kez ve art arda çalıştırılacağında",
+      "Yalnız karakterin adı seçileceğinde",
+      "Tanımlı bir şekil çizme işini farklı yerlerde birkaç kez yapmak gerektiğinde"
+    ],
+    "dogru": 3,
+    "aciklama": "Fonksiyon işi paketler, döngü tekrarlar."
+  },
+  {
+    "soru": "Puan başlangıçta 0'dır ve başka hiçbir komut puanı değiştirmez. “Tekrarla: puan 5 olana kadar” döngüsünde puanı artıran blok unutulursa ne olur?",
+    "secenekler": [
+      "Döngü bir kez dönüp kendiliğinden sona erer",
+      "Puan kendiliğinden 5 olur",
+      "Program başlamadan kapanır",
+      "Durma koşulu gerçekleşmediği için döngü sürer"
+    ],
+    "dogru": 3,
+    "aciklama": "Koşulu değiştiren işlem gereklidir."
+  },
+  {
+    "soru": "Programın çalışmasını izlemeden “bloklar bağlandıysa doğrudur” demek neden yanlıştır?",
+    "secenekler": [
+      "Bloklar birbirine bağlansa da hiçbir zaman çalıştırılamaz",
+      "Bağlantı geçerli olsa da mantık veya sıra hatalı olabilir",
+      "Her program en az on sahne ister",
+      "Doğruluk yalnız renk ile anlaşılır"
+    ],
+    "dogru": 1,
+    "aciklama": "Blok uyumu mantık doğruluğunu garanti etmez."
+  },
+  {
+    "soru": "x = 1; 3 kez tekrarla: [x = x × 2]; eğer x &gt; 5 ise “büyük” de, değilse “küçük” de. Çıktı nedir?",
+    "secenekler": [
+      "küçük",
+      "8",
+      "büyük",
+      "6"
+    ],
+    "dogru": 2,
+    "aciklama": "x sırayla 2, 4, 8 olur; 8 &gt; 5'tir."
+  },
+  {
+    "soru": "Karakter x = 0 noktasında. 4 kez tekrarla: [eğer x &lt; 20 ise x'i 10 artır]. Son x kaçtır?",
+    "secenekler": [
+      "40",
+      "10",
+      "30",
+      "20"
+    ],
+    "dogru": 3,
+    "aciklama": "İlk iki turda artar, sonra koşul yanlış olur."
+  },
+  {
+    "soru": "İstek: “Boşluk tuşuna her basışta puan 1 artsın; puan 3 olunca ‘tamam’ denilsin.” Hangi yapı doğrudur?",
+    "secenekler": [
+      "Olay: bayrak; puanı 3 yap; sonsuz “tamam” de",
+      "Olay: boşluk; puanı 1 artır; eğer puan = 3 ise “tamam” de",
+      "Olay: boşluk; puanı sıfırla; 1 artır",
+      "Olaysız tek “tamam” bloğu"
+    ],
+    "dogru": 1,
+    "aciklama": "Olay, artırma ve koşul doğru sıradadır."
+  },
+  {
+    "soru": "Üç kenarlı eşkenar üçgen için karakter her köşede kaç derece dönmelidir?",
+    "secenekler": [
+      "60",
+      "90",
+      "180",
+      "120"
+    ],
+    "dogru": 3,
+    "aciklama": "Dış açılar toplamı 360 olduğundan 360 / 3 = 120'dir."
+  },
+  {
+    "soru": "Program “merhaba”yı 2 kez söylemeli; 4 kez söylüyor. İncelemede “2 kez tekrarla” bloğunun içinde iki adet “merhaba de” var. Düzeltme hangisidir?",
+    "secenekler": [
+      "Tekrar sayısını 4 yapmak",
+      "Olay bloğunu silmek",
+      "Karakteri çoğaltmak",
+      "İçerideki bloklardan birini kaldırmak"
+    ],
+    "dogru": 3,
+    "aciklama": "2 tur × 1 mesaj istenen sonucu verir."
+  },
+  {
+    "soru": "Kukla her tıklandığında biraz büyüyor; oyun yeniden başlatılınca da dev boyutta kalıyor. Hangi blok eklenmelidir?",
+    "secenekler": [
+      "Yeşil bayrağa tıklanınca boyutu ilk değerine ayarlayan blok",
+      "Her tıklamada boyutu iki kat artıran ikinci bir blok",
+      "Sahnenin arka planını değiştiren blok",
+      "Kuklaya “Küçüldüm” dedirten blok"
+    ],
+    "dogru": 0,
+    "aciklama": "Başlangıç değerleri program başlarken ayarlanır."
+  },
+  {
+    "soru": "Bir oyunda canlar bitince oyun durmalı. Hangi kontrol doğrudur?",
+    "secenekler": [
+      "Başlangıçta bir kez “can = 3” ve kontrol yok",
+      "Can azaldıkça sahneyi büyütmek",
+      "Her turda canı yeniden 3 yapmak",
+      "Döngü içinde “eğer can = 0 ise hepsini durdur”"
+    ],
+    "dogru": 3,
+    "aciklama": "Durum sürekli izlenip sonlandırılır."
+  },
+  {
+    "soru": "İki öğrenci aynı kareyi çiziyor: biri 8 blok, diğeri döngüyle 3 blok kullanıyor. İkinci yöntemin üstünlüğü nedir?",
+    "secenekler": [
+      "Kare daha çok kenarlı olur",
+      "Karakter aynı kareyi iki kat daha büyük ve hızlı çizer",
+      "Hata yapma olasılığı tamamen yok olur",
+      "Daha kısa ve kenar uzunluğunu tek yerden değiştirmek kolaydır"
+    ],
+    "dogru": 3,
+    "aciklama": "Döngü tekrarı sadeleştirir."
+  },
+  {
+    "soru": "Karakter “eğer renge değiyorsa” kontrolüyle labirentte ilerliyor ama duvardan geçiyor. Hangi olasılık sınanmalıdır?",
+    "secenekler": [
+      "Duvarın rengi sahnede göründüğü için kontrol bloğunun silinmesi gerekir; yeniden denemek",
+      "Karakterin adının Türkçe olması",
+      "Adım çok büyük olduğu için kontrol duvarı atlayabilir; küçük adımla denemek",
+      "Bilgisayar saatinin ileri olması"
+    ],
+    "dogru": 2,
+    "aciklama": "Tek olası nedeni değiştirip sınamak hata bulur."
+  },
+  {
+    "soru": "Kare çizen özel blokla hem küçük hem büyük kare çizilmek isteniyor. İki ayrı blok yazmadan bunu sağlayan yol hangisidir?",
+    "secenekler": [
+      "Kenar uzunluğunu özel bloğa girdi olarak vermek",
+      "Döngüdeki tekrar sayısını 4 yerine 8 yapmak",
+      "Her dönüşte açıyı rastgele seçmek",
+      "Kuklanın rengini iki kareden önce değiştirmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Girdi alan fonksiyon aynı işi farklı değerlerle yapar."
+  }
+];
+  </script>
+  <script src="/ortak/js/site.js"></script>
+  <script src="/ortak/js/quiz.js"></script>
+</body>
+</html>
