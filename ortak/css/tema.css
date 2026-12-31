@@ -558,14 +558,16 @@ dialog.ara-kutu::backdrop { background: rgba(15, 23, 42, .55); }
 .konu-video-oynat:hover .konu-video-ok, .konu-video-oynat:focus-visible .konu-video-ok, .vk-oynat:hover .vk-ok, .vk-oynat:focus-visible .vk-ok { transform: scale(1.1); }
 .konu-video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 14px; }
 .konu-video-baslik { margin: 8px 0 0; font-size: 15px; color: #33415c; text-align: center; }
-.konu-video-git { margin: 10px 0 0; text-align: center; }
-.konu-video-git a { display: inline-block; padding: 8px 16px; border-radius: 999px; background: #0b1c40; color: #fff; font-weight: 700; text-decoration: none; }
-.konu-video-git a:hover, .konu-video-git a:focus-visible { background: #1d3a7a; }
+/* Konu başlığı panelinde «Videoyu izle» düğmesi: sarı test düğmesinin yanında, farklı renk (kırmızı) */
+.ybas-alt .ybas-video, body.y-canli .ybas-alt a.ybas-video, body.y-canli.y-yetiskin .ybas-alt a.ybas-video { margin-left: auto; padding: 0 18px; min-height: 44px; display: inline-flex; align-items: center; border-radius: 99px; background: #e11d48; color: #fff; font-size: .95rem; font-weight: 800; text-decoration: none; box-shadow: 0 4px 12px rgba(0, 0, 0, .22); }
+.ybas-alt .ybas-video:hover, .ybas-alt .ybas-video:focus-visible, body.y-canli .ybas-alt a.ybas-video:hover, body.y-canli .ybas-alt a.ybas-video:focus-visible { background: #be123c; }
+.ybas-alt .ybas-video + a { margin-left: 8px; }
 
 /* Video kütüphanesi (31.12.2026): /videolar/ — kartlar sayfa içeriğinden otomatik üretilir (video_kutuphane.py); renk = derse göre (--r) */
 .vk-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.vk-banner { width: calc(100% - 20px); max-width: 1380px; margin: 12px auto 16px; border-radius: 18px; overflow: hidden; box-shadow: 0 10px 28px rgba(8, 27, 70, .18); background: #09224d; }
-.vk-banner img { display: block; width: 100%; height: auto; }
+.vk-banner { box-sizing: border-box; width: calc(100% - 20px); max-width: 1380px; height: 174px; margin: 12px auto 16px; border-radius: 18px; overflow: hidden; box-shadow: 0 10px 28px rgba(8, 27, 70, .18); background: #09224d; }
+.vk-banner img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+@media (max-width: 600px) { .vk-banner { height: 156px; } .vk-banner img { object-position: 12% 30%; } }
 .vk-panel { display: grid; gap: 14px; margin: 0 0 20px; padding: 16px; border-radius: 18px; background: #fff; box-shadow: 0 6px 20px rgba(11, 28, 64, .12); }
 .vk-duzey { display: flex; flex-wrap: wrap; gap: 8px; }
 .vk-duzey button { cursor: pointer; padding: 9px 18px; border: 2px solid var(--r); border-radius: 999px; background: #fff; color: var(--r); font: inherit; font-weight: 800; }
