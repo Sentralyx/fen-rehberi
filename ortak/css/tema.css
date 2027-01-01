@@ -637,6 +637,27 @@ html.tahta-sabit { overflow: hidden; }
 .tahta-tam .soru-gorsel { max-width: min(100%, calc(560px * var(--tahta-o, 1))); }
 @media (max-width: 640px) { .tahta-ara { gap: 8px; } .tahta-tam { padding: 10px; } }
 
+/* ===== 404 sayfası (sayfa_404.py): mobil, masaüstü ve akıllı tahta. Kartın ölçüleri yalnız burada. ===== */
+.h404 { padding: 28px 0 48px; }
+.h404-kart { max-width: 760px; margin: 0 auto; background: #fff; border: 1px solid #dbe2ee; border-radius: 20px; box-shadow: 0 10px 30px rgba(15, 23, 42, .12); padding: 32px clamp(18px, 4vw, 44px) 36px; text-align: center; }
+.h404-logo { display: block; width: min(240px, 60%); height: auto; margin: 0 auto 8px; }
+.h404-logo-yazi { display: block; font-size: 1.6rem; font-weight: 900; color: #0b1c40; margin-bottom: 8px; }
+.h404-sayi { margin: 0; font-size: clamp(4.5rem, 16vw, 8rem); font-weight: 900; line-height: 1; letter-spacing: .02em; color: #0e7ea8; }
+.h404-kart h1 { margin: 6px 0 10px; font-size: clamp(1.4rem, 4vw, 2rem); line-height: 1.25; color: #0b1c40; }
+.h404-gizli { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.h404-metin { margin: 0 auto 22px; max-width: 34em; font-size: 1.1rem; line-height: 1.6; color: #334155; }
+.h404-dugmeler { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 26px; }
+.h404-dugmeler .btn { min-height: 52px; min-width: 200px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.1rem; }
+.h404-ara { text-align: left; border-top: 1px solid #e2e8f0; padding-top: 20px; }
+.h404-ara label { display: block; margin-bottom: 8px; font-weight: 800; color: #334155; }
+.h404-ara input[type=search] { width: 100%; box-sizing: border-box; font: inherit; font-size: 1.1rem; min-height: 52px; padding: 10px 16px; border: 2px solid #cbd5e1; border-radius: 14px; }
+.h404-ara input[type=search]:focus { outline: none; border-color: #0e7ea8; }
+.h404-sonuc { list-style: none; margin: 8px 0 0; padding: 0; max-height: 40vh; overflow-y: auto; }
+.h404-sonuc li a { display: block; padding: 12px; border-radius: 10px; color: #1e293b; text-decoration: none; font-weight: 700; }
+.h404-sonuc li a:hover, .h404-sonuc li a:focus { background: #e8f4fa; outline: none; }
+.h404-sonuc .ara-bos { padding: 12px; color: #64748b; }
+@media (max-width: 640px) { .h404 { padding: 16px 0 32px; } .h404-dugmeler .btn { width: 100%; min-width: 0; } }
+
 /* ===== Merkezi arka plan. Kurallar yalnız görsel başarıyla yüklenince (html.ap-var) işler. ===== */
 .ap-katman { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; height: 100lvh; z-index: -1; overflow: hidden; pointer-events: none; transition: opacity .35s; }
 .ap-resim, .ap-ortu { position: absolute; top: 0; right: 0; bottom: 0; left: 0; }

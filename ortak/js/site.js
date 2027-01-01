@@ -240,6 +240,7 @@
       gizlilik.parentNode.parentNode.appendChild(li);
     }
   }
+  if (document.querySelector(".h404")) return;   // 404 sayfasında «Hata Bildir» çıkmaz (adres geçersiz olsa da /lise/... gibi görünür)
   // Hata Bildir: ortaokul, lise, YKS, KPSS içindeki konu, test ve alt sayfalarda (bölüm giriş sayfalarında değil)
   if (!/^\/(ortaokul|lise|yks|kpss)\/[^\/]+\/[^\/]+\//.test(yol)) return;
   if (document.querySelector(".hata-bildir")) return;
@@ -457,6 +458,54 @@ document.addEventListener("click", function (e) {
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", kur); else kur();
+})();
+
+// 404 sayfası araması: üst menüdeki aramayla aynı dizini (ortak/js/arama-dizini.json) kullanır
+(function () {
+  var girdi = document.getElementById("h404-girdi");
+  if (!girdi) return;
+  var liste = document.querySelector(".h404-sonuc"), dizin = null;
+  function sade(m) {
+    return m.toLocaleLowerCase("tr").replace(/ı/g, "i").replace(/ş/g, "s").replace(/ğ/g, "g")
+      .replace(/ü/g, "u").replace(/ö/g, "o").replace(/ç/g, "c").replace(/[â]/g, "a").replace(/[î]/g, "i").replace(/[û]/g, "u");
+  }
+  function ciz() {
+    var kelimeler = sade(girdi.value).split(/\s+/).filter(Boolean);
+    liste.innerHTML = "";
+    if (!kelimeler.length) return;
+    if (!dizin) { liste.innerHTML = '<li class="ara-bos">Yükleniyor…</li>'; return; }
+    var bulunan = [];
+    for (var i = 0; i < dizin.length && bulunan.length < 300; i++) {
+      var ad = dizin[i][2], tamam = true, puan = 0;
+      for (var k = 0; k < kelimeler.length; k++) {
+        var yer = ad.indexOf(kelimeler[k]);
+        if (yer < 0) { tamam = false; break; }
+        puan += yer === 0 || ad.charAt(yer - 1) === " " ? 0 : 1;
+      }
+      if (tamam) bulunan.push([puan, dizin[i]]);
+    }
+    bulunan.sort(function (a, b) { return a[0] - b[0]; });
+    if (!bulunan.length) { liste.innerHTML = '<li class="ara-bos">Sonuç bulunamadı.</li>'; return; }
+    bulunan.slice(0, 30).forEach(function (b) {
+      var li = document.createElement("li"), a = document.createElement("a");
+      a.href = b[1][0]; a.textContent = b[1][1]; li.appendChild(a); liste.appendChild(li);
+    });
+  }
+  var yukleniyor = false;
+  function yukle() {     // dizin ilk odaklanmada ya da ilk yazışta yüklenir
+    if (yukleniyor) return;
+    yukleniyor = true;
+    fetch("/ortak/js/arama-dizini.json").then(function (r) { return r.json(); }).then(function (v) {
+      dizin = v.map(function (s) { return [s[0], s[1], sade(s[1])]; }); ciz();
+    }).catch(function () { liste.innerHTML = '<li class="ara-bos">Arama şu an açılamadı.</li>'; });
+  }
+  girdi.addEventListener("input", function () { yukle(); ciz(); });
+  girdi.addEventListener("focus", yukle);
+  girdi.closest("form").addEventListener("submit", function (o) {
+    o.preventDefault();
+    var a = liste.querySelector("li a");
+    if (a) window.location.href = a.href;
+  });
 })();
 
 // Merkezi arka plan: sayfanın adresinden en özel tanımı seçer. Kaynak: fen-araclar/arkaplan/
