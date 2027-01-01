@@ -591,6 +591,52 @@ dialog.ara-kutu::backdrop { background: rgba(15, 23, 42, .55); }
 .vk-git { display: block; margin-top: auto; padding: 9px 14px; border-radius: 999px; background: var(--r); color: #fff; font-weight: 800; text-align: center; text-decoration: none; }
 .vk-git:hover, .vk-git:focus-visible { filter: brightness(1.12); }
 
+/* ===== Akıllı Tahta Modu (test; tema/site.js ile): tam ekran + A−/A+ =====
+   Normal görünüm: yalnız araç çubuğu eklenir; ölçek 100% iken soru ve şıklara dokunulmaz. */
+.tahta-sarmal { position: relative; }
+.tahta-ara { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin: 0 0 12px; }
+.tahta-sol { display: inline-flex; flex-wrap: wrap; gap: 8px; }
+.tahta-yazi { display: inline-flex; align-items: center; gap: 6px; }
+.tahta-dugme { font: inherit; font-size: .95rem; font-weight: 800; cursor: pointer; border: 2px solid #94a3b8; background: #fff; color: #0f172a; border-radius: 10px; padding: 8px 14px; min-height: 44px; }
+.tahta-dugme:hover:not(:disabled) { border-color: #0f766e; background: #f0fdfa; }
+.tahta-dugme:disabled { cursor: default; opacity: .45; }
+.tahta-dugme:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+.tahta-k, .tahta-b { min-width: 48px; padding: 8px 10px; }
+.tahta-yuzde { min-width: 3.4em; text-align: center; font-weight: 800; font-size: .9rem; color: #334155; }
+html.tahta-sabit { overflow: hidden; }
+
+/* Yazı ölçeği (büyük ölçek ya da tam ekran): ortaokul/KPSS/YKS testi (.soru/.secenek) ve lise testi (.lsoru/.lsecenek) */
+.tahta-ak .soru { font-size: calc(1rem * var(--tahta-o, 1)); }
+.tahta-ak .lsoru { font-size: calc(17px * var(--tahta-o, 1)); }
+.tahta-ak .soru p { font-size: 1.05em; line-height: 1.5; }
+.tahta-ak .lsoru-metin, .tahta-ak .lsecenek, .tahta-ak .laciklama { line-height: 1.5; }
+.tahta-ak .secenek { font-size: 1em; line-height: 1.45; align-items: flex-start; min-height: 2.6em; padding: .55em .8em; border-radius: 12px; }
+.tahta-ak .lsecenek { align-items: flex-start; padding: .55em .8em; }
+.tahta-ak .secenek > span:last-child, .tahta-ak .lsecenek > span:last-child { min-width: 0; overflow-wrap: anywhere; }
+.tahta-ak .secenek .harf { width: 2em; height: 2em; font-size: .9em; }
+.tahta-ak .lharf { width: 2em; height: 2em; font-size: .9em; }
+.tahta-ak .aciklama, .tahta-ak .laciklama { font-size: .95em; }
+.tahta-ak .test-sayac, .tahta-ak .ltest-sayac { font-size: calc(.95rem * var(--tahta-o, 1)); }
+.tahta-ak .test-ust { margin-bottom: 1em; }
+.tahta-ak .soru-gorsel { max-width: min(100%, calc(400px * var(--tahta-o, 1))); }
+.tahta-ak .lsekil svg, .tahta-ak .lsekil img { max-width: min(100%, calc(760px * var(--tahta-o, 1))); }
+.tahta-ak .lsekil img[src*="/matematik10/"] { max-width: min(100%, calc(520px * var(--tahta-o, 1))); }
+.tahta-ak .lsekil.lfoto img { max-height: min(75vh, calc(620px * var(--tahta-o, 1))); }
+.tahta-ak .lsekil figcaption { font-size: .9em; }
+
+/* Tam ekran: bütün ekran kullanılır, geniş ekranda şıklar iki sütuna dizilir (okuma sırası A, B, C, D korunur) */
+.tahta-tam { background: #f6f8fb; overflow: auto; box-sizing: border-box; padding: 16px clamp(14px, 3vw, 56px) 40px; }
+.tahta-tam.tahta-sahte { position: fixed; inset: 0; z-index: 9999; height: 100vh; height: 100dvh; }
+.tahta-tam .tahta-dugme { font-size: 1.15rem; min-height: 52px; }
+.tahta-tam .tahta-yuzde { font-size: 1.05rem; }
+.tahta-tam .tahta-ara { position: sticky; top: 0; z-index: 2; background: #f6f8fb; padding: 8px 0; margin-bottom: 8px; }
+.tahta-tam .soru, .tahta-tam .lsoru { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, max(24em, 45%)), 1fr)); column-gap: 14px; align-items: stretch; }
+.tahta-tam .soru > :not(.secenek), .tahta-tam .lsoru > :not(.lsecenek) { grid-column: 1 / -1; }
+.tahta-tam .secenek, .tahta-tam .lsecenek { margin: 8px 0 0; }
+.tahta-tam .lsoru-metin { min-width: 0; }
+.tahta-tam .soru-gorsel { max-width: min(100%, calc(560px * var(--tahta-o, 1))); }
+@media (max-width: 640px) { .tahta-ara { gap: 8px; } .tahta-tam { padding: 10px; } }
+
 /* ===== Merkezi arka plan. Kurallar yalnız görsel başarıyla yüklenince (html.ap-var) işler. ===== */
 .ap-katman { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; height: 100lvh; z-index: -1; overflow: hidden; pointer-events: none; transition: opacity .35s; }
 .ap-resim, .ap-ortu { position: absolute; top: 0; right: 0; bottom: 0; left: 0; }

@@ -268,6 +268,197 @@ document.addEventListener("click", function (e) {
   b.replaceWith(f);
 });
 
+// Akıllı Tahta Modu: testlere tam ekran ve A−/A+ (ortaokul, lise, TYT, AYT, KPSS). Tam ekran mantığı oyunlardaki gibidir (requestFullscreen).
+// Yazı ölçeği bütün testlerde ve sayfalarda ortaktır, tarayıcıda saklanır; test yeniden çizilse de yeni soruya geçilse de korunur.
+(function () {
+  var ANAHTAR = "tahtaOlcek", ADIMLAR = [1, 1.15, 1.3, 1.5, 1.75, 2, 2.4];
+  var olcek = 1, sarmallar = [];
+  try {
+    var kayit = parseFloat(window.localStorage.getItem(ANAHTAR));
+    if (ADIMLAR.indexOf(kayit) > -1) olcek = kayit;
+  } catch (e) {}
+
+
+  // ---- Test sesleri: doğru şıkta «Çift zil», yanlış şıkta «Tahta tık-tık» (Web Audio ile kodda üretilir; ses dosyası yoktur) ----
+  var SES_ANAHTAR = "testSesi", sesAcik = true, sesBaglam = null, sesGiris = null;
+  try { if (window.localStorage.getItem(SES_ANAHTAR) === "0") sesAcik = false; } catch (e) {}
+  var NOTA = { F3: 174.61, A3: 220, D4: 293.66, E4: 329.63, C5: 523.25, G5: 783.99, C6: 1046.5 };
+
+  function sesBaslat() {
+    if (!sesBaglam) {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return false;
+      sesBaglam = new AC();
+      var c = sesBaglam, ana = c.createGain(), sik = c.createDynamicsCompressor();
+      ana.gain.value = 0.6 * 2.2;
+      sik.threshold.value = -16; sik.knee.value = 20; sik.ratio.value = 4; sik.attack.value = 0.003; sik.release.value = 0.2;
+      ana.connect(sik); sik.connect(c.destination);
+      var n = Math.floor(c.sampleRate * 0.7), yb = c.createBuffer(2, n, c.sampleRate);
+      for (var k = 0; k < 2; k++) {
+        var d = yb.getChannelData(k);
+        for (var i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / n, 3.2);
+      }
+      var yanki = c.createConvolver(), kuru = c.createGain(), islak = c.createGain();
+      yanki.buffer = yb; kuru.gain.value = 0.85; islak.gain.value = 0.22;
+      sesGiris = c.createGain();
+      sesGiris.connect(kuru); kuru.connect(ana);
+      sesGiris.connect(yanki); yanki.connect(islak); islak.connect(ana);
+    }
+    if (sesBaglam.state === "suspended") sesBaglam.resume();
+    return true;
+  }
+  function sesZarf(g, t, at, bitis, tepe) {
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.linearRampToValueAtTime(tepe, t + at);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + bitis);
+  }
+  function sesZil(f, t, sure, v) {
+    var c = sesBaglam, tas = c.createOscillator(), mod = c.createOscillator(), mg = c.createGain(), g = c.createGain();
+    tas.type = "sine"; tas.frequency.value = f; mod.type = "sine"; mod.frequency.value = f * 3.5;
+    mg.gain.setValueAtTime(f * 1.6, t); mg.gain.exponentialRampToValueAtTime(f * 0.02, t + sure * 0.6);
+    mod.connect(mg); mg.connect(tas.frequency);
+    var ust = c.createOscillator(), ug = c.createGain();
+    ust.type = "sine"; ust.frequency.value = f * 2; ug.gain.value = 0.22; ust.connect(ug); ug.connect(g);
+    tas.connect(g); g.connect(sesGiris); sesZarf(g, t, 0.004, sure, v);
+    [tas, mod, ust].forEach(function (x) { x.start(t); x.stop(t + sure + 0.05); });
+  }
+  function sesTel(f, t, sure, v) {
+    var c = sesBaglam, a = c.createOscillator(), b = c.createOscillator(), g = c.createGain(), fl = c.createBiquadFilter(), bg = c.createGain();
+    a.type = "triangle"; a.frequency.value = f; b.type = "sine"; b.frequency.value = f * 2; bg.gain.value = 0.35;
+    b.connect(bg); bg.connect(g);
+    fl.type = "lowpass"; fl.frequency.setValueAtTime(f * 7, t); fl.frequency.exponentialRampToValueAtTime(f * 1.8, t + sure);
+    a.connect(g); g.connect(fl); fl.connect(sesGiris); sesZarf(g, t, 0.004, sure, v);
+    a.start(t); b.start(t); a.stop(t + sure + 0.05); b.stop(t + sure + 0.05);
+  }
+  function sesMarimba(f, t, sure, v) {
+    var c = sesBaglam;
+    [[f, sure, v], [f * 4, sure * 0.22, v * 0.3]].forEach(function (p) {
+      var os = c.createOscillator(), g = c.createGain(), fl = c.createBiquadFilter();
+      os.type = "sine"; os.frequency.value = p[0]; fl.type = "lowpass"; fl.frequency.value = 2600;
+      os.connect(g); g.connect(fl); fl.connect(sesGiris); sesZarf(g, t, 0.003, p[1], p[2]);
+      os.start(t); os.stop(t + p[1] + 0.05);
+    });
+  }
+  function dogruSesi() {
+    if (!sesBaslat()) return;
+    var t = sesBaglam.currentTime + 0.03;
+    sesZil(NOTA.G5, t, 0.5, 0.26); sesZil(NOTA.C6, t + 0.16, 0.7, 0.26); sesTel(NOTA.C5, t + 0.16, 0.55, 0.12);
+  }
+  function yanlisSesi() {
+    if (!sesBaslat()) return;
+    var t = sesBaglam.currentTime + 0.03;
+    sesMarimba(NOTA.D4, t, 0.38, 0.5); sesMarimba(NOTA.D4, t + 0.17, 0.5, 0.36);
+  }
+  function sesDugmeYaz() {
+    sarmallar.forEach(function (w) {
+      var d = w.querySelector(".tahta-ses-dugme");
+      d.textContent = sesAcik ? "🔊 Ses açık" : "🔇 Ses kapalı";
+      d.setAttribute("aria-pressed", sesAcik ? "true" : "false");
+    });
+  }
+  function sesDegistir() {
+    sesAcik = !sesAcik;
+    try { window.localStorage.setItem(SES_ANAHTAR, sesAcik ? "1" : "0"); } catch (e) {}
+    sesDugmeYaz();
+  }
+
+  function kaydet() { try { window.localStorage.setItem(ANAHTAR, String(olcek)); } catch (e) {} }
+  function tamMi(w) { return document.fullscreenElement === w || document.webkitFullscreenElement === w || w.classList.contains("tahta-sahte"); }
+
+  function durumuYaz() {
+    sarmallar.forEach(function (w) {
+      var tam = tamMi(w);
+      w.style.setProperty("--tahta-o", String(olcek));
+      w.classList.toggle("tahta-tam", tam);
+      w.classList.toggle("tahta-ak", tam || olcek > 1);
+      var d = w.querySelector(".tahta-tam-dugme");
+      d.textContent = tam ? "✕ Tam ekranı kapat" : "🖥️ Tam ekran (akıllı tahta)";
+      d.setAttribute("aria-pressed", tam ? "true" : "false");
+      w.querySelector(".tahta-yuzde").textContent = "%" + Math.round(olcek * 100);
+      w.querySelector(".tahta-k").disabled = olcek <= ADIMLAR[0];
+      w.querySelector(".tahta-b").disabled = olcek >= ADIMLAR[ADIMLAR.length - 1];
+    });
+    document.documentElement.classList.toggle("tahta-sabit", sarmallar.some(function (w) { return w.classList.contains("tahta-sahte"); }));
+    // Geniş formüllerin kaydırma durumu yeniden hesaplansın (lise-test.js bu olayı dinler)
+    sesDugmeYaz();
+    window.dispatchEvent(new Event("resize"));
+  }
+
+  function adim(yon) {
+    var i = ADIMLAR.indexOf(olcek) + yon;
+    if (i < 0 || i >= ADIMLAR.length) return;
+    olcek = ADIMLAR[i];
+    kaydet();
+    durumuYaz();
+  }
+
+  function tamEkranDegistir(w) {
+    if (tamMi(w)) {
+      if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen();
+      else if (document.webkitFullscreenElement && document.webkitExitFullscreen) document.webkitExitFullscreen();
+      w.classList.remove("tahta-sahte");
+      durumuYaz();
+      return;
+    }
+    // İlk kez tam ekrana girerken arka sıradan okunsun diye yazı büyür; sonra öğretmen ayarlar.
+    if (olcek < 1.5) { olcek = 1.5; kaydet(); }
+    var ac = w.requestFullscreen || w.webkitRequestFullscreen;
+    function sahte() { w.classList.add("tahta-sahte"); durumuYaz(); }
+    if (ac) {
+      var s;
+      try { s = ac.call(w); } catch (e) { sahte(); return; }
+      if (s && s.catch) s.catch(sahte);
+    } else sahte(); // tam ekran desteklemeyen tarayıcıda (telefon) sayfayı kaplayan görünüm
+    durumuYaz();
+  }
+
+  function sarmala(alan) {
+    var w = document.createElement("div");
+    w.className = "tahta-sarmal";
+    var ara = document.createElement("div");
+    ara.className = "tahta-ara";
+    ara.setAttribute("role", "toolbar");
+    ara.setAttribute("aria-label", "Akıllı tahta modu");
+    ara.innerHTML =
+      '<span class="tahta-sol"><button type="button" class="tahta-dugme tahta-tam-dugme"></button>' +
+      '<button type="button" class="tahta-dugme tahta-ses-dugme"></button></span>' +
+      '<span class="tahta-yazi"><button type="button" class="tahta-dugme tahta-k" aria-label="Yazıyı küçült">A−</button>' +
+      '<span class="tahta-yuzde" aria-live="polite"></span>' +
+      '<button type="button" class="tahta-dugme tahta-b" aria-label="Yazıyı büyüt">A+</button></span>';
+    alan.parentNode.insertBefore(w, alan);
+    w.appendChild(ara);
+    w.appendChild(alan);
+    ara.querySelector(".tahta-tam-dugme").addEventListener("click", function () { tamEkranDegistir(w); });
+    ara.querySelector(".tahta-ses-dugme").addEventListener("click", sesDegistir);
+    // Cevap seçilince (quiz.js / lise-test.js doğru ve yanlış sınıfını ekledikten sonra) ses çalar. Toplu geri bildirimli testte sınıf sonradan eklendiği için ses çalmaz.
+    w.addEventListener("click", function (e) {
+      var b = e.target.closest ? e.target.closest(".secenek, .lsecenek") : null;
+      if (!b || !sesAcik) return;
+      if (b.classList.contains("yanlis")) yanlisSesi(); else if (b.classList.contains("dogru")) dogruSesi();
+    });
+    ara.querySelector(".tahta-k").addEventListener("click", function () { adim(-1); });
+    ara.querySelector(".tahta-b").addEventListener("click", function () { adim(1); });
+    sarmallar.push(w);
+  }
+
+  function kur() {
+    var alanlar = [];
+    Array.prototype.forEach.call(document.querySelectorAll(".test-ust"), function (u) { if (u.parentElement) alanlar.push(u.parentElement); });
+    Array.prototype.forEach.call(document.querySelectorAll(".ltest-ic"), function (a) { alanlar.push(a); });
+    if (!alanlar.length) return;
+    alanlar.forEach(sarmala);
+    document.addEventListener("fullscreenchange", durumuYaz);
+    document.addEventListener("webkitfullscreenchange", durumuYaz);
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape") return;
+      sarmallar.forEach(function (w) { if (w.classList.contains("tahta-sahte")) { w.classList.remove("tahta-sahte"); durumuYaz(); } });
+    });
+    durumuYaz();
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", kur); else kur();
+})();
+
 // Merkezi arka plan: sayfanın adresinden en özel tanımı seçer. Kaynak: fen-araclar/arkaplan/
 (function () {
   var TANIM = {"kpss": {"g": {"masaustu": "/ortak/img/arkaplan/kahraman/kpss.webp?v=a4225d71"}, "karartma": 0, "konum": "46% center"}, "lise": {"g": {"masaustu": "/ortak/img/arkaplan/kahraman/lise.webp?v=2aaf79db"}, "karartma": 0, "konum": "42% center"}, "platform": {"g": {"masaustu": "/ortak/img/arkaplan/platform/masaustu.webp?v=15780db7", "mobil": "/ortak/img/arkaplan/platform/mobil.webp?v=ea42328c"}, "karartma": 0, "konum": "12% top"}, "yks": {"g": {"masaustu": "/ortak/img/arkaplan/kahraman/yks.webp?v=929be395"}, "karartma": 0, "konum": "46% center"}};
