@@ -146,3 +146,7 @@ h2,p,ol{margin:0}
 #siralama .ad{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #siralama .pu{color:#fde68a}
 .s-dugmeler{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);display:flex;gap:20px;z-index:4}
+
+.cikis{position:fixed;left:8px;top:8px;z-index:30;display:flex;gap:8px}
+.cikis a{padding:6px 12px;border-radius:999px;background:rgba(11,21,48,.78);color:#fff;font:700 14px/1.2 system-ui,sans-serif;text-decoration:none;border:2px solid rgba(255,255,255,.6);cursor:pointer}
+.cikis a:hover{background:#f59e0b;color:#1e1b4b}

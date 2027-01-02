@@ -10,6 +10,7 @@
 </head>
 <body>
 <div id="kap">
+<nav class="cikis" aria-label="Siteye dön"><a href="/">🏠 Ana sayfa</a><a href="/ortaokul/oyunlar/">🎮 Oyunlar</a></nav>
 <div id="sahne">
 
   <!-- 1. KURULUM -->
@@ -101,5 +102,9 @@
 </div>
 <script src="ayarlar.js"></script>
 <script src="oyun.js"></script>
+<script>
+/* Oyun sürerken siteden ayrılmadan önce sorar */
+document.querySelectorAll(".cikis a").forEach(function(a){a.addEventListener("click",function(e){var o=document.getElementById("oyun");if(o&&!o.classList.contains("gizli")&&!confirm("Yarışı bırakıp çıkmak istiyor musunuz?"))e.preventDefault();});});
+</script>
 </body>
 </html>
