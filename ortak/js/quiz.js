@@ -174,6 +174,12 @@
     var aciklama = document.createElement("div");
     aciklama.className = "aciklama";
     aciklama.textContent = "💡 " + s.aciklama;
+    var sonuc = document.createElement("p");
+    sonuc.className = "ara-sonuc";
+    sonuc.setAttribute("role", "status");
+    sonuc.setAttribute("aria-live", "polite");
+    sonuc.style.fontWeight = "700";
+    sonuc.style.margin = "8px 0 0";
     var butonlar = [];
     s.secenekler.forEach(function (secenek, j) {
       var b = document.createElement("button");
@@ -190,11 +196,13 @@
         butonlar.forEach(function (x) { x.disabled = true; });
         butonlar[s.dogru].classList.add("dogru");
         if (j !== s.dogru) b.classList.add("yanlis");
+        sonuc.textContent = j === s.dogru ? "Doğru" : "Yanlış. Doğru cevap: " + harfler[s.dogru];
         aciklama.style.display = "block";
       });
       butonlar.push(b);
       kutu.appendChild(b);
     });
+    kutu.appendChild(sonuc);
     kutu.appendChild(aciklama);
     alan.appendChild(etiket);
     alan.appendChild(kutu);
