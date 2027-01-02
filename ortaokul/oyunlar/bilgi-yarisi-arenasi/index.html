@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bilgi Yarışı Arenası – Takım Yarışması | Ders Rehberi</title>
+<meta name="description" content="Bilgi Yarışı Arenası: takımların arabalarla yarıştığı, doğru bilen takımın öne geçtiği sınıf içi bilgi yarışması oyunu.">
+<link rel="stylesheet" href="oyun.css">
+</head>
+<body>
+<div id="kap">
+<div id="sahne">
+
+  <!-- 1. KURULUM -->
+  <section id="kurulum" class="ekran">
+    <img class="k-logo" src="img/baslik.webp" alt="Bilgi Yarışı Arenası">
+    <div class="k-panel">
+      <div class="k-ic">
+        <p class="k-etiket" id="kEtiket">Takım Yarışması</p>
+        <div id="dersBolum" class="k-satir"><span class="k-ad">Ders</span><div class="k-sec" id="dersSecim"></div></div>
+        <div class="k-satir"><span class="k-ad">Takım sayısı</span><div class="k-sec" id="takimSayisi"></div></div>
+        <div class="k-satir"><span class="k-ad">Soru süresi</span><div class="k-sec" id="sureSecim"></div></div>
+        <div class="k-adlar" id="takimAdlari"></div>
+      </div>
+    </div>
+    <button type="button" class="baslat" id="basla"><img src="img/kontrol-baslat.webp" alt=""><span>Yarışı Başlat</span></button>
+    <p class="k-hata gizli" id="yukHata"></p>
+  </section>
+
+  <!-- 2. OYUN -->
+  <section id="oyun" class="ekran gizli">
+    <img class="o-logo" src="img/baslik.webp" alt="Bilgi Yarışı Arenası">
+
+    <div id="tablo"><img src="img/takim-puan-tablosu-bos.webp" alt=""><div id="tSatirlar"></div></div>
+
+    <div id="sol">
+      <div class="kontroller">
+        <button type="button" class="kt" id="duraklat" aria-label="Duraklat"><img src="img/kontrol-duraklat.webp" alt=""></button>
+        <button type="button" class="kt" id="sesDugme" aria-label="Sesi aç veya kapat"><img src="img/kontrol-ses.webp" alt=""></button>
+        <button type="button" class="kt" id="yeniden" aria-label="Yeniden başla"><img src="img/kontrol-yeniden-baslat.webp" alt=""></button>
+      </div>
+      <p class="soru-no" id="soruNo"></p>
+      <p class="ders-ad" id="dersAd"></p>
+      <button type="button" class="eylem" id="gosterBtn">Cevabı Göster</button>
+      <div id="isaretKutu" class="gizli">
+        <p class="isaret-baslik">Doğru bilen takımlara dokunun</p>
+        <div id="isaretler"></div>
+        <button type="button" class="eylem yesil" id="yarisBtn">Yarışı Başlat!</button>
+      </div>
+    </div>
+
+    <div id="panel">
+      <img src="img/soru-paneli-bos.webp" alt="">
+      <div class="soru-alan"><p id="soruMetin"></p></div>
+    </div>
+
+    <div id="sureSatir">
+      <img class="kron" src="img/kronometre.webp" alt="">
+      <div class="sure-kutu"><div id="sureDolu"></div></div>
+      <span id="sureSayi">30</span>
+    </div>
+
+    <div id="siklar"></div>
+
+    <div id="rozet" class="gizli"><img id="rozetImg" src="img/dogru-cevap-gostergesi.webp" alt=""></div>
+
+    <div id="hud"><div class="hud-cizgi"></div><img class="hud-bitis" src="img/bitis-taki.webp" alt=""><div id="hudAraclar"></div></div>
+
+    <!-- yarış görünümü -->
+    <div id="yarisKat" class="gizli">
+      <div id="araclar"></div>
+      <img class="hiz-izi" src="img/hizlanma-izi.webp" alt="">
+    </div>
+
+    <div id="isiklar" class="gizli">
+      <img src="img/yaris-baslangic-isiklari.webp" alt="">
+      <p id="isikYazi">Hazır!</p>
+    </div>
+    <div id="duraklatKat" class="gizli"><p>Duraklatıldı</p></div>
+  </section>
+
+  <!-- 3. SONUÇ -->
+  <section id="sonuc" class="ekran gizli">
+    <div class="konfeti k1"></div><div class="konfeti k2"></div>
+    <img class="o-logo" src="img/baslik.webp" alt="Bilgi Yarışı Arenası">
+    <div class="kazanan">
+      <img class="kupa" src="img/kupa.webp" alt="">
+      <p class="kazanan-etiket">Şampiyon</p>
+      <h2 id="kazananAd"></h2>
+    </div>
+    <div id="podyum"><img src="img/odul-podyumu.webp" alt=""><div id="podAraclar"></div></div>
+    <ol id="siralama"></ol>
+    <div class="s-dugmeler">
+      <button type="button" class="eylem yesil" id="tekrar">Yeniden Yarış</button>
+      <button type="button" class="eylem" id="ayarlaraDon">Ayarlar</button>
+    </div>
+  </section>
+
+</div>
+</div>
+<script src="ayarlar.js"></script>
+<script src="oyun.js"></script>
+</body>
+</html>
